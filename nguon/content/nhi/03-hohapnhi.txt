@@ -355,7 +355,7 @@ Khoa nhi vào mùa RSV đông trẻ. Biện pháp nào giảm nhập viện nhi�
 | Phổi | Khò khè thở ra | Khò khè hai thì | **Phổi im lặng** |
 | PaCO₂ | Thấp | Bình thường hoặc hơi tăng | **Cao** |
 - **SABA**: 4–10 nhát qua **buồng đệm** mỗi 20 phút trong giờ đầu (hoặc khí dung).
-- **Corticoid toàn thân sớm**: prednisolone **1–2 mg/kg/ngày, 3–5 ngày**.
+- **Corticoid toàn thân sớm**: prednisolone **1–2 mg/kg/ngày, 3–5 ngày** (tối đa mỗi ngày: 20 mg dưới 2 tuổi, 30 mg từ 2–5 tuổi, 40 mg trên 5 tuổi).
 - **Oxy** đích 94–98%. Cơn vừa – nặng: thêm **ipratropium** trong giờ đầu.
 - Kém đáp ứng: **magnesium sulfate 25–50 mg/kg (tối đa 2 g)** truyền 20 phút; rồi hồi sức.
 - **PaCO₂ "bình thường"** ở trẻ đang thở rất nhanh = **kiệt sức**.

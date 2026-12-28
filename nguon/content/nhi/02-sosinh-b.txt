@@ -350,7 +350,7 @@ Bé thoát vị hoành trái, 5 giờ tuổi, đang thở máy, SpO₂ tay 90%, 
 ## Phòng là chính
 - **Corticoid cho mẹ** trước sinh; **CPAP sớm**, surfactant ít xâm lấn, thể tích khí nhỏ, rút ống sớm.
 - **SpO₂ 90–95%** (sau khi đã loạn sản: 92–95% để tránh tăng áp phổi).
-- **Caffeine sớm** (tấn công 20 mg/kg, duy trì 5–10). **Sữa mẹ**. Vitamin A chọn lọc.
+- **Caffeine sớm** (tính theo **caffeine citrate**: tấn công 20 mg/kg, duy trì 5–10 mg/kg/ngày). **Sữa mẹ**. Vitamin A chọn lọc.
 ## Điều trị
 - **Dinh dưỡng**: năng lượng cao 120–150 kcal/kg/ngày, đạm 3–4 g/kg/ngày; hạn chế dịch vừa phải.
 - **Lợi tiểu** (furosemide, thiazide, spironolactone) khi ứ dịch; coi chừng hạ kali, sỏi thận.

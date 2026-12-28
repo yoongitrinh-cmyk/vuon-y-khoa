@@ -7,12 +7,13 @@
 - Cơn kéo dài **≥ 5 phút** hoặc nhiều cơn liên tiếp không tỉnh giữa cơn: xử trí như **trạng thái động kinh**.
 | Phút | Việc |
 | 0–5 | Nằm nghiêng, hút đàm, **oxy**, **thử đường huyết**, đường truyền |
-| **5–20 (bước 1)** | **Benzodiazepine**: diazepam 0,2–0,3 mg/kg tĩnh mạch; **chưa có đường truyền**: diazepam hậu môn 0,5 mg/kg, **midazolam** mũi 0,2 / má 0,5 mg/kg. Lặp lại **một lần** |
+| **5–20 (bước 1)** | **Benzodiazepine**: diazepam 0,2–0,3 mg/kg tĩnh mạch; **chưa có đường truyền**: diazepam hậu môn 0,5 mg/kg, **midazolam** mũi 0,2–0,3 / má 0,3–0,5 mg/kg (tối đa 10 mg). Lặp lại **một lần** |
 | **20–40 (bước 2)** | **Levetiracetam** 40–60 mg/kg, **fosphenytoin/phenytoin 20 mg/kg**, **valproate** 20–40 mg/kg, hoặc **phenobarbital 15–20 mg/kg** (ưu tiên **sơ sinh**) |
 | **> 40–60 (bước 3)** | **Midazolam truyền**, propofol, thiopental, ketamine – **đặt nội khí quản**, điện não |
 ## Tìm nguyên nhân **sửa được ngay**
 - **Hạ đường huyết** (< 60 mg/dL): dextrose 10% **2–5 mL/kg** (sơ sinh 2 mL/kg).
-- **Hạ natri** (< 120–125 có triệu chứng): **NaCl 3% 3–5 mL/kg**. **Hạ calci**: calci gluconate 10% 1–2 mL/kg chậm. Hạ magie.
+- **Hạ natri** (< 120–125 có triệu chứng): **NaCl 3% 3–5 mL/kg**. **Hạ calci**: calci gluconate 10% **0,5–1 mL/kg** (tối đa 20 mL), tiêm chậm 5–10 phút, theo dõi nhịp tim. Hạ magie.
+~~ Hai bài của cùng bộ sách ghi khác nhau. Bài co giật ghi NaCl 3% **3–5 mL/kg** và calci gluconate **1–2 mL/kg**. Bài rối loạn điện giải ghi **2–3 mL/kg** và **0,5 mL/kg**. Nhiều bệnh viện nhi quốc tế bắt đầu bằng mức thấp rồi **lặp lại**: ngưng khi hết giật hoặc natri đã tăng khoảng 5 mmol/L. Đề hỏi bài nào thì theo số của bài đó.
 - **< 18 tháng, không rõ nguyên nhân, kháng thuốc**: **pyridoxine (B6) 50–100 mg** tĩnh mạch.
 | Tuổi | Nguyên nhân hay gặp |
 | Sơ sinh | Ngạt, xuất huyết não, hạ đường, hạ calci, nhiễm trùng, chuyển hóa |
@@ -56,7 +57,7 @@ Bé 5 tuổi trạng thái động kinh, đã diazepam tĩnh mạch 2 lần đú
 ! Hai liều ben không được: đổi nhóm.
 ?P5
 Bé 5 tháng co giật, mẹ pha sữa rất loãng vì hết tiền. Na 114 mmol/L, đường huyết 90, thân nhiệt 36,1 °C. Đã midazolam 1 lần, còn giật. Thuốc cắt cơn đúng nguyên nhân?
-+ NaCl 3% 3–5 mL/kg :: Hạ natri do ngộ độc nước.
++ NaCl 3% 3–5 mL/kg :: Hạ natri do ngộ độc nước. Nhiều nơi bắt đầu 2–3 mL/kg rồi lặp lại.
 - Phenobarbital 20 mg/kg :: Không sửa nguyên nhân.
 - Glucose 5% 20 mL/kg :: Hạ natri nặng thêm.
 - Calci gluconate 2 mL/kg :: Calci không được nêu thấp.

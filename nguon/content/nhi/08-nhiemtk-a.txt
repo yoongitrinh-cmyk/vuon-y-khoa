@@ -27,7 +27,7 @@
 ## Biến chứng
 - **Điếc** (hay gặp nhất, nhất là phế cầu) → **đo thính lực trước khi về hoặc trong 4 tuần**. **Tụ dịch dưới màng cứng**: sốt kéo dài, vòng đầu to, thóp phồng. Não úng thủy, áp-xe, động kinh.
 ## Phòng
-- Vắc-xin Hib, phế cầu, não mô cầu. **Người tiếp xúc gần với não mô cầu: rifampicin 10 mg/kg × 2 lần/ngày × 2 ngày**, hoặc ceftriaxone một liều, ciprofloxacin.
+- Vắc-xin Hib, phế cầu, não mô cầu. **Người tiếp xúc gần với não mô cầu: rifampicin 10 mg/kg (tối đa 600 mg) × 2 lần/ngày × 2 ngày**, hoặc ceftriaxone một liều, ciprofloxacin.
 >> "**Kháng sinh không chờ CT, không chờ kim**."
 !! Trẻ < 1 tuổi sốt + co giật: đừng gọi "sốt co giật" khi chưa nghĩ viêm màng não.
 == CORE
@@ -319,10 +319,11 @@ Thai phụ 26 tuần HBsAg (+), HBV DNA 4 × 10⁷ IU/mL, ALT bình thường. B
 | **Dấu hiệu cảnh báo** | **Lừ đừ, vật vã; đau bụng nhiều; nôn ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ; xuất huyết niêm; gan > 2 cm; tiểu ít; Hct tăng kèm tiểu cầu giảm nhanh; AST/ALT ≥ 400; tràn dịch** |
 | **Nặng** | **Sốc, ứ dịch gây suy hô hấp; xuất huyết nặng; suy tạng (AST/ALT ≥ 1.000, rối loạn tri giác, tim)** |
 ## Xử trí theo độ
-- **Không dấu cảnh báo**: ngoại trú, **uống nhiều nước**, **paracetamol 10–15 mg/kg**, **không aspirin, ibuprofen**, tái khám **mỗi ngày**. Nhập viện nếu nhũ nhi, béo phì, bệnh nền, nhà xa.
+- **Không dấu cảnh báo**: ngoại trú, **uống nhiều nước**, **paracetamol 10–15 mg/kg** mỗi 4–6 giờ, không quá **60 mg/kg/ngày**, **không aspirin, ibuprofen**, tái khám **mỗi ngày**. Nhập viện nếu nhũ nhi, béo phì, bệnh nền, nhà xa.
 - **Có dấu cảnh báo cần truyền** (nôn nhiều, lừ đừ, không uống được, Hct tăng cao): **Ringer lactate 6–7 mL/kg/giờ × 1–3 giờ → 5 mL/kg/giờ × 2–4 giờ → 3 mL/kg/giờ**, thường ngưng sau 24–48 giờ.
-- **Sốc Dengue** (mạch nhẹ, **hiệu áp ≤ 20**, tay chân lạnh): **Ringer lactate 20 mL/kg/giờ**; cải thiện → 10 → 7 → 5 → 3.
+- **Sốc Dengue** (mạch nhẹ, **hiệu áp ≤ 20**, tay chân lạnh): **Ringer lactate 20 mL/kg/giờ**; cải thiện → 10 → 7 → 5 → 3 mL/kg/giờ.
 - **Sốc nặng** (mạch không bắt được, HA không đo được): **20 mL/kg trong 15 phút** → **cao phân tử** 10–20 mL/kg/giờ.
+~~ Bộ Y tế 2023 (Quyết định 2760) ghi rõ từng bậc cho trẻ sốc Dengue: **20 mL/kg/giờ × 1 giờ → 10 × 1–2 giờ → 7,5 × 1–2 giờ → 5 × 3–4 giờ → 3 × 4–6 giờ**, ngưng sau 24–48 giờ. Khác sách ở bậc giữa: 7,5 thay vì 7. Đã tụt huyết áp thì 20 mL/kg đầu truyền trong 30 phút.
 - Không cải thiện: xem **Hct** – **tăng** → **cao phân tử hoặc albumin**; **giảm nhanh ≥ 20% hoặc < 35%** → **xuất huyết, truyền máu**.
 - Sửa: toan, **hạ calci, hạ đường**, xuất huyết (**ABCS**: Acidosis, Bleeding, Calcium, Sugar).
 - **Không truyền tiểu cầu dự phòng**; chỉ khi < 50.000 kèm xuất huyết nặng.
@@ -426,10 +427,11 @@ Bé 11 tuổi Dengue ngày 5, tỉnh, không sốc, AST 4.200, ALT 2.900, INR 2,
 ## Điều trị theo độ
 - **Độ 1**: ngoại trú, paracetamol, ăn lỏng mát, dặn dấu nặng, tái khám **mỗi 1–2 ngày**.
 - **Độ 2a**: **nhập viện theo dõi**, **phenobarbital uống** 5–7 mg/kg/ngày.
-- **2b nhóm 1**: phenobarbital tĩnh mạch; xét IVIG nếu sau 6 giờ không cải thiện. **2b nhóm 2: IVIG 1 g/kg/ngày × 2 ngày**, đầu cao 30°, oxy.
+- **2b nhóm 1**: phenobarbital tĩnh mạch; xét IVIG nếu sau 6 giờ không cải thiện. **2b nhóm 2: IVIG 1 g/kg/ngày** (sách: 2 ngày), đầu cao 30°, oxy.
 - **Độ 3**: hồi sức, **đặt nội khí quản sớm**, **IVIG**, **milrinone** khi huyết áp cao; **dobutamine** (không dopamine), hạ sốt tích cực, xét lọc máu liên tục.
 - **Độ 4**: thở máy, chống sốc 5 mL/kg/15 phút có theo dõi, dobutamine, adrenaline, lọc máu, ECMO.
 - **Không corticoid thường quy, không kháng sinh** khi không bội nhiễm.
+~~ Bộ Y tế 2024 (Quyết định 292) đổi cách dùng IVIG ở độ 2b nhóm 2: **một liều duy nhất 1 g/kg** truyền 6–12 giờ, chỉ thêm liều thứ hai sau 24 giờ nếu bệnh **nặng hơn**. Milrinone 0,4–0,75 µg/kg/phút khi huyết áp tâm thu > 110 (dưới 12 tháng), > 115 (12 đến dưới 24 tháng), > 120 mmHg (từ 24 tháng). Bản này cho nghỉ học 7–10 ngày, sách ghi 10–14 ngày.
 - Xét nghiệm báo nặng: bạch cầu > 16.000, **đường huyết > 160–180 mg/dL**, troponin, lactate tăng.
 ## Phòng
 - **Rửa tay xà phòng, lau đồ chơi bằng chloramine B**, nghỉ học **10–14 ngày**. Vắc-xin EV71 (tùy nước). **Cồn ít tác dụng** với enterovirus.
@@ -457,7 +459,7 @@ Bé 2 tuổi loét miệng, bóng nước lòng bàn tay chân, sốt 38,2 °C 1
 ! Chỉ da và miệng: độ 1.
 ?P4
 Bé 20 tháng tay chân miệng ngày 3, sốt 39,4 °C, trong lúc khám giật mình chới với 3 lần, đi loạng choạng, mạch 156 khi ngủ. Điều trị đặc hiệu?
-+ IVIG 1 g/kg/ngày trong 2 ngày :: Độ 2b nhóm 2: thất điều, mạch > 150.
++ IVIG 1 g/kg truyền tĩnh mạch :: Độ 2b nhóm 2: thất điều, mạch > 150. Sách ghi 2 ngày; Bộ Y tế 2024 chỉ 1 liều, thêm liều 2 khi nặng hơn.
 - Acyclovir tĩnh mạch 10 mg/kg :: Không tác dụng trên enterovirus.
 - Methylprednisolone 30 mg/kg :: Không dùng thường quy.
 - Ceftriaxone 100 mg/kg/ngày :: Không bội nhiễm.

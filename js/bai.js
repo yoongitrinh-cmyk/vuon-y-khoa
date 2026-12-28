@@ -53,7 +53,7 @@ function findPage() {
 
 /* ---------- Mảnh ghép của bài ---------- */
 function ul(x) { let h = '', d = 0; for (const [lv, t] of x) { if (lv && !d) { h = h.replace(/<\/li>$/, '') + '<ul>'; d = 1; } if (!lv && d) { h += '</ul></li>'; d = 0; } h += `<li>${fmt(t)}</li>`; } return `<ul>${h}${d ? '</ul></li>' : ''}</ul>`; }
-function table(x) { const [H, ...R] = x, st = H.length > 2; return `<div class="tb"><table class="${st ? 'stack' : ''}"><thead><tr>${H.map(c => `<th scope="col">${fmt(c)}</th>`).join('')}</tr></thead><tbody>${R.map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(plain(H[i] || ''))}">${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; }
+function table(x) { const [H, ...R] = x, st = H.length > 2; return `<div class="tb"><table class="${st ? 'stack' : ''}"><thead><tr>${H.map(c => `<th scope="col">${fmt(c)}</th>`).join('')}</tr></thead><tbody>${R.map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(plain(H[i] || ''))}">${fmt(c).replace(/([A-Za-zÀ-ỹ]{5,})\/(?=[A-Za-zÀ-ỹ]{4,})/g, '$1/<wbr>')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; }
 const MINI = { tip: () => svg('0 0 40 40', `<path d="M20 3a13 13 0 0 1 8 23c-2 2-2 3-2 5H14c0-2 0-3-2-5A13 13 0 0 1 20 3z" fill="#ffd24a"/><path d="M15 34h10M17 38h6" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/>${eyes(16, 24, 16, 'ok', 2)}<path d="M17.5 21q2.5 2.5 5 0" stroke="${INK}" stroke-width="1.8" fill="none" stroke-linecap="round"/>`, 'm'),
   warn: () => svg('0 0 40 40', `<path d="M20 4c2 0 3 1 4 3l13 24c1 3 0 5-3 5H6c-3 0-4-2-3-5L16 7c1-2 2-3 4-3z" fill="#f58aab"/><path d="M20 13v11" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.6" fill="#fff"/>`, 'm'),
   cmp: () => svg('0 0 40 40', `<path d="M4 8c6-1 11 0 16 3v24c-5-3-10-4-16-3z" fill="#a98af0"/><path d="M36 8c-6-1-11 0-16 3v24c5-3 10-4 16-3z" fill="#cdbdf2"/><path d="M8 15q5 0 8 1.5M8 21q5 0 8 1.5M32 15q-5 0-8 1.5M32 21q-5 0-8 1.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>`, 'm') };
@@ -66,6 +66,13 @@ const BLOCK = {
   trap: x => `<h3 class="muc">Dễ nhầm khi thi</h3><div class="nham">${x.map(([a, b]) => `<div><p class="sai"><em>${icon('x')}Hay nhầm</em>${fmt(a)}</p><p class="dung"><em>${icon('check')}Đúng là</em><span class="k">${fmt(b)}</span></p></div>`).join('')}</div>`
 };
 const block = b => BLOCK[b.t] ? BLOCK[b.t](b.x) : box(b.t, b.x);
+/* cảnh báo đầu bài. so: 2 có liều thuốc, 1 chỉ có ngưỡng số (build.py tự nhận); Ngoại và Nhi đọc từ sách quét nên nhắc thêm */
+function canhBao(so, o) {
+  if (!so) return '';
+  const quet = o.m === 'ngoai' || o.m === 'nhi' ? 'đọc từ bản quét nên số có thể lệch' : '';
+  return `<div class="box warn lieu${so === 1 ? ' nhe' : ''}" role="note">${MINI.warn()}<div><strong>${so === 2 ? 'Bài có liều thuốc' : 'Bài có ngưỡng số'}</strong>${so === 2 ? 'Liều' : 'Con số'} lấy từ giáo trình PNT${o.them ? ' và hướng dẫn ghi trong bài' : ''}. Trước khi áp dụng, hãy <b>đối chiếu sách gốc và thầy cô</b>.${o.sach || quet ? `<small>${o.sach ? `Sách gốc: ${esc(o.sach)}${quet && ', '}` : 'Sách '}${quet}.</small>` : ''}</div></div>`;
+}
+const canhBaoBai = l => canhBao(l.so, { m: l.m, them: l.moi || l.overview.some(b => b.t === 'cmp'), sach: l.src[0].replace('Giáo trình trường: ', '') });
 function lhead(l, tab) {
   const i = { bai: ['tong-quan', 'Tổng quan'], nhanh: ['on-nhanh', 'Ôn nhanh'], quiz: ['trac-nghiem', 'Trắc nghiệm'] }[tab];
   return `<div class="lhead ${tab} g-${l.group}"><div class="wrap"><div><a class="back" href="#${i[0]}-${l.m}">${icon('prev')}${mon(l.m).name.split(' ')[0]} · ${group(l.group).name}</a><h1 tabindex="-1">${esc(l.title)}</h1></div>${animal(l.group)}<nav class="tabs" aria-label="Các phần của bài">${[['bai', 'book', 'Tổng quan'], ['nhanh', 'bolt', '80/20'], ['quiz', 'quiz', 'Trắc nghiệm']].map(([t, ic, n]) => `<a href="#${t}-${l.id}" ${t === tab ? 'aria-current="page"' : ''}>${icon(ic)}${n}</a>`).join('')}</nav></div></div>`;
@@ -80,7 +87,7 @@ function lesson(id) {
   const secs = []; for (const b of l.overview) { if (b.t === 'h') secs.push({ h: b.x, b: [] }); else { if (!secs.length) secs.push({ h: 'Mở đầu', b: [] }); secs.at(-1).b.push(b); } }
   const H = secs.map((s, i) => `<section id="s${i}"><h2>${Pet.HEAVY.test(s.h) ? '' : mo(Pet.moAt('learn', from + i), 26)}<span>${/^Mới: /.test(s.h) ? MOI + fmt(s.h.slice(5).replace(/^./, c => c.toUpperCase())) : fmt(s.h)}</span></h2>${s.b.map(block).join('')}</section>`);
   if (l.ask?.length) { secs.push({ h: 'Tự hỏi nhanh' }); H.push(`<section id="s${secs.length - 1}"><h2>${mo('letter', 26)}<span>Tự hỏi nhanh</span></h2><p class="doan">Trả lời thành tiếng trước, rồi mới mở đáp án.</p>${l.ask.map(([q, a]) => `<details class="hoidap"><summary><span>${fmt(q)}</span><i>Xem đáp án</i></summary><p>${fmt(a)}</p></details>`).join('')}</section>`); }
-  main(`${lhead(l, 'bai')}<div class="wrap read g-${l.group}"><div><article class="sheet">${garland('learn', from)}${l.lead ? `<p class="mo">${fmt(l.lead)}</p>` : ''}${H.join('')}
+  main(`${lhead(l, 'bai')}<div class="wrap read g-${l.group}"><div><article class="sheet">${garland('learn', from)}${canhBaoBai(l)}${l.lead ? `<p class="mo">${fmt(l.lead)}</p>` : ''}${H.join('')}
     ${l.note?.length ? `<details class="src"><summary>Chỗ tài liệu chưa khớp và phần bổ sung</summary>${l.note.map(x => `<p>${fmt(x)}</p>`).join('')}</details>` : ''}<details class="src"><summary>Nguồn của bài này</summary>${l.src.map(x => `<p>${esc(x)}</p>`).join('')}</details></article><div class="fin" id="fin"></div>${pager(l, 'bai')}</div>
     <nav class="toc" aria-label="Mục lục bài"><h2>Trong bài này</h2>${secs.map((s, i) => `<a href="#bai-${id}" data-s="s${i}">${esc(plain(s.h))}</a>`).join('')}</nav></div>`);
   tocOn(); fin(l);
@@ -112,7 +119,7 @@ function coverOn() {
 }
 function quick(id) {
   const l = Lm[id]; if (!l) return go('on-nhanh'); setMon(l.m);
-  main(`${lhead(l, 'nhanh')}<div class="wrap g-${l.group}"><div class="solo">${coverBar('Đọc một lượt, sau đó che từ khóa và nhẩm lại từng ý.')}<div id="cz">${coreHtml(l)}</div><div class="fin" id="fin"></div>${pager(l, 'nhanh')}</div></div>`);
+  main(`${lhead(l, 'nhanh')}<div class="wrap g-${l.group}"><div class="solo">${canhBaoBai(l)}${coverBar('Đọc một lượt, sau đó che từ khóa và nhẩm lại từng ý.')}<div id="cz">${coreHtml(l)}</div><div class="fin" id="fin"></div>${pager(l, 'nhanh')}</div></div>`);
   coverOn(); quickFin(l);
 }
 function quickFin(l, just) {
@@ -123,5 +130,5 @@ function quickFin(l, just) {
 }
 function quickGroup(g) {
   const o = group(g); if (!o) return go('on-nhanh'); setMon(o.m); const ls = LES.filter(l => l.group === g);
-  main(`<div class="lhead g-${g}"><div class="wrap" style="padding-bottom:14px"><div><a class="back" href="#on-nhanh-${o.m}">${icon('prev')}Ôn nhanh ${mon(o.m).name}</a><h1 tabindex="-1">Ôn cả phần ${o.name}</h1><p class="lead">${ls.length} bài, đọc liền một mạch trong khoảng ${ls.length * 2} phút</p></div>${animal(g, 'vui')}</div></div><div class="wrap g-${g}"><div class="solo">${coverBar('Che từ khóa để kiểm tra trí nhớ trước ngày thi.')}<div id="cz">${ls.map(l => `<section style="margin-top:34px"><h2 style="margin-bottom:12px"><a href="#bai-${l.id}" style="color:inherit">${esc(l.title)}</a></h2>${coreHtml(l)}</section>`).join('')}</div></div></div>`); coverOn();
+  main(`<div class="lhead g-${g}"><div class="wrap" style="padding-bottom:14px"><div><a class="back" href="#on-nhanh-${o.m}">${icon('prev')}Ôn nhanh ${mon(o.m).name}</a><h1 tabindex="-1">Ôn cả phần ${o.name}</h1><p class="lead">${ls.length} bài, đọc liền một mạch trong khoảng ${ls.length * 2} phút</p></div>${animal(g, 'vui')}</div></div><div class="wrap g-${g}"><div class="solo">${canhBao(Math.max(...ls.map(l => l.so)), { m: o.m, them: ls.some(l => l.moi || l.overview.some(b => b.t === 'cmp')) })}${coverBar('Che từ khóa để kiểm tra trí nhớ trước ngày thi.')}<div id="cz">${ls.map(l => `<section style="margin-top:34px"><h2 style="margin-bottom:12px"><a href="#bai-${l.id}" style="color:inherit">${esc(l.title)}</a></h2>${coreHtml(l)}</section>`).join('')}</div></div></div>`); coverOn();
 }

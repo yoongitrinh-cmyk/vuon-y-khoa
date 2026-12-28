@@ -96,7 +96,7 @@ QE Which of the following is the most appropriate next step in management?
 - Truyền albumin mỗi ngày tới khi hết phù ~ Daily albumin infusion until edema resolves :: Albumin truyền vào sẽ thoát ra nước tiểu trong 1–2 ngày. Chỉ dùng khi phù nặng gây khó thở, sốc giảm thể tích.
 T Tuổi, huyết áp, nước tiểu có máu không, creatinine. Bốn thứ này cho phép bỏ qua sinh thiết.
 X Bốn nét: **đạm niệu nhiều, albumin máu thấp, phù, mỡ máu tăng**. Ở trẻ, sang thương tối thiểu chiếm khoảng 80–85%, và hơn 90% số này đáp ứng corticoid trong 4 tuần, nên **thử thuốc chính là cách chẩn đoán**.
-X Liều đầu: prednisone **60 mg/m²/ngày (2 mg/kg, tối đa 60 mg) 4–6 tuần**, rồi 40 mg/m² cách ngày 4–6 tuần. Hai biến chứng phải nhớ: **viêm phúc mạc tiên phát do phế cầu** và **huyết khối tĩnh mạch**. Đa số trẻ sẽ tái phát ít nhất một lần, nên dạy gia đình thử đạm niệu bằng que tại nhà.
+X Liều đầu: prednisone **60 mg/m²/ngày (2 mg/kg, tối đa 60 mg) 4–6 tuần**, rồi 40 mg/m² (tối đa 40 mg) cách ngày 4–6 tuần. Hai biến chứng phải nhớ: **viêm phúc mạc tiên phát do phế cầu** và **huyết khối tĩnh mạch**. Đa số trẻ sẽ tái phát ít nhất một lần, nên dạy gia đình thử đạm niệu bằng que tại nhà.
 | | Thận hư | Viêm thận cấp |
 | Nước tiểu | Nhiều đạm, có bọt | Màu nước rửa thịt |
 | Huyết áp | Thường bình thường | Tăng |
@@ -175,7 +175,7 @@ X Liều tiêm bắp **0,01 mg/kg dung dịch 1 mg/mL, tối đa 0,3 mg ở tr�
 | Salbutamol khí dung | Khò khè còn lại sau adrenaline |
 | Kháng histamin, corticoid | Hỗ trợ, không thay thế |
 O Phản vệ: adrenaline tiêm bắp vào mặt trước ngoài đùi là thuốc đầu tiên và không trì hoãn.
-N Thông tư 51/2017 của Bộ Y tế cũng tiêm adrenaline bắp từ phản vệ độ II, liều cho trẻ tính sẵn theo ống (khoảng 1/5 ống ở trẻ khoảng 10 kg, 1/4 ống ở trẻ khoảng 20 kg). Bút tiêm tự động ở Việt Nam còn hiếm.
+N Thông tư 51/2017 của Bộ Y tế cũng tiêm adrenaline bắp từ phản vệ độ II, nhưng chia liều theo ống 1 mg/1 mL: dưới 10 kg **1/5 ống**, khoảng 10 kg **1/4 ống**, khoảng 20 kg **1/3 ống**, trên 30 kg **1/2 ống**, nhắc lại mỗi 3–5 phút. Bé 20 kg này là 0,3 mg theo Thông tư, 0,2 mg theo cách tính 0,01 mg/kg. Bút tiêm tự động ở Việt Nam còn hiếm.
 R Hướng dẫn WAO 2020 về phản vệ; Thông tư 51/2017/TT-BYT
 
 @ qh18 h52 3 C

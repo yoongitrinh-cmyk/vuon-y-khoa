@@ -429,7 +429,7 @@ Bé 3 tuổi giảm ba dòng, gan lách không to, quầng thâm quanh hai mắt
 - Sống còn: ALL **80–90%**, AML 65–75%.
 ## Bốn cấp cứu
 | Cấp cứu | Xử trí |
-| **Hội chứng ly giải u**: kali ↑, phospho ↑, acid uric ↑, **calci ↓** | **Truyền dịch 2–3 lít/m²**, allopurinol, **rasburicase** (không khi thiếu G6PD) |
+| **Hội chứng ly giải u**: kali ↑, phospho ↑, acid uric ↑, **calci ↓** | **Truyền dịch 2–3 lít/m²/ngày** (không pha kali), allopurinol, **rasburicase** (không khi thiếu G6PD) |
 | **Sốt giảm bạch cầu hạt** | Kháng sinh phổ rộng trong 60 phút |
 | **Bạch cầu > 100.000** | Dịch, hóa trị sớm, **hạn chế truyền hồng cầu** |
 | **U trung thất** | **Không cho nằm ngửa, không gây mê**; corticoid |

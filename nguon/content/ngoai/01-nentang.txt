@@ -25,6 +25,7 @@
 | Đại trực tràng, ruột thừa | Cefoxitin 2 g, hoặc cefazolin + metronidazole |
 | Dị ứng penicillin nặng | Clindamycin hoặc vancomycin |
 | Có tạng thủng, mủ | Đây là kháng sinh **điều trị**, không còn là dự phòng |
+~~ Sách ghi cefazolin 1 g, và 2 g khi trên 80 kg. Hướng dẫn của Mỹ (ASHP, IDSA) nay dùng **2 g cho người lớn dưới 120 kg, 3 g từ 120 kg**, nhắc lại sau 4 giờ mổ. Đề của trường hỏi thì theo sách.
 - Mổ sạch không ghép gì (bướu mỡ, tuyến giáp) thường **không cần** dự phòng. Cần khi có vật liệu nhân tạo, mở xương ức, cơ địa nguy cơ cao, mổ > 4 giờ.
 ## Sốt sau mổ: hỏi ngày thứ mấy
 | Lúc nào | Nghĩ đến |

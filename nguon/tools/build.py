@@ -13,6 +13,26 @@ def balanced(b, where):
     for k in ("**", "=="):
         if s.count(k) % 2: errs.append(f"{where}: lẻ dấu {k}: {s[:90]}")
 
+# ================= Cảnh báo đầu bài: bài nào có liều thuốc, bài nào chỉ có ngưỡng số =================
+SO = r"\d[\d.,]*(?:\s*[–-]\s*\d[\d.,]*)?\s*"
+LIEU = re.compile(SO + r"(?:mg|µg|mcg|g|IU|UI|đơn vị|mEq|mmol|mL|lít|L|J)/(?:kg|m²|giờ|phút|lần|liều)"
+    + "|" + SO + r"(?:mg|µg|mcg|IU|UI|đơn vị|viên|nhát|ống)(?![\w/]|\s*(?:/|protein|đạm|albumin))"
+    + "|(?<![\\d.,])\\d{1,2}(?:,\\d)? g(?![\\w/])"
+    + "|" + SO + r"(?:mg|µg|mcg|g|IU|UI|đơn vị|viên|nhát|ống|mL|lít)\s*(?:/ngày|×|mỗi|tiêm|uống|truyền|TM|tĩnh mạch|ngậm|một liều|liều)")
+KHONG_LIEU = re.compile(r"nước tiểu|đạm niệu|protein niệu|albumin niệu|thiểu niệu|đa niệu|cầu thận|eGFR|máu mất|mất máu|dẫn lưu|Hb |hemoglobin", re.I)   # số đo của người bệnh, không phải liều
+NGUONG = re.compile(r"[≥≤<>]\s*\d|(?:trên|dưới|từ|quá)\s+\d|\d\s*(?:%|mg/dL|mmol/L|g/L|g/dL|µmol/L|ng/mL|mmHg|lần/phút|mL/phút|°C)")
+def co_so(L):
+    """2: có liều thuốc, 1: chỉ có ngưỡng số, 0: không có số nào cần đối chiếu."""
+    def chu(x):
+        if isinstance(x, str): yield x.replace("**", "")
+        elif isinstance(x, list):
+            if x and all(isinstance(y, str) for y in x): yield " | ".join(x).replace("**", "")
+            else:
+                for y in x: yield from chu(y)
+    T = [t for b in L["overview"] + L["core"] for t in chu(b["x"])] + [t for x in L.get("ask", []) for t in chu(x)]
+    if any(not KHONG_LIEU.search(t[max(0, k.start() - 45):k.end() + 25]) for t in T for k in LIEU.finditer(t)): return 2
+    return int(any(NGUONG.search(t) for t in T))
+
 # ================= Khuôn A: content/noi (và mọi môn mới) =================
 def blocks_a(lines, where):
     out = []
@@ -40,7 +60,6 @@ def blocks_a(lines, where):
 
 def split_q(s):
     """Tách câu hỏi cuối đề ra khỏi ca bệnh để in đậm riêng."""
-    if not s.endswith("?"): return s, ""
     cut = [m.end() for m in re.finditer(r"(?<=[.!?:])\s+(?=[A-ZĐÀ-ỸÂÊÔƠƯĂ])", s)]
     cut = [c for c in cut if len(s) - c >= 14 and not re.search(r"\b(BS|TS|ThS|ông|bà|anh|chị|[A-ZĐ])\.\s*$", s[:c], re.I)]
     return (s[:cut[-1]].strip(), s[cut[-1]:].strip()) if cut else ("", s)
@@ -97,7 +116,9 @@ def mon_a(m, expect):
                 else: buf[sec].append(ln)
         flush(cur, buf)
     balance(lessons, questions, expect, m)
-    for q in questions: q["s"], q["q"] = split_q(q["s"])
+    for q in questions:
+        q["s"], q["q"] = split_q(q["s"])
+        if not q["q"].endswith(("?", ":")): errs.append(f"{q['id']}: câu hỏi phải nằm cuối đề và kết thúc bằng ? hoặc dấu hai chấm: {(q['q'] or q['s'])[-50:]}")
     return lessons, questions
 
 SO_DE = {"nhi": 6}                              # số đề cố định của mỗi môn, không ghi thì là 4; mỗi đề 50 câu
@@ -320,7 +341,9 @@ def dump(name, arr):
     open(f"{out}/{name}", "w", encoding="utf-8").write(s); files["data/" + name] = s
 for m, load in MON.items():
     L, Q = load(); allL += L; allQ += Q
+    for l in L: l["so"] = co_so(l)
     print(f"{m}: {len(L)} bài {dict(Counter(l['group'] for l in L))}; {sum(q['u'] == 'P' for q in Q)} ca luyện, {sum(q['u'] != 'P' for q in Q)} câu đề thi")
+    print(f"   cảnh báo đầu bài: {sum(l['so'] == 2 for l in L)} bài có liều thuốc, {sum(l['so'] == 1 for l in L)} bài có ngưỡng số, không cần: {[l['id'] for l in L if not l['so']]}")
     phu = {}
     for e in EX(m):
         qs = [q for q in Q if q["u"] == e]; n = len({q["l"] for q in qs})

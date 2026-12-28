@@ -71,7 +71,11 @@ Khuôn một bài (xem mẫu thật trong `content/noi/`):
 ?E1.3T               (câu đề thi, Bloom 3, lý thuyết)
 ```
 
-Mỗi bài cần đúng 5 câu `?P` và ít nhất 4 câu `?E`; cả môn đủ 200 câu `?E` thì máy tự chia thành 4 đề (Nhi 300 câu, 6 đề). Trong file, đáp án đúng luôn đứng đầu; trang tự xáo khi hiện. Đừng đổi thứ tự lựa chọn của câu đã có, vì bài thi đang dở lưu theo thứ tự gốc. Môn Sản dùng khuôn riêng trong `content/san/`.
+Mỗi bài cần đúng 5 câu `?P` và ít nhất 4 câu `?E`; cả môn đủ 200 câu `?E` thì máy tự chia thành 4 đề (Nhi 300 câu, 6 đề). Trong file, đáp án đúng luôn đứng đầu; trang tự xáo khi hiện. Câu hỏi phải kết thúc bằng `?` hoặc `:`, nếu không build báo lỗi. Đừng đổi thứ tự lựa chọn của câu đã có, vì bài thi đang dở lưu theo thứ tự gốc. Môn Sản dùng khuôn riêng trong `content/san/`.
+
+### Cảnh báo liều ở đầu bài
+
+`tools/build.py` tự nhận bài có số liệu (hàm `co_so`) và ghi trường `so`: 2 là có liều thuốc, 1 là chỉ có ngưỡng số, 0 là không có số nào. `canhBao` trong `bai.js` hiện ô cảnh báo ở đầu Tổng quan và 80/20: ô hồng cho liều, ô vàng nhạt cho ngưỡng số. Thêm bài mới thì không phải làm gì. Build in ra số bài mỗi loại; nếu nhận nhầm thì sửa các mẫu `LIEU`, `KHONG_LIEU`, `NGUONG`.
 
 ### Thêm ca quốc tế
 
@@ -126,9 +130,11 @@ Chạy bằng `node`, cần Playwright. Các bài độc lập, chạy cùng lú
 - `tools/kiem-thu/chuc-nang.js`: 19 tình huống dùng thật.
 - `tools/kiem-thu/dong-bo.js`: hai máy, mất kết nối, file không cần mạng, tải lỗi.
 - `tools/kiem-thu/nhap-trang-cu.js <file Sản cũ> <thư mục site của Nội cũ>`: học trên trang cũ rồi so tiến độ mang sang.
+- `tools/kiem-thu/dien-thoai.js 1/2` và `2/2`: 8 cấu hình iPhone và Android giả lập, gồm cầm ngang và phóng to chữ. Tìm bảng bị cắt, nút dưới 44px, ô nhập dưới 16px, thanh nổi che nút, bài thiếu cảnh báo liều.
+- `tools/kiem-thu/safari.js 1/3`, `2/3`, `3/3`: mở trang bằng WebKit, nhân của Safari, ở khung 320, 390, 430px. Cần `apt-get install webkit2gtk-driver xvfb`.
 - `tools/kiem-thu/chup-man-hinh.js`, `chup-dang-hoc.js`: chụp để xem bằng mắt.
 
-Lần chạy cuối ngày 28/12/2026: tất cả đạt; mọi trang ở các cỡ 320, 360, 390, 768, 1366. Riêng `chup-dang-hoc.js` viết từ lúc có hai môn, chưa chạy lại. Chưa thử trên điện thoại thật. Phần đồng bộ mới thử với kho giả lập, chưa thử hai máy thật.
+Lần chạy cuối ngày 28/12/2026: `moi-trang` (320, 360, 390, 768, 1366), `chuc-nang`, `dong-bo`, `dien-thoai`, `safari` đều đạt. `nhap-trang-cu.js` không chạy lại lần này vì cần hai trang cũ; phần nhập tiến độ không đổi. `chup-dang-hoc.js` viết từ lúc có hai môn, chưa chạy lại. Vẫn **chưa thử trên điện thoại thật** và **chưa thử hai máy thật**: các bài trên đều là giả lập.
 
 ## Các quyết định về kiến thức và giao diện
 
@@ -161,3 +167,27 @@ Nguyên tắc: thi ở trường theo giáo trình PNT, phần mới ghi riêng 
 | Bù dịch viêm tụy cấp ở `vtc` | Đúng, bài cũ trộn hai phác đồ | Tách bảng. Sửa thêm `g27`: 5–10 mL/kg/giờ chỉ cho giờ đầu, không phải suốt 24 giờ |
 | "Bốn mươi ca", "Allen này" | Đúng | Đã sửa |
 | Đổi hết "dưỡng trấp" thành "dưỡng chấp" | Không cần: sách Nhi PNT viết "trấp", sách Nội tập 1 viết "chấp" | Giữ theo sách từng môn, ghi chú cả hai cách, tìm chữ nào cũng ra |
+
+### Rà liều Ngoại, Nhi ngày 28/12/2026
+
+Đối chiếu với văn bản của Bộ Y tế và hướng dẫn quốc tế. **Chưa so với từng trang sách gốc**, vì sách không nằm trong kho.
+
+| Chỗ | Vấn đề | Đã làm |
+|---|---|---|
+| Ca `qh17`, bài `h4` | Liều adrenalin theo ống ghi lệch Thông tư 51/2017 | Sửa: dưới 10 kg 1/5 ống, khoảng 10 kg 1/4, khoảng 20 kg 1/3, trên 30 kg 1/2. `h4` có bảng so với cách tính 0,01 mg/kg |
+| Ca `qh9`, bài `h62` | Sốc Dengue ghi 15–20 mL/kg/giờ | Sửa thành 20 mL/kg giờ đầu; ghi thêm các bậc giảm dịch của Quyết định 2760 (2023), trần paracetamol 60 mg/kg/ngày |
+| `h63` | IVIG tay chân miệng | Sách 2 ngày; Quyết định 292 (2024) một liều, ghi cả hai. Đáp án `h63-p2` viết lại để đúng với cả hai |
+| `h64` | Calci gluconate, NaCl 3%: hai bài trong cùng bộ sách ghi khác nhau | Calci 0,5–1 mL/kg (tối đa 20 mL), giữ NaCl 3% 3–5 mL/kg, thêm ghi chú so sánh |
+| `h5`, `h64` | Midazolam mũi, má ghi khác nhau | Mũi 0,2–0,3; má 0,3–0,5 mg/kg; tối đa 10 mg |
+| `h1`, `h27`, `h59` | Thiếu liều tối đa | Adrenalin 1 mg mỗi lần, sốc điện 10 J/kg, prednisolone 20–30–40 mg theo tuổi, rifampicin 600 mg |
+| `h35`, `qh14` | Prednisone lúc cách ngày | Theo sách 60 mg/m²; ghi thêm KDIGO 2025: 40 mg/m², tối đa 40 mg |
+| `h21` | Caffeine không ghi dạng nào | Ghi rõ caffeine citrate |
+| `h57` | Truyền dịch 2–3 lít/m² thiếu đơn vị thời gian | Thêm "/ngày" |
+| `h85` | 20 ng/mL đổi đơn vị sai | Sửa thành 50 nmol/L; ghi liều vitamin D của đồng thuận 2016 |
+| `h49-p1` | Giải thích "liều gây chết" quá lời | Ghi 30–60 mg/kg là mức gây ngộ độc sắt |
+| `g1` | Cefazolin 1 g, 2 g khi trên 80 kg | Giữ theo sách, ghi thêm liều Mỹ: 2 g, và 3 g từ 120 kg |
+| `s19` | Bảng cân nặng RCOG mới | Đã đọc bản 9/2026, thêm bảng |
+
+Chưa chốt được, đang giữ theo sách: `h41` liều hydrocortisone và fludrocortisone sơ sinh (chưa đọc được hướng dẫn gốc); `h63` mạch ở độ 3 là trên 170 hay trên 150 (chưa có toàn văn Quyết định 292); `h27` số nhát thuốc cắt cơn (các nguồn khác nhau).
+
+Kỳ kiểm tra năng lực trong `huong-dan.md` lấy từ văn bản gốc của Hội đồng Y khoa Quốc gia, tra ngày 28/12/2026. Lệ phí, địa chỉ điểm thi và mức điểm đạt lúc đó chưa công bố; nên tra lại từ tháng 1/2027.

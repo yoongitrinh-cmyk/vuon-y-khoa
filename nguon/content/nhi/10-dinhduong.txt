@@ -444,10 +444,11 @@ Bé 20 tháng suy dinh dưỡng nặng, tiêu chảy, lơ mơ, chi lạnh, CRT 5
 ## Liều vitamin A điều trị (và cho trẻ **sởi**)
 - **< 6 tháng 50.000 IU; 6–12 tháng 100.000 IU; > 1 tuổi 200.000 IU**: **ngày 1, ngày 2, sau 2 tuần**. Dự phòng: uống mỗi 6 tháng (6–36 tháng ở VN). **Quá liều**: tăng áp lực nội sọ, ói, thóp phồng.
 ## Còi xương do thiếu vitamin D
-- Xét nghiệm: **calci thấp hoặc bình thường, phospho thấp, phosphatase kiềm tăng, PTH tăng**, 25-OH-D **< 20 ng/mL** (30–50 nmol/L).
+- Xét nghiệm: **calci thấp hoặc bình thường, phospho thấp, phosphatase kiềm tăng, PTH tăng**, 25-OH-D **< 20 ng/mL** (50 nmol/L).
 - X-quang cổ tay: **đầu xương loe, lõm hình chén, bờ nham nhở**.
 - Dấu sớm: vã mồ hôi trộm, rụng tóc vành khăn, quấy (không đặc hiệu). Biến chứng: **co giật do hạ calci** → calci trước.
 - **Phòng**: **400 IU/ngày** từ tuần đầu cho trẻ bú mẹ (non tháng 400–1.000); 600 IU sau 1 tuổi; ra nắng.
+~~ Liều **điều trị** trong sách là 2.000 IU/ngày. Đồng thuận quốc tế 2016 coi đó là mức **tối thiểu** và là liều của trẻ dưới 1 tuổi; trẻ **1–12 tuổi 3.000–6.000 IU/ngày**, uống ít nhất 3 tháng, kèm calci khoảng 500 mg/ngày.
 - **Không đáp ứng vitamin D**: **còi xương hạ phospho liên kết X** (calci và PTH bình thường, phospho rất thấp) → phospho + calcitriol, burosumab.
 ## Kẽm bẩm sinh
 - **Viêm da đầu chi – ruột**: ngưng bú mẹ thì bùng phát viêm da quanh lỗ tự nhiên, tiêu chảy, rụng tóc → **kẽm suốt đời**.

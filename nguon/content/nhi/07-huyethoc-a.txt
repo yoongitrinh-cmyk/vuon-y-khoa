@@ -256,7 +256,7 @@ Bé 15 tháng 10 kg thiếu máu thiếu sắt, Hb 8,2. Liều sắt nguyên t�
 + 30–60 mg :: 3–6 mg/kg.
 - 3–6 mg :: Thiếu mười lần.
 - 150–200 mg :: Nguy cơ ngộ độc.
-- 300–600 mg :: Liều gây chết.
+- 300–600 mg :: 30–60 mg/kg: mức gây ngộ độc sắt, có thể nguy hiểm tính mạng.
 ! Nhân 3–6 với cân nặng.
 ?P4
 Bé 20 tháng uống sắt đúng liều 4 tuần, Hb 8,0 → 8,1. Mẹ nói pha sắt vào bình sữa 240 mL mỗi sáng. Bước đầu tiên?
