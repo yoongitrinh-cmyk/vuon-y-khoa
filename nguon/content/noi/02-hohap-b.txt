@@ -150,7 +150,7 @@ Nam 52 tuổi, nghiện rượu, ho đàm hôi 3 tuần, sốt về chiều, s�
 | Lympho ưu thế, **ADA > 40 U/L** | Lao màng phổi |
 | Dịch máu, tế bào học ác tính | Ung thư |
 | Amylase cao | Viêm tụy, vỡ thực quản |
-| Triglyceride > 110 mg/dL, trắng sữa | Tràn dưỡng chấp |
+| Triglyceride > 110 mg/dL, trắng sữa | Tràn dưỡng chấp (còn viết dưỡng trấp) |
 | Hct dịch > 50% Hct máu | Tràn máu màng phổi |
 | Glucose rất thấp (< 30 mg/dL) | Viêm khớp dạng thấp, mủ màng phổi |
 - **Đặt dẫn lưu** khi: mủ đại thể, soi/cấy có vi khuẩn, **pH < 7,2**, glucose < 60 mg/dL, dịch vách hóa hoặc > 1/2 phế trường.

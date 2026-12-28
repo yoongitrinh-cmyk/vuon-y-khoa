@@ -81,4 +81,4 @@ Theo thông tin báo chí tháng 12/2026, đợt đầu tiên diễn ra **27–3
 @ Nghiên cứu về Anki ở sinh viên y năm nhất, 2023 :: https://pmc.ncbi.nlm.nih.gov/articles/PMC10403443
 @ VnExpress: bác sĩ làm 280 câu trắc nghiệm :: https://vnexpress.net/bac-si-phai-lam-bai-kiem-tra-nang-luc-hanh-nghe-gom-280-cau-trac-nghiem-5159214.html
 @ Tuổi Trẻ: 280 câu đánh giá năng lực bác sĩ :: https://tuoitre.vn/bac-si-y-khoa-y-hoc-co-truyen-se-lam-280-cau-hoi-de-duoc-danh-gia-nang-luc-100261223103241273.htm
-Bốn mươi ca trong mục này do Claude tự viết theo khuôn đề, không lấy từ UWorld hay AMBOSS, và trang này không liên quan tới hai công ty đó. Chưa có thầy cô duyệt, nên thấy chỗ nào lạ bạn đối chiếu lại với giáo trình nhé.
+Tám mươi ca trong mục này do Claude tự viết theo khuôn đề, không lấy từ UWorld hay AMBOSS, và trang này không liên quan tới hai công ty đó. Chưa có thầy cô duyệt, nên thấy chỗ nào lạ bạn đối chiếu lại với giáo trình nhé.

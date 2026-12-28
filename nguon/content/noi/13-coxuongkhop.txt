@@ -57,7 +57,7 @@ Nam 66 tuổi, CKD G4 (eGFR 24), suy tim, loét dạ dày cũ, đang warfarin. G
 ! Càng nhiều bệnh nền, càng nghĩ corticoid.
 ?P5
 Nam 52 tuổi người Hoa, 3 cơn gút/năm, tophi tai, acid uric 10,4, eGFR 54, không bệnh tim. HA 136/82, men gan và công thức máu bình thường. Hiện ông không đau khớp, cơn gần nhất cách đây 4 tuần; không dùng lợi tiểu, chưa từng dị ứng thuốc. Trước khi cho allopurinol, bước nào có thể cứu mạng, và kế hoạch?
-+ Thử HLA-B*58:01 rồi allopurinol liều thấp tăng dần :: Allen này liên quan phản ứng da nặng, gặp nhiều ở gốc Hán và Đông Nam Á; CKD làm tăng nguy cơ. Âm tính thì bắt đầu 50–100 mg, kèm colchicine dự phòng.
++ Thử HLA-B*58:01 rồi allopurinol liều thấp tăng dần :: Alen này liên quan phản ứng da nặng, gặp nhiều ở gốc Hán và Đông Nam Á; CKD làm tăng nguy cơ. Âm tính thì bắt đầu 50–100 mg, kèm colchicine dự phòng.
 - Allopurinol 300 mg ngay để nhanh đạt đích, không cần xét nghiệm :: Tăng DRESS, SJS và cơn bùng phát.
 - Chỉ ăn kiêng :: Có tophi, cần thuốc.
 - Probenecid 2 g/ngày :: eGFR 54, tophi nhiều, sỏi nguy cơ.
@@ -445,7 +445,7 @@ Nữ 48 tuổi, tràn dịch màng phổi phải nhỏ, VKDT đang hoạt độn
 + Tràn dịch do viêm khớp dạng thấp :: Glucose rất thấp đặc trưng; phải loại trừ mủ và lao.
 - Tràn dịch do suy tim :: Dịch thấm, glucose bình thường.
 - Tràn dịch do thuyên tắc phổi :: Glucose thường bình thường.
-- Dưỡng trấp :: Triglyceride > 110.
+- Dưỡng chấp :: Triglyceride > 110.
 ! Dịch màng phổi glucose rất thấp: mủ, lao, ung thư, VKDT.
 ?E4.3T
 Trước khi cho thuốc kháng TNF cần tầm soát bệnh nào nhất tại Việt Nam?

@@ -29,7 +29,8 @@
 | Atropin | 0,02 mg/kg (0,1–0,5 mg) | Chậm nhịp do phó giao cảm, block nhĩ thất |
 | Calci | Calci clorua 10% 0,2 mL/kg | Hạ calci, **tăng kali**, ngộ độc ức chế calci |
 | Bicarbonat | 1 mL/kg loại 8,4% | **Không thường quy**; toan nặng, tăng kali |
-- Pha adrenalin 1/10.000: 1 mL ống 1/1.000 + 9 mL nước cất.
+- Pha adrenalin 1/10.000: 1 mL ống 1/1.000 + **9 mL NaCl 0,9%** (cách pha ở các bệnh viện nhi quốc tế). Sách trường và Thông tư 51/2017 ghi **9 mL nước cất**; đậm độ như nhau, đề của trường hỏi thì theo sách.
+- Tiêm xong đẩy thêm **3–5 mL NaCl 0,9%** cho thuốc vào hết tĩnh mạch.
 ## Sốc điện
 - Sốc được: **rung thất, nhanh thất vô mạch**. Lần đầu **2 J/kg**, các lần sau **4 J/kg**, sốc xong ấn tim tiếp ngay **2 phút**.
 - Không sốc: **vô tâm thu, hoạt động điện vô mạch** → ấn tim + adrenalin sớm.

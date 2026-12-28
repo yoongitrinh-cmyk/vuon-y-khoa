@@ -743,7 +743,7 @@ Xét nghiệm nào giúp chẩn đoán áp xe gan amip tốt nhất?
 - **Viêm tụy tự miễn**: IgG4 cao, tụy hình xúc xích, vàng da → **prednisolone** (loại ung thư trước).
 >> "Dịch vừa – ăn sớm – thuốc khi cần – mổ thật muộn."
 !! Lipase cao bao nhiêu **không** nói lên nặng hay nhẹ, và không cần đo lại mỗi ngày.
-~~ PNT ghi bù dịch 5–10 mL/kg/giờ trong 24 giờ đầu. Thử nghiệm WATERFALL (2022) cho thấy bù quá nhiều làm tăng quá tải mà không bớt nặng, nên hiện nay bù vừa phải và xem lại thường xuyên.
+~~ Sách Ngoại PNT ghi bù dịch sớm trong 24 giờ đầu, mức 5–10 mL/kg/giờ. Sách Nội PNT nói rõ hơn: mức đó chỉ cho **giờ đầu**, sau giảm dần theo đáp ứng. Đừng truyền 5–10 mL/kg/giờ suốt 24 giờ. WATERFALL (2022) cho thấy bù quá nhiều làm tăng quá tải mà không bớt nặng, nên hiện nay bù 10 mL/kg nếu thiếu dịch rồi 1,5 mL/kg/giờ.
 == CORE
 - **2 trong 3**: đau, lipase ≥ 3 lần, hình ảnh.
 - Siêu âm tìm sỏi cho mọi người.

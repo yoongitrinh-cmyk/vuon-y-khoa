@@ -150,3 +150,14 @@ Nguyên tắc: thi ở trường theo giáo trình PNT, phần mới ghi riêng 
 | Hết 36 quà thì thẻ quà nói sai | Đúng | Báo "5 giọt nước" |
 | Đáp án Nội luôn ở vị trí đầu | Chỉ ở file dữ liệu, trang luôn xáo | Không sửa, đổi là hỏng bài thi đang dở |
 | Báo trước giải thích chỉ có tiếng Việt | Nên có | Đã thêm |
+
+### Sửa thêm ngày 28/12/2026
+
+| Vấn đề được góp ý | Kết luận | Đã làm |
+|---|---|---|
+| Enoxaparin liều cao "80 mg/ngày" nên ghi 40 mg × 2 | Đúng. Giáo trình chỉ ghi tổng liều; RCOG, ACOG ghi 40 mg mỗi 12 giờ | Sửa bảng `s19`, `s19-p1` |
+| Từng DVT do estrogen có thể dùng liều chuẩn | Đúng (ACOG, Highlow 2022), nhưng giáo trình xếp liều cao | `s19`, `s19-p5` ghi cả hai, đi thi theo giáo trình. Thêm: RCOG mới thay bảng cân nặng, dưới 100 kg dùng 40 mg/ngày (chưa đọc được bản đầy đủ) |
+| Pha adrenalin bằng NaCl 0,9% thay nước cất | Nên thêm, nhưng bài cũ không sai: sách Nhi PNT và Thông tư 51/2017 ghi nước cất | `h1` ghi cả hai, thêm 3–5 mL NaCl đẩy thuốc |
+| Bù dịch viêm tụy cấp ở `vtc` | Đúng, bài cũ trộn hai phác đồ | Tách bảng. Sửa thêm `g27`: 5–10 mL/kg/giờ chỉ cho giờ đầu, không phải suốt 24 giờ |
+| "Bốn mươi ca", "Allen này" | Đúng | Đã sửa |
+| Đổi hết "dưỡng trấp" thành "dưỡng chấp" | Không cần: sách Nhi PNT viết "trấp", sách Nội tập 1 viết "chấp" | Giữ theo sách từng môn, ghi chú cả hai cách, tìm chữ nào cũng ra |

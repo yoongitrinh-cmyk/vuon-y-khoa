@@ -413,7 +413,10 @@ Nữ 58 tuổi, Hb 9,1 MCV 70, đôi khi có máu dính giấy sau đi cầu, đ
 | **Nặng** | **Kéo dài > 48 giờ** | ± |
 - Dự đoán nặng: **BISAP ≥ 3** (BUN > 25, tri giác giảm, SIRS, tuổi > 60, tràn dịch màng phổi); **Hct ≥ 44% không giảm sau 24 giờ**; CRP > 150 mg/L sau 48 giờ; BUN tăng.
 ## Điều trị
-- **Ringer lactate** vừa phải: 5–10 mL/kg/giờ ban đầu nếu giảm thể tích, sau 1,5 mL/kg/giờ; đánh giá lại bằng mạch, nước tiểu ≥ 0,5 mL/kg/giờ, Hct, BUN. Truyền quá nhiều gây phù phổi, hội chứng khoang bụng. Tăng canxi máu: NaCl 0,9%.
+- **Ringer lactate**, bù **vừa phải**. Đánh giá lại bằng mạch, nước tiểu ≥ 0,5 mL/kg/giờ, Hct, BUN. Truyền quá nhiều gây phù phổi, hội chứng khoang bụng. Tăng canxi máu: NaCl 0,9%.
+| Theo | Lúc đầu | Sau đó |
+| **WATERFALL 2022, ACG 2024** | **10 mL/kg** một lần, chỉ khi thiếu dịch | **1,5 mL/kg/giờ** |
+| **Sách Nội PNT** | **5–10 mL/kg** trong giờ đầu | Giảm dần theo đáp ứng, khoảng 2.500–4.000 mL trong 24 giờ đầu |
 - **Giảm đau** đủ mạnh (opioid an toàn).
 - **Ăn sớm qua miệng trong 24 giờ** nếu dung nạp; không được thì **nuôi qua sonde dạ dày/hỗng tràng**; tránh dinh dưỡng tĩnh mạch.
 - ==Không dùng kháng sinh dự phòng==, kể cả viêm tụy hoại tử vô trùng. Kháng sinh (**carbapenem**) khi hoại tử nhiễm trùng (khí trong ổ hoại tử, sốt sau ngày 7–10).

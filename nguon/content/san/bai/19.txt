@@ -64,11 +64,19 @@ Kiểm tra tiểu cầu, TQ, TCK, fibrinogen; chấm dứt thai kỳ sớm (24 g
 ## Huyết khối tĩnh mạch (VTE)
 Nguy cơ rất cao: **tiền sử VTE, hội chứng kháng phospholipid**, ≥ 2 bệnh tăng đông. Thêm: TSG, > 35 tuổi, béo phì, đa thai, hỗ trợ sinh sản, mổ, bất động, hút thuốc.
 **Heparin trọng lượng phân tử thấp (LMWH)** là đầu tay: **không qua nhau**, ít vào sữa.
-| Cân nặng | Enoxaparin dự phòng | Liều cao (nguy cơ rất cao) |
-| < 50 kg | 20 mg/ngày | 40 mg/ngày |
-| **50–90 kg** | **40 mg/ngày** | 80 mg/ngày (50–130 kg) |
-| 91–130 kg | 60 mg/ngày | 80 mg/ngày |
-| 131–170 kg | 80 mg/ngày | 60 mg × 2 |
+| Cân nặng | Enoxaparin liều chuẩn | Liều cao (nguy cơ rất cao) |
+| < 50 kg | 20 mg × 1 lần/ngày | 40 mg/ngày |
+| **50–90 kg** | **40 mg × 1 lần/ngày** | **40 mg × 2 lần/ngày** |
+| 91–130 kg | 60 mg × 1 lần/ngày | 40 mg × 2 lần/ngày |
+| 131–170 kg | 80 mg × 1 lần/ngày | 60 mg × 2 lần/ngày |
+Giáo trình ghi liều cao của nhóm 50–130 kg là "80 mg/ngày", không nói chia mấy lần. RCOG và ACOG ghi rõ **40 mg mỗi 12 giờ**.
+! Cùng tổng 80 mg nhưng khác nhau: **80 mg tiêm một lần** là liều chuẩn của người 131–170 kg. **40 mg × 2** là liều cao của người 50–130 kg.
+### Từng bị DVT thì dùng liều nào?
+- **Giáo trình trường:** xếp vào **liều cao**.
+- **ACOG:** chỉ bị một lần, liên quan estrogen, không có bệnh tăng đông thì **liều chuẩn** là đủ trong thai kỳ.
+- **Thử nghiệm Highlow 2022** (1.110 thai phụ từng bị huyết khối): liều cao không giảm tái phát rõ rệt so với liều chuẩn.
+Đề của trường hỏi thì trả lời theo giáo trình. Tái phát nhiều lần, hội chứng kháng phospholipid hay thiếu antithrombin thì thường cần liều cao hơn và có chuyên khoa huyết học cùng theo dõi.
+RCOG (Anh) mới ra thông báo thay bảng cân nặng, trong đó **dưới 100 kg dùng 40 mg/ngày**. Bảng ở trên là của giáo trình, chia mức cân nặng giống bản RCOG 2015.
 Chống chỉ định: tiền sử **HIT**, dị ứng, đang chảy máu. Thận trọng khi suy thận nặng.
 %% core
 - Quý 3, **fibrinogen bình thường 4–6 g/L**; dưới 2 g/L là báo động.
@@ -78,7 +86,7 @@ Chống chỉ định: tiền sử **HIT**, dị ứng, đang chảy máu. Thậ
 - Giảm sâu sớm quý 1–2: **ITP**; điều trị khi **< 30.000** hoặc chảy máu.
 - **HELLP**: tan máu + men gan + tiểu cầu < 100.000 → chấm dứt thai kỳ.
 - **DIC ISTH ≥ 5**: lấy nguyên nhân trước, bù sau hoặc cùng lúc.
-- **LMWH** không qua nhau; 50–90 kg: **enoxaparin 40 mg/ngày**.
+- **LMWH** không qua nhau; 50–90 kg: **enoxaparin 40 mg × 1 lần/ngày**, liều cao **40 mg × 2**.
 %% num
 4–6 g/L :: Fibrinogen bình thường quý 3
 ≥ 5 :: Điểm ISTH phù hợp DIC
@@ -106,12 +114,12 @@ Vì sao người mang gen hemophilia A dễ băng huyết muộn? :: Yếu tố 
 %% quiz
 #3
 Chị G., 33 tuổi, nặng 96 kg, thai 14 tuần, từng thuyên tắc phổi không rõ yếu tố khởi phát 4 năm trước. Hiện không khó thở, creatinin 0,6 mg/dL, tiểu cầu 230.000/mm³, không dị ứng heparin. Bác sĩ chọn dự phòng liều cao vì nguy cơ rất cao.
-? Theo bảng cân nặng, liều enoxaparin nào đúng?
-- 40 mg/ngày, vì là liều chuẩn cho mọi thai phụ
-- 60 mg/ngày, vì cân nặng thuộc nhóm 91–130 kg
-+ 80 mg/ngày, vì là liều cao cho cân nặng 50–130 kg
-- 60 mg × 2 lần/ngày, vì đã từng thuyên tắc phổi
-= Tiền sử VTE không yếu tố khởi phát là nguy cơ rất cao nên dùng cột liều cao: 50–130 kg là 80 mg/ngày. 60 mg/ngày là liều dự phòng thường của nhóm 91–130 kg. 60 mg × 2 dành cho 131–170 kg. 40 mg/ngày sẽ thiếu liều.
+? Theo bảng liều của giáo trình, liều enoxaparin nào đúng?
+- 40 mg × 1 lần/ngày, liều chuẩn cho mọi thai phụ
+- 60 mg × 1 lần/ngày, liều chuẩn của nhóm 91–130 kg
++ 40 mg × 2 lần/ngày, liều cao của nhóm 50–130 kg
+- 60 mg × 2 lần/ngày, liều cao của nhóm trên 130 kg
+= Bác sĩ đã chọn liều cao nên tra cột liều cao: 50–130 kg là 80 mg/ngày, chia 40 mg mỗi 12 giờ. 60 mg × 1 là liều chuẩn của nhóm 91–130 kg. 60 mg × 2 dành cho trên 130 kg. 40 mg × 1 là liều chuẩn của nhóm 50–90 kg.
 #4
 Chị H., 27 tuổi, thai 36 tuần, khám thường quy. Tiểu cầu 104.000/mm³ (quý 1: 212.000). HA 112/70, đạm niệu âm, AST 22, LDH 190, PT, aPTT bình thường, fibrinogen 4,8 g/L. Không chảy máu.
 ? Hướng xử trí đúng?
@@ -143,7 +151,7 @@ Chị K., 36 tuổi, 74 kg, thai 10 tuần sau thụ tinh ống nghiệm. Tiền
 - Chỉ dự phòng từ sau sinh đến 6 tuần vì siêu âm chân bình thường
 - Aspirin 81 mg mỗi ngày kèm vớ áp lực đến khi sinh là đủ
 + Enoxaparin dự phòng từ bây giờ đến ít nhất 6 tuần sau sinh
-= Tiền sử VTE liên quan estrogen, tuổi trên 35 và hỗ trợ sinh sản: nguy cơ cao, nên dùng từ đầu thai kỳ. LMWH không qua nhau. Liều chuẩn cho 74 kg là 40 mg/ngày; nhóm tiền sử DVT được giáo trình xếp vào liều cao 80 mg/ngày. Warfarin gây dị tật.
+= Tiền sử VTE liên quan estrogen, tuổi trên 35 và hỗ trợ sinh sản: nguy cơ cao, nên dùng từ đầu thai kỳ. LMWH không qua nhau. Về liều cho 74 kg: giáo trình xếp tiền sử DVT vào liều cao (40 mg × 2 lần/ngày). ACOG và thử nghiệm Highlow 2022 cho thấy từng DVT một lần liên quan estrogen, không có bệnh tăng đông thì liều chuẩn 40 mg × 1 lần/ngày là đủ. Warfarin gây dị tật.
 #5
 Ngày thứ 6 sau mổ vì HELLP, tiểu cầu chị T. vẫn 24.000, LDH 1.900, creatinin 2,6 mg/dL, lú lẫn, sốt 38,1°C. AST đã về bình thường. PT, aPTT, fibrinogen bình thường. Phết máu nhiều mảnh hồng cầu.
 ? Bước tiếp theo?
