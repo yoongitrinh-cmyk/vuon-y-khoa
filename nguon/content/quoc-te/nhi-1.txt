@@ -1,0 +1,241 @@
+@ qh1 h26 2
+V Bé trai {{5 tháng tuổi}}, sinh đủ tháng, được đưa đến khám vì ho và thở nhanh 2 ngày nay, sau 3 ngày {{sổ mũi}}. Bé bú được khoảng 3/4 lượng thường ngày, tiểu đều. Anh của bé đang bị cảm. Bé tiêm ngừa đủ, chưa từng khò khè.
+V Nhiệt độ 37,9°C, mạch 142 lần/phút, nhịp thở 48 lần/phút, {{SpO2 95% khí trời}}. Bé tỉnh, da niêm hồng, niêm mạc ướt. Rút lõm ngực nhẹ, {{khò khè và ran nổ rải rác hai bên}}.
+E A {{5-month-old}} boy born at term is brought to the physician because of cough and fast breathing for 2 days after 3 days of {{runny nose}}. He is taking about three-fourths of his usual feeds and has normal wet diapers. His older brother has a cold. Immunizations are up to date, and he has never wheezed before.
+E Temperature is 37.9°C (100.2°F), pulse is 142/min, respirations are 48/min, and {{oxygen saturation is 95% on room air}}. He is alert and well perfused with moist mucous membranes. There are mild subcostal retractions and {{diffuse wheezes and crackles bilaterally}}.
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Phun khí dung salbutamol mỗi 4 giờ tại nhà ~ Nebulized albuterol every 4 hours at home :: Đường thở hẹp vì phù nề và nút nhầy, không phải co thắt cơ trơn. Salbutamol không rút ngắn bệnh, không giảm nhập viện.
+- Prednisolone uống 5 ngày ~ Oral prednisolone for 5 days :: Corticoid không có lợi trong viêm tiểu phế quản lần đầu.
+- Azithromycin uống 5 ngày ~ Oral azithromycin for 5 days :: Tác nhân chính là virus hợp bào hô hấp. Kháng sinh chỉ dùng khi có bằng chứng bội nhiễm.
++ Hút mũi, cho bú cữ nhỏ, dặn dấu hiệu nặng ~ Nasal suctioning, small frequent feeds, and return precautions :: Viêm tiểu phế quản nhẹ: SpO2 tốt, bú được, không mất nước. Chăm sóc nâng đỡ tại nhà là đủ.
+- Chụp X-quang ngực và công thức máu ~ Chest x-ray and complete blood count :: Chẩn đoán dựa vào lâm sàng. X-quang hay thấy xẹp phổi nhỏ và dẫn tới kháng sinh không cần thiết.
+T Tuổi dưới 2, cảm trước rồi khò khè, lần đầu tiên. Bé có cần thứ gì ngoài sự kiên nhẫn không?
+X Viêm tiểu phế quản là nhiễm virus của **đường thở nhỏ ở trẻ dưới 2 tuổi**. Bệnh nặng nhất vào ngày thứ 3–5 rồi lui dần, ho có thể kéo 2–3 tuần. Báo trước diễn tiến này giúp gia đình bớt lo.
+X Đề kiểu Mỹ rất thích câu "không làm gì thêm". Muốn chọn đúng, bạn phải kiểm tra bé **không có tiêu chuẩn nhập viện**.
+| Nhập viện khi | Bé này |
+| Tuổi < 3 tháng hoặc sinh non < 34 tuần | Không |
+| SpO2 < 90–92% | 95% |
+| Bú < 1/2 lượng thường ngày, mất nước | Bú 3/4 |
+| Ngưng thở, thở > 70 lần/phút, rút lõm nặng | Không |
+| Tim bẩm sinh, bệnh phổi mạn | Không |
+O Viêm tiểu phế quản nhẹ ở trẻ khỏe mạnh chỉ cần hút mũi, giữ đủ nước và dặn dấu hiệu tái khám.
+N Bác sĩ ở Việt Nam đôi khi thử một liều giãn phế quản khí dung rồi đánh giá lại, vì khó phân biệt với cơn hen đầu tiên. Hướng dẫn Mỹ khuyên không dùng thường quy.
+R Hướng dẫn AAP 2014 về viêm tiểu phế quản
+
+@ qh2 h24 2
+V Bé gái 2 tuổi được đưa vào cấp cứu lúc nửa đêm vì {{ho ông ổng như chó sủa}} và thở rít. Bé sổ mũi, sốt nhẹ 2 ngày nay. Trước khi đi ngủ bé vẫn chơi. Bé tiêm ngừa đủ.
+V Nhiệt độ 38,2°C, mạch 148 lần/phút, nhịp thở 42 lần/phút, SpO2 95%. Bé tỉnh, quấy, giọng khàn, {{không chảy nước dãi}}. {{Thở rít thì hít vào cả khi nằm yên}}, rút lõm hõm ức và liên sườn mức vừa. Phế âm đều hai bên.
+E A 2-year-old girl is brought to the emergency department at midnight because of {{a barking cough}} and noisy breathing. She has had a runny nose and low-grade fever for 2 days. She was playing normally before bedtime. Immunizations are up to date.
+E Temperature is 38.2°C (100.8°F), pulse is 148/min, respirations are 42/min, and oxygen saturation is 95%. She is alert and fussy with a hoarse voice and {{no drooling}}. {{Inspiratory stridor is present at rest}}, with moderate suprasternal and intercostal retractions. Breath sounds are equal.
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
++ Dexamethasone và phun khí dung adrenaline ~ Dexamethasone and nebulized epinephrine :: Viêm thanh khí phế quản mức vừa: thở rít cả lúc nằm yên. Adrenaline giảm phù trong 10–30 phút, dexamethasone giữ hiệu quả lâu hơn.
+- Phun khí dung salbutamol ~ Nebulized albuterol :: Tác động lên phế quản nhỏ, không giảm phù nề hạ thanh môn.
+- Ceftriaxone và vancomycin tĩnh mạch ~ Intravenous ceftriaxone and vancomycin :: Dành cho viêm thanh thiệt hoặc viêm khí quản do vi khuẩn: sốt cao, vẻ nhiễm độc, chảy nước dãi.
+- Đưa vào phòng mổ đặt nội khí quản ~ Endotracheal intubation in the operating room :: Dành cho viêm thanh thiệt hoặc suy hô hấp thật sự. Bé còn tỉnh, SpO2 95%.
+- Chụp X-quang cổ nghiêng ~ Lateral neck x-ray :: Chẩn đoán đã rõ. Bắt bé khó thở nằm chụp làm bé khóc và phù thêm, chỉ chụp khi nghi dị vật hoặc diễn tiến lạ.
+T Thở rít lúc khóc khác với thở rít lúc nằm yên. Bé này thuộc loại nào?
+X Bệnh do virus á cúm, gây phù ở **vùng dưới thanh môn**, chỗ hẹp nhất và không giãn được của đường thở trẻ nhỏ. Ho ông ổng, khàn tiếng, thở rít, nặng về đêm là đủ để chẩn đoán.
+X Mọi mức độ đều cho **dexamethasone 0,6 mg/kg một liều**. Có thở rít khi nằm yên thì thêm adrenaline khí dung, rồi **theo dõi 2–4 giờ** vì tác dụng adrenaline chỉ kéo dài khoảng 2 giờ và triệu chứng có thể trở lại.
+| | Viêm thanh khí phế quản | Viêm thanh thiệt |
+| Khởi phát | 1–3 ngày, sau cảm | Vài giờ |
+| Ho | Ông ổng | Thường không ho |
+| Nước dãi | Không | Chảy nhiều, ngồi chồm ra trước |
+| Vẻ mặt | Còn chơi được | Nhiễm độc |
+| Xử trí | Dexamethasone, adrenaline khí dung | Giữ đường thở trước, kháng sinh |
+O Viêm thanh khí phế quản có thở rít lúc nằm yên cần dexamethasone kèm adrenaline khí dung.
+R Hướng dẫn AAP; Nelson Textbook of Pediatrics, chương Tắc nghẽn đường hô hấp trên
+
+@ qh3 h71 3
+V Bé trai {{9 tháng tuổi}} được đưa vào cấp cứu vì {{khóc thét từng cơn, co chân lên bụng}} từ 10 giờ nay. Giữa các cơn bé nằm lả, có lúc ngủ thiếp. Bé nôn 4 lần, lần cuối dịch xanh. Tuần trước bé bị cảm.
+V Nhiệt độ 37,8°C, mạch 150 lần/phút, huyết áp 88/54 mmHg, đổ đầy mao mạch 2 giây. Bụng mềm, sờ thấy {{khối hình ống ở hạ sườn phải}}, không đề kháng. Găng thăm trực tràng dính {{nhầy lẫn máu}}. Siêu âm: {{hình bia bắn}} ở bụng phải, còn dòng máu trên Doppler, không có dịch tự do. Bé đã được truyền dịch.
+E A {{9-month-old}} boy is brought to the emergency department because of {{episodes of inconsolable crying with drawing up of the legs}} for 10 hours. Between episodes he is listless and sometimes falls asleep. He has vomited 4 times, most recently bilious material. He had a cold last week.
+E Temperature is 37.8°C (100°F), pulse is 150/min, blood pressure is 88/54 mm Hg, and capillary refill is 2 seconds. The abdomen is soft with {{a sausage-shaped mass in the right upper quadrant}} and no guarding. Rectal examination shows {{mucus mixed with blood}}. Ultrasonography shows {{a target sign}} in the right abdomen with preserved Doppler flow and no free fluid. Intravenous fluids have been given.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Mổ tháo lồng cấp cứu ~ Emergency surgical reduction :: Mổ khi có viêm phúc mạc, thủng, sốc không hồi phục hoặc tháo bằng hơi thất bại. Bé chưa có dấu nào trong số đó.
+- Kháng sinh tĩnh mạch và theo dõi ~ Intravenous antibiotics and observation :: Khối lồng hiếm khi tự tháo khi đã 10 giờ và có máu. Chờ đợi làm ruột thiếu máu.
++ Bơm hơi đại tràng để tháo lồng ~ Air enema reduction :: Lồng ruột chưa có biến chứng. Bơm hơi dưới màn hình hoặc siêu âm tháo được trên 80% trường hợp.
+- Chụp CT bụng có cản quang ~ CT scan of the abdomen with contrast :: Siêu âm đã khẳng định chẩn đoán với độ nhạy gần 100%. CT thêm tia xạ và mất thời gian.
+- Nội soi đại tràng tìm polyp ~ Colonoscopy to look for a polyp :: Dưới 2 tuổi phần lớn lồng ruột không có điểm dẫn đầu. Chỉ tìm khi trẻ lớn hoặc lồng tái phát nhiều lần.
+T Siêu âm đã có câu trả lời. Có gì ngăn mình tháo lồng mà không cần dao không?
+X Tuổi 3 tháng tới 3 tuổi, khóc từng cơn, li bì giữa các cơn, khối hình ống và phân nhầy máu. **Phân "thạch nho" là dấu hiệu muộn**, đừng chờ có mới nghĩ tới lồng ruột. Đa số là lồng hồi – đại tràng, do mảng Peyer phì đại sau nhiễm virus.
+X Trước khi bơm hơi: **bù dịch**, báo phẫu thuật viên có mặt vì khoảng 1% thủng ruột. Tháo xong theo dõi, vì **khoảng 10% lồng lại**, phần lớn trong 48 giờ đầu; lồng lại lần đầu vẫn bơm hơi được.
+| Mổ ngay khi | Bơm hơi khi |
+| Viêm phúc mạc, hơi tự do | Bụng mềm |
+| Sốc không đáp ứng dịch | Huyết động ổn sau bù dịch |
+| Bơm hơi thất bại | Chưa có điểm dẫn đầu rõ |
+O Lồng ruột chưa biến chứng ở trẻ nhỏ: bù dịch rồi tháo lồng bằng hơi.
+R Nelson Textbook of Pediatrics, chương Lồng ruột
+
+@ qh4 h72 3
+V Bé trai {{4 tuần tuổi}}, con đầu lòng, được đưa vào vì {{nôn vọt sau mỗi cữ bú}} 1 tuần nay. Chất nôn là sữa, {{không có mật}}. Nôn xong bé đòi bú lại ngay. Hai ngày nay bé tiểu ít.
+V Bé sụt 300 g so với tuần trước. Mạch 170 lần/phút, thóp hơi lõm, niêm mạc khô, đổ đầy mao mạch 3 giây. Sau khi bú thấy sóng nhu động đi từ trái sang phải. Siêu âm: {{cơ môn vị dày 4,8 mm, kênh môn vị dài 19 mm}}.
+E A {{4-week-old}} firstborn boy is brought in because of {{projectile vomiting after every feeding}} for 1 week. The vomitus is milk and {{contains no bile}}. He is eager to feed again immediately afterward. For 2 days he has had fewer wet diapers.
+E He weighs 300 g (10.6 oz) less than last week. Pulse is 170/min, the fontanelle is slightly sunken, mucous membranes are dry, and capillary refill is 3 seconds. After a feed, peristaltic waves move from left to right. Ultrasonography shows {{a pyloric muscle thickness of 4.8 mm and a channel length of 19 mm}}.
+L Natri ~ Sodium | 131 mEq/L | 136–146
+L Kali ~ Potassium | {{2.9 mEq/L}} | 4.1–5.3
+L Clo ~ Chloride | {{84 mEq/L}} | 98–106
+L HCO3⁻ ~ HCO3⁻ | {{36 mEq/L}} | 20–28
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Mổ mở cơ môn vị ngay trong giờ tới ~ Pyloromyotomy within the next hour :: Mổ là điều trị triệt để nhưng không phải cấp cứu. Gây mê khi đang kiềm máu làm bé dễ ngưng thở sau mổ.
+- Đổi sang sữa đạm thủy phân ~ Switch to extensively hydrolyzed formula :: Dành cho dị ứng đạm sữa bò. Siêu âm đã cho thấy môn vị hẹp thật sự.
+- Omeprazole và cho bú tư thế cao ~ Omeprazole and upright feeding :: Dành cho trào ngược. Trào ngược không gây kiềm chuyển hóa hạ clo.
+- Truyền natri bicarbonate ~ Intravenous sodium bicarbonate :: Bé đang kiềm, thêm bicarbonate làm nặng thêm.
++ Bù natri clorua 0,9% rồi pha thêm glucose và kali ~ Isotonic saline followed by fluids with dextrose and potassium chloride :: Phải sửa mất nước, hạ clo, hạ kali trước. Mổ khi clo và HCO3⁻ gần bình thường.
+T Trong bảng xét nghiệm, con số nào làm bác sĩ gây mê chưa chịu nhận ca?
+X Nôn dịch vị mất **acid và clo**, nên máu **kiềm, hạ clo, hạ kali**. Thận cố giữ thể tích nên giữ natri, thải kali và H⁺, tạo **nước tiểu acid nghịch thường**.
+X Hẹp phì đại môn vị là **cấp cứu nội khoa, không phải cấp cứu ngoại khoa**. Mục tiêu trước mổ thường dùng: clo ≥ 100, HCO3⁻ < 30, tiểu tốt. Chỉ pha kali khi bé đã tiểu. Tiêu chuẩn siêu âm: cơ dày **≥ 3 mm**, kênh dài **≥ 15 mm**.
+| Nôn ở sơ sinh và trẻ nhỏ | Nghĩ tới |
+| Không mật, vọt, 3–6 tuần tuổi | Hẹp phì đại môn vị |
+| Có mật, tuần đầu | Xoắn ruột, teo tá tràng |
+| Nôn trớ ít, tăng cân tốt | Trào ngược sinh lý |
+| Nôn, tiêu chảy, máu trong phân | Dị ứng đạm sữa bò |
+O Hẹp phì đại môn vị: sửa mất nước và kiềm chuyển hóa hạ clo trước, mổ mở cơ môn vị sau.
+R Nelson Textbook of Pediatrics, chương Hẹp phì đại môn vị
+
+@ qh5 h20 3
+V Bé gái {{3 ngày tuổi}}, sinh đủ tháng, bú mẹ tốt hai ngày đầu, đã đi phân su. Sáng nay bé {{nôn dịch xanh lá}} 3 lần và bú kém. Thai kỳ và cuộc sinh bình thường.
+V Nhiệt độ 36,8°C, mạch 164 lần/phút, huyết áp 68/40 mmHg. Bé quấy. {{Bụng mềm, chưa chướng}}, không đề kháng. Hậu môn bình thường. X-quang bụng: {{ít hơi ở ruột}} phía dưới, không có hơi tự do. Bé đã được đặt sonde dạ dày và truyền dịch.
+E A {{3-day-old}} girl born at term fed well for the first 2 days and passed meconium. This morning she has had 3 episodes of {{green vomiting}} and is feeding poorly. Pregnancy and delivery were uncomplicated.
+E Temperature is 36.8°C (98.2°F), pulse is 164/min, and blood pressure is 68/40 mm Hg. She is irritable. {{The abdomen is soft and not distended}}, without guarding. The anus is normal. Abdominal x-ray shows {{a paucity of distal bowel gas}} and no free air. A nasogastric tube and intravenous fluids have been started.
+Q Bước tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step?
+- Theo dõi và cho bú lại sau 6 giờ ~ Observation and refeeding in 6 hours :: Nôn xanh ở trẻ sơ sinh là xoắn ruột cho tới khi chứng minh ngược lại. Ruột có thể hoại tử trong 6 giờ đó.
++ Chụp dạ dày – tá tràng cản quang ngay ~ Immediate upper gastrointestinal contrast series :: Bé còn ổn định nên có thời gian xác nhận ruột quay bất toàn: tá tràng không qua khỏi cột sống, có hình xoắn nút chai.
+- Siêu âm môn vị ~ Ultrasonography of the pylorus :: Hẹp môn vị nôn không có mật và thường bắt đầu lúc 3–6 tuần tuổi.
+- Sinh thiết trực tràng ~ Rectal suction biopsy :: Dành cho Hirschsprung: chậm đi phân su, bụng chướng nhiều. Bé đã đi phân su và bụng xẹp.
+- Nội soi dạ dày ~ Upper endoscopy :: Không cho thấy vị trí góc Treitz, phải gây mê và làm chậm chẩn đoán.
+T Mật ra được tới miệng thì chỗ tắc nằm dưới bóng Vater. Bụng chưa chướng thì tắc cao hay thấp?
+X **Nôn dịch xanh ở trẻ sơ sinh là cấp cứu ngoại khoa** kể cả khi bụng còn mềm và bé trông còn khỏe. Khi ruột quay bất toàn, mạc treo có cuống hẹp nên cả ruột giữa có thể xoắn quanh động mạch mạc treo tràng trên.
+X Quyết định dựa vào huyết động: **ổn định thì chụp cản quang ngay**, **sốc hoặc viêm phúc mạc thì mổ luôn** (thủ thuật Ladd). Siêu âm thấy tĩnh mạch mạc treo tràng trên đảo vị trí hoặc dấu xoáy nước cũng gợi ý mạnh.
+| | Xoắn ruột giữa | Teo tá tràng | Hirschsprung |
+| Lúc bắt đầu | Hay trong tháng đầu, sau vài ngày bình thường | Ngày đầu | Chậm đi phân su > 48 giờ |
+| Bụng | Xẹp lúc đầu | Xẹp | Chướng |
+| X-quang | Ít hơi phía dưới | Hai bóng hơi | Nhiều quai ruột giãn |
+| Gợi ý kèm | Tuần hoàn xấu nhanh | Hội chứng Down | Hội chứng Down |
+O Trẻ sơ sinh nôn dịch mật mà huyết động ổn cần chụp dạ dày – tá tràng cản quang ngay để tìm ruột xoay bất toàn.
+R Nelson Textbook of Pediatrics, chương Ruột xoay bất toàn
+
+@ qh6 h18 3 C
+V Bé gái {{6 tuần tuổi}} được đưa đến khám vì vàng da chưa hết. Bé sinh đủ tháng, nặng 3,2 kg, bú mẹ hoàn toàn và tăng cân khá. Mẹ nói {{phân bé ngày càng nhạt, giờ trắng như phấn}}, nước tiểu làm vàng tã. Mẹ khỏe, xét nghiệm lúc mang thai bình thường.
+V Bé tỉnh, củng mạc vàng. {{Gan 4 cm dưới bờ sườn, chắc}}, lách vừa chạm. Không có âm thổi tim, mặt không có nét lạ. Siêu âm lúc đói: {{không thấy rõ túi mật}}, đường mật trong gan không giãn.
+E A {{6-week-old}} girl is brought to the physician because of persistent jaundice. She was born at term weighing 3.2 kg (7 lb 1 oz), is exclusively breastfed, and is gaining weight adequately. Her mother says {{the stools have become paler and are now chalky white}} and the urine stains the diaper yellow. The mother is healthy and had normal prenatal testing.
+E The infant is alert with scleral icterus. {{The liver is firm and 4 cm below the costal margin}}, and the spleen tip is palpable. There is no heart murmur or dysmorphic facial feature. Fasting ultrasonography {{does not clearly show a gallbladder}}, and intrahepatic bile ducts are not dilated.
+L Bilirubin toàn phần ~ Total bilirubin | 9.4 mg/dL | 0.2–1.0
+L Bilirubin trực tiếp ~ Direct bilirubin | {{6.8 mg/dL}} | 0.0–0.3
+L GGT ~ GGT | 740 U/L | 12–120
+L ALT ~ ALT | 118 U/L | 10–40
+Q Chẩn đoán nào phù hợp nhất?
+QE Which of the following is the most likely diagnosis?
+- Vàng da do sữa mẹ ~ Breast milk jaundice :: Tăng bilirubin gián tiếp, phân vàng, gan không to. Bé tăng bilirubin trực tiếp và phân trắng.
+- Hội chứng Gilbert ~ Gilbert syndrome :: Tăng nhẹ bilirubin gián tiếp, thường lộ ra ở tuổi dậy thì. Men gan bình thường.
+- Nang ống mật chủ ~ Choledochal cyst :: Cũng gây ứ mật ở trẻ nhỏ, nhưng siêu âm sẽ thấy khối dạng nang ở rốn gan.
++ Teo đường mật ~ Biliary atresia :: Trên 2 tuần tuổi, ứ mật, phân bạc màu tăng dần, gan to chắc, GGT rất cao và không thấy túi mật.
+- Tán huyết do bất đồng nhóm máu ABO ~ ABO hemolytic disease :: Vàng da sớm trong 1–2 ngày đầu, bilirubin gián tiếp, có thiếu máu. Không làm phân trắng.
+T Nhìn tỉ lệ bilirubin trực tiếp trên toàn phần, rồi nhìn màu phân trong tã.
+X Mọi trẻ **vàng da quá 2 tuần** đều cần đo bilirubin **trực tiếp**. Trực tiếp > 1 mg/dL (hoặc > 20% toàn phần) là ứ mật, **luôn là bệnh lý**.
+X Teo đường mật phải tìm nhanh vì phẫu thuật **Kasai trước 60 ngày tuổi** cho cơ hội thông mật cao hơn hẳn. Khẳng định bằng sinh thiết gan (tăng sinh ống mật, nút mật, xơ hóa) và **chụp đường mật trong lúc mổ**. Thất bại thì ghép gan; đây là lý do ghép gan hàng đầu ở trẻ em.
+| | Bilirubin gián tiếp | Bilirubin trực tiếp |
+| Phân | Vàng | Nhạt, trắng |
+| Hay gặp | Sinh lý, sữa mẹ, tán huyết | Teo đường mật, viêm gan sơ sinh, nhiễm trùng, chuyển hóa |
+| Nguy cơ chính | Vàng da nhân | Xơ gan |
+O Vàng da kéo dài kèm tăng bilirubin trực tiếp và phân bạc màu ở trẻ nhỏ là teo đường mật cho tới khi loại trừ.
+R Hướng dẫn NASPGHAN/ESPGHAN 2017 về ứ mật ở trẻ nhỏ
+
+@ qh7 h59 4
+V Bé trai 7 tuổi được đưa vào cấp cứu vì sốt, nhức đầu và nôn 2 ngày. Trên đường đi bé {{co giật nửa người bên phải}} 4 phút. Bé tiêm ngừa không đầy đủ.
+V Nhiệt độ 39,8°C, mạch 134 lần/phút, huyết áp 108/66 mmHg. Bé lơ mơ, chỉ mở mắt khi kích thích đau. {{Cổ gượng}}. {{Yếu tay chân phải}}. {{Soi đáy mắt thấy gai thị mờ bờ}}. Không có ban da.
+E A 7-year-old boy is brought to the emergency department because of 2 days of fever, headache, and vomiting. En route he had {{a 4-minute right-sided focal seizure}}. His immunizations are incomplete.
+E Temperature is 39.8°C (103.6°F), pulse is 134/min, and blood pressure is 108/66 mm Hg. He is lethargic and opens his eyes only to painful stimuli. {{There is nuchal rigidity}}. {{The right arm and leg are weak}}. {{Funduscopic examination shows blurred disc margins}}. There is no rash.
+Q Trình tự xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate sequence of management?
+- Chọc dò tủy sống, rồi cho kháng sinh khi có kết quả ~ Lumbar puncture, then antibiotics when results are available :: Có phù gai thị và dấu thần kinh khu trú, chọc dò trước khi chụp có thể gây tụt não.
+- Chụp CT sọ, chọc dò tủy sống, rồi cho kháng sinh ~ Head CT, lumbar puncture, then antibiotics :: Thứ tự chẩn đoán đúng nhưng kháng sinh tới quá muộn. Mỗi giờ chậm làm tăng tử vong và di chứng.
+- Chụp MRI não, rồi quyết định kháng sinh ~ Brain MRI, then decide on antibiotics :: MRI lâu và khó làm ở trẻ lơ mơ. Không chờ hình ảnh để quyết định kháng sinh.
+- Truyền mannitol, theo dõi, chưa cần kháng sinh ~ Mannitol and observation without antibiotics :: Hạ áp lực nội sọ có thể cần, nhưng nguyên nhân là vi khuẩn.
++ Cấy máu, kháng sinh kèm dexamethasone, rồi chụp CT sọ ~ Blood cultures, antibiotics with dexamethasone, then head CT :: Không được chọc dò ngay thì lấy máu cấy và cho thuốc liền. Chụp CT sau đó, an toàn thì chọc dò.
+T Có lý do để hoãn chọc dò tủy sống. Vậy có lý do nào để hoãn kháng sinh không?
+X Bẫy của câu này là nhớ đúng "chụp CT trước khi chọc dò" nhưng quên rằng **kháng sinh không đứng chờ CT**. Dịch não tủy vẫn có giá trị (tế bào, đạm, đường, PCR) trong vài giờ sau liều kháng sinh đầu tiên.
+X Ở trẻ trên 1 tháng: **ceftriaxone + vancomycin**. **Dexamethasone** cho trước hoặc cùng lúc liều kháng sinh đầu, có lợi rõ nhất ở viêm màng não do _H. influenzae_ típ b (giảm điếc), nên cân nhắc ở trẻ chưa tiêm ngừa đủ. Khỏi bệnh phải **đo thính lực**.
+| Chụp CT trước khi chọc dò nếu có |
+| Dấu thần kinh khu trú, co giật khu trú |
+| Phù gai thị |
+| Rối loạn tri giác nặng |
+| Suy giảm miễn dịch, có dẫn lưu não thất |
+O Nghi viêm màng não mà phải hoãn chọc dò: cấy máu và cho kháng sinh ngay, chụp CT sau.
+R Hướng dẫn IDSA về viêm màng não do vi khuẩn; AAP Red Book
+
+@ qh8 h65 2
+V Bé trai {{18 tháng tuổi}} được đưa vào cấp cứu vì co giật toàn thân kéo dài khoảng {{2 phút}} và tự hết, cách đây 1 giờ. Bé sổ mũi và sốt từ tối qua. Đây là lần co giật đầu tiên, trong ngày chỉ có một cơn. Bé tiêm ngừa đủ. Bố của bé từng co giật do sốt khi nhỏ.
+V Nhiệt độ {{39,4°C}}, mạch 136 lần/phút, SpO2 99%. {{Bé tỉnh, ôm mẹ, đòi uống nước}}. Họng đỏ, chảy mũi trong. {{Cổ mềm, không dấu thần kinh khu trú}}. Đường huyết mao mạch 96 mg/dL.
+E An {{18-month-old}} boy is brought to the emergency department after a generalized seizure that lasted about {{2 minutes}} and stopped on its own 1 hour ago. He has had a runny nose and fever since last night. This is his first seizure and the only one today. Immunizations are up to date. His father had febrile seizures as a child.
+E Temperature is {{39.4°C (102.9°F)}}, pulse is 136/min, and oxygen saturation is 99%. {{He is alert, clinging to his mother, and asking for a drink}}. The pharynx is red with clear nasal discharge. {{The neck is supple and there are no focal neurologic findings}}. Fingerstick glucose is 96 mg/dL.
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Chọc dò tủy sống ~ Lumbar puncture :: Cần khi có dấu màng não, li bì kéo dài, trẻ 6–12 tháng chưa tiêm ngừa đủ hoặc đang dùng kháng sinh. Bé không có điểm nào.
+- Điện não đồ và MRI não ~ Electroencephalography and brain MRI :: Không giúp dự đoán tái phát hay động kinh ở co giật do sốt đơn giản.
++ Tìm nguyên nhân sốt, trấn an và hướng dẫn gia đình ~ Evaluation of the fever source with reassurance and family education :: Co giật do sốt đơn giản: 6 tháng tới 5 tuổi, toàn thể, dưới 15 phút, một cơn trong 24 giờ, tỉnh lại hoàn toàn.
+- Valproate uống mỗi ngày trong 1 năm ~ Daily oral valproate for 1 year :: Ngừa được cơn nhưng không cải thiện kết cục lâu dài, trong khi thuốc có độc tính trên gan.
+- Paracetamol đều đặn để ngừa cơn sau ~ Scheduled acetaminophen to prevent recurrence :: Hạ sốt giúp bé dễ chịu nhưng nghiên cứu cho thấy không ngừa được co giật tái phát.
+T Đếm bốn điều: tuổi, kiểu cơn, thời gian, số cơn trong 24 giờ.
+X Đủ bốn điều trên là co giật do sốt **đơn giản**. Việc cần làm là tìm nguyên nhân gây sốt giống như ở trẻ không co giật, không cần xét nghiệm máu, EEG hay hình ảnh thường quy.
+X Gia đình thường sợ nhất là động kinh và "hư não". Bạn có thể nói rõ: **không làm giảm trí tuệ**, nguy cơ động kinh chỉ tăng nhẹ (khoảng 1–2% so với 0,5–1% ở trẻ khác), **khoảng 1/3 bé sẽ co giật lại** khi sốt lần khác. Dạy cách xử trí: đặt nằm nghiêng, không nhét gì vào miệng, **quá 5 phút thì gọi cấp cứu**.
+| | Đơn giản | Phức tạp |
+| Kiểu cơn | Toàn thể | Khu trú |
+| Thời gian | < 15 phút | ≥ 15 phút |
+| Số cơn trong 24 giờ | 1 | ≥ 2 |
+| Sau cơn | Tỉnh nhanh | Có thể yếu liệt tạm thời |
+O Co giật do sốt đơn giản không cần xét nghiệm thường quy hay thuốc ngừa, chỉ cần tìm nguyên nhân sốt và hướng dẫn gia đình.
+R Hướng dẫn AAP 2011 về co giật do sốt đơn giản
+
+@ qh9 h62 3
+V Bé gái 8 tuổi, cân nặng 24 kg, sống tại TP.HCM, vào cấp cứu vì mệt lả. Bé sốt cao liên tục 4 ngày, {{hết sốt từ sáng nay (ngày thứ 5)}} nhưng đau bụng, nôn và tay chân lạnh.
+V Nhiệt độ 36,9°C, mạch {{138 lần/phút, nhẹ}}, huyết áp {{92/76 mmHg}}, nhịp thở 28 lần/phút, SpO2 98%. Bé tỉnh nhưng bứt rứt. Đổ đầy mao mạch 4 giây. {{Gan 3 cm dưới bờ sườn, đau}}. Có chấm xuất huyết ở cẳng chân. Phế âm giảm đáy phổi phải.
+E An 8-year-old girl weighing 24 kg (53 lb) who lives in Ho Chi Minh City is brought to the emergency department because of extreme fatigue. She had continuous high fever for 4 days and {{became afebrile this morning (day 5)}}, but has abdominal pain, vomiting, and cold hands and feet.
+E Temperature is 36.9°C (98.4°F), pulse is {{138/min and weak}}, blood pressure is {{92/76 mm Hg}}, respirations are 28/min, and oxygen saturation is 98%. She is awake but restless. Capillary refill is 4 seconds. {{The liver is tender and 3 cm below the costal margin}}. There are petechiae on the shins. Breath sounds are decreased at the right lung base.
+L Hematocrit ~ Hematocrit | {{48%}} | 35–45
+L Tiểu cầu ~ Platelets | {{32,000/mm³}} | 150,000–400,000
+L Dengue NS1 ~ Dengue NS1 antigen | dương tính ~ positive | âm tính ~ negative
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Truyền tiểu cầu ~ Platelet transfusion :: Không truyền tiểu cầu dự phòng khi chưa chảy máu nặng. Tiểu cầu không chữa được thoát huyết tương.
++ Truyền Ringer lactate 20 mL/kg trong 1 giờ ~ Ringer lactate, 20 mL/kg over 1 hour :: Sốc sốt xuất huyết Dengue: hiệu áp 16 mmHg, mạch nhanh nhẹ, chi lạnh, hematocrit cao. Bù thể tích bằng dung dịch tinh thể là việc đầu tiên.
+- Methylprednisolone tĩnh mạch ~ Intravenous methylprednisolone :: Thử nghiệm không cho thấy corticoid ngăn được sốc hay giảm tử vong.
+- Uống oresol và theo dõi tại nhà ~ Oral rehydration and home monitoring :: Đúng cho sốt xuất huyết chưa có dấu hiệu cảnh báo. Bé đã vào sốc.
+- Dopamine để nâng huyết áp ~ Dopamine infusion to raise blood pressure :: Lòng mạch đang thiếu huyết tương. Vận mạch chỉ xét khi đã bù đủ dịch mà vẫn sốc.
+T Tâm thu 92 trông vẫn ổn. Lấy tâm thu trừ tâm trương xem còn bao nhiêu.
+X Dengue nguy hiểm nhất **khi vừa hết sốt (ngày 3–7)**, lúc huyết tương thoát ra ngoài. Trẻ em giữ tâm thu rất lâu nhờ co mạch, nên dấu sớm của sốc là **hiệu áp ≤ 20 mmHg**, chi lạnh, bứt rứt. Tâm thu tụt là đã trễ.
+X Truyền Ringer lactate hoặc NaCl 0,9% **15–20 mL/kg/giờ** trong giờ đầu, đánh giá lại mạch, hiệu áp, nước tiểu, **hematocrit** rồi giảm dần. Không đỡ: chuyển dung dịch cao phân tử. **Hct tụt mà còn sốc: nghĩ xuất huyết nội**, cần máu. Ngưng dịch đúng lúc khi vào giai đoạn tái hấp thu để tránh phù phổi. **Tránh aspirin và ibuprofen.**
+| Giai đoạn | Ngày | Nguy cơ chính |
+| Sốt | 1–3 | Mất nước, co giật |
+| Nguy hiểm | 3–7, khi hạ sốt | Sốc, xuất huyết |
+| Hồi phục | 48–72 giờ sau | Quá tải dịch |
+O Sốc sốt xuất huyết Dengue nhận ra bằng hiệu áp kẹp và cần bù dung dịch tinh thể ngay.
+N Bệnh này sinh viên Việt Nam giỏi hơn sinh viên Mỹ. Đề Mỹ chỉ hỏi ở người đi du lịch về, và hay dừng ở mức nhận ra bệnh, tránh NSAID. Phác đồ dịch truyền chi tiết theo hướng dẫn của Bộ Y tế.
+R WHO 2009 và Bộ Y tế 2023, hướng dẫn sốt xuất huyết Dengue
+
+@ qh10 h31 3
+V Bé trai {{7 tháng tuổi}} chờ mổ {{tứ chứng Fallot}}, được đưa vào cấp cứu vì tím tái sau khi khóc nhiều lúc lấy máu. Mẹ nói trước đây bé tím nhẹ khi bú nhưng chưa bao giờ như vậy.
+V Mạch 172 lần/phút, huyết áp 84/50 mmHg, nhịp thở {{68 lần/phút, sâu}}, SpO2 {{52%}}. Bé tím đậm, bứt rứt. {{Âm thổi tâm thu ở bờ trái xương ức hôm trước rất rõ nay gần như không nghe thấy}}. Phổi trong.
+E A {{7-month-old}} boy awaiting repair of {{tetralogy of Fallot}} is brought to the emergency department because of severe cyanosis after crying during a blood draw. His mother says he has had mild cyanosis with feeding but never like this.
+E Pulse is 172/min, blood pressure is 84/50 mm Hg, respirations are {{68/min and deep}}, and oxygen saturation is {{52%}}. He is deeply cyanotic and agitated. {{The systolic murmur at the left sternal border that was loud at his last visit is now barely audible}}. The lungs are clear.
+Q Bước xử trí đầu tiên nào phù hợp nhất?
+QE Which of the following is the most appropriate initial step in management?
++ Đặt bé tư thế gối – ngực và cho thở oxy ~ Knee-chest positioning and oxygen :: Gập gối tăng kháng lực mạch hệ thống, đẩy bớt máu sang phổi. Làm được trong vài giây, không cần thuốc.
+- Furosemide tĩnh mạch ~ Intravenous furosemide :: Bé không ứ huyết phổi mà thiếu máu lên phổi. Lợi tiểu làm giảm tiền tải và cơn tím nặng hơn.
+- Digoxin tĩnh mạch ~ Intravenous digoxin :: Tăng co bóp cơ tim làm phần phễu thất phải co thắt thêm.
+- Nitroprusside truyền tĩnh mạch ~ Nitroprusside infusion :: Hạ kháng lực mạch hệ thống khiến máu đen qua lỗ thông sang trái nhiều hơn.
+- Phẫu thuật sửa chữa hoàn toàn ngay ~ Immediate complete surgical repair :: Mổ là đích cuối, nhưng phải cắt cơn trước. Cơn tím không đáp ứng thuốc mới cần can thiệp khẩn.
+T Âm thổi nhỏ đi mà bé tím hơn. Máu đang đi đâu thay vì qua van động mạch phổi?
+X Âm thổi của Fallot do **hẹp đường ra thất phải**. Khi vùng phễu co thắt, máu lên phổi rất ít nên **âm thổi nhỏ lại hoặc mất**, máu đen qua lỗ thông liên thất sang động mạch chủ và bé tím đậm. Tím làm bé thở sâu, máu về tim nhiều hơn, vòng xoắn tiếp tục.
+X Các bước: **gối – ngực, oxy, dỗ cho bé nằm yên trên tay mẹ → morphine → truyền dịch 10–20 mL/kg → propranolol hoặc esmolol → phenylephrine**. Mỗi bước nhằm tăng kháng lực hệ thống hoặc làm giãn vùng phễu. Sau cơn, xếp lịch mổ sớm hơn.
+| Bốn tật của Fallot |
+| Hẹp đường ra thất phải (quyết định mức tím) |
+| Thông liên thất |
+| Động mạch chủ cưỡi ngựa |
+| Phì đại thất phải |
+O Cơn tím thiếu oxy ở trẻ Fallot: tư thế gối – ngực và oxy là bước đầu tiên.
+R Nelson Textbook of Pediatrics, chương Tứ chứng Fallot

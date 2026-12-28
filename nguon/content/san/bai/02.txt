@@ -1,0 +1,142 @@
+id: 2
+title: Giáo dục giới tính – tình dục vị thành niên
+part: 1
+src: Giáo trình bài 2 · Slide 26
+lead: Tư vấn vị thành niên về tình dục an toàn, tránh thai, bệnh lây truyền qua đường tình dục, và xử trí đúng khi trẻ bị xâm hại.
+%% learn
+## Khái niệm nền
+- **Giới tính (sex)** là đặc điểm sinh học. **Giới (gender)** là vai trò xã hội. **Bản dạng giới** là cảm nhận bên trong. **Xu hướng tính dục** là sự hấp dẫn tình cảm, tình dục.
+- Hành vi tình dục lành mạnh có 3 yếu tố: **an toàn – đồng thuận – thỏa mãn**.
+- Đồng thuận phải tự nguyện, có thể rút lại bất cứ lúc nào. Không có đồng thuận khi say, ngủ, bị đe dọa, lệ thuộc. Im lặng không phải là đồng ý.
+> Giáo dục giới tính toàn diện **không** làm trẻ quan hệ sớm hơn; ngược lại giúp trì hoãn lần đầu, giảm số bạn tình, tăng dùng bao cao su (UNESCO 2018).
+## Pháp luật Việt Nam cần nhớ
+| Tuổi | Quy định |
+| Dưới 13 | Mọi hành vi giao cấu là tội hiếp dâm người dưới 16 tuổi (Điều 142), **bất kể có đồng ý** |
+| 13 đến dưới 16 | Người đủ 18 tuổi giao cấu dù trẻ đồng ý vẫn phạm tội (Điều 145) |
+| Dưới 16 | Dâm ô là tội phạm (Điều 146) |
+| Dưới 18 | Mua dâm là tội phạm (Điều 329) |
+Tuổi đồng thuận: **đủ 16 tuổi**. Luật Trẻ em 2016: phát hiện xâm hại trẻ dưới 16 tuổi phải thông báo – **Tổng đài 111**. Kết hôn: nam đủ 20, nữ đủ 18.
+## Mang thai tuổi vị thành niên
+- 21 triệu thai kỳ/năm ở trẻ 15–19 tuổi tại các nước thu nhập thấp – trung bình, khoảng một nửa ngoài ý muốn.
+- **Mẹ:** thiếu máu, tăng huyết áp thai kỳ và tiền sản giật, nhiễm trùng hậu sản, bất tương xứng đầu chậu (chủ yếu < 15 tuổi), trầm cảm, bỏ học. **Con:** sinh non, nhẹ cân, tử vong chu sinh tăng.
+- **Quản lý:** phát hiện sớm, tư vấn khách quan → tầm soát HIV, giang mai, viêm gan B, Chlamydia, lậu, thiếu máu; bổ sung sắt – acid folic → sàng lọc trầm cảm, bạo lực → tránh thai sau sinh (ưu tiên que cấy, dụng cụ tử cung).
+- **Phá thai an toàn** ở vị thành niên an toàn tương đương người lớn và không làm giảm khả năng sinh sản. Nguy cơ thật là phá thai không an toàn và phá thai muộn.
+## Tư vấn tránh thai
+- Tôn trọng quyền tự quyết; giới thiệu từ biện pháp hiệu quả cao nhất; không cần khám phụ khoa hay làm Pap trước khi kê thuốc; đo huyết áp nếu dùng thuốc có estrogen.
+- **Bảo vệ kép:** bao cao su + một biện pháp hiệu quả cao (que cấy, DCTC, viên uống).
+| Tránh thai khẩn cấp | Thời hạn | Ghi nhớ |
+| **DCTC chứa đồng** | 5 ngày | Hiệu quả cao nhất (> 99%), dùng tiếp lâu dài |
+| Ulipristal 30 mg | 120 giờ | Một liều duy nhất |
+| Levonorgestrel 1,5 mg | 72 giờ | Sau 72 giờ hiệu quả giảm rõ |
+## Bệnh lây truyền qua đường tình dục
+Vị thành niên dễ nhiễm vì **lộ tuyến sinh lý** (biểu mô trụ ở cổ ngoài) và vì hành vi: nhiều bạn tình, dùng bao cao su không đều.
+| Bệnh | Điều trị (CDC 2021) |
+| Lậu | Ceftriaxone 500 mg tiêm bắp liều duy nhất; thêm doxycycline 7 ngày nếu chưa loại trừ Chlamydia |
+| Chlamydia | Doxycycline 100 mg × 2/ngày × 7 ngày; **có thai: azithromycin 1 g** |
+| Viêm vùng chậu ngoại trú | Ceftriaxone + doxycycline + metronidazole × 14 ngày |
+| Giang mai I, II, tiềm ẩn sớm | Benzathine penicillin G 2,4 triệu đơn vị liều duy nhất (tiềm ẩn muộn: mỗi tuần × 3) |
+| Herpes đợt đầu | Acyclovir 400 mg × 3/ngày × 7–10 ngày |
+| Trichomonas | Nữ: metronidazole 500 mg × 2/ngày × 7 ngày; nam: 2 g liều duy nhất |
+| Sùi mào gà (HPV 6, 11) | Phá hủy tại chỗ hoặc imiquimod, podofilox |
+- Điều trị bạn tình trong **60 ngày** gần nhất, xét nghiệm lại sau **3 tháng**.
+- Tầm soát mỗi năm: Chlamydia và lậu cho nữ < 25 tuổi có quan hệ. HIV ít nhất một lần.
+- **Không** tầm soát ung thư cổ tử cung trước 21 tuổi, vì phần lớn nhiễm HPV tự khỏi. ACOG và USPSTF bắt đầu từ 21 tuổi, ACS từ 25 tuổi (xem bài 20).
+- **HIV:** ARV ngay khi chẩn đoán bất kể CD4; PrEP trước phơi nhiễm; **PEP càng sớm càng tốt, không quá 72 giờ, 28 ngày**; K = K.
+- **Vaccine HPV:** trẻ gái 9–14 tuổi 1 hoặc 2 liều. Mục tiêu 2030: 90% tiêm đủ trước 15 tuổi. Đã quan hệ vẫn có lợi khi tiêm.
+! Săng giang mai không đau và tự lành sau 3–6 tuần, nhưng bệnh vẫn tiến triển sang giai đoạn II, tiềm ẩn, III.
+## Khi trẻ bị xâm hại tình dục
+- An toàn: xử trí chấn thương, nhẹ nhàng, không đổ lỗi, hạn chế bắt kể lại nhiều lần.
+- Pháp y: thu thập, bảo quản chứng cứ **trước khi tắm rửa, thay đồ**.
+- Phòng có thai: thử thai, tránh thai khẩn cấp.
+- Phòng bệnh: PEP HIV trong 72 giờ; dự phòng lậu, Chlamydia, Trichomonas; vaccine viêm gan B, HPV.
+- Tâm lý: đánh giá nguy cơ tự hại, chuyển chuyên gia.
+- Thông báo theo Luật Trẻ em, gọi 111.
+## Kỹ năng tư vấn
+- **HEEADSSS:** Home – Education – Eating – Activities – Drugs – Sexuality – Suicide – Safety. Hỏi từ ít nhạy cảm đến nhạy cảm, nói chuyện riêng không có cha mẹ.
+- **GATHER:** Gặp gỡ – Hỏi – Giới thiệu – Giúp đỡ – Giải thích – Gặp lại.
+- Giới hạn bảo mật: nguy cơ tự hại, hại người khác, bị xâm hại.
+%% core
+- Tình dục lành mạnh = **an toàn, đồng thuận, thỏa mãn**. Tuổi đồng thuận: **đủ 16**.
+- Trẻ **dưới 13 tuổi**: mọi giao cấu là hiếp dâm dù trẻ "đồng ý". Trẻ dưới 16 bị xâm hại: báo **111**.
+- Tránh thai lý tưởng cho vị thành niên: **bảo vệ kép** (bao cao su + que cấy/DCTC/viên uống).
+- Khẩn cấp: **DCTC đồng** hiệu quả nhất (5 ngày), ulipristal **120 giờ**, levonorgestrel **72 giờ**.
+- Lậu: **ceftriaxone 500 mg**. Chlamydia: **doxycycline 7 ngày**, có thai đổi sang **azithromycin 1 g**.
+- Xâm hại: an toàn → pháp y → phòng thai → phòng bệnh (**PEP trong 72 giờ**) → tâm lý → thông báo.
+- Hỏi bệnh bằng **HEEADSSS**, tư vấn bằng **GATHER**, luôn nói rõ **giới hạn bảo mật**.
+%% num
+10–19 tuổi :: Vị thành niên theo WHO
+16 tuổi :: Tuổi đồng thuận tại Việt Nam
+72 giờ / 28 ngày :: Hạn bắt đầu / thời gian dùng PEP HIV
+60 ngày :: Khoảng thời gian truy tìm, điều trị bạn tình
+9–14 tuổi :: Nhóm tiêm HPV ưu tiên
+21 tuổi :: Không làm Pap trước tuổi này (ACS: 25 tuổi)
+111 :: Tổng đài bảo vệ trẻ em
+%% trap
+Phá thai an toàn ở vị thành niên gây vô sinh. => Phá thai an toàn không làm giảm khả năng sinh sản; phá thai không an toàn mới nguy hiểm.
+Trẻ 12 tuổi "tự nguyện" thì không phạm tội. => Dưới 13 tuổi mọi giao cấu là hiếp dâm.
+Phải khám âm đạo và làm Pap rồi mới kê viên tránh thai. => Không cần; chỉ cần hỏi bệnh và đo huyết áp.
+Săng hết đau, tự lành là khỏi giang mai. => Săng vốn không đau và tự lành, bệnh vẫn tiến triển.
+%% algo
+Trẻ đến sau xâm hại tình dục
+- Ổn định, xử trí chấn thương, tạo cảm giác an toàn
+- Lấy mẫu pháp y trước khi tắm, ghi hồ sơ khách quan
+- β-hCG → tránh thai khẩn cấp
+- PEP trong 72 giờ + kháng sinh dự phòng STI + vaccine VGB, HPV
+- Đánh giá tự hại, chuyển tâm lý
+- Thông báo 111, hẹn tái khám
+%% ask
+Ba tình huống được phép phá vỡ bảo mật? :: Nguy cơ tự hại, hại người khác, trẻ bị xâm hại.
+Vì sao vị thành niên dễ nhiễm Chlamydia hơn người lớn? :: Lộ tuyến sinh lý: biểu mô trụ ở cổ ngoài dễ nhiễm hơn biểu mô lát.
+Biện pháp nào vừa ngừa thai khẩn cấp vừa dùng tiếp được lâu dài? :: Dụng cụ tử cung chứa đồng.
+%% quiz
+#3
+Nữ 17 tuổi đến phòng khám lúc 8 giờ sáng thứ Hai, bao cao su rách lúc 22 giờ tối thứ Năm tuần trước (khoảng 82 giờ). Kinh cuối cách 12 ngày, chu kỳ 28 ngày. Không bệnh lý, HA 105/65 mmHg, BMI 21, β-hCG âm tính. Em không muốn đặt dụng cụ tử cung.
+? Lựa chọn tránh thai khẩn cấp phù hợp nhất?
++ Ulipristal acetate 30 mg liều duy nhất
+- Viên tránh thai kết hợp uống hằng ngày bắt đầu hôm nay
+- Không còn biện pháp nào vì đã quá 72 giờ
+- Levonorgestrel 1,5 mg liều duy nhất
+= Đã 82 giờ, quá mốc 72 giờ của levonorgestrel nhưng còn trong 120 giờ của ulipristal. DCTC đồng hiệu quả nhất (trong 5 ngày) nhưng em từ chối, phải tôn trọng quyền tự quyết. Viên hằng ngày không phải biện pháp khẩn cấp. Nhớ tư vấn biện pháp lâu dài và bao cao su.
+#4
+Nữ 16 tuổi ra khí hư vàng đục 5 ngày, tiểu buốt. Có bạn trai 17 tuổi, dùng bao cao su thỉnh thoảng. Nhiệt độ 36,8°C, HA 110/70. Khám: cổ tử cung lộ tuyến, mủ nhầy ở kênh, chạm dễ chảy máu; lắc cổ tử cung không đau. NAAT: lậu dương tính, Chlamydia dương tính. Test thai dương tính, siêu âm thai 7 tuần trong tử cung.
+? Phác đồ nào phù hợp?
+- Chờ sinh xong mới điều trị vì kháng sinh ảnh hưởng thai
++ Ceftriaxone 500 mg tiêm bắp + azithromycin 1 g uống, liều duy nhất
+- Ceftriaxone + doxycycline + metronidazole, đủ 14 ngày
+- Ceftriaxone 500 mg tiêm bắp + doxycycline 100 mg × 2 lần/ngày, 7 ngày
+= Đang có thai nên tránh doxycycline; Chlamydia thai kỳ dùng azithromycin 1 g. Không sốt, lắc cổ tử cung không đau nên chưa phải viêm vùng chậu. Trì hoãn làm tăng nguy cơ ối vỡ non, lây cho con. Phải điều trị bạn tình và xét nghiệm lại sau 3 tháng.
+#5
+Bé gái 12 tuổi được dì đưa đến khoảng 20 giờ sau khi bị người quen 24 tuổi giao cấu. Bé nói "cháu có đồng ý". Bé chưa tắm. Sinh hiệu ổn, rách màng trinh còn mới, không chảy máu nhiều. β-hCG âm tính, đã có kinh 6 tháng. Dì xin "chỉ cho thuốc ngừa thai, đừng làm lớn chuyện".
+? Hướng xử trí nào đầy đủ và đúng nhất?
+- Tránh thai khẩn cấp, PEP HIV, kháng sinh dự phòng, hẹn 1 tháng; tôn trọng ý gia đình nên không báo
+- Tư vấn tránh thai và tình dục an toàn, tiêm HPV; không cần báo vì bé nói có đồng ý
++ Lấy mẫu pháp y trước khi tắm, tránh thai khẩn cấp, PEP HIV, kháng sinh dự phòng, báo cơ quan chức năng (111)
+- Cho bé tắm rửa sạch, khâu màng trinh cầm máu, sau đó mới lấy mẫu và báo công an
+= Bé dưới 13 tuổi: giao cấu là tội hiếp dâm bất kể đồng ý, nhân viên y tế có trách nhiệm thông báo. Chưa tắm nên chứng cứ còn giá trị. Mới 20 giờ, còn trong cửa sổ PEP 72 giờ và tránh thai khẩn cấp. Cho tắm hoặc khâu trước sẽ làm mất chứng cứ.
+#4
+Nữ 18 tuổi, thấy vết loét âm hộ 2 tuần trước, không đau, tự lành. Nay nổi ban hồng lòng bàn tay, bàn chân, hạch toàn thân. RPR 1/64, TPHA dương tính, HIV âm tính. Không dị ứng thuốc. β-hCG âm tính.
+? Giai đoạn bệnh và điều trị đúng?
++ Giang mai II, benzathine penicillin G 2,4 triệu đơn vị liều duy nhất
+- Giang mai tiềm ẩn muộn, penicillin mỗi tuần × 3
+- Herpes sinh dục, acyclovir 400 mg × 3 lần/ngày
+- Giang mai I, benzathine penicillin G 2,4 triệu đơn vị mỗi tuần × 3
+= Săng không đau đã lành rồi xuất hiện ban lòng bàn tay chân, hạch toàn thân là giang mai II. Giai đoạn I, II, tiềm ẩn sớm chỉ cần 1 liều. Ba liều mỗi tuần dành cho tiềm ẩn muộn. Herpes gây mụn nước đau rát.
+#5
+Nữ 16 tuổi, bạn trai 17 tuổi, dự định quan hệ lần đầu. Kinh không đều, thống kinh nhiều, mụn. HA 108/68 mmHg, không đau nửa đầu, không hút thuốc, không tiền căn huyết khối. Em hỏi cách tránh thai "chắc ăn và an toàn nhất", sợ thuốc gây vô sinh.
+? Tư vấn nào tốt nhất?
+- Chưa tư vấn vì dưới 18 tuổi, yêu cầu có cha mẹ đi cùng ở lần khám sau
++ Nêu que cấy, DCTC, viên kết hợp (giảm thống kinh, mụn), kèm bao cao su, để em tự chọn
+- Khuyên tính ngày rụng trứng kèm đo thân nhiệt vì tự nhiên, không tác dụng phụ
+- Khuyên xuất tinh ngoài, khi có sự cố thì uống thuốc khẩn cấp trong 72 giờ
+= Bảo vệ kép là chuẩn: một biện pháp hiệu quả cao cộng bao cao su để ngừa STI. Kinh không đều nên tính ngày không đáng tin. Tránh thai khẩn cấp không thay thế biện pháp thường xuyên. Từ chối tư vấn làm mất cơ hội dự phòng; cần bảo mật và tôn trọng quyền tự quyết.
+#3
+Nữ 19 tuổi, quan hệ từ 17 tuổi, 3 bạn tình, chưa triệu chứng gì, chưa tiêm vaccine HPV. Em xin "khám tầm soát trọn gói", có làm Pap.
+? Chỉ định nào phù hợp nhất?
+- Soi cổ tử cung, sinh thiết vùng lộ tuyến, NAAT khi có khí hư
+- Pap smear kèm HPV test hằng năm, chưa cần tiêm HPV vì đã quan hệ
+- Không xét nghiệm vì chưa triệu chứng; tiêm HPV, hẹn 21 tuổi
++ NAAT Chlamydia và lậu, xét nghiệm HIV, tiêm HPV; chưa làm Pap
+= Nữ dưới 25 tuổi có quan hệ cần tầm soát Chlamydia và lậu mỗi năm, HIV ít nhất một lần. Không tầm soát ung thư cổ tử cung trước 21 tuổi vì HPV thường tự khỏi. Đã quan hệ vẫn có lợi khi tiêm HPV. Lộ tuyến ở tuổi này là sinh lý.
+%% note
+Mốc phá thai bằng thuốc: slide 26 ghi đến hết 9 tuần (tại cơ sở đủ điều kiện 13–22 tuần), slide Từ Dũ trong bài 26 ghi đến hết 7 tuần (49 ngày) với liều cũ. Xem bài 26.
+Vaccine HPV: sách ghi 2 liều cách 6 tháng cho 9–14 tuổi; slide cập nhật WHO 12/2022 chấp nhận 1 hoặc 2 liều.

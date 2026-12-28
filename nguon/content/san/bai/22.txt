@@ -1,0 +1,122 @@
+id: 22
+title: Tăng sinh nội mạc tử cung
+part: 3
+src: Giáo trình bài 22 · Slide Tăng sinh NMTC
+lead: Có tế bào không điển hình hay không, và người bệnh còn muốn sinh con hay không: hai câu hỏi quyết định điều trị.
+%% learn
+## Bản chất
+Tăng sinh nội mạc tử cung là **chẩn đoán giải phẫu bệnh**: tỷ lệ tuyến/mô đệm tăng do **estrogen không được progesteron đối kháng**.
+### Nguồn estrogen không đối kháng
+| Tuổi | Cơ chế hay gặp |
+| Dậy thì, sinh sản | **Không rụng trứng**, hội chứng buồng trứng đa nang |
+| Quanh mãn kinh | Không rụng trứng, **estrogen thay thế đơn độc** |
+| Sau mãn kinh | **Mô mỡ** đổi androstenedion thành estron |
+| Mọi tuổi | U buồng trứng tiết estrogen, **tamoxifen**, suy gan |
+## Yếu tố nguy cơ
+Tuổi cao, **béo phì, đái tháo đường**, chưa sinh, có kinh sớm, mãn kinh sau 55, PCOS, tamoxifen, **hội chứng Lynch**, Cowden.
+## Phân loại
+**WHO 2014 chỉ cần một câu hỏi: có tế bào không điển hình không?**
+| WHO 2014 | Bản chất | Ung thư |
+| **Không có** tế bào không điển hình | Thay đổi lành do estrogen | < 5% |
+| **Có** tế bào không điển hình (EIN) | **Tân sinh** | Tiến triển 5–25%; **40% có ung thư kèm theo** |
+WHO 1994, tỷ lệ thành ung thư: đơn giản 1%, phức tạp 3%, đơn giản không điển hình 8%, **phức tạp không điển hình 29%**.
+Tế bào không điển hình: nhân to, tròn, bờ không đều, sậm màu.
+## Chẩn đoán
+**Triệu chứng chính: xuất huyết tử cung bất thường.** Ra máu sau mãn kinh luôn phải loại ung thư nội mạc.
+### Ai cần khảo sát nội mạc?
+- **≥ 45 tuổi** ra máu bất thường.
+- < 45 tuổi: ra máu bất thường **kèm** béo phì, PCOS, điều trị thất bại.
+- **Bất kỳ ra máu nào sau mãn kinh.**
+- Pap có tế bào nội mạc bất thường/AGC.
+### Siêu âm ngả âm đạo
+Đo ngay sau sạch kinh. Nghi khi **> 10 mm** (còn kinh, đầu chu kỳ) hoặc **> 4 mm** (mãn kinh có ra máu).
+Siêu âm gợi ý, **không phân loại được mô học**.
+### Mô học
+- **Sinh thiết nội mạc**: ống hút Pipelle hoặc nạo từng phần.
+- **Soi buồng tử cung + sinh thiết** khi khu trú, polyp, mẫu mù không đủ hoặc vẫn ra máu.
+! Nạo mù có thể bỏ sót. Vẫn ra máu dù mẫu lành thì phải soi.
+## Điều trị
+Bỏ nguồn estrogen: giảm cân, chỉnh nội tiết thay thế, xem tamoxifen.
+### Không có tế bào không điển hình
+- **Dụng cụ tử cung levonorgestrel (LNG-IUS) là đầu tay.**
+- Hoặc progestin uống (ví dụ medroxyprogesteron 10–20 mg/ngày) **3–6 tháng**, COC, DMPA.
+- Sinh thiết lại sau **3–6 tháng**.
+- Muốn có con: kích thích rụng trứng khi mô về bình thường.
+### Có tế bào không điển hình
+| Tình huống | Hướng |
+| **Đủ con / tiền mãn kinh / mãn kinh** | **Cắt tử cung toàn phần**; mãn kinh: kèm hai phần phụ |
+| **Muốn giữ khả năng sinh** | Progestin liều cao hoặc LNG-IUS; **sinh thiết mỗi 3 tháng**; còn sau 9 tháng: khả năng thất bại cao. Mô sạch: **có thai sớm**. Đủ con: cắt tử cung |
+| Chống chỉ định mổ | Progestin, theo dõi mô |
+! **Không cắt đốt nội mạc** khi có tế bào không điển hình: che lấp ung thư, khó theo dõi.
+%% core
+- Nguyên nhân: **estrogen không đối kháng** (không rụng trứng, béo phì, estrogen đơn độc, tamoxifen).
+- WHO 2014 chia **có/không có tế bào không điển hình**.
+- Không điển hình: **40% có ung thư kèm**.
+- Triệu chứng: ra máu bất thường. Chẩn đoán: **mô học**.
+- Siêu âm nghi: **> 10 mm** còn kinh, **> 4 mm** mãn kinh.
+- Không có tế bào không điển hình: **LNG-IUS/progestin 3–6 tháng**, sinh thiết lại.
+- Có: **cắt tử cung**, trừ khi muốn sinh con.
+%% num
+> 10 mm / > 4 mm :: Nội mạc nghi tăng sinh khi còn kinh / mãn kinh
+1 – 3 – 8 – 29% :: Nguy cơ ung thư theo WHO 1994
+40% :: Ung thư đồng thời khi có tế bào không điển hình
+3 tháng :: Khoảng sinh thiết lại khi điều trị bảo tồn tế bào không điển hình
+45 tuổi :: Ra máu bất thường thì nên sinh thiết nội mạc
+%% trap
+Siêu âm nội mạc dày là chẩn đoán xác định. => Cần mô học.
+Nạo mù lành tính là xong. => Nếu vẫn ra máu, soi buồng tử cung và sinh thiết trúng đích.
+Có tế bào không điển hình thì cắt đốt nội mạc. => Chống chỉ định; phải cắt tử cung hoặc progestin theo dõi sát.
+%% algo
+Ra máu tử cung bất thường
+- Loại thai, khám mỏ vịt, công thức máu, TSH
+- Siêu âm ngả âm đạo
+- ≥ 45 tuổi, nguy cơ cao hoặc mãn kinh: sinh thiết
+- Tổn thương khu trú hoặc sinh thiết không đủ: soi buồng
+- Không điển hình (–): LNG-IUS/progestin, sinh thiết lại 3–6 tháng
+- Không điển hình (+): cắt tử cung; muốn sinh con: progestin + sinh thiết mỗi 3 tháng
+%% ask
+Tại sao béo phì gây tăng sinh nội mạc sau mãn kinh? :: Mô mỡ chuyển androstenedion thành estron; không có progesteron đối kháng.
+%% quiz
+#4
+Chị N., 33 tuổi, chưa sinh, BMI 33, PCOS, kinh 2–3 tháng một lần, lần này rong 18 ngày. Hb 10,4. β-hCG âm. Nội mạc 15 mm. Sinh thiết: tăng sinh, không có tế bào không điển hình. Chị chưa muốn có thai trong 2 năm tới.
+? Điều trị tốt nhất?
+- Cắt tử cung toàn phần, giữ hai buồng trứng, bù sắt
+- Estrogen đơn độc 21 ngày mỗi tháng cho kinh đều, bù sắt
++ LNG-IUS, giảm cân, bù sắt, sinh thiết lại sau 3–6 tháng
+- Cắt đốt nội mạc qua soi buồng, siêu âm lại sau 1 năm
+= Tăng sinh không có tế bào không điển hình ở người trẻ: LNG-IUS hiệu quả nhất, ít hấp thu toàn thân, tránh thai được. Estrogen đơn độc làm nặng. Cắt đốt nội mạc không hợp người còn muốn sinh.
+#4
+Cô H., 58 tuổi, mãn kinh 7 năm, ra máu hồng 3 lần trong tháng. Đái tháo đường, BMI 34. Nội mạc 13 mm, không đều. Pipelle: không đủ mô.
+? Bước tiếp theo?
++ Soi buồng tử cung và sinh thiết
+- Siêu âm lại sau 6 tháng
+- Progestin 3 tháng rồi đánh giá
+- Kết luận teo nội mạc
+= Ra máu sau mãn kinh với nội mạc trên 4 mm và nguy cơ cao: phải có mô. Mẫu không đủ không loại trừ ung thư. Cho progestin trước sẽ che lấp hình ảnh mô học.
+#5
+Chị Q., 48 tuổi, PARA 3003, rong huyết, tăng huyết áp, BMI 31. Sinh thiết: tăng sinh có tế bào không điển hình. MRI chưa thấy xâm lấn cơ. Chị không muốn sinh thêm.
+? Tư vấn đúng?
+- Cắt đốt nội mạc qua soi buồng, tránh được cuộc mổ lớn
+- Progestin 10 ngày mỗi tháng, sinh thiết lại sau 6 tháng
++ Cắt tử cung toàn phần, báo trước khoảng 40% có ung thư đi kèm
+- LNG-IUS 5 năm vì đang tăng huyết áp, siêu âm nội mạc mỗi năm
+= Không điển hình là tân sinh, nguy cơ ung thư đồng thời cao. Đã đủ con nên cắt tử cung là điều trị chuẩn. Hai phần phụ cân nhắc theo tuổi, nguy cơ. Cắt đốt nội mạc bị chống chỉ định.
+#5
+Chị L., 30 tuổi, hiếm muộn 3 năm, tăng sinh có tế bào không điển hình. MRI: không xâm lấn cơ, buồng trứng bình thường. Chị nhất quyết muốn giữ tử cung.
+? Kế hoạch nào an toàn nhất?
++ Hội chẩn ung bướu, progestin liều cao/LNG-IUS, sinh thiết mỗi 3 tháng, đủ con thì cắt tử cung
+- Progestin 1 tháng rồi thụ tinh ống nghiệm, siêu âm nội mạc bình thường thì không sinh thiết
+- Kích thích rụng trứng ngay để có thai, vì progesterone thai kỳ sẽ làm nội mạc thoái lui
+- Giải thích chỉ có một cách là cắt tử cung, nếu từ chối thì ngưng điều trị và theo dõi ra máu
+= Bảo tồn chấp nhận được khi chưa có xâm lấn, hiểu rõ nguy cơ và tuân thủ theo dõi. Kích thích rụng trứng khi còn tổn thương làm tăng estrogen. Tổn thương còn sau 9 tháng thì nguy cơ thất bại cao.
+#3
+Chị V., 52 tuổi, chưa mãn kinh, tự uống estradiol 2 mg/ngày 14 tháng vì bốc hỏa, còn tử cung. Rong kinh. Nội mạc 14 mm.
+? Sai lầm chính của việc dùng thuốc?
++ Dùng estrogen không kèm progestin khi còn tử cung
+- Dùng đường uống thay vì đường qua da ở tuổi trên 50
+- Dùng quá 12 tháng mà không nghỉ thuốc định kỳ
+- Dùng estradiol liều quá thấp nên nội mạc bong không đều
+= Còn tử cung mà dùng estrogen đơn độc sẽ gây tăng sinh nội mạc. Cần ngưng, sinh thiết nội mạc, rồi nếu cần thì chọn phác đồ có progestin.
+%% note
+Slide ghi ngưỡng siêu âm "> 10 cm" và "> 4 cm"; đúng là mm (giáo trình ghi mm).
+Slide xếp điều trị không điển hình ở người còn muốn sinh "như tăng sinh điển hình"; cần nhấn mạnh thêm: chỉ sau khi loại ung thư xâm lấn, và sinh thiết mỗi 3 tháng.

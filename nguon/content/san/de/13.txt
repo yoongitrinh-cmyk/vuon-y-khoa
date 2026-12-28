@@ -1,0 +1,61 @@
+#4t
+? Thai phụ nghi thiếu sắt nhưng đang viêm phổi, ferritin 62 ng/mL. Xét nghiệm nào giúp khẳng định thiếu sắt tốt nhất?
+- Điện di hemoglobin
+- Định lượng folate huyết thanh
++ Độ bão hòa transferrin
+- Sắt huyết thanh lúc đói
+= Ferritin tăng khi viêm nên có thể cao giả. Độ bão hòa transferrin < 20% ủng hộ thiếu sắt. Sắt huyết thanh đơn độc dao động theo bữa ăn và cũng giảm khi viêm.
+#3t
+? Bộ kết quả nào phù hợp nhất với người mang gen beta-thalassemia?
++ MCV 65 fL, ferritin 90 ng/mL, HbA2 5,3%
+- MCV 70 fL, ferritin 8 ng/mL, HbA2 2,4%
+- MCV 112 fL, ferritin 70 ng/mL, HbA2 2,6%
+- MCV 90 fL, ferritin 45 ng/mL, HbA2 2,5%
+= Hồng cầu nhỏ, dự trữ sắt bình thường và HbA2 tăng là đặc trưng. Bộ thứ hai là thiếu sắt, bộ thứ ba gợi ý thiếu folate hoặc B12, bộ thứ tư là bình thường.
+#4t
+? Vợ và chồng đều mang gen alpha0-thalassemia (−−/αα). Hậu quả nặng nhất cho con là gì?
+- Thiếu máu nặng dần từ 6 tháng tuổi, tỷ lệ 25%
+- Con trai mắc bệnh, con gái mang gen, tỷ lệ 50%
+- Chỉ mang gen không triệu chứng, tỷ lệ 100%
++ Phù thai Hb Bart's, tỷ lệ 25% mỗi thai kỳ
+= Thai nhận cả hai alen mất gen alpha thì không tạo được chuỗi alpha, suy tim và phù thai, mẹ dễ tiền sản giật. Biểu hiện sau 6 tháng tuổi là của beta-thalassemia thể nặng.
+#3c
+Chị Q., 24 tuổi, thai 15 tuần, mệt nhẹ. Hb 9,4 g/dL, MCV 73 fL, ferritin 7 ng/mL. Mạch 86 lần/phút. Ăn uống được, không nôn, không bệnh dạ dày ruột.
+? Điều trị khởi đầu nào phù hợp?
+- Sắt dự phòng 30 mg/ngày
++ Sắt uống 60–120 mg/ngày kèm acid folic
+- Sắt tĩnh mạch kèm acid folic
+- Truyền 1 đơn vị hồng cầu lắng rồi uống sắt
+= Hb 8–11 g/dL do thiếu sắt, dung nạp đường uống, còn nhiều thời gian: sắt uống liều điều trị. Liều 30 mg chỉ là dự phòng. Kiểm tra lại Hb sau 2–3 tuần.
+#3c
+Chị E., 28 tuổi, thai 23 tuần, thiếu máu thiếu sắt. Uống sắt đủ mỗi ngày đã 4 tuần nhưng Hb chỉ từ 9,3 lên 9,4 g/dL. Chị uống viên sắt cùng ly cà phê sữa và viên calci buổi sáng. Điện di Hb bình thường, không chảy máu.
+? Bước tiếp theo hợp lý nhất?
+- Truyền máu vì không đáp ứng thuốc uống
+- Ngưng sắt, chuyển sang vitamin B12
+- Tăng gấp đôi liều sắt, giữ nguyên giờ và cách uống
++ Uống sắt xa bữa với vitamin C, tách calci, cà phê
+= Sữa, calci, cà phê cản hấp thu sắt. Sửa cách uống trước rồi thử lại Hb sau 2–3 tuần, mong đợi tăng ≥ 1 g/dL. Vẫn không đáp ứng mới chuyển sắt tĩnh mạch.
+#4c
+Chị U., 29 tuổi, sinh thường ngày thứ 2, mất khoảng 650 mL máu. Mạch 84 lần/phút, HA 112/70 mmHg, đi lại không chóng mặt, tử cung co tốt, sản dịch ít. Hb 9,1 g/dL (trước sinh 11,2), ferritin 14 ng/mL.
+? Xử trí nào phù hợp?
++ Sắt uống liều điều trị, thử lại Hb sau 2–3 tuần
+- Truyền 2 đơn vị hồng cầu lắng trước khi cho xuất viện
+- Không cần điều trị vì Hb trên 9 g/dL
+- Nạo buồng tử cung tìm nguyên nhân chảy máu
+= Hậu sản Hb < 10 g/dL là thiếu máu. Sinh hiệu ổn, không còn chảy máu thì bù sắt uống. Truyền máu dành cho Hb rất thấp hoặc có dấu mất bù. Uống tiếp ít nhất 6 tuần sau sinh.
+#4c
+Chị N., 26 tuổi, thai 11 tuần: Hb 10,4 g/dL, MCV 67 fL, MCH 21 pg, ferritin 88 ng/mL, HbA2 5,4%. Chồng: MCV 68 fL, MCH 21 pg, HbA2 5,1%. Hai người khỏe mạnh, chưa có con.
+? Bước tiếp theo quan trọng nhất?
+- Sắt tĩnh mạch cho vợ, thử lại sau 4 tuần
+- Yên tâm vì cả hai chỉ mang gen nhẹ
++ Xét nghiệm gen và chẩn đoán trước sinh cho thai
+- Chờ bé sinh ra rồi điện di hemoglobin cho bé lúc 6 tháng
+= Cả hai mang gen beta-thalassemia: mỗi thai có 25% bị thể nặng. Cần xác định đột biến và sinh thiết gai nhau hoặc chọc ối. Ferritin bình thường nên không thiếu sắt.
+#3c
+Chị I., 33 tuổi, song thai 27 tuần, ăn kém, gần như không ăn rau, không uống viên bổ. Mệt, lưỡi đỏ nhẵn. Không tê tay chân, phản xạ và cảm giác rung âm thoa bình thường. Hb 8,9 g/dL, MCV 113 fL, B12 máu bình thường.
+? Chẩn đoán nào phù hợp nhất?
+- Thiếu máu thiếu sắt
+- Thiếu vitamin B12
++ Thiếu acid folic
+- Mang gen thalassemia
+= Hồng cầu to, song thai (nhu cầu cao), ăn ít rau và không có dấu thần kinh, B12 bình thường: thiếu folate. Thiếu sắt và thalassemia làm hồng cầu nhỏ.

@@ -1,0 +1,141 @@
+id: 4
+title: Chăm sóc sức khỏe sinh sản và làm mẹ an toàn
+part: 2
+src: Giáo trình bài 4 · Slide Vệ sinh thai nghén – Làm mẹ an toàn · Slide Sức khỏe sinh sản – KHHGĐ
+lead: Hiểu phạm vi sức khỏe sinh sản và biết từng việc phải làm trước, trong, sau sinh để giảm tử vong mẹ và sơ sinh.
+%% learn
+## Sức khỏe sinh sản là gì?
+WHO: trạng thái **thoải mái hoàn toàn về thể chất, tinh thần và xã hội** trong mọi vấn đề liên quan hệ thống sinh sản, chức năng và quá trình của nó, chứ không chỉ là không có bệnh.
+Hàm ý: cả nam và nữ có quyền được thông tin, tiếp cận kế hoạch hóa gia đình an toàn, tự quyết định có con khi nào và cách nhau bao lâu.
+## Phạm vi (ICPD, Cairo 1994)
+- Kế hoạch hóa gia đình: thông tin, giáo dục, truyền thông, tư vấn.
+- Chăm sóc trước, trong, sau sinh; nuôi con bằng sữa mẹ.
+- Giảm thai ngoài ý muốn, phá thai an toàn.
+- Phòng chống nhiễm khuẩn đường sinh dục, STI, HIV/AIDS.
+- Phòng và điều trị vô sinh.
+- Giáo dục giới tính cho thanh thiếu niên.
+- Tư vấn tình dục, trách nhiệm làm cha mẹ.
+- Phát hiện sớm ung thư đường sinh dục.
+> Chăm sóc sức khỏe sinh sản bắt đầu **từ thời kỳ bào thai** và kéo dài đến sau mãn kinh. Đây là trách nhiệm của toàn xã hội, không riêng ngành y tế.
+## Tình hình Việt Nam
+| Chỉ số | Trước | Gần đây (theo sách) |
+| Tử vong mẹ /100.000 trẻ sinh sống | 200 (1980) | khoảng 80 |
+| Tử vong < 5 tuổi /1.000 | 55 (1982–1986) | 17 |
+| Viêm nhiễm đường sinh dục | | 40%, vùng sâu 60–70% |
+Tồn tại: phá thai còn nhiều, thai nghén tuổi vị thành niên, chăm sóc trước và sau sinh chưa đều giữa các vùng.
+## Chăm sóc theo thời kỳ
+| Lứa tuổi | Trọng tâm |
+| Bào thai | Chăm sóc mẹ, phát hiện nguy cơ |
+| 0–5 tuổi | Tử vong cao nhất, nhất là năm đầu; bú mẹ, tiêm chủng, theo dõi tăng trưởng |
+| 5–10 | Phòng tai nạn |
+| 10–20 | Dậy thì, giới tính, tránh thai, STI |
+| 20–50 | Sinh đẻ, tránh thai, nhiễm khuẩn, ung thư |
+| > 50 | Thiếu nội tiết, ung thư |
+## Làm mẹ an toàn
+Là các hoạt động nâng cao chất lượng chăm sóc bà mẹ và trẻ sơ sinh, **giảm tối thiểu tử vong mẹ và sơ sinh**. Sáng kiến WHO từ **1987**. Hầu hết tử vong mẹ có nguyên nhân giống nhau và **phòng hoặc điều trị được**: băng huyết, sản giật, nhiễm khuẩn, chuyển dạ tắc nghẽn (vỡ tử cung), biến chứng phá thai.
+**Bốn mắt xích:** sinh có kế hoạch → chăm sóc trước sinh → sinh sạch, an toàn → cấp cứu sản khoa thiết yếu (kèm chăm sóc sau sinh).
+## Việc cụ thể
+| Thời điểm | Cần làm |
+| Trước và trong thai kỳ | Quản lý thai, khám thai ít nhất **3 lần chất lượng**, phát hiện nguy cơ, **sắt + acid folic**, **tiêm uốn ván**, điều trị giun, sốt rét, dinh dưỡng |
+| Trong sinh | Sinh tại cơ sở y tế, do người được đào tạo đỡ; dùng **sản đồ**; phát hiện, xử trí hoặc chuyển tuyến kịp thời |
+| Sau sinh – mẹ | Theo dõi chảy máu, nhiễm trùng, sản giật; kế hoạch hóa gia đình; phòng STI/HIV |
+| Sau sinh – con | Hồi sức, ủ ấm, **bú sớm trong 30 phút**, phòng nhiễm khuẩn rốn và mắt, tiêm chủng |
+! Giai đoạn sau sinh sớm là lúc dễ mất mẹ nhất. Theo dõi mạch, huyết áp, co hồi tử cung, lượng máu mất, không chờ có triệu chứng mới khám.
+## Vệ sinh thai nghén
+| | Nên | Không nên |
+| **Lao động** | Vừa sức, nghỉ xen kẽ; ngủ đêm 8 giờ; tháng cuối nghỉ hẳn | Gánh nặng, leo cao, làm đêm, ngâm nước, hóa chất độc |
+| **Sinh hoạt** | Đi bộ 10–15 phút/ngày, phòng thoáng | Khói thuốc, thức khuya, nơi đông người, đi xa tháng cuối |
+| **Thân thể** | Tắm gội kín gió, vệ sinh răng, áo rộng, giày thấp | Ngâm ao hồ, ngâm chậu, áo ngực chật |
+| **Vú** | Lau rửa hằng ngày | Để viêm nhiễm đến gần ngày sinh |
+| **Thuốc** | Chỉ dùng khi có chỉ định | Tự uống "thuốc dưỡng thai", tẩy giun ở quý 1 |
+## Dinh dưỡng khi mang thai
+| Chất | Nhu cầu theo slide | Có nhiều trong | Thiếu thì |
+| **Năng lượng** | 2.100 → **2.500 kcal/ngày** | Thêm khoảng 2 chén cơm và thức ăn giàu đạm | Con nhẹ cân, sinh non |
+| **Đạm** | 2/3 từ động vật | Thịt, cá, trứng, sữa, đậu nành | Thai chậm tăng trưởng |
+| **Calci** | 0,6 → **1,5 g/ngày** | Sữa, tôm cua, đậu, rau dền | Mẹ tê tay chân, loãng xương; con còi xương |
+| **Sắt** | Phải **uống bổ sung**, ăn không đủ | Thịt đỏ, gan, lòng đỏ trứng | Thiếu máu |
+| **Vitamin D, C, K** | Ăn đa dạng, có nắng | Sữa, cá, cam chanh, rau xanh | Kém hấp thu calci, dễ chảy máu |
+> Ý chính: ăn **đủ chất, thêm một bữa**, không kiêng khem vô lý; bỏ rượu, thuốc lá.
+%% core
+- Sức khỏe sinh sản = thoải mái về **thể chất, tinh thần, xã hội**, không chỉ là hết bệnh.
+- Chăm sóc bắt đầu từ **bào thai**.
+- ICPD **Cairo 1994** mở rộng khái niệm SKSS; làm mẹ an toàn khởi xướng **1987**.
+- Nguyên nhân tử vong mẹ trực tiếp: **băng huyết, sản giật, nhiễm khuẩn, chuyển dạ tắc nghẽn, phá thai không an toàn**.
+- Trước sinh: khám ít nhất **3 lần**, **sắt – acid folic**, **uốn ván**, tìm nguy cơ.
+- Trong sinh: **sản đồ**, sinh sạch, người đỡ được đào tạo.
+- Sau sinh: theo dõi chảy máu, **bú sớm trong 30 phút**, tư vấn tránh thai.
+%% num
+2.100 → 2.500 kcal :: Nhu cầu năng lượng khi mang thai (slide)
+1,5 g/ngày :: Nhu cầu calci khi mang thai (slide)
+≥ 3 lần :: Khám thai tối thiểu theo sách (mỗi quý ít nhất 1 lần)
+30 phút :: Cho bú sớm sau sinh
+4–6 tháng :: Bú mẹ hoàn toàn (theo sách; WHO hiện nay: 6 tháng)
+1987 / 1994 :: Sáng kiến làm mẹ an toàn / ICPD Cairo
+%% trap
+SKSS là việc của ngành y tế. => Là trách nhiệm của toàn xã hội, của từng cá nhân và cặp vợ chồng.
+Chăm sóc SKSS bắt đầu từ dậy thì. => Bắt đầu từ thời kỳ bào thai.
+Thai nguy cơ thấp thì không cần theo dõi sau sinh. => Nhiều ca băng huyết xảy ra ở người không có yếu tố nguy cơ.
+%% algo
+Một lần khám thai đủ việc
+- Hỏi: kinh cuối, tiền căn sản khoa, bệnh nội khoa, triệu chứng báo động
+- Khám: cân, huyết áp, bề cao tử cung, tim thai, phù
+- Xét nghiệm: công thức máu, nhóm máu, HIV, giang mai, VGB, nước tiểu, đường huyết
+- Bổ sung sắt – acid folic, tiêm uốn ván
+- Phân loại nguy cơ → tuyến phù hợp
+- Dặn dấu hiệu phải đi khám ngay, hẹn lần sau
+%% ask
+Kể 5 nguyên nhân trực tiếp gây tử vong mẹ. :: Băng huyết, sản giật/tăng huyết áp, nhiễm khuẩn, chuyển dạ tắc nghẽn/vỡ tử cung, biến chứng phá thai.
+Công cụ nào giúp phát hiện sớm chuyển dạ tắc nghẽn? :: Sản đồ.
+%% quiz
+#4
+Chị D., 23 tuổi, thai 26 tuần, công nhân ca đêm, ngại "con to khó sinh" nên bỏ sữa, cá, trứng và chỉ ăn 2 bữa. Tăng 2,5 kg từ đầu thai kỳ, BMI trước mang thai 18,6. Hay chuột rút, tê tay. Tự uống lá "mát thai". Hb 10,2 g/dL, HA 104/62, bề cao tử cung 22 cm.
+? Lời khuyên và xử trí nào giải quyết đúng các vấn đề của chị?
+- Mua thuốc bổ tổng hợp tự uống, ăn hai bữa lớn, siêu âm lại lúc 36 tuần để ước cân
++ Thêm bữa đủ đạm, bổ sung sắt – calci, ngưng thuốc lá cây, đổi ca ngày, siêu âm tăng trưởng
+- Truyền đạm và sắt mỗi tuần, vẫn làm ca đêm, kiêng hải sản để tránh dị ứng cho con
+- Giữ khẩu phần để con vừa sinh, thêm vitamin E, uống calci khi chuột rút, khám lại tuần 32
+= Tăng cân ít, bề cao tử cung nhỏ hơn tuổi thai, Hb < 10,5 ở quý 2 và chuột rút cho thấy thiếu năng lượng, sắt, calci. Kiêng khem vô lý làm tăng nguy cơ con nhẹ cân, sinh non. Bề cao thấp cần siêu âm để loại thai chậm tăng trưởng.
+#3
+Chị A., 24 tuổi, PARA 0000, thai 12 tuần theo siêu âm, khám lần đầu tại trạm y tế xã. Huyết áp 105/65 mmHg, BMI 19, Hb 11,8 g/dL. Chưa từng tiêm uốn ván. Không bệnh nền. Test HIV, giang mai, HBsAg âm tính.
+? Việc nào cần làm trong lần khám này theo chương trình làm mẹ an toàn?
+- Truyền sắt tĩnh mạch vì Hb gần ngưỡng, tiêm uốn ván sau sinh cho an toàn
+- Siêu âm hình thái ngay hôm nay, chưa cần uốn ván, hẹn lại khi có dấu chuyển dạ
+- Chuyển tuyến tỉnh quản lý thai vì con so và BMI thấp là thai nguy cơ cao
++ Sắt – acid folic, lịch tiêm uốn ván, tư vấn dinh dưỡng, dấu nguy hiểm, lịch khám thai
+= Thai kỳ nguy cơ thấp, quản lý được ở tuyến xã: bổ sung sắt – acid folic dự phòng, tiêm uốn ván, giáo dục sức khỏe, hẹn khám. Siêu âm hình thái làm quanh 20–22 tuần. Hb 11,8 không thiếu máu (ngưỡng 11 ở quý 1). Con so khỏe mạnh không phải lý do chuyển tuyến.
+#4
+Trong 1 năm, một huyện ghi nhận 6 ca tử vong mẹ: 3 băng huyết sau sinh tại nhà, 1 sản giật chưa từng khám thai, 1 vỡ tử cung sau 20 giờ chuyển dạ ở nhà, 1 nhiễm trùng huyết sau phá thai chui. Tỷ lệ khám thai ≥ 3 lần là 48%.
+? Phân tích nào về mắt xích yếu nhất là đúng?
++ Thiếu quản lý thai và sinh có người được đào tạo; hầu hết phòng được
+- Tỷ lệ mổ lấy thai chủ động quá thấp nên chuyển dạ kéo dài
+- Thiếu máy siêu âm 4D và xét nghiệm di truyền tại tuyến huyện
+- Chủ yếu do cơ địa và bệnh nền, y tế cơ sở khó can thiệp được
+= Cả 6 ca rơi vào nhóm nguyên nhân trực tiếp phòng tránh được. Điểm chung là không khám thai, sinh tại nhà và phá thai không an toàn. Tăng mổ lấy thai chủ động không giải quyết gốc rễ mà còn tăng biến chứng. Siêu âm cao cấp không thay thế được sản đồ, oxytocin và chuyển tuyến đúng lúc.
+#3
+Sản phụ 27 tuổi vừa sinh thường bé trai 3.100 g tại trạm y tế, Apgar 8/9, bé khóc to, hồng hào. Nhau sổ đủ, tử cung gò tốt, mất máu khoảng 200 mL. Đã 10 phút sau sinh.
+? Chăm sóc phù hợp nhất cho mẹ con lúc này?
+- Tách bé sang phòng ấm 6 giờ để mẹ ngủ, đo huyết áp mẹ khi thức dậy
++ Da kề da, bú sớm trong 30 phút, theo dõi mạch, huyết áp, co hồi tử cung, máu mất
+- Tắm cho bé ngay, cho mẹ con về trong 1 giờ vì sinh thường không biến chứng
+- Cho bé uống nước đường chờ sữa về, xoa đáy tử cung khi mẹ thấy đau
+= Bú sớm kích thích oxytocin, giúp tử cung co hồi và giữ ấm bé. Tách mẹ con, cho uống nước đường làm chậm có sữa. Những giờ đầu sau sinh dễ băng huyết nhất nên phải theo dõi sát, không cho về ngay.
+#4
+Sản phụ 30 tuổi, PARA 1001, thai 39 tuần, chuyển dạ ở trạm xã. 8 giờ: cổ tử cung mở 5 cm, đầu cao, ối còn. 12 giờ: mở 6 cm, đầu vẫn cao, có chồng sọ, cơn gò 4 cơn/10 phút, tim thai 146 l/ph. Đường biểu diễn trên sản đồ đã vượt đường báo động.
+? Diễn giải và hành động nào đúng?
+- Đầu chưa lọt do ối còn, bấm ối rồi giác hút để rút ngắn
+- Tiềm thời kéo dài, bình thường, theo dõi thêm 6 giờ tại trạm
+- Cơn gò yếu, truyền oxytocin tại trạm rồi khám lại sau 4 giờ
++ Đình trệ, nghi bất tương xứng đầu chậu, chuyển ngay nơi có thể mổ
+= 4 giờ chỉ mở thêm 1 cm, đầu cao, chồng sọ dù gò đủ: nghi bất tương xứng. Vượt đường báo động ở tuyến xã là phải chuyển tuyến. Oxytocin khi có cản trở dễ gây vỡ tử cung. Giác hút chỉ làm khi cổ mở trọn và đầu đã lọt.
+#5
+Trạm y tế có ngân sách chọn 1 gói can thiệp để giảm tử vong mẹ trong năm tới. Số liệu: 60% sinh tại nhà, chỉ 45% khám thai ≥ 3 lần, băng huyết sau sinh là nguyên nhân tử vong hàng đầu.
+? Gói nào đáng ưu tiên nhất?
+- Phát tờ rơi vệ sinh kinh nguyệt, tổ chức nói chuyện sức khỏe tại trường học
++ Vận động sinh tại cơ sở y tế, cô đỡ có sản đồ và oxytocin, đường dây chuyển tuyến
+- Khám hiếm muộn miễn phí mỗi quý, hỗ trợ chi phí thụ tinh ống nghiệm
+- Mua máy xét nghiệm NIPT và siêu âm 4D, tầm soát dị tật miễn phí cho cả huyện
+= Nguyên nhân chính là băng huyết ở ca sinh tại nhà, nên gói tác động trực tiếp là có người đỡ được đào tạo, oxytocin và chuyển tuyến. Các gói còn lại có ích nhưng không đánh vào nguyên nhân tử vong chính.
+%% note
+Slide Vệ sinh thai nghén có vài lời khuyên cũ: B12 trị thiếu máu nhược sắc (đúng là thiếu máu hồng cầu to; nhược sắc do thiếu sắt), vitamin A 5.000–10.000 IU/ngày tháng cuối (không tự uống liều cao vì vitamin A quá liều gây dị tật), xoa kéo núm vú tụt (có thể kích thích cơn gò, nay không làm thường quy). Tẩy giun: slide tránh quý 1 và quý 3; WHO cho phép từ sau quý 1. Bơi nhẹ nhàng hiện được xem là an toàn ở thai kỳ nguy cơ thấp.
+Số liệu thống kê trong sách cũ (nhiều con số 1998–2007). Học ý chính và xu hướng, đừng thuộc lòng số.
+Sách ghi khám thai 3 lần và bú mẹ hoàn toàn 4–6 tháng; WHO hiện khuyến cáo 8 lần tiếp xúc thai kỳ và bú mẹ hoàn toàn 6 tháng.

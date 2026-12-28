@@ -1,0 +1,158 @@
+id: 19
+title: Rối loạn đông máu trong thai kỳ
+part: 2
+src: Giáo trình bài 19 · Slide Rối loạn đông máu trong thai kỳ
+lead: Đọc được bộ xét nghiệm đông máu, phân biệt bốn kiểu giảm tiểu cầu, nhận ra DIC và dự phòng huyết khối.
+%% learn
+## Ba bước cầm máu
+1. **Cầm máu thì đầu:** co mạch + tiểu cầu dính (nhờ **vWF**, GPIb) → nút tiểu cầu.
+2. **Đông máu huyết tương:** nội sinh (XII, XI, IX, VIII) và ngoại sinh (VII) → **thrombin** → fibrinogen thành **fibrin**.
+3. **Tiêu sợi huyết:** plasminogen → **plasmin** cắt fibrin → **D-dimer**.
+## Thai kỳ là trạng thái tăng đông
+| Tăng | Giảm | Không đổi |
+| **Fibrinogen (4–6 g/L quý 3)**, VII, VIII, X, XII, vWF | Protein C, hoạt tính protein S, tiêu sợi huyết | Antithrombin III |
+Lợi: cầm máu tại diện nhau bám. Hại: **huyết khối tĩnh mạch tăng 5 lần khi mang thai, 60 lần sau sinh**.
+! Fibrinogen 2 g/L là bình thường ở người không mang thai, nhưng là **thấp đáng lo** ở quý 3.
+## Đọc xét nghiệm
+| Xét nghiệm | Bình thường | Đánh giá | Bất thường khi |
+| Tiểu cầu | 150.000–400.000/mm³ | Thì đầu | GT, ITP, HELLP, DIC, sốt xuất huyết |
+| **aPTT (TCK)** | Tỷ số 0,8–1,25 | **Nội sinh** VIII, IX, XI, XII | Hemophilia, heparin, DIC |
+| **PT (TQ)** | 70–140% | **Ngoại sinh** II, V, VII, X | Suy gan, thiếu vitamin K, kháng vitamin K, DIC |
+| Fibrinogen | 2–4 g/L | Nguyên liệu tạo cục máu | DIC, băng huyết |
+## Bệnh di truyền
+### Von Willebrand (phổ biến nhất, ~1%)
+Chảy máu da niêm, rong kinh. Tiểu cầu bình thường, thời gian chảy máu dài, aPTT dài. Điều trị: **desmopressin**, tủa lạnh/VIII. Sinh thường khi vWF > 40 UI/dL, mổ khi > 50 UI/dL. Dễ **băng huyết muộn** vì yếu tố tụt nhanh sau sinh.
+### Người mang gen hemophilia
+Lặn, liên kết X. Đo VIII/IX trước mang thai. Yếu tố VIII tăng 2–3 lần trong thai kỳ, **IX hầu như không**. Giữ **> 50 UI/dL trong 3 ngày (sinh thường), 5 ngày (mổ)**. Desmopressin tiêm **sau kẹp rốn**.
+## Giảm tiểu cầu: bảng phải thuộc
+| | Do thai kỳ (GT) | Miễn dịch (ITP) | HELLP | DIC |
+| Lúc xuất hiện | Quý 2–3 | **Quý 1–2** | Quý 3, sau sinh | Cấp tính |
+| Tiểu cầu/mm³ | Thường **> 80.000** | Thường **< 50.000** | < 100.000 | Giảm nhanh |
+| Đông máu | Bình thường | Bình thường | Thường bình thường lúc đầu | **PT, aPTT dài, fibrinogen giảm** |
+| Khác | Loại trừ | Loại trừ | **AST/ALT > 70, LDH > 600**, mảnh hồng cầu | D-dimer tăng cao |
+| Xử trí | Theo dõi | Corticoid, IVIG khi **< 30.000**, chảy máu, sắp thủ thuật | **Chấm dứt thai kỳ** | Chữa nguyên nhân + bù |
+- GT là loại **thường gặp nhất (75%)**, không gây chảy máu, tự hết trong 12 tuần sau sinh.
+- ITP: IgG qua nhau nên **bé có thể giảm tiểu cầu**. Không phải chỉ định mổ; tránh giác hút, forceps, điện cực da đầu.
+### Ngưỡng tiểu cầu
+| Mục đích | Tiểu cầu/mm³ |
+| Sinh ngả âm đạo | ≥ 50.000 |
+| Mổ lấy thai | ≥ 50.000 |
+| **Tê vùng** (tê tủy sống, ngoài màng cứng) | **≥ 70.000**, ổn định, đông máu bình thường, không dùng thuốc chống đông (ACOG 2019, SOAP 2021) |
+| Chảy máu tự nhiên | < 20.000 |
+Tài liệu trường gộp mổ và tê vùng ở mốc **75.000–80.000**, chặt hơn. Đề của trường hỏi thì trả lời theo mốc này.
+! Đừng lẫn hai con số: **> 80.000** là gợi ý chẩn đoán giảm tiểu cầu thai kỳ. **≥ 70.000** là mức tê vùng được coi là an toàn (bài 18).
+### HELLP
+Đau thượng vị, hạ sườn phải, buồn nôn. **20% ca sau sinh không có TSG trước đó.** Biến chứng: máu tụ dưới bao gan, DIC, suy thận, phù phổi, nhau bong non. Hồi phục 24–48 giờ, thường xong trong 5 ngày. **Quá 5 ngày chưa đỡ: xem lại chẩn đoán** (TTP, HUS).
+## DIC
+Nguyên nhân sản khoa: **nhau bong non, thuyên tắc ối, băng huyết nặng, HELLP/TSG, thai lưu lâu, nhiễm trùng huyết**.
+### Điểm ISTH
+| | 0 | 1 | 2 |
+| Tiểu cầu (×10⁹/L) | > 100 | 50–100 | < 50 |
+| PT kéo dài thêm | < 3 giây | 3–6 giây | > 6 giây |
+| Fibrinogen | > 1 g/L | ≤ 1 g/L | |
+| D-dimer | Bình thường | Tăng vừa | Tăng rất cao |
+**≥ 5 điểm: phù hợp DIC.** < 5: lặp lại sau 1–2 ngày.
+### Điều trị
+1. **Lấy bỏ nguyên nhân** (thai, nhau, ổ nhiễm).
+2. Huyết tương tươi đông lạnh **15 mL/kg**, rồi 5 mL/kg mỗi 6 giờ.
+3. Tủa lạnh/fibrinogen (1 túi tủa ~200 mg fibrinogen).
+4. Tiểu cầu khi < 20.000, hoặc < 50.000 đang chảy máu/mổ.
+### Thuyên tắc ối
+Đột ngột **suy hô hấp + tụt huyết áp + DIC** quanh lúc sinh. Không có điều trị đặc hiệu: hồi sức tim phổi, bù đông máu, ECMO.
+### Thai lưu
+Kiểm tra tiểu cầu, TQ, TCK, fibrinogen; chấm dứt thai kỳ sớm (24 giờ), khẩn khi đã rối loạn.
+## Huyết khối tĩnh mạch (VTE)
+Nguy cơ rất cao: **tiền sử VTE, hội chứng kháng phospholipid**, ≥ 2 bệnh tăng đông. Thêm: TSG, > 35 tuổi, béo phì, đa thai, hỗ trợ sinh sản, mổ, bất động, hút thuốc.
+**Heparin trọng lượng phân tử thấp (LMWH)** là đầu tay: **không qua nhau**, ít vào sữa.
+| Cân nặng | Enoxaparin dự phòng | Liều cao (nguy cơ rất cao) |
+| < 50 kg | 20 mg/ngày | 40 mg/ngày |
+| **50–90 kg** | **40 mg/ngày** | 80 mg/ngày (50–130 kg) |
+| 91–130 kg | 60 mg/ngày | 80 mg/ngày |
+| 131–170 kg | 80 mg/ngày | 60 mg × 2 |
+Chống chỉ định: tiền sử **HIT**, dị ứng, đang chảy máu. Thận trọng khi suy thận nặng.
+%% core
+- Quý 3, **fibrinogen bình thường 4–6 g/L**; dưới 2 g/L là báo động.
+- aPTT phản ánh đường **nội sinh**, PT phản ánh đường **ngoại sinh**.
+- Tiểu cầu > 80.000 quý 3, còn lại bình thường: **GT**, theo dõi.
+- Tê vùng được khi tiểu cầu **≥ 70.000** và đông máu bình thường (trường: 75.000–80.000).
+- Giảm sâu sớm quý 1–2: **ITP**; điều trị khi **< 30.000** hoặc chảy máu.
+- **HELLP**: tan máu + men gan + tiểu cầu < 100.000 → chấm dứt thai kỳ.
+- **DIC ISTH ≥ 5**: lấy nguyên nhân trước, bù sau hoặc cùng lúc.
+- **LMWH** không qua nhau; 50–90 kg: **enoxaparin 40 mg/ngày**.
+%% num
+4–6 g/L :: Fibrinogen bình thường quý 3
+≥ 5 :: Điểm ISTH phù hợp DIC
+50.000 / 70.000 :: Tiểu cầu an toàn cho sinh thường, mổ / tê vùng (trường: 75.000–80.000 cho mổ và tê vùng)
+30.000 :: Ngưỡng điều trị ITP
+5 lần / 60 lần :: Nguy cơ VTE khi mang thai / sau sinh
+15 mL/kg :: Liều đầu huyết tương tươi đông lạnh
+40 mg/ngày :: Enoxaparin dự phòng, 50–90 kg
+%% trap
+Fibrinogen 2,2 g/L ở thai 36 tuần là bình thường. => Thấp so với thai kỳ, cần tìm DIC.
+ITP phải mổ để tránh xuất huyết não bé. => Không. Mổ theo chỉ định sản khoa, tránh sinh thủ thuật.
+HELLP phải có tăng huyết áp nặng. => Có thể không, đặc biệt sau sinh.
+Hết nguy cơ huyết khối sau khi sinh. => Hậu sản mới là lúc nguy cơ cao nhất.
+%% algo
+Thai phụ tiểu cầu < 150.000
+- Lặp lại, xem phết máu loại vón tiểu cầu
+- Huyết áp, đạm niệu, AST/ALT, LDH, PT, aPTT, fibrinogen
+- Đông máu bất thường: DIC, tìm nguyên nhân cấp
+- Men gan, LDH tăng: HELLP
+- Tất cả bình thường, quý 3, > 80.000: GT, theo dõi
+- Quý 1–2 hoặc < 80.000: nghĩ ITP, hội chẩn huyết học
+%% ask
+Vì sao desmopressin tiêm sau kẹp rốn? :: Có thể gây tụt huyết áp mẹ, giảm tưới máu nhau.
+Vì sao người mang gen hemophilia A dễ băng huyết muộn? :: Yếu tố VIII tăng khi mang thai rồi tụt nhanh sau sinh.
+%% quiz
+#3
+Chị G., 33 tuổi, nặng 96 kg, thai 14 tuần, từng thuyên tắc phổi không rõ yếu tố khởi phát 4 năm trước. Hiện không khó thở, creatinin 0,6 mg/dL, tiểu cầu 230.000/mm³, không dị ứng heparin. Bác sĩ chọn dự phòng liều cao vì nguy cơ rất cao.
+? Theo bảng cân nặng, liều enoxaparin nào đúng?
+- 40 mg/ngày, vì là liều chuẩn cho mọi thai phụ
+- 60 mg/ngày, vì cân nặng thuộc nhóm 91–130 kg
++ 80 mg/ngày, vì là liều cao cho cân nặng 50–130 kg
+- 60 mg × 2 lần/ngày, vì đã từng thuyên tắc phổi
+= Tiền sử VTE không yếu tố khởi phát là nguy cơ rất cao nên dùng cột liều cao: 50–130 kg là 80 mg/ngày. 60 mg/ngày là liều dự phòng thường của nhóm 91–130 kg. 60 mg × 2 dành cho 131–170 kg. 40 mg/ngày sẽ thiếu liều.
+#4
+Chị H., 27 tuổi, thai 36 tuần, khám thường quy. Tiểu cầu 104.000/mm³ (quý 1: 212.000). HA 112/70, đạm niệu âm, AST 22, LDH 190, PT, aPTT bình thường, fibrinogen 4,8 g/L. Không chảy máu.
+? Hướng xử trí đúng?
+- Truyền 1 khối tiểu cầu trước chuyển dạ, tránh gây tê ngoài màng cứng
+- Mổ lấy thai chủ động lúc 37 tuần để tránh chảy máu trong chuyển dạ
+- Prednison 1 mg/kg/ngày đến khi sinh, mục tiêu tiểu cầu trên 150.000
++ Theo dõi tiểu cầu định kỳ, chờ sinh thường, kiểm tra lại sau sinh
+= Giảm nhẹ trong quý 3, trước đó bình thường, huyết áp, men gan và đông máu bình thường: giảm tiểu cầu do thai kỳ. Không tăng chảy máu mẹ hay con. Cần đo lại sau sinh. Tiểu cầu ≥ 70.000 và ổn định thì vẫn tê vùng được.
+#4
+Chị N., 23 tuổi, thai 9 tuần, chảy máu nướu, chấm xuất huyết chân. Tiểu cầu 18.000/mm³, Hb 11,8, bạch cầu bình thường, PT, aPTT bình thường, phết máu không mảnh hồng cầu, HIV, viêm gan C âm.
+? Chẩn đoán và điều trị?
+- Giảm tiểu cầu do thai kỳ, theo dõi mỗi tháng
+- DIC, huyết tương tươi đông lạnh và tủa lạnh
+- HELLP khởi phát sớm, chấm dứt thai kỳ
++ Giảm tiểu cầu miễn dịch, corticoid ± IVIG
+= Khởi phát quý 1, giảm sâu, đông máu bình thường: ITP. Dưới 30.000 và đang chảy máu nên phải điều trị. GT không giảm sâu trong quý 1; HELLP không xảy ra trước 20 tuần.
+#5
+Chị P., 34 tuổi, vừa sinh thường, đang khâu tầng sinh môn thì khó thở, SpO2 78%, HA 60/30, co giật rồi chảy máu ồ ạt. Tiểu cầu 41.000, PT dài thêm 8 giây, fibrinogen 0,7 g/L, D-dimer > 5.000 ng/mL. Tử cung còn co được.
+? Đánh giá và ưu tiên xử trí?
+- Thuyên tắc phổi khối lớn: heparin liều điều trị ngay, chụp CT ngực, thở oxy lưu lượng cao
+- Đờ tử cung gây mất máu: oxytocin, misoprostol, xoa đáy, truyền dịch tinh thể 3 L
++ Thuyên tắc ối có DIC: hồi sức, truyền máu khối lượng lớn, fibrinogen, huyết tương, tiểu cầu
+- Sản giật sau sinh: MgSO4 tấn công, hạ áp, kiểm soát đường thở rồi theo dõi tiểu cầu
+= Suy hô hấp, trụy mạch và DIC tức thời quanh lúc sinh gợi ý thuyên tắc ối. Điểm: tiểu cầu 2, PT 2, fibrinogen 1, D-dimer 2 = 7. Không có điều trị đặc hiệu; hồi sức và bù yếu tố đông máu là chính. Heparin làm nặng chảy máu.
+#4
+Chị K., 36 tuổi, 74 kg, thai 10 tuần sau thụ tinh ống nghiệm. Tiền sử huyết khối tĩnh mạch sâu chân trái năm 2023 khi dùng thuốc tránh thai phối hợp. Creatinin bình thường. Siêu âm chân hiện bình thường.
+? Dự phòng nào đúng?
+- Warfarin suốt thai kỳ, INR 2–3, đổi sang heparin lúc 36 tuần
+- Chỉ dự phòng từ sau sinh đến 6 tuần vì siêu âm chân bình thường
+- Aspirin 81 mg mỗi ngày kèm vớ áp lực đến khi sinh là đủ
++ Enoxaparin dự phòng từ bây giờ đến ít nhất 6 tuần sau sinh
+= Tiền sử VTE liên quan estrogen, tuổi trên 35 và hỗ trợ sinh sản: nguy cơ cao, nên dùng từ đầu thai kỳ. LMWH không qua nhau. Liều chuẩn cho 74 kg là 40 mg/ngày; nhóm tiền sử DVT được giáo trình xếp vào liều cao 80 mg/ngày. Warfarin gây dị tật.
+#5
+Ngày thứ 6 sau mổ vì HELLP, tiểu cầu chị T. vẫn 24.000, LDH 1.900, creatinin 2,6 mg/dL, lú lẫn, sốt 38,1°C. AST đã về bình thường. PT, aPTT, fibrinogen bình thường. Phết máu nhiều mảnh hồng cầu.
+? Bước tiếp theo?
+- Truyền tiểu cầu hằng ngày đến khi trên 50.000, theo dõi tri giác
+- Chờ thêm 1 tuần vì HELLP có thể kéo dài, corticoid liều cao
+- Heparin liều điều trị vì DIC, bù fibrinogen và huyết tương tươi
++ Nghĩ TTP, đo ADAMTS13, hội chẩn huyết học, thay huyết tương sớm
+= HELLP thường hồi phục trong 5 ngày. Tan máu vi mạch kéo dài kèm thần kinh, thận, sốt với đông máu bình thường gợi ý TTP. Thay huyết tương cứu mạng, không chờ kết quả. Truyền tiểu cầu có thể làm nặng.
+%% note
+Slide ghi aPTT bình thường "0,8–1,25 giây"; đúng là tỷ số bệnh/chứng, không có đơn vị giây.
+Protein S: giáo trình và một bảng slide ghi "bình thường", phần cơ chế ghi giảm hoạt động do estrogen. Trong thực tế protein S tự do giảm.
+Slide ghi HELLP "chấm dứt thai kỳ cấp cứu". Trước 34 tuần, nếu ổn định vẫn có thể trì hoãn 24–48 giờ để dùng corticoid.

@@ -1,0 +1,645 @@
+#ID h18
+#GROUP sosinh
+#TITLE Vàng da ở trẻ sơ sinh
+#PNT Nhi khoa PNT tập 1, bài 18 (tr. 311–347)
+== OVERVIEW
+## Sinh lý hay bệnh lý?
+| | **Sinh lý** | **Bệnh lý** (chỉ cần một dấu) |
+| Bắt đầu | Sau 24 giờ | **Trong 24 giờ đầu** |
+| Mức | < 12–15 mg/dL | Vượt ngưỡng chiếu đèn |
+| Tăng | Chậm | **> 0,3 mg/dL/giờ** (ngày đầu), > 0,2 (sau đó) |
+| Hết | 1–2 tuần | Kéo dài **> 14 ngày** (đủ tháng), > 21 ngày (non) |
+| Trẻ | Bú tốt, phân vàng | Bú kém, li bì, **phân bạc màu** |
+- Vàng da lan từ mặt xuống chân: chỉ để ước lượng, **phải đo bilirubin máu** khi nghi nặng.
+## Nguyên nhân theo thời điểm
+- **< 24 giờ**: **tán huyết** (bất đồng **ABO**: mẹ O, con A hoặc B; bất đồng **Rh**: nặng hơn, từ con thứ hai), nhiễm trùng, thiếu **G6PD**.
+- **24 giờ – 10 ngày**: sinh lý, **bú mẹ chưa đủ** (sụt cân), bướu máu, đa hồng cầu, G6PD.
+- **> 14 ngày**: **sữa mẹ** (trẻ khỏe, có thể kéo dài 2–3 tháng), **suy giáp bẩm sinh**, nhiễm trùng tiểu, **ứ mật**.
+## Vàng da nhân
+- Bilirubin **gián tiếp** tự do qua màng não. Nguy cơ tăng khi: < 38 tuần, **albumin < 3 g/dL**, tán huyết, nhiễm trùng, toan, ngạt.
+- Sớm: li bì, bú kém, giảm trương lực. Giữa: **ưỡn cổ, ưỡn lưng, khóc thét, sốt**. Di chứng: **múa vờn, điếc**, liệt nhìn lên.
+## Điều trị
+- **Chiếu đèn**: ánh sáng xanh **460–490 nm**, cách trẻ 20–40 cm, che mắt, cởi trần, **vẫn bú mẹ**. Ngưỡng theo **tuổi thai, giờ tuổi, yếu tố nguy cơ**.
+- - Không chiếu khi **tăng bilirubin trực tiếp** đơn thuần (da đồng).
+- **Thay máu**: vượt ngưỡng thay máu, **có dấu vàng da nhân cấp**, hoặc tăng nhanh dù chiếu đèn tích cực.
+- **IVIG** 0,5–1 g/kg: tán huyết miễn dịch, bilirubin còn tăng dù chiếu đèn.
+- Phòng Rh: **anti-D** cho mẹ Rh âm.
+## Vàng da ứ mật: đừng bỏ sót
+- **Bilirubin trực tiếp > 1 mg/dL** (khi toàn phần < 5) hoặc **> 20%** toàn phần.
+- **Teo đường mật**: trẻ 2–8 tuần, khỏe, **phân bạc màu**, nước tiểu sậm, gan to chắc. **Mổ Kasai trước 60 ngày** (tốt nhất 30–45 ngày).
+- Mọi trẻ vàng da **trên 2 tuần** phải đo **bilirubin trực tiếp** và nhìn màu phân.
+>> Vàng sớm là do **vỡ** (tán huyết), vàng lâu là do **tắc** (ứ mật) hoặc do **thiếu** (suy giáp).
+!! Trẻ thiếu G6PD: tránh **long não (băng phiến)**, đậu tằm, sulfamide.
+== CORE
+- Vàng da **trước 24 giờ luôn là bệnh lý**.
+- ABO: mẹ O; Rh: nặng dần ở con sau.
+- Kéo dài > 14 ngày: đo **bilirubin trực tiếp, TSH**, nhìn phân.
+- Phân bạc màu: **teo đường mật**, Kasai **trước 60 ngày**.
+- Ngưỡng chiếu đèn theo tuổi thai, giờ tuổi, nguy cơ.
+- Ưỡn cổ, khóc thét: **thay máu ngay**.
+- IVIG cho tán huyết miễn dịch.
+- Vàng da sữa mẹ: trẻ khỏe, **không ngưng bú**.
+- Vàng da do bú chưa đủ: tuần đầu, sụt cân, **cho bú nhiều hơn**.
+- G6PD: tránh băng phiến.
+!! Bẫy thi: đang chiếu đèn thì da nhạt màu, **không còn tin được** mắt nhìn để đánh giá.
+== Q
+?P3
+Bé 18 giờ tuổi, 39 tuần, vàng tới bụng. Mẹ nhóm O Rh dương, con nhóm A. Bilirubin 13 mg/dL, Hb 13 g/dL, hồng cầu lưới 12%, Coombs trực tiếp dương yếu. Chẩn đoán?
++ Bất đồng nhóm máu ABO :: Mẹ O, con A, vàng da trong 24 giờ, tán huyết.
+- Vàng da sinh lý :: Không bao giờ xuất hiện trước 24 giờ.
+- Vàng da do sữa mẹ :: Xuất hiện từ tuần thứ hai.
+- Bất đồng nhóm máu Rh :: Mẹ Rh dương thì không xảy ra.
+! Trước 24 giờ, mẹ O: ABO.
+?P4
+Bé 6 tuần tuổi, bú mẹ, tăng cân tốt, vàng da nhẹ. Phân nhạt như đất sét, nước tiểu sậm, gan chắc 4 cm. Bilirubin toàn phần 9, trực tiếp 6 mg/dL. Bước tiếp theo?
++ Chuyển ngay tìm teo đường mật, mổ trước 60 ngày :: Trực tiếp cao, phân bạc màu: chạy đua với thời gian.
+- Trấn an mẹ vì đây là vàng da do sữa mẹ :: Vàng da sữa mẹ là gián tiếp, phân vàng.
+- Chiếu đèn 48 giờ rồi đo lại bilirubin :: Vô ích với bilirubin trực tiếp.
+- Phơi nắng mỗi sáng, hẹn khám sau một tháng :: Lỡ thời điểm mổ Kasai.
+! Phân đất sét: đồng hồ 60 ngày đang chạy.
+?P5
+Bé 5 ngày tuổi, 37 tuần, bilirubin 29 mg/dL, ưỡn cổ, khóc thét, sốt 38 °C, bú kém. Điều trị phù hợp nhất?
++ Chiếu đèn tích cực ngay và chuẩn bị thay máu :: Đã có dấu bệnh não do bilirubin.
+- Chiếu đèn thường và đo lại sau 24 giờ :: Quá chậm, não đang tổn thương.
+- Phenobarbital uống để tăng men gan :: Tác dụng sau nhiều ngày.
+- Ngưng bú mẹ, truyền dịch rồi theo dõi :: Không hạ kịp bilirubin.
+! Ưỡn cổ: thay máu, không bàn cãi.
+?P4
+Bé 4 ngày tuổi, đủ tháng, bú mẹ hoàn toàn, mẹ con so ít sữa. Sụt 11% cân nặng, tã ướt 2 lần/ngày, bilirubin 15 mg/dL (dưới ngưỡng chiếu đèn), Coombs âm. Tư vấn?
++ Cho bú 8–12 lần mỗi ngày, hỗ trợ cách ngậm vú :: Vàng da do bú chưa đủ, tăng chu trình ruột gan.
+- Ngưng hẳn sữa mẹ, chuyển sang sữa công thức :: Không cần, chỉ cần tăng lượng bú.
+- Cho uống thêm nước đường giữa các cữ bú :: Làm trẻ bú ít hơn.
+- Yên tâm chờ vì sữa mẹ gây vàng da kéo dài :: Đó là vàng da sữa mẹ ở trẻ tăng cân tốt.
+! Tuần đầu vàng và sụt cân: bú thêm.
+?P5
+Bé trai 3 ngày tuổi, Coombs âm, bilirubin tăng vọt từ 9 lên 21 mg/dL sau 12 giờ. Quần áo được cất với băng phiến. Phết máu có hồng cầu hình cắn. Chẩn đoán và dặn dò?
++ Thiếu men G6PD; tránh băng phiến và thuốc oxy hóa :: Bé trai, Coombs âm, tiếp xúc chất oxy hóa.
+- Bất đồng Rh; tiêm anti-D cho em bé ngay lập tức :: Anti-D tiêm cho mẹ; Coombs phải dương.
+- Hồng cầu hình cầu di truyền; cắt lách sơ sinh :: Không gắn với băng phiến, không cắt lách sớm.
+- Vàng da sinh lý; chỉ cần phơi nắng mỗi sáng :: Tăng quá nhanh.
+! Băng phiến và bé trai: G6PD.
+?E4.3T
+Đặc điểm nào khẳng định vàng da sơ sinh là bệnh lý?
++ Xuất hiện trong 24 giờ đầu :: Luôn phải tìm tán huyết, nhiễm trùng.
+- Rõ nhất vào ngày thứ 3 :: Có thể là sinh lý.
+- Hết sau 10 ngày tuổi :: Phù hợp sinh lý.
+- Bilirubin gián tiếp chiếm ưu thế :: Có ở cả sinh lý và bệnh lý.
+! Ngày đầu mà vàng: có chuyện.
+?E5.4
+Bé 5 tuần, bú mẹ hoàn toàn, tăng 1,4 kg từ khi sinh, phân vàng, khám bình thường. Bilirubin toàn phần 10, trực tiếp 0,4 mg/dL, TSH bình thường, nước tiểu sạch. Xử trí?
++ Tiếp tục bú mẹ và theo dõi :: Vàng da sữa mẹ, lành tính.
+- Ngưng sữa mẹ vĩnh viễn :: Không cần, mất lợi ích.
+- Sinh thiết gan tìm nguyên nhân :: Trực tiếp thấp, phân vàng.
+- Thay máu dự phòng :: Dưới xa ngưỡng nguy hiểm.
+! Khỏe, phân vàng, trực tiếp thấp: cứ bú.
+?E6.4
+Bé 2 ngày tuổi, bất đồng Rh, đã chiếu đèn tích cực 6 giờ, bilirubin 17 → 19 mg/dL, thấp hơn ngưỡng thay máu 2 mg/dL. Chưa có dấu thần kinh. Thuốc nên thêm?
++ IVIG truyền tĩnh mạch :: Giảm tán huyết miễn dịch, tránh thay máu.
+- Vitamin K liều cao :: Dùng khi rối loạn đông máu.
+- Ceftriaxone dự phòng :: Đẩy bilirubin khỏi albumin.
+- Sắt tiêm tĩnh mạch :: Tán huyết không thiếu sắt.
+! Miễn dịch phá hồng cầu: chặn bằng IVIG.
+?E1.5
+Bé 16 ngày tuổi, đủ tháng, còn vàng da, bú chậm, khóc khàn, táo bón, thoát vị rốn, lưỡi to, da khô, phân vàng. Bilirubin trực tiếp 0,5 mg/dL. Chẩn đoán cần xác nhận ngay?
++ Suy giáp bẩm sinh :: Vàng da kéo dài kèm khóc khàn, táo bón, lưỡi to.
+- Teo đường mật ngoài gan :: Trực tiếp cao, phân bạc màu.
+- Vàng da do sữa mẹ :: Trẻ phải khỏe, bú tốt.
+- Hội chứng Gilbert :: Lành tính, không có các dấu này.
+! Vàng lâu, khàn, táo bón: đo TSH.
+
+#ID h19
+#GROUP sosinh
+#TITLE Bệnh não thiếu oxy – thiếu máu cục bộ
+#PNT Nhi khoa PNT tập 1, bài 19 (tr. 348–374)
+== OVERVIEW
+## Chuyện gì xảy ra trong não?
+- Ngạt quanh sinh → não thiếu oxy và máu. Hai đợt chết tế bào:
+- - **Pha 1**: ngay lúc ngạt, cạn năng lượng.
+- - **Pha tiềm ẩn 1–6 giờ**: não tạm hồi phục → **cửa sổ vàng để làm lạnh**.
+- - **Pha 2**: 6–72 giờ sau, chết tế bào muộn, co giật.
+- Nguyên nhân: nhau bong non, sa dây rốn, vỡ tử cung, mẹ sốc, đẻ khó, suy thai.
+## Bằng chứng ngạt
+- Khí máu **cuống rốn hoặc trong 60 phút**: **pH < 7,0** hoặc **thiếu kiềm ≥ 16**.
+- **Apgar ≤ 5 lúc 10 phút**, hoặc còn cần thông khí lúc 10 phút.
+- **Kèm** dấu bệnh não và tổn thương nhiều cơ quan. **Apgar thấp một mình không đủ** để chẩn đoán.
+## Phân độ Sarnat
+| | **I – nhẹ** | **II – vừa** | **III – nặng** |
+| Tri giác | **Kích thích**, quá tỉnh | **Li bì** | Hôn mê |
+| Trương lực | Bình thường, hơi tăng | **Giảm** | Mềm nhũn |
+| Phản xạ Moro, bú | Mạnh | **Yếu** | Mất |
+| Đồng tử | Giãn | **Co** | Bất thường, kém phản xạ |
+| Co giật | Không | **Hay có** | Ít thấy lâm sàng |
+| Kết cục | Tốt | 10–20% tử vong | 50–75% tử vong |
+## Làm lạnh điều trị
+- Đủ **3 điều kiện**: **≥ 36 tuần**, **dưới 6 giờ tuổi**, có bằng chứng ngạt **và** bệnh não **vừa hoặc nặng**.
+- Đích **33–34 °C (33,5)** trong **72 giờ**, làm ấm lại chậm 0,5 °C/giờ. Giảm tử vong hoặc di chứng khoảng 25%.
+- Chờ chuyển viện: **tắt nguồn sưởi**, đo nhiệt độ, **tránh nóng** (sốt làm não hại thêm).
+- Theo dõi khi lạnh: nhịp chậm, đông máu, tiểu cầu, da.
+## Hỗ trợ
+- SpO₂ 94–98%, tránh **dư oxy** và tránh **CO₂ thấp**. Huyết áp trung bình ≥ tuổi thai (mmHg).
+- **Đường huyết 4–7 mmol/L**; dịch hạn chế 40–60 mL/kg/ngày vì phù não, suy thận, SIADH.
+- **Co giật**: **phenobarbital 20 mg/kg**, thêm 10 mg/kg (tối đa 40); sau đó levetiracetam hoặc phenytoin.
+- Theo dõi **điện não biên độ (aEEG)**: về bình thường trong 24–48 giờ là dấu tốt. **MRI não ngày 4–7** để tiên lượng.
+- Cơ quan khác: **hoại tử ống thận cấp** hay gặp nhất, tim, gan, ruột, đông máu.
+>> Nhớ số **6 – 72 – 33,5**: bắt đầu trước 6 giờ, kéo dài 72 giờ, ở 33,5 °C.
+!! Trẻ kích thích run rẩy nhìn có vẻ "khỏe": Sarnat I có thể sang II trong 6 giờ, phải khám lại liên tục.
+== CORE
+- Cửa sổ vàng: **6 giờ đầu**.
+- Bằng chứng: pH < 7,0 hoặc thiếu kiềm ≥ 16, Apgar ≤ 5 lúc 10 phút.
+- Sarnat II: **li bì, giảm trương lực, co đồng tử, co giật**.
+- Làm lạnh khi **≥ 36 tuần, < 6 giờ, vừa – nặng**.
+- **33–34 °C trong 72 giờ**.
+- Không ủ quá ấm; sốt rất hại.
+- Co giật: **phenobarbital** đầu tay.
+- Tránh hạ đường huyết, dư oxy, CO₂ thấp.
+- Thận là cơ quan ngoài não hay bị nhất.
+- MRI ngày 4–7, aEEG giúp tiên lượng.
+!! Bẫy thi: Apgar 3 lúc **1 phút** không phải chẩn đoán ngạt gây bệnh não.
+== Q
+?P3
+Bé 39 tuần, nhau bong non, pH cuống rốn 6,88, Apgar 10 phút là 4. Hai giờ tuổi: li bì, giảm trương lực, Moro yếu, đồng tử co. Điều trị bảo vệ não nên bắt đầu ngay?
++ Làm lạnh toàn thân 33,5 °C trong 72 giờ :: ≥ 36 tuần, dưới 6 giờ, bệnh não vừa, có bằng chứng ngạt.
+- Ủ ấm tích cực lên 38 °C trong 24 giờ :: Nóng làm não tổn thương thêm.
+- Dexamethasone liều cao trong ba ngày :: Không có lợi, tăng nhiễm trùng.
+- Oxy 100% kéo dài để bù cho não :: Dư oxy tạo gốc tự do.
+! Trước 6 giờ: làm lạnh.
+?P4
+Bé 38 tuần ngạt, Sarnat II, sinh tại bệnh viện huyện, trung tâm làm lạnh cách 2 giờ. Hiện 1 giờ tuổi, 37,8 °C dưới đèn sưởi. Việc đúng khi chờ xe?
++ Tắt đèn sưởi, theo dõi nhiệt độ, chuyển sớm :: Bắt đầu tránh nóng ngay, đích làm lạnh trước 6 giờ.
+- Tăng nhiệt đèn sưởi vì trẻ sơ sinh dễ mất nhiệt :: Đang sốt, làm hại não.
+- Chờ đủ 24 giờ cho ổn định rồi mới chuyển đi :: Mất cửa sổ điều trị.
+- Ngâm nước đá để hạ xuống 30 °C thật nhanh :: Quá lạnh gây loạn nhịp, rối loạn đông máu.
+! Tắt sưởi là bước bảo vệ não đầu tiên.
+?P5
+Bé đủ tháng ngạt, 14 giờ tuổi, đang làm lạnh, giật mắt và đạp chân lặp lại, aEEG xác nhận co giật. Đường huyết 78 mg/dL, calci bình thường. Đã cho phenobarbital 20 mg/kg, vẫn giật. Bước tiếp?
++ Thêm phenobarbital 10 mg/kg, chuẩn bị levetiracetam :: Tổng có thể tới 40 mg/kg, rồi thuốc hàng hai.
+- Ngưng làm lạnh ngay vì lạnh là nguyên nhân gây co giật :: Co giật do tổn thương não, vẫn tiếp tục lạnh.
+- Dextrose 30% tiêm mạch nhanh cho chắc :: Đường huyết đủ; đậm đặc gây hại.
+- Carbamazepine qua ống thông dạ dày :: Hấp thu kém, không phải lựa chọn cấp cứu.
+! 20, thêm 10, thêm 10, rồi đổi thuốc.
+?P4
+Bé 33 tuần, ngạt nặng, pH 6,9, li bì. Gia đình đọc báo xin làm lạnh. Trả lời đúng?
++ Chưa áp dụng vì dưới 36 tuần, tập trung hỗ trợ :: Trẻ non dễ xuất huyết não, chưa chứng minh lợi ích.
+- Áp dụng như trẻ đủ tháng, 33,5 °C trong 72 giờ :: Ngoài chỉ định.
+- Áp dụng ở 30 °C vì trẻ non chịu lạnh tốt hơn :: Trẻ non chịu lạnh rất kém.
+- Áp dụng sau ngày thứ 7 khi trẻ đã ổn định :: Quá trễ, không có lợi.
+! Làm lạnh là của trẻ từ 36 tuần.
+?P5
+Bé đủ tháng ngạt Sarnat II, 20 giờ tuổi, tiểu 0,3 mL/kg/giờ, creatinine 1,8 mg/dL, Na 122, phù mi. HA trung bình 45 mmHg, tĩnh mạch chủ dưới căng. Dịch truyền nên thế nào?
++ Hạn chế 40–60 mL/kg/ngày, theo dõi natri :: Hoại tử ống thận cấp và SIADH; huyết áp đủ.
+- Truyền nhanh 20 mL/kg NaCl 0,9% ba lần :: Quá tải, phù não.
+- Tăng dextrose 5% lên 150 mL/kg/ngày :: Hạ natri nặng thêm.
+- Ngưng mọi dịch truyền trong 48 giờ liền :: Sẽ hạ đường huyết.
+! Thận ngạt, não phù: cho ít mà đủ đường.
+?E2.3T
+Khoảng thời gian hiệu quả nhất để bắt đầu làm lạnh?
++ Dưới 6 giờ tuổi :: Trong pha tiềm ẩn trước đợt chết tế bào thứ hai.
+- Từ 12 đến 24 giờ tuổi :: Đã sang pha hai.
+- Sau 72 giờ tuổi :: Không còn lợi ích.
+- Bất kỳ lúc nào trong tuần đầu :: Hiệu quả phụ thuộc thời gian.
+! Cửa sổ 6 giờ.
+?E3.4
+Bé đủ tháng ngạt, 3 giờ tuổi: mở mắt to, kích thích, run, Moro mạnh, trương lực bình thường, bú được, không co giật. Đánh giá và hướng đi?
++ Sarnat I, khám lại nhiều lần trong 6 giờ đầu :: Chưa đủ chỉ định lạnh, nhưng có thể nặng lên.
+- Sarnat III, làm lạnh và báo tiên lượng xấu :: Sarnat III hôn mê, mềm nhũn.
+- Sarnat II, làm lạnh ngay không cần tiêu chuẩn :: Sarnat II phải li bì, giảm trương lực.
+- Bình thường, cho xuất viện sau vài giờ :: Vẫn cần theo dõi ít nhất 24 giờ.
+! Quá tỉnh cũng là bất thường.
+?E4.4
+Bé sau ngạt, xét nghiệm nào cho thông tin tiên lượng não tốt nhất vào ngày thứ 5?
++ MRI não có chuỗi khuếch tán :: Thấy tổn thương nhân nền, đồi thị, chất trắng.
+- CT sọ không cản quang :: Nhiễm tia, độ nhạy kém.
+- X-quang sọ thẳng nghiêng :: Không thấy nhu mô não.
+- Apgar lúc 1 phút :: Không dự đoán được kết cục thần kinh.
+! Ngày 4–7: hỏi MRI.
+?E5.5
+Bé sinh thường, Apgar 3 lúc 1 phút, 8 lúc 5 phút, pH cuống rốn 7,22. Hai ngày sau bú kém dần, li bì, NH₃ 480 µmol/L, kiềm hô hấp. Người nhà nói "chắc do ngạt". Nhận định đúng?
++ Không phải ngạt; nghĩ rối loạn chu trình urê :: pH bình thường, khỏe rồi mới nặng, NH₃ rất cao.
+- Đúng là ngạt, vì Apgar phút đầu chỉ có 3 điểm :: Apgar 5 phút 8 và pH tốt loại trừ ngạt nặng.
+- Đúng là ngạt pha hai, cần phải làm lạnh ngay :: Không có bằng chứng ngạt, đã quá 6 giờ.
+- Vàng da nhân, cần phải thay máu cấp cứu ngay :: NH₃ cao không do bilirubin.
+! Khỏe rồi mới mê: tìm bệnh chuyển hóa.
+
+#ID h20
+#GROUP sosinh
+#TITLE Dị tật bẩm sinh ngoại khoa ở trẻ sơ sinh
+#PNT Nhi khoa PNT tập 1, bài 20 (tr. 375–399)
+== OVERVIEW
+## Bảng nhận diện nhanh
+| Dị tật | Dấu hiệu | Việc đầu tiên |
+| **Thoát vị hoành** (trái 80%) | Khó thở ngay, **bụng lõm**, tiếng ruột trong ngực | **Đặt nội khí quản**, ống dạ dày; **không bóp mask** |
+| **Teo thực quản** ± rò | **Sùi bọt cua**, sặc khi bú, **ống dạ dày cuộn lại** | Hút liên tục túi cùng, đầu cao |
+| **Teo tá tràng** | Ói **mật** sớm, bụng xẹp, **bóng đôi** | Ống dạ dày, tìm hội chứng **Down** |
+| **Teo hỗng – hồi tràng** | Ói mật, bụng chướng, nhiều mức nước hơi | Ống dạ dày, bù dịch |
+| **Ruột xoay bất toàn, xoắn ruột** | Trẻ khỏe **đột ngột ói mật**, tiêu máu, sốc | **Cấp cứu**: chụp cản quang trên, mổ |
+| **Hirschsprung** | **Chậm tiêu phân su > 48 giờ**, chướng, tháo phân khi thăm trực tràng | Sinh thiết trực tràng |
+| **Không hậu môn** | Khám là thấy; tìm đường rò | Phim chúc đầu hoặc nghiêng sau 12–24 giờ |
+| **Hẹp môn vị phì đại** | **3–6 tuần, ói vọt không mật**, đói háu, khối "ô-liu" | Sửa **kiềm chuyển hóa**, rồi mổ |
+## Hai kiểu hở thành bụng
+| | **Hở thành bụng** (gastroschisis) | **Thoát vị cuống rốn** (omphalocele) |
+| Vị trí | **Bên phải** rốn | **Ngay rốn** |
+| Túi bọc | **Không** | **Có** |
+| Đi kèm | Teo ruột (10–25%) | **Tim, trisomy 13–18–21, Beckwith-Wiedemann** |
+| Kết cục do | Tình trạng ruột | Dị tật phối hợp |
+- Cả hai: phủ **gạc ẩm, túi nhựa vô trùng**, giữ ấm, ống dạ dày, dịch, kháng sinh.
+## Vài điểm phải nhớ
+- **VACTERL**: cột sống, **hậu môn**, tim, **khí – thực quản**, thận, chi. Thấy một thì tìm các cái còn lại (siêu âm **tim, thận**).
+- Teo thực quản kiểu C (hay gặp nhất): đầu trên bít, **đầu dưới rò khí quản** → bụng có hơi. Bụng **không hơi**: teo đơn thuần.
+- **Hẹp môn vị**: kiềm chuyển hóa, **clo thấp, kali thấp**. Siêu âm: cơ dày **≥ 3–4 mm**, dài ≥ 15–16 mm. Đủ điều kiện mổ khi HCO₃⁻ < 26–30, clo > 100. Mổ trước khi sửa kiềm → **ngưng thở sau mổ**.
+- **Thoát vị hoành**: thở máy nhẹ tay, trị tăng áp phổi, **ổn định rồi mới mổ**.
+- **Hirschsprung**: thiếu tế bào hạch; viêm ruột là biến chứng chết người (sốt, chướng, tiêu lỏng hôi).
+>> Sơ sinh **ói xanh** là **ngoại khoa** cho đến khi chứng minh ngược lại.
+!! Trẻ khỏe bỗng ói mật và lả: có thể đang xoắn ruột, mỗi giờ mất thêm ruột.
+== CORE
+- **Ói mật ở sơ sinh = cấp cứu ngoại**.
+- Bụng lõm, khó thở: thoát vị hoành, **đặt ống, không bóp mask**.
+- Sùi bọt cua, ống dạ dày cuộn: teo thực quản.
+- **Bóng đôi**: teo tá tràng, tìm Down.
+- Ói vọt không mật 3–6 tuần: **hẹp môn vị**, kiềm giảm clo, **sửa dịch trước mổ**.
+- Phân su > 48 giờ: Hirschsprung, sinh thiết trực tràng.
+- Hở thành bụng: phải rốn, không túi. Thoát vị cuống rốn: có túi, nhiều dị tật.
+- VACTERL: siêu âm tim, thận.
+- Xoắn ruột: chụp cản quang trên, mổ khẩn.
+- Tim: khám tìm hậu môn ở mọi trẻ mới sinh.
+!! Bẫy thi: hẹp môn vị **không** phải mổ cấp cứu; cấp cứu là **sửa điện giải**.
+== Q
+?P3
+Bé trai 5 tuần, ói vọt sau mỗi lần bú, không mật, ói xong đòi bú ngay. Mắt trũng nhẹ, sờ khối tròn thượng vị phải. Khí máu và điện giải nào phù hợp?
++ pH 7,54; Cl 84; K 2,9 :: Mất HCl: kiềm giảm clo, giảm kali.
+- pH 7,21; Cl 112; K 3,1 :: Toan do tiêu chảy.
+- pH 7,18; Cl 90; K 6,4 :: Suy thượng thận hoặc suy thận.
+- pH 7,40; Cl 103; K 4,2 :: Bình thường.
+! Ói vọt: mất acid, thành kiềm.
+?P4
+Bé trai 6 tuần ói vọt không mật 10 ngày. Siêu âm: cơ môn vị dày 5 mm, dài 19 mm. pH 7,54, HCO₃⁻ 36, Cl 84. Kế hoạch đúng?
++ Truyền NaCl có kali, đủ chuẩn rồi mới mổ :: Kiềm chưa sửa dễ ngưng thở sau gây mê.
+- Mổ mở cơ môn vị ngay trong đêm nay :: Không phải cấp cứu ngoại, là cấp cứu nội.
+- Truyền bicarbonate rồi theo dõi thêm ngày :: Làm kiềm nặng hơn.
+- Cho atropin uống tại nhà và bú đặc hơn :: Trẻ đang mất nước, kiềm nặng.
+! Sửa máu trước, sửa môn vị sau.
+?P5
+Bé 9 ngày tuổi, bú tốt từ khi sinh, sáng nay ói xanh 3 lần, khóc thét rồi lả, bụng còn mềm, HA 48/25, phân có máu. Bước ưu tiên?
++ Hồi sức và mời ngoại khoa ngay, nghi xoắn ruột :: Ruột xoay bất toàn; ruột có thể chết trong vài giờ.
+- Sữa thủy phân và hẹn khám dị ứng đạm sữa :: Dị ứng không gây ói mật và sốc cấp.
+- Siêu âm môn vị rồi cho về vì bụng còn mềm :: Hẹp môn vị không ói mật.
+- Thụt tháo rồi sinh thiết trực tràng ngày mai :: Không nghĩ Hirschsprung khi trẻ đang sốc.
+! Khỏe – ói xanh – sốc: xoắn.
+?P4
+Bé đủ tháng 6 giờ tuổi, sùi bọt mép liên tục, tím khi cho bú. Ống thông dạ dày dừng ở 10 cm. X-quang: ống cuộn ở cổ, dạ dày có nhiều hơi. Loại dị tật?
++ Teo thực quản, đầu dưới rò vào khí quản :: Có hơi dạ dày nhờ đường rò; kiểu hay gặp nhất.
+- Teo thực quản đơn thuần, không có đường rò :: Bụng sẽ không có hơi.
+- Rò khí – thực quản kiểu chữ H :: Ống vẫn xuống được dạ dày.
+- Hẹp thực quản do trào ngược :: Không có ngay lúc sinh.
+! Ống cuộn, bụng có hơi: có rò dưới.
+?P5
+Bé vừa sinh có khối thoát vị ngay rốn, có túi bọc trong, chứa gan. Lưỡi to, nặng 4,3 kg, tạng to. Ngoài phủ gạc ẩm, cần làm gì ngay tại giường?
++ Đo đường huyết nhiều lần :: Hội chứng Beckwith-Wiedemann gây hạ đường huyết nặng.
+- Đo đường kính đồng tử nhiều lần :: Không liên quan.
+- Test mồ hôi tìm xơ nang :: Liên quan tắc ruột phân su.
+- Đẩy khối vào bụng thật nhanh :: Gây chèn ép khoang bụng.
+! Cuống rốn – lưỡi to – bé to: canh đường huyết.
+?E6.3T
+Dấu hiệu "bóng đôi" trên X-quang bụng sơ sinh gợi ý?
++ Teo tá tràng :: Hơi ở dạ dày và tá tràng, bên dưới không có hơi.
+- Hẹp môn vị phì đại :: Chỉ một bóng dạ dày lớn.
+- Bệnh Hirschsprung :: Đại tràng giãn, trực tràng ít hơi.
+- Viêm ruột hoại tử :: Hơi trong thành ruột.
+! Hai bong bóng, nhớ hỏi Down.
+?E1.4
+Bé 4 ngày tuổi, chưa tiêu phân su đến 60 giờ, chướng bụng, ói. Thăm trực tràng: bóng trực tràng rỗng, rút tay thì phân và hơi phun ra. Xét nghiệm xác định?
++ Sinh thiết hút trực tràng :: Không có tế bào hạch: Hirschsprung.
+- Đo TSH và FT4 :: Suy giáp gây táo bón nhưng không tháo phân.
+- Chụp thực quản cản quang :: Không liên quan.
+- Test hơi thở lactose :: Không dùng trong tình huống này.
+! Phân su trễ, rút tay phun phân: sinh thiết.
+?E2.4
+Bé trai mới sinh không có lỗ hậu môn, phân su ra qua nước tiểu. Siêu âm nào cần làm thêm để tìm dị tật đi kèm nguy hiểm?
++ Siêu âm tim và thận :: Nhóm VACTERL.
+- Siêu âm khớp háng đơn thuần :: Không ưu tiên.
+- Siêu âm tuyến giáp :: Không thuộc nhóm này.
+- Siêu âm mắt :: Không thuộc nhóm này.
+! Một chữ của VACTERL thì tìm các chữ còn lại.
+?E3.5
+Bé thoát vị hoành trái, 5 giờ tuổi, đang thở máy, SpO₂ tay 90%, chân 74%, HA trung bình 32, pH 7,18. Phụ huynh hỏi sao chưa mổ. Giải thích đúng?
++ Ổn định tăng áp phổi, huyết áp trước rồi mới mổ :: Vấn đề là phổi thiểu sản, mổ sớm không cứu được phổi.
+- Mổ ngay thì phổi trái sẽ nở ra bình thường tức thì :: Phổi thiểu sản không nở bình thường ngay.
+- Không mổ được nữa vì đã quá 4 giờ sau sinh :: Không có mốc như vậy.
+- Chờ đến 1 tuổi mới mổ vì trẻ còn quá nhỏ :: Phải mổ trong thời kỳ sơ sinh khi đã ổn.
+! Thoát vị hoành: cứu phổi trước, vá lỗ sau.
+
+#ID h21
+#GROUP sosinh
+#TITLE Loạn sản phế quản phổi
+#PNT Nhi khoa PNT tập 1, bài 21 (tr. 400–428)
+== OVERVIEW
+## Là gì?
+- Bệnh phổi mạn của trẻ **sinh < 32 tuần**, còn cần hỗ trợ hô hấp lúc **36 tuần tuổi hiệu chỉnh** (tuổi thai lúc sinh + tuần sau sinh) hoặc lúc xuất viện nếu sớm hơn.
+- Cơ chế: phổi chưa có phế nang bị hại bởi **oxy, áp lực, viêm** → ít phế nang (giảm 40–60%), mạch máu phổi thưa.
+| Độ (Jensen 2019) | Hỗ trợ lúc 36 tuần |
+| Không | Thở khí trời |
+| **1 – nhẹ** | Cannula **≤ 2 L/phút** |
+| **2 – vừa** | Cannula **> 2 L/phút**, CPAP, thở không xâm lấn |
+| **3 – nặng** | **Thở máy xâm lấn** |
+## Nguy cơ
+- **Cực non < 28 tuần** là số một (sinh 22–25 tuần: trên một nửa bị). Thêm: thở máy lâu, FiO₂ cao, viêm màng ối, nhiễm trùng, **còn ống động mạch**, thai chậm tăng trưởng, dinh dưỡng kém.
+## Lâm sàng
+- Thở nhanh, co lõm, **lệ thuộc oxy**, khò khè, chậm lớn, "cơn tím" khi kích thích.
+- X-quang: thâm nhiễm mô kẽ, ứ khí, xẹp phổi loang lổ, có bóng khí.
+- Khí máu: **CO₂ cao mạn, thận bù giữ bicarbonate**.
+- **Siêu âm tim định kỳ**: tìm **tăng áp phổi**, biến chứng làm tăng tử vong nhiều nhất.
+## Phòng là chính
+- **Corticoid cho mẹ** trước sinh; **CPAP sớm**, surfactant ít xâm lấn, thể tích khí nhỏ, rút ống sớm.
+- **SpO₂ 90–95%** (sau khi đã loạn sản: 92–95% để tránh tăng áp phổi).
+- **Caffeine sớm** (tấn công 20 mg/kg, duy trì 5–10). **Sữa mẹ**. Vitamin A chọn lọc.
+## Điều trị
+- **Dinh dưỡng**: năng lượng cao 120–150 kcal/kg/ngày, đạm 3–4 g/kg/ngày; hạn chế dịch vừa phải.
+- **Lợi tiểu** (furosemide, thiazide, spironolactone) khi ứ dịch; coi chừng hạ kali, sỏi thận.
+- **Dexamethasone liều thấp** (phác đồ DART, tổng 0,89 mg/kg trong 10 ngày) sau **7–14 ngày tuổi** khi **không cai được máy**; tránh dùng rất sớm liều cao vì hại não.
+- Giãn phế quản khi có co thắt. Tăng áp phổi: oxy, sildenafil.
+## Theo dõi
+- 2 năm đầu hay nhập viện lại vì **RSV**: tiêm **nirsevimab** (hoặc palivizumab mỗi tháng), tiêm cúm, tránh khói thuốc.
+- Khám phát triển, thính lực, chức năng phổi khi lớn.
+>> "**36 tuần còn cần hỗ trợ**" = loạn sản phế quản phổi.
+!! Phòng tốt nhất bắt đầu từ mẹ: **corticoid trước sinh**.
+== CORE
+- Chẩn đoán lúc **36 tuần tuổi hiệu chỉnh** ở trẻ sinh **< 32 tuần**.
+- Độ 1: ≤ 2 L/phút; độ 2: > 2 L/phút hoặc không xâm lấn; độ 3: thở máy.
+- Nguy cơ lớn nhất: **cực non**.
+- Tổn thương do **oxy + áp lực + viêm**.
+- Phòng: CPAP sớm, caffeine, SpO₂ 90–95%, sữa mẹ.
+- **Tăng áp phổi**: siêu âm tim định kỳ.
+- Dexamethasone liều thấp khi không cai được máy, sau tuần đầu.
+- Dinh dưỡng năng lượng cao.
+- Phòng **RSV**: nirsevimab.
+- Bicarbonate cao là do thận bù CO₂ mạn.
+!! Bẫy thi: không chẩn đoán bệnh này lúc 28 ngày tuổi theo định nghĩa mới, mà lúc **36 tuần**.
+== Q
+?P3
+Bé sinh 26 tuần, nay 10 tuần tuổi (36 tuần hiệu chỉnh), đang thở cannula 1 L/phút FiO₂ 25%. Xếp loại theo Jensen?
++ Loạn sản phế quản phổi độ 1 :: Cannula ≤ 2 L/phút.
+- Loạn sản phế quản phổi độ 2 :: Phải trên 2 L/phút hoặc CPAP.
+- Loạn sản phế quản phổi độ 3 :: Phải thở máy xâm lấn.
+- Không loạn sản phế quản phổi :: Vẫn cần hỗ trợ oxy.
+! Hai lít là ranh giới.
+?P4
+Bé sinh 25 tuần, 5 tuần tuổi, thở máy từ đầu, FiO₂ 0,5, ba lần rút ống đều thất bại. Không nhiễm trùng, ống động mạch đã đóng, đã caffeine. Thuốc cân nhắc giúp rút ống?
++ Dexamethasone liều thấp ngắn ngày :: Sau 7–14 ngày tuổi, còn lệ thuộc máy.
+- Hydrocortisone liều cao từ ngày đầu tiên :: Thời điểm sớm liều cao hại não, ruột.
+- Indomethacin liều nhắc lại :: Ống động mạch đã đóng.
+- Kháng sinh phổ rộng kéo dài :: Không có nhiễm trùng.
+! Kẹt với máy: DART.
+?P5
+Bé loạn sản phế quản phổi độ 2, 4 tháng tuổi, tăng nhu cầu oxy từ từ, phù, gan to, T2 mạnh, không sốt, X-quang không thêm đám mờ. Việc cần làm trước?
++ Siêu âm tim tìm tăng áp phổi :: Biến chứng nguy hiểm nhất, giải thích suy tim phải.
+- Nội soi phế quản tìm dị vật :: Không có khởi phát đột ngột.
+- Giảm oxy còn SpO₂ 85% để tránh độc oxy :: Thiếu oxy làm tăng áp phổi nặng thêm.
+- Tăng dịch lên 200 mL/kg/ngày cho mau lớn :: Quá tải, phù phổi.
+! Loạn sản mà gan to: nhìn thất phải.
+?P4
+Mẹ của bé loạn sản phế quản phổi sắp xuất viện vào đầu mùa mưa hỏi cách tránh nhập viện lại. Biện pháp có bằng chứng tốt nhất?
++ Tiêm kháng thể kháng RSV, tiêm cúm cho cả nhà :: RSV là lý do nhập viện hàng đầu.
+- Amoxicillin dự phòng mỗi ngày trong suốt một năm :: Không ngừa được virus, tạo kháng thuốc.
+- Khí dung kháng sinh hằng tuần tại phòng khám :: Không có lợi ích.
+- Kiêng ra ngoài và ngưng hết lịch tiêm chủng :: Tiêm chủng càng phải đúng lịch.
+! Chặn RSV ở cửa nhà.
+?P5
+Bé loạn sản phổi 5 tháng tuổi khỏe: pH 7,38, PaCO₂ 58, HCO₃⁻ 34, SpO₂ 94%. Hôm nay thở nhanh, pH 7,22, PaCO₂ 82, HCO₃⁻ 34. Diễn giải đúng?
++ Suy hô hấp cấp trên nền toan hô hấp mạn đã bù :: CO₂ tăng thêm mà bicarbonate chưa kịp tăng.
+- Vẫn như nền, không cần phải can thiệp gì thêm :: pH tụt nghĩa là mất bù.
+- Kiềm chuyển hóa do lợi tiểu là vấn đề chính :: pH đang toan.
+- Toan chuyển hóa cấp do nhiễm khuẩn huyết nặng :: Bicarbonate không giảm.
+! So với khí máu nền của chính bé.
+?E4.3T
+Thời điểm chẩn đoán và phân độ loạn sản phế quản phổi theo định nghĩa hiện nay?
++ 36 tuần tuổi hiệu chỉnh :: Hoặc lúc xuất viện nếu sớm hơn.
+- 7 ngày sau sinh :: Quá sớm, còn bệnh màng trong.
+- 28 tuần tuổi hiệu chỉnh :: Chưa đủ thời gian đánh giá.
+- 1 tuổi tính theo ngày sinh :: Quá muộn.
+! Ba mươi sáu tuần.
+?E5.4
+Bé 27 tuần, ngày tuổi thứ 2, đang CPAP. Biện pháp nào vừa giảm ngưng thở vừa giảm loạn sản phế quản phổi?
++ Caffeine citrate :: Dùng sớm giúp rút ngắn thời gian thở máy.
+- Theophylline khí dung :: Không có dạng dùng này cho mục đích đó.
+- Furosemide mỗi ngày :: Không phòng được bệnh, mất điện giải.
+- Salbutamol khí dung :: Không phòng được bệnh.
+! Caffeine: một thuốc hai việc.
+?E6.5
+Bệnh viện muốn giảm loạn sản phế quản phổi ở trẻ < 30 tuần. Gói nào hợp lý nhất?
++ Corticoid cho mẹ, CPAP sớm, caffeine, SpO₂ 90–95% :: Giảm tổn thương do áp lực và oxy ở mọi khâu.
+- Đặt ống thường quy, thể tích lớn, SpO₂ 98–100% :: Cả ba đều gây hại phổi.
+- Dexamethasone liều cao cho mọi trẻ từ giờ đầu tiên :: Tăng bại não, thủng ruột.
+- Hạn chế dinh dưỡng để phổi khỏi phải làm việc nhiều :: Thiếu dinh dưỡng làm phổi kém phát triển.
+! Nhẹ tay từ phút đầu.
+
+#ID h22
+#GROUP sosinh
+#TITLE Dinh dưỡng cho trẻ sơ sinh
+#PNT Nhi khoa PNT tập 1, bài 22 (tr. 429–455)
+== OVERVIEW
+## Trẻ nhỏ hay lớn so với tuổi thai?
+- **Nhỏ so với tuổi thai (SGA)**: cân < bách phân vị 10. **Lớn (LGA)**: > 90. Cả hai đều dễ **hạ đường huyết**.
+- Sụt cân sinh lý: đủ tháng **≤ 10%**, lấy lại cân lúc **10–14 ngày**.
+## Dịch
+| Ngày tuổi | Nhu cầu chung |
+| 1 | **60–80 mL/kg** (trẻ < 1.000 g cần nhiều hơn vì mất nước qua da) |
+| 2–6 | Tăng 10–20 mL/kg mỗi ngày |
+| Từ tuần 2 | **150–160 mL/kg** |
+- Đủ dịch: nước tiểu **1–3 mL/kg/giờ**, natri bình thường, sụt cân đúng mức. Natri tăng + sụt cân nhiều = thiếu nước.
+- Ngày đầu chưa cần natri, kali; thêm từ ngày 2 khi đã tiểu.
+## Năng lượng và chất
+| | Tĩnh mạch | Đường ruột (trẻ non) |
+| Năng lượng | 90–110 kcal/kg | **110–135 (tới 150) kcal/kg** |
+| **Đạm** | Bắt đầu ngay **2–3**, tới 3,5–4 g/kg | 3,5–4,5 g/kg |
+| **Đường** | GIR **4–6**, tối đa 10–12 mg/kg/phút | |
+| **Mỡ** | 1–2, tới 3 g/kg (triglyceride < 200 mg/dL) | |
+- **Tính GIR** = (% đường × tốc độ mL/kg/ngày) ÷ 144. Ví dụ dextrose 10%, 60 mL/kg/ngày → **khoảng 4**.
+- Đường **> 12,5%** phải truyền **tĩnh mạch trung tâm**.
+- Biến chứng nuôi tĩnh mạch: nhiễm trùng catheter, **ứ mật**, rối loạn điện giải. Cho ăn ruột càng sớm càng tốt.
+## Sữa
+- Thứ tự ưu tiên: **sữa của chính mẹ → sữa mẹ hiến tặng thanh trùng → sữa công thức** (loại cho trẻ non).
+- **Tập ăn tối thiểu** 10–20 mL/kg/ngày từ ngày đầu; tăng 20–30 mL/kg/ngày.
+- **Bổ sung chất tăng cường (HMF)** vào sữa mẹ cho trẻ **< 1.500 g**, khi ăn được khoảng 80–100 mL/kg/ngày.
+- **< 34 tuần**: chưa phối hợp bú – nuốt – thở → ăn **qua ống**.
+- Dấu không dung nạp đáng lo: chướng bụng, dịch **xanh**, máu trong phân.
+## Vitamin và khoáng
+- **Vitamin K** lúc sinh. **Vitamin D 400 đơn vị/ngày** từ những ngày đầu cho trẻ bú mẹ.
+- **Sắt 2–4 mg/kg/ngày** từ 2–4 tuần tuổi cho trẻ non; trẻ đủ tháng bú mẹ: 1 mg/kg/ngày từ 4 tháng.
+- **Bệnh xương ở trẻ non**: calci – phospho thiếu, phosphatase kiềm tăng.
+## Hạ đường huyết sơ sinh
+- Nguy cơ: **mẹ tiểu đường, SGA, LGA, non tháng, ngạt**. Cho bú trong 1 giờ đầu, thử sau 30 phút.
+- **Có triệu chứng**: **dextrose 10% 2 mL/kg** tĩnh mạch, rồi truyền GIR 6–8.
+>> Chia 144 để ra GIR; dextrose 10% ở 60 mL/kg là "**bốn**".
+!! Không tiêm dextrose 30% cho trẻ sơ sinh: quá đậm, hại mạch và não.
+== CORE
+- Dịch ngày 1: **60–80 mL/kg**; sau tuần đầu 150.
+- **GIR = % × mL/kg/ngày ÷ 144**, bắt đầu 4–6.
+- Đường > 12,5%: đường **trung tâm**.
+- Đạm cho **ngay ngày đầu**.
+- Sữa mẹ là số một; HMF khi < 1.500 g.
+- **< 34 tuần: ăn qua ống**.
+- Tăng ăn 20–30 mL/kg/ngày.
+- Vitamin D 400 đơn vị, sắt 2–4 mg/kg cho trẻ non.
+- Hạ đường có triệu chứng: **D10% 2 mL/kg**.
+- Nuôi tĩnh mạch lâu: ứ mật, nhiễm trùng catheter.
+!! Bẫy thi: sụt 7% cân nặng ngày 3 ở trẻ đủ tháng là **bình thường**.
+== Q
+?P3
+Bé 1.500 g ngày đầu được truyền dextrose 10% 80 mL/kg/ngày. Tốc độ truyền đường (GIR) là bao nhiêu mg/kg/phút?
++ Khoảng 5,6 :: 10 × 80 ÷ 144.
+- Khoảng 0,8 :: Thiếu nhiều, sẽ hạ đường huyết.
+- Khoảng 8,0 :: Tương ứng 115 mL/kg/ngày.
+- Khoảng 11,5 :: Tương ứng 165 mL/kg/ngày.
+! Nhân rồi chia 144.
+?P4
+Bé đủ tháng 4,4 kg, mẹ tiểu đường, 2 giờ tuổi, run, bú kém, đường huyết 24 mg/dL. Xử trí?
++ Dextrose 10% 2 mL/kg tĩnh mạch rồi truyền tiếp :: Có triệu chứng thì phải cho đường tĩnh mạch.
+- Cho bú rồi thử lại đường huyết sau 4 giờ :: Chỉ dành cho trẻ không triệu chứng, và thử lại sớm hơn.
+- Dextrose 30% 5 mL/kg tiêm mạch thật nhanh :: Quá đậm, hạ đường dội ngược.
+- Insulin liều thấp vì mẹ có tiểu đường :: Bé đang thừa insulin.
+! Run và 24: đường tĩnh mạch ngay.
+?P5
+Bé 27 tuần 900 g, ngày 3, dịch 80 mL/kg/ngày, sụt 14% cân, tiểu 0,6 mL/kg/giờ, Na 156, nằm giường sưởi. Điều chỉnh đúng?
++ Tăng dịch, tăng độ ẩm lồng ấp :: Mất nước qua da rất lớn ở trẻ cực nhẹ cân.
+- Thêm natri vào dịch vì đang bị mất muối :: Natri cao do thiếu nước, không phải thiếu muối.
+- Furosemide để tăng lượng nước tiểu :: Làm thiếu nước nặng hơn.
+- Giữ nguyên vì trẻ non sụt cân là sinh lý :: Sụt 14% kèm natri cao là quá mức.
+! Natri cao, sụt cân: da đang uống nước.
+?P4
+Bé 30 tuần 1.300 g, 10 ngày tuổi, đang ăn sữa mẹ qua ống 100 mL/kg/ngày, dung nạp tốt, tăng cân 6 g/kg/ngày. Việc nên làm?
++ Thêm chất tăng cường vào sữa mẹ, tiếp tục tăng ăn :: Sữa mẹ đơn thuần thiếu đạm, calci, phospho cho trẻ < 1.500 g.
+- Đổi hết sang sữa công thức vì sữa mẹ quá loãng :: Mất tác dụng bảo vệ ruột.
+- Giữ nguyên vì sữa mẹ luôn đủ cho mọi trẻ sinh non :: Tăng cân dưới đích 15–20 g/kg/ngày.
+- Ngưng ăn, chuyển về nuôi tĩnh mạch hoàn toàn :: Trẻ đang dung nạp tốt.
+! Sữa mẹ cộng thêm "bột tăng cường".
+?P5
+Bé 32 tuần 5 tuần tuổi, nuôi tĩnh mạch từ đầu vì mổ ruột, ăn ruột được 10%. Nay vàng da, bilirubin trực tiếp 4,2 mg/dL, phân còn vàng nhạt, siêu âm có túi mật bình thường. Hướng xử trí?
++ Tăng ăn đường ruột, giảm lipid đậu nành :: Ứ mật do nuôi tĩnh mạch kéo dài.
+- Mổ Kasai cấp cứu ngay trong tuần này :: Túi mật bình thường, có nguyên nhân rõ.
+- Tăng gấp đôi lipid tĩnh mạch cho mau lớn :: Làm ứ mật nặng hơn.
+- Chiếu đèn liên tục ba ngày :: Không có tác dụng với bilirubin trực tiếp.
+! Ruột ăn thì gan khỏe.
+?E1.3T
+Trẻ thường phối hợp được bú – nuốt – thở từ tuổi thai nào?
++ Khoảng 34 tuần :: Trước đó ăn qua ống.
+- Khoảng 26 tuần :: Mới có động tác mút không phối hợp.
+- Khoảng 28 tuần :: Chưa phối hợp được.
+- Khoảng 40 tuần :: Đã được từ trước đó nhiều tuần.
+! 34 tuần: hết ống, tập bú.
+?E2.4
+Bé 1.100 g cần dextrose 15% để giữ đường huyết, hiện chỉ có đường truyền ở mu bàn tay. Quyết định?
++ Đặt đường tĩnh mạch trung tâm :: Trên 12,5% dễ gây hoại tử da khi thoát mạch.
+- Truyền ngay qua ven mu tay :: Nguy cơ hoại tử mô.
+- Pha thêm kali rồi truyền ven ngoại biên :: Càng kích ứng.
+- Cho uống dextrose 15% qua ống mỗi giờ :: Áp lực thẩm thấu cao hại ruột.
+! Trên 12,5: đi đường lớn.
+?E3.5
+Bé đủ tháng 3 ngày tuổi, bú mẹ 9 lần/ngày, sụt 6% cân, tiểu 4 lần, phân chuyển vàng, bú nuốt nghe rõ. Bà nội muốn dặm sữa công thức vì "bé sụt cân". Tư vấn đúng?
++ Tiếp tục bú mẹ theo nhu cầu, cân lại sau vài ngày :: Sụt dưới 10%, bú và tiểu tốt là bình thường.
+- Dặm sữa công thức sau mỗi cữ cho đủ cân nhanh :: Làm giảm sữa mẹ, không cần thiết.
+- Cho uống thêm nước đường giữa hai cữ bú trong ngày :: Giảm bú, tăng vàng da.
+- Nhập viện truyền dịch vì đã sụt 6% :: Không có dấu mất nước.
+! Dưới 10%, tiểu đều, phân vàng: yên tâm.
+
+#ID h23
+#GROUP sosinh
+#TITLE Tăng áp phổi tồn tại ở trẻ sơ sinh
+#PNT Nhi khoa PNT tập 1, bài 23 (tr. 456–466)
+== OVERVIEW
+## Chuyện gì xảy ra?
+- Bình thường: thở nhịp đầu → **kháng lực phổi giảm**, kẹp rốn → kháng lực hệ thống tăng → máu lên phổi.
+- Ở bệnh này kháng lực phổi **không giảm** → máu đi tắt **phải sang trái** qua **lỗ bầu dục và ống động mạch** → tím nặng dù phổi có oxy.
+- Tần suất 1–2/1.000, chủ yếu trẻ **đủ tháng, già tháng**.
+| Nhóm nguyên nhân | Ví dụ |
+| Mạch phổi co thắt (hay gặp) | **Hít phân su**, viêm phổi, nhiễm trùng, ngạt, bệnh màng trong |
+| Mạch phổi dày sẵn | Vô căn; mẹ dùng **NSAID** cuối thai kỳ (đóng ống sớm) |
+| Mạch phổi ít | **Thoát vị hoành**, thiểu sản phổi |
+## Nhận ra
+- Tím **trong 24 giờ đầu**, tím **không tương xứng** với X-quang, **SpO₂ dao động mạnh khi khóc, hút đàm**.
+- **SpO₂ tay phải cao hơn chân > 5–10%** (nếu máu đi qua ống động mạch; nếu chỉ qua lỗ bầu dục thì không lệch).
+- T2 mạnh, âm thổi hở ba lá.
+- **Siêu âm tim** là tiêu chuẩn: đo áp lực phổi, chiều shunt, và **loại tim bẩm sinh tím**.
+| | **Tăng áp phổi tồn tại** | **Tim bẩm sinh tím** |
+| Oxy 100% | Có thể tăng một phần, dao động | PaO₂ thường không tăng, < 100 |
+| Bóng tim | Bình thường | Có thể to |
+| Âm thổi, mạch | Âm thổi nhẹ | Thổi ≥ 3/6, mạch tay – chân khác nhau |
+- **Chỉ số oxy hóa (OI)** = áp lực đường thở trung bình × FiO₂ × 100 ÷ PaO₂. **> 15–25**: nặng; **> 40**: cân nhắc ECMO.
+## Điều trị
+- **Ít kích thích**, an thần, giữ ấm; sửa hạ đường, hạ calci, toan, đa hồng cầu.
+- Oxy và thông khí **nhẹ tay**: SpO₂ sau ống khoảng **91–97%**, PaCO₂ 40–50, pH 7,30–7,40. Không cố tăng thông khí làm kiềm máu.
+- **Giữ huyết áp hệ thống**: dịch 10 mL/kg, dopamine, noradrenalin, milrinone khi co bóp kém.
+- **NO hít 20 ppm**: thuốc giãn mạch phổi chọn lọc, đầu tay khi OI ≥ 20–25. Theo dõi **methemoglobin**, giảm từ từ.
+- Thêm: sildenafil, surfactant khi có bệnh phổi. Kháng trị: **ECMO**.
+- **NO không dùng** khi tim bẩm sinh có tuần hoàn hệ thống lệ thuộc ống (thiểu sản tim trái); thoát vị hoành thì lợi ích hạn chế.
+## Kết cục
+- Tử vong còn khoảng 10–15%. 20–46% trẻ sống bị **giảm thính lực**, chậm phát triển → theo dõi lâu dài.
+>> "**Tay hồng hơn chân**" = máu đi tắt qua ống động mạch.
+!! Mỗi lần hút đàm hay chọc ven có thể gây cơn tím: gom thủ thuật, làm nhẹ.
+== CORE
+- Kháng lực phổi **không giảm** sau sinh → shunt **phải – trái**.
+- Trẻ đủ, già tháng; **hít phân su** hay gặp.
+- SpO₂ tay phải > chân; tím dao động khi kích thích.
+- Chẩn đoán: **siêu âm tim**.
+- Điều trị: ít kích thích, oxy vừa đủ, **giữ huyết áp**.
+- Thuốc chọn lọc: **NO hít 20 ppm**.
+- OI > 25: NO; **> 40: ECMO**.
+- Tránh toan, thiếu oxy, hạ thân nhiệt vì làm co mạch phổi.
+- Mẹ dùng NSAID cuối thai kỳ là nguy cơ.
+- Theo dõi **thính lực** về sau.
+!! Bẫy thi: SpO₂ tay và chân **bằng nhau** không loại trừ (shunt qua lỗ bầu dục).
+== Q
+?P3
+Bé trai 41 tuần, ối xanh, 5 giờ tuổi, SpO₂ tay phải 94%, chân 82%, tím sâu khi hút đàm rồi hồi phục chậm. Siêu âm tim: cấu trúc bình thường, shunt phải – trái qua ống động mạch. Chẩn đoán?
++ Tăng áp phổi tồn tại sơ sinh :: Lệch tay – chân, dao động, tim cấu trúc bình thường.
+- Hoán vị đại động mạch :: Siêu âm cấu trúc bất thường.
+- Khó thở nhanh thoáng qua :: Không tím nặng, không lệch SpO₂.
+- Hẹp eo động mạch chủ :: Siêu âm sẽ thấy hẹp, mạch bẹn yếu.
+! Tay hồng hơn chân, tim bình thường.
+?P4
+Bé 40 tuần tăng áp phổi nặng, thở máy áp lực trung bình 16 cmH₂O, FiO₂ 1,0, PaO₂ 50 mmHg, HA ổn. Chỉ số oxy hóa và thuốc đầu tay?
++ 32; khí NO hít 20 ppm :: 16 × 100 ÷ 50; trên 25 là chỉ định.
+- 8; chỉ cần tăng oxy cannula :: Tính sai, trẻ rất nặng.
+- 32; nitroprusside tĩnh mạch :: Giãn cả mạch hệ thống, tụt huyết áp.
+- 50; ngưng máy thở để đánh giá :: Tính sai và nguy hiểm.
+! Áp lực × FiO₂ × 100 ÷ PaO₂.
+?P5
+Bé tăng áp phổi đang thở NO, HA trung bình 32 mmHg (thai 40 tuần), SpO₂ chân giảm dần từ 88% còn 75%, phổi thông khí tốt. Can thiệp hợp lý nhất?
++ Nâng huyết áp bằng dịch 10 mL/kg và vận mạch :: Huyết áp hệ thống thấp hơn phổi làm shunt tăng.
+- Tăng NO lên 80 ppm và giữ nguyên huyết áp :: Không thêm lợi ích, tăng methemoglobin.
+- Tăng thông khí để PaCO₂ xuống còn 20 mmHg :: Giảm máu não, tổn thương phổi.
+- Furosemide liều cao để giảm gánh cho tim :: Tụt huyết áp thêm.
+! Kéo bên trái lên thì máu thôi đi tắt.
+?P4
+Bé đủ tháng thở NO 48 giờ, SpO₂ máy đo 86% dù PaO₂ 130 mmHg, da xám. Xét nghiệm cần làm?
++ Đo methemoglobin máu :: Tác dụng phụ của NO; SpO₂ thấp mà PaO₂ cao.
+- Đo amoniac máu :: Không liên quan.
+- Cấy dịch não tủy :: Không giải thích được chênh lệch này.
+- Định lượng G6PD thường quy :: Chỉ cần xem trước khi cho xanh methylen.
+! PaO₂ đẹp, SpO₂ xấu: methemoglobin.
+?P5
+Bé 6 giờ tuổi, tím, sốc, mạch bẹn không bắt được, gan to, toan nặng. Siêu âm: thiểu sản tim trái, ống động mạch đang đóng. Bác sĩ định cho thở NO "vì tím". Đánh giá đúng?
++ Không dùng NO; cần prostaglandin E1 :: Tuần hoàn hệ thống lệ thuộc ống; giãn mạch phổi làm sốc nặng hơn.
+- Dùng NO vì mọi trẻ tím đều có lợi :: Có thể giết trẻ trong trường hợp này.
+- Dùng NO kèm oxy 100% để đóng ống :: Đóng ống là chết.
+- Dùng sildenafil thay thế cho NO :: Cũng giãn mạch phổi, có hại.
+! Tim trái không bơm: giữ ống, đừng giãn phổi.
+?E4.3T
+Mẹ dùng thuốc nào cuối thai kỳ làm tăng nguy cơ tăng áp phổi tồn tại ở con?
++ Thuốc kháng viêm không steroid :: Làm ống động mạch đóng sớm trong bụng mẹ.
+- Paracetamol liều thông thường :: Không phải yếu tố nguy cơ đã biết rõ.
+- Acid folic :: Phòng dị tật ống thần kinh.
+- Viên sắt :: Không liên quan.
+! Ibuprofen cuối thai kỳ: đóng nhầm ống.
+?E5.4
+Bé tăng áp phổi đang ổn, mỗi lần chăm sóc lại tím SpO₂ 60%. Cách chăm sóc nên thay đổi?
++ Gom thủ thuật, giảm tiếng ồn, an thần đủ :: Kích thích làm co mạch phổi.
+- Hút đàm mỗi giờ để đường thở luôn sạch :: Càng kích thích nhiều cơn tím.
+- Tắm và cân mỗi ngày như trẻ khỏe :: Tăng tiêu thụ oxy, hạ nhiệt.
+- Lấy máu động mạch mỗi 30 phút :: Kích thích, mất máu.
+! Để bé yên.
+?E6.5
+Bé tăng áp phổi do hít phân su, sau 24 giờ thở NO và máy tần số cao, OI 46 trong nhiều giờ, siêu âm tim bình thường, não bình thường, 40 tuần 3,4 kg. Bước tiếp?
++ Chuyển trung tâm ECMO :: OI > 40 kéo dài, bệnh hồi phục được, đủ cân và tuổi thai.
+- Ngưng hết hỗ trợ vì tiên lượng tử vong chắc chắn :: ECMO cứu được phần lớn.
+- Tăng PEEP lên 20 cmH₂O :: Gây tràn khí, giảm máu về tim.
+- Chờ thêm 5 ngày với phác đồ hiện tại :: Tử vong cao khi trì hoãn.
+! Trên 40 mà bệnh hồi phục được: ECMO.

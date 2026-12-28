@@ -1,0 +1,583 @@
+#ID gout
+#GROUP cxk
+#TITLE Gút và giả gút
+#PNT Điều trị Nội khoa, bài 33 (tr. 608–614); Triệu chứng & Bệnh học Tập 2, bài 59 (từ tr. 371)
+#FA Step 2 CK 11e, chương Musculoskeletal, PDF tr. 498–502
+== OVERVIEW
+## Cơ chế và yếu tố nguy cơ
+- Lắng đọng **tinh thể monosodium urate**. Tăng sản xuất hoặc giảm thải (90%). Chỉ khoảng 5–10% người tăng acid uric bị gút.
+- Yếu tố: nam, mãn kinh, béo phì, bệnh thận, **thiazide, furosemide, aspirin liều thấp, cyclosporine**, rượu bia, hải sản, nội tạng, fructose, ly giải u.
+## Đợt gút cấp
+- Đột ngột ban đêm, **khớp bàn ngón chân cái (podagra)**, đỏ, sưng, đau tối đa trong 24 giờ; tự hết sau 7–14 ngày.
+- **Chọc dịch khớp** là chuẩn: tinh thể **hình kim, lưỡng chiết âm mạnh**; bạch cầu 2.000–50.000. ==Luôn nhuộm Gram, cấy để loại trừ nhiễm khuẩn khi nghi ngờ==.
+- **Acid uric có thể bình thường trong cơn cấp** (30–40%). X-quang mạn: xói mòn bờ nhô, tophi. Siêu âm: dấu đường đôi; CT năng lượng kép.
+| | Gút | Giả gút (CPPD) | Nhiễm khuẩn |
+| Tinh thể | Kim, lưỡng chiết **âm** | **Thoi, dương** | Không |
+| Khớp | Bàn ngón chân 1 | **Gối**, cổ tay | Gối |
+| X-quang | Xói mòn, tophi | **Vôi hóa sụn** | Bình thường lúc đầu |
+| Bạch cầu dịch | 2.000–50.000 | 2.000–50.000 | > 50.000 |
+- CPPD ở người trẻ: tìm **cường cận giáp, nhiễm sắt**, hạ magie.
+## Điều trị cơn cấp (càng sớm càng tốt)
+- **NSAID** (naproxen, indomethacin) 5–7 ngày; **colchicine 1 mg rồi 0,5 mg sau 1 giờ** (hiệu quả trong 24–36 giờ đầu); **corticoid** (prednisone 0,5 mg/kg/ngày 5–10 ngày hoặc tiêm khớp).
+- **Suy thận, suy tim, loét, dùng kháng đông: ưu tiên corticoid**. Colchicine: giảm liều khi suy thận, tránh với **clarithromycin, cyclosporine** (ức chế CYP3A4/P-gp).
+## Hạ acid uric – ai cần
+- **Tophi**; tổn thương xương; **≥ 2 cơn/năm**; hoặc cơn đầu có CKD ≥ G3, acid uric > 9 mg/dL, sỏi niệu. **Không điều trị tăng acid uric không triệu chứng**.
+- **Allopurinol** bắt đầu ≤ 100 mg (suy thận 50 mg), tăng dần, đích **< 6 mg/dL** (< 5 nếu tophi). Có thể bắt đầu trong cơn cấp nếu có kháng viêm kèm; đang dùng thì **không ngưng** trong cơn cấp.
+- **HLA-B*58:01**: tầm soát ở người Đông Nam Á, gốc Hán trước allopurinol → tránh **DRESS/SJS**. Thay: **febuxostat** (thận trọng bệnh tim mạch).
+- **Dự phòng cơn**: colchicine 0,5 mg/ngày hoặc NSAID/prednisone thấp **3–6 tháng** khi bắt đầu.
+- Tăng thải: probenecid, benzbromarone – tránh khi eGFR < 50, sỏi. Pegloticase cho gút nặng kháng trị (loại trừ **G6PD**).
+- Đổi thiazide sang **losartan** (thải acid uric).
+>> Gút: "**kim âm chân cái**". CPPD: "**thoi dương gối vôi**".
+~~ PNT theo ACR 2020: cho phép bắt đầu allopurinol trong cơn cấp nếu có kháng viêm. First Aid bản cũ dạy "không bắt đầu trong cơn cấp"; hiện nay quan điểm mới được chấp nhận.
+== CORE
+- Đột ngột, ngón chân cái, đêm: gút. Xác định bằng tinh thể hình kim lưỡng chiết âm.
+- Acid uric bình thường không loại trừ cơn cấp.
+- Cơn cấp: NSAID, colchicine sớm, hoặc corticoid. Suy thận: corticoid.
+- Hạ acid uric khi: tophi, xói mòn, ≥ 2 cơn/năm, cơn đầu + CKD/sỏi/> 9 mg/dL.
+- Allopurinol liều thấp, tăng dần, đích < 6; kèm colchicine dự phòng 3–6 tháng.
+- Đông Nam Á: HLA-B*58:01 trước allopurinol.
+- Đang dùng allopurinol: không ngưng khi có cơn.
+- Không điều trị tăng acid uric không triệu chứng.
+- CPPD: thoi dương, vôi hóa sụn, gối; người trẻ tìm cường cận giáp, sắt.
+!! Bẫy thi: khớp nóng đỏ có tinh thể vẫn có thể đồng thời nhiễm khuẩn: sốt cao, bạch cầu > 50.000 thì cấy và điều trị kháng sinh.
+== Q
+?P3
+Nam 48 tuổi, đau ngón chân cái phải dữ dội từ 3 giờ sáng, sưng đỏ, không sờ được. Hôm qua nhậu hải sản và bia. 37,6°C, eGFR 88, không loét dạ dày, không bệnh tim. Acid uric 6,2. BMI 29, HA 138/84, mạch 88. Chỉ sưng một khớp bàn ngón chân cái, da không có vết thương, bạch cầu 10,8 G/L. Hai năm trước ông từng có cơn tương tự rồi tự khỏi. Điều trị phù hợp nhất?
++ Naproxen 500 mg × 2/ngày 5–7 ngày :: Gút cấp điển hình; acid uric có thể bình thường trong cơn; không chống chỉ định NSAID.
+- Allopurinol 300 mg ngay, không kháng viêm :: Kéo dài cơn khi thiếu kháng viêm và liều quá cao.
+- Kháng sinh tĩnh mạch :: Không sốt cao, vị trí điển hình.
+- Không điều trị vì acid uric bình thường :: 30–40% acid uric bình thường khi cấp.
+! Chẩn đoán gút không dựa vào acid uric trong cơn.
+?P4
+Nam 66 tuổi, CKD G4 (eGFR 24), suy tim, loét dạ dày cũ, đang warfarin. Gút cấp cổ chân 12 giờ, đã loại trừ nhiễm khuẩn. HA 134/78, EF 35%, INR 2,4, HbA1c 5,8%, nhiệt độ 37,3°C, đau 8/10. Dịch khớp có tinh thể urate, bạch cầu 18.000/mm³, cấy âm tính. Lựa chọn an toàn nhất?
++ Prednisone 30 mg/ngày 5–7 ngày :: NSAID chống chỉ định cả bốn lý do; colchicine cần giảm liều nhiều.
+- Indomethacin 50 mg × 3/ngày :: Suy thận, suy tim, loét, warfarin.
+- Colchicine 1,8 mg trong 1 giờ :: Độc tủy, cơ khi eGFR < 30.
+- Probenecid :: Không điều trị cơn cấp, không hiệu quả khi suy thận.
+! Càng nhiều bệnh nền, càng nghĩ corticoid.
+?P5
+Nam 52 tuổi người Hoa, 3 cơn gút/năm, tophi tai, acid uric 10,4, eGFR 54, không bệnh tim. HA 136/82, men gan và công thức máu bình thường. Hiện ông không đau khớp, cơn gần nhất cách đây 4 tuần; không dùng lợi tiểu, chưa từng dị ứng thuốc. Trước khi cho allopurinol, bước nào có thể cứu mạng, và kế hoạch?
++ Thử HLA-B*58:01 rồi allopurinol liều thấp tăng dần :: Allen này liên quan phản ứng da nặng, gặp nhiều ở gốc Hán và Đông Nam Á; CKD làm tăng nguy cơ. Âm tính thì bắt đầu 50–100 mg, kèm colchicine dự phòng.
+- Allopurinol 300 mg ngay để nhanh đạt đích, không cần xét nghiệm :: Tăng DRESS, SJS và cơn bùng phát.
+- Chỉ ăn kiêng :: Có tophi, cần thuốc.
+- Probenecid 2 g/ngày :: eGFR 54, tophi nhiều, sỏi nguy cơ.
+! Người Đông Á + allopurinol: xét nghiệm gen trước.
+?P5
+Nữ 78 tuổi, gối trái sưng đỏ 1 ngày, 38,9°C, HA 128/70. X-quang: vôi hóa sụn chêm. Dịch khớp: bạch cầu 78.000 (92% đa nhân), tinh thể hình thoi lưỡng chiết dương, Gram chưa thấy vi khuẩn. Mạch 104, bạch cầu máu 16 G/L, CRP 168 mg/L. Bà có đái tháo đường, 5 ngày trước bị trầy da cẳng chân trái. Quyết định đúng?
++ Cấy dịch, kháng sinh tĩnh mạch và dẫn lưu khớp :: Tinh thể không loại trừ nhiễm khuẩn; bạch cầu > 50.000 và sốt cao phải điều trị như nhiễm khuẩn. Chưa được kết luận chỉ là giả gút; cấy thêm máu.
+- Tiêm corticoid nội khớp vì đã thấy tinh thể, cho về nhà :: Nguy hiểm nếu nhiễm khuẩn.
+- Colchicine và theo dõi :: Gram âm tính trong 30–50% nhiễm khuẩn.
+- Chỉ paracetamol :: Bỏ sót.
+! Thấy tinh thể thì đừng dừng tìm vi khuẩn.
+?P4
+Nam 57 tuổi, dùng allopurinol 200 mg ổn định 4 tháng. Hôm nay gút cấp gối. Acid uric đã giảm từ 9,1 còn 5,6 mg/dL, eGFR 78, men gan bình thường, không ban da. Đau 7/10, nhiệt độ 37,2°C; tuần trước ông tự bỏ colchicine dự phòng. Hướng xử trí allopurinol?
++ Tiếp tục allopurinol, thêm thuốc kháng viêm :: Ngưng làm acid uric dao động, kéo dài cơn.
+- Ngưng allopurinol đến khi hết cơn rồi dùng lại từ đầu :: Quan niệm cũ, gây tái phát.
+- Tăng ngay lên 600 mg :: Thay đổi nhanh gây thêm cơn.
+- Đổi sang colchicine đơn trị suốt đời :: Colchicine không hạ acid uric.
+! Đang dùng thì giữ; chưa dùng thì có thể bắt đầu cùng kháng viêm.
+?E1.3T
+Đặc điểm tinh thể dưới kính hiển vi phân cực nào xác định gút?
++ Hình kim, lưỡng chiết âm mạnh :: Monosodium urate.
+- Hình thoi, lưỡng chiết dương yếu :: CPPD (giả gút).
+- Hình phong bì, không lưỡng chiết :: Canxi oxalat trong nước tiểu.
+- Hình lục giác :: Cystine.
+! Vàng khi song song: gút.
+?E2.4
+Nam 44 tuổi, khám sức khỏe: acid uric 8,6 mg/dL, chưa bao giờ đau khớp, không sỏi, eGFR 95. BMI 28, HA 132/82, uống bia mỗi cuối tuần, không dùng lợi tiểu. Không có tophi, HbA1c 5,5%; cha bị gút từ năm 60 tuổi. Ông lo lắng. Tư vấn?
++ Chỉ chỉnh lối sống, chưa cần thuốc :: Tăng acid uric không triệu chứng không có chỉ định điều trị.
+- Allopurinol 100 mg mỗi ngày suốt đời :: Nguy cơ phản ứng thuốc lớn hơn lợi ích.
+- Colchicine 0,5 mg/ngày :: Không cơn, không dự phòng.
+- Chọc dịch khớp gối :: Không viêm khớp.
+! Điều trị bệnh nhân gút, không điều trị con số acid uric.
+?E3.4
+Nam 63 tuổi, gút, đang colchicine 0,5 mg/ngày. Được kê clarithromycin 7 ngày vì HP. Ngày 5 yếu cơ, CK 8.200, bạch cầu 2,1 G/L. Ông đau cơ, tiêu chảy, tê đầu chi. HA 118/70, nhiệt độ 37,4°C, creatinine 1,9 mg/dL (nền 1,7), TSH bình thường, không dùng statin. Cơ chế?
++ Clarithromycin làm tăng nồng độ colchicine :: Tương tác có thể tử vong; phải đổi kháng sinh. Cơ chế: ức chế CYP3A4 và P-gp, gây độc cơ và tủy xương.
+- Tinh thể urate lắng đọng lan vào cơ và tủy xương :: Gút không gây giảm bạch cầu.
+- HP gây viêm cơ :: Không.
+- Thiếu colchicine :: Ngược lại, thừa.
+! Colchicine + clarithromycin = nguy hiểm.
+?E4.4
+Nữ 33 tuổi, đau cổ tay và gối tái phát, X-quang vôi hóa sụn. Canxi 11,9 mg/dL, phospho 2,1. Chị mệt, táo bón, từng tán sỏi thận 2 lần. HA 134/84, creatinine 0,8 mg/dL, Mg và TSH bình thường. Dịch khớp có tinh thể hình thoi. Bệnh nền cần tìm?
++ Cường cận giáp :: CPPD ở người trẻ < 55 tuổi: canxi cao, phospho thấp.
+- Suy giáp :: Không gây canxi cao.
+- Gút nguyên phát :: X-quang vôi hóa sụn là CPPD.
+- Viêm khớp dạng thấp sớm :: Không vôi hóa sụn.
+! CPPD trẻ tuổi: canxi, sắt, magie.
+?E1.4
+Nam 60 tuổi, THA dùng hydrochlorothiazide, 2 cơn gút năm nay. HA 146/88. Acid uric 9,3 mg/dL, eGFR 82, K 4,0 mmol/L, không phù, EF 60%. Hiện ông không đau khớp. Thay đổi thuốc hạ áp nào có lợi cho gút?
++ Đổi sang losartan :: Losartan tăng thải acid uric; thiazide giữ acid uric.
+- Đổi sang furosemide :: Lợi tiểu quai cũng tăng acid uric.
+- Thêm atenolol :: Chẹn beta tăng nhẹ acid uric.
+- Tăng hydrochlorothiazide :: Làm nặng.
+! Gút + THA: losartan hoặc amlodipine.
+
+#ID loangxuong
+#GROUP cxk
+#TITLE Loãng xương
+#PNT Điều trị Nội khoa, bài 34 (tr. 615–621); Triệu chứng & Bệnh học Tập 2, bài 56 (tr. 332–343)
+#FA Step 2 CK 11e, chương Musculoskeletal/Endocrinology, PDF tr. 212 và 473
+== OVERVIEW
+## Chẩn đoán
+- **DXA cột sống thắt lưng và cổ xương đùi, T-score**:
+| T-score | Kết luận |
+| ≥ –1,0 | Bình thường |
+| –1,0 đến –2,5 | Thiếu xương |
+| **≤ –2,5** | **Loãng xương** |
+| ≤ –2,5 + gãy xương do lực nhẹ | Loãng xương nặng |
+- **Gãy đốt sống hoặc cổ xương đùi do lực nhẹ (ngã từ tư thế đứng) = loãng xương** bất kể T-score.
+- Tiền mãn kinh, nam < 50 tuổi: dùng **Z-score** (≤ –2 là dưới mức kỳ vọng).
+- **Ai cần đo**: nữ ≥ 65 tuổi, nam ≥ 70 tuổi, hoặc sớm hơn khi có yếu tố nguy cơ (gãy xương, BMI thấp, corticoid, mãn kinh sớm, cha mẹ gãy cổ xương đùi, hút thuốc, rượu).
+- **FRAX**: xác suất 10 năm.
+## Loại trừ nguyên nhân thứ phát
+- Canxi, phospho, **25-OH vitamin D**, creatinine, phosphatase kiềm, **PTH, TSH**, công thức máu; điện di protein (đa u tủy) ở người lớn tuổi thiếu máu; nam: testosterone; nghi Cushing: cortisol.
+| | Loãng xương | Nhuyễn xương | Cường cận giáp | Paget |
+| Canxi | Bình thường | ↓ | **↑** | Bình thường |
+| Phospho | Bình thường | ↓ | ↓ | Bình thường |
+| Phosphatase kiềm | **Bình thường** | ↑ | ↑ | **↑↑** |
+## Điều trị khi
+- Gãy cổ xương đùi/đốt sống; T-score ≤ –2,5; thiếu xương + **FRAX ≥ 20% (gãy xương chính) hoặc ≥ 3% (cổ xương đùi)**.
+## Biện pháp nền
+- **Canxi 1.000–1.200 mg/ngày** (ưu tiên từ thức ăn), **vitamin D 800–1.000 IU/ngày**, tập chịu trọng lượng, ngừa té ngã, bỏ thuốc, rượu.
+## Thuốc
+| Thuốc | Điểm nhớ |
+| **Bisphosphonate** (alendronate 70 mg/tuần, zoledronic acid 5 mg/năm) | **Đầu tay**. Uống lúc đói, đứng 30 phút; tránh khi eGFR < 30–35, bệnh thực quản. **Nghỉ thuốc sau 5 năm uống/3 năm truyền** nếu nguy cơ thấp |
+| **Denosumab** 60 mg/6 tháng | Dùng khi suy thận; **không ngưng đột ngột** (gãy nhiều đốt sống), sau đó phải nối bisphosphonate |
+| **Teriparatide** (≤ 2 năm), romosozumab (1 năm) | **Rất nặng**, gãy nhiều; romosozumab tránh khi mới nhồi máu, đột quỵ; sau đó bisphosphonate |
+| Raloxifene | Ngừa gãy đốt sống, ung thư vú; tăng huyết khối |
+- Tác dụng hiếm: **hoại tử xương hàm** (khám răng trước), **gãy xương đùi không điển hình** (đau đùi âm ỉ), hạ canxi.
+- Theo dõi DXA sau 1–2 năm.
+- **Do corticoid** (≥ 2,5–5 mg prednisone ≥ 3 tháng): canxi, vitamin D, bisphosphonate theo nguy cơ.
+>> Alendronate: "**uống nước lọc, đứng ba mươi, nhịn ăn, đếm năm năm**".
+~~ PNT dùng ngưỡng FRAX và DXA như First Aid/NOF, bổ sung calcitonin ngắn ngày giảm đau đốt sống. Các hướng dẫn mới (AACE 2020) bắt đầu bằng thuốc tạo xương cho nhóm "nguy cơ rất cao".
+== CORE
+- T-score ≤ –2,5 hoặc gãy cổ xương đùi/đốt sống do lực nhẹ = loãng xương.
+- Đo: nữ ≥ 65, nam ≥ 70, sớm hơn nếu nguy cơ.
+- Canxi, phospho, phosphatase kiềm **bình thường**; bất thường thì tìm nguyên nhân khác.
+- FRAX ≥ 20%/≥ 3%: điều trị thiếu xương.
+- Đầu tay: alendronate. eGFR < 30: denosumab. Rất nặng: teriparatide/romosozumab.
+- Không ngưng denosumab mà không nối bisphosphonate.
+- Bisphosphonate: hoại tử xương hàm, gãy đùi không điển hình, nghỉ thuốc sau 5 năm.
+- Corticoid ≥ 3 tháng: đánh giá, bảo vệ xương.
+- Nền: canxi, vitamin D, tập, ngừa té ngã.
+!! Bẫy thi: loãng xương + phosphatase kiềm cao: nghĩ nhuyễn xương, Paget hoặc di căn.
+== Q
+?P3
+Nữ 68 tuổi, vấp té nhẹ, gãy cổ xương đùi phải, đã mổ. Canxi, creatinine, PTH, TSH bình thường, 25-OH vitamin D 31 ng/mL. eGFR 72, không bệnh thực quản. Bà nặng 48 kg, mãn kinh lúc 44 tuổi, không hút thuốc. HA 128/76, răng tốt, ngồi thẳng được; vết mổ lành, đang tập đi với khung. Điều trị phòng gãy tiếp?
++ Alendronate kèm canxi, vitamin D :: Gãy cổ xương đùi do lực nhẹ là loãng xương, không cần chờ DXA mới điều trị. Alendronate 70 mg/tuần, phòng té ngã.
+- Chỉ canxi và vitamin D :: Không đủ giảm gãy xương thứ phát.
+- Chờ DXA 1 năm sau mới quyết định :: Bỏ lỡ thời gian nguy cơ cao nhất.
+- Raloxifene :: Không giảm gãy cổ xương đùi.
+! Gãy cổ xương đùi là đủ để kê thuốc.
+?P4
+Nữ 71 tuổi, T-score –3,1, eGFR 24. Canxi và vitamin D bình thường. Bà gãy đầu dưới xương quay năm ngoái. HA 138/80, PTH 88 pg/mL, 25-OH vitamin D 34 ng/mL, phosphatase kiềm bình thường; có người nhà đưa đi khám đều. Thuốc phù hợp?
++ Denosumab 60 mg mỗi 6 tháng :: Không thải qua thận; nguy cơ hạ canxi cao hơn khi suy thận nên phải đủ vitamin D.
+- Zoledronic acid 5 mg truyền mỗi năm :: Chống chỉ định eGFR < 35.
+- Alendronate 70 mg/tuần :: Tránh khi eGFR < 30–35.
+- Teriparatide 5 năm :: Giới hạn 2 năm; không dùng khi cường cận giáp do thận.
+! Thận yếu: denosumab.
+?P5
+Nữ 74 tuổi, denosumab 4 năm. Bà tự ngưng 9 tháng vì "xương tốt rồi". Đau lưng dữ dội, MRI: gãy mới T11, L1, L2. Bà thấp đi 3 cm, không sụt cân, không yếu chân. Hb 12,9 g/dL, canxi 9,3 mg/dL, creatinine 0,8 mg/dL, 25-OH vitamin D 33 ng/mL, điện di protein bình thường. Bài học và xử trí?
++ Hiệu ứng dội; dùng lại denosumab hoặc thuốc tạo xương :: Mất nhanh mật độ xương, gãy nhiều đốt sống khi không có bisphosphonate nối tiếp. Sau này khi ngưng phải nối bằng zoledronic acid.
+- Gãy do ung thư chắc chắn; hóa trị :: Phải loại trừ, nhưng bối cảnh ngưng denosumab rõ.
+- Bệnh diễn tiến tự nhiên; không điều trị thêm vì đã đủ 4 năm :: Denosumab không có "nghỉ thuốc".
+- Alendronate đơn thuần 1 liều :: Không đủ.
+! Denosumab: không có ngày nghỉ, chỉ có ngày chuyển.
+?P5
+Nữ 66 tuổi, alendronate 9 năm, đau đùi phải âm ỉ 2 tháng, không té. X-quang: dày vỏ ngoài thân xương đùi, đường gãy ngang. Đau tăng khi chịu lực, không sốt, không sụt cân, khớp háng xoay bình thường. Canxi 9,2 mg/dL, phosphatase kiềm và điện di protein bình thường. Kế hoạch?
++ Ngưng alendronate, chụp đùi bên kia, hội chẩn :: Gãy xương đùi không điển hình do ức chế hủy xương kéo dài; thường hai bên. Hội chẩn chỉnh hình, cân nhắc teriparatide.
+- Tăng liều alendronate :: Làm nặng.
+- Tiêm khớp háng corticoid :: Chẩn đoán sai.
+- Paracetamol, vật lý trị liệu và chụp lại sau 6 tháng :: Nguy cơ gãy hoàn toàn.
+! Uống bisphosphonate lâu + đau đùi: X-quang cả xương đùi.
+?P4
+Nữ 57 tuổi, viêm đa cơ, dự kiến prednisone 20 mg/ngày trong 8 tháng. DXA T-score –1,8, FRAX gãy xương chính 22%. Bà mãn kinh 6 năm, chưa từng gãy xương. eGFR 88, canxi 9,1 mg/dL, 25-OH vitamin D 22 ng/mL; không bệnh thực quản, răng tốt. Kế hoạch bảo vệ xương?
++ Canxi, vitamin D và alendronate :: Corticoid ≥ 3 tháng, FRAX cao: điều trị phòng ngừa.
+- Chỉ canxi, vì chưa loãng xương :: Corticoid làm mất xương nhanh trong 3–6 tháng đầu.
+- Đợi T-score ≤ –2,5 :: Gãy xương xảy ra ở mật độ cao hơn khi dùng corticoid.
+- Calcitonin lâu dài :: Nguy cơ ung thư, hiệu quả kém.
+! Kê corticoid dài ngày thì kê luôn kế hoạch cho xương.
+?E1.3T
+T-score nào phù hợp thiếu xương (osteopenia)?
++ –1,8 :: Khoảng –1,0 đến –2,5.
+- –0,6 :: Bình thường.
+- –2,8 :: Loãng xương.
+- –3,4 kèm gãy đốt sống :: Loãng xương nặng.
+! Mốc –1 và –2,5.
+?E2.4
+Nam 58 tuổi, gãy lún T12 do ho, Hb 9,1, canxi 11,8, creatinine 2,1, phosphatase kiềm bình thường. Ông mệt, đau lưng 3 tháng, sụt 4 kg, viêm phổi 2 lần trong năm. Protein máu toàn phần 9,2 g/dL, albumin 3,2 g/dL, VS 110 mm/giờ, PSA bình thường. Bước quan trọng nhất?
++ Điện di protein và chuỗi nhẹ tự do :: Đa u tủy: gãy bệnh lý, thiếu máu, tăng canxi, suy thận (CRAB).
+- Alendronate rồi đo lại DXA sau 1 năm :: Bỏ sót ung thư, eGFR thấp.
+- Vitamin D liều cao :: Đang tăng canxi.
+- Đo testosterone đơn thuần :: Không giải thích CRAB.
+! CRAB: Calcium, Renal, Anemia, Bone.
+?E3.4
+Nữ 40 tuổi, đau xương, yếu cơ gốc chi, ít ra nắng, ăn chay trường. Canxi 7,9, phospho 1,9, phosphatase kiềm 380, PTH cao, 25-OH vitamin D 6. X-quang: đường giả gãy. Chị đi lạch bạch, ấn đau xương chày và xương sườn. Creatinine 0,6 mg/dL, men gan bình thường, anti-tTG âm tính, không dùng thuốc động kinh. Điều trị?
++ Vitamin D liều cao và canxi :: Nhuyễn xương do thiếu vitamin D: khoáng hóa kém, đường Looser.
+- Alendronate :: Không sửa khoáng hóa, có thể làm nặng.
+- Teriparatide :: PTH đã cao.
+- Cắt tuyến cận giáp vì PTH cao :: Cường cận giáp thứ phát, hồi phục khi bù vitamin D.
+! Canxi, phospho thấp + phosphatase kiềm cao: nhuyễn xương.
+?E4.4
+Nữ 63 tuổi, chuẩn bị zoledronic acid, có 2 răng sâu nặng cần nhổ. T-score −3,2, gãy lún L1 năm ngoái, eGFR 70, canxi 9,4 mg/dL, 25-OH vitamin D 32 ng/mL. Bà không ung thư, không dùng corticoid. Trình tự tốt nhất?
++ Nhổ răng, chờ lành rồi mới truyền :: Giảm hoại tử xương hàm; điều trị răng xâm lấn trước khi bắt đầu.
+- Truyền ngay, nhổ răng vào tuần sau :: Nguy cơ hoại tử xương hàm cao nhất.
+- Không bao giờ điều trị loãng xương :: Lợi ích lớn hơn nhiều.
+- Dùng amoxicillin suốt đời :: Không cần.
+! Răng trước, thuốc xương sau.
+?E3.3T
+Thuốc nào làm tăng tạo xương (không chủ yếu ức chế hủy xương)?
++ Teriparatide :: PTH ngắt quãng kích thích nguyên bào xương.
+- Alendronate :: Ức chế hủy cốt bào.
+- Denosumab :: Kháng RANKL, ức chế hủy cốt bào.
+- Raloxifene :: Điều hòa thụ thể estrogen, giảm hủy xương.
+! PTH từng đợt: xây. PTH liên tục (cường cận giáp): phá.
+
+#ID thoaihoa
+#GROUP cxk
+#TITLE Thoái hóa khớp
+#PNT Điều trị Nội khoa, bài 35 (tr. 622–630); Triệu chứng & Bệnh học Tập 2, bài 57 (tr. 344–361)
+#FA Step 2 CK 11e, chương Musculoskeletal, PDF tr. 471–473
+== OVERVIEW
+## Nhận diện
+- Thoái hóa sụn, xương dưới sụn, màng hoạt dịch. Yếu tố: **tuổi, béo phì** (thay đổi được), nữ, chấn thương, nghề nghiệp.
+- Đau **kiểu cơ học**: tăng khi vận động, giảm khi nghỉ; cứng khớp sáng **< 30 phút**; lạo xạo; không triệu chứng toàn thân.
+- Khớp: **gối, háng, cột sống, gốc ngón cái, DIP (nốt Heberden), PIP (nốt Bouchard)**. Háng: đau **bẹn**, giảm xoay trong.
+- **Chẩn đoán lâm sàng (PNT)**: đau khi sử dụng, > 45 tuổi, cứng < 30 phút; không bắt buộc X-quang.
+- X-quang – 4 dấu **LOSS**: hẹp khe khớp (Loss), gai xương (Osteophyte), đặc xương dưới sụn (Sclerosis), nang dưới sụn (Subchondral cyst). Mức X-quang không luôn tương ứng mức đau.
+- Dịch khớp: bạch cầu < 2.000, trong, nhớt.
+| | Thoái hóa | Viêm khớp dạng thấp |
+| Khớp | DIP, gốc ngón cái, gối, háng | **MCP, PIP, cổ tay** |
+| Cứng sáng | < 30 phút | **> 60 phút (PNT: > 30)** |
+| Sưng | Cứng do gai xương | Mềm, màng hoạt dịch |
+| VS, CRP | Bình thường | Tăng |
+| RF, anti-CCP | (–) | (+) |
+| X-quang | Gai xương, hẹp không đều | Xói mòn, hẹp đều, loãng xương quanh khớp |
+## Điều trị theo bậc (ACR 2019)
+- **Nền tảng**: **tập luyện** (tăng cơ tứ đầu, bơi, đi bộ, thái cực quyền), **giảm cân** (giảm ≥ 5–10% giảm đau rõ), gậy cầm **tay đối bên** khớp đau, nẹp gốc ngón cái.
+- **NSAID bôi** cho gối, bàn tay (người già, bệnh nền). **NSAID uống** liều thấp nhất, ngắn nhất, kèm PPI; tránh khi CKD, suy tim, loét, dùng kháng đông.
+- **Tiêm corticoid nội khớp** giảm đau ngắn 4–8 tuần; không lặp dày. **Duloxetine** khi đau nhiều khớp, trầm cảm.
+- **Không khuyến cáo** (PNT/ACR): **glucosamine, chondroitin**, vitamin D cho đau, huyết thanh giàu tiểu cầu, tế bào gốc, opioid mạnh. Hyaluronic acid: lợi ích thấp.
+- **Thay khớp**: đau nặng dù điều trị ≥ 3–6 tháng, ảnh hưởng đi lại, giấc ngủ. Đánh giá dựa trên chức năng, không dựa X-quang đơn thuần.
+## Dấu gợi ý chẩn đoán khác
+- Sốt, khớp nóng đỏ, cứng sáng > 1 giờ, đau về đêm, sụt cân: nhiễm khuẩn, gút, VKDT, ung thư.
+>> "**LOSS** – mất khe, mọc gai, đặc xương, nang dưới sụn."
+~~ PNT theo ACR 2019 như First Aid. PNT nêu rõ glucosamine không được khuyến cáo, dù ở Việt Nam còn dùng rất nhiều.
+== CORE
+- Đau cơ học, cứng sáng < 30 phút, > 45 tuổi: thoái hóa.
+- Heberden ở DIP, Bouchard ở PIP.
+- LOSS trên X-quang; dịch khớp bạch cầu < 2.000.
+- Đầu tay: **tập + giảm cân**.
+- Thuốc: NSAID bôi → uống ngắn hạn + PPI → tiêm corticoid; duloxetine khi đau mạn/trầm cảm.
+- Không glucosamine, không opioid.
+- Gậy cầm tay đối bên.
+- Thay khớp khi thất bại điều trị, mất chức năng.
+- MCP sưng mềm, cứng sáng dài: nghĩ VKDT.
+!! Bẫy thi: thoái hóa khớp ở MCP 2–3 với gai xương hình móc ở nam trung niên: tầm soát bệnh nhiễm sắt.
+== Q
+?P3
+Nữ 62 tuổi, BMI 32, đau gối hai bên 2 năm, tăng khi leo cầu thang, cứng sáng 10 phút. Gối lạo xạo, không nóng, không tràn dịch. CRP bình thường. HA 134/82, đau 5/10, đi được 500 m, trục gối vẹo trong nhẹ. X-quang: hẹp khe khớp phía trong, gai xương độ II. RF âm tính, eGFR 84. Điều trị đầu tay?
++ Tập cơ tứ đầu, giảm cân, NSAID bôi :: Thoái hóa khớp gối; hiệu quả giảm đau tương đương NSAID uống và an toàn hơn.
+- Methotrexate :: Dành cho VKDT.
+- Glucosamine và chondroitin uống liên tục 1 năm :: Không khuyến cáo.
+- Thay khớp gối ngay :: Chưa thử điều trị bảo tồn.
+! Gối thoái hóa: cơ khỏe và cân nhẹ là thuốc tốt nhất.
+?P4
+Nam 76 tuổi, thoái hóa khớp háng phải, đang apixaban, CKD G3b, loét dạ dày cũ. Đau 6/10. Đã giảm cân, tập. HA 142/80, eGFR 38, Hb 12,1 g/dL. Paracetamol 3 g/ngày không đủ, háng xoay trong hạn chế, không sốt; ông chưa muốn mổ trong năm nay. Lựa chọn tiếp theo ít rủi ro nhất?
++ Tiêm corticoid nội khớp háng :: Tránh NSAID uống vì kháng đông, CKD, loét; tiêm giảm đau vài tuần đến vài tháng.
+- Diclofenac 75 mg × 2/ngày :: Ba chống chỉ định.
+- Oxycodone hằng ngày :: Tác hại nhiều hơn lợi ích.
+- Prednisone 10 mg uống mỗi ngày lâu dài :: Tác dụng phụ toàn thân.
+! Háng khó bôi thuốc: tiêm, rồi bàn về thay khớp.
+?P5
+Nữ 69 tuổi, thoái hóa gối phải nặng, đau cả đêm, chỉ đi được 50 m, đã tập 6 tháng, giảm 8 kg, NSAID và tiêm khớp hai lần không đủ. X-quang độ IV. BMI 29, EF bình thường. HA 132/76, HbA1c 5,9%, Hb 13 g/dL, gối duỗi thiếu 10 độ, da lành, không có ổ nhiễm trùng. Bà mong tự đi chợ lại được. Kế hoạch?
++ Giới thiệu thay khớp gối toàn phần :: Đau và mất chức năng nặng dù điều trị bảo tồn tối ưu; X-quang phù hợp.
+- Nội soi khớp cắt lọc :: Không lợi hơn giả dược trong thoái hóa khớp.
+- Tiêm huyết thanh giàu tiểu cầu mỗi tháng :: Không khuyến cáo.
+- Đợi đến 80 tuổi :: Không có giới hạn tuổi như vậy.
+! Quyết định thay khớp ở câu hỏi "bác đi được bao xa?".
+?P5
+Nam 46 tuổi, đau khớp bàn ngón 2, 3 hai tay, X-quang: hẹp khe, gai xương hình móc. Đái tháo đường mới, ALT 96, da sạm. RF âm. Ông mệt, giảm ham muốn, gan to 2 cm, HA 124/76. HbA1c 7,9%, uống rượu ít, HBsAg và anti-HCV âm tính, acid uric 5,8 mg/dL. Bước chẩn đoán?
++ Ferritin, độ bão hòa transferrin :: Bệnh khớp do nhiễm sắt; MCP 2–3 hiếm trong thoái hóa thông thường.
+- Bắt đầu methotrexate 10 mg mỗi tuần :: RF âm, gai xương không phù hợp VKDT.
+- Chụp X-quang gối :: Không giải thích bệnh toàn thân.
+- Colchicine dài hạn :: Không phải gút.
+! MCP 2–3 + gai móc + tiểu đường + gan: sắt.
+?P4
+Nữ 58 tuổi, đau gốc ngón cái phải khi vặn nắp chai, dấu mài khớp (+), nốt Heberden nhiều ngón. Không sưng nóng. Bà là thợ may, cứng tay buổi sáng 10 phút, đau 6/10. Nghiệm pháp Phalen âm tính, CRP 3 mg/L, RF âm tính. X-quang: hẹp khe khớp thang – bàn 1. Biện pháp không thuốc hiệu quả nhất cho vị trí này?
++ Nẹp cổ tay – gốc ngón cái :: Khuyến cáo mạnh cho thoái hóa khớp gốc ngón cái (CMC1).
+- Kim tiêm steroid mỗi tuần :: Quá thường xuyên, hại sụn.
+- Nghỉ hẳn không dùng tay :: Giảm chức năng.
+- Chọc dịch khớp gối :: Không liên quan.
+! CMC1: nẹp ngón cái.
+?E1.3T
+Dấu X-quang nào đặc trưng cho thoái hóa khớp?
++ Gai xương và đặc xương dưới sụn :: Cùng hẹp khe khớp không đều và nang dưới sụn.
+- Xói mòn bờ khớp và loãng xương quanh khớp :: Viêm khớp dạng thấp.
+- Xói mòn bờ nhô, tophi :: Gút mạn.
+- Bút chì trong cốc :: Viêm khớp vảy nến.
+! LOSS.
+?E2.4
+Nữ 66 tuổi, thoái hóa gối, dùng gậy. Đau gối phải. BMI 30, đau 6/10, đi được 300 m, gối trái gần như không đau. Bà không yếu liệt, không chóng mặt, hai tay khỏe như nhau. Gậy nên cầm tay nào và vì sao?
++ Tay trái, giảm lực đè gối phải :: Gậy đối bên chia tải khi chân đau chịu lực.
+- Tay phải, vì phải sát bên chân đau :: Không giảm tải hiệu quả.
+- Tay nào cũng được :: Vị trí quan trọng.
+- Không dùng gậy vì làm yếu chân :: Gậy giúp đi nhiều hơn.
+! Gậy tay đối bên, bước cùng chân đau.
+?E3.4
+Nữ 54 tuổi, đau tay, cứng sáng 80 phút, sưng mềm MCP 2, 3 hai bên, CRP 34. Triệu chứng 4 tháng nay, nắm tay không chặt, mệt. HA 122/74, Hb 11,6 g/dL, khớp ngón xa không đau, X-quang bàn tay bình thường. Bà được chẩn đoán "thoái hóa". Xét nghiệm tiếp theo?
++ RF và anti-CCP, siêu âm khớp :: MCP sưng mềm đối xứng, cứng sáng dài, CRP cao gợi ý VKDT.
+- X-quang cột sống :: Không liên quan.
+- Acid uric đơn thuần :: Không phải kiểu gút.
+- Không cần gì, dùng glucosamine :: Bỏ lỡ giai đoạn vàng.
+! Cứng sáng trên 1 giờ: viêm.
+?E4.4
+Nam 61 tuổi, đau gối và đau lưng lan tỏa 1 năm, trầm cảm nhẹ, tập đều, không đáp ứng NSAID bôi, paracetamol. eGFR 58. HA 128/78, men gan bình thường, không uống rượu, không tăng nhãn áp, không ý định tự tử. Ông từng xuất huyết tiêu hóa vì NSAID; X-quang gối độ II. Thuốc uống nào phù hợp nhất?
++ Duloxetine :: Hiệu quả đau cơ xương mạn, lợi cho trầm cảm; theo dõi HA.
+- Codeine 60 mg × 4/ngày :: Nguy cơ lệ thuộc, táo bón.
+- Allopurinol :: Không có gút.
+- Hydroxychloroquine :: Không hiệu quả với thoái hóa.
+! Đau mạn nhiều nơi + trầm cảm: duloxetine.
+?E2.3T
+Theo ACR 2019, biện pháp nào KHÔNG được khuyến cáo cho thoái hóa khớp gối?
++ Glucosamine :: Không khác giả dược có ý nghĩa lâm sàng.
+- Tập thái cực quyền :: Khuyến cáo mạnh.
+- NSAID bôi :: Khuyến cáo mạnh cho gối.
+- Giảm cân :: Khuyến cáo mạnh.
+! Thực phẩm bổ sung không thay được bài tập.
+
+#ID vkdt
+#GROUP cxk
+#TITLE Viêm khớp dạng thấp
+#PNT Điều trị Nội khoa, bài 36 (tr. 631–640)
+#FA Step 2 CK 11e, chương Musculoskeletal, PDF tr. 473–476
+== OVERVIEW
+## Nhận diện
+- Bệnh tự miễn, nữ : nam 3 : 1, 30–60 tuổi. Yếu tố: HLA-DR4, **hút thuốc**.
+- Viêm **đối xứng nhiều khớp nhỏ**: **MCP, PIP, cổ tay**, bàn chân; thường **chừa DIP** và cột sống thắt lưng. Cứng sáng **> 1 giờ**, giảm khi vận động. ≥ 6 tuần.
+- Muộn: ngón lệch trụ, cổ thiên nga, boutonnière, **mất vững C1–C2** (chụp cột sống cổ trước gây mê).
+- Ngoài khớp: nốt thấp, khô mắt, **bệnh phổi kẽ, tràn dịch glucose rất thấp**, viêm mạch, viêm màng ngoài tim, **hội chứng Felty** (VKDT + lách to + giảm bạch cầu), xơ vữa sớm.
+## Xét nghiệm
+- **Anti-CCP** (đặc hiệu ~95%, tiên lượng xấu), **RF** (nhạy 70–80%, không đặc hiệu: HCV, Sjögren, lao), VS/CRP. X-quang: xói mòn bờ, hẹp đều, loãng xương quanh khớp. Dịch khớp: 2.000–50.000 bạch cầu.
+- **ACR/EULAR 2010**: ≥ 6/10 điểm (số khớp, huyết thanh, CRP/VS, ≥ 6 tuần).
+## Điều trị – đánh sớm, đánh tới đích
+- **Methotrexate** đầu tay **ngay khi chẩn đoán**: 10–15 mg/tuần → 20–25 mg/tuần (**uống/tiêm MỘT LẦN mỗi tuần**), kèm **acid folic**. Trước: công thức máu, creatinine, men gan, HBV, HCV, X-quang phổi. Độc: viêm gan, giảm bạch cầu, viêm phổi, loét miệng, **quái thai** (ngưng ≥ 3 tháng trước thụ thai; tránh eGFR < 30).
+- **Corticoid** liều thấp làm cầu nối, giảm nhanh. NSAID chỉ giảm triệu chứng.
+| Tiến triển | Bước |
+| Không MTX | Sulfasalazine, leflunomide, **hydroxychloroquine** (nhẹ, thai kỳ; khám mắt) |
+| Thất bại MTX sau 3–6 tháng | Bộ ba (MTX + SSZ + HCQ) hoặc **thêm anti-TNF**/abatacept/tocilizumab/rituximab hoặc **ức chế JAK** |
+- **Trước sinh học, JAK**: tầm soát **lao tiềm ẩn, HBV/HCV**, tiêm ngừa. Lao tiềm ẩn: điều trị isoniazid hoặc rifampicin ≥ 1 tháng trước. JAK: huyết khối, zona, biến cố tim mạch.
+- Đích: lui bệnh DAS28 < 2,6 hoặc hoạt động thấp < 3,2. Đánh giá mỗi 1–3 tháng.
+- **Thai kỳ**: HCQ, SSZ, prednisone thấp, certolizumab. Cấm MTX, leflunomide.
+>> DIP: thoái hóa. MCP: VKDT. "**M**ềm – **M**CP – **M**ột giờ – **M**TX."
+~~ PNT theo EULAR và nhắc tầm soát lao, viêm gan trước DMARD sinh học: rất quan trọng ở Việt Nam. First Aid tập trung hình ảnh bàn tay và biến chứng C1–C2.
+== CORE
+- MCP, PIP, cổ tay đối xứng, cứng sáng > 1 giờ, ≥ 6 tuần, chừa DIP.
+- Anti-CCP đặc hiệu nhất.
+- Methotrexate **một lần mỗi tuần** + acid folic, ngay từ khi chẩn đoán.
+- Cầu nối corticoid ngắn.
+- Thất bại 3–6 tháng: thêm anti-TNF hoặc JAK.
+- Trước sinh học: lao, HBV, HCV.
+- Cấm MTX/leflunomide khi có thai: hydroxychloroquine, sulfasalazine.
+- Trước đặt nội khí quản: kiểm tra C1–C2.
+- Felty: lách to + giảm bạch cầu.
+- Bệnh tim mạch là nguyên nhân tử vong hàng đầu.
+!! Bẫy thi: toa "methotrexate 10 mg mỗi ngày" là lỗi chết người. Luôn là mỗi TUẦN.
+== Q
+?P3
+Nữ 43 tuổi, 3 tháng đau sưng MCP 2–4 và cổ tay hai bên, cứng sáng 90 phút. Anti-CCP 210, RF (+), CRP 42. X-quang bình thường. Men gan, creatinine bình thường, HBsAg và anti-HCV âm, X-quang phổi bình thường, dùng dụng cụ tránh thai. DAS28 5,6 điểm, Hb 11,8 g/dL. Chị không uống rượu. Khởi trị?
++ Methotrexate hằng tuần, acid folic, prednisone ngắn ngày :: VKDT sớm, tiên lượng xấu; DMARD ngay để ngừa xói mòn. Methotrexate bắt đầu 15 mg/tuần.
+- Ibuprofen đơn thuần cho đến khi X-quang có xói mòn khớp :: Bỏ lỡ cửa sổ điều trị.
+- Infliximab đơn trị trước :: Không phải đầu tay khi chưa thử MTX.
+- Prednisone 60 mg đơn trị 1 năm :: Độc tính, không ngăn xói mòn lâu dài.
+! X-quang bình thường là thời điểm tốt nhất để điều trị.
+?P4
+Nữ 44 tuổi, viêm khớp dạng thấp anti-CCP dương tính, sau 5 tháng MTX 25 mg/tuần: DAS28 4,8. Quantiferon (+), X-quang phổi bình thường, không triệu chứng lao. HA 122/76, 9 khớp sưng, CRP 38 mg/L, men gan bình thường, HBsAg âm tính, EF 62%. Chị uống thuốc đều, không có thai. Kế hoạch?
++ Trị lao tiềm ẩn trước rồi thêm anti-TNF :: Hoạt động trung bình–cao dù MTX tối đa; anti-TNF không có điều trị lao tiềm ẩn sẽ tái hoạt.
+- Adalimumab ngay tuần này, theo dõi lao sau :: Nguy cơ lao lan tỏa.
+- Ngưng MTX, chỉ dùng NSAID :: Bệnh hoạt động, xói mòn.
+- Tăng MTX lên 60 mg/tuần :: Quá liều an toàn.
+! Lao tiềm ẩn không cản đường, chỉ phải đi trước.
+?P5
+Nữ 31 tuổi, VKDT lui bệnh với MTX 15 mg/tuần, muốn có thai. DAS28 2,1 điểm, CRP 3 mg/L, HA 112/70, công thức máu và men gan bình thường, anti-Ro/SSA âm tính. Chị đang ngừa thai bằng viên uống. Tư vấn đúng nhất?
++ Ngưng MTX ≥ 3 tháng trước, đổi hydroxychloroquine :: MTX quái thai; hai thuốc còn lại tương thích thai kỳ và cho bú. Có thể kèm sulfasalazine; tiếp tục acid folic.
+- Ngưng ngay khi que thử thai dương tính :: Quá trễ, giai đoạn tạo cơ quan đã bắt đầu.
+- Đổi sang leflunomide ngay và dùng tiếp suốt thai kỳ :: Quái thai, bán hủy rất dài.
+- Ngưng mọi thuốc suốt 9 tháng :: Bùng phát cũng hại mẹ và thai.
+! Thai kỳ trong VKDT: lên kế hoạch trước 3 tháng.
+?P5
+Nam 67 tuổi, VKDT 20 năm, sắp mổ thay khớp gối gây mê toàn thân. Gần đây tê hai tay, phản xạ tăng, cổ đau. HA 136/78, dấu Hoffmann (+) hai bên, đi hơi loạng choạng, yếu nhẹ hai tay. SpO2 97%, EF 58%, CRP 12 mg/L. X-quang động: khoảng trước răng – vòng C1 9 mm. Bước quan trọng nhất?
++ Hoãn mổ gối, MRI cột sống cổ, hội chẩn cố định C1–C2 :: Mất vững C1–C2 với dấu chèn tủy; ngửa cổ khi đặt nội khí quản có thể gây liệt tứ chi.
+- Mổ gối bình thường, đặt nội khí quản thường quy :: Nguy cơ tổn thương tủy.
+- Tập kéo giãn cổ mạnh :: Nguy hiểm.
+- Chỉ đeo nẹp mềm và mổ :: Không bảo vệ khi đặt nội khí quản.
+! VKDT lâu năm + gây mê: nhìn C1–C2 trước.
+?P4
+Nữ 58 tuổi, VKDT, methotrexate 20 mg/tuần. Hai tuần nay ho khan, khó thở, sốt nhẹ, mờ mô kẽ hai bên. Cấy âm, BNP bình thường. Nhiệt độ 38°C, nhịp thở 26, SpO2 89%, ran nổ hai đáy, các khớp đang yên. Ái toan 7%, procalcitonin 0,1 ng/mL, không hút thuốc. Xử trí?
++ Ngưng methotrexate, loại trừ nhiễm trùng :: Viêm phổi do methotrexate; phân biệt với Pneumocystis và bệnh phổi kẽ do VKDT. Corticoid nếu nặng.
+- Tăng methotrexate vì VKDT đang hoạt động :: Có thể tử vong.
+- Chỉ amoxicillin và theo dõi :: Bỏ sót độc phổi do thuốc.
+- Thêm leflunomide :: Cũng độc phổi.
+! Ho mới + methotrexate: ngưng trước, nghĩ sau.
+?E1.3T
+Kháng thể nào có độ đặc hiệu cao nhất cho viêm khớp dạng thấp?
++ Anti-CCP :: Đặc hiệu khoảng 95%, dự báo xói mòn.
+- Yếu tố dạng thấp (RF) :: Gặp trong HCV, Sjögren, người già.
+- ANA :: Lupus, không đặc hiệu.
+- Anti-dsDNA :: Lupus.
+! CCP đặc hiệu, RF nhạy.
+?E2.4
+Nữ 62 tuổi, VKDT 15 năm, lách to, bạch cầu hạt 0,8 G/L, loét cẳng chân tái phát. Khớp bàn tay biến dạng, có nốt thấp ở khuỷu. HA 124/74, nhiệt độ 36,9°C, RF và anti-CCP rất cao, men gan bình thường, anti-HCV âm tính. Chẩn đoán?
++ Hội chứng Felty :: VKDT lâu năm + lách to + giảm bạch cầu hạt; điều trị MTX hoặc rituximab, G-CSF khi nhiễm trùng nặng.
+- Lymphoma chắc chắn, hóa trị :: Phải loại trừ, nhưng tam chứng là Felty.
+- Xơ gan do HCV :: Không có dữ kiện.
+- Độc tính hydroxychloroquine :: Gây độc võng mạc, không gây lách to.
+! Felty: khớp – lách – bạch cầu.
+?E3.4
+Nam 50 tuổi, VKDT, được kê methotrexate. Tái khám sau 10 ngày: loét miệng nặng, sốt, bạch cầu 1,2 G/L, creatinine 1,9. Ông uống 10 mg MỖI NGÀY. Toa ghi 10 mg mỗi tuần nhưng ông đọc nhầm. Nhiệt độ 38,9°C, HA 102/60, mạch 112, tiểu cầu 42 G/L, men gan tăng gấp 2. Thuốc giải độc?
++ Leucovorin tĩnh mạch :: Vòng qua ức chế dihydrofolate reductase; kèm nâng đỡ, kiềm hóa nước tiểu.
+- Acid folic liều thường :: Cần chuyển hóa qua DHFR đã bị ức chế, không đủ.
+- N-acetylcysteine :: Dành cho paracetamol.
+- Flumazenil :: Dành cho benzodiazepine.
+! MTX: TUẦN. Độc: leucovorin.
+?E4.4
+Nữ 48 tuổi, tràn dịch màng phổi phải nhỏ, VKDT đang hoạt động. Bà không sốt, không ho, đau nhẹ ngực phải khi hít sâu. HA 120/74, SpO2 96%, nốt thấp ở khuỷu, RF rất cao, IGRA âm tính, EF 62%. Dịch: protein 4,8, LDH cao, glucose 18 mg/dL, pH 7,15, nhuộm Gram và cấy âm, tế bào khổng lồ nhiều nhân. Nghĩ đến?
++ Tràn dịch do viêm khớp dạng thấp :: Glucose rất thấp đặc trưng; phải loại trừ mủ và lao.
+- Tràn dịch do suy tim :: Dịch thấm, glucose bình thường.
+- Tràn dịch do thuyên tắc phổi :: Glucose thường bình thường.
+- Dưỡng trấp :: Triglyceride > 110.
+! Dịch màng phổi glucose rất thấp: mủ, lao, ung thư, VKDT.
+?E4.3T
+Trước khi cho thuốc kháng TNF cần tầm soát bệnh nào nhất tại Việt Nam?
++ Lao tiềm ẩn và viêm gan B :: Dễ tái hoạt khi ức chế TNF.
+- Phình mạch não :: Không liên quan.
+- Sỏi thận :: Không liên quan.
+- Thiếu men G6PD bẩm sinh :: Quan trọng trước pegloticase, dapsone.
+! Lao và B.
+
+#ID vknk
+#GROUP cxk
+#TITLE Viêm khớp nhiễm khuẩn
+#PNT Triệu chứng & Bệnh học Tập 2, bài 58 (tr. 362–370)
+#FA Step 2 CK 11e, chương Musculoskeletal/Infectious Disease, PDF tr. 467–470
+== OVERVIEW
+## Tại sao là cấp cứu
+- Sụn bị phá hủy **trong vài giờ đến vài ngày**. Một khớp nóng, đỏ, sưng, đau, hạn chế mọi cử động = ==nhiễm khuẩn cho đến khi chứng minh khác==.
+- Gối thường gặp nhất, háng, vai. Đường máu là chính. Người tiêm chích: khớp ức đòn, cùng chậu.
+| Cơ địa | Tác nhân |
+| Người lớn (kể cả VKDT, khớp giả) | **Staphylococcus aureus** |
+| Trẻ, hoạt động tình dục | **Neisseria gonorrhoeae** |
+| Tiểu đường, già, tiêm chích | Gram âm, Pseudomonas |
+| Khớp giả muộn/sớm | S. epidermidis, S. aureus |
+| Hồng cầu hình liềm (viêm xương) | Salmonella |
+| Mèo, chó cắn | Pasteurella |
+- Yếu tố nguy cơ: tuổi > 80, đái tháo đường, **VKDT**, khớp giả, tiêm khớp gần đây, da nhiễm trùng, tiêm chích.
+## Chọc dịch khớp – trước kháng sinh
+| | Bình thường | Không viêm (thoái hóa) | Viêm (VKDT, gút) | Nhiễm khuẩn |
+| Màu | Trong | Vàng trong | Vàng đục | **Mủ** |
+| Bạch cầu/mm³ | < 200 | 200–2.000 | 2.000–50.000 | **> 50.000** (thường > 90% đa nhân) |
+| Glucose | = máu | = máu | Giảm nhẹ | **Rất thấp** |
+- Gửi: **đếm tế bào, Gram, cấy, tinh thể**. Gram (+) 30–50%, cấy (+) 80% (lậu chỉ khoảng 50%). Kèm **cấy máu**, CRP, X-quang.
+- Khớp giả: **> 1.100–3.000 bạch cầu** hoặc > 65% đa nhân đã nghi ngờ; không chọc qua da viêm.
+## Lậu khuẩn lan tỏa
+- **Tam chứng**: viêm đa khớp di chuyển – viêm **bao gân** – **mụn mủ da**; hoặc viêm một khớp mủ. NAAT từ sinh dục, họng, trực tràng. **Ceftriaxone 1 g/ngày ≥ 7 ngày**, thêm doxycycline nếu chưa loại Chlamydia. Đáp ứng nhanh, tiên lượng tốt.
+## Điều trị
+- **1. Dẫn lưu khớp** (chọc rửa lặp lại, nội soi hoặc mổ mở) – **háng: mổ**. **2. Kháng sinh tĩnh mạch ngay sau cấy**.
+| Gram | Kháng sinh kinh nghiệm |
+| Cầu Gram dương | **Vancomycin** (đổi oxacillin/cefazolin khi MSSA) |
+| Trực khuẩn Gram âm | **Ceftriaxone**; Pseudomonas: cefepime/ceftazidime |
+| Gram âm tính | Vancomycin ± ceftriaxone |
+- Thời gian: 2–4 tuần (S. aureus 4 tuần, có thể chuyển uống sau 1–2 tuần). Khớp giả: cắt lọc giữ khớp (< 3–4 tuần) hoặc thay khớp 2 thì; thêm rifampicin cho tụ cầu.
+- **Không tiêm corticoid nội khớp khi chưa loại trừ nhiễm khuẩn**.
+- Phân biệt: gút, giả gút, viêm khớp phản ứng (sau tiêu chảy/niệu đạo), tràn máu khớp, Lyme, lao khớp (âm ỉ).
+>> "**Kim trước, kháng sinh sau, dẫn lưu luôn.**"
+~~ PNT nhấn mạnh S. aureus và cơ chế phá hủy sụn, nhắc lao khớp. First Aid thêm lậu lan tỏa ở người trẻ và Lyme (hiếm ở Việt Nam).
+== CORE
+- Một khớp nóng đỏ + sốt: chọc dịch khớp trước kháng sinh.
+- **> 50.000 bạch cầu** = nhiễm khuẩn đến khi loại trừ; khớp giả ngưỡng thấp hơn (> 3.000).
+- S. aureus hay gặp nhất; người trẻ hoạt động tình dục: lậu.
+- Lậu lan tỏa: khớp di chuyển, bao gân, mụn mủ → ceftriaxone.
+- Điều trị: kháng sinh tĩnh mạch + **dẫn lưu**; háng phải mổ.
+- Vancomycin kinh nghiệm, thêm ceftriaxone khi nghi Gram âm.
+- Gram âm tính không loại trừ.
+- Tinh thể và vi khuẩn có thể cùng tồn tại.
+- VKDT có một khớp đột ngột tăng sưng: nghĩ nhiễm khuẩn, không phải đợt bùng phát.
+!! Bẫy thi: người đang dùng corticoid/anti-TNF có thể không sốt, CRP chỉ tăng nhẹ nhưng khớp đã nhiễm khuẩn.
+== Q
+?P3
+Nam 63 tuổi, đái tháo đường, gối phải sưng nóng đau 2 ngày, 38,8°C, không gấp được gối. HA 136/78, mạch 108, tràn dịch gối rõ, da không loét. Bạch cầu 17 G/L, CRP 142 mg/L, glucose 268 mg/dL, acid uric 6,4 mg/dL; không dùng kháng đông. Bước quan trọng nhất trước kháng sinh?
++ Chọc dịch khớp xét nghiệm :: Chẩn đoán và hướng kháng sinh; mỗi giờ trì hoãn làm mất sụn.
+- X-quang rồi NSAID tại nhà :: Bỏ sót nhiễm khuẩn.
+- Tiêm triamcinolone vào khớp gối :: Chống chỉ định khi nghi nhiễm khuẩn.
+- Chụp MRI sau 3 ngày :: Trì hoãn.
+! Kim trước.
+?P4
+Nam 65 tuổi, đái tháo đường, gối trái sưng nóng đau 2 ngày, 39°C. Dịch khớp đục, 86.000 bạch cầu (94% đa nhân), Gram: cầu Gram dương chùm. HA 128/74, mạch 110, CRP 186 mg/L, creatinine 1,1 mg/dL. Khớp gối tự nhiên, chưa từng thay; đã lấy cấy máu, không dị ứng thuốc. Điều trị tiếp theo đầy đủ nhất?
++ Vancomycin và dẫn lưu khớp :: S. aureus có thể MRSA; dẫn lưu là một nửa điều trị. Đổi oxacillin nếu tụ cầu nhạy methicillin.
+- Ceftriaxone đơn thuần :: Không phủ MRSA, kém hơn với tụ cầu.
+- Amoxicillin uống 7 ngày :: Không đủ.
+- Chỉ kháng sinh, không cần dẫn lưu :: Mủ phá sụn tiếp tục.
+! Vancomycin + dẫn lưu.
+?P5
+Nữ 22 tuổi, 38,4°C, đau cổ tay rồi gối, đau dọc gân cổ chân, 6 mụn mủ ở bàn tay. Dịch gối: 38.000 bạch cầu, Gram âm tính. HA 112/68, mạch 96, không âm thổi tim, không có thai. Chị có bạn tình mới 1 tháng nay, không khí hư bất thường. NAAT họng lậu dương tính. Điều trị và bước đi kèm?
++ Ceftriaxone, thử HIV, giang mai, trị bạn tình :: Lậu lan tỏa; đáp ứng trong 48 giờ; phải tầm soát bệnh lây qua đường tình dục khác. Ceftriaxone 1 g/ngày; thêm doxycycline nếu chưa loại trừ Chlamydia.
+- Vancomycin tĩnh mạch 6 tuần và siêu âm tim qua thực quản :: Không có hoạt tính tốt nhất với lậu.
+- Methotrexate liều thấp hằng tuần vì viêm khớp dạng thấp :: Không phải VKDT.
+- Colchicine :: Không có tinh thể.
+! Mụn mủ + bao gân + khớp di chuyển: lậu.
+?P5
+Nữ 71 tuổi, thay khớp gối trái 3 năm trước, đau gối 6 tuần, không sốt, CRP 38. Dịch khớp: 6.200 bạch cầu, 82% đa nhân, cấy S. epidermidis ×2. HA 134/76, da quanh khớp lành, không lỗ rò, gối gấp được 80 độ. VS 62 mm/giờ, bạch cầu máu 7,8 G/L, eGFR 68, sức khỏe đủ để mổ. X-quang: tiêu xương quanh xi măng. Kế hoạch tốt nhất?
++ Thay khớp hai thì kèm kháng sinh :: Nhiễm khuẩn khớp giả mạn: màng sinh học, lỏng khớp; ngưỡng tế bào ở khớp giả thấp hơn nhiều.
+- Cắt lọc, giữ khớp và kháng sinh 2 tuần :: Chỉ khi < 3–4 tuần, khớp còn vững.
+- Coi là nhiễm bẩn và theo dõi :: Hai mẫu cùng vi khuẩn là thật.
+- Cephalexin uống 10 ngày :: Không xuyên màng sinh học.
+! Khớp giả: 6.000 bạch cầu đã là nhiễm khuẩn.
+?P4
+Nữ 55 tuổi, VKDT dùng adalimumab và prednisone 10 mg. Gối trái sưng đau hơn hẳn các khớp khác 2 ngày, 37,3°C, CRP 28. Gối nóng, tràn dịch, mới gấp nhẹ đã đau, trong khi bàn tay và cổ tay đang yên. HA 124/76, mạch 92, bạch cầu 11 G/L; tháng trước bà bị nhọt ở mông. Bác sĩ định tăng prednisone. Nhận định?
++ Phải chọc dịch khớp gối trước :: Một khớp không tương xứng ở bệnh nhân VKDT là nhiễm khuẩn cho đến khi loại trừ.
+- Đồng ý, đây là đợt bùng phát VKDT :: Bùng phát thường đối xứng.
+- Tiêm steroid nội khớp ngay :: Nguy hiểm.
+- Đợi 2 tuần rồi tái khám :: Mất khớp.
+! Một khớp lạc loài trong VKDT: chọc.
+?E1.3T
+Bạch cầu dịch khớp nào gợi ý nhiễm khuẩn khớp tự nhiên nhất?
++ 92.000/mm³ :: > 50.000 với đa nhân ưu thế.
+- 400/mm³ :: Không viêm.
+- 1.200/mm³ :: Thoái hóa khớp.
+- 9.000/mm³ :: Viêm, chưa đặc hiệu.
+! Càng cao càng nghĩ vi khuẩn, nhưng không có ngưỡng tuyệt đối.
+?E2.4
+Bé trai 7 tuổi, sốt 39°C, không chịu đi, giữ háng gấp, dạng, xoay ngoài. CRP 86, bạch cầu 18 G/L. Siêu âm: tràn dịch háng. Cháu khóc thét khi xoay háng thụ động, HA 104/62, mạch 128. VS 58 mm/giờ; X-quang khung chậu: khe khớp bên đau hơi rộng, chưa tổn thương xương. Xử trí?
++ Chọc hút dưới siêu âm và mổ dẫn lưu khớp háng khẩn, kháng sinh :: Đủ tiêu chuẩn Kocher; khớp háng cần mổ vì nguy cơ hoại tử chỏm.
+- Ibuprofen và theo dõi viêm màng hoạt dịch thoáng qua :: Sốt cao, CRP cao, không chịu lực.
+- X-quang rồi vật lý trị liệu :: Trì hoãn.
+- Chờ cấy máu 5 ngày :: Mất chỏm xương đùi.
+! Háng trẻ em mưng mủ: phòng mổ.
+?E3.4
+Nam 38 tuổi, tiêm chích, đau vùng ức-đòn trái, sốt. MRI: viêm khớp ức đòn có áp-xe nhỏ. Nhiệt độ 38,8°C, HA 118/70, mạch 104, nhiều vết tiêm ở khuỷu. Bạch cầu 18 G/L, CRP 164 mg/L, HIV âm tính, không âm thổi tim; đã lấy cấy máu. Tác nhân nghi nhất và kháng sinh kinh nghiệm?
++ S. aureus; vancomycin và cefepime :: Khớp ức đòn điển hình ở người tiêm chích; phải phủ MRSA và Pseudomonas.
+- Lậu; ceftriaxone 1 liều :: Vị trí không điển hình.
+- Lao khớp; phác đồ 4 thuốc ngay :: Diễn tiến cấp.
+- Viêm vô khuẩn; NSAID và nghỉ ngơi :: Có áp-xe.
+! Ức-đòn, cùng chậu + tiêm chích: tụ cầu và Pseudomonas.
+?E4.4
+Nam 26 tuổi, 3 tuần sau tiêu chảy do Campylobacter: sưng gối và cổ chân không đối xứng, đau gót, đỏ mắt, tiểu buốt nhẹ. Dịch khớp 14.000 bạch cầu, cấy âm, không tinh thể. Nhiệt độ 37,4°C, HA 122/74, CRP 44 mg/L, HLA-B27 dương tính, thị lực không giảm. Xét nghiệm lậu và Chlamydia âm tính; tiêu chảy đã hết. Chẩn đoán và điều trị đầu tay?
++ Viêm khớp phản ứng; NSAID :: Sau nhiễm trùng ruột/niệu đạo 1–4 tuần, HLA-B27; "không nhìn, không tiểu, không trèo cây".
+- Viêm khớp nhiễm khuẩn; mổ dẫn lưu :: Cấy âm, nhiều khớp.
+- Gút; colchicine và allopurinol :: Không có tinh thể.
+- VKDT; methotrexate :: Không đối xứng, có bối cảnh nhiễm trùng.
+! Mắt – niệu đạo – khớp sau tiêu chảy: phản ứng.
+?E1.4
+Nam 58 tuổi, viêm gối nhiễm MSSA, dẫn lưu, oxacillin 5 ngày. Vẫn sốt, cấy máu ngày 5 còn MSSA. Âm thổi tâm thu mới ở mỏm. Nhiệt độ 38,7°C, HA 112/62, mạch 108, phổi trong, không dấu thần kinh khu trú. Dịch dẫn lưu gối đã trong, bạch cầu 16 G/L; siêu âm qua thành ngực chưa thấy rõ sùi. Bước cần làm?
++ Siêu âm tim qua thực quản :: Nhiễm khuẩn huyết tụ cầu kéo dài + âm thổi mới: viêm nội tâm mạc, thay đổi thời gian điều trị 6 tuần.
+- Đổi sang vancomycin ngay :: MSSA nhạy, oxacillin tốt hơn.
+- Ngưng kháng sinh vì đã dẫn lưu :: Còn nhiễm khuẩn huyết.
+- Chụp PET toàn thân trước mọi thứ :: Siêu âm tim nhanh và quyết định hơn.
+! Tụ cầu trong máu: tim, cột sống, khớp giả.
+?E3.3T
+Nhuộm Gram dịch khớp âm tính có ý nghĩa gì khi nghi viêm khớp nhiễm khuẩn?
++ Không loại trừ, vẫn phải điều trị :: Gram chỉ dương 30–50%.
+- Loại trừ hoàn toàn nhiễm khuẩn :: Sai.
+- Chứng minh viêm khớp do virus :: Không.
+- Cho phép tiêm steroid vào khớp an toàn :: Chỉ sau khi cấy âm.
+! Gram âm không phải giấy phép tiêm steroid.

@@ -1,0 +1,632 @@
+#ID h47
+#GROUP huyethoc
+#TITLE Sinh lý hệ máu ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 47 (tr. 70–81)
+== OVERVIEW
+## Máu được làm ở đâu?
+| Giai đoạn | Nơi | Thời gian |
+| 1 | **Túi noãn hoàng** | Ngày 10–14 của thai |
+| 2 | **Gan** | Từ tuần 6–8, chính trong giữa thai kỳ |
+| 3 | **Tủy xương** | Từ tháng 4–5, chính sau sinh |
+- Trẻ nhỏ: gần như mọi xương đều làm máu; khi thiếu máu nặng kéo dài, **gan lách làm máu trở lại** → gan lách to, biến dạng xương mặt (thalassemia).
+## Hemoglobin đổi theo tuổi
+- **HbF (α₂γ₂)**: chính trong bụng mẹ, **giữ oxy chặt** nên lấy được oxy của mẹ. Lúc sinh: HbF khoảng 70%, HbA 30%.
+- **HbA (α₂β₂)** thay thế dần, đến **6–12 tháng** thì như người lớn (HbA > 95%, **HbA2 2–3,4%**, HbF < 1–2%).
+- Hệ quả: **bệnh chuỗi β (β-thalassemia, hồng cầu hình liềm) biểu hiện sau 6 tháng**; bệnh chuỗi α biểu hiện **từ trong bụng mẹ**.
+## Thiếu máu sinh lý
+- Sinh ra Hb **14–20 g/dL** → giảm dần, thấp nhất **lúc 6–9 (8–12) tuần**: khoảng **10–11 g/dL**. Trẻ non: sớm hơn và thấp hơn (7–9 g/dL).
+- Vì: oxy bên ngoài nhiều nên **erythropoietin giảm**, hồng cầu bào thai sống ngắn (60–90 ngày), trẻ lớn nhanh.
+- **Không cần điều trị**; sắt không ngăn được ở trẻ đủ tháng.
+## Bạch cầu: hai lần "giao nhau"
+- Sinh ra: **neutrophil** ưu thế (bạch cầu 10.000–25.000).
+- **Lần 1: ngày 5–7** neutrophil = lympho, sau đó **lympho ưu thế**.
+- **Lần 2: 4–6 tuổi** bằng nhau lần nữa, sau đó neutrophil ưu thế như người lớn.
+## Tiểu cầu và đông máu
+- Tiểu cầu 150.000–400.000 **như người lớn từ lúc sinh**.
+- Yếu tố phụ thuộc **vitamin K (II, VII, IX, X)** thấp lúc sinh, đạt mức người lớn khoảng 6 tháng → phải tiêm **vitamin K**.
+- Thể tích máu: sơ sinh **85–100 mL/kg**, trẻ lớn **70–75 mL/kg**.
+>> Giao nhau lúc "**5 ngày và 5 tuổi**".
+!! Bé 2 tuổi có lympho 60% là **bình thường**, đừng đọc như người lớn.
+== CORE
+- Noãn hoàng → gan → tủy.
+- HbF giữ oxy chặt; chuyển sang HbA xong lúc **6–12 tháng**.
+- Bệnh chuỗi **β** lộ sau 6 tháng.
+- Thiếu máu sinh lý: **8–12 tuần, Hb 10–11**.
+- Trẻ non: sớm hơn, sâu hơn.
+- Bạch cầu giao nhau **5–7 ngày, 4–6 tuổi**.
+- Tiểu cầu như người lớn từ lúc sinh.
+- Yếu tố II, VII, IX, X thấp: **vitamin K**.
+- Thể tích máu sơ sinh 85–100 mL/kg.
+- Tạo máu ngoài tủy: gan lách to.
+!! Bẫy thi: tiểu cầu **100.000 ở trẻ sơ sinh** là bất thường, không phải sinh lý.
+== Q
+?P3
+Bé đủ tháng 9 tuần tuổi khỏe, bú mẹ, tăng cân tốt, Hb 10,2 g/dL, MCV bình thường, hồng cầu lưới thấp nhẹ. Xử trí?
++ Giải thích đây là sinh lý, theo dõi :: Đáy Hb lúc 8–12 tuần.
+- Truyền hồng cầu lắng 10 mL/kg ngay :: Không có triệu chứng.
+- Uống sắt liều điều trị trong 3 tháng :: Không thiếu sắt.
+- Tủy đồ để tìm suy tủy bẩm sinh :: Không có dấu gợi ý.
+! Hai tháng tuổi: Hb 10 là chuyện thường.
+?P4
+Bé 3 tuổi khám sức khỏe: bạch cầu 9.000, lympho 58%, neutrophil 34%. Mẹ lo "bạch cầu lympho cao là ung thư máu". Trả lời?
++ Bình thường ở tuổi này :: Lympho ưu thế từ sau 1 tuần đến khoảng 4–6 tuổi.
+- Cần tủy đồ vì lympho trên 50% :: Đọc theo chuẩn người lớn là sai.
+- Nhiễm khuẩn nặng, cần kháng sinh :: Neutrophil không tăng.
+- Suy giảm miễn dịch tế bào T nặng :: Lympho bình thường.
+! Giao nhau lúc 5 ngày và 5 tuổi.
+?P5
+Hai vợ chồng cùng mang gen β-thalassemia, con 2 tháng khỏe, Hb 10,5. Họ mừng vì "cháu không bị". Giải thích đúng?
++ Còn sớm: β-thalassemia nặng thường lộ sau 6 tháng :: HbF còn cao đang che chở.
+- Đúng, vì nếu bệnh nặng thì đã phù thai từ trong bụng :: Đó là α-thalassemia nặng.
+- Đúng, vì bệnh nặng luôn có vàng da ngay ngày đầu :: Không điển hình.
+- Cần truyền máu ngay từ bây giờ để phòng thiếu máu :: Chưa có chỉ định.
+! HbF còn, bệnh β còn trốn.
+?P4
+Bé 4 tuần sinh tại nhà, bú mẹ hoàn toàn, chưa tiêm mũi nào, đột ngột tím tái, thóp phồng, co giật, bầm nơi tiêm. PT và aPTT kéo dài, tiểu cầu bình thường. Đáng lẽ phòng được bằng gì?
++ Vitamin K tiêm bắp lúc sinh :: Xuất huyết muộn do thiếu vitamin K, chảy máu não.
+- Sắt uống từ tuần đầu tiên :: Không liên quan đông máu.
+- Truyền tiểu cầu dự phòng :: Tiểu cầu bình thường.
+- Vitamin D 400 đơn vị/ngày :: Phòng còi xương.
+! Một mũi K cứu một bộ não.
+?P5
+Bé 14 tháng gan lách rất to, trán dô, mũi tẹt, X-quang sọ hình "bàn chải", Hb 5,8, hồng cầu nhỏ. Cơ chế chung của các dấu này?
++ Tạo máu bù trừ trong xương và ngoài tủy :: Tủy phì đại, gan lách làm máu trở lại.
+- Ứ mật mạn làm gan và lách to dần :: Không giải thích xương sọ.
+- Thâm nhiễm bạch cầu ác tính ở xương :: Hồng cầu nhỏ và hình ảnh sọ hợp thalassemia.
+- Thiếu vitamin D làm xương sọ mềm ra :: Không gây gan lách rất to.
+! Tủy chật quá thì xây thêm "xưởng" ở gan, lách.
+?E5.3T
+Hemoglobin chiếm ưu thế lúc trẻ đủ tháng chào đời?
++ HbF :: Khoảng 70%.
+- HbA :: Khoảng 30%.
+- HbA2 :: Dưới 1%.
+- HbH :: Chỉ có trong bệnh α-thalassemia.
+! F là fetus.
+?E6.4
+Bé sinh 28 tuần nay 6 tuần tuổi, tăng cân tốt, thở khí trời, Hb 8,4 g/dL. So với trẻ đủ tháng, đáy thiếu máu sinh lý ở trẻ non thế nào?
++ Đến sớm hơn và thấp hơn :: Ít sắt, erythropoietin kém, lấy máu nhiều.
+- Đến muộn hơn và nhẹ hơn :: Ngược lại.
+- Giống hệt trẻ sinh đủ tháng :: Không đúng.
+- Không bao giờ xảy ra ở trẻ non :: Còn rõ hơn.
+! Non: sớm hơn, sâu hơn.
+?E1.5
+Bé sơ sinh 3 kg cần thay máu một thể tích gấp đôi. Lượng máu cần chuẩn bị xấp xỉ?
++ 500 mL :: 85 mL/kg × 3 × 2 ≈ 510.
+- 150 mL :: Chưa đủ một thể tích máu.
+- 250 mL :: Mới một thể tích.
+- 1.500 mL :: Quá nhiều.
+! 85 nhân cân nhân hai.
+
+#ID h48
+#GROUP huyethoc
+#TITLE Hội chứng thiếu máu ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 48 (tr. 82–92)
+== OVERVIEW
+## Khi nào gọi là thiếu máu?
+| Tuổi | Hb dưới (g/dL) |
+| Sơ sinh đủ tháng | 13,5 |
+| 2–5 tháng | 9,5 |
+| **6 tháng – < 5 (6) tuổi** | **11** |
+| 5–11 tuổi | 11,5 |
+| ≥ 12 tuổi | 12 (nam lớn 13) |
+## Hai câu hỏi mở khóa
+- **Câu 1: MCV nhỏ, bình thường hay to?** Ngưỡng dưới của trẻ 2–10 tuổi: **70 + tuổi**.
+- **Câu 2: Hồng cầu lưới cao hay thấp?** Cao = mất máu hoặc tán huyết. Thấp = tủy làm không kịp.
+| MCV | Hồng cầu lưới thấp | Hồng cầu lưới cao |
+| **Nhỏ** | **Thiếu sắt**, viêm mạn, ngộ độc chì | **Thalassemia** (thường tăng nhẹ) |
+| **Bình thường** | Viêm, suy thận, **TEC**, suy tủy, bạch cầu cấp, mất máu cấp sớm | **Tán huyết** (G6PD, hình cầu, tự miễn), mất máu |
+| **To** | **Thiếu B12, folate**, Diamond-Blackfan, suy giáp | (hồng cầu lưới nhiều làm MCV tăng) |
+- **Chỉ số Mentzer = MCV ÷ số hồng cầu (triệu)**: **> 13 thiếu sắt**, **< 13 thalassemia**.
+- **RDW** cao: thiếu sắt; bình thường: mang gen thalassemia.
+## Nhìn trẻ và phết máu
+- Vàng da, tiểu sậm, lách to: **tán huyết** (bilirubin gián tiếp, LDH tăng, haptoglobin giảm).
+- Phết: **hình cầu** (di truyền hoặc tự miễn → phân biệt bằng Coombs), **mảnh vỡ** (HUS), **bia** (thalassemia), **hình cắn** (G6PD).
+- **Giảm thêm bạch cầu hoặc tiểu cầu**: tủy đồ, đừng vội cho sắt.
+## Hai bệnh "tủy lười" dễ nhầm
+| | **TEC** (giảm nguyên hồng cầu thoáng qua) | **Diamond-Blackfan** |
+| Tuổi | **1–4 tuổi** | **< 1 tuổi** |
+| MCV | Bình thường | **To** |
+| Kèm | Sau virus, tự khỏi 1–2 tháng | Dị tật mặt, **ngón tay cái** |
+## Khi nào truyền máu?
+- Thiếu máu mạn **Hb < 5 g/dL** hoặc **suy tim, li bì, sốc**. Truyền hồng cầu lắng **5–10 mL/kg, chậm**; suy tim thì từng 3–5 mL/kg.
+- Lấy máu làm xét nghiệm **trước** khi truyền.
+>> "**Nhỏ – sắt; to – B12; vừa – đếm hồng cầu lưới**."
+!! Trẻ xanh từ từ thường trông **khỏe** dù Hb rất thấp: đừng truyền ồ ạt.
+== CORE
+- 6 tháng – 5 tuổi: Hb **< 11**.
+- MCV rồi **hồng cầu lưới**.
+- Nhỏ: **thiếu sắt, thalassemia**. Mentzer 13.
+- To: B12, folate, Diamond-Blackfan.
+- Lưới cao + vàng da: tán huyết.
+- Hình cầu: làm **Coombs**.
+- Giảm 2–3 dòng: **tủy đồ**.
+- TEC: 1–4 tuổi, tự khỏi.
+- Parvovirus B19: suy tủy thoáng qua ở trẻ tán huyết mạn.
+- Truyền khi Hb < 5 hoặc suy tim, truyền chậm.
+!! Bẫy thi: thiếu máu nhỏ mà **RDW bình thường, Mentzer < 13**: điện di Hb, không cho sắt mù.
+== Q
+?P3
+Bé 18 tháng uống 1 L sữa tươi mỗi ngày, xanh, Hb 7,8, MCV 62, hồng cầu 3,6 triệu, RDW 19%. Chẩn đoán phù hợp nhất?
++ Thiếu máu thiếu sắt :: Mentzer 17, RDW cao, sữa bò nhiều.
+- Mang gen β-thalassemia :: Mentzer < 13, RDW bình thường.
+- Thiếu vitamin B12 :: MCV to.
+- Hồng cầu hình cầu di truyền :: MCV bình thường, lưới cao.
+! 62 chia 3,6 bằng 17: thiếu sắt.
+?P4
+Bé 4 tuổi hồng cầu hình cầu di truyền, Hb nền 10, nay sau sốt nhẹ và ban đỏ hai má, Hb 4,6, hồng cầu lưới 0,1%. Nguyên nhân?
++ Nhiễm parvovirus B19 làm ngưng tạo hồng cầu :: Lưới gần bằng 0 trên nền tán huyết.
+- Cơn tán huyết cấp nặng do nhiễm trùng gây ra :: Lưới phải tăng.
+- Lách bắt giữ hồng cầu ồ ạt trong vài giờ qua :: Lách to nhanh, lưới cao.
+- Thiếu sắt nặng do uống nhiều sữa bò tươi quá :: Không diễn tiến vài ngày.
+! Lưới bằng không: nhà máy đình công.
+?P5
+Bé 2 tuổi khỏe, xanh dần 3 tuần, Hb 6,1, MCV 80, hồng cầu lưới 0,3%, bạch cầu và tiểu cầu bình thường, không dị tật, gan lách không to. Kế hoạch?
++ Theo dõi, truyền máu chỉ khi có triệu chứng :: TEC tự khỏi trong 1–2 tháng.
+- Prednisone liều cao kéo dài và ghép tủy sớm :: Dành cho Diamond-Blackfan nặng.
+- Sắt tiêm tĩnh mạch vì Hb đã xuống quá thấp :: MCV bình thường, không thiếu sắt.
+- Hóa trị tấn công như bạch cầu cấp dòng lympho :: Không có bằng chứng ác tính.
+! 1–4 tuổi, chỉ một dòng, trẻ khỏe: chờ tủy thức.
+?P4
+Bé 6 tuổi vàng mắt nhẹ, lách to 3 cm, Hb 9, lưới 9%, phết nhiều hồng cầu hình cầu. Bố đã cắt lách hồi nhỏ. Xét nghiệm nào phân biệt với tán huyết tự miễn?
++ Coombs trực tiếp :: Âm trong hình cầu di truyền, dương trong tự miễn.
+- Điện di hemoglobin :: Tìm thalassemia.
+- Định lượng G6PD :: Hồng cầu hình cắn, bé trai.
+- Ferritin và TIBC :: Tìm thiếu sắt.
+! Hình cầu: hỏi Coombs.
+?P5
+Bé 7 tháng, Hb 5,4, MCV 104, lưới 0,2%, HbF cao, ngón cái ba đốt, thấp bé. Bạch cầu, tiểu cầu bình thường. Điều trị nền tảng khi bé trên 1 tuổi?
++ Corticoid :: Diamond-Blackfan: khoảng 80% đáp ứng.
+- Vitamin B12 tiêm bắp :: Không thiếu B12.
+- Sắt uống liều cao :: MCV to, dễ quá tải sắt.
+- Cắt lách sớm :: Không phải tán huyết.
+! Ngón cái lạ, hồng cầu to, tủy lười.
+?E2.3T
+Ngưỡng Hb chẩn đoán thiếu máu ở trẻ 2 tuổi theo WHO?
++ Dưới 11 g/dL :: Áp dụng từ 6 tháng đến 5 tuổi.
+- Dưới 13 g/dL :: Ngưỡng nam trưởng thành.
+- Dưới 12 g/dL :: Ngưỡng từ 12 tuổi.
+- Dưới 9,5 g/dL :: Ngưỡng 2–5 tháng.
+! Tuổi mẫu giáo: 11.
+?E3.4
+Bé 5 tuổi khỏe, Hb 10,6, MCV 61, hồng cầu 5,6 triệu, RDW 13%, ferritin 48. Đã uống sắt 2 tháng không đổi. Xét nghiệm tiếp theo?
++ Điện di hemoglobin :: Mentzer 10,9: nghĩ mang gen thalassemia.
+- Tăng gấp đôi liều sắt :: Ferritin đủ, vô ích.
+- Tủy đồ chẩn đoán :: Không có dấu báo động.
+- Định lượng vitamin B12 :: Hồng cầu nhỏ, không phải to.
+! Sắt đủ mà nhỏ mãi: điện di.
+?E4.4
+Bé 10 tuổi xanh, lưỡi trơn, tê chân, ăn chay trường cùng gia đình từ nhỏ. Hb 7,9, MCV 118, neutrophil nhiều múi. Vì sao không nên cho acid folic đơn thuần?
++ Máu có thể khá lên nhưng tổn thương thần kinh tiến triển :: Thiếu B12 phải bù B12.
+- Acid folic làm hồng cầu to thêm và thiếu máu nặng hơn nữa :: Không đúng.
+- Acid folic gây độc gan khi dùng cho trẻ em dưới 12 tuổi :: Không đúng.
+- Acid folic chỉ dùng được bằng đường tiêm tĩnh mạch chậm :: Không đúng.
+! Tê chân: B12 trước.
+?E5.5
+Bé 3 tuổi Hb 3,8 do thiếu sắt nặng, mạch 168, gan 4 cm, thở nhanh, ngựa phi. Truyền máu thế nào?
++ Hồng cầu lắng 3–5 mL/kg mỗi lần, thật chậm :: Suy tim cung lượng cao dễ phù phổi.
+- Hồng cầu lắng 20 mL/kg trong 1 giờ :: Quá tải.
+- Máu toàn phần 30 mL/kg trong 2 giờ :: Thể tích lớn, nguy hiểm.
+- Không truyền, chỉ cho sắt uống rồi về :: Đang suy tim.
+! Tim mệt: từng ngụm nhỏ.
+
+#ID h49
+#GROUP huyethoc
+#TITLE Thiếu máu thiếu sắt ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 49 (tr. 93–106)
+== OVERVIEW
+## Ai dễ thiếu sắt?
+- **6–24 tháng**: lớn nhanh, hết sắt dự trữ của mẹ, ăn dặm thiếu thịt, **sữa bò tươi trước 1 tuổi hoặc > 500–700 mL/ngày**.
+- **Trẻ sinh non, nhẹ cân, sinh đôi**. **Bé gái dậy thì** (kinh nhiều). Trẻ lớn: **giun móc**, chảy máu tiêu hóa, H. pylori, dị ứng đạm sữa bò.
+## Ba giai đoạn
+| | Cạn kho | Thiếu tạo hồng cầu | **Thiếu máu** |
+| **Ferritin** | **Giảm trước tiên** | Giảm | < 12–15 |
+| Sắt, độ bão hòa transferrin | Bình thường | **Giảm (< 15%)** | < 10% |
+| TIBC | Bình thường | Tăng | > 410 |
+| Hb, MCV | Bình thường | Bình thường | **Giảm** |
+- **Ferritin < 12 µg/L (< 5 tuổi)**, < 15 (lớn hơn) là thiếu sắt. **Đang viêm** thì ferritin có thể bình thường giả (lấy ngưỡng 30).
+- Ret-He < 25–28 pg: dấu sớm.
+## Dấu hiệu
+- Xanh, mệt, **biếng ăn**, kém tập trung, **ăn đất, ăn đá (pica)**, móng hình muỗng, viêm lưỡi. **Thiếu sắt sớm có thể ảnh hưởng trí tuệ** dù chưa thiếu máu.
+## Điều trị
+- **Sắt nguyên tố 3–6 mg/kg/ngày**, uống xa bữa ăn, kèm vitamin C; **không uống cùng sữa, trà, calci**. Dặn: **phân đen**, đánh răng tránh xỉn.
+- **Đáp ứng**: hồng cầu lưới tăng từ **72 giờ, đỉnh 7–10 ngày**; Hb tăng **≥ 1 g/dL sau 2–4 tuần**.
+- Dùng tiếp **2–3 tháng sau khi Hb bình thường** để đầy kho.
+- Không đáp ứng: **không uống đủ**, sai chẩn đoán (**thalassemia**), còn mất máu, kém hấp thu (celiac, H. pylori), nhiễm trùng.
+- **Sắt tĩnh mạch**: không dung nạp, kém hấp thu, IRIDA. **Truyền máu**: rất nặng, có suy tim.
+## Phòng ngừa
+- Kẹp rốn muộn. **Đủ tháng bú mẹ: 1 mg/kg/ngày từ 4–6 tháng**. **Sinh non: 2–4 mg/kg/ngày từ 2 tuần – 1 tháng đến 1 tuổi**.
+- Thịt đỏ khi ăn dặm, sữa bò < 500 mL sau 1 tuổi, tẩy giun.
+>> "**Kho (ferritin) cạn trước, cửa hàng (Hb) hết sau**."
+!! **Ngộ độc sắt** ở trẻ nhỏ uống nhầm: ói máu, sốc → **deferoxamine**. Để thuốc xa tầm tay.
+== CORE
+- 6–24 tháng, **uống nhiều sữa bò**.
+- Ferritin **giảm sớm nhất**.
+- MCV nhỏ, RDW cao, TIBC tăng.
+- **3–6 mg/kg/ngày** sắt nguyên tố.
+- Lưới tăng sau **3–10 ngày**; Hb +1 sau 2–4 tuần.
+- Thêm **2–3 tháng** sau khi đủ Hb.
+- Không uống cùng sữa.
+- Không đáp ứng: hỏi tuân thủ, tìm thalassemia.
+- Phòng: đủ tháng 1 mg/kg từ 4 tháng; non 2–4 mg/kg.
+- Ăn đất, ăn đá: nghĩ thiếu sắt.
+!! Bẫy thi: ferritin **bình thường khi đang sốt** chưa loại trừ thiếu sắt.
+== Q
+?P3
+Bé 15 tháng 10 kg thiếu máu thiếu sắt, Hb 8,2. Liều sắt nguyên tố mỗi ngày phù hợp?
++ 30–60 mg :: 3–6 mg/kg.
+- 3–6 mg :: Thiếu mười lần.
+- 150–200 mg :: Nguy cơ ngộ độc.
+- 300–600 mg :: Liều gây chết.
+! Nhân 3–6 với cân nặng.
+?P4
+Bé 20 tháng uống sắt đúng liều 4 tuần, Hb 8,0 → 8,1. Mẹ nói pha sắt vào bình sữa 240 mL mỗi sáng. Bước đầu tiên?
++ Hướng dẫn uống riêng, xa sữa, kèm nước cam :: Sữa cản hấp thu sắt.
+- Chuyển sang sắt tiêm tĩnh mạch ngay tuần này :: Chưa sửa cách uống.
+- Truyền máu vì sắt uống đã không có tác dụng :: Không có triệu chứng nặng.
+- Tủy đồ để tìm nguyên nhân kháng trị hiếm gặp :: Chưa cần.
+! Sắt và sữa không chơi với nhau.
+?P5
+Bé gái 14 tuổi Hb 9,1, ferritin 6, uống sắt đều 6 tuần không đáp ứng, không pha sữa. Kinh 9 ngày, thay băng mỗi giờ, hay chảy máu cam, mẹ cũng vậy. Hướng tiếp theo?
++ Tìm bệnh von Willebrand :: Rong kinh từ đầu, chảy máu niêm mạc, có gia đình.
+- Tăng sắt lên gấp ba lần liều hiện tại :: Còn mất máu, độc tính tăng.
+- Kết luận thalassemia, ngưng hẳn sắt :: Ferritin 6 là thiếu sắt thật.
+- Nội soi đại tràng tìm ung thư ruột già :: Rất hiếm ở tuổi này.
+! Rót mãi không đầy: tìm chỗ rò.
+?P4
+Bé 9 tháng đang sốt viêm phổi, Hb 9,4, MCV 65, ferritin 42 µg/L, CRP 90. Mẹ cho uống sữa tươi từ 6 tháng. Diễn giải ferritin?
++ Không loại trừ thiếu sắt vì đang viêm :: Ferritin tăng theo phản ứng viêm.
+- Loại trừ thiếu sắt vì ferritin trên 12 :: Chỉ đúng khi không viêm.
+- Chứng tỏ bé đang bị quá tải sắt nặng :: Ferritin 42 không phải quá tải.
+- Chứng tỏ bé mang gen α-thalassemia :: Ferritin không chẩn đoán được.
+! Sốt thì ferritin nói dối.
+?P5
+Bé 7 tuổi vùng trồng cà phê, đi chân đất, đau thượng vị, xanh, Hb 5,9, MCV 58, bạch cầu ái toan 22%, albumin 2,8, máu ẩn trong phân dương. Điều trị đủ gồm?
++ Tẩy giun móc, sắt uống, phòng tái nhiễm :: Mất máu mạn do giun móc.
+- Sắt uống đơn thuần trong bốn tuần rồi thôi :: Giun vẫn hút máu.
+- Kiêng thịt đỏ và uống thuốc giảm acid mạnh :: Làm thiếu sắt thêm.
+- Prednisone vì bạch cầu ái toan tăng rất cao :: Nguy hiểm khi có ký sinh trùng.
+! Chân đất, ái toan cao: giun móc.
+?E6.3T
+Xét nghiệm nào giảm sớm nhất khi trẻ thiếu sắt?
++ Ferritin :: Phản ánh kho dự trữ.
+- Hemoglobin :: Giảm ở giai đoạn cuối.
+- MCV :: Giảm muộn.
+- Số lượng tiểu cầu :: Thường tăng nhẹ.
+! Kho hết trước.
+?E1.4
+Bé 2 tuổi bắt đầu uống sắt hôm nay. Dấu hiệu sớm nhất cho biết đáp ứng?
++ Hồng cầu lưới tăng sau 3–10 ngày :: Tủy có nguyên liệu.
+- Ferritin về bình thường sau 3 ngày :: Kho đầy sau cùng.
+- MCV về bình thường sau 1 tuần :: Cần nhiều tuần.
+- Hb tăng 5 g/dL sau 1 tuần :: Không thể nhanh vậy.
+! Lính mới (hồng cầu lưới) ra trận trước.
+?E2.4
+Bé 3 tháng sinh lúc 31 tuần, bú mẹ hoàn toàn, khỏe. Tư vấn về sắt?
++ Uống sắt 2–4 mg/kg/ngày đến 1 tuổi :: Trẻ non sinh ra với kho cạn.
+- Chờ 6 tháng tuổi mới bắt đầu bổ sung :: Đó là lịch trẻ đủ tháng.
+- Không cần vì sữa mẹ có đủ sắt cho bé :: Không đủ cho trẻ non.
+- Đổi sang sữa bò tươi giàu dinh dưỡng :: Gây chảy máu ruột, thiếu sắt.
+! Sinh non: vay sắt sớm.
+?E3.5
+Bé 2 tuổi được phát hiện ngồi cạnh lọ viên sắt của mẹ, ước tính nuốt 90 mg/kg sắt nguyên tố 2 giờ trước, ói ra máu, lừ đừ, toan chuyển hóa. Thuốc giải?
++ Deferoxamine truyền tĩnh mạch :: Ngộ độc sắt nặng.
+- Than hoạt uống lặp lại :: Không gắn được sắt.
+- N-acetylcysteine uống :: Giải độc paracetamol.
+- Vitamin K tiêm bắp :: Không giải độc sắt.
+! Sắt nhiều: gọi "defero".
+
+#ID h50
+#GROUP huyethoc
+#TITLE Hội chứng tán huyết, thiếu máu tán huyết tự miễn
+#PNT Nhi khoa PNT tập 2, bài 50 (tr. 107–123)
+== OVERVIEW
+## Nhận ra tán huyết
+- **Xanh + vàng da + nước tiểu sậm ± lách to**. Hồng cầu lưới **tăng**, **LDH tăng, bilirubin gián tiếp tăng, haptoglobin giảm**.
+| | **Trong lòng mạch** | **Ngoài mạch (lách, gan)** |
+| Nước tiểu | **Đỏ sậm như coca, hemoglobin niệu** | Vàng sậm |
+| Haptoglobin | Mất hẳn | Giảm ít |
+| Lách | Ít to | **To** |
+| Ví dụ | **G6PD**, HUS, truyền nhầm nhóm máu | **Hình cầu di truyền**, tự miễn IgG |
+- **Sỏi mật sắc tố** ở trẻ lớn: nghĩ tán huyết mạn.
+## Đường đi chẩn đoán
+- **Coombs trực tiếp (DAT)**: **dương → tán huyết tự miễn**. Âm → màng (hình cầu), men (**G6PD**), hemoglobin, mảnh vỡ (HUS, TTP).
+- **G6PD** đo **ngay trong cơn** có thể **bình thường giả** (hồng cầu già đã vỡ hết) → đo lại sau **2–3 tháng**.
+## Tán huyết tự miễn (AIHA)
+| | **Kháng thể nóng** (60–80%) | **Kháng thể lạnh** | **Donath-Landsteiner** (trẻ nhỏ sau virus) |
+| Loại | **IgG** | **IgM** | IgG hai pha |
+| Coombs | IgG ± C3 | **C3** | C3 |
+| Nguyên nhân | Vô căn, lupus, suy giảm miễn dịch | **Mycoplasma, EBV** | Virus |
+| Điều trị | **Corticoid** | **Giữ ấm**, corticoid ít hiệu quả | Giữ ấm, hỗ trợ |
+- Ở trẻ em 70–80% **cấp tính sau nhiễm trùng, tự khỏi 3–6 tháng**. Khởi phát < 2 hoặc > 12 tuổi: dễ mạn.
+- **Hội chứng Evans** = tán huyết tự miễn + **giảm tiểu cầu** (hoặc bạch cầu): tìm lupus, suy giảm miễn dịch.
+- Điều trị nóng: **prednisone 2 mg/kg/ngày** (nặng: methylprednisolone), giảm **rất chậm** khi Hb > 10; hàng hai **rituximab**. Cắt lách tránh < 5 tuổi.
+- **Truyền máu**: khó tìm máu hợp, nhưng **khi đe dọa tính mạng thì không được trì hoãn** – dùng đơn vị ít phản ứng nhất, truyền chậm, theo dõi. Thêm **acid folic**.
+>> **Nóng IgG** – chữa bằng corticoid; **lạnh IgM** – chữa bằng chăn ấm.
+!! Bé trai tiểu màu coca sau khi ăn **đậu tằm**, uống sulfa, sốt: **G6PD**.
+== CORE
+- Xanh, vàng, tiểu sậm, **lưới cao, LDH cao, haptoglobin thấp**.
+- **Coombs** là ngã rẽ.
+- Dương: tự miễn; âm: màng, men, Hb, mảnh vỡ.
+- G6PD: đo lại sau cơn 2–3 tháng.
+- Nóng: **prednisone**; lạnh: **giữ ấm**.
+- Evans: + giảm tiểu cầu.
+- Mycoplasma, EBV: kháng thể lạnh.
+- Máu cứu mạng: không chờ máu "hoàn hảo".
+- Acid folic cho tán huyết mạn.
+- Sỏi mật ở trẻ: tìm tán huyết.
+!! Bẫy thi: hồng cầu hình cầu + **Coombs dương** là tự miễn, không phải di truyền.
+== Q
+?P3
+Bé 5 tuổi xanh, vàng mắt, tiểu sậm 3 ngày sau sốt virus. Hb 5,2, lưới 14%, LDH 1.400, phết có hồng cầu hình cầu, Coombs dương IgG. Điều trị đầu tay?
++ Prednisone hoặc methylprednisolone :: Tán huyết tự miễn kháng thể nóng.
+- Cắt lách ngay trong tuần đầu tiên :: Tránh ở trẻ nhỏ, không phải bước đầu.
+- Truyền tiểu cầu và vitamin K :: Không liên quan.
+- Sắt uống và vitamin C :: Không thiếu sắt.
+! Coombs dương IgG: corticoid.
+?P4
+Bé trai 3 tuổi, 2 ngày sau ăn đậu tằm: tiểu màu coca, xanh tái, vàng da, Hb 4,8, hồng cầu hình cắn. G6PD đo hôm nay bình thường, Coombs âm. Diễn giải?
++ Vẫn nghĩ thiếu G6PD, đo lại sau 2–3 tháng :: Hồng cầu thiếu men đã vỡ hết trong cơn.
+- Loại trừ thiếu G6PD, chuyển sang tìm thalassemia :: Cơn cấp sau đậu tằm rất điển hình.
+- Tán huyết tự miễn có Coombs âm, cho prednisone :: Hồng cầu hình cắn gợi ý oxy hóa.
+- Hội chứng tán huyết urê huyết, cần lọc máu sớm :: Không mảnh vỡ, không suy thận.
+! Trong cơn, G6PD đẹp giả.
+?P5
+Bé 9 tuổi tán huyết tự miễn, Hb 2,9, lơ mơ, mạch 170, HA 72/40. Ngân hàng máu báo "không tìm được đơn vị nào hòa hợp hoàn toàn". Quyết định?
++ Truyền ngay đơn vị ít phản ứng nhất, chậm, theo dõi sát :: Không truyền thì chết.
+- Chờ thêm 24 giờ để tìm được đơn vị hòa hợp hoàn toàn :: Có thể không bao giờ có.
+- Không truyền, chỉ tăng gấp đôi liều methylprednisolone :: Corticoid cần nhiều ngày.
+- Truyền huyết tương tươi thay hồng cầu cho an toàn hơn :: Không chở oxy, thêm bổ thể.
+! Máu chưa khớp hoàn hảo vẫn cứu mạng.
+?P4
+Bé 10 tuổi viêm phổi do Mycoplasma, trời lạnh thì đầu ngón tay tím, tiểu sậm, Hb 7,6, Coombs dương với C3, IgG âm. Biện pháp chính?
++ Giữ ấm, điều trị Mycoplasma :: Kháng thể lạnh IgM.
+- Prednisone liều cao kéo dài :: Ít hiệu quả với thể lạnh.
+- Cắt lách trong đợt này :: Phá hủy chủ yếu ở gan.
+- Chườm lạnh để hạ sốt nhanh :: Làm tán huyết nặng thêm.
+! C3 dương, ngón tay tím: ủ ấm.
+?P5
+Bé gái 13 tuổi tán huyết tự miễn, sau 2 tháng thêm tiểu cầu 14.000, chảy máu mũi; đau khớp, C3 và C4 thấp, ANA 1/640. Nhận định đúng?
++ Hội chứng Evans thứ phát do lupus :: Hai dòng tự miễn, có dấu toàn thân.
+- Hội chứng tán huyết urê huyết sau tiêu máu :: Coombs dương, không suy thận.
+- Bạch cầu cấp dòng lympho giai đoạn sớm :: Không giải thích bổ thể thấp, ANA.
+- Suy tủy xương do dùng corticoid lâu ngày :: Corticoid không gây suy tủy.
+! Hai dòng bị đánh: tìm lupus.
+?E4.3T
+Xét nghiệm then chốt chẩn đoán thiếu máu tán huyết tự miễn?
++ Coombs trực tiếp :: Tìm kháng thể, bổ thể trên hồng cầu.
+- Điện di hemoglobin :: Tìm bệnh hemoglobin.
+- Sức bền thẩm thấu :: Tìm hình cầu di truyền.
+- Định lượng ferritin :: Đánh giá sắt.
+! Coombs.
+?E5.4
+Bé 8 tuổi đau quặn hạ sườn phải, siêu âm có nhiều sỏi mật nhỏ. Lách to, vàng mắt từng đợt, mẹ từng cắt lách. Hb 10,2, lưới 8%. Bệnh nền?
++ Hồng cầu hình cầu di truyền :: Tán huyết mạn, gia đình, sỏi sắc tố.
+- Bệnh Wilson giai đoạn sớm :: Không giải thích gia đình cắt lách.
+- Hội chứng Gilbert đơn thuần :: Không thiếu máu, lách không to.
+- Viêm gan B mạn hoạt động :: Lưới không tăng.
+! Trẻ con mà có sỏi mật: hồng cầu vỡ.
+?E6.5
+Bé 7 tuổi tán huyết tự miễn dùng prednisone, sau 3 tuần Hb 12. Bác sĩ ngưng thuốc trong 5 ngày, 2 tuần sau Hb 5. Bài học?
++ Phải giảm corticoid rất chậm trong nhiều tháng :: Giảm nhanh dễ tái phát.
+- Prednisone không có tác dụng, nên bỏ hẳn :: Đã đáp ứng rất tốt.
+- Nên cắt lách ngay sau khi Hb về bình thường :: Không phải bước tiếp theo.
+- Nên truyền máu định kỳ thay cho mọi thuốc :: Không chữa được bệnh.
+! Lên nhanh nhưng phải xuống từ từ.
+
+#ID h51
+#GROUP huyethoc
+#TITLE Thalassemia
+#PNT Nhi khoa PNT tập 2, bài 51 (tr. 124–141)
+== OVERVIEW
+## Thiếu chuỗi nào?
+- Lặn, nhiễm sắc thể thường. **α**: mất gen (4 gen). **β**: đột biến (2 gen). Việt Nam gặp nhiều, cả **HbE**.
+| **α-thalassemia** | Gen mất | Biểu hiện |
+| Mang gen im lặng | 1 | Bình thường |
+| Mang gen | 2 | Hồng cầu nhỏ nhẹ |
+| **Bệnh HbH** | 3 | Thiếu máu vừa, vàng da, lách to |
+| **Phù thai Hb Bart's** | 4 | Phù thai, chết quanh sinh, mẹ dễ **tiền sản giật** |
+| **β-thalassemia** | Truyền máu | Biểu hiện |
+| Nhẹ (mang gen) | Không | MCV nhỏ, **HbA2 > 3,5%** |
+| Trung gian (không lệ thuộc truyền máu) | Thỉnh thoảng | Thiếu máu vừa, quá tải sắt do hấp thu |
+| **Nặng (lệ thuộc truyền máu)** | **Mỗi 3–4 tuần** | **6–24 tháng** xanh, gan lách to, mặt đặc trưng |
+- Điện di: nặng → **HbF rất cao, HbA ít hoặc không**. HbE/β-thalassemia: có HbE và HbF. HbH: có **HbH**, thể vùi.
+## Điều trị thể nặng
+- **Truyền hồng cầu lắng 10–15 mL/kg mỗi 3–4 tuần**, giữ **Hb trước truyền 9–10,5 g/dL** → lớn được, xương không biến dạng.
+- **Thải sắt** khi truyền **10–20 đơn vị** hoặc **ferritin > 1.000**:
+| Thuốc | Đường | Điểm cần nhớ |
+| **Deferoxamine** | Tiêm dưới da 8–12 giờ | Tai, mắt; **ngưng khi sốt** (Yersinia, Klebsiella) |
+| **Deferiprone** | Uống 3 lần/ngày | **Tốt cho tim**; **giảm bạch cầu hạt** – thử máu hằng tuần |
+| **Deferasirox** | Uống 1 lần/ngày | Thận, gan, tiêu hóa |
+- Không lệ thuộc truyền máu: thải sắt khi ferritin > 800.
+- **Cắt lách**: nhu cầu truyền > 200–220 mL/kg/năm, giảm tế bào do lách; **> 5 tuổi**, tiêm **phế cầu, não mô cầu, Hib** trước, penicillin sau.
+- **Ghép tế bào gốc**: chữa khỏi. **Luspatercept, gen trị liệu**: mới.
+- Acid folic, vitamin D, kẽm theo nhu cầu; **không uống sắt**.
+## Quá tải sắt
+- **Tim** (tử vong số một), gan, **nội tiết: lùn, chậm dậy thì, tiểu đường, suy giáp**. Theo dõi ferritin, **MRI T2* tim, gan**.
+## Phòng
+- Hai người mang gen cùng loại: con **25% bệnh nặng**. Tầm soát trước cưới, trước sinh: **MCV < 80 hoặc MCH < 28** → điện di, xét nghiệm gen → chọc ối.
+>> α biểu hiện **trong bụng mẹ**, β biểu hiện **sau 6 tháng**.
+!! Trẻ thalassemia **sốt khi đang dùng deferiprone**: ngưng thuốc, đếm bạch cầu hạt ngay.
+== CORE
+- Hồng cầu nhỏ, sắt đủ: nghĩ thalassemia.
+- **HbA2 > 3,5%**: mang gen β.
+- β nặng: 6–24 tháng, **HbF rất cao**.
+- Hb Bart's: **phù thai**.
+- Truyền giữ Hb **9–10,5**.
+- Ferritin **> 1.000**: thải sắt.
+- Tử vong do **tim** quá tải sắt.
+- Deferiprone: coi chừng **mất bạch cầu hạt**.
+- Cắt lách sau 5 tuổi, **tiêm vắc-xin trước**.
+- Cặp mang gen: 25%.
+!! Bẫy thi: **mang gen α** có điện di **bình thường**; phải xét nghiệm gen.
+== Q
+?P3
+Bé 11 tháng xanh dần, bú kém, gan lách to. Hb 5,1, MCV 58, lưới 6%, ferritin 320. Điện di: HbF 92%, HbA2 3%, không HbA. Kế hoạch nền?
++ Truyền máu định kỳ, thải sắt khi tới ngưỡng :: β-thalassemia nặng.
+- Sắt uống 6 mg/kg/ngày trong ba tháng liền :: Có hại vì sẽ quá tải sắt.
+- Prednisone 2 mg/kg/ngày trong bốn tuần đầu :: Không phải tự miễn.
+- Cắt lách ngay để khỏi phải truyền máu nữa :: Quá nhỏ, chưa có chỉ định.
+! HbF 92% sau 6 tháng: β nặng.
+?P4
+Bé 7 tuổi β-thalassemia nặng uống deferiprone, sốt 39 °C, đau họng, loét miệng. Việc cần làm ngay?
++ Ngưng deferiprone, đếm bạch cầu hạt, kháng sinh :: Nguy cơ mất bạch cầu hạt.
+- Tiếp tục thuốc và uống amoxicillin tại nhà :: Có thể nhiễm khuẩn huyết.
+- Đổi sang uống sắt vì đang mất máu ở miệng :: Sai hoàn toàn.
+- Truyền máu sớm hơn lịch để tăng sức đề kháng :: Không giải quyết nguyên nhân.
+! Deferiprone gặp sốt: dừng và đếm.
+?P5
+Vợ mang thai 11 tuần: Hb 10,8, MCV 67, ferritin 60, HbA2 5,2%. Chồng: MCV 66, HbA2 5,4%. Tư vấn đúng?
++ Con có 25% nguy cơ bệnh nặng, đề nghị chẩn đoán trước sinh :: Cùng mang gen β.
+- Con chắc chắn chỉ mang gen, không cần làm xét nghiệm nào thêm :: Sai.
+- Vợ cần uống sắt liều cao để thai khỏi bị bệnh thiếu máu này :: Ferritin đủ, không ngừa được.
+- Con trai mới có nguy cơ bị bệnh, con gái chỉ có thể mang gen :: Không liên kết giới tính.
+! Hai người cùng HbA2 cao: 1/4.
+?P4
+Bé 14 tuổi thalassemia nặng truyền máu từ nhỏ, bỏ thải sắt 4 năm, ferritin 6.800, nay phù, khó thở, EF 35%. Nguyên nhân và ưu tiên?
++ Bệnh cơ tim do sắt; thải sắt tích cực :: Deferoxamine liên tục phối hợp deferiprone.
+- Thiếu máu mạn; truyền máu gấp đôi thể tích :: Thêm sắt, thêm quá tải.
+- Thấp tim; tiêm benzathine penicillin mỗi tháng :: Không có bằng chứng.
+- Viêm cơ tim do virus; chỉ nghỉ ngơi tại nhà :: Ferritin 6.800 đã chỉ đường.
+! Sắt vào tim: thải ngay.
+?P5
+Bé 8 tuổi thalassemia nặng, nhu cầu truyền tăng gấp đôi trong năm qua, lách 14 cm dưới bờ sườn, tiểu cầu 70.000, bạch cầu 2.900. Đang chuẩn bị cắt lách. Việc bắt buộc trước mổ?
++ Tiêm phế cầu, não mô cầu, Hib trước ít nhất 2 tuần :: Ngừa nhiễm trùng tối cấp sau cắt lách.
+- Ngưng truyền máu một tháng để lách tự nhỏ lại :: Thiếu máu nặng.
+- Aspirin liều cao để tiểu cầu tăng lên nhanh hơn :: Gây chảy máu.
+- Uống sắt liều cao để bù lượng máu mất khi mổ :: Chống chỉ định.
+! Mất lách thì phải có vắc-xin.
+?E1.3T
+Kết quả điện di nào gợi ý mang gen β-thalassemia?
++ HbA2 5% :: Trên 3,5%.
+- HbA2 2,5% :: Bình thường.
+- HbF 70% ở trẻ sơ sinh :: Bình thường lúc sinh.
+- HbS 40% :: Mang gen hồng cầu hình liềm.
+! A2 cao: β.
+?E2.4
+Thai 28 tuần phù toàn thân, tim to, nhau dày. Cả ba và mẹ MCV 68, HbA2 2,4%, ferritin bình thường. Chẩn đoán thai?
++ Hb Bart's do mất cả 4 gen α :: Ba mẹ đều mang gen α (điện di bình thường).
+- β-thalassemia nặng đồng hợp tử :: Biểu hiện sau sinh 6 tháng.
+- Bất đồng nhóm máu ABO nặng :: Không gây phù thai kiểu này.
+- Bệnh HbH mất 3 gen α ở thai :: Thường sống được sau sinh.
+! Phù thai và ba mẹ hồng cầu nhỏ: Bart's.
+?E3.4
+Bé 5 tuổi β-thalassemia nặng truyền máu mỗi tháng, Hb trước truyền luôn 6 g/dL, mặt biến dạng, thấp bé. Điều chỉnh đúng?
++ Truyền dày hơn để Hb trước truyền từ 9 g/dL :: Tắt tạo máu dư thừa, giúp lớn.
+- Giữ nguyên vì truyền nhiều sẽ quá tải sắt thêm :: Đã có thải sắt để xử lý.
+- Thưa hơn, chỉ truyền khi Hb xuống dưới 5 g/dL :: Biến dạng nặng hơn.
+- Thay truyền máu bằng acid folic và vitamin B12 :: Không đủ.
+! Giữ đáy Hb trên 9.
+?E4.5
+Bé 13 tuổi thalassemia không lệ thuộc truyền máu, đau lưng 1 tháng, yếu hai chân tăng dần, tiểu khó. MRI: khối cạnh cột sống ngực chèn tủy, bắt thuốc đồng nhất, nhiều đốt. Bản chất khối?
++ Tạo máu ngoài tủy :: Truyền máu tích cực, xạ trị liều thấp hoặc mổ.
+- Áp-xe lạnh do lao cột sống :: Phá hủy đĩa đệm, thân đốt.
+- Di căn u nguyên bào thần kinh :: Không hợp tuổi, bệnh nền.
+- Thoát vị đĩa đệm nhiều tầng :: Không phải khối cạnh sống.
+! Tủy xương tràn ra lưng.
+
+#ID h52
+#GROUP huyethoc
+#TITLE Hemophilia
+#PNT Nhi khoa PNT tập 2, bài 52 (tr. 142–159)
+== OVERVIEW
+## Bệnh của các bé trai
+- Di truyền **lặn liên kết X**: mẹ mang gen → con trai **50%** bệnh. 30% là đột biến mới.
+- **A**: thiếu yếu tố **VIII** (80–85%). **B**: thiếu yếu tố **IX**.
+| Mức độ | Yếu tố | Chảy máu |
+| **Nặng** | **< 1%** | **Tự phát**, khớp, cơ |
+| Vừa | 1–5% | Sau chấn thương nhẹ |
+| Nhẹ | 5–40% | Sau mổ, nhổ răng |
+## Nhận ra
+- Bầm khi **tập bò, tập đi**; **tràn máu khớp** (gối, khuỷu, cổ chân) – dấu ấn; máu tụ cơ; chảy máu **chậm mà dai**. Sơ sinh: chảy máu sau cắt bao quy đầu, **máu tụ dưới cân mạc**, xuất huyết não.
+- **aPTT dài, PT bình thường, tiểu cầu bình thường**. **Trộn huyết tương**: sửa được → thiếu yếu tố; **không sửa được → chất ức chế**. Rồi **định lượng VIII, IX**.
+## Điều trị chảy máu: "**bù trước, tìm hiểu sau**"
+- Bù **càng sớm càng tốt, trong 2 giờ**.
+- **Yếu tố VIII**: 1 đơn vị/kg tăng **2%** → liều = cân × % cần × **0,5**; nhắc mỗi 8–12 giờ.
+- **Yếu tố IX**: 1 đơn vị/kg tăng **1%** → liều = cân × % cần × **1**; nhắc mỗi 12–24 giờ.
+| Chảy máu | Mức cần đạt |
+| Khớp, cơ nông | **40–60%** |
+| **Đầu, ngực, bụng, cổ, tiêu hóa** | **80–100%** |
+- Không có yếu tố: **kết tủa lạnh** (cho A), huyết tương tươi (cho B).
+- **Hemophilia A nhẹ**: **desmopressin**. **Acid tranexamic** cho miệng, mũi; **tránh khi tiểu máu**.
+- Khớp: nghỉ, chườm lạnh, băng ép, nâng cao; tập sớm. **Không tiêm bắp, không aspirin, không NSAID**.
+- Dự phòng: tiêm yếu tố định kỳ, hoặc **emicizumab** dưới da (hemophilia A, có hoặc không chất ức chế).
+## Chất ức chế
+- Bù đủ mà **không cầm máu** → đo hiệu giá Bethesda. **≥ 5 BU**: dùng thuốc bắc cầu **rFVIIa hoặc aPCC**. **Không phối hợp emicizumab với aPCC liều cao** (huyết khối). Lâu dài: tạo dung nạp miễn dịch.
+>> "**A thì nhân nửa, B thì nhân một**."
+!! Hemophilia **đập đầu**: **bù yếu tố lên 100% rồi mới chụp CT**.
+== CORE
+- Bé trai, **tràn máu khớp**, bầm khi tập đi.
+- **aPTT dài, PT bình thường**.
+- A: VIII; B: IX. Nặng: < 1%.
+- VIII × 0,5; IX × 1.
+- Khớp 40–60%; đầu, bụng **80–100%**.
+- **Đầu: bù trước, CT sau**.
+- Không tiêm bắp, aspirin, NSAID.
+- Không đáp ứng: **chất ức chế** → rFVIIa.
+- A nhẹ: desmopressin.
+- Dự phòng: emicizumab.
+!! Bẫy thi: trộn huyết tương **không sửa được aPTT** = chất ức chế, không phải thiếu yếu tố.
+== Q
+?P3
+Bé trai 14 tháng sưng gối phải sau khi tập đi, không sốt. Có vết bầm ở mông, cẳng chân. aPTT 92 giây, PT và tiểu cầu bình thường, trộn huyết tương thì aPTT về 34. Xét nghiệm tiếp?
++ Định lượng yếu tố VIII và IX :: aPTT sửa được: thiếu yếu tố.
+- Chọc hút khớp gối tìm vi trùng ngay :: Chảy máu nặng thêm khi chưa bù.
+- Tủy đồ tìm bạch cầu cấp thể khớp :: Tiểu cầu bình thường, aPTT dài.
+- Kháng thể kháng nhân và yếu tố RF :: Không phải viêm khớp tự miễn.
+! Khớp sưng, aPTT dài: đo VIII, IX.
+?P4
+Bé 6 tuổi 20 kg hemophilia A nặng, té cầu thang đập đầu 30 phút trước, tỉnh, không dấu thần kinh. Thứ tự đúng?
++ Tiêm 1.000 đơn vị yếu tố VIII rồi chụp CT :: 20 × 100 × 0,5; bù trước khi chụp.
+- Chụp CT, có máu mới tiêm yếu tố VIII :: Trễ, máu tiếp tục chảy.
+- Theo dõi tại nhà vì bé còn tỉnh táo :: Xuất huyết não có thể muộn.
+- Tiêm bắp vitamin K và cho uống thuốc :: Vô ích, tiêm bắp gây máu tụ.
+! Đầu đập: thuốc trước, máy sau.
+?P5
+Bé 9 tuổi hemophilia A nặng, tràn máu gối, đã bù yếu tố VIII đủ liều 3 lần vẫn sưng tăng. Yếu tố VIII sau tiêm 1%, Bethesda 28 BU. Thuốc cầm máu?
++ Yếu tố VIIa tái tổ hợp :: Có chất ức chế hiệu giá cao, cần thuốc bắc cầu.
+- Yếu tố VIII gấp đôi liều :: Bị trung hòa hết.
+- Desmopressin xịt mũi :: Vô ích khi thể nặng, có ức chế.
+- Truyền tiểu cầu đậm đặc :: Tiểu cầu không thiếu.
+! Bù không lên: đi đường vòng.
+?P4
+Bé 10 tuổi 30 kg hemophilia B nặng, tràn máu khớp khuỷu, muốn nâng yếu tố IX lên 50%. Liều cần?
++ 1.500 đơn vị :: 30 × 50 × 1.
+- 750 đơn vị :: Dùng hệ số 0,5 của yếu tố VIII.
+- 3.000 đơn vị :: Tương ứng mức 100%.
+- 150 đơn vị :: Quá thấp.
+! B thì nhân một.
+?P5
+Mẹ của bé trai hemophilia A nặng đang mang thai con thứ hai, thai là bé gái. Ông bà yêu cầu bỏ thai vì "sẽ bị bệnh". Cha không bị bệnh. Tư vấn?
++ Bé gái 50% mang gen, thường không bệnh nặng :: Liên kết X lặn, nhận X lành từ cha.
+- Bé gái chắc chắn bị bệnh nặng giống anh trai :: Sai về di truyền.
+- Bé gái 25% bị hemophilia nặng như con trai :: Cha không bệnh nên không thể.
+- Bé gái không thể nào mang gen bệnh của mẹ :: 50% nhận X bệnh.
+! Con gái: người giữ gen, ít khi người bệnh.
+?E5.3T
+Kết quả đông máu điển hình của hemophilia?
++ aPTT dài, PT bình thường, tiểu cầu bình thường :: Khiếm khuyết đường nội sinh.
+- aPTT bình thường, PT dài, tiểu cầu bình thường :: Thiếu yếu tố VII, vitamin K sớm.
+- aPTT dài, PT dài, tiểu cầu giảm :: Đông máu nội mạch lan tỏa.
+- aPTT bình thường, PT bình thường, tiểu cầu giảm :: Giảm tiểu cầu miễn dịch.
+! Chỉ aPTT.
+?E6.4
+Bé trai 12 tuổi hemophilia A nhẹ (yếu tố VIII 18%), từng đáp ứng tốt với test, sắp nhổ răng. Thuốc thích hợp?
++ Desmopressin và acid tranexamic :: Phóng thích yếu tố VIII dự trữ.
+- Aspirin giảm đau trước thủ thuật :: Tăng chảy máu.
+- Warfarin liều thấp trong ba ngày :: Tăng chảy máu.
+- Không cần chuẩn bị gì trước nhổ :: Chảy máu kéo dài sau nhổ.
+! Nhẹ: xin cơ thể nhả kho VIII.
+?E1.4
+Bé 5 tuổi hemophilia A đến lịch tiêm vắc-xin. Hướng dẫn nào đúng?
++ Tiêm dưới da bằng kim nhỏ, ép 5–10 phút :: Tránh máu tụ trong cơ.
+- Không tiêm vắc-xin nào suốt đời :: Vẫn cần, nhất là viêm gan B.
+- Tiêm bắp sâu như trẻ bình thường :: Gây máu tụ cơ.
+- Uống aspirin trước để bớt đau :: Chống chỉ định.
+! Vẫn tiêm, chỉ đổi cách tiêm.
+?E2.5
+Bé 11 tuổi hemophilia A, đau bẹn phải 1 ngày, đùi gấp không duỗi được, tê mặt trước đùi, Hb giảm 2 g/dL, bụng mềm. Nghĩ đến và xử trí?
++ Máu tụ cơ thắt lưng chậu; bù yếu tố VIII 80–100% :: Chèn thần kinh đùi, mất máu nhiều.
+- Viêm ruột thừa; mổ ngay không cần bù yếu tố :: Mổ không bù sẽ chảy máu ồ ạt.
+- Viêm khớp háng mủ; rạch dẫn lưu tại giường :: Không sốt, có giảm Hb.
+- Thoát vị bẹn nghẹt; dùng tay đẩy mạnh vào :: Không có khối thoát vị.
+! Đùi co, tê đùi, Hb tụt: máu tụ cơ psoas.

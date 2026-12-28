@@ -1,0 +1,137 @@
+id: 5
+title: Chẩn đoán tiền sản
+part: 2
+src: Giáo trình bài 5 · Slide 22
+lead: Phân biệt tầm soát với chẩn đoán, chọn đúng xét nghiệm theo tuổi thai và đọc được kết quả nguy cơ.
+%% learn
+## Tầm soát khác chẩn đoán
+| | Tầm soát | Chẩn đoán |
+| Mục đích | Ước lượng nguy cơ | Khẳng định có bệnh |
+| Ví dụ | Combined test, Triple test, NIPT, siêu âm | Sinh thiết gai nhau, chọc ối, máu cuống rốn |
+| Kết quả bất thường | Cần làm xét nghiệm chẩn đoán | Tư vấn hướng xử trí |
+| Nguy cơ | Không xâm lấn | Sảy thai do thủ thuật |
+- **Độ nhạy** là tỷ lệ phát hiện. **PPV** là khả năng thai thật sự bệnh khi test dương, phụ thuộc tần suất bệnh nên tăng theo tuổi mẹ (NIPT trisomy 21: PPV 48% ở mẹ 20 tuổi, 93% ở mẹ 40 tuổi).
+- **NPV** của mọi test lệch bội đều > 99%.
+## Nguyên nhân dị tật bẩm sinh (2–3% trẻ sinh sống)
+Không rõ khoảng 50%; đa yếu tố 25%; di truyền 18% (bất thường nhiễm sắc thể, đơn gen); môi trường, sinh quái thai 7%.
+## Tầm soát lệch bội theo tuổi thai
+| Test | Tuổi thai | Thành phần | Phát hiện T21 | Dương giả |
+| **Combined test** | **11 – 13 tuần 6 ngày** (CRL 45–84 mm) | NT + PAPP-A + hCG | 80–87% | 5% |
+| Triple/Quadruple | 15 – 20 (21) tuần | AFP, hCG, uE3 (± inhibin) | 60–82% | 5% |
+| **NIPT (cfDNA)** | **từ 9–10 tuần** | DNA tự do từ tế bào nuôi | 99% | 0,1–0,2% |
+| Tích hợp quý 1 + 2 | 11–14 và 15–21 | | 94–96% | 5% |
+**Đọc sinh hóa:**
+| | hCG | PAPP-A | AFP | uE3 |
+| Trisomy 21 | **Tăng** | Giảm | Giảm | Giảm |
+| Trisomy 18 | Giảm | Giảm | Giảm | Giảm |
+> Nhớ "Down: **hCG cao**, còn lại thấp". Trisomy 18 thì tất cả đều thấp.
+- **NT ≥ 3,5 mm**: khuyến cáo siêu âm tim thai (≥ 3 mm cân nhắc). NT dày còn liên quan hội chứng di truyền khác.
+- **AFP ≥ 2,5 MoM**: nghi dị tật ống thần kinh (vô sọ 95%, chẻ đôi cột sống 80%). uE3 < 0,25 MoM: nghĩ Smith–Lemli–Opitz, thiếu steroid sulfatase.
+- PAPP-A thấp < BPV 5 mà nhiễm sắc thể bình thường: tăng nguy cơ sinh non, FGR, tiền sản giật, thai lưu.
+- **NIPT không có kết quả** (2–4%): do < 10 tuần, mẹ béo phì, hoặc chính lệch bội. Nguy cơ lệch bội > 4%, nên tư vấn di truyền và đề nghị chọc ối.
+! NIPT dương tính **không phải** chẩn đoán. Luôn xác định bằng chọc ối hoặc sinh thiết gai nhau trước khi quyết định bỏ thai.
+## Siêu âm hình thái
+Phát hiện 80–90% dị tật nặng, 50–60% trung bình, 40–50% nhẹ. Chỉ khoảng một nửa thai Down có bất thường nặng thấy ở quý 2.
+- Bất thường nặng gợi ý lệch bội: nang bạch huyết vùng cổ (45,X), kênh nhĩ thất, thoát vị rốn, hẹp tá tràng (T21), holoprosencephaly (T13). **Hở thành bụng không tăng nguy cơ lệch bội.**
+- **Dấu chứng mềm** (nốt sáng ở tim, giãn bể thận, xương đùi ngắn, nếp gáy dày, thiểu sản xương mũi): đơn độc thì chỉ hiệu chỉnh nguy cơ. Nếu chưa tầm soát thì làm NIPT.
+## Xét nghiệm chẩn đoán
+| | Sinh thiết gai nhau (CVS) | Chọc ối | Máu cuống rốn |
+| Tuổi thai | **10–13 tuần** | **15–20 tuần** trở đi | Khi cần truyền máu, thiếu máu thai |
+| Sảy thai | 0,1–0,3% (slide ghi khoảng 1%) | 0,1–0,3% (slide 0,5%) | Khoảng 1% |
+| Hạn chế | Khảm nhau 1–2% → chọc ối xác định | Rỉ ối 1–2%, thường tự hết | Chảy máu dây rốn, tim thai chậm |
+- **Karyotype:** bất thường số lượng, chuyển đoạn lớn. **FISH/QF-PCR:** nhanh, không cần cấy. **CMA (microarray):** ưu tiên khi thai có bất thường cấu trúc, phát hiện thêm 6,5%.
+- Rh(D) âm chưa có kháng thể: tiêm **anti-D** sau thủ thuật.
+- PGT-A, PGT-M, PGT-SR dùng cho phôi IVF; vẫn cần CVS hoặc chọc ối xác nhận.
+## Thalassemia, Rubella, Rh
+- **Thalassemia:** tầm soát bằng huyết đồ. MCV < 80 fL và/hoặc MCH < 28 pg → ferritin, điện di Hb → làm cho **cả chồng**. Hai người cùng mang gen: tìm đột biến và chẩn đoán cho thai.
+- **Rubella bẩm sinh:** nguy hiểm nhất khi mẹ nhiễm trong 3 tháng đầu: đục thủy tinh thể, tim (còn ống động mạch), điếc. Tiêm vaccine trước mang thai, không tiêm khi đang có thai.
+- **Bất đồng Rh:** mẹ Rh(−), con Rh(+). Lần đầu mẹ mẫn cảm, lần sau IgG anti-D qua nhau gây tán huyết: thiếu máu, vàng da nhân, phù thai.
+| Dự phòng anti-D | Liều |
+| Thai 28–30 tuần | 300 µg (1.500 IU) |
+| Sau sinh **trong 72 giờ** (con Rh dương) | 200–300 µg |
+| Thủ thuật, chảy máu, chấn thương, sảy, thai ngoài tử cung | 200 µg |
+%% core
+- Tầm soát cho **nguy cơ**, chẩn đoán cho **câu trả lời**. NIPT là tầm soát.
+- Combined test **11–13+6 tuần**: NT + PAPP-A + hCG. Triple test **15–20 tuần**. NIPT **từ tuần 9–10**.
+- Down: **hCG tăng**, PAPP-A, AFP, uE3 **giảm**. T18: **tất cả giảm**.
+- CVS làm lúc **10–13 tuần**, chọc ối **từ 15 tuần**.
+- NT **≥ 3,5 mm** → siêu âm tim thai. AFP **≥ 2,5 MoM** → dị tật ống thần kinh.
+- Thai có bất thường cấu trúc: chọn **CMA (microarray)**.
+- Rh âm chưa mẫn cảm: **anti-D lúc 28 tuần, trong 72 giờ sau sinh, sau mỗi thủ thuật**.
+%% num
+11–13+6 tuần :: Đo NT và combined test (CRL 45–84 mm)
+≥ 9–10 tuần :: NIPT
+10–13 / ≥ 15 tuần :: Sinh thiết gai nhau / chọc ối
+≥ 3,5 mm :: NT cần siêu âm tim thai
+≥ 2,5 MoM :: AFP nghi dị tật ống thần kinh
+99% / 0,1–0,2% :: Phát hiện T21 / dương giả của NIPT
+72 giờ :: Tiêm anti-D sau sinh
+%% trap
+NIPT dương tính là bỏ thai. => Phải chọc ối hoặc CVS xác định; PPV ở mẹ trẻ chỉ khoảng 50%.
+NIPT "không ra kết quả" thì coi như bình thường. => Nguy cơ lệch bội tăng, cần tư vấn di truyền.
+Siêu âm hình thái bình thường là loại trừ Down. => Một nửa thai Down không có bất thường nặng trên siêu âm.
+Hở thành bụng thì nghĩ T13/T18. => Đó là thoát vị rốn; hở thành bụng không tăng nguy cơ lệch bội.
+%% algo
+Thai phụ đến ở tuần 12
+- Combined test (NT + PAPP-A + hCG)
+- Nguy cơ cao → tư vấn CVS/chọc ối
+- Nguy cơ trung gian → NIPT
+- Nguy cơ thấp → siêu âm hình thái 20–22 tuần
+- Huyết đồ MCV, MCH thấp → tầm soát thalassemia hai vợ chồng
+- Rh âm → sàng lọc kháng thể, anti-D 28 tuần
+%% ask
+Vì sao PPV của NIPT ở mẹ 20 tuổi thấp hơn mẹ 40 tuổi? :: Vì tần suất bệnh ở mẹ trẻ thấp hơn; PPV phụ thuộc tần suất.
+Khi nào ưu tiên CMA thay karyotype? :: Khi thai có bất thường cấu trúc trên siêu âm.
+Vì sao con Rh(+) đầu tiên thường không bệnh? :: Mẹ mới mẫn cảm lần đầu; IgG đủ mạnh ở lần mang thai sau.
+%% quiz
+#3
+Chị H., 29 tuổi, PARA 0000, siêu âm CRL 62 mm (12 tuần 4 ngày). Muốn tầm soát Down, không có tiền căn dị tật. NT 1,6 mm, có xương mũi.
+? Bước tầm soát phù hợp nhất hôm nay?
+- Sinh thiết gai nhau hôm nay vì đang đúng tuổi thai 11–13 tuần
++ Lấy máu PAPP-A và β-hCG tự do, tính nguy cơ kết hợp với NT
+- Chờ đến 16 tuần làm Triple test rồi mới kết luận nguy cơ
+- NT bình thường là đủ, hẹn siêu âm hình thái lúc 22 tuần
+= CRL 62 mm nằm trong 45–84 mm, đúng thời điểm combined test, phát hiện khoảng 85% Down. NT đơn độc chỉ phát hiện 70%. Triple test muộn hơn và kém hơn. Chưa có nguy cơ cao nên chưa chọc ối.
+#4
+Thai phụ 38 tuổi, 13 tuần. Combined test: NT 3,8 mm; PAPP-A 0,31 MoM; β-hCG tự do 2,4 MoM; nguy cơ T21 1/18. Chị lo sợ thủ thuật, xin "làm NIPT cho chắc".
+? Phân tích nào hợp lý nhất?
+- Chưa làm gì thêm vì combined test hay dương giả, siêu âm hình thái lúc 22 tuần
+- Làm NIPT theo ý chị; nếu âm tính thì thay được chẩn đoán, không cần siêu âm tim thai
+- Báo thai chắc chắn bị Down, tư vấn chấm dứt thai kỳ trong tuần này để ít tai biến
++ Tư vấn CVS/chọc ối có CMA và siêu âm tim thai; NIPT chỉ khi chị vẫn từ chối thủ thuật
+= hCG cao, PAPP-A thấp, NT dày là kiểu hình T21, nguy cơ 1/18. NT dày còn liên quan bất thường ngoài T13/18/21 và dị tật tim mà NIPT bỏ sót. NIPT vẫn là tầm soát. Kết luận bỏ thai khi chưa có xét nghiệm chẩn đoán là sai.
+#4
+Thai phụ 25 tuổi, 17 tuần, Triple test: AFP 3,4 MoM, hCG 1,0 MoM, uE3 0,9 MoM. Tuổi thai tính theo kinh cuối, chu kỳ không đều, chưa có siêu âm quý 1.
+? Bước hợp lý đầu tiên?
++ Siêu âm xác định tuổi thai, số thai, khảo sát ống thần kinh và thành bụng
+- Chọc ối làm karyotype ngay vì AFP cao gợi ý lệch bội
+- Lặp lại Triple test sau 4 tuần rồi so sánh hai kết quả AFP
+- Kết luận thai vô sọ dựa trên AFP trên 2,5 MoM, tư vấn chấm dứt
+= AFP cao có thể do sai tuổi thai, đa thai, thai lưu, dị tật ống thần kinh hoặc thành bụng. Siêu âm trả lời được hầu hết. hCG, uE3 bình thường nên không gợi ý Down. Chọc ối tính sau khi siêu âm.
+#3
+Sản phụ 26 tuổi, nhóm máu B Rh(−), PARA 0000, thai 28 tuần, Coombs gián tiếp âm tính, chồng Rh(+). Thai kỳ bình thường.
+? Xử trí nào đúng?
++ Anti-D 300 µg bây giờ, tiêm lại trong 72 giờ sau sinh nếu con Rh(+)
+- Không cần anti-D vì con đầu và Coombs âm, chỉ xét ở lần mang thai sau
+- Truyền dự phòng 1 đơn vị máu Rh(−), lặp Coombs mỗi 2 tuần
+- Mổ lấy thai lúc 34 tuần để tránh tán huyết, anti-D sau mổ cho bé
+= Coombs âm tính nghĩa là chưa mẫn cảm, đúng đối tượng dự phòng. Mẫn cảm "im lặng" ở quý 3 chiếm khoảng 45% nên phải tiêm từ 28–30 tuần dù là con đầu. Sinh non không có chỉ định.
+#5
+Cặp vợ chồng 27 và 29 tuổi, thai 12 tuần. Vợ: Hb 10,2 g/dL, MCV 65 fL, MCH 20 pg, ferritin 68 ng/mL, HbA2 5,6%. Chồng: Hb 13,0, MCV 66 fL, HbA2 5,4%. Siêu âm thai bình thường.
+? Hướng nào hợp lý nhất?
+- Trấn an vì siêu âm bình thường, làm điện di Hb cho con sau sinh
+- Bù sắt 200 mg/ngày cho vợ, thử lại sau 4 tuần rồi mới xét nghiệm gen
+- Làm NIPT để loại trừ thalassemia, chỉ chọc ối khi NIPT nguy cơ cao
++ Tìm đột biến β-globin cả hai, tư vấn nguy cơ 25%, đề nghị CVS/chọc ối
+= HbA2 > 3,5% ở cả hai, ferritin bình thường: cùng mang gen β-thalassemia, mỗi thai có 25% bị thể nặng. Bù sắt vô ích khi không thiếu sắt. β-thalassemia không gây bất thường siêu âm trong thai kỳ. NIPT thường quy chỉ tầm soát lệch bội.
+#5
+Chị M., 41 tuổi, IVF, NIPT ở 9 tuần 3 ngày trả "không đủ tỷ lệ DNA thai". BMI 33. Hôm nay 12 tuần 5 ngày, NT 1,9 mm, siêu âm chưa thấy bất thường. Chị không muốn bỏ sót lệch bội nhưng rất sợ mất thai.
+? Tư vấn nào tốt nhất?
+- Không có kết quả thường là do kỹ thuật, xem như bình thường; chỉ cần siêu âm hình thái lúc 20–22 tuần
++ Không có kết quả làm tăng nguy cơ lệch bội; nêu hai lựa chọn: lấy lại NIPT hoặc chẩn đoán, để chị quyết
+- Bắt buộc chọc ối hôm nay vì trên 40 tuổi, thủ thuật an toàn nên không cần bàn thêm về nguy cơ
+- Chuyển sang Triple test lúc 16 tuần để thay NIPT vì ít bị ảnh hưởng bởi cân nặng của mẹ
+= Không có kết quả có thể do làm sớm, béo phì hoặc do chính lệch bội. Ở 41 tuổi nguy cơ nền đã cao. Đề nghị chọc ối là hợp lý nhưng 12 tuần 5 ngày chưa đến thời điểm chọc ối và không được ép buộc. Triple test kém nhạy hơn nhiều.
+%% note
+Tỷ lệ sảy thai do thủ thuật: slide ghi chọc ối 0,5%, CVS khoảng 1%; sách (Williams 26) ghi 0,1–0,3% cho cả hai. Trang này ghi cả hai con số.
+Phần thalassemia và rubella trên slide chủ yếu là hình, nội dung ở đây bổ sung theo kiến thức chuẩn hiện hành.

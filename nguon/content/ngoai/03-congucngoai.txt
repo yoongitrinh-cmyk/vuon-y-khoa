@@ -1,0 +1,425 @@
+#ID g8
+#GROUP congucngoai
+#TITLE Điều trị ngoại khoa các bệnh tuyến giáp
+#PNT Ngoại khoa điều trị PNT 2023, bài 8 (tr. 215–229)
+#FA Step 2 CK 11e, chương Endocrinology
+== OVERVIEW
+## Nhân giáp: ba bước
+- Bước 1 luôn là **TSH + siêu âm**.
+| TSH | Làm gì |
+| **Thấp** | **Xạ hình** (I-123, Tc-99m). Nhân **nóng** hầu như không ung thư, trị cường giáp. Nhân lạnh thì FNA |
+| **Bình thường hoặc cao** | Không cần xạ hình. Dựa siêu âm (**TIRADS**) quyết định **FNA** |
+- **Siêu âm nghi ác**: giảm âm, **vi vôi hóa**, bờ không đều, **cao hơn rộng**, xâm lấn ra ngoài, hạch nghi ngờ.
+- **Lâm sàng nghi ác**: cứng, dính, lớn nhanh, khàn tiếng, hạch cổ, nam, < 20 hoặc > 60 tuổi, từng xạ vùng cổ, gia đình có ung thư tuyến giáp dạng tủy.
+## FNA đọc theo Bethesda
+| Bethesda | Nghĩa | Nguy cơ ung thư | Xử trí |
+| I | Không đủ mẫu | 5–10% | **Làm lại FNA** sau 4–6 tuần |
+| II | Lành | 0–3% | **Không mổ**, siêu âm lại 12–24 tháng |
+| III | Không điển hình | 10–30% | Lặp FNA, xét nghiệm phân tử |
+| **IV** | **Tân sinh dạng nang** | 25–40% | Xét nghiệm phân tử hoặc **cắt thùy chẩn đoán** |
+| V | Nghi ác | 50–75% | Mổ |
+| VI | Ác | 97–99% | Mổ |
+- **FNA không phân biệt được u tuyến nang lành với ung thư dạng nang**, vì cần thấy **xâm lấn vỏ bao hoặc mạch máu**.
+- Nhân lành: không uống hormone để "làm teo".
+## Bốn loại ung thư tuyến giáp
+| Loại | Tỷ lệ | Lan theo | Điểm nhớ |
+| **Nhú** | 80–90% | **Hạch** | Nhân "Orphan Annie", thể cát, tiên lượng rất tốt |
+| Nang | 5–10% | **Máu** (phổi, xương) | Vùng thiếu iod |
+| **Tủy** | < 5% | Hạch, máu | Tế bào C, **calcitonin**, CEA; **MEN 2 (gen RET)** 20–25% |
+| Không biệt hóa | 1–2% | Tại chỗ, nhanh | Người già, bướu lớn nhanh, khó thở; sống vài tháng |
+- Trước mổ ung thư dạng tủy: **loại u tủy thượng thận** (metanephrine) và cường cận giáp.
+- U nhỏ < 1 cm, trong tuyến: theo dõi hoặc cắt thùy. 1–4 cm nguy cơ thấp: cắt thùy hoặc trọn. **> 4 cm, xâm lấn, di căn, hạch**: cắt trọn, nạo hạch, **I-131**, ức chế TSH.
+- Theo dõi sau cắt trọn: siêu âm cổ, **thyroglobulin**. Ung thư dạng tủy: calcitonin, không dùng I-131.
+## Cường giáp dưới góc nhìn ngoại khoa
+- Graves: ba cách trị: thuốc kháng giáp, **I-131**, mổ.
+- **Mổ khi**: bướu to chèn ép, nhân nghi ung thư, có thai hoặc muốn có thai sớm mà thuốc không hợp, **bệnh mắt nặng**, dị ứng thuốc, không chịu xạ.
+- **Trước mổ phải bình giáp**: methimazole, chẹn beta, **Lugol 7–10 ngày** để giảm máu nuôi.
+- Bướu giáp độc đa nhân, u độc: thuốc không trị dứt; chọn mổ hoặc I-131.
+- **I-131 chống chỉ định**: có thai, cho con bú; dè dặt khi bệnh mắt hoạt động.
+- PTU ưu tiên 3 tháng đầu thai kỳ; sau đó methimazole. Sốt, đau họng khi uống thuốc: ngưng, thử công thức máu ngay (mất bạch cầu hạt).
+## Biến chứng sau mổ
+| Biến chứng | Dấu hiệu | Xử trí |
+| **Máu tụ cổ** (24 giờ đầu) | Cổ căng, khó thở, thở rít | **Mở vết mổ ngay tại giường**, rồi đặt nội khí quản |
+| Hạ calci (24–72 giờ) | Tê quanh miệng, co cứng, Chvostek, Trousseau, QT dài | Calci, vitamin D |
+| Liệt thần kinh quặt ngược **một bên** | Khàn | Theo dõi, tập giọng |
+| Liệt **hai bên** | Thở rít ngay sau rút ống | Đặt lại nội khí quản, mở khí quản |
+| Thần kinh thanh quản trên | Mất giọng cao | Tập giọng |
+| Bão giáp | Sốt, lơ mơ, nhịp rất nhanh | Propranolol, PTU, iod (sau PTU 1 giờ), corticoid |
+>> Loại ung thư và đường lan: **N**hú theo **n**ước (bạch huyết), **N**ang theo **m**áu.
+!! Cổ căng + khó thở sau mổ tuyến giáp: mở chỉ trước, gọi phòng mổ sau.
+~~ PNT chọn ức chế TSH cho nguy cơ cao; hướng dẫn mới cũng giảm dần mức ức chế ở người nguy cơ thấp để tránh rung nhĩ và loãng xương.
+== CORE
+- Nhân giáp: **TSH + siêu âm** trước. TSH thấp → xạ hình. Còn lại → FNA theo TIRADS.
+- Bethesda I: làm lại. II: theo dõi. IV: cắt thùy. VI: mổ.
+- FNA **không phân biệt** được u tuyến và ung thư dạng nang.
+- Nhú: hay gặp nhất, đi hạch. Nang: đi máu.
+- Tủy: **calcitonin, RET, MEN 2**, tìm u tủy thượng thận trước mổ.
+- Theo dõi sau cắt trọn: thyroglobulin.
+- Graves mổ phải **bình giáp + Lugol**.
+- Khó thở, cổ căng sau mổ: **mở vết mổ ngay**.
+- Tê quanh miệng ngày 1–3: hạ calci.
+- I-131 cấm khi mang thai.
+!! Bẫy thi: nhân "nóng" hầu như không cần FNA.
+== Q
+?P3
+Nữ 36 tuổi, sờ thấy nhân thùy phải tuyến giáp 2 cm, không đau. Không khàn, không khó nuốt. Mạch 76. Siêu âm: nhân đặc, giảm âm, vi vôi hóa, cao hơn rộng, không hạch. TSH 1,8 mIU/L. Gia đình không ai bệnh giáp. Bước tiếp theo?
++ Chọc hút bằng kim nhỏ dưới siêu âm :: TSH bình thường, siêu âm nghi ác cao: FNA là bước quyết định.
+- Xạ hình tuyến giáp với I-123 :: Chỉ khi TSH thấp.
+- Uống levothyroxine để nhân nhỏ lại :: Không còn khuyến cáo, bỏ sót ung thư.
+- Cắt trọn tuyến giáp ngay :: Cần tế bào học trước để chọn mức mổ.
+! TSH bình thường thì kim, TSH thấp thì xạ.
+?P4
+Nữ 47 tuổi, nhân giáp trái 3 cm. FNA: Bethesda IV, nghi tân sinh dạng nang. TSH bình thường, siêu âm không hạch, không xâm lấn. Nơi khám không có xét nghiệm phân tử. Chị hỏi vì sao phải mổ khi chưa chắc ung thư. Giải thích và hướng xử trí đúng?
++ Cắt thùy trái để xem vỏ bao và mạch máu :: Tế bào rời không phân biệt được u nang lành và ung thư. Tế bào học không thấy được xâm lấn vỏ bao, mạch máu; nguy cơ ác 25–40%.
+- Làm lại FNA nhiều lần đến khi chắc chắn :: Lặp lại không giải quyết giới hạn của tế bào học.
+- Cắt trọn tuyến giáp và uống I-131 :: Quá mức khi chưa xác định ung thư.
+- Theo dõi 5 năm vì không có hạch :: Ung thư dạng nang lan theo máu, ít có hạch.
+! Muốn biết u nang lành hay ác: phải nhìn vỏ bao.
+?P5
+Nữ 41 tuổi, 5 giờ sau cắt trọn tuyến giáp vì Graves. Bứt rứt, thở rít, cổ căng phồng hẳn lên, băng khô, SpO2 88%, mạch 124, HA 150/90. Giọng yếu dần. Bác sĩ gây mê đang trên đường tới. Việc phải làm ngay tại giường?
++ Mở chỉ vết mổ, lấy máu tụ :: Máu tụ chèn ép gây phù thanh quản; giải áp là cứu mạng, đặt ống sau đó dễ hơn.
+- Siêu âm cổ xác nhận máu tụ :: Lâm sàng đã đủ, chậm là ngưng thở.
+- Calci gluconate tĩnh mạch chậm :: Hạ calci không làm cổ căng phồng, thường sau 24 giờ.
+- Khí dung adrenaline rồi đợi 30 phút :: Không giải áp được khối máu.
+! Cổ căng: cắt chỉ.
+?P5
+Nam 33 tuổi, nhân giáp 2,5 cm, FNA gợi ý ung thư dạng tủy, calcitonin 1.900 pg/mL. Vài tháng nay có cơn đau đầu, vã mồ hôi, HA có lúc 200/110. Cha mất vì ung thư tuyến giáp. Đã xếp lịch cắt trọn tuyến giáp ngày kia. Việc bắt buộc phải làm trước?
++ Đo metanephrine tìm u tủy thượng thận :: Có u thì mổ u đó trước. MEN 2: gây mê khi còn u tủy thượng thận có thể gây cơn tăng huyết áp chết người.
+- Xạ hình I-131 toàn thân :: Tế bào C không bắt iod.
+- Uống Lugol 10 ngày :: Dành cho bướu Graves.
+- Bắt đầu metoprolol để hạ huyết áp rồi mổ :: Chẹn beta trước chẹn alpha làm huyết áp tăng vọt.
+! Dạng tủy: hỏi tuyến thượng thận trước khi rạch cổ.
+?P4
+Nữ 29 tuổi, 30 giờ sau cắt trọn tuyến giáp. Tê quanh miệng và đầu ngón, chuột rút. Khi đo huyết áp, bàn tay co quắp. Mạch 88, SpO2 99%, cổ mềm, giọng bình thường. ECG: QTc 490 ms. Calci toàn phần 6,8 mg/dL, albumin 4,0 g/dL. Xử trí?
++ Calci tĩnh mạch, sau đó calci và calcitriol :: Hạ calci có triệu chứng do suy cận giáp sau mổ, QT kéo dài.
+- Hít thở vào túi giấy vì đang tăng thông khí :: Calci thật sự thấp.
+- Mở vết mổ lấy máu tụ :: Cổ mềm, thở tốt.
+- Diazepam và theo dõi :: Che triệu chứng, còn nguy cơ loạn nhịp.
+! Tê miệng, tay co: calci.
+?E1.3T
+Ung thư tuyến giáp dạng nhú thường lan theo đường nào trước?
++ Bạch huyết tới hạch cổ :: Hạch cổ hay gặp nhưng tiên lượng vẫn tốt.
+- Máu tới xương và phổi :: Đặc trưng của dạng nang.
+- Trực tiếp vào khí quản trong vài tuần :: Kiểu của dạng không biệt hóa.
+- Dịch não tủy :: Không phải đường lan của ung thư giáp.
+! Nhú theo nước, nang theo máu.
+?E2.4
+Nữ 58 tuổi, hồi hộp, sụt 4 kg. Tuyến giáp có một nhân phải 3 cm. TSH < 0,01, FT4 tăng nhẹ. Xạ hình: nhân phải bắt xạ mạnh, phần còn lại không bắt. Không có thai, không khó thở. Bà hỏi có cần chọc kim không. Tư vấn đúng?
++ Không cần FNA; trị bằng I-131 hoặc cắt thùy phải :: U độc: nhân nóng hiếm khi ác, thuốc kháng giáp không trị dứt.
+- Cần FNA ngay vì mọi nhân > 1 cm đều phải chọc :: Nhân nóng là ngoại lệ.
+- Methimazole 18 tháng là khỏi hẳn :: U độc không tự lui bệnh khi ngưng thuốc.
+- Cắt trọn tuyến giáp và nạo hạch :: Quá mức cho bệnh lành.
+! Nhân nóng thì đừng chọc.
+?E3.4
+Nữ 27 tuổi, Graves, thai 9 tuần. Dùng PTU 3 tuần thì bilirubin 6 mg/dL, ALT 900; đổi methimazole thì mất bạch cầu hạt. Hiện FT4 gấp 3 lần, mạch 122, bướu độ III. Kế hoạch điều trị dứt điểm phù hợp nhất?
++ Cắt tuyến giáp ở 3 tháng giữa :: Chuẩn bị bằng chẹn beta và iod ngắn ngày. Không dùng được cả hai thuốc; I-131 cấm; 3 tháng giữa an toàn nhất cho mổ.
+- Uống I-131 liều thấp ngay tuần này :: Phá tuyến giáp thai, chống chỉ định tuyệt đối.
+- Quay lại PTU nửa liều :: Đã tổn thương gan nặng.
+- Chỉ chẹn beta đến khi sinh :: Không kiểm soát hormone, nguy cơ sẩy thai, suy tim, bão giáp.
+! Có thai, thuốc nào cũng hại: mổ ở 3 tháng giữa.
+?E4.4
+Nữ 44 tuổi vừa rút nội khí quản sau cắt trọn tuyến giáp. Ngay lập tức thở rít thì hít vào, co kéo, SpO2 82%, cổ xẹp, không sưng, dẫn lưu ít. Soi thanh quản thấy hai dây thanh nằm sát đường giữa, không mở. Nguyên nhân và xử trí?
++ Liệt hai dây quặt ngược; đặt lại nội khí quản :: Có thể phải mở khí quản. Hai dây thanh khép làm tắc thanh môn.
+- Máu tụ cổ; mở vết mổ :: Cổ xẹp, soi thấy rõ dây thanh liệt.
+- Hạ calci; tiêm calci :: Xảy ra muộn hơn, dây thanh co thắt chứ không liệt.
+- Liệt một dây quặt ngược; tập giọng và theo dõi :: Liệt một bên chỉ khàn, không khó thở nặng.
+! Một bên thì khàn, hai bên thì ngạt.
+?E1.5
+Nam 72 tuổi, bướu giáp lâu năm, 6 tuần nay cổ to gấp đôi, khàn, khó nuốt, thở rít nhẹ. Khối 8 cm cứng như đá, dính. CT: bao quanh khí quản, nhiều nốt phổi. FNA nghi không biệt hóa. Ưu tiên lúc này?
++ Bảo vệ đường thở, sinh thiết, giảm nhẹ kèm xạ :: Có thể thêm thuốc đích nếu hợp. Giai đoạn IV lúc chẩn đoán, cắt trọn không khả thi; nguy cơ ngạt.
+- Cắt trọn tuyến giáp và I-131 :: Không bắt iod, dính bao quanh khí quản.
+- Levothyroxine ức chế TSH rồi hẹn 6 tháng :: Tiến triển trong vài tuần.
+- Theo dõi vì bướu đã có từ lâu :: Lớn nhanh ở người già là báo động đỏ.
+! Bướu già lớn nhanh: nghĩ loại dữ nhất.
+?E2.5
+Nữ 38 tuổi, 2 năm sau cắt trọn tuyến giáp và I-131 vì ung thư dạng nhú T3N1b. TSH đang bị ức chế, thyroglobulin tăng từ < 0,2 lên 6,8 ng/mL, kháng thể kháng thyroglobulin âm tính. Không triệu chứng. Bước tiếp theo hợp lý?
++ Siêu âm cổ và FNA hạch nghi ngờ :: Thyroglobulin tăng khi không còn tuyến giáp là dấu tái phát; vị trí hay gặp nhất là hạch cổ.
+- Giảm levothyroxine rồi đo lại sau 1 năm :: Bỏ lỡ tái phát.
+- Đo calcitonin :: Dành cho dạng tủy.
+- Hóa trị toàn thân ngay :: Chưa định vị tổn thương.
+! Hết tuyến giáp mà thyroglobulin tăng: tìm trong cổ.
+?E3.3T
+FNA nhân giáp trả lời Bethesda I (không đủ mẫu). Nên làm gì?
++ Chọc lại dưới siêu âm sau 4–6 tuần :: Không đủ mẫu không có nghĩa là lành.
+- Kết luận lành tính, ngưng theo dõi hẳn :: Vẫn có nguy cơ ung thư 5–10%.
+- Cắt trọn tuyến giáp ngay :: Chưa có bằng chứng.
+- Uống iod phóng xạ thăm dò :: Không thay được tế bào học.
+! Chưa đủ thì làm lại.
+
+#ID g9
+#GROUP congucngoai
+#TITLE Điều trị u phổi
+#PNT Ngoại khoa điều trị PNT 2023, bài 9 (tr. 230–249)
+#FA Step 2 CK 11e, chương Pulmonary
+== OVERVIEW
+## Hai nhóm lớn
+| | **Không tế bào nhỏ** (NSCLC, ~85%) | **Tế bào nhỏ** (SCLC, ~15%) |
+| Gồm | **Tuyến** (hay gặp nhất, ngoại vi, cả người không hút), **gai** (trung tâm, tạo hang), tế bào lớn | Trung tâm, gắn chặt thuốc lá |
+| Điều trị chính | **Mổ** nếu sớm | **Hóa trị + xạ**, hiếm khi mổ |
+| Cận ung | Gai: **tăng calci** (PTHrP) | **SIADH, Cushing** (ACTH), **Lambert-Eaton** |
+## Triệu chứng
+- Ho kéo dài, ho máu, sụt cân, viêm phổi tái đi tái lại một chỗ.
+- **Pancoast** (đỉnh phổi): đau vai, tay; **Horner** (sụp mi, đồng tử nhỏ, không mồ hôi).
+- **Chèn ép tĩnh mạch chủ trên**: phù mặt, tĩnh mạch ngực nổi. Khàn: liệt thần kinh quặt ngược trái.
+- Di căn: **não, xương, gan, thượng thận**.
+## Tầm soát
+- **CT ngực liều thấp mỗi năm**: 50–80 tuổi, hút **≥ 20 gói-năm**, còn hút hoặc bỏ < 15 năm. X-quang và đàm không dùng để tầm soát.
+## Nốt phổi đơn độc (≤ 3 cm)
+- Việc đầu tiên: **so với phim cũ**. Không đổi ≥ 2 năm (nốt đặc) thì lành.
+| Gợi ý lành | Gợi ý ác |
+| < 6 mm, bờ tròn đều | > 8 mm, **bờ tua gai** |
+| Vôi trung tâm, lan tỏa, **bắp rang**, đồng tâm | Vôi lệch tâm, lấm tấm |
+| Không hút, < 35 tuổi | Hút thuốc, thùy trên, lớn dần |
+- > 8 mm nguy cơ trung bình: **PET/CT** hoặc sinh thiết. Nguy cơ cao: sinh thiết hoặc **cắt bỏ chẩn đoán**.
+- PET dương giả: lao, nấm. Âm giả: u < 8 mm, carcinoid, tuyến phát triển chậm.
+## Lấy mẫu ở đâu?
+- **U trung tâm**: nội soi phế quản. **U ngoại vi**: sinh thiết xuyên thành ngực dưới CT hoặc nội soi lồng ngực.
+- **Hạch trung thất**: **EBUS** hoặc nội soi trung thất. Tràn dịch màng phổi: chọc dịch tìm tế bào. Chọn chỗ vừa cho chẩn đoán **vừa cho giai đoạn cao nhất**.
+- Giai đoạn: CT ngực và bụng trên, PET/CT, **MRI não**.
+## Điều trị NSCLC
+| Giai đoạn | Hướng chính |
+| I, II | **Cắt thùy + nạo hạch**. Không mổ được: xạ lập thể (SBRT) |
+| II, IB > 4 cm | Thêm hóa trị (nay có cả thuốc đích, miễn dịch) |
+| III | Đa mô thức: hóa xạ đồng thời, chọn lọc mổ. **N3 thường không mổ** |
+| IV | Thuốc: **đột biến EGFR, ALK, ROS1** → thuốc đích; không có → miễn dịch ± hóa trị |
+- **T**: ≤ 3 cm T1; > 3–5 T2; > 5–7 T3; > 7 T4. **N1** rốn phổi, **N2** trung thất cùng bên, **N3** đối bên hoặc thượng đòn. Tế bào ác trong dịch màng phổi: **M1a**.
+- **Mổ được không?** FEV1 > 1,5 L (cắt thùy), > 2 L (cắt phổi); FEV1 và DLCO dự đoán sau mổ > 40%. Dưới ngưỡng: đo VO2 max (< 10 mL/kg/phút là không mổ).
+- Pancoast: hóa xạ trước, rồi mổ. Tràn dịch ác tính tái phát: gây dính màng phổi bằng **talc** hoặc đặt ống dài hạn.
+>> Tế bào **nhỏ**: **nh**anh, **nh**iều cận ung, **nh**ờ hóa trị.
+!! Tràn dịch màng phổi ở người ung thư phổi: phải có tế bào học trước khi quyết định mổ, vì tế bào ác đưa thẳng lên giai đoạn IV.
+~~ PNT dùng bảng TNM cũ (T2 tới 7 cm, tầm soát từ 30 gói-năm). Bản TNM 8 chia nhỏ: > 5–7 cm là T3, > 7 cm là T4; mốc tầm soát của Mỹ hiện là 50–80 tuổi và ≥ 20 gói-năm.
+== CORE
+- NSCLC sớm: **cắt thùy + nạo hạch**. SCLC: **hóa xạ**.
+- Hay gặp nhất: **tuyến**, ngoại vi.
+- Gai: tăng calci. Tế bào nhỏ: SIADH, Cushing, Lambert-Eaton.
+- Tầm soát: CT liều thấp mỗi năm.
+- Nốt phổi: **so phim cũ** trước. Tua gai, > 8 mm, hút thuốc: nghi.
+- Trung tâm: nội soi. Ngoại vi: xuyên thành.
+- Hạch trung thất: **EBUS**.
+- N3, M1: không mổ triệt căn.
+- Giai đoạn IV: tìm **EGFR, ALK**.
+- Chức năng: FEV1, DLCO sau mổ dự đoán > 40%.
+!! Bẫy thi: hạch trung thất to trên CT hoặc sáng trên PET vẫn phải lấy mẫu trước khi từ chối mổ.
+== Q
+?P3
+Nam 58 tuổi, hút 35 gói-năm, bỏ thuốc 4 năm, không triệu chứng. Khám sức khỏe bình thường, X-quang ngực năm ngoái bình thường. Ông muốn tầm soát ung thư phổi. Cách phù hợp?
++ CT ngực liều thấp mỗi năm :: Trong tuổi 50–80, ≥ 20 gói-năm, bỏ < 15 năm: giảm tử vong do ung thư phổi.
+- X-quang ngực mỗi 6 tháng :: Không làm giảm tử vong.
+- Tế bào học đàm mỗi năm :: Không đủ nhạy để tầm soát.
+- PET/CT mỗi năm :: Không dùng để tầm soát, nhiều dương giả.
+! Tầm soát phổi: CT liều thấp, không phải X-quang.
+?P4
+Nữ 52 tuổi, X-quang trước mổ thấy nốt 1,2 cm thùy trên phải, bờ tròn. Bà không hút thuốc, không triệu chứng. Có một phim ngực chụp 3 năm trước ở bệnh viện khác. CT mới: nốt đặc, vôi hóa dạng bắp rang. Việc làm hợp lý nhất?
++ So phim cũ, không đổi thì thôi :: Bắp rang là hamartoma; không đổi ≥ 2 năm củng cố lành tính.
+- Cắt thùy trên phải ngay :: Vôi hóa bắp rang gợi ý lành, chưa so phim cũ.
+- Hóa trị thử :: Không có chẩn đoán ung thư.
+- Sinh thiết xuyên thành ngực tuần này :: Xâm lấn, có thể gây tràn khí, không cần thiết.
+! Trước khi chọc kim, mở lại phim cũ.
+?P5
+Nam 61 tuổi, hút 45 gói-năm, u thùy trên trái 3,4 cm, sinh thiết ung thư tuyến. PET/CT: hạch trung thất cùng bên 1,6 cm bắt xạ, không ổ xa. MRI não bình thường. FEV1 2,6 L. Phẫu thuật viên định cắt thùy tuần sau. Bước phải làm trước?
++ EBUS sinh thiết hạch trung thất :: PET dương có thể do viêm, lao; có N2 thật thì kế hoạch chuyển sang đa mô thức.
+- Mổ ngay vì chức năng phổi tốt :: Chưa rõ N thì có thể mổ không đúng chỉ định.
+- Từ chối mổ vì PET đã chứng minh N2 :: PET không thay được mô học.
+- Thử thuốc kháng lao 2 tháng :: Trì hoãn ung thư đã xác định.
+! Hạch sáng trên PET phải có mẫu mô.
+?P5
+Nam 66 tuổi, hút thuốc nhiều, 3 tuần nay phù mặt, tĩnh mạch ngực nổi, khó thở khi cúi. Na 118 mmol/L, áp suất niệu 560 mOsm/kg, không phù chân. CT: khối trung tâm lớn ôm tĩnh mạch chủ trên, hạch trung thất nhiều. Sinh thiết: tế bào nhỏ, chromogranin (+). HA 128/76, tỉnh. Điều trị chủ lực?
++ Hóa trị có platinum, kèm xạ theo giai đoạn :: Tế bào nhỏ rất nhạy hóa trị; giúp cả chèn ép tĩnh mạch chủ trên và SIADH.
+- Cắt phổi phải kèm nạo hạch :: SCLC lan trung thất không mổ.
+- Thuốc ức chế EGFR :: Dành cho NSCLC có đột biến.
+- Truyền dịch muối đẳng trương nhiều lít :: SIADH có thể làm natri tụt thêm.
+! Tế bào nhỏ: thuốc và tia, không dao.
+?P4
+Nam 70 tuổi, COPD, ung thư gai thùy dưới trái 2,8 cm N0M0. FEV1 0,9 L (34%), DLCO 31%, VO2 max 9 mL/kg/phút. Ông còn tự sinh hoạt. SpO2 91%. MRI não bình thường. Lựa chọn triệt căn hợp lý nhất?
++ Xạ trị lập thể thân (SBRT) :: Giai đoạn I nhưng không mổ được; kiểm soát tại chỗ rất tốt.
+- Cắt thùy dưới trái mổ mở :: VO2 max < 10 là nguy cơ quá cao.
+- Cắt phổi trái :: Còn mất nhiều phổi hơn.
+- Chỉ chăm sóc giảm nhẹ :: Vẫn còn cơ hội trị triệt căn bằng xạ.
+! Không mổ được không có nghĩa là không chữa được.
+?E1.3T
+Hội chứng cận ung nào gắn với ung thư phổi tế bào gai?
++ Tăng calci máu do PTHrP :: Protein giống hormone cận giáp do u tiết ra.
+- SIADH :: Gắn với tế bào nhỏ.
+- Lambert-Eaton :: Gắn với tế bào nhỏ.
+- Hội chứng carcinoid :: Gắn với u thần kinh nội tiết.
+! Gai làm calci cao.
+?E2.4
+Nữ 48 tuổi, không hút thuốc, ho 2 tháng, đau cột sống. CT: u thùy trên phải 4 cm, nhiều nốt hai phổi, hủy đốt L2. Sinh thiết: ung thư tuyến. PD-L1 5%. Xét nghiệm nào quyết định thuốc đầu tay?
++ Đột biến EGFR, ALK, ROS1 :: Ung thư tuyến giai đoạn IV, nhất là nữ châu Á không hút: tỷ lệ EGFR cao, dùng thuốc đích trước.
+- CEA huyết thanh :: Không giúp chọn thuốc.
+- Đo chức năng hô hấp :: Dùng trước mổ, giai đoạn IV không mổ triệt căn.
+- Nuôi cấy đàm tìm vi trùng lao :: Mô học đã rõ.
+! Tuyến, giai đoạn IV: hỏi gen trước, hỏi thuốc sau.
+?E3.4
+Nam 55 tuổi, hút thuốc, đau vai phải lan mặt trong cánh tay 4 tháng, đã chữa "viêm khớp vai" không đỡ. Mi phải sụp nhẹ, đồng tử phải nhỏ, nửa mặt phải khô. Cơ bàn tay phải teo. Khớp vai cử động bình thường. Thăm dò nào cho câu trả lời?
++ CT hoặc MRI đỉnh phổi phải :: Hội chứng Pancoast và Horner: u đỉnh phổi xâm lấn đám rối cánh tay.
+- MRI khớp vai :: Khớp vai cử động bình thường.
+- Điện cơ hội chứng ống cổ tay :: Không giải thích Horner.
+- Siêu âm Doppler động mạch cảnh :: Có thể gây Horner nhưng không gây teo cơ bàn tay.
+! Đau vai + sụp mi: nhìn lên đỉnh phổi.
+?E4.5
+Nam 63 tuổi, ung thư tuyến thùy dưới phải 4 cm, tràn dịch màng phổi phải lượng vừa. PET không thấy ổ xa. Chọc dịch lần đầu: dịch tiết, chưa thấy tế bào ác. Chức năng hô hấp tốt. Trước khi hứa mổ triệt căn, bước hợp lý?
++ Chọc dịch lần hai hoặc nội soi màng phổi sinh thiết :: Tế bào học một lần chỉ nhạy khoảng 60%; có tế bào ác thì là M1a.
+- Mổ cắt thùy ngay vì dịch âm tính :: Một lần âm chưa loại được di căn màng phổi.
+- Chẩn đoán giai đoạn IV luôn, ngừng mọi thăm dò :: Dịch có thể do xẹp phổi, viêm.
+- Dẫn lưu và bơm talc :: Chỉ khi đã xác định tràn dịch ác tái phát.
+! Dịch màng phổi: hai lần hỏi mới tin.
+?E1.4
+Nam 60 tuổi chuẩn bị cắt thùy trên phải. FEV1 2,1 L (68%), DLCO 62%, leo 3 tầng lầu không nghỉ. Dự đoán sau mổ FEV1 còn 54%, DLCO 50%. Mạch vành ổn định. Nhận định về khả năng chịu mổ?
++ Đủ điều kiện cắt thùy :: FEV1 > 1,5 L, FEV1 và DLCO dự đoán đều > 40%.
+- Chống chỉ định vì FEV1 dưới 80% :: Không có ngưỡng này cho cắt thùy.
+- Chỉ được sinh thiết rồi hóa trị :: Bỏ lỡ cơ hội triệt căn.
+- Bắt buộc ghép phổi :: Không liên quan.
+! 1,5 L cho một thùy, 2 L cho một bên.
+?E2.5
+Nữ 69 tuổi, ung thư phổi di căn, tràn dịch màng phổi trái ác tính, đã chọc 3 lần trong 5 tuần, mỗi lần dễ thở hẳn, phổi nở hoàn toàn sau chọc. Dự kiến sống vài tháng. Bà muốn ít phải vào viện. Lựa chọn nào hợp mong muốn nhất?
++ Ống dẫn lưu dài hạn hoặc bơm talc gây dính :: Dịch tái lập nhanh, có đáp ứng khi chọc, phổi nở được: cả hai đều hiệu quả.
+- Tiếp tục chọc mỗi tuần suốt thời gian còn lại :: Vào viện nhiều, dễ nhiễm trùng, tràn khí.
+- Mổ cắt phổi trái :: Bệnh giai đoạn IV.
+- Lợi tiểu liều cao :: Dịch ác tính không đáp ứng lợi tiểu.
+! Chọc đỡ + phổi nở + tái lập nhanh: gây dính hoặc đặt ống.
+?E4.3T
+Theo TNM, hạch thượng đòn cùng bên có tế bào ung thư phổi được xếp là gì?
++ N3 :: Hạch thượng đòn và hạch trung thất đối bên đều là N3.
+- N1 :: Hạch rốn phổi cùng bên.
+- N2 :: Hạch trung thất cùng bên, dưới carina.
+- M1b :: Di căn xa ngoài lồng ngực một ổ.
+! Lên cổ hoặc sang bên kia: N3.
+
+#ID g15
+#GROUP congucngoai
+#TITLE Ung thư thực quản
+#PNT Ngoại khoa điều trị PNT 2023, bài 15 (tr. 338–356)
+#FA Step 2 CK 11e, chương Gastrointestinal
+== OVERVIEW
+## Hai loại, hai con đường
+| | **Tế bào gai (vảy)** | **Tuyến** |
+| Ở đâu nhiều | Châu Á, Việt Nam (~90% thế giới) | Âu, Mỹ |
+| Vị trí | **1/3 trên và giữa** | **1/3 dưới, chỗ nối** |
+| Nguy cơ | **Thuốc lá, rượu**, co thắt tâm vị, bỏng thực quản, ăn nóng, ít rau quả | **Trào ngược, Barrett**, béo phì, nam |
+| Nhạy với hóa xạ | Nhạy hơn | Kém hơn |
+## Lâm sàng
+- **Khó nuốt tăng dần: đặc trước, lỏng sau** + sụt cân. Khi khó nuốt, lòng thực quản đã hẹp nhiều (< 13 mm), thường là muộn.
+- Khàn tiếng: xâm lấn thần kinh quặt ngược. Ho khi uống nước: **rò khí – thực quản**. Hạch thượng đòn trái.
+- Phân biệt co thắt tâm vị: khó nuốt **cả đặc lẫn lỏng ngay từ đầu**, kéo dài nhiều năm.
+## Chẩn đoán và giai đoạn
+- Khó nuốt ở người lớn: **nội soi + sinh thiết (6–8 mẫu)** ngay, không điều trị thử.
+| Câu hỏi | Xét nghiệm tốt nhất |
+| Có di căn xa? | **CT ngực bụng, PET/CT** (làm trước) |
+| U sâu tới đâu (T), hạch vùng (N)? | **Siêu âm nội soi (EUS)** ± FNA |
+| U 1/3 trên, giữa xâm lấn khí quản? | **Nội soi phế quản** |
+| U nông T1a hay T1b? | **Cắt niêm mạc qua nội soi** (vừa chẩn đoán vừa điều trị) |
+- T1a: niêm mạc. T1b: dưới niêm. T2: lớp cơ. T3: lớp ngoài. T4a: cắt được (màng phổi, màng tim, hoành). T4b: **không cắt được** (động mạch chủ, khí quản, cột sống).
+- N theo **số lượng** hạch: N1 1–2, N2 3–6, N3 ≥ 7. Thực quản **không có thanh mạc** nên lan sớm.
+## Điều trị theo giai đoạn
+| Tình huống | Hướng chính |
+| Loạn sản nặng, **T1a** | Cắt qua **nội soi** |
+| T1b, T2 N0 nguy cơ thấp | **Cắt thực quản** |
+| **T2–T4a hoặc có hạch** | **Hóa xạ trước mổ** → mổ sau 4–8 tuần (tuyến: có thể hóa trị quanh mổ) |
+| Gai **đoạn cổ** | **Hóa xạ triệt căn** |
+| T4b, M1, thể trạng kém | Hóa trị, miễn dịch, **stent** hoặc xạ để nuốt được |
+- **Ivor-Lewis**: bụng + ngực phải, nối trong ngực. **McKeown**: ba đường, nối ở cổ. **Qua khe hoành**: bụng + cổ, không mở ngực. Thay thế bằng **ống dạ dày** (nuôi bởi động mạch vị mạc nối phải).
+- Nối trong ngực mà xì: nặng, viêm trung thất. Nối ở cổ: xì nhiều hơn nhưng nhẹ hơn; hay liệt quặt ngược hơn.
+- Trước mổ: **nuôi ăn qua ruột** (hỗng tràng), ngưng thuốc lá, tập thở. Biến chứng gây chết hay gặp: **viêm phổi**, xì miệng nối.
+- Dưỡng trấp: dịch dẫn lưu **trắng đục sau khi ăn** lại, triglyceride > 110 mg/dL.
+- Sống 5 năm chung khoảng 15–20%.
+>> **G**ai do **g**ói thuốc và **g**iọt rượu; **t**uyến do **t**rào ngược và **t**hừa cân.
+!! Ho sặc mỗi khi uống nước ở người ung thư thực quản: rò khí – thực quản, đặt **stent có màng phủ**, không uống barium loãng nhiều.
+~~ PNT chưa nhắc nhiều đến thuốc miễn dịch. Từ năm 2021, nivolumab được dùng sau hóa xạ và mổ nếu còn u sót trên giải phẫu bệnh.
+== CORE
+- Việt Nam: **tế bào gai**, thuốc lá + rượu, 1/3 trên – giữa.
+- Tuyến: **Barrett**, 1/3 dưới.
+- Đặc trước lỏng sau + sụt cân → **nội soi sinh thiết**.
+- Cả đặc lẫn lỏng từ đầu → co thắt tâm vị.
+- CT, PET tìm di căn; **EUS** cho T và N; nội soi phế quản cho u 1/3 giữa.
+- T1a: cắt nội soi. T2 có hạch trở lên: **hóa xạ rồi mổ**.
+- Gai đoạn cổ: hóa xạ triệt căn.
+- T4b, M1: giảm nhẹ, stent.
+- Thay thế: ống dạ dày.
+- Sặc khi uống: rò khí – thực quản → stent phủ.
+!! Bẫy thi: khàn tiếng mới ở người khó nuốt là dấu lan rộng, không phải viêm họng.
+== Q
+?P3
+Nam 62 tuổi, uống rượu và hút thuốc 35 năm. Bốn tháng nay nuốt cơm nghẹn, tuần này cháo cũng khó, sụt 9 kg. Không đau ngực. Khám gầy, không hạch cổ. Hb 10,8 g/dL. Thăm dò đầu tiên?
++ Nội soi thực quản và sinh thiết :: Khó nuốt tăng dần từ đặc đến lỏng, sụt cân: nghi ung thư, cần mô học.
+- Đo áp lực thực quản :: Cho rối loạn vận động, làm sau khi nội soi loại u.
+- Dùng ức chế bơm proton 8 tuần rồi đánh giá :: Trì hoãn chẩn đoán khi có dấu báo động.
+- CT ngực trước khi soi :: Dùng để xếp giai đoạn sau khi có mô học.
+! Nghẹn tăng dần: soi, đừng thử thuốc.
+?P4
+Nam 55 tuổi, ung thư gai thực quản 1/3 giữa, dài 5 cm. CT, PET: không di căn xa. Cân nặng giảm 7%. FEV1 tốt. EUS: T3N1. Trước khi chốt kế hoạch hóa xạ rồi mổ, thăm dò nào cần thêm vì vị trí u?
++ Nội soi phế quản :: U 1/3 giữa nằm sát khí quản và phế quản gốc trái; xâm lấn là T4b, không cắt được.
+- Nội soi đại tràng :: Không giúp xếp giai đoạn T.
+- Xạ hình tuyến giáp :: Không liên quan.
+- Đo pH thực quản 24 giờ :: Dành cho trào ngược.
+! U trên carina: soi luôn khí quản.
+?P5
+Nam 58 tuổi, tuyến thực quản 1/3 dưới, EUS T3N1, PET M0. ECOG 1, albumin 3,4 g/dL, nuốt được cháo. Chức năng tim phổi tốt. Gia đình muốn mổ ngay "cho hết bệnh". Kế hoạch có lợi sống còn tốt nhất?
++ Hóa xạ trước, mổ cắt thực quản sau 4–8 tuần :: Tuyến thực quản cũng có thể hóa trị quanh mổ. Bệnh tiến triển tại chỗ: đa mô thức tăng tỷ lệ cắt sạch và sống còn.
+- Mổ ngay rồi theo dõi :: Tái phát cao hơn khi mổ đơn thuần ở T3N1.
+- Đặt stent thực quản rồi chăm sóc giảm nhẹ đến cuối :: Còn khả năng chữa khỏi.
+- Cắt niêm mạc qua nội soi :: Chỉ cho T1a.
+! T3 hoặc có hạch: thuốc và tia đi trước dao.
+?P4
+Nam 50 tuổi, Barrett dài 6 cm, sinh thiết: loạn sản nặng, có một nốt gồ 1 cm. EUS không thấy xâm lấn quá niêm mạc, không hạch. Anh khỏe mạnh. Bước tiếp theo?
++ Cắt nốt gồ qua nội soi, rồi đốt Barrett :: Vừa xác định độ sâu vừa điều trị; T1a gần như không có hạch.
+- Cắt thực quản ngay :: Quá nặng khi còn cách nội soi.
+- Hóa xạ triệt căn :: Không dùng cho tổn thương nông.
+- Soi lại sau 3 năm, dùng thuốc trào ngược :: Loạn sản nặng có thể tiến triển trong 1 năm.
+! Nông thì cắt bằng ống soi.
+?P5
+Nam 67 tuổi, ung thư gai thực quản 1/3 giữa đang hóa xạ. Hai ngày nay ho sặc sụa mỗi khi uống nước, sốt 38,7 °C, ran ẩm đáy phổi phải. Chụp với thuốc cản quang: thuốc vào phế quản gốc trái. SpO2 91%. Còn sống được nhiều tháng theo dự đoán. Xử trí tốt nhất?
++ Nhịn uống, kháng sinh, stent có màng phủ :: Rò khí – thực quản do u: stent phủ bịt lỗ rò, cho ăn lại sớm.
+- Mổ cắt thực quản cấp cứu :: U đã xâm lấn đường thở, đang nhiễm trùng: không triệt căn được.
+- Tiếp tục xạ tăng liều để u nhỏ lại :: Làm lỗ rò rộng thêm.
+- Cho uống nước đặc và theo dõi :: Vẫn hít sặc, viêm phổi nặng dần.
+! Uống là sặc: bịt lỗ bằng stent phủ.
+?E1.3T
+Yếu tố nguy cơ chính của ung thư thực quản dạng tuyến là gì?
++ Thực quản Barrett do trào ngược lâu năm :: Chuyển sản ruột → loạn sản → ung thư tuyến.
+- Uống rượu và hút thuốc lá nhiều năm liền :: Chủ yếu cho tế bào gai (thuốc lá cũng góp phần cho tuyến).
+- Co thắt tâm vị :: Tăng tế bào gai.
+- Nhiễm _Helicobacter pylori_ :: Còn liên quan giảm nguy cơ tuyến thực quản.
+! Tuyến đi theo trào ngược.
+?E2.4
+Nữ 34 tuổi, 3 năm nay nuốt nghẹn cả nước lẫn cơm, nặng lên khi căng thẳng, đêm trào thức ăn cũ, sụt 3 kg. Nội soi: thực quản giãn, ứ thức ăn, qua tâm vị hơi khó, sinh thiết lành. Không hút thuốc. Chẩn đoán khả dĩ nhất và cách xác nhận?
++ Co thắt tâm vị; đo áp lực thực quản :: Khó nuốt cả đặc lẫn lỏng từ đầu, kéo dài nhiều năm, nội soi không có u.
+- Ung thư gai thực quản; PET/CT :: Diễn tiến 3 năm, sinh thiết lành, tuổi trẻ.
+- Viêm thực quản trào ngược; đo pH :: Trào ngược không gây giãn và ứ thức ăn.
+- Hẹp do nuốt hóa chất; chụp thực quản :: Không có tiền sử.
+! Nước cũng nghẹn từ đầu: rối loạn vận động.
+?E3.4
+Nam 60 tuổi, ngày thứ 6 sau mổ Ivor-Lewis. Sốt 39 °C, mạch 128, HA 92/54, đau ngực phải, dẫn lưu ngực ra dịch đục có mùi hôi. CT có uống cản quang: thuốc thoát vào trung thất, tràn dịch màng phổi phải. Xử trí ưu tiên?
++ Hồi sức, kháng sinh, dẫn lưu trung thất :: Xì miệng nối trong ngực gây viêm trung thất, tử vong cao; có thể mổ lại hoặc stent.
+- Cho ăn lỏng sớm để miệng nối mau lành :: Thức ăn đổ vào trung thất.
+- Rút dẫn lưu vì gây nhiễm trùng :: Mất đường thoát mủ.
+- Điều trị viêm phổi, chụp lại sau 3 ngày :: Đã thấy thuốc thoát ra.
+! Nối trong ngực mà xì: trung thất đang gọi.
+?E4.5
+Nam 64 tuổi, ngày thứ 5 sau cắt thực quản ba đường, vừa ăn sữa qua ống hỗng tràng. Dẫn lưu ngực trái tăng từ 200 lên 1.900 mL/ngày, màu trắng đục, không mùi, triglyceride 320 mg/dL. Không sốt. HA 104/66. Chẩn đoán và bước đầu?
++ Rò dưỡng trấp; ngưng mỡ đường ruột :: Nuôi tĩnh mạch; > 1 L/ngày kéo dài thì buộc ống ngực. Triglyceride > 110 mg/dL; mất dịch, đạm, lympho nhanh.
+- Mủ màng phổi; mở ngực bóc vỏ :: Không sốt, không mùi, triglyceride cao.
+- Xì miệng nối cổ; đặt stent :: Dịch không có nước bọt, amylase cao hay mùi hôi.
+- Tràn dịch do suy tim; tăng liều lợi tiểu :: Dịch thấm không trắng đục.
+! Dẫn lưu như sữa: ống ngực.
+?E1.4
+Nam 59 tuổi, ung thư gai thực quản đoạn cổ, dưới cơ nhẫn hầu 1 cm, T2N0M0. Giọng bình thường. Thể trạng tốt. Phẫu thuật nếu làm phải cắt cả hạ họng và thanh quản. Lựa chọn đầu tay?
++ Hóa xạ đồng thời triệt căn :: Kết quả tương đương mà giữ được thanh quản.
+- Cắt thực quản kèm thanh quản ngay :: Để dành khi hóa xạ thất bại.
+- Stent thực quản :: Chỉ giảm nhẹ, stent sát họng rất khó chịu.
+- Đốt sóng cao tần qua nội soi :: Không đủ cho T2.
+! Đoạn cổ: giữ giọng bằng hóa xạ.
+?E2.5
+Nam 70 tuổi, ung thư thực quản di căn gan, chỉ nuốt được nước. ECOG 3, dự kiến sống khoảng 2 tháng. Ông mong được ăn lại bằng miệng sớm. Không rò, không chảy máu. U ở 1/3 dưới. Cách làm nhanh đạt mong muốn nhất?
++ Đặt stent kim loại qua nội soi :: Nuốt cải thiện trong 1–2 ngày, hợp với thời gian sống ngắn.
+- Hóa xạ triệt căn 6 tuần :: Nặng nề, lâu, đã di căn.
+- Cắt thực quản giảm nhẹ :: Nguy cơ cao, không lợi.
+- Nuôi tĩnh mạch toàn phần tại viện :: Không cho ăn bằng miệng, dễ nhiễm trùng.
+! Còn ít thời gian: chọn cách nhanh.
+?E3.3T
+Vì sao ung thư thực quản thường lan ra trung thất và hạch sớm?
++ Không có thanh mạc, mạng bạch huyết phong phú :: Không có hàng rào ngoài, u còn có tổn thương nhảy cách.
+- Thực quản tiết men tiêu mô :: Không có cơ chế này.
+- Nhu động thực quản đẩy tế bào ra ngoài :: Không phải cơ chế lan.
+- Động mạch thực quản lớn nên lan theo động mạch :: U lan theo bạch huyết và tĩnh mạch.
+! Không áo khoác ngoài nên dễ lan.

@@ -1,0 +1,120 @@
+id: 15
+title: Vỡ tử cung
+part: 2
+src: Giáo trình bài 15 · Slide Vỡ tử cung
+lead: Bắt được dấu dọa vỡ trước khi vỡ, và biết ai được khâu bảo tồn.
+%% learn
+## Tổng quan
+- Một trong 5 tai biến sản khoa. Tử vong mẹ **8–25%**; tử vong chu sinh 80–100% khi vỡ nguyên phát hoặc sẹo dọc thân.
+- **Nguyên phát:** tử cung lành, thường do chuyển dạ tắc nghẽn. **Thứ phát (hay gặp hơn):** tử cung có sẹo hoặc dị dạng.
+## Nguyên nhân
+| Trong thai kỳ | Trong chuyển dạ |
+| **Sẹo mổ lấy thai** (dọc thân nguy cơ gấp **8 lần** ngang đoạn dưới) | **Bất xứng đầu chậu**, ngôi bất thường, u tiền đạo |
+| Sẹo bóc nhân xơ, xén góc tử cung, thủng tử cung | **Lạm dụng oxytocin, prostaglandin** |
+| Dị dạng, một sừng; Ehlers–Danlos | Nội xoay thai, forceps, đỡ đầu hậu ngôi mông khi chưa mở trọn |
+| Nhau cài răng lược, chấn thương, ngoại xoay thai | Ấn đáy tử cung, bóc nhau khó, đa ối, đa thai, con to |
+## Bốn hình thái
+1. **Hoàn toàn** (80%): rách cả ba lớp, thường đoạn dưới, bờ trái; thai vào ổ bụng.
+2. **Không hoàn toàn** (dưới phúc mạc): phúc mạc còn nguyên, **tụ máu dây chằng rộng**, dễ chẩn đoán trễ.
+3. **Nứt vết mổ cũ:** bờ gọn, chảy máu ít.
+4. **Phức tạp:** kèm bàng quang (3–4%), trực tràng.
+Đoạn dưới dễ vỡ hơn vì chỉ có **hai lớp cơ**, nhiều mạch máu, nằm sát bàng quang.
+## Dọa vỡ (tử cung không sẹo)
+- Cơn co **dồn dập**, đau, vật vã.
+- **Vòng Bandl**: tử cung thắt như quả bầu.
+- **Dấu Frommel**: dây chằng tròn căng như dây đàn.
+- Tim thai suy. Khám thấy nguyên nhân: đầu cao, chồng sọ, bướu huyết thanh.
+## Vỡ tử cung
+- Đang đau dữ dội → **nhói lên rồi giảm đau đột ngột**, mẹ choáng: mạch nhanh, HA tụt, khát, lạnh.
+- **Mất cơn co, mất bờ cong tử cung**, sờ thấy phần thai ngay dưới da bụng.
+- **Tim thai mất**, ngôi lùi lên cao, ra máu đỏ loãng, tiểu đỏ.
+### Trên vết mổ cũ
+Âm thầm: đau vùng sẹo **ngoài cơn co**, căng nề trên vệ, **CTG bất thường thường là dấu sớm nhất**.
+## Phân biệt
+- **Nhau tiền đạo:** máu ra ngoài là chính, không đau, tim thai còn.
+- **Nhau bong non:** tử cung cứng như gỗ, cường tính, máu đen, TSG, fibrinogen giảm.
+## Xử trí
+- **Dọa vỡ:** ngưng oxytocin, giảm co, **mổ lấy thai ngay** (sinh thủ thuật chỉ khi đủ điều kiện, sinh được ngay).
+- **Vỡ:** hồi sức (dịch đẳng trương, máu) và **mổ cấp cứu song song**. Không cố sinh ngả âm đạo.
+| **Khâu bảo tồn** | **Cắt tử cung** |
+| Không choáng nặng | Choáng nặng |
+| < 40 tuổi, < 2 con | ≥ 40 tuổi, ≥ 2 con |
+| Vết vỡ đơn giản, gọn | Vỡ phức tạp, nham nhở |
+| Không nhiễm trùng | **Có nhiễm trùng** |
+- Sau mổ: kháng sinh, **dẫn lưu bàng quang** nếu chuyển dạ tắc nghẽn hoặc tổn thương bàng quang.
+- Tư vấn: tránh thai ít nhất 1 năm; thai sau mổ chủ động (slide: khoảng 38 tuần).
+## Dự phòng
+Theo dõi chuyển dạ bằng biểu đồ, dùng tăng co đúng chỉ định, làm thủ thuật đủ điều kiện và **soát lòng tử cung sau thủ thuật**, chọn đúng người cho thử thách sinh ngả âm đạo sau mổ.
+%% core
+- Hay gặp nhất: **sẹo mổ cũ**; sẹo dọc thân nguy cơ **gấp 8** lần.
+- Dọa vỡ: co dồn dập + **vòng Bandl** + **Frommel** + tim thai suy.
+- Vỡ: **đau nhói rồi giảm**, mất cơn co, **sờ thấy phần thai dưới da**, tim thai mất, sốc.
+- Vết mổ cũ: **CTG xấu** và đau sẹo ngoài cơn co là dấu sớm.
+- Xử trí: **hồi sức + mổ ngay**, không cố sinh thường.
+- Cắt tử cung khi choáng nặng, ≥ 40 tuổi đủ con, vỡ phức tạp, **có nhiễm trùng**.
+%% num
+8 lần :: Nguy cơ vỡ của sẹo dọc thân so với sẹo ngang đoạn dưới
+80% :: Vỡ hoàn toàn
+8–25% :: Tử vong mẹ
+3–4% :: Kèm tổn thương bàng quang
+Gấp 3 :: Rách bên trái so với bên phải
+%% trap
+Hết đau là chuyển dạ đã ổn. => Hết đau đột ngột kèm mạch nhanh là vỡ tử cung.
+Vỡ tử cung luôn ra nhiều máu âm đạo. => Máu có thể ở ổ bụng hoặc dây chằng rộng.
+Vết mổ cũ nào cũng thử sinh thường được. => Sẹo dọc thân, sẹo chữ T, từng vỡ tử cung là chống chỉ định.
+%% algo
+Nghi vỡ tử cung
+- Ngưng oxytocin, gọi hỗ trợ
+- Đánh giá sốc, hai đường truyền, máu nhóm O nếu cần
+- Tim thai, bờ tử cung, phần thai nông, thông tiểu
+- Mổ ngay, không chờ siêu âm nếu lâm sàng rõ
+- Lấy thai, nhau; tìm hết tổn thương, kiểm tra bàng quang, niệu quản
+- Khâu hay cắt theo sốc, tuổi, số con, tổn thương, nhiễm trùng
+- Kháng sinh, dẫn lưu bàng quang, tư vấn thai sau
+%% ask
+Tam chứng dọa vỡ? :: Cơn co dồn dập, vòng Bandl, dấu Frommel.
+Vì sao vỡ thường ở bờ trái? :: Tử cung thường xoay sang phải, bờ trái chịu lực nhiều.
+%% quiz
+#4
+Chị H., 33 tuổi, PARA 3003 (đều sinh thường, con to nhất 3.300 g), thai 40 tuần, chuyển dạ 16 giờ tại nhà bảo sinh, đang truyền oxytocin. Cổ tử cung mở 8 cm 4 giờ nay, đầu cao, chồng sọ 3+, bướu huyết thanh. Tử cung thắt eo ngang rốn, hai dây chằng tròn căng. 6 cơn/10 phút. Tim thai 108. Mạch 104, HA 125/80. EFW 4.100 g.
+? Xử trí đúng nhất?
+- Tăng oxytocin để cổ mở trọn rồi giác hút lấy thai
+- Meperidin giảm đau, giữ oxytocin, khám lại sau 2 giờ
+- Ấn đáy tử cung kèm rặn sớm để đầu xuống nhanh hơn
++ Ngưng oxytocin ngay, hồi sức, mổ lấy thai cấp cứu
+= Vòng Bandl, dấu Frommel, tim thai suy trên nền bất xứng đầu chậu: dọa vỡ tử cung. Oxytocin và ấn đáy sẽ làm vỡ. Cổ chưa mở trọn, đầu cao nên không làm thủ thuật. Mổ ngay là cách cứu mẹ và thai.
+#4
+Chị N., 30 tuổi, một lần mổ ngang đoạn dưới cách đây 3 năm, đang thử sinh ngả âm đạo, mở 6 cm. Đột ngột đau vùng trên vệ liên tục, sau đó cơn co yếu hẳn. Mạch 126, HA 88/50. CTG nhịp chậm 70. Khám: đầu từ +1 trở lại –2, máu đỏ ra ít.
+? Chẩn đoán?
+- Thuyên tắc ối
+- Nhau bong non
++ Vỡ tử cung trên vết mổ cũ
+- Chuyển dạ ngưng tiến triển do cơn co yếu
+= Ngôi lùi lên cao, cơn co biến mất, đau vùng sẹo, nhịp chậm kéo dài và sốc là vỡ tử cung. Máu âm đạo ít vì chảy vào ổ bụng. Nhau bong non có tử cung cứng. Thuyên tắc ối thường suy hô hấp đột ngột và rối loạn đông máu.
+#5
+Chị P., 27 tuổi, PARA 0000, bóc nhân xơ nội soi 18 tháng trước. Thai 36 tuần, vỡ tử cung ở sẹo bóc nhân xơ mặt đáy, vết vỡ gọn 5 cm, không nhiễm trùng. Đã mổ lấy bé khỏe. Sau 2 đơn vị máu: mạch 92, HA 112/68, không chảy máu tiếp.
+? Quyết định phẫu thuật?
+- Khâu vết vỡ kèm thắt vòi trứng vì không được mang thai lại
+- Cắt tử cung toàn phần để tránh vỡ ở lần mang thai sau
++ Khâu phục hồi, tránh thai ít nhất 1 năm, lần sau mổ trước chuyển dạ
+- Cắt tử cung bán phần, chừa cổ tử cung và hai buồng trứng
+= Huyết động đã ổn, trẻ tuổi, chưa có con, tổn thương gọn, sạch: đủ điều kiện bảo tồn. Triệt sản mà không có yêu cầu là sai. Lần sau phải mổ trước khi vào chuyển dạ.
+#5
+Chị B., 41 tuổi, PARA 4004, vỡ tử cung sau chuyển dạ 30 giờ, ối vỡ 28 giờ. HA 70/40, mạch 140, nhiệt độ 39°C. Mổ: rách bờ trái nham nhở từ đoạn dưới lan xuống cổ tử cung, dịch ổ bụng hôi, bàng quang rách 3 cm.
+? Phẫu thuật phù hợp nhất?
+- Thắt động mạch tử cung hai bên, khâu cơ, giữ tử cung lại
+- Khâu bảo tồn vết rách vì mổ nhanh hơn khi mẹ đang sốc
++ Cắt tử cung, khâu và dẫn lưu bàng quang, kháng sinh phổ rộng
+- Chèn gạc ổ bụng, đóng tạm rồi chuyển viện tuyến trên
+= Sốc nặng, > 40 tuổi đủ con, rách phức tạp lan cổ tử cung và nhiễm trùng rõ: mọi yếu tố đều nghiêng về cắt tử cung. Để lại ổ nhiễm sẽ nhiễm trùng huyết. Bàng quang khâu xong phải dẫn lưu.
+#3
+Chị T. vừa sinh forceps khó, sổ nhau đủ. 15 phút sau: mạch 130, HA 80/50, máu âm đạo ít, tử cung co chắc. Bụng trướng, khối bên trái tử cung.
+? Việc cần làm ngay?
+- Siêu âm tìm sót nhau, nạo buồng tử cung dưới kháng sinh
++ Soát lòng tử cung, hồi sức, nghi vỡ tử cung dưới phúc mạc, chuẩn bị mổ
+- Xoa đáy tử cung, thêm oxytocin và ergometrin vì nghi đờ tử cung
+- Khâu vết rách âm đạo, chèn gạc và theo dõi huyết áp mỗi 15 phút
+= Tử cung co tốt mà sốc sau thủ thuật: tìm vỡ tử cung. Khối cạnh tử cung là tụ máu dây chằng rộng của vỡ không hoàn toàn. Đờ tử cung không giải thích được vì tử cung đang chắc.
+%% note
+Slide ghi chỉ định cắt tử cung gồm "không dấu hiệu nhiễm trùng"; đây là lỗi gõ, đúng là CÓ dấu hiệu nhiễm trùng (giáo trình: chỉ khâu khi sạch, không nhiễm trùng).
+Slide ghi chấm dứt thai kỳ lúc 38 tuần sau vỡ tử cung. Nhiều hướng dẫn chọn sớm hơn (36–37 tuần, nếu vỡ thân tử cung có thể sớm hơn nữa); theo phác đồ đơn vị.

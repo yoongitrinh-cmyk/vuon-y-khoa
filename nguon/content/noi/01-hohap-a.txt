@@ -1,0 +1,288 @@
+#ID copd
+#GROUP hohap
+#TITLE Bệnh phổi tắc nghẽn mạn tính (COPD)
+#PNT Điều trị Nội khoa, bài 1 (tr. 2–31); Triệu chứng & Bệnh học Tập 1, bài 12 (tr. 260–291)
+#FA Step 2 CK 11e, chương Pulmonary, PDF tr. 882–886
+#YDS sách Y Dược TP.HCM: Điều trị bệnh Nội khoa 2023, bài 15, 16 và 20 (dụng cụ hít, tr. 327–341); Chẩn đoán bệnh Nội khoa 2023, bài 8. Báo cáo GOLD 2026 và GOLD 2027
+== OVERVIEW
+## Bản chất bệnh
+- COPD là tình trạng **tắc nghẽn luồng khí dai dẳng, không hồi phục hoàn toàn**, do viêm mạn đường thở và phá hủy phế nang; nguyên nhân số một là **khói thuốc lá**, kế đến là khói bếp, bụi nghề nghiệp.
+- Hai kiểu hình thường chồng lấn: **khí phế thũng** (phá hủy phế nang, DLCO giảm, lồng ngực hình thùng) và **viêm phế quản mạn** (ho khạc đàm ≥ 3 tháng/năm trong 2 năm liên tiếp).
+- Nghĩ đến **thiếu α1-antitrypsin** khi bệnh khởi phát trẻ, ít hoặc không hút thuốc, khí phế thũng ưu thế đáy phổi, kèm bệnh gan.
+## Chẩn đoán
+- Hô hấp ký **sau thuốc giãn phế quản: FEV1/FVC < 0,7** là điều kiện bắt buộc để chẩn đoán xác định.
+- Đánh giá bộ ba: mức tắc nghẽn (GOLD) + triệu chứng (mMRC, CAT) + tiền sử đợt cấp.
+| GOLD | FEV1 (% dự đoán) |
+| 1 – nhẹ | ≥ 80 |
+| 2 – trung bình | 50–79 |
+| 3 – nặng | 30–49 |
+| 4 – rất nặng | < 30 |
+- X-quang: phổi ứ khí, vòm hoành dẹt, tim hình giọt nước; chủ yếu để loại trừ bệnh khác.
+## Khởi trị theo nhóm A – B – E (GOLD 2023, bản giáo trình trường dùng)
+| Nhóm | Đặc điểm | Thuốc khởi đầu |
+| A | 0–1 đợt cấp trung bình, không nhập viện; mMRC 0–1 và CAT < 10 | 1 thuốc giãn phế quản |
+| B | 0–1 đợt cấp trung bình; mMRC ≥ 2 hoặc CAT ≥ 10 | LABA + LAMA |
+| E | ≥ 2 đợt cấp trung bình **hoặc** ≥ 1 đợt nhập viện/năm | LABA + LAMA; thêm ICS nếu bạch cầu ái toan ≥ 300/µL |
+- ==Từ GOLD 2026, chỉ cần 1 đợt cấp trung bình đã là nhóm E.== Xem phần “Mới” ở cuối bài.
+- ==ICS dựa vào bạch cầu ái toan==: ≥ 300 ủng hộ mạnh; 100–300 cân nhắc; < 100, viêm phổi tái diễn hoặc tiền sử lao thì tránh. COPD kèm hen thì **bắt buộc** có ICS.
+- Luôn kiểm tra kỹ thuật hít và tuân thủ trước khi kết luận thất bại điều trị.
+## Điều trị không thuốc
+- Mọi nhóm: **cai thuốc lá**, vận động, tiêm ngừa cúm và phế cầu. Nhóm B, E: thêm **phục hồi chức năng hô hấp**.
+- **Oxy dài hạn tại nhà** (≥ 15 giờ/ngày) khi PaO2 ≤ 55 mmHg hoặc SaO2 ≤ 88%; hoặc PaO2 55–60 mmHg kèm tâm phế mạn, phù do suy tim phải hay đa hồng cầu (Hct > 55%).
+## Đợt cấp COPD
+- Khó thở và/hoặc ho đàm nặng lên trong < 14 ngày. Phải loại trừ viêm phổi, thuyên tắc phổi, suy tim, tràn khí màng phổi.
+- **Oxy có kiểm soát, đích SpO2 88–92%** (Venturi), thử lại khí máu.
+- **SABA ± SAMA** phun khí dung; **prednisone 40 mg/ngày × 5 ngày**; không dùng thường quy theophylline.
+- **Kháng sinh 5–7 ngày** (ngoại trú không quá 5 ngày) khi: đủ 3 triệu chứng (khó thở tăng, đàm nhiều, đàm mủ), hoặc 2/3 triệu chứng mà **có đàm mủ**, hoặc cần thở máy (xâm lấn hay không).
+- **Thở máy không xâm lấn (NIV)** khi pH ≤ 7,35 với PaCO2 ≥ 45 mmHg, khó thở nặng có mệt cơ hô hấp, hoặc giảm oxy dai dẳng. Đặt nội khí quản khi ngưng thở, hôn mê, huyết động không ổn, thất bại NIV.
+>> Nhớ nhóm bằng chữ cái: **A** = Ăn nhẹ (1 thuốc), **B** = Bộ đôi (LABA + LAMA), **E** = Exacerbation (bộ đôi, xét thêm ICS).
+~~ First Aid (2023) ghi chỉ có **oxy và cai thuốc lá** cải thiện sống còn. PNT theo GOLD 2023 thêm: bộ ba LABA + LAMA + ICS, phục hồi chức năng hô hấp, NIV và phẫu thuật giảm thể tích phổi ở bệnh nhân chọn lọc. Thi ở trường thì theo PNT.
+## Mới: nhóm A – B – E đổi từ GOLD 2026
+| Nhóm | GOLD 2023 (giáo trình trường) | GOLD 2026 và 2027 |
+| A, B | 0–1 đợt cấp trung bình, không nhập viện | **Không có** đợt cấp trung bình hay nặng nào trong 12 tháng |
+| **E** | ≥ 2 đợt trung bình hoặc ≥ 1 đợt nhập viện | **≥ 1 đợt cấp trung bình hoặc nặng** |
+| Thuốc nhóm A | 1 thuốc giãn phế quản bất kỳ | Bản 2027: ưu tiên **LAMA** |
+| Thuốc nhóm B, E | LABA + LAMA; nhóm E ái toan ≥ 300 xét thêm ICS | Không đổi |
+- **Vì sao đổi**: chỉ 1 đợt cấp cũng đã làm tăng nguy cơ bị đợt tiếp theo.
+- **Đi thi**: đề của trường chấm theo GOLD 2023. Đề ghi rõ GOLD 2026 trở đi thì người có đúng 1 đợt cấp trung bình là nhóm E.
+- Đã dùng đủ bộ ba LABA + LAMA + ICS mà còn đợt cấp, ái toan ≥ 300: xét thuốc sinh học (**dupilumab**, **mepolizumab**).
+## Mới: xếp độ nặng đợt cấp
+- **Cách cũ (GOLD 2023)**: nhìn lại xem đợt đó đã phải dùng gì.
+| Mức | Cần gì |
+| Nhẹ | Chỉ thuốc giãn phế quản tác dụng ngắn |
+| Vừa | Thêm kháng sinh và/hoặc corticoid uống |
+| Nặng | Phải nhập viện hoặc cấp cứu |
+- **Cách mới (đồng thuận Rome, GOLD dùng từ 2026)**: đo ngay lúc khám, không chờ xem đã điều trị gì.
+| Mức | Dấu hiệu lúc khám |
+| Nhẹ | Điểm khó thở < 5/10, nhịp thở < 24, mạch < 95, SaO2 ≥ 92% khí trời, CRP < 10 mg/L |
+| Vừa | Có **≥ 3 trong 5** mục trên vượt ngưỡng |
+| Nặng | Tăng CO2 kèm toan: PaCO2 > 45 mmHg và **pH < 7,35** |
+- Đợt cấp nặng **có suy hô hấp**: nhịp thở > 24, co kéo cơ phụ, PaCO2 tăng. **Đe dọa tính mạng**: thêm rối loạn tri giác, cần FiO2 > 40%, hoặc pH < 7,25.
+- **Chọn kháng sinh theo nhóm**:
+| Nhóm | Đặc điểm | Kháng sinh gợi ý |
+| Đơn giản | < 65 tuổi, FEV1 > 50%, < 3 đợt cấp/năm | Amoxicillin-clavulanate, cephalosporin 2–3, macrolide |
+| Phức tạp | ≥ 65 tuổi, FEV1 < 50%, ≥ 3 đợt cấp/năm, bệnh nền, vừa dùng kháng sinh 3 tháng | Fluoroquinolone hô hấp, amoxicillin-clavulanate |
+| Nguy cơ **Pseudomonas** | FEV1 < 30%, giãn phế quản, từng phân lập, corticoid kéo dài | Ciprofloxacin, β-lactam kháng Pseudomonas |
+## Mới: chọn dụng cụ hít bằng 2 câu hỏi
+- **Bấm và hít có khớp nhau không?** Không khớp: bình xịt định liều **kèm buồng đệm**, hoặc bình hít bột khô.
+- **Hít vào có nhanh và sâu được không?** Hít yếu (người già, COPD nặng): **không chọn bột khô**; dùng bình xịt + buồng đệm, bình phun hạt mịn hoặc máy phun khí dung.
+- Bình xịt: hít **chậm và sâu**. Bột khô: hít **nhanh và mạnh**. Cả hai: nín thở 5–10 giây, có ICS thì **súc miệng**.
+- Khám: **chiều cao thanh quản < 4 cm** cuối thì thở ra và **dấu Hoover** (bờ sườn dưới thụt vào khi hít) gợi ý tắc nghẽn.
+== CORE
+- Chẩn đoán: **FEV1/FVC < 0,7 SAU giãn phế quản**, không phải trước.
+- Nhóm A: 1 giãn phế quản. Nhóm B: LABA + LAMA. Nhóm E: LABA + LAMA ± ICS (ái toan ≥ 300).
+- Nhóm E: GOLD 2023 (trường) là **≥ 2 đợt trung bình HOẶC ≥ 1 đợt nhập viện**; GOLD 2026–2027 chỉ cần **≥ 1 đợt trung bình hoặc nặng**.
+- ICS làm **tăng viêm phổi**: tránh khi ái toan < 100, viêm phổi tái diễn, tiền sử lao.
+- Đợt cấp = **O**xy 88–92% + **S**ABA/SAMA + **S**teroid 5 ngày ± **K**háng sinh (đàm mủ) ± NIV.
+- NIV khi **pH ≤ 7,35 + PaCO2 ≥ 45**; đặt nội khí quản khi rối loạn tri giác nặng, ngưng thở, tụt huyết áp.
+- Oxy dài hạn: **PaO2 ≤ 55 hoặc SaO2 ≤ 88%**, ≥ 15 giờ/ngày.
+- Cai thuốc lá là can thiệp quan trọng nhất làm chậm diễn tiến.
+!! Bẫy thi: cho oxy liều cao cho bệnh nhân COPD ứ CO2 mạn làm PaCO2 tăng, lơ mơ. Xử trí là hạ FiO2 về đích 88–92% và NIV, **không** ngưng oxy đột ngột.
+== Q
+?P3
+Ông T., 66 tuổi, hút thuốc 45 gói-năm, khó thở khi đi bộ trên đường bằng phải dừng lại sau khoảng 100 m (mMRC 3), ho đàm trắng mỗi sáng 4 năm nay. Trong 12 tháng qua ông có 1 đợt khó thở tăng được cho uống kháng sinh và prednisone tại phòng khám, không nhập viện. Hô hấp ký sau giãn phế quản: FEV1/FVC 0,58; FEV1 54% dự đoán. Bạch cầu ái toan 120/µL. Lựa chọn khởi trị duy trì phù hợp nhất?
++ LABA + LAMA :: Theo GOLD 2023 (giáo trình trường), 1 đợt cấp trung bình, không nhập viện, mMRC ≥ 2 là nhóm B. Theo GOLD 2026–2027, 1 đợt cấp trung bình đã là nhóm E. Tên nhóm khác nhau nhưng thuốc giống nhau: ái toan 120 nên khởi đầu bằng LABA + LAMA, chưa cần ICS.
+- SABA dùng khi cần đơn độc :: Chỉ hợp với người khó thở rất thưa; ông T. đang khó thở mMRC 3.
+- LABA + ICS :: Không được khuyến khích trong COPD không kèm hen; ái toan 120 và ít đợt cấp nên lợi ích ICS thấp mà tăng viêm phổi.
+- LABA + LAMA + ICS :: Dành cho nhóm E có ái toan ≥ 300, hoặc còn đợt cấp dù đã dùng LABA + LAMA.
+! Đọc đề COPD theo thứ tự: đếm đợt cấp trước (E hay không), rồi mới xét triệu chứng (A hay B).
+?P4
+Bà H., 71 tuổi, COPD GOLD 3, vào cấp cứu vì khó thở tăng 3 ngày, đàm vàng đục nhiều hơn. Tri giác tỉnh, trả lời được câu ngắn, mạch 112 lần/phút, HA 145/80 mmHg, nhịp thở 30 lần/phút co kéo cơ ức đòn chũm, SpO2 84% khí trời. Sau 1 giờ phun khí dung salbutamol/ipratropium, methylprednisolone tĩnh mạch và oxy Venturi 28%: SpO2 90%, khí máu pH 7,28; PaCO2 68 mmHg; HCO3 31 mmol/L. Bước xử trí tiếp theo hợp lý nhất?
++ BiPAP và tiếp tục điều trị thuốc :: Toan hô hấp pH ≤ 7,35 với PaCO2 ≥ 45 dù đã điều trị tối ưu, bệnh nhân tỉnh và huyết động ổn: chỉ định kinh điển của NIV, giúp giảm đặt nội khí quản và tử vong.
+- Tăng oxy lên mask có túi dự trữ 15 L/phút, giữ SpO2 trên 96% :: SpO2 90% đã đạt đích 88–92%; tăng oxy làm nặng thêm ứ CO2.
+- Đặt nội khí quản thở máy xâm lấn ngay :: Chỉ khi thất bại hoặc chống chỉ định NIV (hôn mê, ngưng thở, tụt huyết áp).
+- Truyền aminophylline tĩnh mạch :: Không khuyến cáo trong đợt cấp do độc tính cao, lợi ích ít.
+! pH ≤ 7,35 kèm PaCO2 cao, còn tỉnh: nghĩ NIV trước tiên.
+?P4
+Ông L., 63 tuổi, COPD đang dùng LABA + LAMA đều đặn, kỹ thuật hít đúng. Năm qua ông nhập viện 1 lần và có 2 đợt cấp uống prednisone tại nhà. Đã cai thuốc lá 2 năm. Không có tiền sử lao hay viêm phổi. Bạch cầu ái toan 420/µL, FEV1 45%. Điều chỉnh điều trị nào hợp lý nhất?
++ Nâng lên bộ ba LABA + LAMA + ICS :: Còn đợt cấp dù đã giãn phế quản kép và ái toan ≥ 300 là nhóm hưởng lợi rõ nhất từ ICS.
+- Thêm theophylline phóng thích chậm :: Lợi ích nhỏ, cửa sổ điều trị hẹp, không phải lựa chọn ưu tiên để giảm đợt cấp.
+- Đổi sang prednisone uống 10 mg/ngày kéo dài :: Corticoid toàn thân dài hạn làm tăng tử vong, không khuyến cáo kể cả COPD rất nặng.
+- Đổi LABA + LAMA thành LABA + ICS :: Bỏ LAMA làm mất hiệu quả ngừa đợt cấp; khi cần ICS thì bộ ba tốt hơn LABA + ICS.
+! Còn đợt cấp trên nền LABA + LAMA: nhìn ái toan. ≥ 100 cân nhắc thêm ICS, < 100 nghĩ roflumilast hoặc azithromycin.
+?P5
+Ông K., 74 tuổi, COPD, được xe cấp cứu đưa đến với oxy mask 10 L/phút suốt 40 phút. Lúc người nhà gọi xe ông còn nói chuyện được, nay ngủ gà, gọi mở mắt, run vẫy tay. Mạch 104, HA 150/85 mmHg, nhịp thở 12 lần/phút, SpO2 99%. Khí máu: pH 7,18; PaCO2 98 mmHg; PaO2 160 mmHg; HCO3 36 mmol/L. X-quang ngực: ứ khí, không tràn khí. Nhận định và xử trí nào đúng nhất?
++ Giảm FiO2 về đích SpO2 88–92% và thử NIV ngay :: PaO2 160 trên nền ứ CO2 mạn (HCO3 36) gây bất tương hợp V/Q và giảm thông khí; hạ oxy có kiểm soát kèm hỗ trợ thông khí, theo dõi sát vì tri giác giảm. Vẫn phải sẵn sàng đặt nội khí quản nếu NIV thất bại.
+- Ngưng oxy hoàn toàn để kích thích lại trung tâm hô hấp :: Ngưng đột ngột gây giảm oxy máu dội ngược nguy hiểm, có thể ngưng tim.
+- Truyền natri bicarbonate nâng pH, giữ nguyên lưu lượng oxy :: Toan hô hấp cần tăng thông khí; bicarbonate sinh thêm CO2.
+- Truyền naloxone vì nghi ngộ độc opioid :: Không có bệnh sử, đồng tử hay dùng opioid gợi ý; diễn tiến khớp với oxy liều cao.
+! SpO2 99% ở bệnh nhân COPD đang lơ mơ là dấu hiệu nguy hiểm, không phải tin vui.
+?P5
+Bốn bệnh nhân COPD ổn định tái khám. Cả bốn đã ngưng thuốc lá, dùng LABA + LAMA đều đặn và không có đợt cấp trong 6 tuần qua. Người nào có chỉ định oxy dài hạn tại nhà rõ ràng nhất (khí máu lúc nghỉ, khí trời, đã lặp lại sau 3 tuần)?
++ Nữ 68 tuổi, PaO2 57 mmHg, Hct 58%, phù chân và P phế trên ECG :: PaO2 55–60 kèm tâm phế mạn và đa hồng cầu là đủ chỉ định.
+- Nam 70 tuổi, PaO2 63 mmHg, SaO2 91%, mMRC 4 :: Khó thở nhiều nhưng oxy máu chưa đạt ngưỡng; oxy dài hạn không cải thiện sống còn ở nhóm này.
+- Nam 60 tuổi, PaO2 58 mmHg, Hct 44%, ECG bình thường :: Vùng 55–60 cần có thêm tâm phế mạn, phù hoặc đa hồng cầu.
+- Nữ 65 tuổi, PaO2 70 mmHg lúc nghỉ, SpO2 88% khi đi bộ nhanh :: Giảm oxy chỉ khi gắng sức; oxy dài hạn thường quy không cải thiện sống còn.
+! ≤ 55 là đủ; 55–60 phải tìm "tim phải, phù, máu đặc".
+?E1.4
+Bệnh nhân nam 69 tuổi, COPD, đến phòng khám vì 2 ngày nay khó thở tăng và khạc đàm nhiều hơn, đàm chuyển từ trắng sang vàng xanh. Không sốt. Mạch 92, HA 130/75, nhịp thở 22, SpO2 92% khí trời, tỉnh táo. Phổi có ran ngáy, ran rít rải rác. X-quang ngực không thâm nhiễm. Phác đồ nào phù hợp nhất?
++ Tăng SABA ± SAMA, prednisone 40 mg và kháng sinh, mỗi thứ 5 ngày :: Đủ 3 triệu chứng gồm đàm mủ nên có chỉ định kháng sinh; tình trạng nhẹ nên điều trị ngoại trú.
+- Chỉ tăng thuốc giãn phế quản, không cần kháng sinh vì không sốt :: Chỉ định kháng sinh dựa vào đàm mủ, không dựa vào sốt.
+- Prednisone 40 mg/ngày trong 14 ngày rồi giảm liều dần :: 5 ngày hiệu quả tương đương mà ít tác dụng phụ hơn.
+- Nhập viện dùng ceftazidime và amikacin tĩnh mạch :: Không có dấu hiệu nặng hay yếu tố nguy cơ Pseudomonas.
+! Đàm mủ là chìa khóa quyết định kháng sinh trong đợt cấp COPD.
+?E2.3T
+Phát biểu nào về corticosteroid hít (ICS) trong COPD là ĐÚNG?
++ Bạch cầu ái toan máu < 100/µL dự báo ICS ít hiệu quả :: Đây là ngưỡng dưới để tránh ICS; ≥ 300/µL là ngưỡng hưởng lợi nhiều nhất.
+- ICS đơn trị là lựa chọn đầu tay cho COPD nhóm E :: ICS không dùng đơn độc trong COPD; nhóm E khởi đầu LABA + LAMA ± ICS.
+- ICS làm giảm nguy cơ viêm phổi :: Ngược lại, ICS làm tăng nguy cơ viêm phổi.
+- Tiền sử lao phổi là một chỉ định ưu tiên dùng ICS :: Tiền sử lao là yếu tố nên tránh ICS.
+! ICS trong COPD: luôn đi kèm LABA + LAMA, luôn nhìn ái toan.
+?E3.4
+Bệnh nhân nam 58 tuổi, hút thuốc 30 gói-năm, ho đàm buổi sáng và khó thở khi leo dốc 2 năm. Hô hấp ký: trước giãn phế quản FEV1/FVC 0,66, FEV1 72%; sau 400 µg salbutamol FEV1/FVC 0,74, FEV1 88% (tăng 420 mL). X-quang ngực bình thường. Ông có viêm mũi dị ứng từ nhỏ, hay khò khè về đêm. Kết luận nào hợp lý nhất?
++ Chưa đủ tiêu chuẩn COPD, nghĩ hen nhiều hơn :: Sau giãn phế quản FEV1/FVC đã ≥ 0,7; tăng ≥ 12% và ≥ 200 mL cùng cơ địa dị ứng, khò khè đêm ủng hộ hen.
+- COPD GOLD 2 nhóm B, khởi trị LAMA phối hợp LABA :: Chẩn đoán COPD cần FEV1/FVC < 0,7 sau thuốc giãn phế quản.
+- COPD nhóm E, khởi trị bộ ba ICS-LABA-LAMA :: Không có tắc nghẽn cố định và không có đợt cấp.
+- Hô hấp ký bình thường, không cần điều trị :: Có hội chứng tắc nghẽn hồi phục rõ kèm triệu chứng.
+! Con số chẩn đoán COPD luôn lấy ở cột "sau test giãn phế quản".
+?E4.3T
+Can thiệp nào KHÔNG được chứng minh cải thiện sống còn ở bệnh nhân COPD (theo GOLD 2023 và giáo trình PNT)?
++ Montelukast uống mỗi ngày :: Kháng leukotriene chưa đủ bằng chứng trong COPD, không cải thiện tử vong.
+- Cai thuốc lá :: Can thiệp quan trọng nhất, giảm tử vong và làm chậm suy giảm FEV1.
+- Oxy dài hạn khi PaO2 ≤ 55 mmHg :: Giảm tử vong ở bệnh nhân giảm oxy máu mạn nặng.
+- Phục hồi chức năng hô hấp sau đợt cấp nhập viện :: Có bằng chứng giảm tử vong và tái nhập viện.
+! Sống lâu hơn nhờ: bỏ thuốc lá, oxy đúng chỉ định, bộ ba, phục hồi chức năng, NIV, giảm thể tích phổi chọn lọc.
+?E1.5
+Bệnh nhân nữ 72 tuổi, COPD GOLD 4, nhập viện vì đợt cấp, đã dùng khí dung, corticoid, ceftriaxone và BiPAP 2 giờ. Hiện vật vã, không hợp tác mask, đàm nhiều không khạc được. HA 82/50 mmHg dù đã bù 500 mL dịch, mạch 128. Khí máu trước BiPAP: pH 7,26, PaCO2 70; sau 2 giờ: pH 7,17, PaCO2 88, PaO2 52 với FiO2 50%. Người nhà mong muốn điều trị tích cực. Quyết định nào đúng nhất?
++ Ngưng NIV, đặt nội khí quản và dùng vận mạch :: NIV thất bại (pH giảm, PaCO2 tăng), kèm huyết động không ổn và không bảo vệ được đường thở là chỉ định thở máy xâm lấn.
+- Tiếp tục BiPAP, tăng áp lực và đánh giá lại sau 6 giờ :: Trì hoãn đặt nội khí quản khi NIV đã thất bại làm tăng tử vong.
+- Cho an thần midazolam để hợp tác với mask :: An thần khi chưa kiểm soát đường thở gây ngưng thở.
+- Chuyển sang oxy mũi dòng cao và theo dõi khí máu mỗi giờ :: Không giải quyết được suy bơm hô hấp với pH 7,17 và tụt huyết áp.
+! Đánh giá NIV sau 1–2 giờ: pH không cải thiện thì chuyển thở máy xâm lấn sớm.
+
+#ID hen
+#GROUP hohap
+#TITLE Hen phế quản
+#PNT Điều trị Nội khoa, bài 2 (tr. 32–45); Triệu chứng & Bệnh học Tập 1, bài 9 (tr. 212–229)
+#FA Step 2 CK 11e, chương Pulmonary, PDF tr. 878–881
+#YDS Điều trị bệnh Nội khoa 2023, bài 16 và 20; Chẩn đoán bệnh Nội khoa 2023, bài 8
+== OVERVIEW
+## Bản chất bệnh
+- Viêm mạn đường thở, tăng đáp ứng phế quản gây **tắc nghẽn hồi phục, thay đổi theo thời gian**: khò khè, khó thở, nặng ngực, ho; thường nặng về **đêm và gần sáng**.
+- Yếu tố khởi phát: dị nguyên, nhiễm siêu vi, khí lạnh, gắng sức, **aspirin/NSAID, chẹn beta**, stress. **Tam chứng Samter**: hen + polyp mũi + nhạy cảm aspirin.
+## Chẩn đoán
+- Hô hấp ký: FEV1/FVC giảm và **test giãn phế quản dương tính: FEV1 tăng ≥ 12% và ≥ 200 mL**.
+- Ngoài cơn hô hấp ký có thể bình thường: làm **test methacholine** (dương tính khi FEV1 giảm ≥ 20%), nhạy nhưng không đặc hiệu, giúp loại trừ hen.
+## Đánh giá kiểm soát (4 câu hỏi, 4 tuần qua)
+- Triệu chứng ban ngày > 2 lần/tuần? Thức giấc về đêm? Dùng thuốc cắt cơn > 2 lần/tuần? Giới hạn hoạt động?
+- 0 câu "có": kiểm soát tốt. 1–2: một phần. 3–4: không kiểm soát.
+## Điều trị kiểm soát (GINA)
+- Nguyên tắc: ==mọi bệnh nhân hen đều cần ICS==, không dùng SABA đơn độc. Đánh giá lại mỗi khoảng 3 tháng để lên hoặc xuống bậc.
+| Bậc | Hướng ưu tiên (cắt cơn bằng ICS-formoterol liều thấp) |
+| 1–2 | ICS-formoterol liều thấp khi cần |
+| 3 | Duy trì ICS-formoterol liều thấp |
+| 4 | Duy trì ICS-formoterol liều trung bình |
+| 5 | Thêm LAMA, đánh giá kiểu hình, cân nhắc sinh học (kháng IgE, IL-5/5R, IL-4R, TSLP) |
+- Trước khi lên bậc luôn kiểm tra: **kỹ thuật hít, tuân thủ, yếu tố khởi phát, bệnh đồng mắc** (viêm mũi, GERD, béo phì).
+## Cơn hen cấp
+| | Nhẹ – trung bình | Nặng | Đe dọa tính mạng |
+| Nói | Cả câu | Từng từ | Không nói được |
+| Tri giác | Bình thường, thích ngồi | Kích thích, ngồi chồm ra trước | Lơ mơ, lú lẫn |
+| Mạch | 100–120 | > 120 | Có thể chậm |
+| SpO2 khí trời | 90–95% | < 90% | Rất thấp |
+| PEF | > 50% | ≤ 50% | Không đo được |
+| Phổi | Khò khè | Khò khè lan tỏa | **Phổi câm** |
+- Xử trí: oxy đích **SpO2 93–95%** (thai kỳ, bệnh tim: ≥ 95%); **SABA lặp lại mỗi 20 phút trong giờ đầu**; **corticoid toàn thân sớm trong giờ đầu** (prednisone 40–50 mg/ngày, 5–7 ngày); cơn nặng thêm **ipratropium**.
+- **Magnesium sulfate 2 g truyền tĩnh mạch trong 20 phút** khi cơn nặng không đáp ứng.
+- Epinephrine tiêm bắp chỉ khi có phản vệ, phù mạch; kháng sinh chỉ khi có bằng chứng nhiễm khuẩn.
+- Phổi câm, lơ mơ, PaCO2 tăng: đặt nội khí quản, chuyển hồi sức.
+## Xuất viện
+- Bắt đầu hoặc tăng ICS, prednisone đủ 5–7 ngày, kế hoạch hành động, dạy hít, hẹn tái khám trong vòng 1 tuần.
+>> Khí máu trong cơn hen: ban đầu **PaCO2 giảm** (kiềm hô hấp). PaCO2 "bình thường" ở người thở 34 lần/phút = **sắp kiệt sức**.
+~~ PNT và First Aid thống nhất: ICS cho mọi mức độ hen, SABA + ipratropium + magnesium trong cơn nặng. PNT nhắc aminophylline và terbutaline tiêm dưới da như lựa chọn thận trọng; First Aid không dùng thường quy.
+## Mới: bảng liều ICS và lưu ý theo GINA 2022
+| ICS (µg/ngày, người lớn) | Thấp | Trung bình | Cao |
+| Budesonide bột khô | 200–400 | > 400–800 | > 800 |
+| Fluticasone propionate | 100–250 | > 250–500 | > 500 |
+| Fluticasone furoate | 100 | 100 | 200 |
+- **Có đợt cấp trong năm qua**: ICS-formoterol vừa ngừa vừa cắt cơn giảm đợt cấp tốt hơn ICS-LABA duy trì + SABA.
+- Kiểm soát tốt **≥ 3 tháng** mới xuống bậc, không cắt hẳn ICS.
+## Mới: phản vệ theo Thông tư 51/2017 (dễ nhầm với cơn hen nặng)
+| Độ | Biểu hiện |
+| I | Chỉ ở da: mày đay, ngứa, phù mạch |
+| II | ≥ 2 cơ quan: thêm khó thở, khàn tiếng, đau bụng, nôn; huyết áp **chưa tụt** |
+| III | Tiếng rít, tím, **sốc**, rối loạn ý thức |
+| IV | Ngừng tuần hoàn, ngừng hô hấp |
+- ==Từ độ II trở lên: adrenaline tiêm bắp ngay==, người lớn **0,5–1 mg**, nhắc lại mỗi **3–5 phút** tới khi mạch, huyết áp ổn. Không đợi corticoid hay kháng histamine.
+- Tiêm bắp 2–3 lần vẫn tụt: bù nhanh NaCl 0,9% 1–2 L và chuyển adrenaline tĩnh mạch. Theo dõi ít nhất **24 giờ**.
+== CORE
+- Test giãn phế quản dương tính: **FEV1 tăng ≥ 12% VÀ ≥ 200 mL**.
+- Không dùng SABA đơn độc: **mọi hen phải có ICS**. Bậc 1–2: ICS-formoterol khi cần.
+- Trước khi lên bậc: **hít đúng chưa, dùng đều chưa, còn yếu tố khởi phát không**.
+- Cơn hen: Oxy 93–95% → SABA mỗi 20 phút → corticoid giờ đầu → ipratropium (nặng) → MgSO4 2 g/20 phút.
+- **PaCO2 bình thường hoặc tăng** trong cơn hen là báo động đặt nội khí quản.
+- **Phổi câm, lơ mơ, mạch chậm** = cơn đe dọa tính mạng.
+- Tam chứng Samter: hen, polyp mũi, nhạy cảm aspirin. Tránh NSAID; montelukast hữu ích.
+- Chẹn beta không chọn lọc (propranolol, timolol nhỏ mắt) có thể gây cơn hen.
+!! Bẫy thi: hết khò khè chưa chắc là khỏe. Hết khò khè + lơ mơ + SpO2 tụt = phổi câm.
+== Q
+?P3
+Chị M., 24 tuổi, 3 tháng nay khò khè, nặng ngực khoảng 3 lần mỗi tháng khi dọn nhà, không thức giấc đêm, chưa từng nhập viện. Hô hấp ký: FEV1 88%, sau salbutamol tăng 14% và 380 mL. Chị xin "một bình xịt để khi mệt thì xịt". Kê toa ban đầu phù hợp nhất?
++ Budesonide-formoterol liều thấp hít khi có triệu chứng :: Triệu chứng dưới 4–5 ngày/tuần, bậc 1–2: ICS-formoterol khi cần vừa cắt cơn vừa kháng viêm, giảm đợt cấp nặng so với SABA đơn độc.
+- Salbutamol khi cần đơn độc, chưa cần thuốc kháng viêm :: SABA đơn độc không kiểm soát viêm, tăng nguy cơ đợt cấp và tử vong; GINA đã loại bỏ.
+- Salmeterol hít hai lần mỗi ngày, không kèm ICS :: LABA đơn độc trong hen chống chỉ định vì tăng tử vong.
+- Prednisone uống 5 mg/ngày duy trì :: Corticoid uống kéo dài chỉ là phương án cuối ở bậc 5.
+! Bất kỳ toa hen nào không có ICS đều là toa chưa đúng.
+?P4
+Nam 19 tuổi, hen từ nhỏ, vào cấp cứu vì khó thở 5 giờ sau cảm cúm. Nói từng từ, ngồi chồm ra trước, mạch 128, nhịp thở 32, HA 130/80, SpO2 88% khí trời, khò khè hai thì khắp hai phổi. Sau 3 lần phun salbutamol + ipratropium cách nhau 20 phút, methylprednisolone 40 mg tĩnh mạch và oxy, PEF tăng từ 35% lên 42%, SpO2 92% với oxy 5 L/phút, vẫn tỉnh. Thuốc nên thêm tiếp theo?
++ Magnesium sulfate 2 g truyền tĩnh mạch :: Cơn hen nặng, FEV1/PEF còn thấp và giảm oxy dai dẳng sau điều trị đầu; magnesium giãn cơ trơn và giảm nhập viện.
+- Amoxicillin-clavulanate tĩnh mạch phủ bội nhiễm :: Khởi phát do siêu vi, không có đàm mủ hay thâm nhiễm; kháng sinh không có vai trò.
+- Montelukast 10 mg uống :: Không có vai trò trong cơn cấp.
+- Diazepam 10 mg tĩnh mạch để bớt bồn chồn :: An thần chống chỉ định trong cơn hen vì ức chế hô hấp; bồn chồn là do thiếu oxy.
+! Sau SABA, SAMA, corticoid mà vẫn nặng: magnesium 2 g trong 20 phút.
+?P5
+Nữ 30 tuổi vào vì cơn hen. Lúc vào: nhịp thở 36, khò khè to, pH 7,48; PaCO2 30 mmHg; PaO2 68 mmHg. Sau 90 phút điều trị tích cực: nhịp thở 20, gần như không còn nghe khò khè, bệnh nhân lơ mơ, vã mồ hôi; pH 7,33; PaCO2 48 mmHg; PaO2 58 mmHg với oxy 40%. Đánh giá nào đúng nhất?
++ Suy hô hấp do kiệt cơ, phổi câm; chuẩn bị đặt nội khí quản ngay :: PaCO2 từ thấp thành cao, tri giác giảm, mất khò khè vì không còn luồng khí: cơn hen đe dọa tính mạng.
+- Cơn hen cải thiện vì nhịp thở và khò khè giảm; giảm liều khí dung :: Tri giác xấu đi và PaCO2 tăng ngược hẳn với cải thiện.
+- Toan chuyển hóa do salbutamol; ngưng salbutamol, truyền bicarbonate :: PaCO2 tăng cho thấy toan hô hấp; bicarbonate làm tăng CO2.
+- Cơn hoảng loạn; trấn an và cho alprazolam :: Hoảng loạn gây tăng thông khí với PaCO2 giảm và oxy máu bình thường.
+! So sánh khí máu theo thời gian: PaCO2 đi từ 30 lên 40 đã là tín hiệu xấu.
+?P4
+Anh D., 35 tuổi, hen bậc 3, đang dùng budesonide-formoterol liều thấp 2 lần/ngày. Bốn tuần qua thức giấc vì ho 2 lần/tuần, dùng thêm thuốc cắt cơn 4 lần/tuần. Anh cho biết thường quên cữ tối, và khi thực hành thì xịt trước rồi mới hít nhanh. Bước xử trí đầu tiên?
++ Chỉnh kỹ thuật hít và tuân thủ rồi đánh giá lại :: Nguyên nhân thường gặp nhất của hen không kiểm soát; phải sửa trước khi tăng bậc.
+- Tăng lên bậc 4 với ICS-formoterol liều trung bình :: Tăng thuốc khi hít sai chỉ tăng chi phí và tác dụng phụ.
+- Thêm tiotropium dạng phun sương vào phác đồ hiện tại :: Dành cho bậc 5 hoặc hen còn triệu chứng dù đã tối ưu.
+- Chuyển khám để tiêm omalizumab :: Thuốc sinh học chỉ cho hen nặng thật sự sau khi loại trừ hít sai, kém tuân thủ.
+! "Khó kiểm soát" khác "hen nặng": loại trừ kỹ thuật và tuân thủ trước.
+?P5
+Nữ 41 tuổi, hen nhiều năm kèm nghẹt mũi mạn, đã mổ polyp mũi 2 lần. Hai giờ trước uống thuốc giảm đau đầu mua ở nhà thuốc, sau đó đỏ mặt, chảy mũi, khó thở dữ dội. SpO2 89%, khò khè lan tỏa, HA 128/76 mmHg, không mề đay, không phù lưỡi. Sau khi qua cơn, tư vấn dài hạn nào đúng nhất?
++ Tránh aspirin và mọi NSAID ức chế COX-1 :: Bệnh hô hấp nặng lên do aspirin (Samter): ức chế COX-1 chuyển acid arachidonic sang leukotriene. Giảm đau bằng paracetamol liều thấp; cân nhắc thêm kháng leukotriene.
+- Chỉ dị ứng với hoạt chất đã uống, có thể đổi sang ibuprofen :: Phản ứng chéo với mọi thuốc ức chế COX-1, không phải dị ứng IgE theo từng hoạt chất.
+- Mang theo epinephrine tiêm vì đây là phản vệ với paracetamol :: Không có tụt huyết áp, mề đay hay phù; bối cảnh polyp mũi gợi ý NSAID.
+- Ngưng ICS vì làm nặng polyp mũi :: ICS là nền tảng điều trị hen; corticoid xịt mũi còn giúp giảm polyp.
+! Hen + polyp mũi: luôn hỏi về aspirin và NSAID.
+?E1.3T
+Tiêu chuẩn nào xác định test giãn phế quản dương tính ở người lớn?
++ FEV1 tăng ≥ 12% và ≥ 200 mL :: Cần đạt cả hai điều kiện để tránh dương giả khi FEV1 nền thấp.
+- FEV1/FVC tăng từ dưới 0,7 lên trên 0,7 :: Tỷ số này để xác định tắc nghẽn, không phải tiêu chuẩn đáp ứng thuốc.
+- PEF tăng ≥ 5% :: Quá thấp, nằm trong dao động bình thường.
+- FEV1 giảm ≥ 20% sau khi hít methacholine :: Đây là tiêu chuẩn test kích thích methacholine dương tính.
+! 12% và 200 mL đi thành cặp.
+?E2.4
+Nam 22 tuổi, ho khan và nặng ngực sau chơi thể thao và về đêm trong 6 tháng. Khám ngoài cơn bình thường. Hô hấp ký: FEV1/FVC 0,82, FEV1 98%, không thay đổi sau salbutamol. X-quang ngực bình thường. Tiền sử viêm mũi dị ứng, mẹ bị hen; không hút thuốc, không ợ nóng. SpO2 99%, nhịp thở 16, phổi trong. Ái toan máu 480/µL. Bước chẩn đoán tiếp theo phù hợp nhất?
++ Test kích thích methacholine :: Hô hấp ký ngoài cơn bình thường không loại trừ hen; test này nhạy cao, âm tính giúp loại trừ.
+- Chụp CT ngực độ phân giải cao :: Không có dấu hiệu bệnh nhu mô; CT không chẩn đoán hen.
+- Kết luận ho do tâm lý và trấn an :: Triệu chứng về đêm và sau gắng sức rất gợi ý hen, cần thăm dò tiếp.
+- Nội soi phế quản và rửa phế nang :: Xâm lấn, không phù hợp khi khả năng hen cao.
+! Hô hấp ký bình thường mà vẫn nghi hen: methacholine.
+?E3.4
+Nữ 27 tuổi, thai 24 tuần, hen kiểm soát bằng budesonide-formoterol nhưng tự ngưng 3 tuần vì sợ hại con. Nay khó thở, nói từng cụm từ, nhịp thở 28, mạch 118, SpO2 92% khí trời, khò khè lan tỏa. Tỉnh, vã mồ hôi nhẹ, HA 118/72, co kéo cơ gian sườn, tim thai 148 lần/phút. PEF 52% trị số tốt nhất. Khí máu: pH 7,46; PaCO2 30; PaO2 68. Xử trí đúng nhất?
++ Oxy, SABA lặp lại và corticoid toàn thân như người không mang thai :: Thiếu oxy của mẹ nguy hiểm cho thai hơn thuốc; mục tiêu SpO2 thai phụ cao hơn. Giữ SpO2 ≥ 95%, sau cơn dùng lại ICS-formoterol.
+- Chỉ dùng SABA và oxy, tránh corticoid toàn thân vì nguy cơ thai nhi :: Trì hoãn corticoid làm tăng nguy cơ cơn nặng, thiếu oxy thai.
+- Oxy giữ SpO2 88–92%, thêm aminophylline truyền tĩnh mạch :: Đây là mục tiêu của COPD, quá thấp cho thai phụ.
+- Mổ lấy thai cấp cứu :: Không có chỉ định sản khoa; điều trị hen cho mẹ là điều trị cho thai.
+! Hen thai kỳ: điều trị như bình thường, oxy cao hơn (≥ 95%).
+?E4.4
+Nam 48 tuổi, hen kiểm soát tốt nhiều năm, 2 tuần nay cơn khò khè xuất hiện mỗi ngày. Không sốt, không nuôi thú, không đổi chỗ ở. Ông vừa được chẩn đoán tăng nhãn áp góc mở và nhỏ mắt timolol 0,5% ngày hai lần từ 15 ngày trước. Xử trí hợp lý nhất?
++ Liên hệ bác sĩ mắt đổi timolol sang nhóm khác :: Chẹn beta không chọn lọc dạng nhỏ mắt hấp thu toàn thân, gây co thắt phế quản.
+- Tăng ICS lên liều cao và tiếp tục timolol :: Không loại bỏ nguyên nhân, cơn sẽ tiếp diễn.
+- Kê azithromycin 5 ngày :: Không có dấu hiệu nhiễm khuẩn.
+- Xét nghiệm IgE và chích giải mẫn cảm dị nguyên :: Mối liên quan thời gian với thuốc đã rõ.
+! Hen đột ngột mất kiểm soát: rà lại toa thuốc, kể cả thuốc nhỏ mắt.
+?E3.3T
+Trong cơn hen cấp ở người lớn, biện pháp nào KHÔNG được chỉ định thường quy?
++ Kháng sinh phổ rộng :: Đa số đợt cấp do siêu vi hoặc dị nguyên; kháng sinh chỉ khi có bằng chứng nhiễm khuẩn (sốt, đàm mủ, thâm nhiễm).
+- SABA hít lặp lại :: Nền tảng cắt cơn trong giờ đầu.
+- Corticoid toàn thân :: Cho sớm trong giờ đầu ở hầu hết cơn trung bình đến nặng.
+- Oxy giữ SpO2 93–95% :: Là biện pháp hỗ trợ chuẩn.
+! Cơn hen: oxy, SABA, corticoid. Kháng sinh là ngoại lệ.

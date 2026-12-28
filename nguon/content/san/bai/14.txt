@@ -1,0 +1,120 @@
+id: 14
+title: Nhau tiền đạo
+part: 2
+src: Giáo trình bài 14
+lead: Ra máu đỏ tươi không đau trong nửa sau thai kỳ: siêu âm trước, không khám tay.
+%% learn
+## Định nghĩa và phân loại
+- **Nhau tiền đạo (NTĐ):** nhau **che** lỗ trong cổ tử cung, một phần (bán trung tâm) hoặc toàn bộ (trung tâm).
+- **Nhau bám thấp:** mép nhau không che nhưng cách lỗ trong **< 2 cm**. **Bám mép:** mép nhau sát lỗ trong.
+- Chỉ chẩn đoán NTĐ khi thai **> 28 tuần** vì đa số "di chuyển" lên khi đoạn dưới thành lập (5 mm ở tuần 20 lên 50 mm cuối thai kỳ).
+## Tần suất và nguy cơ
+Khoảng **4/1.000** ca sinh; gây **15–20%** xuất huyết trước sinh.
+**Yếu tố nguy cơ:** **vết mổ lấy thai cũ**, nạo hút thai nhiều lần, > 35 tuổi, đa sản, đa thai, hút thuốc (gấp 2), hỗ trợ sinh sản, tiền căn NTĐ.
+## Lâm sàng
+| Cơ năng | Thực thể |
+| Ra máu **đỏ tươi, đột ngột, không đau** | Tử cung **mềm** |
+| Tự cầm rồi **tái phát, lần sau nhiều hơn** | Ngôi bất thường (ngang, mông), đầu cao |
+| 1/3 trước 30 tuần, 1/3 lúc 30–36, 1/3 sau 36 | Tim thai thường tốt lúc đầu |
+| | Sốc **tương xứng** với máu ra ngoài |
+! **Không khám âm đạo bằng tay** khi ra huyết chưa rõ vị trí nhau. Đặt mỏ vịt nhẹ để loại nguyên nhân tại chỗ.
+Rối loạn đông máu hiếm (thromboplastin thoát ra ngoài qua cổ tử cung).
+## Siêu âm
+- Độ chính xác khoảng 96–98%. **Siêu âm ngả âm đạo an toàn và chính xác nhất**, nhất là nhau mặt sau.
+- Có vết mổ cũ + nhau mặt trước → **khảo sát nhau cài răng lược** bằng Doppler màu ± MRI.
+> Mép nhau ở đáy không loại trừ NTĐ: nhau trải rộng có thể lan tới lỗ trong.
+## Phân biệt
+| | **Nhau tiền đạo** | **Nhau bong non** | **Vỡ tử cung** | **Mạch máu tiền đạo** |
+| Đau | Không | Dữ dội, liên tục | Đau chói rồi giảm | Không |
+| Máu | Đỏ tươi | Đen, loãng, không đông | Ít–nhiều | Ít, lúc **vỡ ối** |
+| Tử cung | Mềm | **Cứng như gỗ** | Mất bờ cong | Mềm |
+| Tim thai | Thường tốt | Suy/mất sớm | Mất | **Suy rất nhanh** |
+| Sốc | Tương xứng | Không tương xứng | Nặng | Mẹ ổn |
+## Xử trí theo 3 yếu tố: máu mất, tuổi thai, chuyển dạ
+| Mất máu | Dấu hiệu | Hướng |
+| Nhẹ | Thấm băng, sinh hiệu ổn | < 36 tuần: nhập viện, giữ thai, corticoid |
+| Vừa | Vài băng/giờ, mạch nhanh, HA ổn | Hồi sức; ổn: kéo dài; không ổn hoặc ≥ 36 tuần: sinh |
+| **Nặng** | HA tụt, choáng | **Mổ lấy thai cấp cứu, mọi tuổi thai** |
+- Giữ thai: nằm viện, **Hb > 10 g/dL**, chuẩn bị máu, corticoid **24–34 tuần**, MgSO4 bảo vệ não nếu < 32 tuần, anti-D nếu Rh âm.
+- Giảm gò: tránh nhóm đồng vận beta (giãn mạch, tăng chảy máu).
+- NTĐ không biến chứng: sinh **36 – 37 tuần 6 ngày** (ACOG).
+### Đường sinh
+- **Trung tâm, bán trung tâm: mổ lấy thai.** Bám thấp/mép + ngôi đầu, ít máu: có thể thử sinh ngả âm đạo, phá ối cho ngôi chèn nhau.
+- Khi mổ: để nhau **bong tự nhiên**. Nhau mặt trước nhiều mạch: rạch dọc thân.
+- **Vết mổ cũ + NTĐ mặt trước:** chuẩn bị cho **nhau cài răng lược** và khả năng cắt tử cung.
+- Sau sổ nhau dễ **băng huyết** vì đoạn dưới co kém.
+%% core
+- Ra máu **đỏ tươi, không đau, tái phát**, tử cung mềm, ngôi cao/bất thường.
+- **Không khám tay**; chẩn đoán bằng **siêu âm ngả âm đạo**.
+- **Mép nhau < 2 cm** là bám thấp; che lỗ trong là tiền đạo; kết luận sau **28 tuần**.
+- Mất máu nặng: **mổ ngay ở mọi tuổi thai**; nhẹ < 36 tuần: giữ thai, corticoid.
+- Không biến chứng: sinh **36–37+6 tuần**. Trung tâm/bán trung tâm: **mổ lấy thai**.
+- **Vết mổ cũ + nhau mặt trước** = nghĩ nhau cài răng lược.
+%% num
+< 2 cm :: Nhau bám thấp
+> 28 tuần :: Mốc chẩn đoán xác định
+15–20% :: Phần xuất huyết trước sinh do NTĐ
+36–37+6 tuần :: Thời điểm sinh khi không biến chứng
+Hb > 10 g/dL :: Đích khi giữ thai
+40% :: NTĐ giữa thai kỳ còn tồn tại đến cuối thai kỳ
+%% trap
+Ra máu thì khám tay xem cổ tử cung mở chưa. => Khám tay có thể gây xuất huyết ồ ạt. Siêu âm trước.
+Siêu âm ngả âm đạo nguy hiểm trong NTĐ. => An toàn và chính xác hơn ngả bụng.
+Hút máu tự cầm rồi cho về nhà. => Chảy lại nhiều hơn; theo dõi trong viện.
+NTĐ gây rối loạn đông máu như nhau bong non. => Hiếm.
+%% algo
+Ra máu âm đạo sau 20 tuần
+- ABC, hai đường truyền lớn, nhóm máu, CTM, đông máu
+- Tim thai/CTG
+- Siêu âm xác định vị trí nhau trước khi khám âm đạo
+- NTĐ: đánh giá mức máu mất
+- Nặng: hồi sức và mổ
+- Nhẹ/vừa ổn < 36 tuần: nhập viện, corticoid, dự trữ máu
+- ≥ 36 tuần: sinh theo vị trí nhau
+%% ask
+Vì sao nhau tiền đạo dễ băng huyết sau sổ nhau? :: Đoạn dưới không có lớp cơ chéo nên co hồi kém, nhau dễ bám sâu.
+Vì sao nhau tiền đạo thường gây ngôi bất thường? :: Nhau chiếm đoạn dưới, cản ngôi thai bình chỉnh.
+%% quiz
+#4
+Chị M., 34 tuổi, PARA 2012, thai 31 tuần. Đột ngột ra máu đỏ tươi, thấm một băng, không đau bụng, giờ đã ngưng. Mạch 88, HA 115/70, Hb 10,9. Tử cung mềm, ngôi ngang, tim thai 146. Siêu âm: nhau che kín lỗ trong cổ tử cung, bám mặt sau.
+? Xử trí phù hợp nhất?
+- Khám âm đạo đánh giá cổ tử cung, rồi khởi phát chuyển dạ bằng oxytocin
+- Cho về nghỉ ngơi, uống giảm gò, siêu âm lại sau 2 tuần vì đã cầm máu
++ Nhập viện, corticoid, dự trữ máu, giữ Hb > 10, dự kiến mổ 36–37 tuần
+- Mổ lấy thai ngay trong ngày vì nhau tiền đạo trung tâm đã ra máu
+= Mất máu nhẹ, mẹ và thai ổn, 31 tuần: kéo dài thai kỳ trong viện và tiêm corticoid. Máu thường tái phát nhiều hơn nên không cho về. Nhau trung tâm sẽ sinh mổ, nhưng chưa phải lúc này. Khám tay có thể làm tróc nhau thêm.
+#4
+Chị K., 38 tuổi, PARA 2002, hai lần mổ lấy thai. Siêu âm 32 tuần: nhau mặt trước che lỗ trong, mất lớp giảm âm sau nhau, nhiều hồ huyết, mạch máu băng ngang tới bàng quang. Không ra máu.
+? Chẩn đoán và kế hoạch sinh?
+- Nhau bong non mạn với tụ huyết sau nhau; tiêm corticoid và mổ lấy thai ngay trong ngày
+- Nhau bám thấp mặt trước; theo dõi ngoại trú, chờ chuyển dạ tự nhiên và sinh thường đủ tháng
+- Nhau tiền đạo đơn thuần; siêu âm lại sau 6 tuần, mổ lấy thai thường quy lúc 39 tuần
++ Nghi nhau cài răng lược; mổ chủ động 34–36 tuần tại trung tâm lớn, sẵn máu, có thể cắt tử cung
+= Hai vết mổ cũ và nhau tiền đạo mặt trước có nguy cơ cài răng lược rất cao; hồ huyết và mạch máu băng qua bàng quang củng cố chẩn đoán. Mổ chủ động trước khi có chuyển dạ giảm mất máu so với mổ cấp cứu. Không bóc nhau khi đã cài.
+#5
+Chị T., 29 tuổi, thai 28 tuần, ra máu ồ ạt 30 phút, ướt 5 băng. Mạch 132, HA 78/45, da lạnh. Tử cung mềm, tim thai 100. Siêu âm nhanh: nhau tiền đạo trung tâm. Hb 6,8.
+? Quyết định đúng nhất?
+- Giảm gò salbutamol TM để cầm máu, truyền dịch, theo dõi tại khoa sản
++ Hồi sức, truyền máu khối lượng lớn, mổ lấy thai cấp cứu dù 28 tuần
+- Đặt gạc chèn âm đạo, truyền 2 đơn vị máu, siêu âm lại sau 6 giờ
+- Truyền máu, giữ mạch dưới 100 và chờ đủ 48 giờ corticoid rồi mới mổ
+= Sốc mất máu do NTĐ trung tâm: chấm dứt thai kỳ ở mọi tuổi thai để cứu mẹ. Chờ corticoid nguy hiểm tính mạng; có thể tiêm trong khi chuẩn bị mổ. Đồng vận beta làm giãn mạch, chảy máu nặng hơn. Gọi Nhi hồi sức trẻ cực non.
+#4
+Chị V., 26 tuổi, thai 39 tuần, đang chuyển dạ. Ngay khi ối vỡ có ra khoảng 40 mL máu đỏ. Mẹ mạch 82, HA 120/75, không đau tăng, tử cung mềm giữa cơn. CTG: nhịp giảm sâu kéo dài còn 70.
+? Chẩn đoán có khả năng nhất và xử trí?
+- Nhau tiền đạo bám mép, nằm nghiêng trái theo dõi
++ Vỡ mạch máu tiền đạo, mổ lấy thai tối khẩn
+- Ra nhầy hồng khi cổ mở nhanh, tăng oxytocin
+- Nhau bong non thể nhẹ, bấm ối và tăng co
+= Máu ít, ngay lúc vỡ ối, mẹ ổn mà thai suy rất nhanh: máu chảy là máu của thai (thai đủ tháng chỉ có khoảng 250–300 mL). Phải lấy thai trong vài phút. Nhau bong non có đau và tử cung cứng.
+#3
+Khám thai 20 tuần: siêu âm thấy mép nhau cách lỗ trong 1,2 cm, mặt sau, không ra máu, chưa từng mổ.
+? Tư vấn phù hợp?
++ Nhiều khả năng nhau sẽ lên cao; siêu âm lại lúc 32 tuần, dặn dấu ra máu
+- Chẩn đoán nhau tiền đạo, nằm viện đến khi sinh, dự trữ sẵn 2 đơn vị máu
+- Nhau bám thấp không thay đổi nữa, hẹn mổ lấy thai chủ động lúc 36 tuần
+- Khâu cổ tử cung dự phòng và progesterone âm đạo đến 34 tuần
+= Trước 28 tuần chỉ gọi nhau bám thấp. Nhau không che lỗ trong rất hiếm khi còn là tiền đạo lúc đủ tháng. Cần siêu âm lại, đặc biệt nếu có sẹo mổ cũ.
+%% note
+Giáo trình ghi dexamethason 6 mg × 4 liều cách 6 giờ; phác đồ chuẩn (và slide bài 7) là cách 12 giờ.
+Giáo trình ghi Hb phải giữ "> 10 mg/dL"; đơn vị đúng là g/dL.

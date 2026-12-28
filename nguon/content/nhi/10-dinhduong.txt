@@ -1,0 +1,642 @@
+#ID h81
+#GROUP dinhduong
+#TITLE Sự phát triển thể chất và tâm thần vận động
+#PNT Nhi khoa PNT tập 2, bài 81 (tr. 631–647)
+== OVERVIEW
+## Con số thể chất cần nhớ
+| Tuổi | Cân nặng | Chiều dài | Vòng đầu |
+| Sinh | 3 kg (sụt **≤ 10%** tuần đầu, lấy lại lúc 10–14 ngày) | 48–50 cm | **34–35 cm** |
+| **4–6 tháng** | **Gấp đôi** | | 6 tháng: 43–44 cm |
+| **12 tháng** | **Gấp ba** | **75 cm** | 46–47 cm |
+| 2 tuổi | Gấp bốn (12 kg) | 85–87 cm | |
+| 4 tuổi | | **100 cm** | 6 tuổi: gần bằng người lớn |
+- Sau 2 tuổi: mỗi năm tăng **2 kg** và **5–6 cm**.
+- **Thóp sau** đóng 6–8 tuần, **thóp trước** 9–18 tháng. **Răng sữa** 6–8 tháng, đủ 20 lúc 2,5–3 tuổi.
+- **Bất thường**: < −2SD hoặc > +2SD, hoặc **đường cong đi ngang, đi xuống**.
+## Bốn lĩnh vực – mốc "vàng"
+| Tuổi | Vận động thô | Vận động tinh | Ngôn ngữ | Xã hội |
+| **2 tháng** | Ngẩng đầu | Nhìn theo | Gừ gừ | **Cười đáp** |
+| **4 tháng** | Giữ vững đầu, lật | Với đồ | Cười to | |
+| **6 tháng** | **Ngồi chống tay** | Chuyền tay | Bập bẹ | Lạ người |
+| **9 tháng** | Bò, vịn đứng | Kẹp ngón (9–12) | "Baba, mama" | Ú òa |
+| **12 tháng** | **Đi vịn, đi vài bước** | Bỏ vào, lấy ra | **1 từ có nghĩa** | Vẫy tay |
+| **18 tháng** | Chạy | Chồng 3–4 khối | **10–15 từ** | Chỉ tay khoe |
+| **24 tháng** | Lên cầu thang | Chồng 6 khối, vẽ đường thẳng | **Câu 2 từ** | Chơi cạnh bạn |
+| **3 tuổi** | **Xe 3 bánh** | **Vẽ vòng tròn** | Câu 3 từ, người lạ hiểu 75% | |
+| **4 tuổi** | Nhảy lò cò | Vẽ chữ thập, hình vuông | Kể chuyện | Chơi hợp tác |
+- Sinh non: tính **tuổi hiệu chỉnh** đến 2 tuổi.
+## Dấu đỏ: gửi đánh giá ngay
+- **Không cười lúc 3 tháng; không giữ đầu 4 tháng; không ngồi 9 tháng; không đi 18 tháng; không từ nào 16 tháng; không câu 2 từ lúc 24 tháng**; **thuận tay trước 12–18 tháng** (yếu nửa người); **mất kỹ năng đã có ở mọi tuổi**.
+- **Chậm nói: thử thính lực trước**. Không giao tiếp mắt, không chỉ tay, lặp lại: **tự kỷ** → **M-CHAT-R lúc 18 và 24 tháng**.
+## Phản xạ nguyên phát
+- **Moro** mất lúc 4–6 tháng; còn sau 6 tháng: bại não. Moro **một bên**: liệt đám rối, gãy xương đòn.
+>> "**1 tuổi 1 từ, 2 tuổi 2 từ, 3 tuổi 3 từ và xe 3 bánh**."
+!! **Mất kỹ năng** không bao giờ là bình thường.
+== CORE
+- Cân gấp đôi **4–6 tháng**, gấp ba **1 tuổi**.
+- Cao 1 tuổi 75 cm, 4 tuổi 100 cm.
+- Vòng đầu sinh 34–35 cm.
+- Cười 2 tháng, ngồi 6–8 tháng, đi 12–15 tháng.
+- 1 từ lúc 12 tháng, câu 2 từ lúc 24 tháng.
+- Không đi 18 tháng: đánh giá.
+- Chậm nói: **thính lực** trước.
+- Thuận tay sớm: yếu nửa người.
+- M-CHAT 18 và 24 tháng.
+- Non tháng: tuổi hiệu chỉnh đến 2 tuổi.
+!! Bẫy thi: nhìn **đường cong** quan trọng hơn một điểm; trẻ nhỏ con nhưng song song đường cong thường bình thường.
+== Q
+?P3
+Bé 12 tháng, sinh 3 kg. Nay đi vịn, nói "ba" có nghĩa, vẫy tay, 9,2 kg, dài 75 cm. Đánh giá?
++ Bình thường về thể chất và tâm vận :: Gấp ba cân sinh, đủ mốc 12 tháng.
+- Chậm vận động vì chưa tự đi vững được :: Đến 15–18 tháng mới lo.
+- Chậm nói vì chưa nói được câu hai từ :: Mốc 24 tháng.
+- Suy dinh dưỡng vì chưa đạt đủ 12 kg :: 12 kg là mốc 2 tuổi.
+! 1 tuổi: gấp ba cân, một từ.
+?P4
+Bé 22 tháng chưa nói từ nào, nhìn mắt, chỉ đồ, chơi bắt chước tốt, vận động bình thường. Từng viêm màng não mủ lúc 8 tháng. Xét nghiệm đầu tiên?
++ Đo thính lực :: Điếc sau viêm màng não làm chậm nói.
+- Điện não đồ khi ngủ :: Không có cơn co giật.
+- M-CHAT rồi trị liệu tự kỷ :: Giao tiếp xã hội tốt.
+- Cắt thắng lưỡi ngay :: Không gây chậm nói hoàn toàn.
+! Chưa nghe thì chưa nói.
+?P5
+Bé trai 19 tháng từng nói 10 từ, 3 tháng nay không nói nữa, gọi tên không quay lại, không chỉ tay, xếp xe thành hàng, thính lực bình thường. Bà nội nói "con trai chậm nói là thường". Việc đúng?
++ Gửi đánh giá tự kỷ và can thiệp sớm ngay :: Mất kỹ năng là dấu đỏ tuyệt đối.
+- Chờ đến 3 tuổi rồi mới đi khám chuyên khoa :: Mất giai đoạn vàng.
+- Cho học thêm video tiếng Anh mỗi ngày ở nhà :: Màn hình làm nặng thêm.
+- Uống thuốc bổ não trong ba tháng rồi xem lại :: Không có bằng chứng.
+! Đã có rồi mất: đi ngay hôm nay.
+?P4
+Bé 9 tháng luôn với đồ bằng tay phải, tay trái nắm chặt, bò lệch, phản xạ gối trái tăng. Nghĩ đến?
++ Yếu nửa người trái do tổn thương não :: Thuận tay trước 12–18 tháng là bất thường.
+- Thuận tay phải sớm vì bé thông minh hơn :: Diễn giải sai nguy hiểm.
+- Trật khớp vai trái bẩm sinh đơn thuần :: Không tăng phản xạ.
+- Chậm phát triển sinh lý, chờ 18 tháng :: Có dấu thần kinh khu trú.
+! Thuận tay sớm: tay kia yếu.
+?P5
+Bé sinh 28 tuần (sớm 12 tuần), nay 9 tháng tuổi thật: ngồi chống tay, chuyền đồ, bập bẹ, chưa bò. Đánh giá?
++ Phù hợp với tuổi hiệu chỉnh 6 tháng :: Trừ 3 tháng sinh non.
+- Chậm phát triển nặng, cần chụp MRI não :: Quên hiệu chỉnh tuổi.
+- Chậm vận động do cho mang tã quá nhiều :: Không có căn cứ.
+- Phát triển vượt mức so với tuổi hiệu chỉnh :: Đúng mốc, không vượt.
+! Non tháng: trừ phần sinh sớm.
+?E2.3T
+Trẻ bình thường tăng gấp ba cân nặng lúc sinh vào khoảng tuổi nào?
++ 12 tháng :: Gấp đôi lúc 4–6 tháng.
+- 6 tháng :: Mới gấp đôi.
+- 24 tháng :: Khoảng gấp bốn.
+- 36 tháng :: Hơn gấp bốn.
+! 6 đôi, 12 ba, 24 bốn.
+?E3.4
+Mốc nào ở trẻ 3 tuổi là bình thường?
++ Đạp xe ba bánh, vẽ được vòng tròn :: Mốc 3 tuổi.
+- Nhảy dây, viết được tên của mình :: Khoảng 5–6 tuổi.
+- Mới biết đi vịn, nói một từ :: Mốc 12 tháng.
+- Vẽ hình tam giác, tự buộc dây giày :: Khoảng 5 tuổi trở lên.
+! Ba tuổi: xe ba bánh, hình tròn.
+?E4.4
+Trẻ sơ sinh 4,3 kg sinh khó do kẹt vai. Phản xạ Moro tay phải không có, tay phải xoay trong, duỗi, bàn tay còn nắm. Tổn thương?
++ Liệt đám rối cánh tay C5–C6 :: Liệt Erb, tư thế "nhận tiền boa".
+- Xuất huyết não bán cầu phải :: Yếu bên trái, không khu trú vậy.
+- Bại não thể liệt cứng hai bên :: Không biểu hiện một bên lúc mới sinh.
+- Liệt Klumpke C8–T1 đơn thuần :: Mất nắm bàn tay.
+! Kẹt vai, Moro một bên: Erb.
+?E5.5
+Bé 5 tháng, vòng đầu theo bách phân vị 50 lúc sinh, 75 lúc 2 tháng, 97 lúc này; cân nặng và chiều dài vẫn bách phân vị 50, thóp căng, mắt nhìn xuống. Bước tiếp?
++ Siêu âm não qua thóp, nghĩ não úng thủy :: Vòng đầu vượt đường, dấu mặt trời lặn.
+- Trấn an vì bách phân vị 97 vẫn còn trong giới hạn :: Đường cong đang vượt kênh.
+- Bổ sung vitamin D vì thóp chưa đóng lúc 5 tháng :: Thóp đóng 9–18 tháng.
+- Đo lại sau sáu tháng nữa để có đủ dữ liệu vẽ :: Trễ.
+! Nhìn đường đi, không nhìn một điểm.
+
+#ID h82
+#GROUP dinhduong
+#TITLE Nuôi con bằng sữa mẹ
+#PNT Nhi khoa PNT tập 2, bài 82 (tr. 648–667)
+== OVERVIEW
+## Khuyến cáo
+- **Da kề da, bú trong giờ đầu** (30–60 phút). **Bú mẹ hoàn toàn 6 tháng đầu** (không nước, không gì khác ngoài thuốc, vitamin). **Tiếp tục đến 24 tháng** cùng ăn dặm.
+| | **Sữa non (3–5 ngày đầu)** | **Sữa trưởng thành** |
+| Màu, lượng | Vàng, sánh, ít | Trắng, nhiều |
+| Giàu | **Đạm, IgA, bạch cầu, vitamin A** | **Lactose, béo** |
+- **Sữa đầu** trong, nhiều nước, đường; **sữa cuối** đục, **nhiều béo** → **bú cạn một bên** rồi sang bên kia.
+- So với sữa bò: đạm ít hơn nhưng **whey/casein 60/40** dễ tiêu, nhiều **lactose, DHA**; sắt ít nhưng **hấp thu 50%**. **Nghèo vitamin D, K** → bổ sung **vitamin D 400 IU/ngày**, tiêm **vitamin K** lúc sinh.
+## Hai hormone
+- **Prolactin** – **tạo** sữa: tăng khi **bé mút**, **ban đêm**. **Oxytocin** – **phun** sữa: tăng khi mẹ nghĩ về con, thoải mái; giảm khi **đau, lo**. Càng bú càng nhiều sữa.
+## Dấu hiệu đủ sữa
+- **Tiểu ≥ 6 tã/ngày** (từ ngày 5–6), lấy lại cân lúc sinh trước 2 tuần, tăng **≥ 20–30 g/ngày**, bú 8–12 cữ, bú xong thư giãn.
+- **Ngậm đúng**: miệng há rộng, môi dưới trề, **cằm chạm vú, quầng vú phía trên lộ nhiều hơn**.
+## Trục trặc và cách gỡ
+| Vấn đề | Xử trí |
+| Nứt núm vú | **Sửa khớp ngậm**, bôi sữa mẹ, vẫn cho bú |
+| Cương tức | Bú, vắt thường xuyên, chườm |
+| **Viêm vú** | **Tiếp tục cho bú**, vắt cạn, kháng sinh (dicloxacillin/cephalexin). Áp-xe: dẫn lưu |
+| "Không đủ sữa" | Bú nhiều hơn, bú đêm, da kề da; xem cân nặng |
+## Khi nào không cho bú?
+- **Galactosemia** (tuyệt đối). Mẹ **HIV**: nơi có sữa thay thế an toàn thì không bú; nếu bú thì phải điều trị ARV, tải lượng không phát hiện. **HTLV**, đang **hóa trị, chất phóng xạ**, ma túy. **Tạm ngưng**: herpes **ở vú**, lao phổi chưa điều trị (vắt sữa cho bú được).
+- **Vẫn bú**: mẹ **viêm gan B, C**, cảm cúm, COVID (đeo khẩu trang), sốt, viêm vú, đa số thuốc thông thường.
+## Bảo quản sữa vắt
+- **Nhiệt độ phòng 4 giờ, ngăn mát 4 ngày, ngăn đông 6 tháng**. Rã đông không cấp đông lại, không lò vi sóng.
+>> "**4 giờ – 4 ngày – 6 tháng**."
+!! Vàng da ở tuần đầu do **bú ít** thì cách chữa là **bú nhiều hơn**, không phải ngưng bú.
+== CORE
+- Bú trong **1 giờ đầu**, hoàn toàn **6 tháng**, đến **24 tháng**.
+- Sữa non: IgA, đạm.
+- Prolactin tạo, oxytocin phun.
+- Đủ sữa: **≥ 6 tã ướt**, tăng 20–30 g/ngày.
+- Vitamin D **400 IU/ngày**.
+- Viêm vú: **vẫn cho bú**.
+- Viêm gan B, C: vẫn bú.
+- **Galactosemia**: cấm bú.
+- Bảo quản 4–4–6.
+- Bú cạn một bên để có sữa béo.
+!! Bẫy thi: mẹ HBsAg dương **vẫn cho bú** sau khi bé đã tiêm HBIG và vắc-xin.
+== Q
+?P3
+Mẹ sinh ngày thứ 5 lo ít sữa. Bé bú 10 cữ/ngày, 7 tã ướt, phân vàng, cân đã ngừng sụt và tăng 25 g/ngày. Tư vấn?
++ Bé đủ sữa, tiếp tục bú mẹ hoàn toàn :: Tã ướt và cân nặng là thước đo.
+- Thêm 2 bình sữa công thức mỗi tối :: Làm giảm tiết sữa mẹ.
+- Uống thuốc kích sữa domperidone :: Không cần.
+- Cho uống thêm nước đường giữa cữ :: Không được trước 6 tháng.
+! Đếm tã, xem cân.
+?P4
+Mẹ cho con bú 3 tuần, sốt 39 °C, vú trái đỏ, đau, cứng một vùng hình nêm, không phập phều. Xử trí?
++ Kháng sinh, tiếp tục cho bú và vắt cạn vú :: Viêm vú, bú giúp thông sữa.
+- Ngưng bú cả hai bên cho đến khi hết sốt :: Dễ thành áp-xe.
+- Rạch dẫn lưu ngay tại phòng khám trong ngày :: Chưa có áp-xe.
+- Bromocriptine để cai sữa trong vòng một tuần :: Không cần thiết.
+! Viêm vú: bú tiếp cho thông.
+?P5
+Bé 6 ngày bú mẹ: ói, vàng da tăng, gan to, đục thủy tinh thể, nhiễm trùng huyết E. coli, chất khử niệu dương, glucose niệu âm. Việc dinh dưỡng phải làm ngay?
++ Ngưng sữa mẹ, dùng sữa đậu nành không lactose :: Galactosemia.
+- Tăng số cữ bú mẹ để bilirubin xuống nhanh :: Nạp thêm galactose, hại gan não.
+- Đổi sang sữa công thức chuẩn từ đạm bò :: Vẫn có lactose.
+- Thêm bột gạo vào sữa mẹ để làm giảm ói :: Không giải quyết.
+! Đục mắt, vàng da, E. coli: cấm galactose.
+?P4
+Bé 4 ngày tuổi vàng da 14 mg/dL, bú mẹ 5 cữ/ngày, sụt 11% cân, 2 tã ướt. Khám tốt. Biện pháp chính?
++ Sửa khớp ngậm, bú 8–12 cữ, theo dõi cân, bilirubin :: Vàng da do bú ít.
+- Ngưng bú mẹ hẳn hai tuần để tìm nguyên nhân :: Không có chỉ định.
+- Cho uống nước đường 5% giữa các cữ bú mẹ :: Làm bé bú ít hơn.
+- Thay máu ngay vì bilirubin đã vượt quá 10 mg :: Chưa tới ngưỡng ở trẻ đủ tháng khỏe.
+! Bú ít thì vàng: cho bú nhiều.
+?P5
+Mẹ đi làm lại, vắt sữa lúc 7 giờ sáng để ở bàn (26 °C), 13 giờ mới cho vào ngăn mát, 6 ngày sau hỏi có dùng được không. Trả lời?
++ Không, vì quá 4 giờ ở phòng và quá 4 ngày :: Quy tắc 4 giờ – 4 ngày – 6 tháng.
+- Được, vì sữa mẹ có kháng thể nên không hỏng :: Vẫn nhiễm khuẩn.
+- Được, nếu đun sôi kỹ bằng lò vi sóng trước :: Nóng không đều, mất chất, không an toàn.
+- Được, nếu trộn chung với sữa mới vắt sáng nay :: Lây nhiễm khuẩn.
+! 4 giờ, 4 ngày, 6 tháng.
+?E6.3T
+Hormone nào làm sữa phun ra khi bé mút?
++ Oxytocin :: Co tế bào cơ biểu mô quanh nang sữa.
+- Prolactin :: Tạo sữa.
+- Estrogen :: Ức chế tiết sữa.
+- Progesterone :: Ức chế tiết sữa trong thai kỳ.
+! Pro tạo, oxy phun.
+?E1.4
+Trường hợp nào mẹ vẫn nên cho con bú?
++ Mẹ viêm gan B mạn, bé đã tiêm HBIG và vắc-xin :: Bú mẹ không tăng lây.
+- Mẹ đang hóa trị ung thư vú bằng cyclophosphamide :: Chống chỉ định.
+- Mẹ vừa uống iod phóng xạ điều trị cường giáp :: Chống chỉ định.
+- Mẹ có mụn nước herpes ngay trên núm vú hai bên :: Tạm ngưng bên tổn thương.
+! B và C vẫn bú.
+?E2.4
+Bé 2 tháng bú mẹ hoàn toàn, khỏe. Cần bổ sung chất gì mỗi ngày?
++ Vitamin D 400 IU :: Sữa mẹ nghèo vitamin D.
+- Vitamin C 100 mg :: Sữa mẹ đủ.
+- Calci 500 mg :: Sữa mẹ đủ.
+- Nước lọc 100 mL :: Không cho trước 6 tháng.
+! Giọt nắng 400.
+?E3.5
+Bé 2 tháng bú mẹ, phân xanh lỏng bọt, đầy hơi, tăng cân ít. Mẹ đổi vú mỗi 5 phút "cho đều hai bên". Lý do và cách sửa?
++ Bé nhận toàn sữa đầu; cho bú cạn một bên rồi mới đổi :: Sữa cuối giàu béo giúp tăng cân.
+- Bé dị ứng lactose; ngưng sữa mẹ vĩnh viễn từ hôm nay :: Không đúng.
+- Mẹ quá nhiều sữa; uống thuốc cai sữa để cho bớt sữa :: Không cần.
+- Bé thiếu men tụy; cho uống men tiêu hóa trước mỗi cữ :: Không có căn cứ.
+! Sữa béo nằm ở cuối.
+
+#ID h83
+#GROUP dinhduong
+#TITLE Ăn dặm và nuôi trẻ khi không có sữa mẹ
+#PNT Nhi khoa PNT tập 2, bài 83 (tr. 668–682)
+== OVERVIEW
+## Khi nào bắt đầu ăn dặm?
+- **Tròn 6 tháng** (không trước 4 tháng), khi bé **ngồi vững có đỡ, giữ đầu, hết phản xạ đẩy lưỡi, thích thú với thức ăn**.
+- **Sớm quá**: tiêu chảy, dị ứng, bớt bú. **Trễ quá**: thiếu sắt, kẽm, chậm lớn, biếng ăn.
+| Tuổi | Số bữa (kèm bú mẹ) | Độ đặc |
+| **6 tháng** | 1–2 | Bột loãng 5% → 10% |
+| **7–8 tháng** | 2–3 | Bột đặc, nghiền |
+| **9–11 tháng** | 3–4 + 1–2 phụ | Cháo, băm nhỏ, cầm tay |
+| **12–24 tháng** | 3 chính + 2 phụ | Cháo đặc → cơm nát, cùng gia đình |
+- **Nguyên tắc**: **ít → nhiều, loãng → đặc, một món → nhiều món** (mỗi món mới 2–3 ngày). Mỗi chén đủ **4 nhóm: bột, đạm, rau – trái cây, dầu mỡ** (1–2 muỗng cà phê dầu).
+- **Giàu sắt** ngay từ đầu: thịt, gan, lòng đỏ. **Đậu phộng, trứng**: cho **từ khoảng 6 tháng**, **không trì hoãn** (giảm dị ứng); chàm nặng thì hỏi bác sĩ trước.
+- **Không**: **mật ong < 1 tuổi** (botulinum), **muối, đường < 1 tuổi**, **nước trái cây < 1 tuổi**, **sữa bò tươi làm thức uống chính < 1 tuổi**, hạt cứng nguyên < 4–5 tuổi (hóc).
+- Sai lầm: chỉ **nước hầm xương** bỏ cái, xay nhuyễn tới 2 tuổi, **ép ăn**, xem điện thoại khi ăn.
+## Ăn dặm đáp ứng
+- Người lớn quyết định **ăn gì, khi nào, ở đâu**; bé quyết định **ăn bao nhiêu**. Bữa ăn **≤ 30 phút**. Món mới có thể cần thử **8–15 lần**.
+## Khi không có sữa mẹ
+| Loại sữa | Dành cho |
+| **Công thức chuẩn** (whey/casein 60/40, có sắt) | Trẻ khỏe |
+| **Thủy phân hoàn toàn / acid amin** | **Dị ứng đạm bò** (nặng: acid amin) |
+| **Không lactose** | Galactosemia (đậu nành), thiếu lactase nặng |
+| Sinh non | Nhiều đạm, năng lượng, calci |
+- Lượng: khoảng **150 mL/kg/ngày** cho đến khi ăn dặm. Pha **đúng tỉ lệ**, nước sôi để nguội khoảng 70 °C, uống trong 1–2 giờ. **Dùng ly, muỗng** hạn chế bình.
+- **Không dùng** sữa đặc có đường, sữa hạt, nước cháo thay sữa cho trẻ < 1 tuổi.
+>> "**6 tháng – 4 nhóm – 1 chén tăng dần**."
+!! Sữa **đậu nành thường** không phải sữa cho nhũ nhi; bú kéo dài gây suy dinh dưỡng.
+== CORE
+- Ăn dặm khi tròn **6 tháng**.
+- 4 nhóm, có **dầu mỡ, thịt**.
+- Loãng → đặc, từng món.
+- Đậu phộng, trứng từ khoảng 6 tháng, không trì hoãn.
+- **Không mật ong, sữa bò tươi, muối < 1 tuổi**.
+- Ăn đáp ứng, không ép, ≤ 30 phút.
+- Không sữa mẹ: công thức có sắt, 150 mL/kg/ngày.
+- Dị ứng đạm bò: **thủy phân hoàn toàn**.
+- Pha sữa đúng tỉ lệ.
+- Tiếp tục bú mẹ đến 24 tháng.
+!! Bẫy thi: nước hầm xương **không có** đủ đạm, sắt, calci; phải ăn **cả cái**.
+== Q
+?P3
+Bé tròn 6 tháng bú mẹ, ngồi có đỡ, với lấy muỗng của mẹ. Thực đơn khởi đầu tốt?
++ Bột loãng có thịt nghiền, rau, dầu, 1–2 bữa/ngày :: Đủ nhóm, giàu sắt, từ từ.
+- Nước hầm xương thay hẳn hai cữ bú mẹ mỗi ngày :: Nghèo đạm, sắt.
+- Mật ong pha nước ấm mỗi sáng cho nhuận trường :: Nguy cơ botulinum.
+- Nước cam ép 200 mL và bánh quy ngọt mỗi buổi :: Đường, không đủ chất.
+! Có thịt, có dầu ngay từ đầu.
+?P4
+Bé 13 tháng chỉ ăn cháo xay với nước hầm xương, bú 900 mL sữa tươi/ngày, xanh, tăng cân chậm. Hai điều chỉnh quan trọng nhất?
++ Ăn cả thịt băm, giảm sữa còn 400–500 mL :: Đủ sắt, đạm; sữa nhiều gây thiếu sắt.
+- Tăng nước hầm xương, thêm một bình sữa :: Làm nặng thêm.
+- Bỏ hẳn sữa, chỉ uống nước trái cây tươi :: Thiếu calci, thừa đường.
+- Uống men tiêu hóa, giữ nguyên chế độ ăn :: Không giải quyết.
+! Ăn cái, bớt sữa.
+?P5
+Bé 5 tháng chàm nặng, dị ứng trứng đã xác định. Mẹ định tránh đậu phộng đến 3 tuổi. Lời khuyên theo bằng chứng hiện nay?
++ Khám dị ứng, test rồi cho đậu phộng sớm nếu phù hợp :: Cho sớm giảm mạnh dị ứng đậu phộng.
+- Đồng ý tránh đậu phộng hoàn toàn đến khi đủ 3 tuổi :: Tăng nguy cơ dị ứng.
+- Cho ngay nguyên hạt đậu phộng rang để tập nhai :: Hóc dị vật.
+- Mẹ ngưng cho bú vì trong sữa có thể có đậu phộng :: Không có chỉ định.
+! Tránh lâu lại dễ dị ứng.
+?P4
+Bé 2 tháng không có mẹ, 5 kg, khỏe. Bà pha sữa đặc có đường với nước. Hướng dẫn đúng?
++ Sữa công thức nhũ nhi khoảng 750 mL/ngày :: 150 mL/kg/ngày, đúng thành phần.
+- Sữa đặc pha loãng hơn cho bé dễ tiêu :: Thừa đường, thiếu đạm.
+- Sữa đậu nành nấu tại nhà thay thế hẳn :: Không đủ chất.
+- Nước cháo loãng thêm chút muối và đường :: Suy dinh dưỡng, phù.
+! 150 nhân với cân nặng.
+?P5
+Bé 3 tuổi khỏe, cân nặng trên bách phân vị 40 đều đặn, mẹ khổ sở vì "biếng ăn": mỗi bữa 90 phút, vừa ăn vừa xem điện thoại, bị ép nuốt, hay ói. Xử trí?
++ Bữa ăn ≤ 30 phút, tắt màn hình, không ép, đúng giờ :: Tăng trưởng tốt; lỗi ở cách cho ăn.
+- Siro kích thích ăn có cyproheptadine trong sáu tháng :: Không chữa nguyên nhân.
+- Đặt ống thông dạ dày để bảo đảm năng lượng mỗi ngày :: Quá mức.
+- Tăng lên tám bữa mỗi ngày và tiếp tục ép đến khi hết :: Biếng ăn nặng thêm.
+! Mẹ lo món, bé lo lượng.
+?E4.3T
+Thực phẩm nào không được cho trẻ dưới 1 tuổi vì nguy cơ ngộ độc botulinum?
++ Mật ong :: Có thể chứa bào tử Clostridium botulinum.
+- Lòng đỏ trứng chín :: Cho được từ khoảng 6 tháng.
+- Thịt bò băm chín :: Giàu sắt, nên cho.
+- Dầu mè, dầu ô liu :: Cần cho đủ năng lượng.
+! Ong chờ sinh nhật đầu tiên.
+?E5.4
+Bé 4 tháng bú sữa công thức chuẩn, tiêu máu nhầy, chàm, mề đay sau bú. Loại sữa thay thế phù hợp?
++ Sữa đạm thủy phân hoàn toàn :: Dị ứng đạm bò.
+- Sữa dê tươi tiệt trùng :: Dị ứng chéo cao.
+- Sữa không lactose thường :: Vẫn còn đạm bò.
+- Sữa thủy phân một phần :: Không đủ cho điều trị.
+! Dị ứng đạm: cắt vụn đạm ra.
+?E6.5
+Bé 5 tháng nhập viện co giật, Na 116. Mẹ kể hết tiền nên pha 1 muỗng sữa với gấp ba lượng nước ghi trên hộp. Ngoài điều trị cấp, việc quan trọng nhất trước khi về?
++ Dạy pha đúng, kết nối hỗ trợ sữa và xã hội :: Nguyên nhân là nghèo và pha loãng.
+- Kê muối viên cho bé uống mỗi ngày tại nhà :: Không giải quyết gốc.
+- Phenobarbital phòng co giật trong hai năm :: Co giật do hạ natri.
+- Dặn uống thêm nước lọc giữa các cữ sữa :: Hạ natri tái phát.
+! Chữa cái nghèo của bình sữa.
+
+#ID h84
+#GROUP dinhduong
+#TITLE Suy dinh dưỡng ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 84 (tr. 683–695)
+== OVERVIEW
+## Ba chỉ số, ba ý nghĩa
+| Chỉ số < −2SD | Tên | Nói lên |
+| **Cân nặng / tuổi** | Nhẹ cân | Chung chung, sàng lọc |
+| **Chiều cao / tuổi** | **Thấp còi** | Thiếu ăn **kéo dài** |
+| **Cân nặng / chiều cao** | **Gầy còm** | Thiếu ăn **đang diễn ra** |
+- **Suy dinh dưỡng cấp nặng** (6–59 tháng): **CN/CC < −3SD**, hoặc **MUAC (vòng cánh tay) < 115 mm**, hoặc **phù dinh dưỡng hai bên**. Vừa: MUAC 115–125.
+| Waterlow | CC/T bình thường | CC/T thấp |
+| CN/CC bình thường | Bình thường | **Mạn, đã hồi phục** (di chứng) |
+| CN/CC thấp | **Cấp** | **Mạn tiến triển** |
+## Hai thể nặng
+| | **Marasmus (teo đét)** | **Kwashiorkor (phù)** |
+| Thiếu | Năng lượng | **Đạm**, vi chất, oxy hóa |
+| Nhìn | Da bọc xương, mặt cụ già, **tỉnh, đói** | **Phù**, mặt tròn, tóc hung dễ rụng, **mảng da sẫm bong tróc** |
+| Gan | Không to | **To, thoái hóa mỡ** |
+| Albumin | Gần bình thường | **Thấp** |
+## 10 bước WHO – hai giai đoạn
+- **Ổn định (ngày 1–7)**: phòng trị **hạ đường huyết**, **hạ thân nhiệt**, **mất nước (ReSoMal, chậm)**, điện giải (**thêm kali, magie; hạn chế natri**), **kháng sinh cho mọi trẻ nội trú**, vi chất **(trừ sắt)**, **F-75** cữ nhỏ mỗi 2–3 giờ (100 kcal/kg/ngày, 130 mL/kg).
+- **Phục hồi (tuần 2–6)**: **F-100 hoặc RUTF** (150–220 kcal/kg/ngày), **thêm sắt**, chơi kích thích tâm vận, chuẩn bị về nhà.
+- Đạt: thèm ăn, bớt phù → chuyển giai đoạn. Tăng cân tốt: **> 10 g/kg/ngày**.
+- **Ngoại trú**: 6–59 tháng, **thèm ăn**, không biến chứng → **RUTF** tại nhà.
+## Hội chứng nuôi ăn lại
+- Cho ăn **quá nhanh** → insulin tăng → **hạ phospho, kali, magie**, thiếu B1 → suy tim, loạn nhịp, tử vong. Phòng: **tăng từ từ**, bù phospho, thiamine.
+## Tìm bệnh nền
+- Tim bẩm sinh, HIV, lao, bệnh ruột, hẹp môn vị, bệnh thận, **bỏ mặc**.
+>> **Phù** là **nặng**, bất kể cân nặng bao nhiêu.
+!! Trẻ suy dinh dưỡng nặng **ít sốt** dù nhiễm trùng nặng: vẫn cho kháng sinh.
+== CORE
+- CC/T: mạn; CN/CC: cấp.
+- Nặng: < −3SD, **MUAC < 115 mm**, hoặc **phù**.
+- Marasmus: teo; Kwashiorkor: phù, gan mỡ, da bong.
+- 3 kẻ giết sớm: **hạ đường, hạ nhiệt, nhiễm trùng**.
+- **F-75** trước, F-100/RUTF sau.
+- **Sắt** để đến giai đoạn phục hồi.
+- ReSoMal chậm; không truyền dịch trừ sốc.
+- Nuôi ăn lại: **hạ phospho**.
+- Ngoại trú nếu thèm ăn, không biến chứng: RUTF.
+- Tăng > 10 g/kg/ngày là tốt.
+!! Bẫy thi: trẻ Kwashiorkor **cân nặng có thể gần bình thường** vì phù.
+== Q
+?P3
+Bé 18 tháng: CC/T −3,1 SD, CN/CC −0,5 SD, MUAC 138 mm, chơi tốt. Phân loại theo Waterlow?
++ Mạn đã hồi phục (thấp còi đơn thuần) :: Từng thiếu ăn lâu, hiện cân xứng.
+- Cấp tính mức độ nặng, cần nhập viện :: CN/CC bình thường.
+- Mạn đang tiến triển, cần dùng F-75 :: CN/CC phải thấp.
+- Bình thường, không cần tư vấn gì :: Chiều cao rất thấp.
+! Thấp mà cân đối: chuyện cũ để lại.
+?P4
+Bé 2 tuổi phù hai chân và mặt, tóc hung dễ rụng, da bong từng mảng sẫm, gan 4 cm, lừ đừ, 35,2 °C, đường huyết 46. Việc đầu tiên?
++ Glucose, ủ ấm, kháng sinh, F-75 cữ nhỏ :: Kwashiorkor giai đoạn ổn định.
+- Furosemide liều cao để rút phù trong ngày :: Giảm thể tích, tử vong.
+- F-100 và sắt liều cao cho mau tăng cân lại :: Quá sớm, nuôi ăn lại.
+- Albumin 20% truyền nhanh trong một giờ đầu :: Quá tải tim.
+! Đường – ấm – kháng sinh – ăn ít một.
+?P5
+Bé 3 tuổi teo đét, ngày 3 nhập viện được cho ăn 200 kcal/kg/ngày "cho mau lại sức". Nay khó thở, phù, loạn nhịp, phospho 0,8 mg/dL, K 2,4. Chẩn đoán và xử trí?
++ Hội chứng nuôi ăn lại; giảm năng lượng, bù phospho :: Kèm kali, magie, thiamine.
+- Nhiễm trùng huyết; chỉ cần đổi kháng sinh :: Hạ phospho sau tăng năng lượng.
+- Suy dinh dưỡng nặng thêm; tăng lên 250 kcal/kg :: Giết trẻ.
+- Suy thận cấp; hạn chế kali và lọc máu ngay :: Kali đang thấp.
+! Đói lâu, ăn dồn: phospho sụp.
+?P4
+Bé 14 tháng MUAC 112 mm, không phù, tỉnh, đói, ăn hết gói thử RUTF, không sốt, không biến chứng. Nơi điều trị?
++ Ngoại trú với RUTF, khám mỗi tuần :: Suy dinh dưỡng cấp nặng không biến chứng, thèm ăn.
+- Nội trú đặt ống nuôi ăn bằng F-75 :: Dành cho có biến chứng, không thèm ăn.
+- Chỉ tư vấn ăn dặm, hẹn sau 6 tháng :: Nguy cơ tử vong cao.
+- Nuôi ăn tĩnh mạch hoàn toàn 2 tuần :: Nhiễm trùng, không cần.
+! Còn thèm ăn thì ở nhà chữa được.
+?P5
+Bé 9 tháng CN/CC −3,4 SD, ăn đủ theo sổ ghi. Khám: thở 62, thổi toàn tâm thu, gan 3 cm, vã mồ hôi khi bú. Suy nghĩ đúng?
++ Suy dinh dưỡng thứ phát do tim bẩm sinh, chữa tim song song :: Tiêu hao nhiều, bú mệt.
+- Suy dinh dưỡng do mẹ nuôi dở, chỉ cần dạy lại cách nấu bột :: Bỏ sót bệnh tim.
+- Bé có tạng gầy, không cần can thiệp vì ăn đã đủ theo tuổi :: < −3SD là nặng.
+- Suy dinh dưỡng do giun, tẩy giun rồi hẹn tái khám sau 3 tháng :: Không giải thích dấu tim.
+! Ăn đủ mà gầy: tìm chỗ hao.
+?E1.3T
+Ngưỡng MUAC chẩn đoán suy dinh dưỡng cấp nặng ở trẻ 6–59 tháng?
++ Dưới 115 mm :: Băng màu đỏ.
+- Dưới 125 mm :: Là mức vừa (115–125).
+- Dưới 135 mm :: Bình thường, nguy cơ nhẹ.
+- Dưới 145 mm :: Bình thường.
+! 115 đỏ, 125 vàng.
+?E2.4
+Chất nào phải hoãn trong tuần đầu điều trị suy dinh dưỡng nặng nội trú?
++ Sắt :: Tăng stress oxy hóa, nuôi vi khuẩn.
+- Kẽm :: Cho từ đầu.
+- Kali :: Luôn cần thêm.
+- Vitamin A :: Cho theo chỉ định từ ngày đầu.
+! Sắt đợi bé hết nhiễm trùng, thèm ăn.
+?E3.4
+Dấu hiệu nào phân biệt Kwashiorkor với Marasmus?
++ Phù và gan to nhiễm mỡ :: Thiếu đạm, vi chất, stress oxy hóa.
+- Mất lớp mỡ dưới da ở má :: Marasmus.
+- Vẻ mặt cụ già, mắt lanh lợi :: Marasmus.
+- Cơ mông teo, da nhăn thừa :: Marasmus.
+! Kwash là phù.
+?E4.5
+Bé 20 tháng suy dinh dưỡng nặng, tiêu chảy, lơ mơ, chi lạnh, CRT 5 giây, mạch 180 yếu. Bù dịch thế nào?
++ Truyền 10–15 mL/kg trong 1 giờ, theo dõi sát :: Sốc thật mới truyền, chậm, đánh giá lại liên tục.
+- Bơm nhanh 20 mL/kg trong 5 phút, lặp ba lần :: Quá tải tim yếu.
+- Chỉ ReSoMal uống vì không bao giờ được truyền :: Sốc, lơ mơ cần tĩnh mạch.
+- Không bù vì chi lạnh là đặc điểm của bệnh nền :: Bỏ sót sốc.
+! Sốc thì truyền, nhưng truyền dè dặt.
+
+#ID h85
+#GROUP dinhduong
+#TITLE Thiếu vi chất dinh dưỡng ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 85 (tr. 696–707)
+== OVERVIEW
+## Bảng nhận mặt
+| Thiếu | Dấu ấn | Điều trị |
+| **Vitamin A** | **Quáng gà → khô kết mạc → vệt Bitot → khô, loét giác mạc → mù**; dễ nhiễm trùng, sởi nặng | Liều cao ngày 1, 2, sau 2 tuần |
+| **Vitamin D** | **Còi xương**: mềm sọ, chuỗi hạt sườn, vòng cổ tay, chân cong, chậm đi | 2.000 IU/ngày × ≥ 3 tháng + calci |
+| **B1** | **Beriberi**: suy tim cấp ở nhũ nhi, mất tiếng, viêm dây thần kinh | Thiamine |
+| **B12** | Hồng cầu to, tê, thoái lui; mẹ ăn chay | B12 |
+| **B9** | Hồng cầu to, **dị tật ống thần kinh** | 400 µg trước mang thai |
+| **C** | Scurvy: **chảy máu nướu, đau chân không chịu đi**, máu tụ màng xương | Vitamin C |
+| **B6** | Co giật; trẻ uống **isoniazid** | B6 |
+| **K** | Xuất huyết | 1 mg tiêm lúc sinh |
+| **Sắt** | Thiếu máu hồng cầu nhỏ | 3–6 mg/kg |
+| **Kẽm** (hay thiếu nhất ở VN) | **Biếng ăn, chậm lớn, viêm da quanh miệng – hậu môn, tiêu chảy, lâu lành** | 1–2 mg/kg |
+| **Iod** | Bướu cổ, chậm trí tuệ | Muối iod |
+## Liều vitamin A điều trị (và cho trẻ **sởi**)
+- **< 6 tháng 50.000 IU; 6–12 tháng 100.000 IU; > 1 tuổi 200.000 IU**: **ngày 1, ngày 2, sau 2 tuần**. Dự phòng: uống mỗi 6 tháng (6–36 tháng ở VN). **Quá liều**: tăng áp lực nội sọ, ói, thóp phồng.
+## Còi xương do thiếu vitamin D
+- Xét nghiệm: **calci thấp hoặc bình thường, phospho thấp, phosphatase kiềm tăng, PTH tăng**, 25-OH-D **< 20 ng/mL** (30–50 nmol/L).
+- X-quang cổ tay: **đầu xương loe, lõm hình chén, bờ nham nhở**.
+- Dấu sớm: vã mồ hôi trộm, rụng tóc vành khăn, quấy (không đặc hiệu). Biến chứng: **co giật do hạ calci** → calci trước.
+- **Phòng**: **400 IU/ngày** từ tuần đầu cho trẻ bú mẹ (non tháng 400–1.000); 600 IU sau 1 tuổi; ra nắng.
+- **Không đáp ứng vitamin D**: **còi xương hạ phospho liên kết X** (calci và PTH bình thường, phospho rất thấp) → phospho + calcitriol, burosumab.
+## Kẽm bẩm sinh
+- **Viêm da đầu chi – ruột**: ngưng bú mẹ thì bùng phát viêm da quanh lỗ tự nhiên, tiêu chảy, rụng tóc → **kẽm suốt đời**.
+>> **A – mắt; B1 – tim; C – nướu; D – xương; K – máu; kẽm – da và cái miệng biếng ăn.**
+!! Trẻ **sởi**: cho **vitamin A 2 ngày liền**, giảm mù và tử vong.
+== CORE
+- A: quáng gà, vệt Bitot; sởi phải cho A.
+- Liều A: 50.000 – 100.000 – 200.000 IU.
+- D: phosphatase kiềm cao, phospho thấp, đầu xương loe.
+- Phòng còi: **400 IU/ngày**.
+- B1: suy tim nhũ nhi.
+- C: chảy máu nướu, đau chân.
+- Kẽm: viêm da quanh lỗ, biếng ăn, chậm lớn.
+- B12: mẹ ăn chay.
+- INH: thêm B6.
+- Vô phương với D: hạ phospho liên kết X.
+!! Bẫy thi: calci máu **bình thường** không loại trừ còi xương (PTH đang bù).
+== Q
+?P3
+Bé 14 tháng bú mẹ, ở nhà kín, chưa biết đi, trán dô, cổ tay to, chuỗi hạt sườn. Calci 8,8, phospho 2,6, phosphatase kiềm 1.450, 25-OH-D 7 ng/mL. Điều trị?
++ Vitamin D 2.000 IU/ngày ≥ 3 tháng kèm calci :: Còi xương do thiếu vitamin D.
+- Vitamin D 400 IU/ngày trong hai tuần đầu :: Liều phòng ngừa.
+- Phospho uống và burosumab tiêm mỗi tháng :: Dành cho thể liên kết X.
+- Bó bột nắn chân cong trong vòng sáu tháng :: Chưa cần, sẽ tự thẳng dần.
+! Xương loe, D thấp: 2.000 trong 3 tháng.
+?P4
+Bé 2 tuổi 10 kg đang mắc sởi, loét miệng, sợ ánh sáng, chưa từng uống vitamin A. Bổ sung thế nào?
++ 200.000 IU hôm nay và ngày mai, nhắc sau 2 tuần :: Có dấu mắt, trên 1 tuổi.
+- 100.000 IU một liều duy nhất, không cần nhắc lại :: Liều 6–12 tháng, thiếu lần.
+- Không cho vì vitamin A có thể làm cho sởi nặng lên :: Giảm tử vong và mù.
+- 10.000 IU uống mỗi ngày liên tục trong sáu tháng :: Không phải phác đồ.
+! Sởi: hai ngày, hai viên.
+?P5
+Bé 4 tháng bú mẹ, mẹ kiêng cữ chỉ ăn cơm trắng với muối, đột ngột khóc không thành tiếng, tím, tim nhanh, gan to, sốc, lactate 12. Điều trị nội khoa thường quy không đỡ. Thuốc thử cứu mạng?
++ Thiamine tĩnh mạch :: Beriberi thể tim, đáp ứng trong vài giờ.
+- Vitamin C tĩnh mạch :: Không giải thích suy tim.
+- Hydrocortisone tĩnh mạch :: Không phải lựa chọn đúng nguyên nhân.
+- Vitamin K tiêm bắp :: Không liên quan.
+! Mẹ ăn cơm muối, con mất tiếng, tim suy: B1.
+?P4
+Bé 7 tháng cai sữa mẹ 3 tuần trước, nay viêm da đỏ tróc quanh miệng, hậu môn, đầu ngón, tiêu chảy, rụng tóc, bôi kháng nấm không đỡ. Phosphatase kiềm thấp. Thiếu gì?
++ Kẽm :: Viêm da đầu chi – ruột, lộ ra khi cai sữa mẹ.
+- Vitamin A :: Tổn thương mắt.
+- Iod :: Bướu cổ, chậm phát triển.
+- Đồng :: Thiếu máu, giảm bạch cầu, tóc xoăn.
+! Quanh các lỗ tự nhiên: kẽm.
+?P5
+Bé trai 3 tuổi chân cong, lùn, đã uống vitamin D đúng liều 6 tháng. Calci 9,6, PTH bình thường, phospho 1,9, 25-OH-D 38, phospho niệu cao; mẹ lùn chân cong. Chẩn đoán?
++ Hạ phospho liên kết X (tăng FGF23) :: Thận mất phospho, không đáp ứng vitamin D.
+- Thiếu vitamin D, cần tăng liều gấp mười :: 25-OH-D đủ; dễ ngộ độc.
+- Thiếu calci do ăn ít sữa và hải sản :: PTH sẽ tăng.
+- Chân cong sinh lý, tự hết sau 4 tuổi :: Phospho rất thấp, lùn, gia đình.
+! D đủ mà xương vẫn mềm: rò phospho.
+?E5.3T
+Dấu hiệu sớm nhất ở mắt khi thiếu vitamin A?
++ Quáng gà :: Chậm tái tạo rhodopsin.
+- Vệt Bitot :: Xuất hiện sau.
+- Loét giác mạc :: Giai đoạn nặng.
+- Sẹo giác mạc :: Di chứng.
+! Chập tối đi va: thiếu A.
+?E6.4
+Bé 5 tuổi tự kỷ chỉ ăn bánh quy và sữa 1 năm nay, đau chân không chịu đi, nướu sưng tím chảy máu, chấm xuất huyết quanh nang lông, tiểu cầu bình thường. Thiếu?
++ Vitamin C :: Bệnh scurvy.
+- Vitamin D :: Đau xương nhưng không chảy máu nướu.
+- Vitamin K :: PT dài, không có dấu nang lông.
+- Vitamin B2 :: Khóe miệng nứt.
+! Nướu tím, chân đau, ăn kén: C.
+?E1.4
+Bé 8 tuổi lao phổi đang uống isoniazid, suy dinh dưỡng. Cần bổ sung vitamin nào phòng bệnh thần kinh?
++ Vitamin B6 :: INH làm thiếu pyridoxine.
+- Vitamin B12 :: Không do INH.
+- Vitamin E :: Không do INH.
+- Vitamin A :: Không do INH.
+! INH đi với B6.
+?E2.5
+Bé 10 tháng còi xương co giật do calci 5,6 mg/dL. Đồng nghiệp tiêm một liều vitamin D 300.000 IU rồi chờ. Vì sao có thể nguy hiểm hơn?
++ Xương hút calci nhanh làm calci máu tụt thêm :: Phải bù calci trước và song song.
+- Vitamin D liều cao làm phospho tụt ngay lập tức :: Làm tăng hấp thu phospho.
+- Vitamin D gây co mạch não làm co giật nặng hơn :: Không đúng.
+- Vitamin D tiêm luôn gây sốc phản vệ ở nhũ nhi :: Không đúng.
+! Calci trước, D theo sau.
+
+#ID h86
+#GROUP dinhduong
+#TITLE Tiêm chủng ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 86 (tr. 708–728)
+== OVERVIEW
+## Hai loại vắc-xin
+| **Sống giảm độc lực** | **Bất hoạt, tiểu đơn vị, tái tổ hợp** |
+| **BCG, bại liệt uống, rota, sởi – quai bị – rubella, thủy đậu, Imojev, Dengue** | Viêm gan B, DTaP, bại liệt tiêm, Hib, phế cầu, não mô cầu, cúm tiêm, HPV, dại, Jevax |
+| Miễn dịch mạnh, ít mũi | Cần nhiều mũi, tá dược |
+| **Cấm khi suy giảm miễn dịch nặng, có thai** | An toàn |
+- Hai vắc-xin **sống tiêm**: **cùng ngày hoặc cách ≥ 4 tuần**. Sau **IVIG, truyền máu**: hoãn sởi, thủy đậu **3–11 tháng**.
+## Lịch chính ở Việt Nam
+| Tuổi | Vắc-xin |
+| **Sơ sinh** | **Viêm gan B trong 24 giờ**; **BCG** trong tháng đầu |
+| **2 – 3 – 4 tháng** | **5 trong 1 hoặc 6 trong 1**, bại liệt; **rota** (liều đầu trước 15 tuần); phế cầu |
+| 5 tháng | Bại liệt tiêm |
+| **9 tháng** | **Sởi** mũi 1; viêm não Nhật Bản (Imojev); Jevax từ 12 tháng |
+| **12 tháng** | Thủy đậu, sởi – quai bị – rubella, viêm gan A |
+| **18 tháng** | **DPT nhắc**, **sởi – rubella** |
+| 4–6 tuổi | Nhắc DTaP, MMR, thủy đậu |
+| **9–14 tuổi** | **HPV 2 mũi** (≥ 15 tuổi: 3 mũi); 11–12: Tdap |
+| Mỗi năm từ 6 tháng | **Cúm** (lần đầu 2 mũi cách 4 tuần) |
+- **Trễ lịch: tiêm tiếp, không làm lại từ đầu**. **Trẻ non: theo tuổi thật**; viêm gan B hoãn nếu **< 2.000 g và mẹ HBsAg âm**.
+## Chống chỉ định thật
+- **Phản vệ** với liều trước hoặc thành phần; vắc-xin sống khi **suy giảm miễn dịch nặng, thai, corticoid ≥ 2 mg/kg/ngày ≥ 14 ngày**; **bệnh não trong 7 ngày sau ho gà**; **lồng ruột trước đó** (rota).
+- **Tạm hoãn**: sốt ≥ 38,5 °C, bệnh cấp vừa – nặng.
+- **KHÔNG phải chống chỉ định**: cảm nhẹ, sốt nhẹ, **tiêu chảy nhẹ**, kháng sinh, sinh non, dị ứng trứng (với sởi, cúm hiện nay), sốt co giật đơn giản, gia đình có người co giật.
+## Sau tiêm
+- **Theo dõi 30 phút** tại chỗ, 24–48 giờ ở nhà. Sốt, sưng đau: paracetamol.
+- **Phản vệ: adrenaline 0,01 mg/kg (tối đa 0,5 mg) TIÊM BẮP mặt trước ngoài đùi**, nằm đầu thấp, nhắc sau 5–15 phút.
+- **BCG**: 2–4 tuần nổi cục, loét nhỏ, để **sẹo**: bình thường. **Hạch nách mủ > 1,5 cm**: theo dõi, chọc hút.
+- Vùng tiêm: < 12–18 tháng **mặt trước ngoài đùi**, không tiêm mông.
+>> "**Sống cách sống 4 tuần; trễ thì tiếp, không quay lại**."
+!! Vắc-xin sởi **không gây tự kỷ**.
+== CORE
+- Sống: BCG, OPV, rota, MMR, thủy đậu.
+- Viêm gan B trong **24 giờ**.
+- 2–3–4 tháng: 5 trong 1.
+- Sởi **9 tháng**, 18 tháng.
+- Vắc-xin sống cách **4 tuần** hoặc cùng ngày.
+- Sau IVIG hoãn 3–11 tháng.
+- Trễ: tiếp tục, không làm lại.
+- Cảm nhẹ: vẫn tiêm.
+- Phản vệ: **adrenaline bắp đùi**.
+- HPV 9–14 tuổi: 2 mũi.
+!! Bẫy thi: trẻ sinh non tiêm theo **tuổi thật**, không theo tuổi hiệu chỉnh.
+== Q
+?P3
+Bé 2 tháng sinh 32 tuần, nay 3,4 kg, khỏe, hôm nay sổ mũi nhẹ, 37,4 °C, đến hẹn tiêm 6 trong 1 và uống rota. Quyết định?
++ Tiêm và uống đúng lịch hôm nay :: Theo tuổi thật; cảm nhẹ không phải chống chỉ định.
+- Đợi đến 4 tháng theo tuổi hiệu chỉnh :: Trẻ non cần bảo vệ sớm.
+- Hoãn đến khi hết hẳn sổ mũi hai tuần :: Bỏ lỡ cơ hội.
+- Tiêm nửa liều vì bé sinh non nhẹ cân :: Không đủ miễn dịch.
+! Tuổi thật, cảm nhẹ vẫn tiêm.
+?P4
+Bé 9 tháng, 5 phút sau tiêm sởi: mề đay toàn thân, khò khè, mạch 190, HA 58/30. 9 kg. Việc đầu tiên?
++ Adrenaline 0,09 mg tiêm bắp mặt trước ngoài đùi :: Phản vệ: 0,01 mg/kg.
+- Diphenhydramine tĩnh mạch rồi theo dõi thêm :: Không cứu sốc.
+- Methylprednisolone tĩnh mạch 2 mg/kg trước :: Chậm.
+- Adrenaline 0,9 mg tiêm tĩnh mạch trực tiếp :: Quá liều, sai đường.
+! Đùi, bắp, 0,01.
+?P5
+Bé 11 tháng vừa điều trị Kawasaki bằng IVIG 2 g/kg. Mẹ hỏi lịch sởi – quai bị – rubella và thủy đậu tháng sau. Trả lời?
++ Hoãn 11 tháng; vắc-xin bất hoạt vẫn đúng lịch :: Kháng thể trong IVIG trung hòa virus vắc-xin.
+- Tiêm đúng lịch vì hai vắc-xin này bất hoạt :: Đây là vắc-xin sống.
+- Hoãn tất cả mọi vắc-xin trong vòng một năm :: Bất hoạt không bị ảnh hưởng.
+- Không bao giờ được tiêm vắc-xin sống nữa :: Chỉ hoãn.
+! IVIG 2 g: chờ 11 tháng.
+?P4
+Bé 14 tháng mới tiêm được 1 mũi 5 trong 1 lúc 2 tháng, sau đó bỏ. Lịch tiếp?
++ Tiêm tiếp mũi 2, mũi 3 cách nhau ≥ 4 tuần :: Không làm lại từ đầu.
+- Tiêm lại từ mũi 1 vì đã trễ quá 6 tháng :: Trí nhớ miễn dịch còn.
+- Bỏ luôn, chờ đến 6 tuổi rồi tiêm nhắc :: Trẻ không được bảo vệ.
+- Tiêm cả ba mũi còn thiếu trong một ngày :: Không đủ khoảng cách.
+! Trễ thì đi tiếp.
+?P5
+Bà mẹ từ chối vắc-xin sởi vì đọc rằng gây tự kỷ. Trong xã đang có dịch sởi. Cách nói chuyện hiệu quả và đúng?
++ Lắng nghe, giải thích nghiên cứu lớn không thấy liên quan :: Tôn trọng, nêu nguy cơ sởi thật.
+- Cảnh cáo sẽ báo công an nếu gia đình không chịu tiêm :: Mất lòng tin.
+- Đồng ý hoãn đến khi bé 6 tuổi cho qua tuổi tự kỷ rồi tiêm :: Bé có thể mắc sởi nặng.
+- Nói nhanh là "không sao đâu" rồi chuyển sang bệnh nhân khác :: Không giải đáp lo lắng.
+! Nghe trước, số liệu sau.
+?E3.3T
+Vắc-xin nào sau đây là vắc-xin sống giảm độc lực?
++ BCG :: Tiêm trong da.
+- Viêm gan B :: Tái tổ hợp.
+- Uốn ván :: Giải độc tố.
+- Hib :: Cộng hợp polysaccharide.
+! BCG, rota, sởi, thủy đậu, OPV.
+?E4.4
+Bé 6 tuần sau tiêm BCG có cục nhỏ loét nông ở vai trái, đóng mày, không sốt, hạch nách 0,8 cm. Xử trí?
++ Giải thích bình thường, giữ sạch :: Diễn tiến tự nhiên, để lại sẹo.
+- Rạch dẫn lưu và cho kháng sinh :: Không cần, lâu lành.
+- Thuốc lao ba thứ trong 6 tháng :: Không phải bệnh lao.
+- Tiêm lại BCG ở vai bên phải :: Đã đáp ứng.
+! Cục – loét – sẹo: đúng bài.
+?E5.4
+Bé 12 tháng tiêm thủy đậu sáng nay. Tuần sau mẹ định cho tiêm sởi – quai bị – rubella. Tư vấn?
++ Đợi ít nhất 4 tuần sau mũi thủy đậu :: Hai vắc-xin sống không cùng ngày.
+- Tiêm tuần sau vì không ảnh hưởng gì :: Giảm đáp ứng.
+- Phải cách ít nhất một năm mới được :: Quá dài.
+- Tiêm sau 3 ngày cho hai loại hỗ trợ :: Sai.
+! Cùng ngày, hoặc 4 tuần.
+?E6.5
+Bé 5 tuổi ALL đang duy trì mercaptopurine, methotrexate. Em trai 13 tháng khỏe sống chung. Kế hoạch tiêm cho hai bé trong mùa thủy đậu?
++ Em tiêm MMR, thủy đậu; anh không tiêm vắc-xin sống :: Bảo vệ người yếu bằng "vòng kén".
+- Cả hai cùng tiêm thủy đậu để có miễn dịch gia đình :: Nguy hiểm cho bé đang hóa trị.
+- Cả hai cùng hoãn mọi vắc-xin cho đến hết hóa trị :: Em là nguồn lây.
+- Anh tiêm thủy đậu nửa liều, em không cần tiêm gì :: Sai cả hai.
+! Tiêm người chung quanh để che người yếu.

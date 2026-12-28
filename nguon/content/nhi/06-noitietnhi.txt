@@ -1,0 +1,616 @@
+#ID h41
+#GROUP noitietnhi
+#TITLE Tăng sinh tuyến thượng thận bẩm sinh
+#PNT Nhi khoa PNT tập 2, bài 41 (tr. 1–10)
+== OVERVIEW
+## Nhà máy hormone bị nghẽn
+- Bệnh di truyền **lặn, nhiễm sắc thể thường**. **95% do thiếu men 21-hydroxylase** (gen CYP21A2).
+- Nghẽn → thiếu **cortisol** ± **aldosterone** → tuyến yên tăng ACTH → thượng thận phì đại, nguyên liệu dồn sang **androgen**.
+- Dấu ấn: **17-OH progesterone tăng cao**.
+| Thể thiếu 21-hydroxylase | Biểu hiện |
+| **Mất muối** (75%) | Cơn suy thượng thận **tuần 1–4**: ói, bú kém, sụt cân, sốc; bé gái **nam hóa cơ quan sinh dục** lúc sinh |
+| **Nam hóa đơn thuần** | Không mất muối; bé trai dậy thì sớm giả, tuổi xương tăng |
+| **Không điển hình** | Lông mu sớm, rậm lông, mụn, kinh thưa lúc dậy thì |
+- **Bé trai lúc sinh nhìn bình thường** (có thể sạm da bìu) → dễ bị bỏ sót đến khi sốc.
+## Phân biệt các men bằng huyết áp
+| Men thiếu | Muối | Huyết áp | Androgen |
+| **21-hydroxylase** | Mất | **Thấp** | Cao |
+| **11β-hydroxylase** | Giữ | **Cao**, kali thấp | Cao |
+| **17α-hydroxylase** | Giữ | **Cao**, kali thấp | **Thấp**, không dậy thì |
+## Xét nghiệm
+- **Natri giảm, kali tăng, đường giảm, toan**; **17-OHP** cao; renin tăng.
+- Test ACTH khi nghi ngờ: 17-OHP > 15 ng/mL xác định. Bé cơ quan sinh dục không rõ: làm **nhiễm sắc thể đồ**, siêu âm tử cung.
+## Điều trị
+- **Cơn suy thượng thận**: **NaCl 0,9% 20 mL/kg** (không kali) + **hydrocortisone 50–100 mg/m²** (sơ sinh 25 mg) tĩnh mạch + **dextrose** + xử trí tăng kali. **Không chờ kết quả xét nghiệm**.
+- **Lâu dài**: **hydrocortisone** 10–15 mg/m²/ngày (sơ sinh 20–25) chia 3; **fludrocortisone** 0,05–0,3 mg/ngày; **muối** 1–3 g/ngày cho nhũ nhi.
+- **Khi stress** (sốt, ói, mổ): **tăng liều gấp 2–3**; ói không uống được thì **tiêm**.
+- Theo dõi: chiều cao, tuổi xương, huyết áp, 17-OHP, renin. Quá liều → lùn, Cushing; thiếu liều → nam hóa, xương đóng sớm.
+- **Sàng lọc gót chân** 48 giờ sau sinh.
+>> Số "1" **ở đầu** (**1**1, **1**7) thì huyết áp **cao**; "1" **ở cuối** (2**1**, 1**1**) thì **nam hóa**.
+!! Trẻ 1–4 tuần ói, sốc, **natri thấp + kali cao**: hydrocortisone ngay.
+== CORE
+- **21-hydroxylase** 95%.
+- 17-OHP cao.
+- Sốc tuần 1–4: natri thấp, kali cao, đường thấp.
+- Bé trai dễ bị bỏ sót.
+- Cấp cứu: **nước muối + hydrocortisone + đường**.
+- Duy trì: hydrocortisone + fludrocortisone + muối.
+- **Bệnh thì tăng liều gấp 2–3**.
+- 11β: huyết áp cao, nam hóa.
+- 17α: huyết áp cao, không dậy thì.
+- Lặn: con sau nguy cơ **25%**.
+!! Bẫy thi: hẹp môn vị cũng ói tuần 3–5 nhưng **kali thấp, kiềm**; bệnh này **kali cao, toan**.
+== Q
+?P3
+Bé trai 16 ngày tuổi ói nhiều, sụt cân, lừ đừ, HA 46/22, da bìu sạm. Na 116, K 7,8, đường huyết 38, HCO₃⁻ 12. Điều trị đầu tiên?
++ NaCl 0,9%, dextrose và hydrocortisone tĩnh mạch :: Cơn suy thượng thận mất muối.
+- NaCl 0,45% pha kali 40 mEq/L truyền chậm :: Kali đang rất cao.
+- Mổ cơ môn vị khẩn sau khi siêu âm bụng :: Hẹp môn vị có kali thấp, kiềm.
+- Kháng sinh đơn thuần, chờ kết quả 17-OHP :: Chờ là chết.
+! Natri thấp, kali cao, sốc: hydrocortisone.
+?P4
+Trẻ sơ sinh có âm vật to, môi lớn dính, không sờ thấy tinh hoàn. Hai xét nghiệm giúp nhất trong 48 giờ đầu?
++ 17-OH progesterone và nhiễm sắc thể đồ :: Nghi bé gái 46,XX bị thiếu 21-hydroxylase.
+- TSH máu gót chân và siêu âm tuyến giáp :: Không giải thích cơ quan sinh dục.
+- Test mồ hôi và định lượng elastase phân :: Tìm xơ nang.
+- Đo testosterone mẹ và siêu âm não của bé :: Không đủ để chẩn đoán.
+! Chưa rõ giới tính: 17-OHP trước khi sốc.
+?P5
+Bé 5 tuổi thiếu 21-hydroxylase thể mất muối, đang uống hydrocortisone và fludrocortisone. Hôm nay sốt 39 °C, ói 4 lần, không giữ được thuốc. Mẹ gọi hỏi. Lời khuyên đúng?
++ Tiêm hydrocortisone ngay rồi đến cấp cứu :: Không uống được khi đang stress: phải đi đường tiêm.
+- Uống lại liều thường ngày vào sáng hôm sau :: Nguy cơ cơn suy thượng thận.
+- Tạm ngưng hydrocortisone vì bé đang bị sốt :: Ngưng là nguy hiểm nhất.
+- Uống gấp đôi fludrocortisone, không cần đi khám :: Không thay được cortisol.
+! Ói thuốc là cấp cứu.
+?P4
+Bé gái 14 tuổi chưa có ngực, chưa có kinh, HA 152/98, K 2,9, 17-OHP không tăng, progesterone cao, androgen rất thấp, nhiễm sắc thể 46,XX. Thiếu men nào?
++ 17α-hydroxylase :: Tăng huyết áp, kali thấp, không có hormone sinh dục.
+- 21-hydroxylase :: Huyết áp thấp, androgen cao.
+- 11β-hydroxylase :: Huyết áp cao nhưng có nam hóa.
+- 5α-reductase :: Không gây tăng huyết áp, gặp ở 46,XY.
+! Cao áp mà không dậy thì: số 17.
+?P5
+Bé trai 6 tuổi có lông mu, dương vật to, cao vượt bạn, tuổi xương 11, hai tinh hoàn 2 mL, HA bình thường, 17-OHP 68 ng/mL. Vì sao đây không phải dậy thì sớm trung ương?
++ Tinh hoàn còn nhỏ: androgen đến từ thượng thận :: Trung ương thì tinh hoàn phải to ≥ 4 mL.
+- Tuổi xương tăng chỉ gặp trong dậy thì ngoại biên :: Gặp ở cả hai.
+- Bé trai không bao giờ bị dậy thì sớm trung ương :: Có, và hay do u.
+- Lông mu sớm luôn là sinh lý ở bé trai sáu tuổi :: Tuổi xương tăng 5 năm là bệnh lý.
+! Bé trai dậy thì sớm: đo tinh hoàn trước.
+?E2.3T
+Xét nghiệm dùng để sàng lọc và chẩn đoán thiếu 21-hydroxylase?
++ 17-OH progesterone :: Chất nằm ngay trước chỗ nghẽn.
+- Cortisol nước tiểu 24 giờ :: Dùng trong hội chứng Cushing.
+- Aldosterone sau truyền muối :: Dùng tìm cường aldosterone.
+- Metanephrine huyết tương :: Dùng tìm u tủy thượng thận.
+! 17-OHP.
+?E3.4
+Một cặp vợ chồng có con đầu bị thiếu 21-hydroxylase. Họ hỏi nguy cơ cho lần mang thai sau?
++ 25% :: Di truyền lặn trên nhiễm sắc thể thường.
+- 50% :: Là nguy cơ trở thành người mang gen.
+- Dưới 1% :: Chỉ đúng khi đột biến mới.
+- 25% ở bé trai, 0% ở bé gái :: Không liên kết giới tính.
+! Lặn: một phần tư.
+?E4.5
+Bé 8 tuổi thiếu 21-hydroxylase: tăng 9 kg trong 1 năm, mặt tròn, chiều cao tăng 2 cm/năm, tuổi xương 7, 17-OHP rất thấp. Điều chỉnh hợp lý?
++ Giảm liều hydrocortisone :: Quá liều corticoid: 17-OHP bị ức chế hẳn, chậm cao.
+- Tăng liều hydrocortisone :: Sẽ lùn và béo thêm.
+- Ngưng hẳn mọi thuốc hôm nay :: Gây cơn suy thượng thận.
+- Đổi sang dexamethasone mỗi tối :: Ức chế tăng trưởng mạnh hơn.
+! 17-OHP quá thấp cũng là xấu.
+
+#ID h42
+#GROUP noitietnhi
+#TITLE Suy giáp bẩm sinh
+#PNT Nhi khoa PNT tập 2, bài 42 (tr. 11–21)
+== OVERVIEW
+## Vì sao phải chạy đua?
+- Hormone giáp cần cho **não trong 2–3 năm đầu**. Đây là nguyên nhân **chậm phát triển trí tuệ có thể phòng được** hay gặp nhất. Khoảng 1/2.000–1/4.000 trẻ.
+- **85%** do **bất thường phát triển tuyến giáp** (lạc chỗ, thiểu sản, không có tuyến). **15%** do **rối loạn tổng hợp** (có bướu, di truyền lặn). Hiếm: trung ương; mẹ dùng thuốc kháng giáp, thiếu iod.
+- Lúc mới sinh **thường không triệu chứng** vì còn T4 của mẹ → **phải sàng lọc**.
+## Dấu hiệu khi trễ
+- **Vàng da kéo dài, ngủ nhiều, bú chậm, táo bón, khóc khàn, thoát vị rốn, lưỡi to, da khô lạnh, thóp sau rộng, giảm trương lực**. Muộn: lùn, chậm nói, chậm đi.
+- Trung ương: **hạ đường huyết, dương vật nhỏ**, khe hở đường giữa.
+## Sàng lọc: máu gót chân ngày 2–4
+- Lấy sớm trước 24 giờ: TSH tăng sinh lý → **dương giả**.
+- **TSH ≥ 40 mU/L** (mẫu sàng lọc) hoặc **FT4 thấp**: **điều trị ngay**, không chờ hình ảnh.
+| TSH | FT4 | Nghĩa |
+| **Cao** | **Thấp** | Nguyên phát – điều trị |
+| Cao | Bình thường | Dưới lâm sàng: TSH > 20 điều trị; 6–20 thử lại sau 1–2 tuần |
+| Thấp hoặc bình thường | **Thấp** | **Trung ương** – kiểm tra cortisol trước |
+- Siêu âm, xạ hình: tìm nguyên nhân, **không được làm trễ thuốc**. **X-quang gối**: mất điểm cốt hóa → bệnh từ trong bụng mẹ.
+## Điều trị
+- **Levothyroxine 10–15 µg/kg/ngày**, bắt đầu **trước 2 tuần tuổi**, uống 1 lần, nghiền với ít nước hoặc sữa mẹ. **Không uống cùng sắt, calci, sữa đậu nành**.
+- Đích: FT4 ở **nửa trên** bình thường trong 2 tuần, **TSH bình thường trong 4 tuần**.
+- Theo dõi: 1–2 tuần sau khi bắt đầu, rồi mỗi 1–3 tháng trong năm đầu, 3–4 tháng đến 3 tuổi.
+- **Thử ngưng thuốc lúc 3 tuổi** nếu nghi thoáng qua (tuyến giáp bình thường, liều thấp).
+- Quá liều: kích thích, tim nhanh, **liền khớp sọ sớm**.
+>> "**2 tuần – 2 giọt máu gót chân – 2 bán cầu não**": thuốc trước 2 tuần thì não phát triển bình thường.
+!! Suy giáp **trung ương**: cho **hydrocortisone trước** levothyroxine để tránh cơn suy thượng thận.
+== CORE
+- Nguyên nhân số một: **loạn phát triển tuyến giáp**.
+- Lúc sinh thường **không dấu hiệu**.
+- Sàng lọc **ngày 2–4**.
+- TSH cao, FT4 thấp: **điều trị ngay**.
+- **10–15 µg/kg/ngày**, trước **2 tuần**.
+- Đừng chờ xạ hình.
+- Tránh uống cùng sắt, calci, đậu nành.
+- Trung ương: TSH không cao; xem cortisol.
+- Vàng da > 2 tuần, khàn, táo bón: thử TSH.
+- Xem lại chẩn đoán lúc **3 tuổi**.
+!! Bẫy thi: sàng lọc **âm tính** chưa loại trừ khi có triệu chứng – thử lại FT4, TSH.
+== Q
+?P3
+Bé 9 ngày tuổi khỏe, bú tốt. Máu gót chân TSH 88 mU/L; máu tĩnh mạch TSH 120, FT4 0,3 ng/dL. Việc đúng hôm nay?
++ Bắt đầu levothyroxine 10–15 µg/kg/ngày :: Mỗi ngày trễ là hại não.
+- Đặt lịch xạ hình, có kết quả rồi điều trị :: Hình ảnh không được làm trễ thuốc.
+- Thử lại sau 4 tuần vì bé chưa có triệu chứng :: Mới sinh thường chưa có dấu hiệu.
+- Cho mẹ uống iod và tiếp tục bú mẹ như thường :: Không sửa được suy giáp nguyên phát.
+! Số xấu là uống thuốc, không đợi dấu.
+?P4
+Bé 5 tuần còn vàng da, ngủ nhiều, táo bón, khóc khàn, thoát vị rốn, lưỡi thè. Mẹ nói "lúc sinh thử máu gót chân bình thường rồi". Bước đúng?
++ Thử lại TSH, FT4 ngay :: Sàng lọc có âm giả; lâm sàng quyết định.
+- Yên tâm vì đã sàng lọc âm tính :: Bỏ sót bệnh hại não.
+- Đổi sữa và cho men tiêu hóa :: Không giải thích các dấu khác.
+- Chỉ chiếu đèn vì đây là vàng da :: Bỏ sót nguyên nhân.
+! Tin em bé hơn tin tờ giấy cũ.
+?P5
+Bé trai 3 tuần: hạ đường huyết tái diễn, dương vật 1,5 cm, vàng da, TSH 1,2, FT4 0,4 ng/dL, cortisol sáng rất thấp. Thứ tự điều trị?
++ Hydrocortisone trước, levothyroxine sau :: Suy tuyến yên: cho giáp trước gây suy thượng thận cấp.
+- Levothyroxine trước, hydrocortisone sau 1 tháng :: Nguy hiểm.
+- Chỉ levothyroxine vì đây là suy giáp nguyên phát :: TSH không cao nên là trung ương.
+- Chỉ cho ăn thường xuyên hơn, chưa cần hormone :: Bỏ sót suy tuyến yên.
+! Mở cửa cortisol trước khi mời T4.
+?P4
+Bé 6 tháng suy giáp bẩm sinh đang uống levothyroxine đủ liều, TSH vẫn 34. Mẹ pha thuốc vào bình sữa đậu nành cùng lúc với siro sắt. Xử trí?
++ Uống riêng thuốc với ít nước, cách sắt vài giờ :: Đậu nành, sắt giảm hấp thu.
+- Tăng gấp ba liều levothyroxine ngay hôm nay :: Chưa sửa cách uống, dễ quá liều.
+- Đổi sang T3 vì bé không đáp ứng được với T4 :: Không cần.
+- Ngưng thuốc vì thuốc đã không còn hiệu quả nữa :: Hại não.
+! Trước khi tăng liều, xem cách uống.
+?P5
+Bé 14 giờ tuổi, mẹ xin về sớm nên được lấy máu gót chân ngay. TSH 32 mU/L. Bé khỏe. Diễn giải và bước tiếp?
++ TSH tăng sinh lý sau sinh, lấy lại mẫu sau 48 giờ :: Lấy trước 24 giờ dễ dương giả.
+- Suy giáp chắc chắn, uống levothyroxine suốt đời :: Chưa đủ căn cứ.
+- Bình thường, không cần phải thử lại lần nào nữa :: Phải có mẫu đúng ngày.
+- Cường giáp sơ sinh do mẹ, cho uống methimazole :: Cường giáp có TSH thấp.
+! Máu gót chân: đợi đủ ngày.
+?E5.3T
+Liều khởi đầu levothyroxine cho trẻ sơ sinh suy giáp bẩm sinh?
++ 10–15 µg/kg/ngày :: Cao hơn hẳn người lớn.
+- 1–2 µg/kg/ngày :: Liều của người lớn.
+- 50–100 µg/kg/ngày :: Quá liều nguy hiểm.
+- 10–15 mg/kg/ngày :: Sai đơn vị nghìn lần.
+! Càng nhỏ, liều theo cân càng cao.
+?E6.4
+Nguyên nhân thường gặp nhất của suy giáp bẩm sinh nguyên phát ở vùng đủ iod?
++ Tuyến giáp lạc chỗ hoặc thiểu sản :: Chiếm khoảng 85%.
+- Rối loạn tổng hợp hormone giáp :: Khoảng 15%, có bướu.
+- Viêm giáp Hashimoto ở trẻ sơ sinh :: Gặp ở trẻ lớn.
+- Kháng thể ức chế từ mẹ truyền sang :: Hiếm, thoáng qua.
+! Tuyến xây sai chỗ.
+?E1.4
+Bé 3 tuổi suy giáp bẩm sinh từ sơ sinh, liều hiện 1,5 µg/kg/ngày và chưa từng tăng, siêu âm tuyến giáp đúng chỗ, bình thường, TSH luôn bình thường. Việc nên làm?
++ Thử ngưng thuốc 4 tuần rồi đo TSH, FT4 :: Có thể là suy giáp thoáng qua.
+- Ngưng thuốc vĩnh viễn, không cần đo lại :: Phải kiểm tra.
+- Tăng liều lên 10 µg/kg/ngày theo tuổi :: Quá liều.
+- Sinh thiết tuyến giáp để tìm nguyên nhân :: Không cần thiết.
+! Ba tuổi: hỏi lại có cần thuốc không.
+?E2.5
+Bé 4 tháng suy giáp đang uống thuốc, mẹ thấy bé quấy, vã mồ hôi, tiêu lỏng, mạch 178, thóp trước nhỏ nhanh. FT4 3,8 ng/dL, TSH < 0,01. Ý nghĩa và xử trí?
++ Quá liều levothyroxine, giảm liều :: Nguy cơ liền khớp sọ sớm, tim nhanh.
+- Chưa đủ liều, cần tăng thêm 25% :: FT4 đã quá cao.
+- Tiêu chảy do virus, giữ nguyên liều :: Bỏ sót cường giáp do thuốc.
+- Bệnh Basedow, cho uống methimazole :: Do thuốc, không phải bệnh mới.
+! Thiếu hại não, thừa hại sọ và tim.
+
+#ID h43
+#GROUP noitietnhi
+#TITLE Đái tháo nhạt ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 43 (tr. 22–30)
+== OVERVIEW
+## Nước chảy tuột ra ngoài
+- **Đa niệu**: > 5 mL/kg/giờ hoặc **> 2 L/m²/24 giờ**. Nước tiểu **trong như nước lã**, tỉ trọng **< 1,005**.
+- Hai loại: **trung ương** (thiếu ADH) và **do thận** (thận không nghe ADH).
+| | **Trung ương** | **Do thận** |
+| Nguyên nhân | **U sọ hầu, u tế bào mầm**, mô bào Langerhans, chấn thương, mổ não, viêm não; vô căn | **Di truyền X (AVPR2)** ở bé trai nhỏ; **tăng calci, hạ kali**, lithium, suy thận mạn |
+| ADH / copeptin | Thấp | **Cao** |
+| Sau DDAVP | Áp lực niệu **tăng > 50%** | Tăng **< 50%** (thường < 10%) |
+- Trẻ lớn: uống nhiều cả đêm, **thèm nước lạnh**, tiểu dầm lại. Nhũ nhi: **sốt không rõ nguyên nhân, quấy, táo bón, chậm lớn, natri tăng**.
+## Chẩn đoán từng bước
+- **B1**: loại **tiểu đường** (đường huyết), tăng calci, hạ kali, suy thận.
+- **B2**: áp lực máu > 300 mOsm/kg (hoặc natri > 145) **mà** áp lực niệu < 300 → gần như chắc chắn, **không cần nhịn nước**.
+- **B3**: chưa rõ → **test nhịn nước** trong bệnh viện, theo dõi cân nặng, natri mỗi giờ. **Dừng** khi sụt **3–5%** cân hoặc natri > 145–150.
+- - Niệu > 600–800: bình thường hoặc **uống nhiều do thói quen/tâm lý**.
+- **B4**: cho **DDAVP** để phân biệt trung ương và thận.
+- **Trung ương**: **MRI não** có thuốc (mất điểm sáng thùy sau, dày cuống tuyến yên), tìm u, đo các hormone tuyến yên khác. MRI bình thường vẫn **lặp lại** định kỳ.
+## Điều trị
+- **Trung ương**: **desmopressin** (xịt mũi, uống), liều thấp nhất, có lúc "thoát nước" mỗi ngày để tránh **hạ natri**.
+- **Do thận**: đủ nước, **ăn nhạt**, **hydrochlorothiazide ± amiloride**, indomethacin; trẻ nhỏ cần ăn qua ống.
+- Bù khi natri cao: hạ **không quá 0,5 mmol/L/giờ (10–12/ngày)**.
+>> Trung ương "**hết hàng**", thận "**không nghe máy**".
+!! Đang dùng desmopressin mà nhức đầu, lơ mơ, co giật: **hạ natri**.
+== CORE
+- Uống nhiều, tiểu nhiều, tỉ trọng **< 1,005**.
+- Loại **đái tháo đường** trước.
+- Áp lực máu cao + niệu loãng: đủ chẩn đoán.
+- DDAVP: tăng > 50% là **trung ương**.
+- Trung ương: **MRI não tìm u**.
+- Thận: bé trai, AVPR2; hoặc calci cao, kali thấp.
+- Trung ương: **desmopressin**.
+- Thận: **thiazide, ăn nhạt**.
+- Test nhịn nước nguy hiểm, làm trong viện.
+- Nhũ nhi sốt + natri cao: nghĩ tới.
+!! Bẫy thi: tiểu nhiều kèm **mất thị trường, nhức đầu, chậm lớn** là u vùng yên cho đến khi loại trừ.
+== Q
+?P3
+Bé 7 tuổi uống 5 L/ngày, thèm nước lạnh, dậy tiểu 5 lần mỗi đêm. Đường huyết 88 mg/dL, Na 148, áp lực máu 304, áp lực niệu 96 mOsm/kg. Bước tiếp?
++ Cho DDAVP để phân biệt trung ương hay do thận :: Đã đủ chẩn đoán đái tháo nhạt.
+- Test nhịn nước 12 giờ tại nhà cho chắc chắn :: Nguy hiểm và không cần thiết.
+- Hạn chế nước uống còn 1 L/ngày trong hai tuần :: Gây tăng natri nặng.
+- Metformin và theo dõi đường huyết mỗi tháng :: Không có đái tháo đường.
+! Máu đặc, niệu loãng: khỏi nhịn nước.
+?P4
+Bé 9 tuổi đái tháo nhạt, sau DDAVP áp lực niệu từ 110 lên 520. Kèm nhức đầu 3 tháng, hay va vào cửa bên cạnh, 1 năm không cao thêm. Bước bắt buộc?
++ MRI não vùng yên có thuốc cản từ :: Nghi u sọ hầu hoặc u tế bào mầm.
+- Siêu âm thận tìm nang và ứ nước :: Đáp ứng DDAVP nghĩa là trung ương.
+- Xét nghiệm gen AVPR2 cho bé và mẹ :: Dành cho thể do thận.
+- Theo dõi thêm một năm rồi tính :: Trễ chẩn đoán u.
+! Đái nhạt cộng mất thị trường: u.
+?P5
+Bé trai 3 tháng sốt tái diễn không ổ nhiễm trùng, ói, táo bón, chậm tăng cân. Na 164, áp lực niệu 80, copeptin rất cao, không đổi sau DDAVP. Cậu ruột cũng từng bị. Điều trị nền?
++ Hydrochlorothiazide, chế độ ít muối, đủ nước :: Do thận, di truyền X.
+- Desmopressin xịt mũi liều tăng dần đến khi hết :: Thận không đáp ứng.
+- Kháng sinh kéo dài vì sốt tái diễn nhiều lần :: Sốt do mất nước.
+- Sữa đặc hơn và nhiều muối hơn cho mau tăng cân :: Tăng tải chất tan, tiểu nhiều hơn.
+! Thận điếc: lợi tiểu nghịch lý.
+?P4
+Bé 10 tuổi đái tháo nhạt trung ương dùng desmopressin. Hôm nay đi thi bơi, uống rất nhiều nước, chiều nhức đầu, ói, co giật. Na 117. Nguyên nhân?
++ Hạ natri do giữ nước khi còn tác dụng thuốc :: Uống nhiều mà thận không thải nước được.
+- Quên uống thuốc nên mất nước quá nhiều :: Sẽ tăng natri.
+- Hạ đường huyết do vận động quá sức :: Natri 117 đã giải thích.
+- U não lớn nhanh chèn ép gây co giật :: Có thể nhưng natri là nguyên nhân gần.
+! Có desmopressin thì uống theo khát.
+?P5
+Bé 6 tuổi tiểu nhiều. Test nhịn nước: sau 8 giờ cân giảm 2%, Na 141, áp lực niệu 820 mOsm/kg. Ban đêm bé không dậy uống. Kết luận?
++ Uống nhiều do thói quen, tập giảm dần :: Thận cô đặc tốt, ADH bình thường.
+- Đái tháo nhạt do thận, cần thiazide :: Không thể đạt 820.
+- Đái tháo nhạt trung ương, cần desmopressin :: Không thể đạt 820 khi thiếu ADH.
+- Đái tháo đường type 1 giai đoạn sớm :: Phải có đường huyết cao.
+! Cô đặc được là thận và não đều ổn.
+?E3.3T
+Chất nào dùng để phân biệt đái tháo nhạt trung ương và do thận?
++ Desmopressin :: Trung ương: áp lực niệu tăng trên 50%.
+- Furosemide :: Làm loãng nước tiểu.
+- Glucagon :: Dùng khi hạ đường huyết.
+- Captopril :: Dùng tìm hẹp động mạch thận.
+! Cho hormone xem thận có nghe không.
+?E4.4
+Điện giải nào bất thường có thể gây đái tháo nhạt do thận mắc phải?
++ Kali 2,4 mmol/L :: Hạ kali kéo dài làm giảm đáp ứng ADH.
+- Natri 136 mmol/L :: Bình thường.
+- Calci toàn phần 9,2 mg/dL :: Bình thường; phải tăng calci mới gây.
+- Phospho 4,8 mg/dL :: Bình thường ở trẻ.
+! Kali thấp, calci cao: thận lãng tai.
+?E5.5
+Bé 4 tuổi đái tháo nhạt trung ương, MRI: dày cuống tuyến yên 5 mm, không thấy khối. Có viêm tai tái phát, tổn thương da bong vảy da đầu, X-quang sọ có ổ khuyết xương. Chẩn đoán nền?
++ Mô bào Langerhans :: Khuyết xương sọ, da đầu, tai, đái tháo nhạt.
+- Lao màng não cũ :: Không gây ổ khuyết xương sọ rõ.
+- Bệnh Wilson giai đoạn đầu :: Gan, não, không khuyết sọ.
+- Hội chứng Bartter ở trẻ nhỏ :: Kiềm, hạ kali, không dày cuống yên.
+! Sọ thủng lỗ và tiểu nhạt: Langerhans.
+
+#ID h44
+#GROUP noitietnhi
+#TITLE Dậy thì sớm
+#PNT Nhi khoa PNT tập 2, bài 44 (tr. 31–46)
+== OVERVIEW
+## Mốc tuổi
+- **Bé gái: vú phát triển trước 8 tuổi**. **Bé trai: tinh hoàn ≥ 4 mL trước 9 tuổi**.
+- Thứ tự thường: gái – **vú** → lông mu → cao vọt → **kinh** (khoảng 2–2,5 năm sau vú). Trai – **tinh hoàn to** → lông mu, dương vật → cao vọt.
+## Trung ương hay ngoại biên?
+| | **Trung ương** (phụ thuộc GnRH) | **Ngoại biên** (không phụ thuộc) |
+| Trục não | **Bật sớm** | Không bật |
+| LH nền | **> 0,3** | Thấp |
+| LH sau GnRH | **> 5–7 mUI/mL** | Không tăng |
+| Tinh hoàn | **To hai bên** | Nhỏ (thượng thận) hoặc **to một bên** (u) |
+| Nguyên nhân | Gái: **vô căn 75–90%**. Trai: **40–90% có tổn thương não** (hamartoma, u) | Tăng sinh thượng thận, u, nang buồng trứng, **McCune-Albright**, kem hormone, suy giáp |
+- **McCune-Albright**: dậy thì sớm + **mảng cà phê sữa bờ răng cưa** + loạn sản sợi xương.
+- **Suy giáp nguyên phát nặng**: dậy thì sớm mà **tuổi xương chậm**.
+## Biến thể lành tính
+- **Vú to sớm đơn thuần**: < 2–3 tuổi, không cao vọt, **tuổi xương bình thường**. **Lông mu sớm đơn thuần**: androgen thượng thận nhẹ.
+## Vì sao phải lo?
+- **Cao nhanh lúc nhỏ, lùn khi lớn** do đầu xương đóng sớm; tâm lý; nguy cơ bị xâm hại.
+## Xét nghiệm
+- **Tuổi xương** (X-quang bàn tay trái), LH, FSH, estradiol/testosterone, test GnRH, siêu âm tử cung – buồng trứng (tử cung > 34 mm), TSH, 17-OHP.
+- **MRI não**: **mọi bé trai**, bé gái **< 6 tuổi** hoặc có dấu thần kinh.
+## Điều trị
+- **Trung ương**: **đồng vận GnRH** (triptorelin 3,75 mg mỗi 28 ngày, leuprolide) – dùng liên tục làm **tắt** trục. Lợi nhất khi bắt đầu **< 6–7 tuổi**. Có thể ra ít máu âm đạo sau mũi đầu.
+- Theo dõi mỗi 3–6 tháng: chiều cao, Tanner, tuổi xương. Ngưng khi khoảng 11–12 tuổi (tuổi xương 12–12,5).
+- **Ngoại biên**: chữa nguyên nhân (hydrocortisone, mổ u, letrozole).
+>> **Trai dậy thì sớm = tìm bệnh. Gái dậy thì sớm = thường vô căn.**
+!! Bé trai: **đo tinh hoàn** trước mọi xét nghiệm đắt tiền.
+== CORE
+- Gái **< 8**, trai **< 9** tuổi.
+- Dấu đầu tiên: gái **vú**, trai **tinh hoàn ≥ 4 mL**.
+- LH nền > 0,3; sau kích thích > 5: **trung ương**.
+- Trai và gái < 6 tuổi: **MRI não**.
+- Ngoại biên: LH thấp; tinh hoàn không to hoặc to một bên.
+- McCune-Albright: cà phê sữa + xương.
+- Hậu quả: **lùn khi lớn**.
+- Điều trị trung ương: **đồng vận GnRH**.
+- Vú to sớm đơn thuần: chỉ theo dõi.
+- Suy giáp: tuổi xương chậm.
+!! Bẫy thi: bé trai 6 tuổi có lông mu mà **tinh hoàn 2 mL** là **ngoại biên** (thượng thận).
+== Q
+?P3
+Bé gái 6 tuổi 10 tháng có vú Tanner 3, cao 9 cm trong năm qua, tuổi xương 9,5. LH nền 1,1 mUI/mL, test GnRH LH đỉnh 18. MRI não bình thường. Điều trị?
++ Triptorelin mỗi 28 ngày :: Dậy thì sớm trung ương, tuổi xương tiến nhanh.
+- Hydrocortisone uống mỗi ngày :: Dành cho tăng sinh thượng thận.
+- Hormone tăng trưởng đơn thuần :: Không chặn được dậy thì.
+- Theo dõi đến 10 tuổi rồi tính :: Mất chiều cao khi trưởng thành.
+! LH bật: khóa bằng GnRH liên tục.
+?P4
+Bé gái 18 tháng vú hai bên Tanner 2 từ 6 tháng nay, không lông mu, tốc độ cao bình thường, tuổi xương 18 tháng, LH rất thấp. Xử trí?
++ Theo dõi mỗi vài tháng :: Vú to sớm đơn thuần, lành tính.
+- Triptorelin mỗi 28 ngày :: Không phải dậy thì sớm trung ương.
+- Sinh thiết mô tuyến vú :: Có thể làm hỏng mầm vú.
+- MRI não và mổ thăm dò :: Không có chỉ định.
+! Chỉ có vú, xương đứng yên: chờ.
+?P5
+Bé trai 7 tuổi giọng trầm, dương vật to, tinh hoàn hai bên 8 mL, cao nhanh, thỉnh thoảng có cơn cười vô cớ. LH đỉnh 22. Bước cần làm và nghi gì?
++ MRI não, nghi hamartoma vùng dưới đồi :: Trai dậy thì trung ương kèm cơn cười.
+- 17-OHP, nghi tăng sinh thượng thận bẩm sinh :: Tinh hoàn sẽ nhỏ, LH thấp.
+- Siêu âm tinh hoàn, nghi u tế bào Leydig :: U chỉ làm to một bên, LH thấp.
+- Không cần làm gì vì bé trai thường vô căn :: Bé trai hay có tổn thương não.
+! Trai – tinh hoàn to – cười: nhìn dưới đồi.
+?P4
+Bé gái 4 tuổi ra huyết âm đạo, có mảng da nâu lớn bờ răng cưa ở lưng, từng gãy xương đùi sau té nhẹ. LH rất thấp, estradiol cao từng đợt, nang buồng trứng. Chẩn đoán?
++ Hội chứng McCune-Albright :: Bộ ba da – xương – dậy thì ngoại biên.
+- U sợi thần kinh type 1 :: Mảng cà phê sữa bờ nhẵn, nhiều mảng.
+- Dậy thì sớm trung ương vô căn :: LH phải tăng.
+- Dị vật âm đạo gây chảy máu :: Không giải thích da và xương.
+! Bờ răng cưa, xương giòn, ra kinh sớm.
+?P5
+Bé gái 7 tuổi vú phát triển, ra huyết nhẹ, nhưng thấp, tăng cân, táo bón, da khô, tuổi xương chỉ 4,5. TSH 420. Điều trị đúng?
++ Levothyroxine :: Suy giáp nặng gây dậy thì sớm, tuổi xương chậm.
+- Triptorelin :: Không cần, sẽ hết khi chữa suy giáp.
+- Cắt buồng trứng có nang :: Nang tự hết khi TSH về bình thường.
+- Hormone tăng trưởng :: Chưa sửa nguyên nhân.
+! Dậy thì sớm mà xương chậm: tuyến giáp.
+?E6.3T
+Dấu hiệu đầu tiên của dậy thì ở bé trai?
++ Tinh hoàn to từ 4 mL :: Đo bằng thước Prader.
+- Vỡ giọng :: Xuất hiện muộn hơn.
+- Mọc râu mép :: Xuất hiện muộn.
+- Xuất tinh lần đầu :: Khoảng giữa dậy thì.
+! Trai: tinh hoàn; gái: vú.
+?E1.4
+Bé gái 5 tuổi dậy thì sớm trung ương, khám thần kinh bình thường. Mẹ hỏi có cần chụp MRI não không vì "bé gái thường vô căn". Trả lời?
++ Vẫn cần, vì dưới 6 tuổi nguy cơ có tổn thương cao hơn :: Khuyến cáo MRI cho gái < 6 tuổi.
+- Không cần, chỉ bé trai mới phải chụp MRI trong mọi tuổi :: Bỏ sót ở bé gái nhỏ.
+- Không cần vì khám thần kinh bình thường là đủ loại trừ u :: Hamartoma có thể im lặng.
+- Chỉ cần X-quang sọ thẳng và nghiêng là đủ để loại trừ u :: Không thấy được vùng dưới đồi.
+! Càng nhỏ càng phải nhìn não.
+?E2.5
+Bé gái 6,5 tuổi dậy thì sớm trung ương, tuổi xương 10. Ba mẹ nói: "Cháu cao nhất lớp, sao phải chữa?" Giải thích đúng nhất?
++ Xương sẽ đóng sớm nên khi lớn dễ thấp hơn tiềm năng :: Cao sớm, dừng sớm.
+- Cao nhất lớp nghĩa là khi lớn chắc chắn cũng cao nhất :: Ngược lại.
+- Chữa để cháu cao nhanh hơn nữa ngay trong năm học này :: Thuốc làm chậm tốc độ cao.
+- Chữa vì dậy thì sớm luôn luôn là dấu hiệu của ung thư :: Bé gái đa số vô căn.
+! Cao trước, dừng trước.
+
+#ID h45
+#GROUP noitietnhi
+#TITLE Đái tháo đường ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 45 (tr. 47–59)
+== OVERVIEW
+## Tiêu chuẩn chẩn đoán
+- **Triệu chứng (tiểu nhiều, uống nhiều, sụt cân) + đường huyết bất kỳ ≥ 200 mg/dL (11,1 mmol/L)**: đủ, **không cần** nghiệm pháp dung nạp.
+- Hoặc: đói ≥ 126; 2 giờ sau 1,75 g/kg glucose ≥ 200; **HbA1c ≥ 6,5%** (không triệu chứng thì phải lặp lại).
+| | **Type 1** | **Type 2** |
+| Cơ chế | Tự miễn phá tế bào β | Kháng insulin |
+| Tuổi | Mọi tuổi, đỉnh 5 và 10–14 | Thường sau dậy thì |
+| Dáng | Gầy, **sụt cân** | **Béo phì, gai đen** |
+| Kháng thể (GAD65, IA-2, IAA, ZnT8) | **Dương** | Âm |
+| C-peptide | Thấp | Bình thường hoặc cao |
+| Nhiễm toan ceton lúc đầu | Hay gặp | Ít hơn |
+- Sơ sinh < 6 tháng: nghĩ **đơn gen**. Ba thế hệ, nhẹ: **MODY**.
+## Insulin (type 1)
+| Loại | Bắt đầu | Kéo dài |
+| Tác dụng nhanh (lispro, aspart) | 5–15 phút | 3–5 giờ |
+| Regular | 30–60 phút | 5–8 giờ |
+| NPH | 2–4 giờ | 12–24 giờ |
+| Kéo dài (glargine, degludec) | 2–4 giờ, không đỉnh | ≥ 24 giờ |
+- Tổng liều: **0,5–1 đơn vị/kg/ngày**; dậy thì 1,2–2; **"trăng mật"** < 0,5.
+- **Phác đồ nền – bữa ăn**: khoảng **40–50% nền**, phần còn lại chia trước mỗi bữa. Bơm insulin và cảm biến liên tục nếu có.
+- Đích: HbA1c **< 7%** (cá thể hóa), đường huyết 70–180 mg/dL trên 70% thời gian.
+## Hạ đường huyết (< 70 mg/dL)
+- Tỉnh: **15 g đường** (0,3 g/kg), thử lại sau 15 phút. **Mê, co giật**: **glucagon** 0,5 mg (< 25 kg hoặc < 6–8 tuổi) / 1 mg, hoặc dextrose 10% tĩnh mạch.
+## Ngày bệnh
+- **Không bao giờ ngưng insulin nền**; đo đường và **ceton** mỗi 2–4 giờ; uống nhiều nước.
+## Tầm soát
+- Type 1: **bệnh giáp, celiac**; sau 5 năm hoặc từ 11 tuổi: **mắt, thận (albumin niệu)**, lipid, huyết áp.
+- Type 2: tầm soát biến chứng **ngay lúc chẩn đoán**. Thuốc: **metformin**; HbA1c ≥ 8,5% hoặc có ceton: **insulin trước**.
+>> Trẻ **tiểu dầm trở lại + sụt cân**: chích đầu ngón tay ngay hôm nay.
+!! "Trăng mật" không phải khỏi bệnh: giảm liều nhưng **không ngưng**.
+== CORE
+- Triệu chứng + **≥ 200 mg/dL** là đủ.
+- Type 1: gầy, kháng thể, C-peptide thấp → **insulin suốt đời**.
+- Type 2: béo, **gai đen** → lối sống, metformin.
+- 0,5–1 đơn vị/kg/ngày; nền – bữa ăn.
+- Hạ đường: 15 g – 15 phút; mê: **glucagon**.
+- Bệnh: không ngưng insulin.
+- HbA1c < 7%.
+- Tầm soát giáp, celiac.
+- < 6 tháng: đơn gen.
+- Type 2: soi mắt, thử thận ngay từ đầu.
+!! Bẫy thi: trẻ có triệu chứng mà **chờ nghiệm pháp dung nạp** là sai, có thể vào toan ceton trong 1–2 ngày.
+== Q
+?P3
+Bé 8 tuổi tiểu dầm lại 2 tuần, uống nhiều, sụt 3 kg, tỉnh táo. Đường huyết bất kỳ 342 mg/dL, ceton niệu 2+, pH 7,36. Hành động đúng?
++ Chẩn đoán đái tháo đường, bắt đầu insulin hôm nay :: Triệu chứng và ≥ 200 là đủ.
+- Hẹn nghiệm pháp dung nạp glucose vào tuần sau :: Trì hoãn, dễ vào toan ceton.
+- Metformin và giảm ngọt, khám lại sau một tháng :: Type 1 cần insulin.
+- Đo lại đường lúc đói ba ngày liền rồi kết luận :: Không cần khi có triệu chứng.
+! Đủ dấu, đủ số: tiêm hôm nay.
+?P4
+Bé 5 tuổi 18 kg đái tháo đường type 1, ngã ra co giật ở lớp, đường huyết 34 mg/dL. Cô giáo có hộp glucagon. Làm gì?
++ Tiêm bắp glucagon 0,5 mg, đặt nằm nghiêng :: Trẻ nhỏ mê: không cho uống.
+- Đổ nước đường vào miệng cho bé nuốt :: Dễ sặc khi đang co giật.
+- Tiêm thêm insulin nhanh theo liều bữa ăn :: Giết trẻ.
+- Chờ xe cấp cứu tới, không can thiệp gì :: Não thiếu đường từng phút.
+! Mê: kim glucagon, không nước đường.
+?P5
+Bé 11 tuổi type 1 được 3 tháng, liều giảm dần còn 0,2 đơn vị/kg/ngày mà đường huyết đẹp, HbA1c 6,4%. Gia đình muốn ngưng insulin vì "thầy thuốc nam chữa khỏi". Tư vấn đúng?
++ Đây là giai đoạn trăng mật, giữ liều thấp, không ngưng :: Tế bào β còn lại hồi phục tạm thời.
+- Bệnh đã khỏi, có thể ngưng insulin và ăn uống tự do :: Sẽ vào toan ceton.
+- Đổi sang metformin uống vì nhu cầu insulin đã rất thấp :: Không thay được insulin.
+- Tăng insulin lên lại 1 đơn vị/kg/ngày cho đúng cân nặng :: Gây hạ đường huyết.
+! Trăng mật rồi cũng hết.
+?P4
+Bé gái 14 tuổi BMI bách phân vị 98, gai đen cổ, không triệu chứng. HbA1c 7,1%, lặp lại 7,0%; kháng thể âm, không ceton. Khởi đầu?
++ Lối sống và metformin, tầm soát mắt, thận ngay :: Type 2, HbA1c < 8,5%.
+- Insulin nền – bữa ăn liều 1 đơn vị/kg/ngày :: Chưa cần khi HbA1c thấp, không ceton.
+- Chờ 5 năm sau mới soi đáy mắt và thử albumin niệu :: Đó là lịch của type 1.
+- Chỉ dặn giảm nước ngọt, một năm sau thử lại máu :: Đã đủ tiêu chuẩn, cần điều trị.
+! Gai đen, kháng thể âm: metformin.
+?P5
+Bé 9 tuổi type 1 bị cúm, sốt, ăn ít. Mẹ hỏi: "Cháu không ăn thì tôi bỏ mũi insulin nền nhé?" Đường huyết 260, ceton máu 1,8 mmol/L. Trả lời?
++ Giữ insulin nền, thêm liều nhanh, uống nhiều nước, đo ceton :: Bệnh làm tăng nhu cầu insulin.
+- Đồng ý bỏ, vì không ăn thì không cần insulin nữa :: Con đường nhanh nhất tới toan ceton.
+- Giảm nửa liều nền và cho uống nước ngọt có đường :: Đường huyết đang cao, có ceton.
+- Bỏ mọi mũi tiêm và theo dõi đường huyết ngày mai :: Nguy hiểm.
+! Ngày bệnh: nền không bao giờ nghỉ.
+?E3.3T
+Kháng thể nào ủng hộ chẩn đoán đái tháo đường type 1?
++ Kháng GAD65 :: Tự miễn chống tế bào β.
+- Kháng TPO :: Bệnh giáp tự miễn.
+- Kháng dsDNA :: Lupus.
+- Kháng transglutaminase mô :: Celiac, có thể đi kèm.
+! GAD, IA-2, insulin, ZnT8.
+?E4.4
+Bé 4 tháng tuổi đường huyết 480 mg/dL, kháng thể âm. Xét nghiệm nào có thể đổi hẳn cách điều trị?
++ Gen kênh kali KCNJ11/ABCC8 :: Đái tháo đường sơ sinh có thể chuyển sang sulfonylurea.
+- Kháng thể kháng tuyến giáp :: Không đổi điều trị đường huyết.
+- Nghiệm pháp dung nạp glucose :: Đã rõ chẩn đoán.
+- Test mồ hôi tìm xơ nang :: Ít giải thích ở tuổi này.
+! Dưới 6 tháng: hỏi gen.
+?E5.4
+Bé 7 tuổi type 1, 25 kg, tổng liều 0,8 đơn vị/kg/ngày theo phác đồ nền – bữa ăn, nền chiếm 40%. Liều glargine mỗi ngày?
++ 8 đơn vị :: 25 × 0,8 = 20; 40% là 8.
+- 20 đơn vị :: Đó là tổng liều.
+- 12 đơn vị :: Đó là phần chia cho bữa ăn.
+- 4 đơn vị :: Là liều mỗi bữa.
+! Tổng liều trước, rồi chia nền.
+?E6.5
+Bé 12 tuổi type 1 hay hạ đường huyết không rõ lý do, nhu cầu insulin giảm dần, mệt, sạm da, chóng mặt khi đứng, Na 130, K 5,8. Bệnh tự miễn đi kèm nào cần nghĩ?
++ Bệnh Addison :: Thiếu cortisol làm tăng nhạy insulin, natri thấp, kali cao.
+- Viêm giáp Hashimoto :: Không gây sạm da, kali cao.
+- Bệnh celiac :: Có thể hạ đường nhưng không sạm da, tăng kali.
+- Giai đoạn trăng mật kéo dài :: Không có rối loạn điện giải.
+! Type 1 tự nhiên cần ít insulin: thượng thận?
+
+#ID h46
+#GROUP noitietnhi
+#TITLE Nhiễm toan ceton do đái tháo đường ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 46 (tr. 60–69)
+== OVERVIEW
+## Ba tiêu chuẩn
+- **Đường huyết > 200 mg/dL (11 mmol/L)** + **pH < 7,3 hoặc HCO₃⁻ < 18** + **ceton máu ≥ 3 mmol/L** hoặc ceton niệu vừa – nhiều.
+| Mức | pH | HCO₃⁻ |
+| Nhẹ | < 7,3 | < 15–18 |
+| Vừa | < 7,2 | < 10 |
+| **Nặng** | **< 7,1** | **< 5** |
+- Dấu hiệu: **đau bụng, ói** (dễ nhầm viêm ruột thừa), **thở sâu nhanh (Kussmaul), hơi thở mùi trái cây**, mất nước 5–10%, lơ mơ.
+- **Natri hiệu chỉnh** = Na + 1,6–2 × (đường − 100)/100. **Kali cơ thể luôn thiếu** dù máu bình thường hay cao.
+## Phác đồ từng bước
+- **1. Dịch trước**: sốc → NaCl 0,9% **20 mL/kg**; không sốc → **10 mL/kg trong giờ đầu**. Bù phần thiếu trong **24–48 giờ**, không quá 1,5–2 lần nhu cầu.
+- **2. Insulin sau 1 giờ bù dịch**: **0,05–0,1 đơn vị/kg/giờ** truyền tĩnh mạch. **Không bolus** ở trẻ em.
+- **3. Kali**: thêm **40 mmol/L** khi đã tiểu và kali < 5,5. **Kali < 3,5 (nhất là < 3): bù kali trước, hoãn insulin**.
+- **4. Khi đường 250–300 mg/dL**: **thêm dextrose 5–12,5%**, **không giảm insulin sớm**. Đường giảm 50–100 mg/dL/giờ là đẹp.
+- **5. Bicarbonate**: **không dùng** thường quy; chỉ khi tăng kali đe dọa hoặc pH < 6,9 kèm tim suy.
+- **6. Chuyển tiêm dưới da** khi pH > 7,3, HCO₃⁻ > 15–18, khoảng trống anion bình thường, ăn được; **tiêm trước, ngưng truyền sau** (15–30 phút với insulin nhanh, 1–2 giờ với nền).
+## Phù não: 0,5–1%, tử vong cao
+- Thường **4–12 giờ sau bắt đầu điều trị**. Nguy cơ: **< 5 tuổi, mới mắc, pH rất thấp, urê cao, PaCO₂ rất thấp, dùng bicarbonate**, natri không tăng khi đường giảm.
+- Dấu hiệu: **nhức đầu, lơ mơ lại, mạch chậm, huyết áp tăng**, ói lại, đồng tử bất thường.
+- Xử trí **ngay, không chờ CT**: đầu cao 30°, **mannitol 0,5–1 g/kg** hoặc **NaCl 3% 2,5–5 mL/kg**, giảm dịch.
+## Tăng áp lực thẩm thấu (HHS)
+- Đường > 600, áp lực > 320, ceton ít, thiếu nước rất nặng, hay ở thiếu niên béo type 2: **bù dịch nhiều hơn, insulin trễ hơn**.
+>> Thứ tự: "**Nước – (đợi 1 giờ) – Insulin – Kali – Đường**".
+!! Đang khá lên mà **nhức đầu, mạch chậm**: phù não, cho mannitol ngay.
+== CORE
+- Đường > 200, pH < 7,3, ceton.
+- Đau bụng + thở sâu: thử đường huyết.
+- **Dịch trước, insulin sau 1 giờ, không bolus**.
+- Insulin 0,05–0,1 đơn vị/kg/giờ.
+- **Kali < 3,5: bù trước**.
+- Đường 250–300: **thêm dextrose**, giữ insulin.
+- **Không bicarbonate** thường quy.
+- Phù não: nhức đầu, mạch chậm; **mannitol** ngay.
+- Hết toan khi **khoảng trống anion** đóng, không nhìn đường.
+- Bù dịch 24–48 giờ.
+!! Bẫy thi: đường huyết về 180 nhưng HCO₃⁻ còn 9 thì **chưa được ngưng insulin**.
+== Q
+?P3
+Bé 7 tuổi 22 kg, ói, đau bụng, thở sâu, pH 7,08, HCO₃⁻ 6, đường 480, K 4,6, HA ổn, mất nước vừa. Giờ đầu tiên nên làm?
++ NaCl 0,9% 10 mL/kg, insulin bắt đầu giờ thứ hai :: Không sốc: dịch trước.
+- Bolus insulin 0,1 đơn vị/kg rồi mới truyền dịch :: Không bolus ở trẻ, tăng phù não, hạ kali.
+- Bicarbonate 2 mEq/kg vì pH dưới 7,1 :: Tăng nguy cơ phù não.
+- Mổ thăm dò vì đau bụng và phản ứng thành bụng :: Đau do toan, sẽ hết khi điều trị.
+! Nước trước, insulin sau.
+?P4
+Bé 10 tuổi toan ceton, sau 5 giờ: đường huyết 230 mg/dL, pH 7,18, HCO₃⁻ 9, khoảng trống anion 24. Đang truyền insulin 0,1 đơn vị/kg/giờ và NaCl 0,9%. Điều chỉnh?
++ Thêm dextrose vào dịch, giữ insulin :: Còn toan, cần insulin để hết ceton.
+- Ngưng insulin vì đường huyết đã gần bình thường :: Ceton sẽ tăng lại.
+- Giảm insulin còn 0,01 và ngưng hẳn dịch truyền :: Quá thấp để ức chế ceton.
+- Chuyển ngay sang tiêm dưới da và cho ăn cơm :: Chưa hết toan.
+! Nhìn khoảng trống anion, đừng nhìn đường.
+?P5
+Bé 4 tuổi toan ceton mới mắc, sau 7 giờ điều trị đang tỉnh thì than nhức đầu, ói lại, ngủ gà, mạch từ 130 còn 68, HA 128/84. Việc đầu tiên?
++ Mannitol 0,5–1 g/kg và nâng đầu cao :: Phù não: điều trị trước, CT sau.
+- Chụp CT sọ rồi mới quyết định thuốc :: Mất thời gian vàng.
+- Bolus thêm NaCl 0,9% 20 mL/kg :: Làm phù não nặng.
+- Tăng insulin gấp đôi để hết toan nhanh :: Áp lực thẩm thấu tụt nhanh hơn.
+! Mạch chậm, huyết áp lên: não đang sưng.
+?P4
+Bé 12 tuổi toan ceton, K 2,7 mmol/L, ECG sóng U, đã tiểu. Đã bù NaCl 10 mL/kg. Bước tiếp?
++ Bù kali tĩnh mạch, hoãn insulin đến khi kali ổn :: Insulin đẩy kali vào tế bào gây loạn nhịp.
+- Bắt đầu insulin 0,1 đơn vị/kg/giờ ngay không kali :: Có thể ngưng tim.
+- Furosemide để bớt ceton ra theo đường nước tiểu :: Mất kali thêm.
+- Bicarbonate để pH lên nhanh rồi tính kali sau :: Kali tụt thêm.
+! Kali dưới 3,5: nợ kali trả trước.
+?P5
+Bé trai 15 tuổi BMI 36, lơ mơ, đường huyết 1.080 mg/dL, áp lực thẩm thấu 368, pH 7,33, ceton rất ít, HA 86/50. So với toan ceton, điều trị khác ở điểm nào?
++ Bù dịch nhiều hơn, insulin trễ và liều thấp hơn :: Tăng áp lực thẩm thấu: thiếu nước rất nặng.
+- Insulin liều cao hơn, truyền dịch ít hơn một nửa :: Gây trụy mạch.
+- Chỉ cần uống nước lọc và metformin tại nhà :: Nguy kịch.
+- Bicarbonate là thuốc chính trong bệnh cảnh này :: Không có toan.
+! Đường trên nghìn, ít ceton: khát hơn là chua.
+?E1.3T
+Tiêu chuẩn nào cho biết toan ceton đã hết?
++ Khoảng trống anion về bình thường :: Kèm pH > 7,3, HCO₃⁻ > 15.
+- Đường huyết dưới 200 mg/dL :: Về trước khi hết ceton.
+- Ceton niệu âm tính :: Có thể dương kéo dài dù đã hết toan.
+- Kali máu trên 4 mmol/L :: Không liên quan.
+! Đóng khoảng trống.
+?E2.4
+Bé 9 tuổi toan ceton: Na 128, đường huyết 600 mg/dL. Natri hiệu chỉnh khoảng bao nhiêu (hệ số 1,6)?
++ 136 mmol/L :: 128 + 1,6 × 5.
+- 128 mmol/L :: Chưa hiệu chỉnh.
+- 120 mmol/L :: Trừ thay vì cộng.
+- 150 mmol/L :: Tính dư.
+! Mỗi 100 mg đường dư, cộng 1,6.
+?E3.4
+Bé 11 tuổi hết toan ceton, ăn được, sắp chuyển từ truyền sang tiêm insulin nền – bữa ăn. Thứ tự đúng?
++ Tiêm insulin dưới da trước rồi mới ngưng truyền :: Tránh khoảng trống không có insulin.
+- Ngưng truyền 4 giờ rồi mới tiêm mũi dưới da đầu :: Ceton trở lại.
+- Ngưng truyền, đợi đường trên 300 thì mới tiêm :: Sai.
+- Truyền và tiêm cùng kéo dài thêm hai ngày nữa :: Hạ đường huyết.
+! Chồng lên nhau một chút.
+?E4.5
+Bé 13 tuổi type 1 vào toan ceton lần thứ 5 trong một năm, HbA1c 12,8%, cân tụt, ở nhà một mình, thừa nhận bỏ mũi tiêm để gầy. Can thiệp quan trọng nhất sau khi ổn?
++ Người lớn giám sát tiêm, đánh giá tâm lý và ăn uống :: Bỏ insulin là nguyên nhân tái phát hàng đầu.
+- Tăng gấp đôi liều insulin ghi trong toa khi về nhà :: Vẫn không tiêm thì vô ích.
+- Đổi sang metformin vì bé không thích bị tiêm chích :: Type 1 cần insulin.
+- Cấm bé ăn mọi loại tinh bột cho đến khi HbA1c đẹp :: Không giải quyết nguyên nhân.
+! Toan ceton tái phát: tìm lý do bỏ thuốc.

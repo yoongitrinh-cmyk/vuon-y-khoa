@@ -1,0 +1,132 @@
+id: 21
+title: Tân sinh trong biểu mô cổ tử cung (CIN)
+part: 3
+src: Giáo trình bài 21 · Slide Tân sinh trong biểu mô CTC
+lead: Hiểu CIN sinh ra ở đâu, vì sao, và chọn đúng giữa theo dõi, đốt, cắt vòng điện hay khoét chóp.
+%% learn
+## CIN là gì, ở đâu?
+**Tổn thương tiền ung thư trong biểu mô cổ tử cung do HPV, màng đáy còn nguyên**. Phát sinh ở **vùng chuyển tiếp**: giữa ranh giới lát–trụ cũ và mới.
+- Cổ ngoài: biểu mô **lát tầng**. Kênh cổ: biểu mô **trụ tuyến**.
+- Dậy thì: tuyến lộ ra ngoài gặp acid âm đạo → **chuyển sản** gai. Chỗ đang chuyển sản dễ nhiễm HPV.
+- Mãn kinh: ranh giới lùi **vào kênh**, soi khó thấy.
+## Ba mức độ
+| Mức | Tế bào bất thường chiếm | Xếp loại tế bào học | Hướng tiến triển |
+| **CIN 1** | **1/3 dưới** | LSIL | Phần lớn **tự khỏi** |
+| **CIN 2** | **2/3 dưới** | HSIL | Có thể tiến triển |
+| **CIN 3** | **Gần hết bề dày** | HSIL | Tiền ung thư thật sự |
+| CIS | Toàn bộ bề dày | HSIL | Màng đáy còn nguyên |
+Dấu hiệu tế bào: nhân to, sậm màu, **tỷ lệ nhân/bào tương tăng**, mất phân cực.
+### Thời gian từ bình thường
+Đến loạn sản nhẹ 1,62 năm; vừa 2,20 năm; nặng **4,51 năm**.
+## Sinh bệnh học
+HPV nguy cơ cao tạo **E6 phá p53** và **E7 bất hoạt Rb** → tế bào hỏng ADN vẫn nhân lên.
+**Đa số nhiễm HPV tự thải**, nhất là dưới 21–25 tuổi. Chỉ **nhiễm dai dẳng** mới thành CIN 3, ung thư.
+### Yếu tố thúc đẩy
+Hút thuốc, quan hệ sớm, nhiều bạn tình, đa sản, bệnh lây qua tình dục, **HIV/suy giảm miễn dịch**, thuốc tránh thai uống lâu.
+HIV dương: Pap khi chẩn đoán, lặp sau 6 tháng, rồi mỗi năm.
+## Lâm sàng
+**Thường không triệu chứng.** Có thể khí hư, ngứa, ra máu sau giao hợp.
+## Chẩn đoán: ba bước
+1. **Tầm soát:** Pap, HPV, VIA.
+2. **Soi cổ tử cung:** acid acetic (trắng đục), Lugol (**Schiller dương = không bắt màu nâu**).
+3. **Mô học:** bấm sinh thiết, nạo kênh, khoét chóp. **Mô học mới quyết định điều trị.**
+Hình ảnh nặng khi soi: trắng dày bờ rõ, **chấm đáy, lát đá**, **mạch máu không điển hình** (nghi xâm lấn).
+## Điều trị
+### Trước khi điều trị phá hủy phải có đủ
+- Thấy **toàn bộ** sang thương và vùng chuyển tiếp.
+- **Không nghi ung thư xâm lấn.** Nạo kênh âm.
+- Tế bào học, soi và mô học **phù hợp nhau**.
+| Phương pháp | Dùng khi | Có mẫu mô? | Lưu ý |
+| **Đốt lạnh** | CIN 1–2 nhỏ, cổ ngoài | **Không** | Khí hư loãng nhiều tuần; thất bại tới 23% ở CIN 3 |
+| **Laser CO2** | Tổn thương rộng, lan âm đạo | Không (nếu bốc hơi) | Đắt |
+| **LEEP** | CIN 1–3, vừa chẩn đoán vừa điều trị | **Có** | Tê tại chỗ, tái phát ~4%, chảy máu, hẹp cổ |
+| **Khoét chóp** | Xem dưới | **Có, tốt nhất** | Chảy máu, hẹp cổ, **sinh non** sau này |
+| **Cắt tử cung** | Đủ con, kèm bệnh khác, tái phát, bờ còn CIN | Có | Quá tay nếu là lựa chọn đầu |
+### Chỉ định khoét chóp
+- **Nạo kênh có CIN 2–3**; sang thương lan vào kênh, không thấy giới hạn trên.
+- Soi không thấy đủ vùng chuyển tiếp.
+- **Nghi vi xâm lấn.** Tế bào học nặng hơn mô học.
+- Nghi tổn thương tuyến tại chỗ.
+### Hướng chọn theo mức
+| Kết quả | Hướng |
+| **CIN 1** | **Theo dõi**, HPV/Pap 12 tháng; điều trị nếu kéo dài ≥ 2 năm |
+| **CIN 2** | Cắt (LEEP). Trẻ, còn muốn sinh, soi đầy đủ: có thể theo dõi mỗi 6 tháng |
+| **CIN 3** | **Điều trị ngay** (LEEP/khoét chóp), kể cả còn muốn sinh |
+| Có thai | **Theo dõi, điều trị sau sinh**; chỉ can thiệp khi nghi xâm lấn |
+Sau điều trị: HPV hoặc co-test ở 6 tháng, rồi hằng năm, theo dõi **ít nhất 25 năm**.
+## Phòng ngừa
+**Vắc xin HPV** tốt nhất trước quan hệ (9–14 tuổi, 2 mũi; ≥ 15 tuổi: 3 mũi); không chữa tổn thương đã có.
+%% core
+- CIN sinh ở **vùng chuyển tiếp**, màng đáy còn nguyên.
+- CIN 1: **1/3 dưới**, tự khỏi nhiều → theo dõi. CIN 2: 2/3. CIN 3: **gần hết bề dày** → điều trị.
+- E6 bất hoạt **p53**, E7 bất hoạt **Rb**.
+- Chẩn đoán cuối cùng là **mô học**.
+- **LEEP**: cắt lấy mô, hay dùng nhất. **Đốt lạnh không có mô**.
+- **Khoét chóp**: vào kênh, không thấy hết vùng chuyển tiếp, nghi vi xâm lấn, kết quả không khớp.
+- Có thai: **chờ sau sinh** trừ khi nghi xâm lấn.
+%% num
+1/3 – 2/3 – gần hết :: Bề dày bất thường CIN 1 – 2 – 3
+4,51 năm :: Trung bình từ bình thường đến loạn sản nặng
+E6 / E7 :: Bất hoạt p53 / Rb
+~4% :: Tái phát sau LEEP (giáo trình)
+25 năm :: Thời gian theo dõi sau CIN 2+
+%% trap
+CIN 1 phải đốt ngay. => Đa số tự khỏi trong 1–2 năm.
+Schiller dương là vùng bắt màu nâu. => Dương là vùng KHÔNG bắt màu.
+Đốt lạnh cho mọi CIN 3. => Phá hủy không lấy được mô, dễ bỏ sót xâm lấn.
+Có thai mà CIN 3 phải LEEP ngay. => Nguy cơ chảy máu, sinh non; theo dõi rồi điều trị sau sinh.
+%% algo
+Từ Pap bất thường đến điều trị
+- Soi cổ tử cung, sinh thiết chỗ nặng nhất, nạo kênh nếu không thai
+- CIN 1: theo dõi 12 tháng
+- CIN 2–3 thấy trọn sang thương: LEEP
+- Lan vào kênh, nghi vi xâm lấn: khoét chóp
+- Nghi xâm lấn: sinh thiết đủ sâu, chuyển ung bướu
+- HPV/co-test 6 tháng sau, rồi hằng năm
+%% ask
+Tại sao CIN 3 không nên đốt lạnh? :: Không có mẫu để loại xâm lấn, thất bại cao (tới 23%).
+%% quiz
+#4
+Chị V., 23 tuổi, chưa sinh, Pap LSIL. Soi đầy đủ, thấy vùng trắng mỏng. Sinh thiết CIN 1. Nạo kênh âm.
+? Xử trí hợp lý?
+- Đốt lạnh ngay hôm nay vì soi đầy đủ
++ Theo dõi, xét nghiệm lại sau 12 tháng
+- LEEP để ngừa ung thư, theo dõi 6 tháng
+- Khoét chóp bằng dao, giải phẫu bệnh bờ cắt
+= CIN 1 ở phụ nữ trẻ phần lớn tự khỏi khi thải được HPV. Điều trị không cần thiết và có thể làm tăng sinh non sau này. Chỉ điều trị khi kéo dài hoặc tiến triển.
+#4
+Chị H., 36 tuổi, PARA 2002. Pap HSIL, HPV 16 dương. Soi: vùng trắng dày, lát đá, thấy toàn bộ, không vào kênh. Sinh thiết CIN 3. Nạo kênh âm. Không ra máu bất thường.
+? Điều trị phù hợp?
++ LEEP, gửi mô xem bờ cắt
+- Theo dõi HPV mỗi 6 tháng
+- Cắt tử cung toàn phần ngay
+- Đốt lạnh
+= CIN 3 là tiền ung thư thật sự, cần cắt bỏ. LEEP cho mẫu để loại xâm lấn và xem bờ cắt. Đốt lạnh không có mô và thất bại cao. Cắt tử cung không phải lựa chọn đầu.
+#5
+Cô S., 49 tuổi, Pap HSIL. Soi: ranh giới lát–trụ không thấy được, cổ ngoài bình thường. Sinh thiết cổ ngoài: viêm mạn. Nạo kênh: CIN 3.
+? Bước tiếp đúng nhất?
+- Lặp Pap 6 tháng vì sinh thiết lành
+- LEEP nông cổ ngoài
++ Khoét chóp để chẩn đoán và điều trị
+- Đốt lạnh cổ ngoài
+= Tổn thương nằm trong kênh, soi không đầy đủ, tế bào học và sinh thiết cổ ngoài không khớp: chỉ định khoét chóp. Đốt hoặc cắt nông sẽ bỏ sót tổn thương trong kênh hoặc vi xâm lấn.
+#5
+Chị D., 29 tuổi, thai 17 tuần, Pap HSIL. Soi đủ: vùng trắng dày, không mạch máu không điển hình. Sinh thiết CIN 3, không xâm lấn.
+? Kế hoạch?
+- Chấm dứt thai kỳ để khoét chóp, có thai lại sau 12 tháng
+- LEEP trước 20 tuần vì sau đó cổ tử cung mềm, dễ chảy máu hơn
+- Mổ lấy thai chủ động lúc 34 tuần và khoét chóp trong cùng cuộc mổ
++ Soi lặp lại mỗi 12 tuần, không nạo kênh, điều trị sau sinh nếu còn
+= CIN không trở thành ung thư trong vài tháng. Can thiệp khi có thai dễ chảy máu, sẩy, sinh non. Theo dõi loại trừ xâm lấn, sinh theo chỉ định sản, đánh giá lại khoảng 6 tuần sau sinh. Không nạo kênh khi mang thai.
+#3
+Soi cổ tử cung chị M., 31 tuổi. Bôi Lugol: phần lớn nâu sậm, mép 12 giờ có mảng 1 cm vàng nhạt, bờ rõ. Bôi acid acetic: chính mảng đó trắng đục.
+? Đọc và làm gì?
+- Viêm do Trichomonas, đặt thuốc rồi soi lại
++ Schiller dương tại 12 giờ, sinh thiết chỗ đó
+- Lộ tuyến sinh lý, hẹn Pap sau 3 năm
+- Schiller âm vì phần lớn nâu sậm, theo dõi
+= Vùng không bắt màu Lugol là Schiller dương vì tế bào thiếu glycogen. Trùng với vùng trắng acid acetic nên sinh thiết ngay tại đó.
+%% note
+Giáo trình nêu bảng tỷ lệ tái phát LEEP "2.496 bệnh nhân, ~3,9%" và tái phát sau khoét chóp 11–24%; tùy nhóm bệnh.
+Giáo trình đưa "đốt lạnh cho CIN 1 và CIN 2" theo cách cũ. Hướng theo dõi CIN 1, lịch theo dõi 25 năm và số mũi vắc xin là phần bổ sung theo ASCCP 2019 và WHO.
+Giáo trình khuyên Pap mỗi năm; hiện lịch tầm soát là theo bài 20.

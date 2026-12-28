@@ -1,0 +1,30 @@
+#4t
+? Trong bão giáp, vì sao phải cho PTU trước, ít nhất 1 giờ sau mới cho iod?
+- Iod làm giảm hấp thu PTU ở dạ dày
++ Iod là nguyên liệu tạo thêm hormone nếu chưa chặn tổng hợp
+- PTU cần 1 giờ để hạ sốt và ổn định nhịp tim trước khi dùng iod
+- Iod gây độc gan nếu dùng trước PTU
+= PTU chặn tổng hợp hormone. Cho iod khi tuyến chưa bị chặn là cung cấp nguyên liệu, làm bão nặng thêm. Sau khi đã chặn, iod liều cao ức chế phóng thích hormone.
+#3t
+? Mẹ Basedow uống methimazol liều cao, FT4 mẹ dưới ngưỡng bình thường. Thai 28 tuần có bướu giáp, tim thai 112 lần/phút. Giải thích nào đúng?
+- TRAb qua nhau kích thích tuyến giáp thai
+- hCG của mẹ kích thích tuyến giáp thai
+- Mẹ thiếu iod nên tuyến giáp của thai to ra bù trừ
++ Thuốc kháng giáp qua nhau gây suy giáp thai
+= Bướu giáp thai kèm nhịp chậm và FT4 mẹ thấp là suy giáp thai do quá liều thuốc: phải giảm liều. Nếu do TRAb thì thai cường giáp, tim thai nhanh trên 160.
+#3c
+Chị D., 29 tuổi, Basedow, thai 15 tuần, uống PTU 300 mg/ngày từ lúc có thai. Mạch 82 lần/phút, HA 114/70 mmHg, không run. FT4 ở ngưỡng trên bình thường, TSH < 0,01. ALT 38 U/L lúc 8 tuần, nay 196 U/L; viêm gan B, C âm tính.
+? Điều chỉnh thuốc nào phù hợp?
+- Tăng PTU vì TSH còn thấp
+- Ngưng hẳn thuốc kháng giáp
++ Đổi PTU sang methimazol
+- Thêm propranolol dài hạn
+= Đã qua 3 tháng đầu và men gan tăng do PTU: đổi sang methimazol. FT4 ở ngưỡng trên là đạt đích. TSH thường còn thấp lâu nên không dùng để tăng liều.
+#4c
+Chị L., 31 tuổi, Basedow, thai 20 tuần. Uống đều methimazol 45 mg/ngày đã 6 tuần, vẫn sụt cân, mạch 118 lần/phút, FT4 gấp 2,5 lần bình thường. Bướu giáp to, khó thở khi nằm, CT cổ trước thai đã thấy khí quản bị đẩy lệch.
+? Hướng điều trị phù hợp nhất?
+- Iod phóng xạ sau khi hết 3 tháng đầu
+- Tăng methimazol lên 80 mg/ngày đến khi sinh
+- Chấm dứt thai kỳ rồi điều trị cường giáp
++ Phẫu thuật tuyến giáp trong 3 tháng giữa
+= Cần liều quá cao (methimazol > 40 mg/ngày) mà vẫn không kiểm soát, lại chèn ép đường thở: chỉ định mổ, tốt nhất ở 3 tháng giữa, trước 24 tuần, sau chuẩn bị bằng chẹn beta và iod ngắn ngày. Iod phóng xạ chống chỉ định suốt thai kỳ.

@@ -1,0 +1,251 @@
+@ qg11 g13 2
+V Nam 52 tuổi vào cấp cứu vì {{đau bụng dữ dội khởi phát đột ngột cách đây 4 giờ}}, ông nhớ rõ lúc đó đang xem tivi. Đau thượng vị rồi nhanh chóng lan khắp bụng, lan lên vai phải. Ông đau lưng mạn, {{uống diclofenac mỗi ngày từ 3 tháng nay}}, hút thuốc lá.
+V Nhiệt độ 37,6°C, mạch 118 lần/phút, huyết áp 104/66 mmHg, nhịp thở 24 lần/phút. Ông nằm im, không dám cử động. {{Bụng cứng như gỗ}}, gõ mất vùng đục trước gan. X-quang ngực đứng: {{liềm hơi dưới hoành phải}}. Ông được truyền dịch, đặt sonde dạ dày, dùng piperacillin – tazobactam và pantoprazole tĩnh mạch.
+E A 52-year-old man comes to the emergency department because of {{severe abdominal pain that began suddenly 4 hours ago}}; he recalls that he was watching television. The epigastric pain quickly spread across the abdomen and to the right shoulder. He has chronic back pain, {{has taken diclofenac daily for 3 months}}, and smokes cigarettes.
+E Temperature is 37.6°C (99.7°F), pulse is 118/min, blood pressure is 104/66 mm Hg, and respirations are 24/min. He lies still. {{The abdomen is rigid}}, and liver dullness is absent. Upright chest x-ray shows {{free air under the right hemidiaphragm}}. Intravenous fluids, nasogastric decompression, piperacillin-tazobactam, and pantoprazole are given.
+L Bạch cầu ~ Leukocytes | 16,800/mm³ | 4,500–11,000
+L Lipase ~ Lipase | 140 U/L | 0–160
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Nội soi dạ dày tìm ổ loét ~ Upper endoscopy to identify the ulcer :: Bơm hơi vào dạ dày đang thủng đẩy thêm khí và dịch vào ổ bụng. Nội soi để dành sau mổ, tìm H. pylori và loại ung thư.
+- Chụp dạ dày với barium ~ Barium upper gastrointestinal series :: Barium lọt vào ổ bụng gây viêm phúc mạc nặng. Khi thật cần thì dùng thuốc cản quang tan trong nước.
+- Theo dõi, khám lại bụng mỗi 6 giờ ~ Observation with abdominal examination every 6 hours :: Điều trị không mổ chỉ dành cho ca rất chọn lọc: lỗ thủng đã tự bít, bụng mềm. Ông đang viêm phúc mạc toàn thể.
++ Phẫu thuật khâu lỗ thủng cấp cứu ~ Emergency surgical repair of the perforation :: Thủng ổ loét có viêm phúc mạc toàn thể. Sau hồi sức ngắn thì khâu lỗ thủng có đắp mạc nối và rửa ổ bụng.
+- Tăng liều pantoprazole và thêm misoprostol ~ High-dose pantoprazole and misoprostol :: Thuốc giúp ổ loét lành, nhưng không bít được lỗ thủng và không dọn được ổ bụng.
+T Liềm hơi cộng bụng cứng như gỗ. Còn xét nghiệm nào làm thay đổi quyết định nữa không?
+X **Đau như dao đâm, nhớ rõ giờ khởi phát, nằm im, bụng cứng như gỗ, mất vùng đục trước gan**: thủng tạng rỗng, hay gặp nhất là loét mặt trước hành tá tràng. NSAID và thuốc lá là hai yếu tố nguy cơ có sẵn trong đề.
+X Khoảng 1/4 trường hợp X-quang **không thấy liềm hơi**, khi đó chụp CT. Mổ càng trễ tử vong càng tăng, nhất là sau 12–24 giờ. Sau mổ: ngưng NSAID, tìm và **tiệt trừ H. pylori**, bỏ thuốc lá. Loét dạ dày phải sinh thiết bờ ổ loét.
+| | Thủng loét | Viêm tụy cấp |
+| Khởi phát | Đột ngột trong vài giây | Tăng dần trong 30 phút |
+| Tư thế | Nằm im | Cúi gập ra trước cho đỡ |
+| Bụng | Cứng như gỗ | Ấn đau, ít đề kháng |
+| Lipase | Bình thường hoặc tăng nhẹ | Tăng trên 3 lần |
+O Thủng ổ loét có viêm phúc mạc toàn thể cần hồi sức ngắn rồi mổ khâu lỗ thủng.
+R Hướng dẫn WSES 2020 về thủng và chảy máu loét dạ dày – tá tràng
+
+@ qg12 g14 3
+V Nữ 58 tuổi vào viện vì đau bụng quặn, nôn và bí trung đại tiện 2 ngày. Bà đã cắt tử cung toàn phần qua đường bụng 10 năm trước. Lúc đầu đau từng cơn, {{từ sáng nay đau liên tục không còn khoảng nghỉ}}.
+V Nhiệt độ {{38,3°C}}, mạch 122 lần/phút, huyết áp 102/64 mmHg. Bụng chướng, {{đề kháng và cảm ứng phúc mạc quanh rốn}}. CT có cản quang: quai ruột non giãn 4,5 cm, có điểm chuyển tiếp ở hố chậu, {{một đoạn ruột giảm bắt thuốc}}, mạc treo mờ và có dịch tự do. Bà được truyền dịch, đặt sonde dạ dày và dùng kháng sinh.
+E A 58-year-old woman is admitted because of 2 days of crampy abdominal pain, vomiting, and inability to pass stool or gas. She had a total abdominal hysterectomy 10 years ago. Pain was intermittent at first but {{has been constant without relief since this morning}}.
+E Temperature is {{38.3°C (100.9°F)}}, pulse is 122/min, and blood pressure is 102/64 mm Hg. The abdomen is distended, with {{guarding and rebound around the umbilicus}}. Contrast-enhanced CT shows small bowel dilated to 4.5 cm, a transition point in the pelvis, {{a segment of bowel with decreased wall enhancement}}, mesenteric haziness, and free fluid. Intravenous fluids, nasogastric decompression, and antibiotics are started.
+L Bạch cầu ~ Leukocytes | 19,400/mm³ | 4,500–11,000
+L Lactate ~ Lactate | {{4.6 mmol/L}} | 0.5–2.0
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
++ Mổ bụng thám sát cấp cứu ~ Emergency abdominal exploration :: Đau liên tục, sốt, phản ứng phúc mạc, lactate cao và ruột kém bắt thuốc: tắc ruột đã thắt nghẹt. Mổ sớm may ra còn giữ được đoạn ruột.
+- Tiếp tục hút dạ dày, theo dõi 48–72 giờ ~ Continued nasogastric decompression for 48 to 72 hours :: Đúng cho tắc ruột do dính đơn thuần, chưa có dấu thiếu máu. Bà không còn thuộc nhóm đó.
+- Uống thuốc cản quang tan trong nước ~ Water-soluble oral contrast challenge :: Dùng để đoán ca tắc do dính nào sẽ tự thông. Chống chỉ định khi nghi ruột hoại tử hoặc thủng.
+- Nội soi đại tràng giải áp ~ Colonoscopic decompression :: Dành cho xoắn đại tràng chậu hông hoặc giả tắc đại tràng. Chỗ tắc của bà nằm ở ruột non.
+- Neostigmine tĩnh mạch ~ Intravenous neostigmine :: Dùng cho giả tắc đại tràng cấp. Kích thích co bóp khi tắc cơ học dễ làm vỡ ruột.
+T Đau từng cơn chuyển thành đau liên tục là lời báo động. Cộng thêm sốt và lactate thì sao?
+X Dính sau mổ là nguyên nhân số một của tắc ruột non. Phần lớn tự thông sau **hút dạ dày, truyền dịch, nhịn ăn** trong 2–3 ngày. Việc quan trọng nhất của người khám là nhận ra lúc nào không được chờ nữa.
+X Dấu hiệu **thắt nghẹt**: đau liên tục, sốt, mạch nhanh, phản ứng phúc mạc, bạch cầu và lactate tăng, CT thấy thành ruột giảm bắt thuốc, mạc treo xoắn, dịch tự do. Có những dấu này thì mổ, dù mới vào viện.
+| | Tắc đơn thuần | Tắc có thắt nghẹt |
+| Đau | Từng cơn | Liên tục, dữ |
+| Bụng | Mềm giữa các cơn | Đề kháng |
+| Lactate | Bình thường | Tăng |
+| Xử trí | Bảo tồn tới 72 giờ | Mổ cấp cứu |
+O Tắc ruột non có dấu thiếu máu ruột cần mổ ngay, không theo dõi bảo tồn.
+R Hướng dẫn Bologna (WSES) 2017 về tắc ruột non do dính
+
+@ qg13 g14 3
+V Nam 79 tuổi sống ở viện dưỡng lão, sa sút trí tuệ, táo bón lâu năm, được đưa vào vì {{bụng chướng to trong 2 ngày}} và không đi tiêu. Ông không nôn. Trước đây ông từng bị một đợt giống vậy rồi tự hết.
+V Nhiệt độ 36,9°C, mạch 88 lần/phút, huyết áp 138/76 mmHg. Bụng chướng căng, gõ vang, {{ấn đau nhẹ, không đề kháng}}. Bóng trực tràng rỗng. X-quang bụng: {{một quai ruột khổng lồ hình chữ U ngược, đỉnh chĩa lên vùng hoành phải}}, xuất phát từ hố chậu. Bạch cầu và lactate bình thường.
+E A 79-year-old man with dementia and chronic constipation is brought from his nursing home because of {{marked abdominal distention for 2 days}} and no bowel movements. He has not vomited. A similar episode in the past resolved on its own.
+E Temperature is 36.9°C (98.4°F), pulse is 88/min, and blood pressure is 138/76 mm Hg. The abdomen is tensely distended and tympanitic with {{mild tenderness and no guarding}}. The rectal vault is empty. Abdominal x-ray shows {{a massively dilated inverted-U-shaped loop pointing toward the right hemidiaphragm}} and arising from the pelvis. Leukocyte count and serum lactate are normal.
+Q Bước xử trí ban đầu nào phù hợp nhất?
+QE Which of the following is the most appropriate initial management?
+- Thụt tháo bằng phosphate ~ Phosphate enema :: Đây là tắc cơ học do xoắn, thụt không qua được chỗ xoắn. Phosphate ở người già còn gây rối loạn điện giải nặng.
+- Lactulose uống kèm tăng chất xơ trong khẩu phần ~ Lactulose and increased dietary fiber :: Dùng cho táo bón chức năng. Thêm khí và phân phía trên chỗ xoắn làm bụng căng hơn.
++ Nội soi tháo xoắn, đặt ống thông trực tràng ~ Flexible sigmoidoscopic detorsion with rectal tube placement :: Xoắn đại tràng chậu hông chưa có dấu hoại tử. Nội soi vừa tháo xoắn vừa nhìn được niêm mạc còn sống hay không.
+- Mổ cắt đại tràng chậu hông ngay ~ Immediate sigmoid resection :: Mổ ngay dành cho viêm phúc mạc, hoại tử, thủng hoặc nội soi thất bại. Tháo xoắn trước rồi mổ có chuẩn bị an toàn hơn nhiều.
+- Neostigmine tĩnh mạch ~ Intravenous neostigmine :: Dành cho giả tắc đại tràng, khi không có chỗ tắc cơ học.
+T Hình chữ U ngược đi từ hố chậu lên. Bụng chưa đề kháng. Có thể gỡ mà chưa cần mổ không?
+X Đại tràng chậu hông dài, chứa nhiều phân, xoay quanh mạc treo hẹp thành **hình hạt cà phê**. Người già, nằm lâu, táo bón, bệnh thần kinh là nhóm hay gặp.
+X Tháo xoắn bằng nội soi thành công ở **khoảng 3/4 trường hợp**, nhưng nếu dừng ở đó thì hơn một nửa sẽ xoắn lại. Vì vậy nên **cắt đại tràng chậu hông trong cùng đợt nằm viện** nếu người bệnh chịu được cuộc mổ.
+| | Xoắn đại tràng chậu hông | Xoắn manh tràng |
+| Hay gặp ở | Người già, táo bón | Trẻ hơn, manh tràng di động |
+| X-quang | Chữ U ngược từ hố chậu | Quai ruột hình hạt đậu lên trên trái |
+| Xử trí đầu tiên | Nội soi tháo xoắn | Phẫu thuật |
+O Xoắn đại tràng chậu hông chưa hoại tử: nội soi tháo xoắn trước, sau đó cắt đại tràng có chuẩn bị.
+R Hướng dẫn ASCRS 2021 về xoắn đại tràng
+
+@ qg14 g21 3 C
+V Nữ 74 tuổi, gầy, vào cấp cứu vì đau bụng từng cơn, nôn dịch xanh và không trung tiện 24 giờ. Bà có 4 con, {{chưa mổ bụng lần nào}}. Bà ngại nên chỉ nói thêm rằng "bẹn phải có cục đau từ hôm qua".
+V Nhiệt độ 37,8°C, mạch 110 lần/phút, huyết áp 116/70 mmHg. Bụng chướng, âm ruột tăng, không có sẹo mổ. {{Dưới dây chằng bẹn phải, phía ngoài củ mu}}, có {{khối 3 cm cứng, đau, không đẩy vào được}}, da trên khối hơi đỏ. X-quang: ruột non giãn có mực nước hơi.
+E A 74-year-old thin woman comes to the emergency department because of crampy abdominal pain, bilious vomiting, and no passage of gas for 24 hours. She has 4 children and has {{never had abdominal surgery}}. Embarrassed, she adds only that "there has been a sore lump in my right groin since yesterday."
+E Temperature is 37.8°C (100°F), pulse is 110/min, and blood pressure is 116/70 mm Hg. The abdomen is distended with increased bowel sounds and no surgical scars. {{Below the right inguinal ligament and lateral to the pubic tubercle}}, there is {{a firm, tender, irreducible 3-cm mass}} with mild overlying erythema. X-ray shows dilated small bowel with air-fluid levels.
+Q Chẩn đoán nào phù hợp nhất?
+QE Which of the following is the most likely diagnosis?
+- Thoát vị bẹn trực tiếp nghẹt ~ Incarcerated direct inguinal hernia :: Khối thoát vị bẹn nằm trên dây chằng bẹn. Loại trực tiếp có cổ rộng nên hiếm khi nghẹt.
+- Viêm hạch bẹn ~ Inguinal lymphadenitis :: Hạch viêm có thể đau và đỏ, nhưng không gây nôn dịch xanh và mực nước hơi.
+- Phình động mạch đùi ~ Femoral artery aneurysm :: Khối đập theo nhịp mạch và giãn nở. Không gây tắc ruột.
+- Tắc ruột do dính ~ Adhesive small bowel obstruction :: Là nguyên nhân thường gặp nhất ở người từng mổ bụng. Bà chưa mổ lần nào và đang có khối ở bẹn.
++ Thoát vị đùi nghẹt ~ Strangulated femoral hernia :: Khối cứng đau dưới dây chằng bẹn, ngoài củ mu, ở phụ nữ lớn tuổi có tắc ruột. Ống đùi hẹp và cứng nên rất dễ nghẹt.
+T Tắc ruột mà bụng chưa có sẹo mổ thì phải khám chỗ nào trước tiên?
+X **Tắc ruột ở người chưa từng mổ bụng: tìm thoát vị trước.** Khối thoát vị đùi nhỏ, nằm sâu, người bệnh hay ngại nói, nên rất dễ bỏ sót nếu không bộc lộ vùng bẹn khi khám.
+X Mốc phân biệt là **dây chằng bẹn và củ mu**. Thoát vị bẹn vẫn là loại hay gặp nhất ở cả hai giới, nhưng thoát vị đùi gặp ở nữ nhiều hơn nam và có tỉ lệ nghẹt cao nhất. Vì vậy thoát vị đùi **nên mổ kể cả khi chưa triệu chứng**; đã nghẹt thì mổ cấp cứu, không cố đẩy vào khi nghi ruột hoại tử.
+| | Thoát vị bẹn | Thoát vị đùi |
+| Vị trí | Trên dây chằng bẹn, trong củ mu | Dưới dây chằng bẹn, ngoài củ mu |
+| Hay gặp | Nam | Nữ lớn tuổi |
+| Nguy cơ nghẹt | Thấp hơn | Cao |
+O Khối đau không đẩy được dưới dây chằng bẹn kèm tắc ruột là thoát vị đùi nghẹt.
+R Hướng dẫn quốc tế HerniaSurge 2018 về thoát vị vùng bẹn
+
+@ qg15 g17 2
+V Nam 61 tuổi đến khám vì {{mệt và hụt hơi khi leo cầu thang 3 tháng nay}}. Ông không đau bụng, đi tiêu bình thường, không thấy máu trong phân. Ông ăn uống đầy đủ, không dùng aspirin hay NSAID. Ông chưa từng nội soi.
+V Sinh hiệu bình thường. Niêm mạc nhợt. Bụng mềm, không sờ thấy khối. Thăm trực tràng bình thường.
+E A 61-year-old man comes to the physician because of {{fatigue and shortness of breath on climbing stairs for 3 months}}. He has no abdominal pain, change in bowel habits, or visible blood in the stool. His diet is balanced, and he does not take aspirin or NSAIDs. He has never had endoscopy.
+E Vital signs are normal. The conjunctivae are pale. The abdomen is soft without masses. Rectal examination is normal.
+L Hemoglobin ~ Hemoglobin | {{8.6 g/dL}} | 13.5–17.5
+L MCV ~ MCV | {{71 µm³}} | 80–100
+L Ferritin ~ Ferritin | {{6 ng/mL}} | 20–250
+L Tiểu cầu ~ Platelets | 460,000/mm³ | 150,000–400,000
+Q Bước tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step?
+- Uống sắt và kiểm tra lại sau 3 tháng ~ Oral iron with repeat testing in 3 months :: Hemoglobin có thể lên, nhưng khối u vẫn lớn dần thêm 3 tháng. Bù sắt là cần, nhưng không được dừng ở đó.
++ Nội soi đại tràng và nội soi dạ dày ~ Colonoscopy and upper endoscopy :: Thiếu máu thiếu sắt ở nam giới lớn tuổi là mất máu đường tiêu hóa cho tới khi chứng minh ngược lại. Ung thư đại tràng phải hay lặng lẽ như vậy.
+- Tìm máu ẩn trong phân ~ Fecal occult blood testing :: Là xét nghiệm tầm soát cho người không triệu chứng. Ông đã thiếu máu, kết quả âm tính cũng không giúp bỏ qua nội soi.
+- Điện di hemoglobin ~ Hemoglobin electrophoresis :: Thalassemia cũng có MCV thấp nhưng ferritin bình thường hoặc cao. Ferritin 6 đã khẳng định thiếu sắt.
+- Sinh thiết tủy xương ~ Bone marrow biopsy :: Ferritin thấp đủ để chẩn đoán. Tủy xương không trả lời được máu mất ở đâu.
+T Đừng dừng ở chữ "thiếu sắt". Sắt của ông đi đâu mất?
+X **Ferritin thấp là đủ để khẳng định thiếu sắt.** Ở nam và ở phụ nữ mãn kinh, việc tiếp theo là tìm chỗ chảy máu trong ống tiêu hóa, bằng nội soi cả hai đầu.
+X Ung thư đại tràng hai bên biểu hiện khác nhau. Manh tràng và đại tràng lên **rộng, phân còn lỏng**, nên u lớn mà không gây tắc, chỉ rỉ máu. Đại tràng trái hẹp hơn nên hay tắc, đổi thói quen đi tiêu, thấy máu đỏ.
+| | U đại tràng phải | U đại tràng trái |
+| Nét chính | Thiếu máu, mệt, có khi sờ thấy khối | Táo bón xen tiêu chảy, phân nhỏ, tắc ruột |
+| Máu trong phân | Thường không nhìn thấy | Hay thấy |
+O Thiếu máu thiếu sắt không rõ nguyên nhân ở nam hoặc phụ nữ mãn kinh cần nội soi đại tràng và dạ dày.
+N Mỹ tầm soát ung thư đại trực tràng từ 45 tuổi cho người nguy cơ trung bình. Ở Việt Nam, nhiễm giun móc cũng gây thiếu máu thiếu sắt, nên xét nghiệm phân tìm ký sinh trùng vẫn có ích, nhưng không thay cho nội soi.
+R Hướng dẫn AGA 2020 về thiếu máu thiếu sắt; USPSTF 2021 về tầm soát ung thư đại trực tràng
+
+@ qg16 g22 3
+V Nữ 68 tuổi vào cấp cứu vì {{sốt rét run, đau hạ sườn phải và vàng da}} từ hôm qua. Bà đã cắt túi mật 6 năm trước. Hôm nay người nhà thấy bà {{lơ mơ}}.
+V Nhiệt độ 39,6°C, mạch 124 lần/phút, huyết áp {{84/48 mmHg}}, nhịp thở 26 lần/phút. Củng mạc vàng, ấn đau hạ sườn phải, không đề kháng. Siêu âm: {{ống mật chủ 14 mm}}, có sỏi ở đoạn xa. Sau 30 mL/kg dịch tinh thể, piperacillin – tazobactam và norepinephrine liều thấp, huyết áp còn 96/58 mmHg.
+E A 68-year-old woman comes to the emergency department because of {{fever with shaking chills, right upper quadrant pain, and jaundice}} since yesterday. She had a cholecystectomy 6 years ago. Today her family noticed that she is {{drowsy}}.
+E Temperature is 39.6°C (103.3°F), pulse is 124/min, blood pressure is {{84/48 mm Hg}}, and respirations are 26/min. There is scleral icterus and right upper quadrant tenderness without guarding. Ultrasonography shows {{a 14-mm common bile duct}} with a distal stone. After 30 mL/kg of crystalloid, piperacillin-tazobactam, and low-dose norepinephrine, blood pressure is 96/58 mm Hg.
+L Bilirubin toàn phần ~ Total bilirubin | 7.8 mg/dL | 0.1–1.0
+L Phosphatase kiềm ~ Alkaline phosphatase | 480 U/L | 25–100
+L Bạch cầu ~ Leukocytes | 22,300/mm³ | 4,500–11,000
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chụp cộng hưởng từ mật tụy (MRCP) ~ Magnetic resonance cholangiopancreatography :: MRCP chỉ để nhìn, không dẫn lưu được. Siêu âm đã thấy sỏi và ống mật giãn.
+- Mổ mở ống mật chủ lấy sỏi ~ Open common bile duct exploration :: Mổ khi đang sốc nhiễm khuẩn tử vong rất cao. Chỉ dùng khi nội soi và dẫn lưu qua da đều không làm được.
+- Tiếp tục kháng sinh, nội soi khi hết sốt ~ Continued antibiotics with endoscopy after the fever resolves :: Mủ dưới áp lực trong đường mật đẩy vi khuẩn vào máu. Sẽ không hết sốt nếu không thoát được mủ.
++ Nội soi mật tụy ngược dòng (ERCP) dẫn lưu khẩn ~ Urgent endoscopic retrograde cholangiopancreatography with drainage :: Ngũ chứng Reynolds: viêm đường mật nặng. Hồi sức xong là dẫn lưu ngay để giải áp đường mật.
+- Lấy sỏi bằng sóng xung kích ngoài cơ thể ~ Extracorporeal shock wave lithotripsy :: Không có vai trò trong cấp cứu. Mảnh sỏi vỡ có thể làm tắc thêm.
+T Kháng sinh đã có, dịch đã có, vận mạch đã có. Còn thiếu việc gì để hết nguồn nhiễm trùng?
+X Tam chứng Charcot (**đau, sốt, vàng da**) thêm **tụt huyết áp và rối loạn tri giác** thành ngũ chứng Reynolds: viêm đường mật cấp nặng. Hai việc cứu mạng là kháng sinh và **dẫn lưu**.
+X Người nặng: dẫn lưu **càng sớm càng tốt sau khi hồi sức**, trong vòng 24 giờ, nhiều nơi làm trong 12 giờ. Lúc đang sốc chỉ cần **đặt stent hoặc ống thông mũi – mật** cho mủ thoát, lấy hết sỏi để hôm khác. ERCP không làm được thì dẫn lưu xuyên gan qua da.
+| Độ nặng (Tokyo 2018) | Đặc điểm | Dẫn lưu |
+| I – nhẹ | Đáp ứng kháng sinh | Khi không đỡ sau 24 giờ |
+| II – vừa | Bạch cầu rất cao, sốt ≥ 39°C, ≥ 75 tuổi, bilirubin ≥ 5 | Sớm |
+| III – nặng | Có suy tạng: tụt huyết áp, lơ mơ | Khẩn, song song hồi sức |
+O Viêm đường mật cấp nặng cần dẫn lưu đường mật khẩn bằng ERCP sau hồi sức ban đầu.
+N Ở Việt Nam sỏi trong gan và giun chui ống mật còn gặp, nên ERCP không phải lúc nào cũng tới được chỗ tắc. Khi đó dẫn lưu xuyên gan qua da là đường thay thế.
+R Tokyo Guidelines 2018 về viêm đường mật cấp
+
+@ qg17 g23 4
+V Nam 82 tuổi nằm hồi sức vì viêm phổi, thở máy ngày thứ 9. Hai hôm nay ông {{sốt lại và phải tăng liều norepinephrine}} dù viêm phổi đã đỡ. Ông có suy tim EF 25% và bệnh thận mạn giai đoạn 4. Ông đang được nuôi ăn tĩnh mạch.
+V Nhiệt độ 39,1°C, mạch 118 lần/phút, huyết áp 92/50 mmHg với norepinephrine. Ông nhăn mặt khi ấn hạ sườn phải. Siêu âm: {{túi mật căng, thành dày 6 mm, dịch quanh túi mật, không có sỏi}}. Đường mật không giãn. Ông đã được dùng meropenem.
+E An 82-year-old man in the intensive care unit for pneumonia is on day 9 of mechanical ventilation. For 2 days he has had {{recurrent fever and an increasing norepinephrine requirement}} although his pneumonia is improving. He has heart failure with an ejection fraction of 25% and stage 4 chronic kidney disease. He receives parenteral nutrition.
+E Temperature is 39.1°C (102.4°F), pulse is 118/min, and blood pressure is 92/50 mm Hg on norepinephrine. He grimaces when the right upper quadrant is pressed. Ultrasonography shows {{a distended gallbladder with a 6-mm wall, pericholecystic fluid, and no stones}}. The bile ducts are not dilated. Meropenem has been started.
+L Bạch cầu ~ Leukocytes | 21,000/mm³ | 4,500–11,000
+L Bilirubin toàn phần ~ Total bilirubin | 1.8 mg/dL | 0.1–1.0
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
++ Dẫn lưu túi mật qua da ~ Percutaneous cholecystostomy :: Viêm túi mật không do sỏi ở người quá yếu để gây mê. Đặt ống dẫn lưu tại giường giải áp được túi mật với ít nguy cơ nhất.
+- Cắt túi mật nội soi trong ngày ~ Laparoscopic cholecystectomy today :: Là điều trị chuẩn cho người chịu được mổ. EF 25%, đang dùng vận mạch và thở máy thì bơm hơi ổ bụng rất nguy hiểm.
+- Nội soi mật tụy ngược dòng ~ Endoscopic retrograde cholangiopancreatography :: Đường mật không giãn, bilirubin chỉ tăng nhẹ. Không có gì để lấy trong ống mật chủ.
+- Thêm vancomycin và chờ 72 giờ ~ Addition of vancomycin and reassessment in 72 hours :: Túi mật thiếu máu và căng có thể hoại tử, thủng trong 72 giờ đó. Kháng sinh không thay được việc giải áp.
+- Ursodeoxycholic acid qua sonde ~ Ursodeoxycholic acid by feeding tube :: Dùng để làm tan sỏi cholesterol nhỏ hoặc phòng bùn mật, không có tác dụng trong viêm cấp.
+T Chẩn đoán không khó. Câu hỏi thật là: ông này có qua nổi một cuộc mổ không?
+X **Viêm túi mật cấp không do sỏi** gặp ở người bệnh nặng: thở máy, nuôi ăn tĩnh mạch, phỏng, sau mổ lớn, nhiễm trùng huyết. Mật ứ đọng cộng tưới máu kém làm thành túi mật thiếu máu, dễ hoại tử và thủng hơn loại do sỏi.
+X Nghĩ tới bệnh này khi người nằm hồi sức **sốt lại không rõ nguồn**. Chọn cách xử trí theo sức người bệnh: chịu được mổ thì cắt túi mật, không chịu nổi thì **dẫn lưu qua da**, khi khỏe lại mới tính tiếp.
+| | Do sỏi | Không do sỏi |
+| Ai mắc | Nữ, béo, 40 tuổi trở lên | Người nằm hồi sức |
+| Siêu âm | Có sỏi | Không sỏi, túi mật căng, thành dày |
+| Xử trí | Cắt túi mật sớm trong 72 giờ | Dẫn lưu hoặc cắt túi mật tùy sức |
+O Viêm túi mật không do sỏi ở người nguy kịch: dẫn lưu túi mật qua da và kháng sinh.
+R Tokyo Guidelines 2018 về viêm túi mật cấp
+
+@ qg18 g24 3
+V Nam 69 tuổi đến khám vì {{vàng da tăng dần 3 tuần, không đau}}, ngứa khắp người, nước tiểu sậm và phân nhạt màu. Ông sụt 7 kg trong 2 tháng. {{Đái tháo đường mới phát hiện 4 tháng trước}} dù ông không béo. Ông hút thuốc lá 40 gói-năm.
+V Sinh hiệu bình thường. Da và củng mạc vàng đậm, có vết gãi. {{Sờ thấy túi mật căng, không đau}} ở hạ sườn phải. Siêu âm: đường mật trong và ngoài gan giãn, không thấy sỏi, vùng đầu tụy bị hơi che.
+E A 69-year-old man comes to the physician because of {{3 weeks of progressive painless jaundice}}, generalized itching, dark urine, and pale stools. He has lost 7 kg (15.4 lb) in 2 months. {{Diabetes mellitus was diagnosed 4 months ago}} although he is not overweight. He has a 40-pack-year smoking history.
+E Vital signs are normal. The skin and sclerae are deeply jaundiced, with scratch marks. {{A distended, nontender gallbladder is palpable}} in the right upper quadrant. Ultrasonography shows dilated intra- and extrahepatic bile ducts without stones; the pancreatic head is obscured by bowel gas.
+L Bilirubin toàn phần ~ Total bilirubin | 14.2 mg/dL | 0.1–1.0
+L Bilirubin trực tiếp ~ Direct bilirubin | 11.8 mg/dL | 0.0–0.3
+L Phosphatase kiềm ~ Alkaline phosphatase | 610 U/L | 25–100
+L ALT ~ ALT | 88 U/L | 10–40
+Q Xét nghiệm tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in diagnosis?
+- Định lượng CA 19-9 để xác định chẩn đoán ~ Serum CA 19-9 to establish the diagnosis :: CA 19-9 tăng giả khi tắc mật do bất kỳ nguyên nhân nào. Nó giúp theo dõi, không dùng để chẩn đoán.
+- Sinh thiết gan ~ Liver biopsy :: Dành cho bệnh nhu mô gan. Đường mật giãn cho biết vấn đề là tắc cơ học.
++ CT bụng đa thì theo quy trình tụy ~ Multiphase pancreatic-protocol CT scan :: Cho thấy khối u, liên quan với mạch máu mạc treo và di căn gan, từ đó biết còn mổ được hay không.
+- ERCP đặt stent ngay ~ Immediate ERCP with stent placement :: Stent trước khi chụp làm nhiễu hình ảnh và tăng biến chứng. Chỉ đặt sớm khi viêm đường mật, ngứa quá nặng hoặc phải hoãn mổ.
+- Cắt túi mật nội soi ~ Laparoscopic cholecystectomy :: Túi mật căng vì tắc ở phía dưới, bản thân nó không bệnh. Cắt túi mật không giải quyết được vàng da.
+T Túi mật căng mà không đau, kèm vàng da. Sỏi có làm túi mật như vậy không?
+X **Dấu Courvoisier**: vàng da kèm túi mật căng, không đau thì ít khi do sỏi, vì túi mật có sỏi lâu ngày đã xơ, không căng nổi. Nghĩ tới u đầu tụy, u bóng Vater, u đoạn cuối ống mật chủ.
+X Thêm một gợi ý hay ra đề: **đái tháo đường mới xuất hiện ở người lớn tuổi, gầy, sụt cân**. CT quy trình tụy trả lời hai câu quyết định: **u có ôm động mạch mạc treo tràng trên hoặc động mạch thân tạng không, có di căn không**. U còn cắt được thì mổ Whipple, không bắt buộc sinh thiết trước.
+| | Vàng da do u đầu tụy | Vàng da do sỏi ống mật chủ |
+| Đau | Thường không, hoặc âm ỉ | Cơn đau quặn |
+| Diễn tiến | Tăng dần | Lúc tăng lúc giảm |
+| Túi mật | Căng, không đau | Không sờ thấy |
+| Sốt | Hiếm | Hay có |
+O Vàng da tắc mật không đau với túi mật căng cần CT đa thì quy trình tụy để chẩn đoán và đánh giá khả năng mổ.
+R NCCN, hướng dẫn ung thư tụy
+
+@ qg19 g25 4
+V Nam 58 tuổi có viêm gan B mạn, uống entecavir 5 năm nay, đến khám định kỳ. Siêu âm thấy một nốt gan mới. Ông không triệu chứng, đi làm bình thường.
+V Khám không vàng da, không báng bụng, tri giác bình thường. CT đa thì: {{một u duy nhất 2,8 cm}} ở hạ phân thùy VI, {{bắt thuốc mạnh thì động mạch và thải thuốc thì tĩnh mạch cửa}}, tĩnh mạch cửa thông, không di căn. Nội soi dạ dày {{không có giãn tĩnh mạch thực quản}}. Lách không to.
+E A 58-year-old man with chronic hepatitis B who has taken entecavir for 5 years comes for a routine visit. Ultrasonography shows a new liver nodule. He has no symptoms and works full time.
+E There is no jaundice, ascites, or encephalopathy. Multiphase CT shows {{a single 2.8-cm tumor}} in segment VI with {{arterial-phase hyperenhancement and portal venous washout}}, a patent portal vein, and no metastases. Upper endoscopy shows {{no esophageal varices}}. The spleen is of normal size.
+L Tiểu cầu ~ Platelets | {{198,000/mm³}} | 150,000–400,000
+L Bilirubin toàn phần ~ Total bilirubin | 0.8 mg/dL | 0.1–1.0
+L Albumin ~ Albumin | 4.3 g/dL | 3.5–5.5
+L INR ~ INR | 1.0 | 0.8–1.1
+L AFP ~ Alpha-fetoprotein | 46 ng/mL | < 10
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Sinh thiết u trước khi quyết định ~ Tumor biopsy before any treatment decision :: Ở người viêm gan B mạn, u > 1 cm bắt thuốc thì động mạch và thải thuốc thì muộn đã đủ chẩn đoán. Sinh thiết có nguy cơ chảy máu và gieo rắc u.
+- Theo dõi bằng siêu âm mỗi 3 tháng ~ Ultrasonography every 3 months :: Chỉ dành cho nốt < 1 cm. U 2,8 cm điển hình đang ở giai đoạn chữa khỏi được.
+- Thuyên tắc hóa chất qua động mạch ~ Transarterial chemoembolization :: Dành cho nhiều u, giai đoạn trung gian. Phương pháp này kéo dài sống còn nhưng ít khi chữa khỏi.
+- Atezolizumab và bevacizumab ~ Atezolizumab plus bevacizumab :: Dành cho bệnh tiến triển: xâm lấn tĩnh mạch cửa hoặc di căn ngoài gan.
++ Cắt phần gan có u ~ Surgical resection of the tumor :: Một u, chức năng gan tốt (Child-Pugh A), không tăng áp cửa, thể trạng tốt: phẫu thuật cắt gan nhằm chữa khỏi.
+T Tiểu cầu bình thường và không có giãn tĩnh mạch nói gì về áp lực tĩnh mạch cửa?
+X Chọn điều trị ung thư gan theo ba câu: **u thế nào, gan còn tốt không, người có khỏe không**. Đó là khung của phân loại Barcelona (BCLC). Một u, Child-Pugh A5, không tăng áp cửa là nhóm hợp cắt gan nhất.
+X **Tiểu cầu thấp, lách to, giãn tĩnh mạch** gợi ý tăng áp cửa, cắt gan dễ suy gan sau mổ. Khi đó, nếu u nằm trong **tiêu chuẩn Milan** (một u ≤ 5 cm hoặc tới 3 u, mỗi u ≤ 3 cm) thì ghép gan là lựa chọn tốt nhất; u ≤ 3 cm có thể đốt sóng cao tần.
+| Giai đoạn BCLC | Đặc điểm | Điều trị chính |
+| 0 – A | 1 u, hoặc ≤ 3 u mỗi u ≤ 3 cm | Cắt gan, đốt u, ghép gan |
+| B | Nhiều u | Thuyên tắc hóa chất |
+| C | Xâm lấn mạch, di căn | Thuốc toàn thân |
+| D | Gan mất bù nặng | Chăm sóc giảm nhẹ hoặc ghép gan |
+O Ung thư gan một u, Child-Pugh A, không tăng áp cửa: cắt gan nhằm chữa khỏi.
+R Hướng dẫn AASLD 2023; phân loại BCLC 2022
+
+@ qg20 g26 3
+V Nam 38 tuổi, người Mỹ, vào cấp cứu vì sốt và đau hạ sườn phải 10 ngày. Anh {{đi du lịch Đông Nam Á 3 tháng, về nước cách đây 6 tuần}}. Trong chuyến đi, anh từng tiêu chảy vài ngày rồi tự hết. Anh không uống rượu, không bệnh gan.
+V Nhiệt độ 38,8°C, mạch 100 lần/phút, huyết áp 124/78 mmHg. Gan to 3 cm dưới bờ sườn, {{ấn kẽ sườn đau}}. Không vàng da. CT: {{một ổ giảm đậm độ 6 cm ở thùy phải}} có viền bắt thuốc, đường mật bình thường. Cấy máu sau 48 giờ âm tính.
+E A 38-year-old man from the United States comes to the emergency department because of 10 days of fever and right upper quadrant pain. He {{returned 6 weeks ago from a 3-month trip through Southeast Asia}}, during which he had several days of diarrhea that resolved. He does not drink alcohol and has no liver disease.
+E Temperature is 38.8°C (101.8°F), pulse is 100/min, and blood pressure is 124/78 mm Hg. The liver is 3 cm below the costal margin with {{tenderness on intercostal pressure}}. There is no jaundice. CT shows {{a single 6-cm hypodense lesion in the right lobe}} with rim enhancement and normal bile ducts. Blood cultures are negative at 48 hours.
+L Bạch cầu ~ Leukocytes | 15,200/mm³ (ái toan 2%) ~ 15,200/mm³ (eosinophils 2%) | 4,500–11,000
+L Phosphatase kiềm ~ Alkaline phosphatase | 210 U/L | 25–100
+L Kháng thể kháng E. histolytica ~ E. histolytica antibody | {{dương tính ~ positive}} | âm tính ~ negative
+Q Điều trị nào phù hợp nhất?
+QE Which of the following is the most appropriate treatment?
+- Mổ dẫn lưu ổ áp-xe ~ Open surgical drainage :: Hiếm khi cần với áp-xe do amip. Chỉ xét khi vỡ vào ổ bụng mà không dẫn lưu qua da được.
++ Metronidazole rồi paromomycin ~ Metronidazole followed by paromomycin :: Áp-xe gan do amip. Metronidazole diệt amip trong gan, paromomycin diệt bào nang còn trong ruột để khỏi tái phát.
+- Ceftriaxone đơn thuần 4 tuần ~ Ceftriaxone alone for 4 weeks :: Dùng cho áp-xe do vi khuẩn, thường kèm metronidazole và chọc hút. Ceftriaxone không có tác dụng trên amip.
+- Praziquantel liều duy nhất ~ Single-dose praziquantel :: Diệt sán lá, sán máng. Sán lá gan thường gây nhiều ổ nhỏ và tăng bạch cầu ái toan.
+- Albendazole trong 3 tháng ~ Albendazole for 3 months :: Dành cho nang sán dây chó: nang có vách, nang con bên trong, thường không sốt.
+T Một ổ, thùy phải, nam trẻ, vừa đi vùng dịch tễ. Còn dấu vết trong ruột thì xử lý thế nào?
+X _Entamoeba histolytica_ từ đại tràng theo tĩnh mạch cửa lên gan, nên hay nằm ở **thùy phải**. Bệnh có thể xuất hiện **vài tuần tới vài tháng sau chuyến đi**, và phần lớn người bệnh không còn tiêu chảy khi đến khám.
+X Huyết thanh dương tính ở trên 90% trường hợp. Người sống ở vùng không lưu hành như bệnh nhân này thì dương tính rất có giá trị. **Không cần chọc hút thường quy**: chỉ chọc khi không đỡ sau 3–5 ngày thuốc, ổ rất lớn sắp vỡ (nhất là ở thùy trái, gần màng tim), hoặc chưa loại trừ được vi khuẩn.
+| | Áp-xe do amip | Áp-xe do vi khuẩn |
+| Hay gặp | Nam trẻ, vùng dịch tễ | Lớn tuổi, đái tháo đường, bệnh đường mật |
+| Số ổ | Thường 1, thùy phải | Một hoặc nhiều |
+| Mủ | Màu sô-cô-la, không thối | Vàng, có thể thối |
+| Điều trị | Metronidazole, thuốc diệt nang | Kháng sinh và dẫn lưu |
+O Áp-xe gan do amip điều trị bằng metronidazole, sau đó thêm thuốc diệt amip trong lòng ruột.
+N Ở Việt Nam nhiều người từng nhiễm amip nên huyết thanh dương tính kém đặc hiệu hơn. Áp-xe gan do _Klebsiella_ ở người đái tháo đường cũng rất hay gặp, nên thường cho kháng sinh phủ cả hai trong lúc chờ kết quả.
+R CDC Yellow Book, chương Amip; giáo trình Ngoại khoa, bài Áp xe gan

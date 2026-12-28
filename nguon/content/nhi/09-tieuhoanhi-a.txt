@@ -1,0 +1,598 @@
+#ID h70
+#GROUP tieuhoanhi
+#TITLE Đặc điểm giải phẫu – sinh lý bộ máy tiêu hóa trẻ em
+#PNT Nhi khoa PNT tập 2, bài 70 (tr. 453–463)
+== OVERVIEW
+## Đi một vòng từ miệng xuống
+| Chỗ | Điểm riêng của trẻ | Hệ quả |
+| **Miệng** | Niêm mạc mỏng, khô, nhiều mạch; 3–4 tháng mới nhiều nước bọt | **Tưa miệng**, chảy dãi 4–6 tháng |
+| **Răng** | Răng sữa đầu 6–8 tháng, đủ **20 răng** khoảng 2,5–3 tuổi | Chậm: suy giáp, Down, còi xương |
+| **Thực quản – dạ dày** | **Cơ vòng tâm vị yếu**, dạ dày nằm ngang | **Trớ, trào ngược sinh lý** |
+| **Dạ dày** | Dung tích nhỏ: mới sinh **5–7 mL/kg**, 10 ngày khoảng 60–80 mL; acid ít hơn người lớn | Bú nhiều cữ nhỏ |
+| **Ruột** | Ruột non dài gấp 6 lần thân, **mạc treo dài, manh tràng di động** | **Lồng ruột, xoắn ruột** |
+| **Trực tràng** | Dài, cơ yếu | **Sa trực tràng** |
+| **Gan** | **To: 4–4,5% cân nặng**, thùy trái lớn, **bờ dưới sườn 1–2 cm là bình thường** đến khoảng 6 tuổi; dễ thoái hóa mỡ | Đừng gọi gan to oan |
+| **Tụy** | Amylase thấp đến khoảng **4–6 tháng** | **Không cho ăn bột sớm** |
+## Men và hấp thu
+- **Lactase** đầy đủ khi thai **36 tuần** → **trẻ non dễ không dung nạp lactose**. Lipase, acid mật thấp ở trẻ non: mất mỡ qua phân tới 20%.
+- **Sữa ở dạ dày**: sữa mẹ 2–2,5 giờ, sữa bò 3–4 giờ.
+## Phân nói gì?
+- **Phân su**: đen, quánh, **trong 24 giờ đầu**; **> 24–48 giờ chưa có**: tắc ruột, **Hirschsprung**, xơ nang.
+- **Bú mẹ**: vàng sệt, chua, nhiều lần (có khi 5–7 ngày mới đi 1 lần mà mềm vẫn bình thường). **Sữa bò**: đặc, nhạt, ít lần.
+- **Phân bạc màu** ở trẻ vàng da: **teo đường mật** → khẩn.
+## Vi khuẩn chí
+- Ruột vô trùng lúc sinh, có vi khuẩn từ ngày đầu; **bú mẹ → Bifidus**, ức chế E. coli; sữa bò → E. coli nhiều hơn. Vi khuẩn tạo **vitamin K, B**.
+- Chức năng gan non: **bilirubin gián tiếp tăng**, đường dễ tụt vì glycogen ít (trẻ non, nhẹ cân).
+>> "**Cửa trên lỏng (tâm vị), cửa dưới chặt (môn vị)**" nên trẻ hay trớ.
+!! Bé bú mẹ 5 ngày không đi cầu nhưng **phân mềm, bụng xẹp, tăng cân tốt**: không phải táo bón.
+== CORE
+- Tâm vị yếu: **trớ sinh lý**.
+- Mạc treo dài: **lồng ruột, xoắn ruột**.
+- Gan dưới sườn **1–2 cm** bình thường ở trẻ nhỏ.
+- Amylase tụy thấp tới 4–6 tháng: **chưa ăn bột**.
+- Lactase đủ lúc **36 tuần**.
+- Phân su trong **24 (–48) giờ**.
+- Bú mẹ: Bifidus.
+- 20 răng sữa lúc 2,5–3 tuổi.
+- Phân bạc màu: đường mật.
+- Dạ dày nhỏ: bú cữ nhỏ, nhiều lần.
+!! Bẫy thi: đi cầu **thưa** ở trẻ bú mẹ hoàn toàn mà **phân mềm** là bình thường.
+== Q
+?P3
+Bé 2 tháng bú mẹ hoàn toàn, 6 ngày mới đi cầu một lần, phân vàng mềm, bụng xẹp, tăng 1 kg/tháng, bú vui. Mẹ xin thuốc xổ. Trả lời?
++ Bình thường, tiếp tục bú mẹ, không thuốc :: Sữa mẹ hấp thu gần hết.
+- Glycerin đặt hậu môn mỗi ngày một ống :: Không cần, gây lệ thuộc.
+- Đổi sang sữa công thức cho dễ đi cầu :: Sẽ táo bón hơn.
+- Sinh thiết trực tràng tìm Hirschsprung :: Không có dấu gợi ý.
+! Đếm độ cứng, đừng đếm số ngày.
+?P4
+Trẻ sơ sinh đủ tháng 50 giờ tuổi chưa đi phân su, bụng chướng dần, ói xanh, thăm trực tràng thấy phân và hơi phụt ra. Nghĩ đến?
++ Bệnh Hirschsprung :: Chậm phân su, tháo tung khi thăm trực tràng.
+- Trào ngược sinh lý :: Không ói xanh, không chướng.
+- Hẹp phì đại môn vị :: Ói sữa lúc 3–5 tuần.
+- Không dung nạp lactose :: Tiêu lỏng, không chậm phân su.
+! 48 giờ chưa có phân su: báo động.
+?P5
+Bà nội muốn cho cháu 3 tháng ăn bột "cho cứng cáp". Lý do sinh lý đúng nhất để từ chối?
++ Men amylase tụy còn thấp, thận và ruột chưa sẵn sàng :: Ăn dặm khi tròn 6 tháng.
+- Dạ dày trẻ 3 tháng không tiết ra được chút acid nào cả :: Có tiết, chỉ ít hơn.
+- Ruột non của trẻ 3 tháng ngắn hơn ruột của người lớn nhiều :: Không phải lý do chính.
+- Trẻ 3 tháng chưa có vi khuẩn trong đường ruột để tiêu bột :: Đã có từ ngày đầu.
+! Tụy chưa có men thì bột thành gánh nặng.
+?P4
+Bé 10 tháng khỏe, khám sức khỏe: gan mềm, bờ sắc, dưới sườn phải 1,5 cm, lách không sờ thấy, tăng trưởng tốt. Đánh giá?
++ Bình thường ở tuổi này :: Gan trẻ nhỏ to tương đối.
+- Gan to, cần sinh thiết gan :: Quá mức.
+- Suy tim ứ huyết, cho lợi tiểu :: Không có dấu suy tim.
+- Viêm gan B, làm HBV DNA ngay :: Không có gợi ý.
+! Một đến hai cm: cho qua.
+?P5
+Bé sinh 30 tuần, bú sữa mẹ, bụng chướng nhẹ, tiêu lỏng có acid, chất khử trong phân dương. Ngày tuổi 10. Giải thích?
++ Lactase chưa đủ do sinh trước 36 tuần :: Thường cải thiện dần khi lớn.
+- Dị ứng đạm bò từ sữa mẹ, cần ngưng bú mẹ ngay :: Chưa có căn cứ.
+- Thiếu lactase bẩm sinh, phải kiêng sữa suốt đời :: Rất hiếm.
+- Xơ nang, phải uống men tụy trong mọi bữa bú :: Không phù hợp.
+! Lactase chín muồi lúc 36 tuần.
+?E1.3T
+Bộ răng sữa đầy đủ gồm bao nhiêu răng?
++ 20 :: Thường đủ lúc 2,5–3 tuổi.
+- 16 :: Chưa đủ.
+- 24 :: Có răng vĩnh viễn.
+- 28 :: Răng vĩnh viễn chưa có răng khôn.
+! 20.
+?E2.4
+Bé 5 tuần vàng da, phân trắng như phấn, nước tiểu sậm, gan chắc 3 cm. Đặc điểm nào của phân gợi ý bệnh phải mổ sớm?
++ Phân bạc màu :: Mật không xuống ruột: teo đường mật.
+- Phân vàng sệt mùi chua :: Bú mẹ bình thường.
+- Phân xanh có hạt trắng :: Hay gặp, lành tính.
+- Phân đặc màu vàng nhạt :: Hay gặp ở trẻ bú sữa bò.
+! Phân mất màu: mất mật.
+?E3.5
+Vì sao trẻ nhỏ dễ bị lồng ruột và xoắn ruột hơn người lớn?
++ Mạc treo dài, manh tràng và ruột di động nhiều :: Ruột dễ chui, dễ xoay.
+- Cơ thành ruột rất dày nên nhu động mạnh hơn hẳn :: Cơ ruột trẻ mỏng.
+- Ruột già của trẻ dài hơn ruột non gấp nhiều lần :: Không đúng.
+- Trẻ nhỏ chưa có phúc mạc che phủ hai mặt của ruột :: Không đúng.
+! Dây dài thì dễ rối.
+
+#ID h71
+#GROUP tieuhoanhi
+#TITLE Đau bụng cấp ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 71 (tr. 464–475)
+== OVERVIEW
+## Câu hỏi đầu tiên: có phải ngoại khoa không?
+- **Dấu nặng**: sốc, lơ mơ, **ói dịch mật**, **bụng chướng tăng, bí trung đại tiện**, tiêu máu, **đau khu trú tăng dần, đề kháng**, đau **trước** rồi mới ói.
+| Tuổi | Ngoại khoa | Nội khoa |
+| **< 1 tuổi** | **Lồng ruột (3–24 tháng), xoắn ruột, thoát vị nghẹt**, Hirschsprung | Colic, dị ứng đạm bò, nhiễm trùng tiểu |
+| **1–5 tuổi** | Lồng ruột, viêm ruột thừa (dễ vỡ), Meckel | Viêm dạ dày ruột, táo bón, **viêm phổi thùy dưới** |
+| **5–12 tuổi** | **Viêm ruột thừa**, chấn thương, **xoắn tinh hoàn, buồng trứng** | Táo bón, viêm hạch mạc treo, **viêm mạch IgA**, **toan ceton**, liên cầu họng |
+| **> 12 tuổi** | Viêm ruột thừa, **thai ngoài tử cung**, sỏi | Viêm vùng chậu, đau bụng kinh, viêm tụy |
+- **Luôn khám**: **bẹn, bìu**, họng, phổi, da (ban chân), đường huyết; bé gái đã có kinh: **thử thai**.
+## Ba bệnh kinh điển
+- **Lồng ruột**: 6–12 (–36) tháng; **khóc thét từng cơn 15–20 phút, co chân, giữa cơn lừ đừ**, ói, **phân nhầy máu "mứt dâu" (muộn)**, khối hạ sườn phải. **Siêu âm: hình bia, > 3 cm** → **bơm hơi tháo lồng**; mổ khi **viêm phúc mạc, thủng, sốc**, thất bại.
+- **Viêm ruột thừa**: đau quanh rốn → **hố chậu phải**, chán ăn, sốt nhẹ. **Điểm PAS** ≥ 7 rất nghi. **Siêu âm trước CT**. < 5 tuổi thường vỡ khi được chẩn đoán.
+- **Xoắn ruột do ruột xoay bất toàn**: sơ sinh **ói xanh** → chụp dạ dày – tá tràng cản quang → **mổ ngay (Ladd)**.
+## Đau cơ năng khi nào nghi ngờ thực thể? (dấu đỏ)
+- **Đau đánh thức ban đêm, xa rốn, sụt cân, chậm lớn, tiêu máu, sốt, ói mật**, gia đình viêm ruột, loét.
+## Xử trí chung
+- Ổn định, nhịn ăn, dịch, **giảm đau (không che dấu chẩn đoán)**. Chưa rõ: **nhập viện, khám lại nhiều lần**.
+>> "**Đau trước ói sau: ngoại khoa. Ói trước đau sau: nội khoa.**"
+!! Bé trai đau bụng dưới mà ngại nói: **cởi tã, cởi quần xem bìu** – xoắn tinh hoàn chỉ cứu được trong **6 giờ**.
+== CORE
+- **Ói xanh ở sơ sinh**: xoắn ruột cho đến khi loại trừ.
+- Lồng ruột: khóc cơn, **siêu âm hình bia**, bơm hơi.
+- Tiêu máu mứt dâu là dấu **muộn**.
+- Ruột thừa: đau di chuyển hố chậu phải, PAS.
+- **Siêu âm** trước CT.
+- Luôn khám **bẹn, bìu, phổi, da**.
+- Đường huyết: loại toan ceton.
+- Bé gái có kinh: thử thai.
+- Giảm đau không che chẩn đoán.
+- Chưa rõ: theo dõi, khám lại.
+!! Bẫy thi: viêm phổi **thùy dưới** có thể chỉ biểu hiện bằng **đau bụng, sốt**.
+== Q
+?P3
+Bé 9 tháng khóc thét từng cơn, co chân, mỗi 15 phút, giữa cơn lừ đừ, ói 3 lần. Bụng mềm, sờ khối ở hạ sườn phải, chưa tiêu máu. Huyết động ổn. Bước kế?
++ Siêu âm bụng, xác định thì bơm hơi tháo lồng :: Lồng ruột sớm, chưa viêm phúc mạc.
+- Chờ có tiêu máu rồi mới chụp hình ảnh :: Tiêu máu là dấu muộn.
+- Mổ mở ngay, không cần làm siêu âm trước :: Chưa có thủng, viêm phúc mạc.
+- Simethicone và cho về vì đau bụng colic :: Bỏ sót.
+! Khóc theo giờ hẹn: tìm hình bia.
+?P4
+Bé trai 13 tuổi đau bụng dưới phải đột ngột 3 giờ, ói, không sốt. Bụng mềm. Bác sĩ định siêu âm ruột thừa. Điều quan trọng chưa làm?
++ Khám bìu :: Xoắn tinh hoàn, cần mổ trong 6 giờ.
+- Nội soi dạ dày tìm loét :: Không gấp.
+- Test hơi thở tìm H. pylori :: Không liên quan.
+- Đo điện tâm đồ 12 chuyển đạo :: Ít giá trị.
+! Đau bụng ở bé trai: xem bìu.
+?P5
+Bé 6 tuổi đau bụng, ói 1 ngày, bụng ấn đau lan tỏa, thở 44 sâu, khát nhiều, sụt 3 kg, tiểu dầm tuần này. Phòng mổ đã được báo "viêm ruột thừa". Xét nghiệm làm trong 1 phút có thể thay đổi tất cả?
++ Đường huyết mao mạch :: Nhiễm toan ceton gây đau bụng.
+- CRP định lượng nhanh :: Không phân biệt.
+- Siêu âm bụng lần thứ hai :: Không nhanh, không trúng hướng.
+- Nhóm máu và phản ứng chéo :: Chuẩn bị mổ, không chẩn đoán.
+! Thở sâu và đau bụng: chích ngón tay.
+?P4
+Bé 4 tuổi sốt 39,8 °C, đau bụng vùng trên phải, ói 1 lần, thở 46, cánh mũi phập phồng, bụng mềm, giảm phế âm đáy phổi phải. Bước hợp lý?
++ X-quang ngực :: Viêm phổi thùy dưới gây đau bụng.
+- Mổ nội soi thăm dò ổ bụng :: Bụng mềm.
+- CT bụng có thuốc cản quang :: Sai chỗ.
+- Tháo lồng bằng bơm hơi ngay :: Không có hình lồng.
+! Đau bụng mà thở nhanh: nhìn phổi.
+?P5
+Bé 14 tháng lồng ruột 30 giờ, mạch 176, HA 62/34, bụng cứng, tiêu máu, X-quang có hơi tự do. Xử trí đúng?
++ Hồi sức, kháng sinh và mổ khẩn :: Thủng, sốc: chống chỉ định bơm hơi.
+- Bơm hơi tháo lồng ngay tại phòng X-quang :: Làm tràn hơi, nặng hơn.
+- Siêu âm lặp lại mỗi hai giờ để theo dõi :: Mất thời gian.
+- Dexamethasone để giảm phù rồi bơm hơi :: Không có vai trò.
+! Có hơi tự do: không bơm thêm hơi.
+?E4.3T
+Hình ảnh siêu âm đặc trưng của lồng ruột?
++ Hình bia trên lát cắt ngang :: Đường kính thường > 3 cm.
+- Dấu hai bóng khí :: Teo tá tràng trên X-quang.
+- Ống tận cùng không đè xẹp :: Viêm ruột thừa.
+- Thành môn vị dày 5 mm :: Hẹp phì đại môn vị.
+! Bia bắn.
+?E5.4
+Bé gái 14 tuổi đau hố chậu trái dữ dội từng cơn, ói, có kinh 3 tuần trước, thử thai âm. Siêu âm: buồng trứng trái to 7 cm, không thấy dòng máu. Xử trí?
++ Nội soi tháo xoắn cấp cứu, giữ buồng trứng :: Xoắn buồng trứng; Doppler giúp nhưng không loại trừ.
+- Giảm đau và tái khám sau kỳ kinh kế tiếp :: Mất buồng trứng.
+- Kháng sinh viêm vùng chậu trong 14 ngày :: Không phù hợp hình ảnh.
+- Cắt cả hai buồng trứng để phòng tái phát :: Không bao giờ.
+! Xoắn thì tháo, giữ lại.
+?E6.4
+Trẻ sơ sinh 6 ngày tuổi đang bú tốt đột nhiên ói dịch xanh, bụng chưa chướng nhiều, quấy. Xét nghiệm hình ảnh nên làm?
++ Chụp dạ dày – tá tràng cản quang khẩn :: Tìm ruột xoay bất toàn có xoắn.
+- Chụp đại tràng cản quang sau 24 giờ :: Trễ, không phải lựa chọn chính.
+- Nội soi dạ dày dưới gây mê toàn thân :: Không chẩn đoán xoắn.
+- Không cần, đổi sang sữa thủy phân :: Có thể mất toàn bộ ruột.
+! Ói xanh sơ sinh: đồng hồ của ruột.
+?E1.5
+Bé 10 tuổi đau quanh rốn 4 tháng, vài lần mỗi tuần, nghỉ học nhiều. Dấu nào buộc phải tìm bệnh thực thể?
++ Đau đánh thức lúc 2 giờ sáng, sụt 3 kg :: Dấu báo động: viêm ruột, loét.
+- Đau khi đến giờ đi học, hết vào cuối tuần :: Gợi ý cơ năng.
+- Đau quanh rốn, khám bụng và máu bình thường :: Điển hình cơ năng.
+- Có mẹ hay bị nhức đầu migraine từ hồi nhỏ :: Gợi ý migraine thể bụng, không báo động.
+! Đau mà mất ngủ, mất cân: tìm cho ra.
+
+#ID h72
+#GROUP tieuhoanhi
+#TITLE Nôn trớ ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 72 (tr. 476–488)
+== OVERVIEW
+## Phân biệt
+- **Nôn**: gắng sức, cơ bụng co mạnh. **Trớ**: chảy ra nhẹ nhàng, không gắng sức, trẻ vui.
+- Màu chất nôn: **xanh mật → tắc dưới bóng Vater (ngoại khoa)**; sữa → trên; **máu, bã cà phê** → xuất huyết trên.
+| Tuổi | Hay gặp | Không được bỏ sót |
+| **Sơ sinh** | Trớ sinh lý, nuốt máu mẹ | **Xoắn ruột, teo ruột, viêm ruột hoại tử, nhiễm trùng huyết, tăng sinh thượng thận** |
+| **3–8 tuần** | Trào ngược | **Hẹp phì đại môn vị** |
+| **Nhũ nhi** | Viêm dạ dày ruột | **Lồng ruột, viêm màng não, chấn thương đầu do bạo hành** |
+| **Trẻ lớn** | Viêm dạ dày ruột, say xe | **Toan ceton, u não, ngộ độc, viêm ruột thừa, có thai** |
+## Hẹp phì đại môn vị
+- Trai đầu lòng, **3–6 tuần**, **ói vọt không mật sau bú, đói lại ngay**, sóng nhu động, **u cơ môn vị hình quả ô liu**. **Kiềm chuyển hóa giảm clo, giảm kali**. Siêu âm: **cơ ≥ 3–4 mm, dài ≥ 14–16 mm**.
+- **Bù NaCl + kali trước** (clo > 100, HCO₃⁻ < 30) **rồi mới mổ** xẻ cơ môn vị. Đây là **cấp cứu nội khoa**, không phải mổ khẩn.
+## Nôn do não
+- **Buổi sáng, vọt, không buồn nôn trước, kèm nhức đầu**, đi loạng choạng, vòng đầu tăng, thóp phồng → **MRI/CT**.
+## Hội chứng nôn chu kỳ
+- Từng đợt giống hệt nhau, giữa các đợt khỏe, gia đình migraine. **Cần loại chuyển hóa** (NH₃, lactate, đường) khi lơ mơ.
+## Điều trị
+- **ABC → bù nước điện giải → nguyên nhân → thuốc chống nôn khi đúng chỉ định**.
+- **Ondansetron 0,15 mg/kg (tối đa 8 mg)** một liều: viêm dạ dày ruột làm **thất bại bù đường uống**; hóa trị. Coi chừng **QT dài**.
+- **Không dùng thường quy**: metoclopramide, domperidone (ngoại tháp, loạn nhịp); **promethazine cấm < 2 tuổi**.
+!! Thuốc chống nôn **cấm** khi nghi **tắc ruột, tăng áp lực nội sọ**.
+>> "**Xanh – sáng – vọt**": xanh là ruột, sáng là não, vọt là môn vị.
+== CORE
+- Trớ nhẹ, bé vui: sinh lý.
+- **Ói xanh**: ngoại khoa.
+- Hẹp môn vị: **3–6 tuần, ói vọt, kiềm giảm clo**.
+- Bù điện giải **trước** mổ.
+- Ói sáng + nhức đầu: **u não**.
+- Ói + thở sâu: toan ceton.
+- Ói + bầm + thóp phồng: chấn thương đầu do bạo hành.
+- Ondansetron một liều cho viêm dạ dày ruột.
+- Cấm promethazine < 2 tuổi.
+- Sơ sinh ói + natri thấp, kali cao: thượng thận.
+!! Bẫy thi: viêm dạ dày ruột mà **chỉ ói, không tiêu chảy** quá 24–48 giờ: phải tìm bệnh khác.
+== Q
+?P3
+Bé trai 5 tuần ói vọt sau mỗi cữ bú 1 tuần, không mật, đói bú lại ngay, sụt cân. Na 132, K 2,9, Cl 84, HCO₃⁻ 38. Siêu âm cơ môn vị dày 5 mm. Bước đầu tiên?
++ Bù NaCl và kali cho hết kiềm, sau đó mới mổ :: Kiềm nặng gây ngưng thở sau gây mê.
+- Đưa vào phòng mổ ngay trong vòng một giờ tới :: Chưa ổn định điện giải.
+- Bicarbonate tĩnh mạch để cân bằng toan kiềm :: Đang kiềm.
+- Omeprazole và đổi sữa rồi hẹn tuần sau :: Không phải trào ngược.
+! Sửa muối trước, xẻ cơ sau.
+?P4
+Bé 7 tuổi ói mỗi sáng 3 tuần, hết ói thì ăn sáng bình thường, nhức đầu, đi hay va cạnh bàn, chữ viết xấu đi. Đã uống men tiêu hóa không đỡ. Xét nghiệm?
++ MRI não :: Nghi u hố sau, tăng áp lực nội sọ.
+- Nội soi dạ dày :: Không giải thích thất điều.
+- Siêu âm bụng tổng quát :: Không giải thích dấu thần kinh.
+- Test hơi thở H. pylori :: Sai hướng.
+! Ói sáng, đi loạng choạng: nhìn hố sau.
+?P5
+Bé 4 tháng ói 2 ngày, không sốt, không tiêu chảy, lừ đừ, thóp phồng, có vết bầm ở vành tai, kể bệnh không khớp nhau. Cần làm?
++ CT sọ, soi đáy mắt, báo bảo vệ trẻ em :: Nghi chấn thương đầu do bạo hành.
+- Bù Oresol và cho về vì viêm dạ dày ruột :: Không tiêu chảy, có dấu não.
+- Ondansetron và theo dõi tại nhà hai ngày :: Che lấp, nguy hiểm.
+- Siêu âm môn vị rồi cho ăn sữa chống trớ :: Tuổi và dấu hiệu không hợp.
+! Bầm vành tai: có người gây ra.
+?P4
+Bé 3 tuổi 14 kg viêm dạ dày ruột, ói 6 lần trong 4 giờ, uống Oresol vào là ói, có dấu mất nước nhẹ, tỉnh. Hỗ trợ hợp lý?
++ Ondansetron uống một liều rồi Oresol từng muỗng :: Giảm thất bại bù uống và truyền dịch.
+- Promethazine tiêm bắp mỗi sáu giờ :: An thần, ức chế hô hấp.
+- Metoclopramide tĩnh mạch liều cao :: Dễ gây ngoại tháp.
+- Nhịn ăn uống hoàn toàn trong 24 giờ :: Làm mất nước, hạ đường.
+! Một liều, rồi từng muỗng.
+?P5
+Bé 2 tuổi ói tái diễn 5 đợt trong năm, mỗi đợt lơ mơ, thở nhanh sâu, sau khi nhịn ăn vì cảm. Lần này đường huyết 38, NH₃ 210, ceton niệu âm. Nhóm bệnh cần tìm?
++ Rối loạn oxy hóa acid béo :: Hạ đường không ceton khi nhịn đói.
+- Say tàu xe đơn thuần tái phát :: Không hạ đường, không tăng NH₃.
+- Nôn chu kỳ kiểu migraine ở trẻ nhỏ :: Phải loại chuyển hóa trước.
+- Trào ngược dạ dày thực quản nặng :: Không giải thích xét nghiệm.
+! Đói mà không có ceton: lỗi đốt mỡ.
+?E2.3T
+Rối loạn toan kiềm điển hình của hẹp phì đại môn vị?
++ Kiềm chuyển hóa giảm clo, giảm kali :: Mất HCl qua chất nôn.
+- Toan chuyển hóa tăng khoảng trống anion :: Toan ceton, sốc.
+- Toan chuyển hóa khoảng trống bình thường :: Tiêu chảy.
+- Kiềm hô hấp cấp do tăng thông khí :: Lo lắng, ngộ độc salicylate sớm.
+! Ói mất acid: còn kiềm.
+?E3.4
+Màu chất nôn nào ở trẻ sơ sinh cần phẫu thuật viên xem ngay?
++ Xanh lá :: Tắc dưới bóng Vater, xoắn ruột.
+- Trắng sữa :: Trớ, hẹp môn vị.
+- Trắng vón cục :: Sữa đã qua dạ dày.
+- Trong như nước bọt :: Nghĩ teo thực quản, cũng cần xem nhưng không do xoắn.
+! Xanh là khẩn.
+?E4.5
+Bé 9 tuổi được cho metoclopramide vì ói. Sau 3 giờ: cổ vẹo, mắt trợn lên, lưỡi thè, vẫn tỉnh, trả lời được. Xử trí?
++ Diphenhydramine tĩnh mạch :: Loạn trương lực cấp do thuốc kháng dopamine.
+- Diazepam như trạng thái động kinh :: Trẻ tỉnh, không phải co giật.
+- Kháng độc tố uốn ván và kháng sinh :: Liên quan thuốc, khởi phát vài giờ.
+- Chọc dò tủy sống tìm viêm màng não :: Không sốt, có thuốc gây ra.
+! Vẹo cổ sau thuốc ói: kháng histamine – anticholinergic.
+
+#ID h73
+#GROUP tieuhoanhi
+#TITLE Tiêu chảy cấp ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 73 (tr. 489–516)
+== OVERVIEW
+## Định nghĩa
+- **≥ 3 lần phân lỏng/24 giờ**, **< 14 ngày**. Virus hàng đầu: **rotavirus**, norovirus. Phân máu: Shigella, Campylobacter, E. coli. Phân như nước vo gạo ồ ạt: **tả**.
+## Đánh giá mất nước (Bộ Y tế / WHO) – cần **≥ 2 dấu** trong cùng cột
+| | **Không mất nước (A)** | **Có mất nước (B)** | **Mất nước nặng (C)** |
+| Tri giác | Tỉnh | **Kích thích, vật vã** | **Li bì, lơ mơ** |
+| Mắt | Bình thường | **Trũng** | Rất trũng |
+| Uống | Bình thường | **Háo hức, khát** | **Uống kém, không uống được** |
+| Nếp véo da | Mất nhanh | **Mất chậm < 2 giây** | **Mất rất chậm > 2 giây** |
+| Lượng mất | < 50 mL/kg | 50–100 mL/kg | > 100 mL/kg |
+## Phác đồ
+- **A – tại nhà**: Oresol áp lực thấp sau mỗi lần tiêu: **< 2 tuổi 50–100 mL; ≥ 2 tuổi 100–200 mL**; tiếp tục ăn; **kẽm**; khám lại khi nặng.
+- **B – tại cơ sở y tế**: **Oresol 75 mL/kg trong 4 giờ**, từng muỗng; đánh giá lại.
+- **C – tĩnh mạch ngay**: **Ringer lactate 100 mL/kg**:
+| | 30 mL/kg đầu | 70 mL/kg sau |
+| **< 12 tháng** | **1 giờ** | **5 giờ** |
+| **≥ 12 tháng** | **30 phút** | **2,5 giờ** |
+- Không truyền được: nhỏ giọt dạ dày Oresol 20 mL/kg/giờ × 6 giờ.
+## Kẽm – cho ăn – kháng sinh
+- **Kẽm 10–14 ngày**: **< 6 tháng 10 mg; ≥ 6 tháng 20 mg**. WHO 2024 cho phép **5 mg** để bớt ói.
+- **Tiếp tục bú mẹ, ăn bình thường**; tránh nước ngọt, nước trái cây công nghiệp.
+- **Kháng sinh chỉ khi**: **phân máu, tả nặng, nhiễm trùng nặng**. **Không loperamide**. Probiotic (S. boulardii) có thể thêm.
+- **Oresol pha đúng một gói – đúng lượng nước**: đặc gây **tăng natri**, loãng gây hạ natri, co giật.
+## Biến chứng
+- **Tăng natri** (khát dữ, kích thích, da như bột): bù chậm **48 giờ**. Hạ natri, **hạ kali** (yếu cơ, liệt ruột), toan, **hạ đường huyết**, suy thận cấp.
+- **Phòng**: vắc-xin **rota**, sữa mẹ, rửa tay.
+>> "**Háo nước là B, hết uống là C**."
+!! Trẻ **suy dinh dưỡng nặng**: bù **chậm**, dùng ReSoMal; dấu véo da không đáng tin.
+== CORE
+- ≥ 3 lần/ngày, < 14 ngày; **rotavirus**.
+- 4 dấu: tri giác, mắt, uống, véo da.
+- B: **75 mL/kg Oresol trong 4 giờ**.
+- C: **100 mL/kg Ringer**: 30 rồi 70; < 1 tuổi 6 giờ, ≥ 1 tuổi 3 giờ.
+- **Kẽm 10–14 ngày**: 10 hoặc 20 mg.
+- Tiếp tục ăn, bú.
+- Kháng sinh: phân máu, tả.
+- Không loperamide.
+- Pha Oresol đúng.
+- Rota: uống từ 6 tuần.
+!! Bẫy thi: trẻ khát, háo nước, mắt trũng, véo da chậm: **B**, uống, chưa truyền.
+== Q
+?P3
+Bé 13 tháng 9 kg tiêu lỏng 2 ngày, quấy, mắt trũng, uống háo hức, nếp véo da mất sau khoảng 1,5 giây. Kế hoạch?
++ Oresol 675 mL trong 4 giờ tại cơ sở y tế :: Có mất nước: 75 × 9.
+- Ringer lactate 900 mL truyền trong 3 giờ :: Dành cho mất nước nặng.
+- Oresol 100 mL sau mỗi lần tiêu, cho về nhà :: Phác đồ A, chưa đủ.
+- Loperamide và nhịn ăn trong một ngày :: Có hại.
+! 75 nhân cân, 4 giờ.
+?P4
+Bé 8 tháng 7 kg li bì, mắt rất trũng, không uống được, véo da mất rất chậm, mạch nhanh yếu. Truyền Ringer lactate thế nào?
++ 210 mL trong 1 giờ, 490 mL trong 5 giờ :: Dưới 12 tháng: 30 rồi 70 mL/kg.
+- 210 mL trong 30 phút, 490 mL trong 2,5 giờ :: Dành cho trẻ ≥ 12 tháng.
+- 700 mL trong 24 giờ chia đều cả ngày :: Quá chậm cho mất nước nặng.
+- 525 mL Oresol uống trong 4 giờ :: Trẻ không uống được.
+! Dưới 1 tuổi: 1 giờ + 5 giờ.
+?P5
+Bé 7 tháng tiêu chảy, mẹ pha một gói Oresol (loại pha 1 lít) với 200 mL nước cho uống cả ngày. Nay sốt, khát dữ, kích thích, giật. Na 171. Nguyên tắc bù?
++ Bù chậm trong 48 giờ, hạ natri không quá 10–12 mmol/L/ngày :: Hạ nhanh gây phù não.
+- Truyền glucose 5% thật nhanh để natri về 140 trong 4 giờ :: Phù não, co giật.
+- Cho uống nước lọc thoải mái ngay để pha loãng thật nhanh :: Natri tụt nhanh.
+- Truyền NaCl 3% 5 mL/kg vì trẻ đang bị co giật do natri :: Natri đã 171.
+! Mặn quá thì pha loãng từ từ.
+?P4
+Bé 2 tuổi tiêu lỏng nước 1 ngày, không máu, không sốt, mất nước nhẹ. Nhà thuốc bán cefixime, loperamide và men. Đúng ra cần gì?
++ Oresol, kẽm 20 mg/ngày trong 10–14 ngày, ăn tiếp :: Đủ cho đa số trẻ.
+- Cefixime và loperamide để cầm tiêu trong một ngày :: Có hại, đa số do virus.
+- Kiêng sữa, ăn cháo muối loãng trong một tuần liền :: Suy dinh dưỡng.
+- Chỉ men tiêu hóa, không cần chú ý lượng nước uống :: Nước mới cứu mạng.
+! Nước – kẽm – cơm.
+?P5
+Bé 4 tuổi tiêu chảy 6 ngày, đã bù nước. Nay bụng chướng, không trung tiện, yếu tay chân, phản xạ giảm, ECG có sóng U. Nguyên nhân và xử trí?
++ Hạ kali; bù kali tĩnh mạch có theo dõi, rồi uống :: Liệt ruột, yếu cơ, sóng U.
+- Tắc ruột cơ học; mổ thăm dò ổ bụng trong đêm nay :: ECG và yếu cơ chỉ ra kali.
+- Lồng ruột; tháo lồng bằng hơi, theo dõi sau 24 giờ :: Tuổi và dấu không hợp.
+- Hội chứng Guillain-Barré; bắt đầu truyền IVIG ngay :: Có sóng U, liệt ruột.
+! Bụng chướng lặng, sóng U: kali.
+?E5.3T
+Liều kẽm nguyên tố cho trẻ 10 tháng tiêu chảy cấp theo Bộ Y tế?
++ 20 mg/ngày trong 10–14 ngày :: Từ 6 tháng trở lên.
+- 10 mg/ngày trong 10–14 ngày :: Dưới 6 tháng.
+- 50 mg/ngày trong 3 ngày :: Quá liều, dễ ói.
+- 5 mg/ngày trong 3 tháng :: Quá dài, liều WHO 2024 chỉ dùng tối đa 14 ngày.
+! 6 tháng là vạch: 10 rồi 20.
+?E6.4
+Dấu hiệu nào thuộc cột "mất nước nặng"?
++ Li bì, không uống được :: Cần truyền ngay.
+- Vật vã, kích thích :: Có mất nước (B).
+- Uống háo hức :: Có mất nước (B).
+- Tỉnh, chơi được :: Không mất nước.
+! Còn đòi uống là còn B.
+?E1.4
+Bé 5 tuổi 16 kg tiêu lỏng như nước vo gạo 20 lần trong 8 giờ, li bì, mạch khó bắt, vùng đang có dịch. Sau khi truyền, kháng sinh lựa chọn?
++ Azithromycin 20 mg/kg một liều :: Tả nặng, rút ngắn thời gian và lượng phân.
+- Gentamicin tiêm trong hai tuần :: Không phải lựa chọn.
+- Metronidazole trong mười ngày :: Dùng cho amip, Giardia.
+- Không bao giờ dùng kháng sinh :: Tả nặng có chỉ định.
+! Nước vo gạo: nước trước, azithro sau.
+?E2.5
+Bé 18 tháng 6 kg, suy dinh dưỡng nặng thể teo đét, tiêu chảy, mắt trũng, véo da mất chậm, nhưng tỉnh, bú được, chi ấm. Bù nước đúng cách?
++ ReSoMal uống chậm 5–10 mL/kg/giờ, theo dõi quá tải :: Dấu mất nước khó tin, tim yếu.
+- Ringer lactate 100 mL/kg trong 3 giờ như trẻ thường :: Dễ suy tim, tử vong.
+- Không bù gì vì dấu mất nước đều do suy dinh dưỡng :: Vẫn có thể mất nước.
+- NaCl 0,9% 20 mL/kg bơm nhanh, lặp lại ba lần liền :: Chỉ khi sốc và rất thận trọng.
+! Trẻ teo đét: nhỏ giọt, đừng dội.
+
+#ID h74
+#GROUP tieuhoanhi
+#TITLE Tiêu chảy kéo dài ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 74 (tr. 517–526)
+== OVERVIEW
+## Mốc thời gian
+- **≥ 14 ngày**, khởi đầu cấp. (> 30 ngày, không do nhiễm trùng: tiêu chảy mạn). Một đợt kết thúc khi **2 ngày liên tiếp** phân bình thường.
+- Hay ở trẻ **< 12 tháng, suy dinh dưỡng, ăn dặm sai, thiếu kẽm – vitamin A, sau sởi, HIV**, dùng kháng sinh bừa bãi, kiêng ăn.
+- **Vòng luẩn quẩn**: tiêu chảy → tổn thương nhung mao → kém hấp thu → suy dinh dưỡng → miễn dịch kém → tiêu chảy.
+| Nguyên nhân | Gợi ý | Điều trị |
+| **Thiếu lactase thứ phát** | Phân chua, tóe nước, **hăm đỏ quanh hậu môn**, pH < 5,5, chất khử (+) | Giảm lactose tạm thời, sữa chua |
+| **Dị ứng đạm bò** | Nhầy máu, chàm | Loại đạm bò, sữa thủy phân |
+| **Giardia** | Phân mỡ, hôi, đầy hơi | **Metronidazole** 5 mg/kg × 3 × 5 ngày |
+| **Lỵ amip** | Phân nhầy máu, có thể dưỡng bào ăn hồng cầu | Metronidazole **10 mg/kg × 3 × 5–10 ngày** + diệt nang |
+| **C. difficile** | Sau kháng sinh | Ngưng kháng sinh; metronidazole hoặc **vancomycin uống** |
+| Nhiễm trùng ngoài ruột | Tiểu, tai, phổi | Chữa ổ nhiễm |
+## Phân độ
+- **Nặng = có mất nước** → nhập viện. **Không mất nước**: tại nhà, trừ < 4 tháng, suy dinh dưỡng nặng, nhiễm trùng nặng.
+## Điều trị: **dinh dưỡng là thuốc chính**
+- **1.** Bù nước. **2.** **Cho ăn 110–150 kcal/kg/ngày**, 6 bữa nhỏ; **tiếp tục bú mẹ**.
+- - **Chế độ A**: **giảm lactose** (sữa < 50 mL/kg/ngày, sữa chua) + bột. Không đỡ sau **7 ngày** →
+- - **Chế độ B**: **không lactose, ít tinh bột** (trứng, thịt gà, dầu, glucose).
+- **3.** **Vi chất**: **kẽm 10–14 ngày**, vitamin A, acid folic, magie, đồng. **Sắt chỉ khi bắt đầu tăng cân**.
+- **4.** **Kháng sinh**: chỉ khi **phân máu**, nhiễm trùng, tìm thấy tác nhân. Không dùng mù.
+- **Thành công**: ăn ≥ 110 kcal/kg, **tăng cân 3 ngày liền**, bớt tiêu. **Thất bại**: > 10 lần/ngày, mất nước lại, không tăng cân sau 7 ngày.
+>> "**Chữa bằng muỗng, không bằng kháng sinh**."
+!! Kiêng khem làm tiêu chảy **kéo dài thêm**.
+== CORE
+- **≥ 14 ngày**.
+- Có mất nước = **nặng** → nhập viện.
+- Dinh dưỡng: **≥ 110 kcal/kg/ngày**.
+- Giảm lactose; sữa chua; tiếp tục **bú mẹ**.
+- Hăm đỏ, phân chua: thiếu lactase.
+- Vi chất: **kẽm, vitamin A, folate**.
+- Kháng sinh chỉ khi có chỉ định.
+- Giardia: phân mỡ, metronidazole.
+- Tìm ổ nhiễm ngoài ruột (tiểu).
+- Đánh giá sau 7 ngày bằng **cân nặng**.
+!! Bẫy thi: chỉ số quan trọng nhất để biết khỏi là **tăng cân**, không phải số lần tiêu.
+== Q
+?P3
+Bé 10 tháng tiêu lỏng 18 ngày, phân chua, tóe nước, hăm đỏ quanh hậu môn, pH phân 5, không máu, không mất nước, đang bú mẹ và sữa bột. Điều chỉnh?
++ Tiếp tục bú mẹ, giảm sữa bột, thêm sữa chua, kẽm :: Thiếu lactase thứ phát.
+- Ngưng bú mẹ, chỉ cho uống nước cháo muối loãng :: Suy dinh dưỡng thêm.
+- Ciprofloxacin mười ngày rồi đánh giá lại lần nữa :: Không có phân máu.
+- Loperamide cho đến khi phân thành khuôn trở lại :: Có hại.
+! Phân chua, mông đỏ: bớt lactose.
+?P4
+Bé 8 tháng tiêu chảy kéo dài điều trị chế độ giảm lactose 7 ngày: số lần tiêu 9 → 6, cân đứng yên, ăn được 80 kcal/kg/ngày. Đánh giá?
++ Chưa đạt, cần tăng năng lượng và xem lại chế độ B :: Phải ≥ 110 kcal/kg và tăng cân.
+- Đã đạt vì số lần đi tiêu đã giảm, có thể cho xuất viện :: Cân nặng mới là thước đo.
+- Chuyển ngay sang kháng sinh phổ rộng đường tĩnh mạch :: Chưa có dấu nhiễm trùng.
+- Nhịn ăn hoàn toàn ba ngày để cho ruột được nghỉ ngơi :: Làm nặng.
+! Nhìn cái cân.
+?P5
+Bé 14 tháng tiêu chảy 20 ngày, chậm tăng cân, sốt nhẹ từng cơn. Soi phân âm. Nước tiểu qua ống thông: 80.000 E. coli/mL, bạch cầu 60. Bài học xử trí?
++ Chữa nhiễm trùng tiểu, đồng thời duy trì dinh dưỡng :: Ổ ngoài ruột làm tiêu chảy dai dẳng.
+- Metronidazole kéo dài vì có thể là lỵ amip ẩn :: Soi phân âm, có nguyên nhân khác.
+- Bỏ qua kết quả nước tiểu vì bệnh chính ở ruột :: Bỏ sót.
+- Nội soi đại tràng khẩn để tìm bệnh viêm ruột :: Chưa cần.
+! Ruột không yên vì chỗ khác đang viêm.
+?P4
+Bé 9 tháng suy dinh dưỡng nặng, tiêu chảy kéo dài mới nhập viện, sốt, Hb 9,2. Vi chất nào CHƯA nên cho ngay?
++ Sắt :: Đợi hết nhiễm trùng, bắt đầu tăng cân.
+- Kẽm :: Cho ngay 10–14 ngày.
+- Vitamin A :: Cho theo tuổi.
+- Acid folic :: Cho ngày đầu 5 mg.
+! Sắt đợi bé khỏe hơn.
+?P5
+Bé 6 tuổi đi trại hè suối về, 5 tuần tiêu phân nhạt, mỡ, hôi, đầy hơi, sụt cân, không máu, không sốt. Soi: thể nang bốn nhân. Điều trị?
++ Metronidazole 5 ngày :: Giardia lamblia.
+- Ceftriaxone 14 ngày :: Không diệt ký sinh trùng.
+- Praziquantel một liều :: Trị sán lá.
+- Prednisone hai tuần :: Trị bệnh viêm ruột.
+! Suối – mỡ – hơi: Giardia.
+?E3.3T
+Tiêu chảy kéo dài là tiêu chảy từ bao nhiêu ngày?
++ 14 ngày :: Khởi đầu cấp tính.
+- 5 ngày :: Vẫn là cấp.
+- 7 ngày :: Vẫn là cấp.
+- 60 ngày :: Đã là mạn.
+! Hai tuần.
+?E4.4
+Bé 7 tháng tiêu chảy 16 ngày, có dấu mất nước. Phân loại theo WHO và nơi điều trị?
++ Tiêu chảy kéo dài nặng, nhập viện :: Có mất nước là nặng.
+- Tiêu chảy kéo dài, điều trị tại nhà :: Chỉ khi không mất nước.
+- Tiêu chảy cấp, dùng phác đồ A :: Đã trên 14 ngày.
+- Lỵ, dùng kháng sinh uống tại nhà :: Không có phân máu.
+! Dài + khô = nặng.
+?E5.5
+Bé 3 tuổi uống amoxicillin-clavulanate rồi clindamycin 3 tuần, nay tiêu nhầy máu 15 ngày, đau bụng, sốt, bạch cầu 24.000, nội soi có giả mạc. Hướng điều trị?
++ Ngưng kháng sinh đang dùng, vancomycin uống :: Viêm đại tràng giả mạc do C. difficile.
+- Đổi sang ceftriaxone tĩnh mạch liều cao hơn :: Làm nặng thêm.
+- Vancomycin tĩnh mạch vì bệnh đang diễn tiến nặng :: Không vào lòng ruột.
+- Loperamide để giảm số lần đi tiêu trong ngày :: Nguy cơ phình đại tràng nhiễm độc.
+! Vancomycin: uống, đừng truyền.
+
+#ID h75
+#GROUP tieuhoanhi
+#TITLE Lỵ trực trùng ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 75 (tr. 527–544)
+== OVERVIEW
+## Hội chứng lỵ
+- **Sốt cao + đau quặn + mót rặn + phân nhầy máu lượng ít nhiều lần**. Thủ phạm số một: **Shigella** (S. flexneri, S. sonnei; S. dysenteriae 1 nặng nhất).
+- **Liều nhiễm rất thấp: 10–100 vi khuẩn** → lây tay – miệng rất mạnh ở nhà trẻ. Ủ bệnh 1–4 ngày. **Vi khuẩn xâm nhập đại tràng**, tiết độc tố Shiga.
+- Trẻ nhỏ có thể **co giật do sốt trước khi có tiêu máu**.
+| Phân biệt | Điểm khác |
+| **Lỵ amip** | **Không sốt cao**, phân nhầy máu ít, từ từ; soi thấy **dưỡng bào ăn hồng cầu** |
+| **Lồng ruột** | Nhũ nhi khóc từng cơn, **không sốt lúc đầu**, mứt dâu |
+| **E. coli tiết Shiga (O157:H7)** | **Không sốt hoặc sốt nhẹ**, tiêu máu nhiều → **HUS**, **tránh kháng sinh** |
+| Campylobacter | Đau giống ruột thừa; sau đó Guillain-Barré |
+| Bệnh viêm ruột | Kéo dài, chậm lớn |
+## Xét nghiệm
+- Soi phân: **nhiều bạch cầu, hồng cầu**; **cấy phân trước kháng sinh**, PCR. **Đừng chờ kết quả** mới điều trị khi có chỉ định.
+## Điều trị
+- **Mọi trẻ tiêu máu có sốt: kháng sinh** (khác với tiêu chảy nước).
+| Tình huống | Kháng sinh |
+| Hàng đầu (Bộ Y tế, PNT) | **Ciprofloxacin 15 mg/kg/lần × 2 lần/ngày × 3 ngày** |
+| **Nặng, không uống được, thất bại** | **Ceftriaxone 50–100 mg/kg/ngày × 2–5 ngày** |
+| Thay thế | Azithromycin 12 mg/kg ngày 1, rồi 6 mg/kg × 4 ngày |
+- **Đánh giá lại sau 48 giờ**: bớt sốt, bớt máu, bớt tiêu, ăn hơn. Không đỡ → **đổi kháng sinh**, tìm amip.
+- Bù nước, ăn tiếp, **kẽm 10–14 ngày**. **Không loperamide**.
+## Biến chứng
+- Co giật, **hạ natri, hạ đường huyết**, sa trực tràng, **phình đại tràng nhiễm độc**, thủng, **HUS**, viêm khớp phản ứng.
+- Phòng: **rửa tay xà phòng**, nước sạch, bú mẹ; nghỉ học đến khi hết tiêu chảy 24–48 giờ.
+>> "**Sốt – quặn – rặn – máu**" = Shigella.
+!! Tiêu máu **không sốt** + đau bụng nhiều: nghĩ **O157:H7**, coi chừng HUS, khoan kháng sinh.
+== CORE
+- **Shigella**: sốt, mót rặn, nhầy máu.
+- Liều nhiễm rất thấp.
+- Co giật có thể xuất hiện trước tiêu máu.
+- **Ciprofloxacin 15 mg/kg × 2 × 3 ngày**.
+- Nặng: **ceftriaxone**.
+- Đánh giá sau **48 giờ**.
+- Không loperamide.
+- Amip: không sốt cao, dưỡng bào ăn hồng cầu.
+- Máu không sốt: Shiga E. coli, HUS.
+- Rửa tay xà phòng.
+!! Bẫy thi: thấy **nang amip** trong phân **chưa đủ** gọi lỵ amip.
+== Q
+?P3
+Bé 3 tuổi sốt 39,5 °C, đau quặn, mót rặn, đi phân nhầy máu 12 lần từ hôm qua, uống được, không mất nước nặng. Kháng sinh ban đầu theo Bộ Y tế?
++ Ciprofloxacin uống 3 ngày :: Lựa chọn đầu cho lỵ trực trùng.
+- Amoxicillin uống 10 ngày :: Shigella đã kháng cao.
+- Metronidazole uống 5 ngày :: Dành cho amip.
+- Không cần dùng kháng sinh :: Tiêu máu có sốt là có chỉ định.
+! Sốt, rặn, máu: cipro 3 ngày.
+?P4
+Bé 4 tuổi lỵ đã uống ciprofloxacin đúng liều 2 ngày, vẫn sốt 39 °C, còn 14 lần phân máu, ăn kém. Bước đúng?
++ Đổi kháng sinh sang ceftriaxone, cấy và soi phân lại :: Đánh giá sau 48 giờ thất bại.
+- Dùng tiếp ciprofloxacin cho đến đủ hai tuần rồi tính :: Kháng thuốc nhiều khả năng.
+- Thêm loperamide để giảm số lần đi tiêu trong ngày :: Nguy cơ phình đại tràng.
+- Ngưng hết thuốc vì bệnh sẽ tự khỏi trong vài ngày :: Có biến chứng.
+! 48 giờ là hạn chót cho thuốc đầu.
+?P5
+Bé 5 tuổi ăn thịt bò tái 4 ngày trước, đau bụng dữ, tiêu máu đỏ nhiều, 37,3 °C. Hb 11, tiểu cầu 160.000, creatinine bình thường. Kế hoạch an toàn?
++ Bù dịch, theo dõi Hb, tiểu cầu, creatinine; khoan kháng sinh :: Nghi E. coli O157:H7, nguy cơ HUS.
+- Ciprofloxacin ba ngày và cho về, không cần thử máu lại :: Có thể tăng phóng thích độc tố.
+- Loperamide liều cao để cầm tiêu máu, tái khám sau 1 tuần :: Tăng nguy cơ HUS.
+- Mổ thăm dò vì tiêu máu đỏ lượng nhiều là lồng ruột :: Tuổi, bệnh sử không hợp.
+! Máu mà không sốt: coi chừng thận.
+?P4
+Bé 2 tuổi sốt 40 °C, co giật toàn thân 5 phút, 6 giờ sau mới tiêu phân nhầy máu. Đường huyết 42, natri 126. Nhận định?
++ Lỵ do Shigella có biến chứng chuyển hóa :: Co giật có thể đi trước tiêu máu.
+- Sốt co giật đơn giản, không cần xét nghiệm gì :: Có hạ đường, hạ natri.
+- Động kinh mới, bắt đầu thuốc chống co giật :: Có nguyên nhân cấp.
+- Viêm não do Shigella, cần acyclovir 21 ngày :: Acyclovir không liên quan.
+! Giật rồi mới ra máu: Shigella.
+?P5
+Bé 8 tuổi 3 tuần nay đi phân nhầy ít máu, không sốt, vẫn đi học. Đã uống ciprofloxacin không đỡ. Soi phân tươi: dưỡng bào chứa hồng cầu. Điều trị đủ?
++ Metronidazole rồi thuốc diệt nang trong lòng ruột :: Paromomycin hoặc diloxanide để ngừa tái phát.
+- Ceftriaxone trong bảy ngày rồi soi phân kiểm tra :: Không diệt amip.
+- Albendazole liều duy nhất cho cả gia đình uống :: Trị giun.
+- Metronidazole đơn thuần, không cần thêm gì nữa :: Còn nang, tái phát.
+! Diệt con xâm lấn, rồi diệt nang.
+?E6.3T
+Tác nhân thường gặp nhất của hội chứng lỵ có sốt ở trẻ em?
++ Shigella :: Hàng đầu theo WHO.
+- Vibrio cholerae :: Tiêu nước ồ ạt, không máu.
+- Rotavirus :: Tiêu nước, không máu.
+- Giardia lamblia :: Phân mỡ, không máu.
+! Shigella.
+?E1.4
+Biện pháp nào hiệu quả nhất để cắt chuỗi lây Shigella ở nhà trẻ?
++ Rửa tay xà phòng đúng lúc :: Liều nhiễm chỉ 10–100 vi khuẩn.
+- Đeo khẩu trang suốt ngày :: Không lây chính qua hô hấp.
+- Uống kháng sinh cả lớp :: Tạo kháng thuốc.
+- Ngủ mùng cả ban ngày :: Không lây qua muỗi.
+! Tay sạch là vắc-xin của lỵ.
+?E2.5
+Bé 18 tháng lỵ nặng ngày 5, bụng chướng căng, đau, sốt 40 °C, mạch 180, lơ mơ. X-quang đại tràng ngang giãn 6 cm. Biến chứng và xử trí?
++ Phình đại tràng nhiễm độc; hồi sức, hội chẩn ngoại :: Kháng sinh tĩnh mạch, giải áp.
+- Lồng ruột; tháo lồng bằng hơi áp lực cao :: Nguy cơ thủng.
+- Táo bón; thụt tháo bằng nước muối ấm :: Thủng đại tràng.
+- Liệt ruột do kali; chỉ cần uống kali thêm :: Bệnh cảnh nhiễm độc.
+! Đại tràng phồng, trẻ độc: gọi ngoại khoa.

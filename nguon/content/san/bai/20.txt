@@ -1,0 +1,130 @@
+id: 20
+title: Phương pháp tầm soát ung thư cổ tử cung
+part: 3
+src: Giáo trình bài 20 · Slide Tầm soát ung thư CTC
+lead: Biết tầm soát ai, bằng gì, bao lâu một lần, và làm gì khi kết quả Pap bất thường.
+%% learn
+## Vì sao tầm soát hiệu quả?
+- **> 99% ung thư cổ tử cung do nhiễm HPV nguy cơ cao dai dẳng**; HPV **16 và 18** quan trọng nhất.
+- Từ nhiễm HPV đến ung thư mất **nhiều năm**, đủ thời gian phát hiện và điều trị.
+- Sống 5 năm: giai đoạn 0 gần **100%**, giai đoạn IV khoảng 7%. Pap giúp giảm 79% ung thư xâm lấn, 70% tử vong.
+! Pap là xét nghiệm **tầm soát**, không phải chẩn đoán. Thấy sang thương nghi ung thư: **sinh thiết ngay**, không chờ Pap.
+## Lịch tầm soát (ACS 2020)
+| Tuổi | Làm gì |
+| < 25 | Không tầm soát |
+| **25–65** | **HPV đơn thuần mỗi 5 năm** (ưu tiên), hoặc co-test mỗi 5 năm, hoặc Pap mỗi 3 năm |
+| > 65 | Ngưng nếu trước đó đủ kết quả âm; không rõ tiền căn thì tiếp tục |
+| Đã cắt tử cung toàn phần | Ngưng nếu không có CIN 2+ trong 25 năm |
+| Đã tiêm HPV | **Vẫn tầm soát như chưa tiêm** |
+**Đủ điều kiện ngưng:** 3 Pap âm liên tiếp hoặc 2 co-test âm trong 10 năm, lần gần nhất trong 5 năm.
+Bản 2012 (ACS/USPSTF/ACOG): bắt đầu **21 tuổi**; 21–29: Pap mỗi 3 năm; 30–65: co-test mỗi 5 năm hoặc Pap mỗi 3 năm.
+### Cập nhật 2025–2026
+| | ACS (12/2025) | ACOG (2026) |
+| Bắt đầu | 25 tuổi | **21 tuổi**, 21–29 dùng Pap mỗi 3 năm |
+| Cách chính | HPV mỗi 5 năm, 25–65 tuổi | HPV mỗi 5 năm, 30–65 tuổi |
+| **Tự lấy mẫu HPV** ở âm đạo | Được, âm tính thì làm lại sau **3 năm** | Được từ 30 tuổi, làm lại sau **3 năm** |
+| Điều kiện ngưng | HPV (hoặc co-test) âm ở **cả 60 và 65 tuổi**, hoặc 3 Pap âm liên tiếp với lần cuối lúc 65 tuổi | Từ 65 tuổi nếu trước đó đủ kết quả âm |
+Đề của trường hỏi theo giáo trình và slide: dùng bảng ACS 2020 ở trên.
+## Pap smear
+### Điều kiện
+- **Không ra máu, không viêm âm đạo – cổ tử cung cấp.**
+- **48 giờ:** không giao hợp, không thụt rửa. **3 ngày:** không đặt thuốc.
+- Không khám tay trước, không bôi trơn mỏ vịt.
+- Mãn kinh teo niêm mạc: estrogen tại chỗ trước.
+### Kỹ thuật
+1. Ghi tên, tuổi, kinh cuối, tránh thai, kết quả cũ.
+2. Đặt mỏ vịt, lấy tế bào **cổ ngoài và cổ trong** bằng que Ayre/bàn chải, xoay trọn vòng.
+3. Trải mỏng **một chiều**, **cố định trong 1 phút** (cồn 95° hoặc cồn/ether 1:1).
+Mẫu đạt cần có tế bào **cổ trong**, chứng tỏ đã lấy vùng chuyển tiếp.
+| | Pap thường | Nhúng dịch (ThinPrep) |
+| Độ nhạy (slide) | 58% | 83% |
+| Mẫu làm HPV | Không | **Làm được trên cùng mẫu** |
+| Chi phí | Thấp | Cao |
+Âm tính giả: 60% do **lấy mẫu**, 40% do đọc.
+## Xét nghiệm HPV
+- **Hybrid Capture II:** biết có nhóm nguy cơ cao, không biết type. **PCR:** nhạy nhất, định type được.
+- Dùng khi: tầm soát, **phân loại ASC-US**, **theo dõi sau điều trị CIN 2+**.
+## VIA
+Bôi **acid acetic 3–5%**, chờ **1 phút**. Vùng **trắng đục** = dương tính. Rẻ, có kết quả ngay, làm lúc nào cũng được; hợp nơi ít nguồn lực.
+## Đọc kết quả Bethesda và xử trí
+| Kết quả | Nghĩa | Bước tiếp |
+| Bình thường / viêm | Không tổn thương trong biểu mô | Điều trị viêm, tầm soát định kỳ |
+| **ASC-US** | Tế bào gai không điển hình, không rõ ý nghĩa | **HPV**: dương → soi; hoặc soi ngay; hoặc lặp Pap 4–6 tháng |
+| **ASC-H** | Không loại trừ HSIL | **Soi cổ tử cung** |
+| **LSIL** | HPV, CIN 1 | **Soi + sinh thiết** |
+| **HSIL** | CIN 2–3 | **Soi + sinh thiết** (có thể cắt ngay) |
+| **AGC** | Tế bào tuyến không điển hình | **Soi + nạo kênh**; sinh thiết nội mạc nếu ≥ 35 tuổi hoặc ra máu bất thường |
+| Ung thư | | Soi + sinh thiết |
+%% core
+- HPV nguy cơ cao dai dẳng gây **> 99%** ung thư cổ tử cung; **16, 18** hàng đầu.
+- ACS 2020: **25–65 tuổi, HPV mỗi 5 năm**; Pap mỗi 3 năm nếu không có HPV.
+- Tiêm HPV rồi **vẫn tầm soát**.
+- **ASC-US → HPV**; dương thì soi.
+- Gặp LSIL, HSIL, ASC-H thì **soi cổ tử cung + sinh thiết**.
+- **AGC → soi + nạo kênh**, thêm sinh thiết nội mạc nếu ≥ 35 tuổi/ra máu.
+- Thấy khối nghi ung thư: **sinh thiết**, không Pap.
+%% num
+25–65 tuổi :: Tuổi tầm soát theo ACS 2020 (bản 2012: từ 21)
+5 năm / 3 năm :: Khoảng cách HPV hoặc co-test / Pap đơn thuần
+48 giờ / 3 ngày :: Kiêng giao hợp, thụt rửa / đặt thuốc trước Pap
+3–5%, 1 phút :: Acid acetic trong VIA
+58% / 83% :: Độ nhạy Pap thường / ThinPrep
+%% trap
+Pap bình thường là loại trừ ung thư. => Pap thường bỏ sót nhiều; có sang thương phải sinh thiết.
+AGC chỉ cần lặp Pap. => Phải khảo sát kênh cổ tử cung, và nội mạc khi có nguy cơ.
+Mọi phụ nữ > 65 tuổi được ngưng. => Chỉ khi trước đó đủ kết quả âm và không CIN 2+.
+HPV dương là ung thư. => Đa số tự thải; chỉ cần phân loại nguy cơ.
+%% algo
+Pap bất thường
+- Sang thương nhìn thấy: sinh thiết
+- ASC-US: HPV; dương → soi, âm → tầm soát thường quy
+- ASC-H, LSIL, HSIL: soi + sinh thiết
+- AGC: soi + nạo kênh ± sinh thiết nội mạc
+- Soi không thấy hết vùng chuyển tiếp: nạo kênh/khoét chóp
+%% ask
+Vì sao cần tế bào cổ trong trong mẫu Pap? :: Chứng tỏ đã lấy vùng chuyển tiếp, nơi phát sinh hầu hết CIN.
+Kể điều kiện trước Pap? :: Không máu, không viêm cấp, 48 giờ không giao hợp/thụt rửa, 3 ngày không đặt thuốc.
+%% quiz
+#3
+Chị H., 34 tuổi, PARA 2002, chưa từng tầm soát. Không triệu chứng, cổ tử cung nhìn bình thường. Phòng khám có HPV định type và Pap nhúng dịch. Chị đã tiêm đủ 3 mũi HPV lúc 25 tuổi.
+? Tư vấn đúng theo ACS 2020?
+- Không cần tầm soát vì đã tiêm đủ 3 mũi
++ HPV nguy cơ cao, nếu âm lặp lại sau 5 năm
+- VIA mỗi 6 tháng, Pap khi VIA dương tính
+- Pap mỗi năm đến 65 tuổi, không cần HPV
+= 25–65 tuổi: HPV đơn thuần mỗi 5 năm là ưu tiên. Vắc xin không che hết các type nguy cơ cao và chị tiêm sau tuổi thường đã phơi nhiễm, nên vẫn tầm soát như chưa tiêm.
+#4
+Chị L., 38 tuổi, Pap ASC-US. HPV 16 dương. Không triệu chứng, cổ tử cung nhìn trơn.
+? Bước tiếp theo?
++ Soi cổ tử cung, sinh thiết vùng bất thường
+- Khoét chóp ngay vì HPV 16 nguy cơ ung thư cao
+- Lặp lại Pap sau 12 tháng, soi khi còn bất thường
+- Đốt điện cổ tử cung rồi thử lại HPV sau 6 tháng
+= ASC-US có HPV nguy cơ cao, nhất là type 16, nguy cơ CIN 2+ cao nên phải soi. Phải có mô học trước khi điều trị. ASC-US kèm HPV âm thì mới về tầm soát định kỳ.
+#4
+Cô P., 47 tuổi, BMI 32, rong kinh 5 tháng. Pap: AGC loại nội mạc. Cổ tử cung nhìn bình thường.
+? Đánh giá nào đầy đủ?
++ Soi cổ tử cung, nạo kênh và sinh thiết nội mạc
+- Cắt tử cung toàn phần ngay vì rong kinh và AGC
+- Chỉ làm HPV, nếu âm thì theo dõi mỗi năm
+- Lặp Pap sau 6 tháng, progestin 10 ngày cho cầm máu
+= Tế bào tuyến không điển hình có thể từ kênh cổ tử cung hoặc nội mạc. Trên 35 tuổi, béo phì, ra máu bất thường: phải sinh thiết nội mạc. HPV âm không loại trừ ung thư nội mạc.
+#5
+Cô T., 52 tuổi, ra máu sau giao hợp 4 tháng. Mỏ vịt: khối sùi 2 cm mép trước cổ tử cung, dễ chảy máu. Pap 3 tháng trước ở phòng khám: "viêm". Cô muốn làm lại Pap cho rẻ.
+? Quyết định đúng?
++ Bấm sinh thiết khối sùi ngay
+- Làm lại Pap nhúng dịch, có kết quả rồi tính
+- Làm HPV, âm thì yên tâm
+- Đặt thuốc 10 ngày rồi khám lại
+= Có sang thương nhìn thấy và ra máu sau giao hợp: phải có mô học ngay. Pap có thể âm giả, nhất là khi khối hoại tử, viêm. Tầm soát chỉ dành cho người không triệu chứng.
+#3
+Buổi sáng tại phòng khám phụ khoa có 4 người đến xin làm Pap. Không ai có thai, cổ tử cung đều nhìn bình thường, chưa từng khoét chóp.
+? Ai làm được ngay hôm nay?
+- 41 tuổi, viêm âm đạo Trichomonas, khí hư nhiều
+- 29 tuổi, đang hành kinh ngày 2, ra máu vừa
++ 36 tuổi, ngày 11 chu kỳ, giao hợp cách đây 4 ngày
+- 45 tuổi, ngày 12 chu kỳ, đặt thuốc âm đạo tối qua
+= Cần: không ra máu, không viêm cấp, không giao hợp trong 48 giờ, không đặt thuốc trong 3 ngày. Nửa đầu chu kỳ sau sạch kinh cho hình ảnh tế bào rõ nhất.
+%% note
+Giáo trình ghi độ đặc hiệu của Pap trong phân tích gộp "14–37%, trung bình 67%", số liệu này không khớp nhau, có lẽ lỗi đánh máy.
+Giáo trình ghi với AGC thì "làm lại phết tế bào ngay". Hướng dẫn ASCCP hiện nay làm soi + nạo kênh ngay từ đầu, không lặp Pap; bài này theo hướng đó.

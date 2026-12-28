@@ -1,0 +1,247 @@
+@ qn1 copd 2
+V Nam 68 tuổi, hút thuốc lá 45 gói-năm, được đưa vào cấp cứu vì khó thở tăng dần 2 ngày nay, ho khạc đàm vàng đục. Ông có COPD và đang hít tiotropium mỗi ngày. Tại cấp cứu, ông đã được phun khí dung salbutamol – ipratropium, tiêm methylprednisolone tĩnh mạch, dùng levofloxacin và thở oxy qua ống thông mũi.
+V Một giờ sau, nhiệt độ 37,4°C, huyết áp 142/84 mmHg, mạch 108 lần/phút, nhịp thở {{30 lần/phút}}, SpO2 90%. Bệnh nhân mệt, co kéo cơ hô hấp phụ, {{gọi thì mở mắt và làm đúng theo lệnh}}. Phổi giảm phế âm, ran ngáy và ran rít hai bên. Khí máu động mạch lấy lúc này như sau:
+E A 68-year-old man with a 45-pack-year smoking history is brought to the emergency department because of 2 days of worsening shortness of breath and cough productive of yellow sputum. He has COPD treated with inhaled tiotropium. He has received nebulized albuterol-ipratropium, intravenous methylprednisolone, levofloxacin, and oxygen by nasal cannula.
+E One hour later, temperature is 37.4°C (99.3°F), blood pressure is 142/84 mm Hg, pulse is 108/min, respirations are {{30/min}}, and oxygen saturation is 90%. He is tired and using accessory muscles but {{opens his eyes to voice and follows commands}}. Breath sounds are decreased with diffuse wheezes. Arterial blood gas results are shown:
+L pH ~ pH | {{7.27}} | 7.35–7.45
+L PaCO2 ~ PaCO2 | {{68 mm Hg}} | 33–45
+L PaO2 ~ PaO2 | 60 mm Hg | 75–105
+L HCO3⁻ ~ HCO3⁻ | 30 mEq/L | 22–28
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
++ Thở máy không xâm lấn áp lực dương hai mức (BiPAP) ~ Noninvasive bilevel positive airway pressure (BiPAP) :: Toan hô hấp cấp (pH 7,27, PaCO2 68) dù đã điều trị thuốc đủ, bệnh nhân còn tỉnh và bảo vệ được đường thở. Đây là chỉ định kinh điển của BiPAP.
+- Đặt nội khí quản và thở máy xâm lấn ~ Endotracheal intubation and mechanical ventilation :: Dành cho người ngưng thở, lơ mơ sâu, không bảo vệ được đường thở, tụt huyết áp, hoặc BiPAP thất bại. Người này còn làm theo lệnh nên thử BiPAP trước.
+- Tăng oxy đến khi SpO2 đạt 98% ~ Titration of oxygen to a saturation of 98% :: Oxy quá tay ở người ứ CO2 mạn làm bất tương xứng thông khí – tưới máu nặng hơn và PaCO2 tăng thêm. Đích là 88–92%, và 90% hiện tại đã đạt.
+- Truyền aminophylline tĩnh mạch ~ Intravenous aminophylline :: Lợi ích thêm rất ít mà dễ gây loạn nhịp, co giật. Hướng dẫn hiện nay không khuyên dùng trong đợt cấp.
+- Truyền natri bicarbonate tĩnh mạch ~ Intravenous sodium bicarbonate :: Toan ở đây do ứ CO2, cách chữa là tăng thông khí. Bicarbonate còn sinh thêm CO2 mà phổi đang không thải nổi.
+T Đọc khí máu trước, rồi hỏi hai câu: thuốc đã đủ chưa, và bệnh nhân còn tự giữ được đường thở không?
+X HCO3⁻ 30 cho biết ông ứ CO2 từ trước (thận đã bù), nhưng pH 7,27 nghĩa là có một đợt **toan hô hấp cấp trên nền mạn**. Thuốc giãn phế quản, corticoid, kháng sinh đã dùng đủ mà cơ hô hấp vẫn đuối, nên cần hỗ trợ thông khí.
+X BiPAP đẩy khí vào ở thì hít vào và giữ đường thở mở ở thì thở ra, nhờ đó giảm công thở và thải bớt CO2. Trong đợt cấp COPD có toan hô hấp, cách này **giảm tỉ lệ đặt nội khí quản và giảm tử vong**. Sau 1–2 giờ phải làm lại khí máu; nếu pH không cải thiện hoặc bệnh nhân lơ mơ dần thì chuyển sang đặt ống.
+| BiPAP | Đặt nội khí quản |
+| pH ≤ 7,35 kèm PaCO2 ≥ 45 | Ngưng thở, ngưng tim |
+| Thở nhanh, dùng cơ hô hấp phụ | Hôn mê, không ho khạc được, nôn nhiều |
+| Còn tỉnh, hợp tác được | Sốc, loạn nhịp nặng, hoặc BiPAP thất bại |
+O Đợt cấp COPD còn toan hô hấp sau điều trị thuốc mà bệnh nhân tỉnh, huyết động ổn: chọn thở máy không xâm lấn trước khi nghĩ tới đặt nội khí quản.
+R GOLD Report, chương đợt cấp COPD
+
+@ qn2 hen 3
+V Nữ 22 tuổi có hen từ nhỏ, vào cấp cứu vì khò khè và khó thở nặng dần 3 ngày sau một đợt cảm lạnh. Lúc đến, cô chỉ nói được từng từ, nhịp thở 38 lần/phút, khò khè lan tỏa. Cô được thở oxy, phun salbutamol – ipratropium liên tục, tiêm methylprednisolone và truyền magnesi sulfat.
+V Chín mươi phút sau, cô {{gật gù, trả lời chậm}}. Mạch 132 lần/phút, huyết áp 124/70 mmHg, nhịp thở {{20 lần/phút}}, SpO2 91% với oxy mặt nạ. Nghe phổi thấy {{khò khè nhỏ hẳn, phế âm rất giảm}} hai bên. Khí máu lúc đến và hiện tại:
+E A 22-year-old woman with asthma since childhood comes to the emergency department because of 3 days of worsening wheezing and dyspnea after a cold. On arrival she speaks only single words, respirations are 38/min, and there is diffuse wheezing. She receives oxygen, continuous nebulized albuterol-ipratropium, intravenous methylprednisolone, and magnesium sulfate.
+E Ninety minutes later she is {{drowsy and slow to answer}}. Pulse is 132/min, blood pressure is 124/70 mm Hg, respirations are {{20/min}}, and oxygen saturation is 91% on a face mask. {{Wheezing is much softer and breath sounds are markedly decreased}} bilaterally. Arterial blood gases on arrival and now are shown:
+L pH lúc đến → bây giờ ~ pH on arrival → now | 7.49 → {{7.35}} | 7.35–7.45
+L PaCO2 lúc đến → bây giờ ~ PaCO2 on arrival → now | 27 → {{44 mm Hg}} | 33–45
+L PaO2 bây giờ ~ PaO2 now | 62 mm Hg | 75–105
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Theo dõi thêm vì khí máu đã về bình thường ~ Continued observation because blood gases have normalized :: Đây là bẫy chính. Người đang lên cơn hen nặng phải có PaCO2 thấp. PaCO2 "đẹp" lúc này nghĩa là cô không còn sức để thở nhanh.
+- Lorazepam tĩnh mạch để giảm lo âu ~ Intravenous lorazepam for anxiety :: Cô lơ mơ vì ứ CO2 và kiệt sức. An thần khi chưa có máy thở sẽ làm ngưng thở.
++ Đặt nội khí quản và thở máy ~ Endotracheal intubation and mechanical ventilation :: Lơ mơ, nhịp thở chậm lại, phổi gần như câm và PaCO2 tăng từ 27 lên 44: suy hô hấp sắp xảy ra.
+- Thêm montelukast đường uống ~ Oral montelukast :: Montelukast là thuốc kiểm soát lâu dài, tác dụng chậm và không cứu được cơn hen nguy kịch. Bệnh nhân lơ mơ cũng dễ hít sặc khi uống.
+- Kháng sinh tĩnh mạch phổ rộng ~ Broad-spectrum intravenous antibiotics :: Cơn hen này khởi phát sau nhiễm virus, không có bằng chứng viêm phổi vi khuẩn. Kháng sinh không giải quyết việc cô sắp ngưng thở.
+T So sánh hai lần khí máu với nhau, đừng chỉ so với cột bình thường.
+X Trong cơn hen, bệnh nhân thở nhanh nên **PaCO2 giảm và pH hơi kiềm** (27 và 7,49 lúc đến). Khi cơ hô hấp mỏi, thông khí tụt xuống, PaCO2 leo dần **qua mốc bình thường** rồi mới tăng cao. Vì vậy PaCO2 bình thường ở một người đang hen nặng là báo động.
+X Khò khè cần có luồng khí mới phát ra tiếng. Khò khè nhỏ đi mà bệnh nhân tỉnh hơn, nói câu dài hơn là đỡ; khò khè nhỏ đi mà bệnh nhân lơ mơ là **phổi câm**, tức gần như không còn khí ra vào.
+| Dấu hiệu | Đang đỡ | Sắp suy hô hấp |
+| Tri giác | Tỉnh, nói được câu dài | Lơ mơ, trả lời chậm |
+| Khò khè | Giảm, phế âm rõ | Giảm, phế âm gần mất |
+| PaCO2 | Thấp rồi về bình thường khi hết khó thở | Bình thường hoặc tăng khi còn khó thở |
+O PaCO2 bình thường hoặc tăng trong cơn hen nặng, kèm lơ mơ và phế âm giảm, là dấu hiệu suy hô hấp sắp xảy ra và cần đặt nội khí quản.
+R GINA, chương cơn hen cấp; First Aid Step 2 CK PDF tr. 879
+
+@ qn3 vpcd 3
+V Nam 63 tuổi vào viện vì sốt, ho khan và lú lẫn 4 ngày nay. Ông {{tiêu chảy phân nước}} 5–6 lần mỗi ngày. Hai tuần trước, ông nghỉ dưỡng ở {{một khách sạn có hồ nước nóng}}. Ông hút thuốc lá 30 gói-năm. Ông đã được tiêm ceftriaxone 48 giờ ở bệnh viện khác nhưng {{không đỡ}}.
+V Nhiệt độ {{39,7°C, mạch 84 lần/phút}}, huyết áp 128/76 mmHg, nhịp thở 26 lần/phút, SpO2 91%. Ông không định hướng được thời gian. Ran nổ ở đáy phổi phải. X-quang thấy đông đặc thùy dưới phải. Nhuộm Gram đàm: {{nhiều bạch cầu đa nhân, không thấy vi khuẩn}}.
+E A 63-year-old man is admitted because of 4 days of fever, dry cough, and confusion. He has had {{watery diarrhea}} 5 to 6 times daily. Two weeks ago he stayed at {{a hotel with a hot tub}}. He has a 30-pack-year smoking history. He received ceftriaxone for 48 hours at another hospital {{without improvement}}.
+E Temperature is {{39.7°C (103.5°F), pulse is 84/min}}, blood pressure is 128/76 mm Hg, respirations are 26/min, and oxygen saturation is 91%. He is not oriented to time. Crackles are heard at the right lung base. Chest x-ray shows right lower lobe consolidation. Sputum Gram stain shows {{many neutrophils and no organisms}}.
+L Natri ~ Sodium | {{126 mEq/L}} | 136–146
+L Bạch cầu ~ Leukocytes | 14,800/mm³ | 4,500–11,000
+L AST ~ AST | 92 U/L | 12–38
+L Creatinine ~ Creatinine | 1.2 mg/dL (106 µmol/L) | 0.6–1.2
+Q Kháng sinh nào phù hợp nhất cho bệnh nhân này?
+QE Which of the following is the most appropriate antibiotic therapy?
+- Amoxicillin – clavulanate ~ Amoxicillin-clavulanate :: Vẫn là β-lactam như ceftriaxone, không diệt được vi khuẩn nằm trong đại thực bào.
++ Levofloxacin ~ Levofloxacin :: Vào được trong tế bào và là lựa chọn hàng đầu cho Legionella, cùng với azithromycin.
+- Metronidazole ~ Metronidazole :: Chỉ diệt vi khuẩn kỵ khí. Tiêu chảy ở đây là biểu hiện của Legionella, chưa có gì gợi ý C. difficile hay hít sặc.
+- Piperacillin – tazobactam ~ Piperacillin-tazobactam :: Phổ rộng hơn nhưng vẫn tác động lên vách tế bào và vào trong tế bào kém. Đổi sang β-lactam mạnh hơn không giải quyết vấn đề.
+- Vancomycin ~ Vancomycin :: Dùng khi nghi MRSA: viêm phổi hoại tử, sau cúm, có tiền sử MRSA. Tụ cầu thường thấy rõ trên nhuộm Gram.
+T Viêm phổi mà bụng, não và natri đều có chuyện thì nghĩ tới vi khuẩn nào? Và vì sao ceftriaxone thất bại?
+X Bộ dấu hiệu **sốt cao + tiêu chảy + lú lẫn + hạ natri + men gan tăng**, sau khi tiếp xúc nguồn nước phun sương (hồ nước nóng, máy lạnh trung tâm), rất gợi ý _Legionella pneumophila_. Sốt 39,7°C mà mạch chỉ 84 cũng là một gợi ý (mạch chậm tương đối).
+X Nhuộm Gram thấy nhiều bạch cầu nhưng không thấy vi khuẩn vì Legionella **sống trong đại thực bào** và bắt màu Gram rất kém. Cũng vì vậy mọi β-lactam đều thất bại. Chẩn đoán nhanh bằng **kháng nguyên trong nước tiểu** (chủ yếu phát hiện nhóm huyết thanh 1) hoặc PCR đàm. Điều trị không chờ kết quả.
+| Gợi ý | Nghĩ tới |
+| Khách sạn, hồ nước nóng, tiêu chảy, Na thấp | Legionella |
+| Rét run đột ngột, đàm gỉ sét | Phế cầu |
+| Người trẻ, ho khan dai dẳng, thiếu máu tán huyết | Mycoplasma |
+| Sau cúm, hoại tử tạo hang | Tụ cầu vàng |
+| Say rượu, hít sặc, đàm thối | Vi khuẩn kỵ khí |
+O Viêm phổi kèm tiêu chảy, lú lẫn, hạ natri và không đáp ứng β-lactam: điều trị Legionella bằng levofloxacin hoặc azithromycin.
+N Ở Mỹ, quinolone được dùng khá thoải mái cho viêm phổi. Ở Việt Nam lao còn nhiều, và giáo trình trường nhắc rõ: dùng fluoroquinolone khi chưa loại trừ lao có thể che lấp và làm chậm chẩn đoán. Gặp ca nghi lao, azithromycin là lựa chọn dễ chịu hơn.
+R ATS/IDSA 2019, viêm phổi cộng đồng
+
+@ qn4 machngoaibien 2
+V Nữ 58 tuổi được đưa vào cấp cứu vì khó thở đột ngột và ngất. Năm ngày trước, bà bay {{một chuyến bay dài 13 giờ}}. Bà không có tiền sử xuất huyết, đột quỵ hay phẫu thuật gần đây. Lúc đến, huyết áp 106/68 mmHg; CT mạch máu phổi thấy {{huyết khối nằm vắt ngang chỗ chia đôi động mạch phổi}}. Bà được tiêm heparin không phân đoạn.
+V Ba mươi phút sau, bà lơ mơ. Huyết áp {{76/44 mmHg}} dù đã truyền 500 mL NaCl 0,9%, mạch 130 lần/phút, nhịp thở 32 lần/phút, SpO2 88% với oxy mặt nạ. Tĩnh mạch cổ nổi, phổi trong. Siêu âm tim tại giường: {{thất phải giãn to, co bóp kém}}, vách liên thất lệch trái.
+E A 58-year-old woman is brought to the emergency department because of sudden dyspnea and syncope. Five days ago she took {{a 13-hour flight}}. She has no history of bleeding, stroke, or recent surgery. On arrival, blood pressure is 106/68 mm Hg, and CT pulmonary angiography shows {{an embolus straddling the pulmonary artery bifurcation}}. Unfractionated heparin is started.
+E Thirty minutes later she is lethargic. Blood pressure is {{76/44 mm Hg}} despite 500 mL of 0.9% saline, pulse is 130/min, respirations are 32/min, and oxygen saturation is 88% on a face mask. Jugular veins are distended and lungs are clear. Bedside echocardiography shows {{a dilated, hypokinetic right ventricle}} with leftward septal shift.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
++ Alteplase tĩnh mạch ~ Intravenous alteplase :: Thuyên tắc phổi có tụt huyết áp kéo dài và suy thất phải cấp, không có chống chỉ định: tiêu sợi huyết toàn thân là điều trị cứu mạng.
+- Đặt lưới lọc tĩnh mạch chủ dưới ~ Inferior vena cava filter placement :: Lưới lọc chặn cục huyết khối tiếp theo khi không dùng được kháng đông. Nó không gỡ được cục đang gây sốc.
+- Đổi heparin sang rivaroxaban ~ Switch from heparin to rivaroxaban :: Kháng đông chỉ ngăn huyết khối lớn thêm, không làm tan ngay. Thuốc uống lại càng không hợp với người đang sốc.
+- Truyền nhanh 2 lít NaCl 0,9% ~ Rapid infusion of 2 L of 0.9% saline :: Thất phải đã căng quá mức. Thêm nhiều dịch làm vách liên thất lệch trái hơn, thất trái càng khó đầy và huyết áp có thể tụt thêm.
+- Tiếp tục heparin và theo dõi ~ Continue heparin and observe :: Đủ cho thuyên tắc phổi huyết áp ổn định. Bà đã chuyển sang nhóm nguy cơ cao nên cần tái tưới máu.
+T Đừng hỏi cục huyết khối to cỡ nào, hãy hỏi huyết áp đang bao nhiêu.
+X Mức độ nặng của thuyên tắc phổi được phân theo **huyết động**, không theo kích thước huyết khối. Bà có sốc tắc nghẽn: thất phải không bơm qua được, giãn ra, đẩy vách liên thất sang trái, thất trái thiếu máu về nên huyết áp tụt. Tĩnh mạch cổ nổi mà phổi trong là chữ ký của suy thất phải.
+X Alteplase thường dùng 100 mg truyền trong 2 giờ. Song song, có thể dùng noradrenaline để giữ huyết áp. Nếu có chống chỉ định hoặc thất bại, chuyển sang **lấy huyết khối qua ống thông hoặc phẫu thuật**.
+| Phân tầng | Huyết áp | Thất phải, troponin | Điều trị |
+| Nguy cơ thấp | Bình thường | Bình thường | Thuốc kháng đông uống, có thể về sớm |
+| Trung gian | Bình thường | Suy thất phải và/hoặc troponin tăng | Kháng đông, theo dõi sát |
+| Cao | Tâm thu < 90 kéo dài | Suy thất phải | Tiêu sợi huyết hoặc lấy huyết khối |
+O Thuyên tắc phổi kèm tụt huyết áp kéo dài và không có chống chỉ định: tiêu sợi huyết toàn thân.
+R ESC 2019, thuyên tắc phổi; First Aid Step 2 CK PDF tr. 908
+
+@ qn5 stemi 3
+V Nam 61 tuổi vào cấp cứu vì đau ngực đè ép 2 giờ, kèm buồn nôn và vã mồ hôi. Ông có tăng huyết áp và đái tháo đường típ 2. Huyết áp lúc đến 134/82 mmHg, mạch 66 lần/phút. Điện tâm đồ thấy {{ST chênh lên ở DII, DIII và aVF, ở DIII cao hơn DII}}. Ông được cho aspirin, ticagrelor và {{một viên nitroglycerin ngậm dưới lưỡi}}. Phòng thông tim đang được chuẩn bị.
+V Năm phút sau, ông choáng váng. Huyết áp {{78/46 mmHg}}, mạch 70 lần/phút, SpO2 97%. {{Tĩnh mạch cổ nổi, phổi trong}}, không có âm thổi. Chuyển đạo V4R thấy ST chênh lên 1,5 mm.
+E A 61-year-old man comes to the emergency department because of 2 hours of pressure-like chest pain with nausea and sweating. He has hypertension and type 2 diabetes mellitus. On arrival, blood pressure is 134/82 mm Hg and pulse is 66/min. ECG shows {{ST elevation in leads II, III, and aVF, greater in III than in II}}. He is given aspirin, ticagrelor, and {{one sublingual nitroglycerin tablet}}. The catheterization laboratory is being prepared.
+E Five minutes later he is lightheaded. Blood pressure is {{78/46 mm Hg}}, pulse is 70/min, and oxygen saturation is 97%. {{Jugular veins are distended and lungs are clear}}; there is no murmur. Lead V4R shows 1.5 mm of ST elevation.
+Q Trong lúc chờ can thiệp mạch vành, bước nào phù hợp nhất?
+QE While awaiting coronary intervention, which of the following is the most appropriate next step?
+- Chọc dò màng ngoài tim ~ Pericardiocentesis :: Tụt áp và tĩnh mạch cổ nổi cũng gặp trong chèn ép tim, nhưng ở đây ST chênh lên vùng dưới và V4R, tụt áp xảy ra ngay sau nitroglycerin.
+- Furosemide tĩnh mạch ~ Intravenous furosemide :: Tĩnh mạch cổ nổi vì thất phải bơm kém, không phải vì thừa dịch. Lợi tiểu làm giảm tiền tải và huyết áp tụt thêm.
+- Metoprolol tĩnh mạch ~ Intravenous metoprolol :: Chống chỉ định khi đang tụt huyết áp. Thuốc còn làm nhịp chậm thêm, mà nhồi máu vùng dưới vốn dễ block nhĩ thất.
++ Truyền nhanh NaCl 0,9% ~ Rapid infusion of 0.9% saline :: Thất phải nhồi máu sống nhờ tiền tải. Bù dịch đẩy máu qua phổi về thất trái và nâng huyết áp.
+- Truyền nitroglycerin liều thấp ~ Low-dose nitroglycerin infusion :: Nitrate giãn tĩnh mạch, giảm máu về tim phải. Đây chính là thứ vừa gây tụt huyết áp.
+T Trước khi cho nitrate ở nhồi máu vùng dưới, luôn hỏi: thất phải có dính không?
+X ST chênh lên ở DII, DIII, aVF với **DIII cao hơn DII** gợi ý tắc động mạch vành phải, và V4R chênh lên xác nhận **nhồi máu thất phải**. Bộ ba lâm sàng: tụt huyết áp, tĩnh mạch cổ nổi, phổi trong.
+X Thất phải yếu không tự đẩy máu nên phụ thuộc hoàn toàn vào **tiền tải**. Nitrate, lợi tiểu, morphine đều làm giảm tiền tải và gây tụt áp. Truyền 250–500 mL mỗi lần rồi đánh giá lại; nếu vẫn tụt áp sau khoảng 1 lít thì thêm thuốc co bóp hoặc vận mạch như dobutamine, noradrenaline thay vì truyền tiếp. Mở mạch vành vẫn là điều trị quyết định.
+O Nhồi máu cơ tim vùng dưới kèm tụt áp, tĩnh mạch cổ nổi, phổi trong là nhồi máu thất phải: truyền dịch, tránh nitrate và lợi tiểu.
+R First Aid Step 2 CK PDF tr. 93–95; ACC/AHA, nhồi máu cơ tim ST chênh lên
+
+@ qn6 mangtim 3
+V Nữ 54 tuổi có ung thư vú di căn, vào viện vì khó thở tăng dần 1 tuần và không nằm đầu thấp được. Nhiệt độ 36,9°C, huyết áp {{88/60 mmHg}}, mạch 124 lần/phút, nhịp thở 26 lần/phút, SpO2 95%. Huyết áp tâm thu {{giảm 20 mmHg khi hít vào}}. Tĩnh mạch cổ nổi, {{tiếng tim xa xăm}}, phổi trong, phù nhẹ hai chân.
+V X-quang ngực: bóng tim to hình bầu nước. Điện tâm đồ: nhịp nhanh xoang, {{điện thế thấp, biên độ QRS cao thấp xen kẽ}}. Siêu âm tim: dịch màng ngoài tim lượng nhiều, {{thất phải bị ép xẹp trong thì tâm trương}}.
+E A 54-year-old woman with metastatic breast cancer is admitted because of 1 week of progressive dyspnea and inability to lie flat. Temperature is 36.9°C (98.4°F), blood pressure is {{88/60 mm Hg}}, pulse is 124/min, respirations are 26/min, and oxygen saturation is 95%. Systolic blood pressure {{falls by 20 mm Hg during inspiration}}. Jugular veins are distended, {{heart sounds are distant}}, lungs are clear, and there is mild leg edema.
+E Chest x-ray shows an enlarged, globular cardiac silhouette. ECG shows sinus tachycardia with {{low voltage and beat-to-beat variation in QRS amplitude}}. Echocardiography shows a large pericardial effusion with {{diastolic collapse of the right ventricle}}.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chụp CT ngực có cản quang ~ CT scan of the chest with contrast :: Chẩn đoán đã rõ trên lâm sàng và siêu âm. Đưa một người đang sốc đi chụp CT chỉ làm mất thời gian.
++ Chọc hút dịch màng ngoài tim dưới siêu âm ~ Ultrasound-guided pericardiocentesis :: Lấy dịch ra làm giảm áp lực trong khoang màng tim ngay lập tức. Dịch còn được gửi xét nghiệm tế bào học.
+- Đặt nội khí quản, thở máy áp lực dương ~ Intubation with positive pressure ventilation :: Áp lực dương trong lồng ngực làm giảm máu về tim, có thể gây ngưng tim ở người đang chèn ép tim.
+- Furosemide tĩnh mạch ~ Intravenous furosemide :: Khó thở và phù làm ta nghĩ tới suy tim, nhưng phổi trong. Lợi tiểu giảm tiền tải và làm sốc nặng hơn.
+- Ibuprofen kết hợp colchicine ~ Ibuprofen and colchicine :: Điều trị viêm màng ngoài tim cấp có huyết động ổn định, không giải quyết được chèn ép.
+T Huyết áp thấp, tĩnh mạch cổ nổi, phổi trong: có ba bệnh hay gặp. Mạch nghịch và QRS so le chọn giúp bạn bệnh nào?
+X Dịch tích trong khoang màng tim ép lên tim, thất phải thành mỏng nên xẹp trước trong thì tâm trương. Khi hít vào, máu về thất phải tăng, đẩy vách liên thất sang trái, thất trái nhận ít máu hơn nên huyết áp tâm thu giảm trên 10 mmHg: đó là **mạch nghịch**. QRS cao thấp xen kẽ là do tim đung đưa trong dịch.
+X Chèn ép tim là **chẩn đoán lâm sàng**, siêu âm giúp xác nhận và dẫn đường kim. Trong lúc chuẩn bị, có thể truyền dịch để giữ tiền tải. Dịch ác tính hay tái lập nên thường phải lưu ống dẫn lưu hoặc mở cửa sổ màng ngoài tim.
+| Tụt áp + tĩnh mạch cổ nổi + phổi trong | Điểm phân biệt |
+| Chèn ép tim | Tiếng tim xa xăm, mạch nghịch, QRS so le |
+| Nhồi máu thất phải | ST chênh lên DII, DIII, aVF, V4R |
+| Thuyên tắc phổi nặng | Khó thở đột ngột, thất phải giãn to |
+O Tụt huyết áp, tĩnh mạch cổ nổi, tiếng tim mờ kèm mạch nghịch là chèn ép tim: chọc hút dịch màng ngoài tim ngay.
+R ESC, bệnh màng ngoài tim; giáo trình trường, Điều trị Nội khoa bài 12
+
+@ qn7 vntm 4 C
+V Nam 66 tuổi đến khám vì sốt nhẹ về chiều, mệt và {{sụt 5 kg}} trong 5 tuần. Ông không tiêm chích, không làm răng gần đây. Nhiệt độ 38,2°C, huyết áp 136/54 mmHg, mạch 96 lần/phút. Có âm thổi tâm trương giảm dần ở bờ trái xương ức mà năm ngoái không có. Vài vệt xuất huyết dưới móng tay.
+V Siêu âm tim qua thực quản: mảnh sùi 8 mm trên van động mạch chủ, hở van vừa. Ba mẫu cấy máu đều mọc {{Streptococcus gallolyticus (trước đây gọi là S. bovis)}}, nhạy penicillin. Ông được dùng ceftriaxone, hết sốt sau 4 ngày và cấy máu lại âm tính.
+E A 66-year-old man comes to the office because of 5 weeks of low-grade evening fevers, fatigue, and {{a 5-kg (11-lb) weight loss}}. He does not use injection drugs and has had no recent dental work. Temperature is 38.2°C (100.8°F), blood pressure is 136/54 mm Hg, and pulse is 96/min. There is a decrescendo diastolic murmur at the left sternal border that was not present last year. Several splinter hemorrhages are seen.
+E Transesophageal echocardiography shows an 8-mm vegetation on the aortic valve with moderate regurgitation. Three sets of blood cultures grow {{Streptococcus gallolyticus (formerly S. bovis)}} susceptible to penicillin. Ceftriaxone is begun; he becomes afebrile after 4 days, and repeat blood cultures are negative.
+L Hemoglobin ~ Hemoglobin | {{9.6 g/dL}} | 13.5–17.5
+L MCV ~ MCV | {{73 µm³ (fL)}} | 80–100
+L Bạch cầu ~ Leukocytes | 11,900/mm³ | 4,500–11,000
+L Creatinine ~ Creatinine | 1.0 mg/dL (88 µmol/L) | 0.6–1.2
+Q Ngoài kháng sinh, bệnh nhân cần làm thêm gì?
+QE In addition to antibiotic therapy, which of the following is the most appropriate next step?
+- Chụp cộng hưởng từ não ~ MRI of the brain :: Làm khi có triệu chứng thần kinh hoặc chuẩn bị mổ van. Ông không có dấu thần kinh nào.
+- Đo kháng nguyên tuyến tiền liệt (PSA) ~ Serum prostate-specific antigen :: Sụt cân ở nam lớn tuổi dễ làm nghĩ tới ung thư, nhưng vi khuẩn này chỉ hướng về đại tràng, không phải tuyến tiền liệt.
+- Khám và chụp X-quang răng toàn hàm ~ Dental examination with panoramic x-ray :: Hợp lý với liên cầu nhóm viridans. S. gallolyticus lại cư trú ở ruột.
++ Nội soi đại tràng ~ Colonoscopy :: S. gallolyticus trong máu liên quan chặt với polyp và ung thư đại tràng. Thiếu máu hồng cầu nhỏ và sụt cân càng làm nghi ngờ tăng.
+- Nội soi dạ dày – tá tràng ~ Upper gastrointestinal endoscopy :: Có thể cần nếu nội soi đại tràng không giải thích được thiếu máu, nhưng không phải bước đầu tiên.
+T Tên vi khuẩn là manh mối. Nó sống ở đâu trong cơ thể?
+X Đề đã cho sẵn chẩn đoán viêm nội tâm mạc. Câu hỏi thật sự là **vi khuẩn này từ đâu vào máu**. _S. gallolyticus_ sống ở đại tràng và vào máu qua niêm mạc bị tổn thương, thường là u tuyến hoặc ung thư. Mọi bệnh nhân có vi khuẩn này trong máu cần nội soi đại tràng, kể cả khi không có triệu chứng tiêu hóa.
+X Đề còn gài thêm Hb 9,6 với MCV 73 ở nam 66 tuổi: thiếu máu hồng cầu nhỏ ở lứa tuổi này phải nghĩ tới chảy máu rỉ rả đường tiêu hóa.
+| Vi khuẩn trong máu | Nguồn hay gặp |
+| Liên cầu nhóm viridans | Răng miệng |
+| S. gallolyticus (S. bovis) | Đại tràng: polyp, ung thư |
+| Enterococcus | Đường tiểu, đường tiêu hóa, sau thủ thuật |
+| Tụ cầu vàng | Da, catheter, tiêm chích |
+| Tụ cầu da | Van nhân tạo, catheter |
+O Nhiễm khuẩn huyết hoặc viêm nội tâm mạc do Streptococcus gallolyticus (S. bovis): luôn nội soi đại tràng tìm ung thư.
+R ESC 2023, viêm nội tâm mạc; giáo trình trường, Điều trị Nội khoa bài 13
+
+@ qn8 cotim 3
+V Nam 19 tuổi đến khám vì khó thở và {{suýt ngất khi đang chơi bóng rổ}} tuần trước. {{Chú ruột mất đột ngột năm 31 tuổi}}. Huyết áp 122/76 mmHg, mạch 74 lần/phút. Có âm thổi tâm thu dạng phụt ở bờ trái thấp xương ức, {{to lên khi đang ngồi xổm mà đứng dậy}}. Mạch cảnh nảy nhanh, có hai đỉnh.
+V Điện tâm đồ: dày thất trái, sóng Q hẹp và sâu ở các chuyển đạo bên. Siêu âm tim: {{vách liên thất dày 20 mm}}, lá trước van hai lá bị hút ra trước trong thì tâm thu, chênh áp buồng tống thất trái 64 mmHg, phân suất tống máu 70%.
+E A 19-year-old man comes to the office because of exertional dyspnea and {{a near-fainting episode while playing basketball}} last week. {{His uncle died suddenly at age 31}}. Blood pressure is 122/76 mm Hg and pulse is 74/min. There is a systolic ejection murmur at the left lower sternal border that {{becomes louder when he stands from a squatting position}}. Carotid pulses are brisk and bifid.
+E ECG shows left ventricular hypertrophy with narrow, deep Q waves in the lateral leads. Echocardiography shows {{a 20-mm interventricular septum}}, systolic anterior motion of the mitral valve, a left ventricular outflow gradient of 64 mm Hg, and an ejection fraction of 70%.
+Q Thuốc nào phù hợp nhất để điều trị triệu chứng khó thở?
+QE Which of the following is the most appropriate pharmacotherapy for his symptoms?
+- Amlodipine ~ Amlodipine :: Giãn mạch làm giảm hậu tải, máu bị tống nhanh hơn, buồng thất nhỏ lại và tắc nghẽn nặng thêm.
+- Digoxin ~ Digoxin :: Tăng sức co bóp làm chênh áp buồng tống tăng.
+- Furosemide ~ Furosemide :: Giảm thể tích máu về thất trái, vách và van hai lá sát nhau hơn. Chỉ dùng rất dè dặt khi có quá tải dịch.
+- Isosorbide dinitrate ~ Isosorbide dinitrate :: Nitrate giảm tiền tải, làm tắc nghẽn nặng hơn và dễ gây ngất.
++ Metoprolol ~ Metoprolol :: Làm tim đập chậm và bớt mạnh, thất trái có thời gian đầy máu, buồng tống rộng ra.
+T Mọi câu về bệnh cơ tim phì đại tắc nghẽn quy về một câu: làm thế này thì thất trái đầy hơn hay vơi hơn?
+X Trong **bệnh cơ tim phì đại tắc nghẽn**, vách dày và lá trước van hai lá chạm nhau trong thì tâm thu, chặn đường máu ra. Thất trái **càng vơi, co bóp càng mạnh thì càng tắc**. Đứng dậy hay làm nghiệm pháp Valsalva khiến máu về ít đi nên âm thổi to lên. Hẹp van động mạch chủ thì ngược lại.
+X Thuốc đầu tay là **chẹn beta không giãn mạch**; không dung nạp thì verapamil hoặc diltiazem. Còn triệu chứng nặng thì xét thuốc ức chế myosin (mavacamten), cắt bớt vách hoặc đốt vách bằng cồn. Ngoài thuốc, anh cần được đánh giá **cấy máy phá rung** (suýt ngất, người thân đột tử) và người thân bậc một cần tầm soát.
+| Nghiệm pháp | Máu trong thất trái | Phì đại tắc nghẽn | Hẹp van chủ |
+| Đứng dậy, Valsalva | Giảm | To lên | Nhỏ đi |
+| Ngồi xổm, nâng chân | Tăng | Nhỏ đi | To lên |
+| Nắm chặt tay | Tăng hậu tải | Nhỏ đi | Nhỏ đi |
+O Bệnh cơ tim phì đại tắc nghẽn có triệu chứng: chẹn beta là thuốc đầu tay; tránh nitrate, giãn mạch, lợi tiểu mạnh và digoxin.
+R AHA/ACC 2024, bệnh cơ tim phì đại
+
+@ qn9 loannhip 4
+V Nam 26 tuổi vào cấp cứu vì hồi hộp đánh trống ngực 1 giờ. Anh từng có vài cơn tim đập nhanh ngắn, tự hết. Anh tỉnh, không đau ngực, không khó thở. Huyết áp {{118/74 mmHg}}, mạch khoảng 210 lần/phút, không đều, SpO2 99%.
+V Điện tâm đồ hiện tại: nhịp nhanh {{QRS rộng, hoàn toàn không đều, hình dạng và độ rộng QRS thay đổi từng nhịp}}. Điện tâm đồ cách đây 2 năm: nhịp xoang, {{PR 0,09 giây, chân sóng R có đoạn dốc thoai thoải}}.
+E A 26-year-old man comes to the emergency department because of 1 hour of palpitations. He has had several brief episodes of rapid heartbeat that resolved on their own. He is alert and has no chest pain or dyspnea. Blood pressure is {{118/74 mm Hg}}, pulse is approximately 210/min and irregular, and oxygen saturation is 99%.
+E Current ECG shows a {{wide-complex, irregularly irregular tachycardia with beat-to-beat variation in QRS shape and width}}. An ECG from 2 years ago shows sinus rhythm with {{a PR interval of 0.09 sec and a slurred upstroke of the QRS complex}}.
+Q Thuốc nào phù hợp nhất lúc này?
+QE Which of the following is the most appropriate pharmacotherapy at this time?
+- Adenosine ~ Adenosine :: Chặn nút nhĩ thất, để xung nhĩ dồn hết qua đường phụ và có thể thành rung thất. Adenosine chỉ hợp với nhịp nhanh đều, QRS hẹp.
+- Digoxin ~ Digoxin :: Vừa chặn nút nhĩ thất vừa rút ngắn thời gian trơ của đường phụ, nguy hiểm gấp đôi.
+- Diltiazem ~ Diltiazem :: Đúng cho rung nhĩ thông thường, nhưng ở người có đường phụ có thể gây rung thất.
+- Metoprolol ~ Metoprolol :: Cũng chặn nút nhĩ thất, cùng nguy cơ như diltiazem.
++ Procainamide ~ Procainamide :: Làm chậm dẫn truyền qua đường phụ và có thể đưa về nhịp xoang. Phù hợp khi huyết áp còn ổn.
+T Rung nhĩ thường có QRS hẹp. QRS rộng, không đều và nhanh trên 200 thì xung đang đi đường nào?
+X Điện tâm đồ cũ có PR ngắn và sóng delta: **hội chứng Wolff-Parkinson-White**. Hiện tại anh bị **rung nhĩ dẫn qua đường phụ**. Mỗi nhịp là một tỉ lệ pha trộn khác nhau giữa nút nhĩ thất và đường phụ nên QRS mỗi nhịp một kiểu.
+X Nút nhĩ thất bình thường làm nhiệm vụ "gác cổng" để thất không đập quá nhanh; đường phụ thì không. Chặn nút nhĩ thất nghĩa là đóng cổng có người gác và mở toang cổng còn lại, thất có thể đập trên 250 lần/phút rồi **rung thất**. Vì vậy tránh adenosine, chẹn beta, diltiazem, verapamil, digoxin; amiodarone tĩnh mạch cũng không được khuyên dùng.
+X Nếu huyết áp tụt, đau ngực hoặc lơ mơ: **sốc điện đồng bộ ngay**. Về lâu dài: đốt đường phụ qua ống thông.
+| Nhịp nhanh | Còn ổn định | Không ổn định |
+| QRS hẹp, đều | Nghiệm pháp phế vị, adenosine | Sốc điện đồng bộ |
+| Rung nhĩ thường | Diltiazem hoặc chẹn beta | Sốc điện đồng bộ |
+| Rung nhĩ + WPW | Procainamide hoặc ibutilide | Sốc điện đồng bộ |
+| QRS rộng, đều | Coi là nhịp nhanh thất: procainamide, amiodarone | Sốc điện đồng bộ |
+O Rung nhĩ ở người có hội chứng WPW: dùng procainamide nếu ổn định, sốc điện nếu không ổn định; không dùng thuốc chặn nút nhĩ thất.
+N Đề Mỹ luôn có đáp án procainamide hoặc ibutilide. Nơi bạn thực tập có thể không có sẵn hai thuốc này; khi đó sốc điện đồng bộ là lựa chọn an toàn, và giáo trình trường cũng ghi "procainamide/sốc". Điều không đổi ở mọi nơi là không chặn nút nhĩ thất.
+R ACC/AHA/ACCP/HRS 2023, rung nhĩ; giáo trình trường, Điều trị Nội khoa bài 14
+
+@ qn10 dtdcap 3
+V Nữ 24 tuổi có đái tháo đường típ 1, vào cấp cứu vì đau bụng và {{nôn nhiều lần trong 2 ngày}}. Cô ngừng tiêm insulin từ hôm qua vì không ăn được. Nhiệt độ 36,8°C, huyết áp 94/58 mmHg, mạch 124 lần/phút, nhịp thở 30 lần/phút, sâu. Niêm mạc khô, hơi thở mùi trái cây. Bụng ấn đau nhẹ lan tỏa.
+V Cô được truyền 1 lít NaCl 0,9% trong giờ đầu và đã {{đi tiểu 200 mL}}. Kết quả xét nghiệm lúc vào viện:
+E A 24-year-old woman with type 1 diabetes mellitus comes to the emergency department because of abdominal pain and {{repeated vomiting for 2 days}}. She stopped her insulin yesterday because she was not eating. Temperature is 36.8°C (98.2°F), blood pressure is 94/58 mm Hg, pulse is 124/min, and respirations are 30/min and deep. Mucous membranes are dry and her breath has a fruity odor. There is mild diffuse abdominal tenderness.
+E She receives 1 L of 0.9% saline over the first hour and {{has urinated 200 mL}}. Laboratory studies on arrival show:
+L Glucose ~ Glucose | 492 mg/dL (27.3 mmol/L) | 70–100
+L Natri ~ Sodium | 130 mEq/L | 136–146
+L Kali ~ Potassium | {{2.8 mEq/L}} | 3.5–5.0
+L Clo ~ Chloride | 92 mEq/L | 95–105
+L HCO3⁻ ~ HCO3⁻ | 8 mEq/L | 22–28
+L Creatinine ~ Creatinine | 1.3 mg/dL (115 µmol/L) | 0.5–1.1
+L pH động mạch ~ Arterial pH | 7.12 | 7.35–7.45
+L β-hydroxybutyrate ~ β-Hydroxybutyrate | 7.4 mmol/L | < 0.4
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Bắt đầu truyền insulin 0,1 đơn vị/kg/giờ ~ Begin insulin infusion at 0.1 units/kg/h :: Insulin đẩy kali vào tế bào. Kali 2,8 mà cho insulin ngay có thể gây loạn nhịp thất và liệt cơ hô hấp.
+- Chuyển sang truyền dextrose 5% ~ Switch to 5% dextrose infusion :: Chỉ thêm dextrose khi glucose xuống khoảng 200–250 mg/dL trong lúc vẫn truyền insulin.
+- Tiêm dưới da insulin tác dụng nhanh ~ Subcutaneous rapid-acting insulin :: Đổi đường dùng không đổi được nguy cơ: insulin vẫn làm kali giảm thêm.
++ Truyền kali clorua và tạm hoãn insulin ~ Infuse potassium chloride and withhold insulin :: Nâng kali lên trên 3,3–3,5 mEq/L trước rồi mới cho insulin. Cô đã đi tiểu nên bù kali an toàn.
+- Truyền natri bicarbonate ~ Infuse sodium bicarbonate :: Chỉ cân nhắc khi pH dưới 7,0. Bicarbonate cũng đẩy kali vào tế bào.
+T Trước khi bấm nút truyền insulin, nhìn vào một con số trong bảng.
+X Cô có **nhiễm toan ceton**: glucose 492, pH 7,12, khoảng trống anion 130 − (92 + 8) = 30, ceton cao. Thứ tự điều trị là **dịch → kali → insulin**.
+X Mọi bệnh nhân nhiễm toan ceton đều thiếu kali toàn thân vì lợi niệu thẩm thấu và nôn. Đa số có kali máu bình thường hoặc cao do thiếu insulin và toan đẩy kali ra ngoài tế bào. Ai mới vào mà kali **đã thấp** thì thiếu rất nặng.
+| Kali máu | Việc cần làm |
+| < 3,3–3,5 | Bù kali trước, hoãn insulin |
+| 3,3–3,5 đến 5,0–5,3 | Truyền insulin, pha kali vào từng lít dịch |
+| > 5,0–5,3 | Truyền insulin, chưa cần kali, thử lại mỗi 2 giờ |
+O Nhiễm toan ceton với kali máu dưới 3,3–3,5 mEq/L: bù kali trước, hoãn insulin.
+N Giáo trình trường và First Aid ghi mốc 3,3 mEq/L. Đồng thuận quốc tế năm 2024 nâng mốc lên 3,5. Vì thế đề hay cho kali thấp hẳn (2,8) để mốc nào cũng ra cùng đáp án.
+R Đồng thuận ADA/EASD 2024 về cơn tăng đường huyết; First Aid Step 2 CK PDF tr. 201

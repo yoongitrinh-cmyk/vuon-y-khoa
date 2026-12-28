@@ -1,0 +1,61 @@
+#4t
+? Vì sao người nguy cơ thấp được tầm soát đái tháo đường thai kỳ lúc 24–28 tuần chứ không phải 12 tuần?
+- Thai dưới 24 tuần chưa sử dụng glucose từ máu của mẹ
+- Nghiệm pháp 75 g gây hại cho phôi thai
++ Kháng insulin do hormone nhau tăng rõ từ nửa sau
+- Đường huyết đói ở quý 1 luôn cao giả
+= HPL, progesteron, cortisol của nhau tăng dần, làm kháng insulin rõ từ nửa sau thai kỳ. Thử quá sớm sẽ bỏ sót. Quý 1 chỉ thử cho người nguy cơ cao để tìm đái tháo đường rõ.
+#3t
+? Cơ chế chính gây hạ đường huyết ở con của mẹ đái tháo đường là gì?
+- Insulin của mẹ qua nhau còn trong máu bé
++ Tụy bé vẫn tăng tiết insulin khi đã cắt nguồn đường
+- Gan bé thiếu men tổng hợp glycogen
+- Bé nặng cân nên cơ và não tiêu thụ quá nhiều glucose
+= Glucose mẹ qua nhau làm tụy thai phì đại, tăng insulin. Cắt rốn thì mất nguồn glucose mà insulin còn cao. Insulin của mẹ không qua nhau.
+#3t
+? Mẫu nhật ký đường huyết nào đạt đích điều trị đái tháo đường thai kỳ (lúc đói – 1 giờ sau ăn, mg/dL)?
+- 98 – 132
+- 92 – 148
+- 101 – 138
++ 90 – 134
+= Đích là lúc đói < 95 và 1 giờ sau ăn < 140 mg/dL (2 giờ < 120). Phải đạt cả hai.
+#3c
+Chị V., 28 tuổi, thai 25 tuần, BMI trước thai 22. Nghiệm pháp 75 g: lúc đói 4,8 mmol/L; 1 giờ 9,6 mmol/L; 2 giờ 8,9 mmol/L.
+? Kết luận và hướng xử trí đầu tiên?
+- Bình thường, khám thai thường quy
+- Đái tháo đường rõ, dùng insulin ngay
++ Đái tháo đường thai kỳ, tiết chế và vận động
+- Nghi ngờ, làm lại nghiệm pháp 75 g lúc thai 32 tuần
+= Ngưỡng 5,1 – 10,0 – 8,5 mmol/L, chỉ cần một giá trị vượt. Mẫu 2 giờ 8,9 ≥ 8,5 là đủ chẩn đoán. Bắt đầu bằng dinh dưỡng và vận động, insulin khi không đạt đích.
+#4c
+Chị X., 33 tuổi, thai 30 tuần, đái tháo đường thai kỳ, tiêm NPH buổi tối 10 đơn vị và insulin nhanh trước các bữa ăn. Tuần này: đói 4,9–5,1 mmol/L; 1 giờ sau ăn sáng 9,2–9,8; sau trưa và chiều 6,9–7,5 mmol/L. Bữa sáng là phở và nước cam.
+? Điều chỉnh nào hợp lý nhất?
+- Tăng NPH buổi tối thêm 4 đơn vị
+- Bỏ bữa sáng để đường huyết xuống
++ Giảm tinh bột bữa sáng, tăng insulin nhanh buổi sáng
+- Giữ nguyên vì đường huyết đói đã đạt đích
+= Chỉ mẫu sau ăn sáng vượt 7,8 mmol/L. Buổi sáng cortisol cao nên cần ít tinh bột, và insulin nhanh trước bữa đó quyết định mẫu này. NPH tối tác động lên đường huyết đói, tăng thêm dễ hạ đường huyết ban đêm.
+#3c
+Chị I., 30 tuổi, thai 32 tuần, đái tháo đường thai kỳ đang tiêm insulin. Lúc 10 giờ sáng run tay, vã mồ hôi, đói cồn cào, vẫn tỉnh và trả lời đúng. Đường huyết mao mạch 52 mg/dL (2,9 mmol/L).
+? Xử trí đầu tiên?
++ Uống 15 g đường, đo lại sau 15 phút
+- Tiêm tĩnh mạch glucose 30% 50 mL
+- Nằm nghỉ, bỏ liều insulin và bữa ăn buổi trưa
+- Ăn một bữa nhiều đạm và chất béo
+= Còn tỉnh thì uống 15 g đường hấp thu nhanh rồi đo lại. Glucose tĩnh mạch dành cho người lơ mơ hoặc không uống được. Đạm và chất béo làm đường hấp thu chậm.
+#4c
+Chị S., 27 tuổi, đái tháo đường type 1 từ năm 14 tuổi, muốn có thai trong vài tháng tới. HbA1c 9,1%, HA 122/78 mmHg, đáy mắt và chức năng thận bình thường, đang dùng que cấy tránh thai.
+? Tư vấn nào phù hợp nhất?
+- Có thai ngay để rút ngắn thời gian mang bệnh
+- Đổi insulin sang thuốc uống trước khi có thai
+- Không nên có thai suốt đời
++ Giữ que cấy đến khi HbA1c tốt, uống acid folic
+= HbA1c > 8,5% lúc thụ thai có tỷ lệ dị tật khoảng 22%, so với 3,4% khi kiểm soát tốt hơn. Dị tật hình thành rất sớm nên phải ổn định đường huyết trước khi ngừng tránh thai.
+#4c
+Chị C., 36 tuổi, đái tháo đường thai kỳ điều trị bằng tiết chế, sinh thường 8 tuần trước. Nghiệm pháp 75 g hôm nay: đói 6,1 mmol/L (110 mg/dL), 2 giờ 9,0 mmol/L (162 mg/dL). BMI 28.
+? Tư vấn nào đúng?
+- Đã khỏi, không cần theo dõi nữa
+- Đái tháo đường type 2, bắt đầu insulin và kiểm tra đáy mắt
++ Tiền đái tháo đường, giảm cân, tầm soát định kỳ
+- Còn đái tháo đường thai kỳ, thử lại sau 1 tháng
+= Mẫu 2 giờ từ 7,8 đến dưới 11,1 mmol/L là rối loạn dung nạp glucose. Nguy cơ type 2 về sau tăng khoảng 7 lần, nên thay đổi lối sống và kiểm tra định kỳ.

@@ -1,0 +1,125 @@
+id: 18
+title: Vô cảm trong sản khoa
+part: 2
+src: Giáo trình bài 18 · Slide Vô cảm trong sản khoa
+lead: Hiểu vì sao sản phụ dễ tụt oxy và hít sặc, chọn tê vùng hay gây mê, và giảm đau chuyển dạ.
+%% learn
+## Thay đổi sinh lý quyết định vô cảm
+| Hệ | Thay đổi | Ý nghĩa |
+| Hô hấp | **Dung tích cặn chức năng giảm**, tiêu thụ oxy tăng 20% | **Tụt SpO2 rất nhanh** khi ngưng thở → **thở oxy 100% trước khởi mê** |
+| Đường thở | Niêm mạc sung huyết, phù | **Đặt nội khí quản khó** (1/300), dễ chảy máu |
+| Tim mạch | Cung lượng tăng 30–50%, ngay sau sinh tăng tới 80% | Nguy hiểm cho hẹp hai lá, hẹp chủ |
+| Tĩnh mạch chủ | Bị chèn khi nằm ngửa | **Nghiêng trái 15–20°** hoặc kê hông phải |
+| Tiêu hóa | Dạ dày trống chậm, cơ thắt yếu | Luôn coi là **dạ dày đầy** |
+| Thần kinh | Nhạy thuốc mê (MAC giảm 25–40%), khoang ngoài màng cứng hẹp | Giảm liều |
+| Đông máu | Tăng đông | Nguy cơ huyết khối |
+## Chọn phương pháp khi mổ lấy thai
+| Tình huống | Vô cảm |
+| Mổ chương trình, bán khẩn | **Tê tủy sống** hoặc ngoài màng cứng |
+| Đã có catheter ngoài màng cứng | Bơm thêm thuốc tê |
+| Tối khẩn (vài phút), mẹ **choáng**, rối loạn đông máu | **Gây mê toàn thân** |
+### So sánh ba phương pháp
+| | Gây mê nội khí quản | Tê tủy sống | Tê ngoài màng cứng |
+| Khởi phát | < 1 phút | **2–5 phút** | 15–20 phút |
+| Vị trí | | Dịch não tủy, **L3–L4 hoặc L4–L5** | Khoang ngoài màng cứng, có catheter |
+| Tụt huyết áp | Ít lúc đầu | **Sớm, đột ngột** | Từ từ |
+| Dùng khi | Tối khẩn, mất máu | **Đầu tay cho mổ lấy thai** | Giảm đau chuyển dạ, mổ |
+- Mổ lấy thai cần phong bế đến **T4**.
+- Gây mê: từ khởi mê đến lấy thai **< 7 phút** để thuốc không ức chế bé.
+- **CSE** (kết hợp tủy sống – ngoài màng cứng): khởi phát nhanh, kéo dài được; hợp ca mổ phức tạp.
+### Chống chỉ định tê vùng
+**Rối loạn đông máu/giảm tiểu cầu**, nhiễm trùng vùng lưng hoặc toàn thân, **giảm thể tích/choáng**, từ chối, tăng áp lực nội sọ, một số bệnh tim (hẹp chủ nặng, shunt phải–trái).
+### Tối khẩn, khẩn, bán khẩn
+- **Tối khẩn < 5 phút:** suy thai cấp, sa dây rốn, chảy máu nặng, vỡ tử cung.
+- **Khẩn 5–10 phút:** tim thai bất thường, ngôi ngang/mông đã chuyển dạ hoạt động.
+- **Bán khẩn ~ 30 phút:** chuyển dạ ngưng tiến triển.
+## Hai tai biến gây mê phải thuộc
+- **Nội khí quản khó:** Mallampati III–IV, béo phì, cổ ngắn, cằm lẹm. Chuẩn bị mask thanh quản, ống soi mềm; không cố đặt nhiều lần.
+- **Hội chứng Mendelson:** hít dịch vị **> 25 mL và pH < 2,5** → viêm phổi hít, ARDS. Phòng: nhịn đặc 6–8 giờ, nước trong đến 2 giờ trước mổ chương trình; mổ cấp luôn coi là dạ dày đầy: **natri citrat + kháng H2** (PPI không trung hòa acid có sẵn); ấn sụn nhẫn, khởi mê nhanh.
+## Kháng sinh dự phòng mổ lấy thai
+Cephalosporin (cefazolin). Dị ứng: clindamycin + gentamicin.
+## Giảm đau trong chuyển dạ
+### Đường dẫn truyền
+- **Giai đoạn 1:** đau tạng, **T10–L1**, sợi C.
+- **Giai đoạn 2:** đau thân thể vùng tầng sinh môn, **S2–S4**, thần kinh thẹn, sợi A.
+### Không dùng thuốc
+Tập thở, hỗ trợ tâm lý, ngâm nước ấm, bấm huyệt, nhạc, TENS (T10–L1 và S2–S4).
+### Tê ngoài màng cứng
+- Hiệu quả nhất. Giảm catecholamin, cải thiện tưới máu tử cung nhau.
+- Tác dụng phụ: **tụt HA**, ngứa, buồn nôn, run, sốt, **bí tiểu**.
+- Biến chứng: thủng màng cứng (đau đầu sau thủng), thuốc tê vào mạch (**ngộ độc**), **phong bế cao/toàn bộ**, giảm đau không đủ.
+! Tụt HA sau tê: nghiêng trái, dịch, **phenylephrin/ephedrin**, oxy.
+%% core
+- Sản phụ **tụt oxy nhanh, dạ dày đầy, đường thở khó**: ba lý do ưu tiên tê vùng.
+- Mổ thường: **tê tủy sống**. **Gây mê** khi tối khẩn, choáng, rối loạn đông máu.
+- Chống chỉ định tê vùng: **đông máu, nhiễm trùng, choáng, từ chối**.
+- **Mendelson**: > 25 mL, pH < 2,5; phòng bằng nhịn ăn, citrat, kháng H2.
+- Tê tủy sống: khởi phát **2–5 phút**, cần tới **T4**; gây mê: lấy thai trong **7 phút**.
+- Đau GĐ1: **T10–L1**; GĐ2: **S2–S4**.
+- Sau tê tụt HA: **nghiêng trái + dịch + phenylephrin/ephedrin**.
+%% num
+T10–L1 / S2–S4 :: Đường đau giai đoạn 1 / giai đoạn 2
+> 25 mL, pH < 2,5 :: Ngưỡng nguy hiểm khi hít sặc
+2 giờ / 6–8 giờ :: Nhịn nước trong / thức ăn đặc trước mổ
+T4 :: Mức phong bế cần cho mổ lấy thai
+< 7 phút :: Từ khởi mê đến lấy thai
+15–20° :: Nghiêng trái
+< 5 phút :: Mổ tối khẩn
+%% trap
+Mổ tối khẩn vẫn nên tê tủy sống cho an toàn. => Khi mẹ choáng hoặc cần lấy thai trong vài phút, gây mê nhanh hơn.
+Sản phụ nhịn 8 giờ là dạ dày trống. => Chuyển dạ và thai kỳ làm trống chậm, luôn phòng hít sặc.
+Tê ngoài màng cứng làm tăng mổ lấy thai. => Chủ yếu kéo dài giai đoạn 2, không tăng rõ tỷ lệ mổ.
+%% algo
+Tụt huyết áp sau tê vùng
+- Gọi hỗ trợ, nghiêng trái
+- Oxy, truyền dịch nhanh có kiểm soát
+- Phenylephrin (mạch nhanh) hoặc ephedrin (mạch chậm)
+- Kiểm tra mức phong bế, tim thai
+- Khó thở, yếu tay: phong bế cao, hỗ trợ hô hấp, đặt nội khí quản nếu cần
+%% ask
+Vì sao phải thở oxy 100% trước khởi mê? :: Dung tích cặn chức năng giảm và tiêu thụ oxy cao nên tụt SpO2 rất nhanh khi ngưng thở.
+%% quiz
+#4
+Chị H., 32 tuổi, thai 35 tuần, HELLP: tiểu cầu 42.000/mm³, HA 165/110 đang truyền nicardipin, MgSO4. Có chỉ định mổ lấy thai trong hôm nay. Mallampati II, ăn cháo 7 giờ trước.
+? Phương pháp vô cảm phù hợp nhất?
++ Mê nội khí quản, kiểm soát HA lúc đặt ống, phòng hít sặc, chuẩn bị tiểu cầu
+- Tê tủy sống kim nhỏ để tránh đặt nội khí quản, truyền tiểu cầu sau mổ
+- Tê ngoài màng cứng bơm chậm từng liều nhỏ để huyết áp không tụt đột ngột
+- Tê thần kinh thẹn kèm ketamin liều thấp, tránh cả gây mê và tê trục thần kinh
+= Tiểu cầu 42.000 làm tăng nguy cơ tụ máu ngoài màng cứng nên chống chỉ định tê vùng. Khi đặt ống phải chống tăng HA phản xạ để tránh xuất huyết não. MgSO4 làm tăng tác dụng giãn cơ. Tê thẹn không đủ cho mổ.
+#3
+Chị K., mổ chương trình vì hai lần mổ cũ, tê tủy sống được 3 phút. Buồn nôn, choáng váng, HA 78/45 (trước 118/72), mạch 118, thở bình thường. Tim thai 100.
+? Xử trí đầu tiên?
+- Naloxon TM, kích thích hô hấp, nằm đầu cao 45°
++ Nghiêng trái, oxy, truyền dịch, phenylephrin TM
+- Truyền 2 đơn vị máu, tìm nguồn chảy máu trong
+- Đặt nội khí quản ngay, thở máy, ngưng cuộc mổ
+= Tụt HA do phong bế giao cảm kết hợp chèn tĩnh mạch chủ; chưa mất máu. Tim thai chậm do giảm tưới máu sẽ hồi phục khi HA lên. Mạch nhanh nên chọn phenylephrin. Hô hấp bình thường nên chưa phải phong bế toàn bộ.
+#4
+Sau bơm 10 mL bupivacain qua catheter ngoài màng cứng, chị P. ù tai, vị kim loại, co giật, rồi nhịp rộng, HA 60/30.
+? Xử trí đặc hiệu?
++ Ngưng thuốc, hồi sức, nhũ tương lipid 20% TM
+- Adrenalin liều cao lặp lại và lidocain chống loạn nhịp
+- Glucose 30%
+- MgSO4 vì sản giật
+= Ù tai, vị kim loại rồi co giật và loạn nhịp ngay sau tiêm là ngộ độc thuốc tê do tiêm vào mạch. Nhũ tương lipid gắn thuốc tê là thuốc đặc hiệu. Lidocain làm nặng thêm. Adrenalin nếu cần thì dùng liều nhỏ.
+#5
+Chị T., thai 38 tuần, BMI 43, cổ ngắn, Mallampati IV, tiền sử đặt nội khí quản khó. Đang chuyển dạ, mở 4 cm, mẹ và thai ổn, chưa cần mổ.
+? Kế hoạch tốt nhất?
+- Không can thiệp vì mẹ và thai ổn, nếu cần mổ thì gây mê nội khí quản nhanh
+- Mổ lấy thai chủ động ngay dưới gây mê khi còn đủ nhân lực trong giờ hành chính
+- Meperidin tiêm bắp giảm đau, giữ nhịn ăn, đặt catheter khi có chỉ định mổ
++ Hội chẩn gây mê sớm, đặt catheter ngoài màng cứng ngay, chuẩn bị dụng cụ đường thở khó
+= Đường thở khó nên phải tránh gây mê tối khẩn. Catheter hoạt động tốt cho phép bơm thêm thuốc khi cần mổ. Mổ khi chưa có chỉ định tăng biến chứng ở người béo phì. Cần dụng cụ đường thở khó tại chỗ.
+#3
+Chị M., 26 tuổi, con so, thai 39 tuần, chuyển dạ hoạt động, mở 5 cm, 4 cơn/10 phút. Đau quặn bụng dưới và lưng theo cơn co, chưa mót rặn. Chị từ chối gây tê và chọn TENS.
+? Lúc này nên đặt điện cực ở mức nào?
+- L4–S1
+- C5–C7
+- S2–S4
++ T10–L1
+= Giai đoạn 1 đau tạng do co tử cung và giãn cổ, dẫn truyền theo T10–L1. S2–S4 dành cho giai đoạn 2 khi thai giãn tầng sinh môn.
+%% note
+Giáo trình và slide xếp tiền sản giật nặng, HELLP, sản giật vào chỉ định gây mê nội khí quản. Thực hành hiện nay (ACOG, ASA) vẫn cho tê vùng ở tiền sản giật nặng nếu tiểu cầu ≥ 70.000 (đồng thuận SOAP 2021), đông máu bình thường, tỉnh táo. Đừng lẫn với mốc > 80.000 dùng để gợi ý giảm tiểu cầu thai kỳ ở bài 19. HELLP tiểu cầu thấp và sản giật thì gây mê.
+Giáo trình nêu cả tiêm kháng sinh sau kẹp rốn và trước rạch da. Hiện khuyến cáo (WHO, ACOG) tiêm một liều trong vòng 60 phút TRƯỚC rạch da vì giảm nhiễm trùng mẹ tốt hơn.
+Phenylephrin là thuốc co mạch ưu tiên hiện nay khi tụt HA do tê tủy sống; phần này là bổ sung.

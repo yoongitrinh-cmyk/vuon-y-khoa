@@ -1,0 +1,30 @@
+#4t
+? Cuối thai kỳ, vì sao người mang gen hemophilia B vẫn dễ thiếu yếu tố đông máu hơn người mang gen hemophilia A?
+- Yếu tố IX bị nhau phá hủy dần, còn yếu tố VIII thì không bị phá
+- Hemophilia B di truyền trội nên bệnh nặng hơn
++ Thai kỳ làm yếu tố VIII tăng 2–3 lần, IX hầu như không tăng
+- Desmopressin chống chỉ định ở hemophilia A
+= Yếu tố VIII tăng tự nhiên nên nhiều người mang gen hemophilia A đạt trên 50 UI/dL khi sinh. Yếu tố IX gần như không đổi, phải đo lại ở quý 3 và chuẩn bị yếu tố bù.
+#3t
+? Sản phụ băng huyết nặng. Bộ xét nghiệm nào phù hợp nhất với đông máu nội mạch lan tỏa?
+- Tiểu cầu 210.000; PT, aPTT bình thường; fibrinogen 4,8 g/L
+- Tiểu cầu 38.000; PT, aPTT bình thường; fibrinogen 4,5 g/L
+- Tiểu cầu 230.000; PT bình thường, aPTT dài; fibrinogen 4,2 g/L
++ Tiểu cầu 52.000; PT, aPTT dài; fibrinogen 0,9 g/L
+= DIC tiêu thụ cả tiểu cầu, yếu tố đông máu và fibrinogen. Bộ thứ hai gợi ý giảm tiểu cầu miễn dịch, bộ thứ ba gợi ý thiếu yếu tố nội sinh hoặc bệnh von Willebrand.
+#3c
+Chị H., 37 tuổi, BMI 33, sau mổ lấy thai 9 ngày, ít vận động. Hai ngày nay sưng đau bắp chân trái, chu vi lớn hơn bên phải 4 cm, ấn đau dọc tĩnh mạch sâu. Không khó thở, SpO2 98%, vết mổ khô.
+? Xử trí nào đúng?
+- Chườm nóng, xoa bóp chân, theo dõi
+- Kháng sinh uống vì viêm mô tế bào, siêu âm nếu không đỡ
++ Siêu âm Doppler, heparin trọng lượng phân tử thấp
+- D-dimer, nếu tăng thì bắt đầu heparin
+= Hậu sản là lúc nguy cơ huyết khối cao nhất. Lâm sàng nghi rõ: siêu âm ép tĩnh mạch và dùng LMWH liều điều trị, không chờ. D-dimer vốn tăng sau sinh nên ít giá trị. Không xoa bóp vì dễ gây thuyên tắc phổi.
+#4c
+Chị K., 30 tuổi, đờ tử cung sau sinh, đã mất 2.400 mL, còn chảy, máu ra không đông. Tiểu cầu 46.000/mm³, PT kéo dài thêm 7 giây, fibrinogen 0,8 g/L, D-dimer tăng rất cao. HA 84/50 mmHg.
+? Nhận định và xử trí nào đúng nhất?
+- ISTH 3 điểm; lặp lại xét nghiệm sau 24 giờ
+- ISTH 5 điểm; heparin liều điều trị ngay
++ ISTH 7 điểm; cầm máu tử cung, bù máu và yếu tố đông máu
+- ISTH 7 điểm; chỉ truyền tiểu cầu, chưa can thiệp tử cung
+= Tính điểm: tiểu cầu 2 + PT 2 + fibrinogen 1 + D-dimer 2 = 7, phù hợp DIC. Phải giải quyết nguyên nhân (đờ tử cung) song song hồng cầu, huyết tương 15 mL/kg, tủa lạnh và tiểu cầu.

@@ -1,0 +1,137 @@
+#ID g21
+#GROUP bungcap
+#TITLE Thoát vị bẹn và thoát vị đùi
+#PNT Ngoại khoa điều trị PNT 2023, bài 21 (tr. 488–512)
+#FA Step 2 CK 11e, chương Gastrointestinal
+== OVERVIEW
+## Ba loại, ba đường chui
+| | **Bẹn gián tiếp** | **Bẹn trực tiếp** | **Đùi** |
+| Chui qua | **Lỗ bẹn sâu**, theo thừng tinh | **Tam giác Hesselbach**, thành sau yếu | Ống đùi, **dưới dây chằng bẹn** |
+| So với **mạch thượng vị dưới** | **Ngoài** | **Trong** | Trong tĩnh mạch đùi |
+| Ai mắc | Mọi tuổi, trẻ em; **hay gặp nhất ở cả nam và nữ** | Nam lớn tuổi | **Phụ nữ** lớn tuổi, sinh nhiều |
+| Xuống bìu | Hay | Hiếm | Không |
+| Nghẹt | Vừa | Ít (cổ rộng) | **Nhiều nhất** (cổ hẹp, cứng) |
+- Nguy cơ cả đời: nam 27%, nữ 3%. Yếu tố: ho mạn, táo bón, tiểu khó, khiêng nặng, mô liên kết yếu.
+- **Tam giác Hesselbach**: bờ ngoài cơ thẳng bụng, mạch thượng vị dưới, dây chằng bẹn.
+- Tên riêng: **Richter** (chỉ kẹt một phần thành ruột: hoại tử mà **không tắc ruột**), **Littre** (túi thừa Meckel), **Amyand** (ruột thừa), **trượt** (tạng là thành túi).
+## Khám
+- Khám **đứng** và nằm, bảo ho, rặn. Khối phồng to khi gắng sức, xẹp khi nằm.
+- **Chạm ngón**: chạm **đầu** ngón → gián tiếp; chạm **mặt bên (múp)** ngón → trực tiếp.
+- Khối **trên trong** củ mu: bẹn. **Dưới ngoài** củ mu: đùi.
+- Chẩn đoán chủ yếu bằng khám. Siêu âm khi chưa rõ, CT khi béo phì hoặc nghi biến chứng.
+- Phân biệt: tràn dịch màng tinh (soi đèn sáng), giãn tĩnh mạch thừng tinh, hạch, **xoắn tinh hoàn**, phình động mạch đùi.
+## Kẹt và nghẹt
+| | **Kẹt** (cầm tù) | **Nghẹt** |
+| Đẩy lên | Không | Không |
+| Máu nuôi | Còn | **Mất** |
+| Dấu hiệu | Đau ít, da bình thường | **Đau dữ, đỏ da, sốt, ói, mạch nhanh, lactate** |
+| Xử trí | Thử đẩy nhẹ (nằm đầu thấp, giảm đau), rồi mổ sớm | **Mổ cấp cứu, KHÔNG đẩy** |
+- Đẩy cả túi còn vòng nghẹt vào trong ("giảm nguyên khối") rất nguy hiểm.
+## Mổ khi nào, mổ kiểu gì?
+- Nam, triệu chứng rất ít: có thể **theo dõi** (nghẹt < 0,5%/năm), dù phần lớn sẽ mổ trong 10 năm.
+- Có triệu chứng: mổ chương trình. **Nữ và mọi thoát vị đùi: mổ sớm**.
+- **Lichtenstein**: mổ mở đặt **lưới**, tái phát ~1–3%. **Nội soi TAPP, TEP**: đau ít, tốt cho **hai bên** và **tái phát sau mổ mở**.
+- Không lưới: **Shouldice** (tốt nhất), Bassini; **McVay** dùng dây chằng Cooper, vá được cả **đùi**. Bụng nhiễm bẩn, cắt ruột hoại tử: tránh lưới vĩnh viễn.
+- Tái phát sau đường trước thì mổ **đường sau**, và ngược lại.
+- **Trẻ em**: chỉ **cột cao ống phúc tinh mạc**, không đặt lưới; mổ sớm vì dễ kẹt.
+## Biến chứng sau mổ
+- **Đau bẹn mạn** (10%, thần kinh chậu bẹn, chậu hạ vị), tụ dịch, bí tiểu, **viêm và teo tinh hoàn** do thiếu máu (24–72 giờ), nhiễm trùng lưới, tái phát.
+>> Gián tiếp đi **ngoài** mạch, trực tiếp đi **trong** mạch: "**G**ián – **n**goài, **T**rực – **t**rong".
+!! Bà cụ tắc ruột chưa mổ bụng: vén quần tìm thoát vị đùi.
+== CORE
+- Gián tiếp: **ngoài** mạch thượng vị dưới, hay gặp nhất ở cả hai giới.
+- Trực tiếp: **trong**, tam giác Hesselbach, nam lớn tuổi.
+- Đùi: **dưới dây chằng bẹn**, nữ, **dễ nghẹt nhất**, luôn mổ.
+- Nghẹt: đau dữ, đỏ da, sốt → **mổ ngay, không đẩy**.
+- Kẹt không dấu nghẹt: đẩy nhẹ được.
+- **Lưới Lichtenstein** là chuẩn; nội soi cho hai bên, tái phát.
+- Trẻ em: cột cao túi, không lưới.
+- Richter: hoại tử mà không tắc.
+- Nam ít triệu chứng: theo dõi được.
+- Đau bẹn mạn là biến chứng muộn hay gặp.
+!! Bẫy thi: thoát vị ở phụ nữ hay gặp nhất vẫn là **bẹn gián tiếp**, không phải đùi.
+== Q
+?P3
+Nam 24 tuổi, khối phồng bẹn phải khi khiêng đồ, xuống tới bìu, nằm thì xẹp. Không đau. Nghiệm pháp chạm ngón: khối chạm đầu ngón khi ho. Chẩn đoán?
++ Thoát vị bẹn gián tiếp :: Trẻ, xuống bìu, chạm đầu ngón: qua lỗ bẹn sâu.
+- Thoát vị bẹn trực tiếp :: Chạm mặt bên ngón, nam lớn tuổi, hiếm xuống bìu.
+- Thoát vị đùi :: Nằm dưới dây chằng bẹn, hay ở nữ.
+- Tràn dịch màng tinh hoàn :: Không xẹp nhanh khi nằm, soi đèn sáng.
+! Đầu ngón là gián tiếp.
+?P4
+Nam 66 tuổi, thoát vị bẹn trái 10 năm. Sáu giờ nay khối cứng, đau dữ, da đỏ, ói 3 lần. 38,3 °C, mạch 118, HA 104/62. Bạch cầu 17 G/L, lactate 3,9 mmol/L. Bác sĩ trực định cho thuốc an thần rồi đẩy lên. Điều đúng?
++ Không đẩy; hồi sức và mổ cấp cứu :: Dấu nghẹt: đẩy có thể đưa ruột hoại tử vào bụng.
+- Đẩy mạnh sau khi tiêm morphine và an thần :: Nguy cơ thủng, viêm phúc mạc.
+- Chườm lạnh, đợi 24 giờ :: Ruột hoại tử thêm.
+- Đeo đai thoát vị, hẹn mổ :: Bỏ qua cấp cứu.
+! Đỏ – sốt – lactate: để yên khối và mổ.
+?P5
+Nữ 71 tuổi, đau bẹn phải 2 ngày, buồn nôn nhẹ, vẫn trung tiện và đi cầu. Khối 2 cm dưới dây chằng bẹn, dưới ngoài củ mu, cứng, đau, da ửng đỏ. X-quang không có mức nước hơi. Bạch cầu 16 G/L. Bác sĩ nói "không tắc ruột nên không nghẹt". Nhận định đúng?
++ Có thể là kiểu Richter, vẫn phải mổ khẩn :: Chỉ một phần thành ruột bị kẹt: hoại tử mà lòng ruột còn thông.
+- Đồng ý, cho kháng sinh vì là hạch viêm :: Khối cứng đau dưới dây chằng bẹn ở nữ già là thoát vị đùi.
+- Đồng ý, hẹn siêu âm tuần sau :: Có dấu viêm, không được chờ.
+- Đây là thoát vị bẹn trực tiếp, theo dõi :: Vị trí không phù hợp.
+! Richter: chết ruột trong im lặng.
+?P4
+Nam 58 tuổi, mổ mở đặt lưới bẹn phải 4 năm trước, nay tái phát bên phải và có thêm thoát vị bẹn trái. Khỏe mạnh, chưa mổ bụng dưới lần nào khác. Phương pháp phù hợp nhất?
++ Mổ nội soi (TEP hoặc TAPP) đặt lưới hai bên :: Tái phát sau đường trước thì đi đường sau; xử lý cả hai bên cùng lúc.
+- Mổ mở lại đường cũ bên phải, bên trái để theo dõi :: Mô sẹo, dễ tổn thương thần kinh và tinh hoàn.
+- Đeo đai suốt đời :: Không điều trị được.
+- Bassini hai bên không lưới :: Tái phát cao hơn.
+! Hai bên hoặc tái phát: vào từ phía sau.
+?P5
+Bé trai 8 tháng, khối bẹn phải xuất hiện khi khóc từ 2 tháng tuổi. Hôm nay khóc 3 giờ, khối không xẹp, hơi căng, da bình thường, không ói, không sốt, bụng mềm. Bác sĩ đẩy nhẹ sau an thần thì vào được. Bước tiếp theo?
++ Mổ cột cao túi thoát vị trong 24–48 giờ :: Vừa kẹt xong nguy cơ kẹt lại cao; trẻ em không cần lưới.
+- Cho về, đợi đến 4 tuổi cho túi tự khít lại :: Thoát vị bẹn ở trẻ không tự khỏi (khác thoát vị rốn).
+- Đặt lưới nội soi :: Trẻ còn lớn, không đặt lưới.
+- Mổ sau 6 tháng :: Dễ kẹt, hoại tử ruột, tinh hoàn.
+! Rốn thì chờ, bẹn thì mổ.
+?E1.3T
+So với mạch thượng vị dưới, thoát vị bẹn trực tiếp nằm ở đâu?
++ Phía trong :: Qua tam giác Hesselbach.
+- Phía ngoài :: Đó là gián tiếp, qua lỗ bẹn sâu.
+- Dưới dây chằng bẹn :: Đó là thoát vị đùi.
+- Trong ống cơ khép :: Không phải thoát vị bẹn.
+! Trực – trong, gián – ngoài.
+?E2.4
+Nam 70 tuổi, tình cờ phát hiện thoát vị bẹn phải nhỏ, dễ đẩy, không đau, không ảnh hưởng sinh hoạt. Suy tim EF 35%, COPD. Con trai muốn mổ gấp "kẻo nghẹt". Tư vấn hợp lý?
++ Theo dõi, dặn dấu nghẹt, đau thì mổ :: Nam, ít triệu chứng: nghẹt < 0,5% mỗi năm; bệnh nền làm mổ nguy cơ hơn.
+- Phải mổ cấp cứu trong tuần này :: Không có biến chứng.
+- Không bao giờ cần mổ :: Phần lớn sẽ cần khi triệu chứng tăng.
+- Đẩy lên rồi băng ép suốt đời :: Không có lợi.
+! Nam, êm, đẩy được: chờ có dặn dò.
+?E3.4
+Nam 45 tuổi, 36 giờ sau mổ mở thoát vị bẹn tái phát. Tinh hoàn cùng bên sưng gấp đôi, đau, chắc, sốt nhẹ 37,9 °C. Vết mổ khô. Doppler: dòng tĩnh mạch giảm, còn dòng động mạch. Giải thích và diễn tiến có thể?
++ Viêm tinh hoàn do tắc tĩnh mạch; có thể teo sau :: Do bóc tách rộng quanh thừng tinh; giảm đau, theo dõi.
+- Xoắn tinh hoàn sau mổ; mở bìu tháo xoắn ngay :: Còn dòng động mạch, xuất hiện sau mổ 1–3 ngày.
+- Nhiễm trùng lưới; lấy lưới ngay :: Vết mổ khô, tổn thương ở tinh hoàn.
+- Tái phát thoát vị; mổ lại :: Tinh hoàn sưng, không phải khối phồng.
+! Mổ lại đường cũ: tinh hoàn trả giá.
+?E4.5
+Nam 75 tuổi, mổ thoát vị bẹn nghẹt. Mở túi: 20 cm hồi tràng đen, thủng, dịch phân trong túi. Đã cắt nối ruột. Chọn cách sửa thành bẹn?
++ Khâu bằng mô tự thân, không đặt lưới :: Shouldice, Bassini hoặc McVay. Vùng mổ nhiễm bẩn: lưới dễ nhiễm trùng.
+- Đặt lưới polypropylene như mọi trường hợp khác :: Nguy cơ nhiễm trùng cao khi có phân.
+- Không sửa gì, đóng da :: Sẽ thoát vị lại ngay.
+- Đặt lưới trong ổ bụng qua nội soi :: Vùng nhiễm bẩn, không thích hợp.
+! Có phân: tự vá, đừng lót lưới.
+?E1.4
+Nam 52 tuổi, 6 tháng sau đặt lưới bẹn trái, đau rát như điện giật ở bẹn lan mặt trong đùi trên và gốc bìu, tăng khi duỗi hông. Không khối phồng. Gõ một điểm trên sẹo làm đau dội. Chẩn đoán?
++ Kẹt thần kinh chậu bẹn :: Rát, dị cảm, điểm Tinel ở sẹo; thử phong bế thần kinh.
+- Thoát vị tái phát :: Không có khối phồng.
+- Sỏi niệu quản :: Đau từng cơn, không rát ở da.
+- Hoại tử chỏm xương đùi :: Đau khớp khi xoay hông, không có điểm Tinel.
+! Rát sau mổ bẹn: thần kinh, không phải túi.
+?E2.5
+Nữ 48 tuổi, khối bẹn phải mềm, đẩy lên được, đau nhẹ khi đứng lâu. Khám khó xác định bẹn hay đùi. Bác sĩ gia đình khuyên theo dõi như ở nam giới. Ý kiến đúng?
++ Nên mổ sớm, ưu tiên nội soi :: Nội soi thấy cả lỗ bẹn và lỗ đùi. Ở nữ khó loại thoát vị đùi, loại dễ nghẹt nhất.
+- Theo dõi 10 năm vì ít triệu chứng :: Chỉ có bằng chứng ở nam.
+- Chỉ mổ khi nghẹt :: Mổ cấp cứu tử vong cao hơn nhiều.
+- Chọc hút khối tìm tế bào :: Có thể chọc vào ruột.
+! Nữ có khối bẹn: đừng chờ.
+?E3.3T
+Loại thoát vị nào có tỷ lệ nghẹt cao nhất?
++ Thoát vị đùi :: Cổ hẹp, bờ là dây chằng cứng; tới 40% đến viện khi đã nghẹt.
+- Bẹn trực tiếp :: Cổ rộng, ít nghẹt nhất.
+- Bẹn gián tiếp :: Nghẹt ở mức trung gian.
+- Rốn ở trẻ em :: Hiếm nghẹt, đa số tự khít.
+! Cửa hẹp thì dễ kẹt.

@@ -1,0 +1,516 @@
+#ID viemgan
+#GROUP tieuhoa
+#TITLE Viêm gan virus cấp và mạn
+#PNT Điều trị Nội khoa, bài 21 (tr. 412–424); Triệu chứng & Bệnh học Tập 2, bài 38 (tr. 42–47)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 363–366
+#YDS Chẩn đoán bệnh Nội khoa 2023, bài 11 (tr. 213–224)
+== OVERVIEW
+## Tổng quan 5 virus
+| Virus | Đường lây | Mạn tính | Điểm nhớ |
+| A | Phân – miệng | Không | Có vắc-xin; bùng dịch do nước, hải sản |
+| B | Máu, tình dục, **mẹ sang con** | Người lớn < 5%, **trẻ sơ sinh 90%** | Việt Nam lưu hành cao; gây ung thư gan cả khi chưa xơ |
+| C | Máu (tiêm chích) | **70–80%** | **Chữa khỏi** > 95% bằng DAA; không có vắc-xin |
+| D | Cần có HBV | Có | Làm nặng viêm gan B |
+| E | Phân – miệng | Hiếm | **Tử vong cao ở thai phụ** |
+- Cấp: < 6 tháng. Mạn: ≥ 6 tháng.
+## Diễn giải huyết thanh viêm gan B
+| HBsAg | Anti-HBs | Anti-HBc | Kết luận |
+| (+) | (–) | IgM (+) | Viêm gan B **cấp** |
+| (–) | (–) | **IgM (+)** | **Giai đoạn cửa sổ** |
+| (+) > 6 tháng | (–) | IgG (+) | Viêm gan B **mạn** |
+| (–) | (+) | IgG (+) | Đã nhiễm và khỏi |
+| (–) | **(+)** | **(–)** | Đã **tiêm ngừa** |
+- HBeAg (+): nhân lên mạnh, lây cao. HBV DNA: đánh giá điều trị.
+## Lâm sàng và mức độ nặng
+- Tiền vàng da (mệt, chán ăn, sốt nhẹ) → vàng da, tiểu sậm → hồi phục. ALT > AST, có khi > 1.000.
+- ALT > 1.000: virus cấp, thiếu máu gan, ngộ độc **paracetamol**. **AST/ALT > 2 và AST < 300–400**: rượu.
+- **Suy gan cấp**: INR ≥ 1,5 + **bệnh não gan** ở người không xơ gan → chuyển trung tâm ghép gan. INR là chỉ số tiên lượng tốt hơn men gan.
+## Điều trị viêm gan B mạn
+- **Điều trị khi**: xơ gan (HBV DNA dương tính bất kỳ, mất bù: ngay lập tức); hoặc HBV DNA cao (> 2.000 IU/mL HBeAg (–), > 20.000 HBeAg (+)) **kèm ALT tăng hoặc xơ hóa**.
+- Đầu tay: **tenofovir (TDF, TAF) hoặc entecavir**. TAF ưu tiên khi lớn tuổi, loãng xương, bệnh thận. Tránh lamivudine đơn trị (kháng thuốc). Không ngưng đột ngột (bùng phát).
+- **Thai kỳ**: HBV DNA > 200.000 IU/mL → tenofovir từ tuần 28. Trẻ sinh ra: **vắc-xin + HBIG trong 12 giờ**.
+- **Trước hóa trị, rituximab**: sàng lọc HBsAg, anti-HBc; dự phòng entecavir/tenofovir.
+- Tầm soát ung thư gan: siêu âm ± AFP **mỗi 6 tháng**.
+## Viêm gan C
+- Anti-HCV dương → **HCV RNA** khẳng định. Điều trị DAA (**sofosbuvir/velpatasvir 12 tuần**), khỏi khi RNA âm 12 tuần sau điều trị. Sàng lọc HBV trước khi dùng DAA (tái hoạt).
+>> "**B**ệnh **B**: kiểm soát suốt đời. **C**: **C**hữa khỏi."
+~~ PNT gộp viêm gan B, C mạn vào bài điều trị xơ gan, nhấn mạnh TAF cho người già, bệnh thận. First Aid có bảng huyết thanh chi tiết hơn: đây là phần hay ra đề nhất.
+## Mới: viêm gan không do virus (Y Dược TP.HCM 2023)
+| Nguyên nhân | Dấu nhận ra |
+| **Rượu** | AST/ALT > 1,5–2, cả hai **< 400**, GGT cao, bilirubin > 3, còn uống trong 60 ngày qua |
+| **Thuốc** | Tính R = (ALT ÷ giới hạn trên) ÷ (ALP ÷ giới hạn trên): **≥ 5** tổn thương tế bào gan, **≤ 2** ứ mật, giữa là hỗn hợp |
+| **Tự miễn** | Nữ trẻ, **IgG cao**, ANA/ASMA (típ 1) hoặc anti-LKM1 (típ 2) ≥ 1/80; hợp corticoid |
+| **Wilson** | Trẻ, tán huyết, run; **ceruloplasmin thấp**, đồng niệu > 100 µg/24 giờ, vòng Kayser-Fleischer |
+| **Nhiễm sắt** | **Độ bão hòa transferrin > 45%**, ferritin cao, da sạm, đái tháo đường |
+| **Thiếu máu gan** | Sau sốc; men gan > 1.000 rồi **tụt nhanh trong 7–10 ngày** |
+- ALT bình thường thật ra thấp hơn 40: nam khoảng 29–33, nữ 19–25 U/L.
+- Nhiễm HBV từ nhỏ thì phần lớn thành mạn, nhiễm khi trưởng thành thì phần lớn tự khỏi: vì vậy phải tiêm ngừa ngay sau sinh.
+== CORE
+- Anti-HBs (+) đơn độc = tiêm ngừa. Anti-HBs (+) + anti-HBc (+) = từng nhiễm.
+- Chỉ có anti-HBc IgM (+) = giai đoạn cửa sổ.
+- HBV mạn: HBsAg > 6 tháng.
+- Điều trị B: xơ gan, hoặc DNA cao + ALT tăng. **Tenofovir/entecavir**.
+- C: anti-HCV (+) → HCV RNA → DAA 12 tuần, khỏi > 95%.
+- E nguy hiểm ở thai phụ. D cần B.
+- Con của mẹ HBsAg (+): vắc-xin + HBIG trong 12 giờ.
+- Trước hóa trị: sàng lọc HBV.
+- Suy gan cấp = INR ≥ 1,5 + bệnh não gan.
+- AST/ALT > 2: rượu.
+!! Bẫy thi: men gan giảm nhanh trong khi INR tăng và lơ mơ là suy gan nặng lên (hết tế bào gan), không phải hồi phục.
+== Q
+?P3
+Nam 24 tuổi, chuẩn bị đi du học, khám sức khỏe: HBsAg (–), anti-HBs (+) 180 mIU/mL, anti-HBc toàn phần (–). Men gan bình thường. Anh khỏe mạnh, không nhớ đã tiêm ngừa những gì, chưa từng truyền máu hay vàng da. Mẹ và em trai đều HBsAg âm tính. Gan lách không to. Kết luận?
++ Miễn dịch do tiêm ngừa :: Chỉ có kháng thể kháng bề mặt, không có dấu vết tiếp xúc virus thật (anti-HBc).
+- Đã nhiễm viêm gan B và khỏi :: Khi đó anti-HBc IgG phải dương tính.
+- Viêm gan B mạn thể hoạt động :: HBsAg phải dương tính.
+- Đang ở giai đoạn cửa sổ :: Anti-HBs âm, anti-HBc IgM dương trong giai đoạn cửa sổ.
+! Anti-HBc là "dấu chân" của virus thật.
+?P4
+Nam 46 tuổi, HBsAg (+) nhiều năm, HBeAg (–), HBV DNA 48.000 IU/mL, ALT 112 (gấp 2,8 lần), FibroScan F2. eGFR 52, loãng xương. Ông không vàng da, không báng bụng. Tiểu cầu 188 G/L, INR 1,0, T-score −2,7; anti-HCV và HIV âm tính. Khởi trị tốt nhất?
++ Tenofovir alafenamide :: DNA > 2.000, ALT tăng, xơ hóa: có chỉ định; TAF ít ảnh hưởng thận và xương hơn TDF.
+- Tenofovir disoproxil :: Hiệu quả tương đương nhưng nguy cơ thận và xương cao hơn.
+- Lamivudine đơn trị :: Tỷ lệ kháng thuốc rất cao.
+- Theo dõi ALT mỗi 6 tháng, chưa điều trị :: Đã đủ chỉ định điều trị.
+! Thận hoặc xương yếu: TAF hoặc entecavir.
+?P5
+Nữ 26 tuổi, thai 28 tuần, HBsAg (+), HBeAg (+), HBV DNA 5,2 × 10^7 IU/mL, ALT bình thường. Mẹ của chị bị ung thư gan. HA 112/70, INR 1,0, tiểu cầu 214 G/L, creatinine 0,6 mg/dL, siêu âm gan bình thường, HIV âm tính. Kế hoạch giảm lây truyền tốt nhất?
++ Tenofovir từ bây giờ, vắc-xin và HBIG cho con lúc sinh :: DNA > 200.000 IU/mL thì chỉ vắc-xin và HBIG vẫn thất bại khoảng 10%; thuốc giảm thêm.
+- Mổ lấy thai chủ động, nuôi sữa công thức, vắc-xin lúc 2 tháng :: Mổ lấy thai không được khuyến cáo vì HBV; bú mẹ được phép khi trẻ đã tiêm.
+- Chỉ tiêm vắc-xin cho con lúc 2 tháng tuổi :: Phải trong 12 giờ đầu.
+- Peg-interferon cho mẹ ngay :: Chống chỉ định trong thai kỳ.
+! Tải lượng rất cao: thuốc cho mẹ, hai mũi cho con.
+?P5
+Nữ 22 tuổi, uống khoảng 15 g paracetamol 48 giờ trước vì cãi nhau. ALT 6.800, INR 3,4, lơ mơ nhẹ, glucose 52. Chất paracetamol còn thấp trong máu. Mạch 108, HA 98/60, vàng mắt, ấn đau hạ sườn phải, run vẫy nhẹ. pH 7,29, creatinine 1,9 mg/dL, lactate 3,6 mmol/L. Trước đây không bệnh gan. Quản lý phù hợp?
++ N-acetylcysteine, chuyển trung tâm ghép gan :: Suy gan cấp do paracetamol; NAC vẫn có lợi khi đến muộn, INR > 3 ở 48 giờ là dấu nặng. Truyền glucose, theo dõi đường huyết sát.
+- Cho về vì nồng độ paracetamol đã giảm thấp :: Tổn thương gan nặng nhất lúc 72–96 giờ.
+- Huyết tương tươi để INR về bình thường :: Che mất chỉ số tiên lượng khi chưa chảy máu.
+- Vitamin K rồi tái khám ngày mai :: Bỏ sót suy gan cấp.
+! INR và bệnh não gan quyết định, không phải ALT.
+?P4
+Nam 57 tuổi, u lympho sắp hóa trị có rituximab. HBsAg (–), anti-HBc (+), HBV DNA không phát hiện. ALT 24 U/L, bilirubin và INR bình thường, siêu âm gan không xơ, anti-HCV và HIV âm tính. eGFR 84. Dự kiến R-CHOP 6 chu kỳ, bắt đầu tuần sau. Bước cần thiết trước hóa trị?
++ Dự phòng entecavir trước hóa trị :: Rituximab nguy cơ tái hoạt HBV cao dù HBsAg âm; dự phòng đến ≥ 12 tháng sau.
+- Hóa trị bình thường vì HBsAg âm :: Bỏ sót nguy cơ tái hoạt, có thể suy gan tử vong.
+- Tiêm nhắc vắc-xin viêm gan B đủ 3 mũi :: Không bảo vệ người đã nhiễm.
+- Hoãn hóa trị vĩnh viễn :: Có thuốc dự phòng hiệu quả.
+! Trước rituximab: hỏi anti-HBc.
+?E1.3T
+Kiểu huyết thanh nào là GIAI ĐOẠN CỬA SỔ của viêm gan B?
++ HBsAg (–), anti-HBs (–), anti-HBc IgM (+) :: Kháng nguyên đã hết, kháng thể bề mặt chưa xuất hiện.
+- HBsAg (+), anti-HBc IgM (+) :: Viêm gan B cấp.
+- HBsAg (–), anti-HBs (+), anti-HBc (+) :: Đã khỏi.
+- HBsAg (+), anti-HBc IgG (+) :: Mạn tính.
+! Cửa sổ: chỉ thấy lõi.
+?E2.4
+Nam 38 tuổi, từng tiêm chích, anti-HCV (+), HCV RNA (–) hai lần cách nhau 6 tháng. ALT bình thường, HBsAg (–). Ông đã ngưng tiêm chích 6 năm, uống rượu ít, chưa từng điều trị viêm gan. Khám bình thường, tiểu cầu 236 G/L, FibroScan 4,8 kPa, HIV âm tính. Diễn giải?
++ Đã tự khỏi, không cần điều trị :: 15–30% tự thải virus; anti-HCV dương suốt đời và không bảo vệ tái nhiễm.
+- Viêm gan C mạn, cho DAA 12 tuần :: Cần RNA dương tính.
+- Dương tính giả hoàn toàn, không theo dõi :: Có thể là khỏi thật; dặn tránh tái nhiễm.
+- Đang ở giai đoạn cấp sớm :: RNA dương trong giai đoạn cấp.
+! Anti-HCV là lịch sử, HCV RNA là hiện tại.
+?E3.4
+Nữ 33 tuổi, thai 30 tuần, đi du lịch vùng lũ về, vàng da 4 ngày. ALT 2.100, INR 2,1, lơ mơ. HBsAg (–), IgM anti-HAV (–), anti-HCV (–). Chị uống nước giếng, nhiều người trong đoàn cũng vàng da. HA 110/68, mạch 102, tiểu cầu 182 G/L, glucose 64 mg/dL, không có dấu tan máu. Virus khả dĩ nhất?
++ Viêm gan E :: Lây qua nước, suy gan cấp nặng ở thai kỳ, nhất là 3 tháng cuối.
+- Viêm gan D :: Cần có HBV.
+- Epstein-Barr :: Hiếm gây suy gan nặng, kèm viêm họng, hạch.
+- Viêm gan A :: IgM anti-HAV âm.
+! Thai kỳ + nước bẩn + suy gan: E.
+?E4.4
+Nam 50 tuổi, HBV mạn, F1, HBV DNA không phát hiện nhiều năm với entecavir, không xơ gan. Cha ông mất vì ung thư gan. ALT 24 U/L, tiểu cầu 205 G/L, AFP 3 ng/mL, siêu âm năm ngoái bình thường; ông không uống rượu. Bác sĩ nghỉ tầm soát ung thư gan. Nhận định đúng?
++ Vẫn nên siêu âm ± AFP mỗi 6 tháng :: HBV gây ung thư gan cả khi không xơ gan; nam châu Á > 40 tuổi có chỉ định tầm soát.
+- Đúng, chỉ xơ gan mới cần tầm soát :: Sai với HBV.
+- Chỉ cần CA 19-9 mỗi năm :: Không phải chất chỉ điểm ung thư gan.
+- Chỉ cần CT mỗi 5 năm :: Khoảng cách quá xa.
+! HBV: gan không xơ vẫn sinh ung thư.
+?E2.5
+Nam 47 tuổi, viêm gan B mạn, tự ngưng tenofovir 3 tháng. Vàng da, ALT 1.240, INR 1,9, HBV DNA 9 × 10^8, tỉnh. Xơ gan còn bù. Không run vẫy, không báng bụng, mạch 84, HA 116/70. Bilirubin 9,8 mg/dL, albumin 3,6 g/dL; IgM anti-HAV và anti-HCV âm tính, không uống rượu gần đây. Hành động quan trọng nhất?
++ Dùng lại ngay thuốc kháng virus, nhập viện :: Bùng phát sau ngưng thuốc trên nền xơ gan có thể mất bù, tử vong.
+- Prednisolone 40 mg/ngày vì viêm gan rất nặng :: Làm tăng nhân lên của virus.
+- Đợi HBeAg để quyết định :: Trì hoãn nguy hiểm.
+- Peg-interferon 48 tuần :: Chống chỉ định khi có nguy cơ mất bù.
+! Xơ gan B: thuốc uống suốt đời, không tự ngưng.
+
+#ID xogan
+#GROUP tieuhoa
+#TITLE Xơ gan và biến chứng
+#PNT Điều trị Nội khoa, bài 21 (tr. 412–424); Triệu chứng & Bệnh học Tập 2, bài 48 (tr. 184–206)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 367–378
+#YDS Điều trị bệnh Nội khoa 2023, bài 10 và bài 13 (chọc dò dịch báng, tr. 237–245); Chẩn đoán bệnh Nội khoa 2023, bài 12
+== OVERVIEW
+## Chẩn đoán
+- Nguyên nhân: **HBV, HCV, rượu**, gan nhiễm mỡ do chuyển hóa (MASLD), tự miễn, Wilson, nhiễm sắt.
+- **Suy tế bào gan**: vàng da, sao mạch, lòng bàn tay son, nữ hóa tuyến vú, albumin giảm, INR tăng. **Tăng áp cửa**: lách to, **tiểu cầu giảm** (dấu sớm), tuần hoàn bàng hệ, báng, giãn tĩnh mạch.
+- Siêu âm, FibroScan, APRI/FIB-4; sinh thiết là tiêu chuẩn vàng nhưng ít cần.
+| Child-Pugh | 1 | 2 | 3 |
+| Bilirubin (mg/dL) | < 2 | 2–3 | > 3 |
+| Albumin (g/dL) | > 3,5 | 2,8–3,5 | < 2,8 |
+| INR | < 1,7 | 1,7–2,3 | > 2,3 |
+| Báng | Không | Nhẹ/kiểm soát | Căng/kháng trị |
+| Bệnh não gan | Không | Độ I–II | Độ III–IV |
+- A 5–6, B 7–9, C 10–15. **MELD-Na** (bilirubin, INR, creatinine, Na) quyết định ghép gan.
+## Báng bụng
+- **SAAG = albumin máu – albumin báng**: **≥ 1,1 = tăng áp cửa** (xơ gan, suy tim, Budd-Chiari). < 1,1: lao, ung thư, thận hư, viêm tụy. Suy tim: SAAG ≥ 1,1 + protein báng > 2,5.
+- Chọc báng ở **mọi** báng mới và mọi lần nhập viện.
+- Điều trị: **muối ≤ 5 g/ngày**, **spironolactone : furosemide = 100 : 40**, giảm ≤ 0,5 kg/ngày (có phù ≤ 1 kg/ngày). Ngưng lợi tiểu khi Na < 125, AKI, bệnh não gan.
+- Rút > 5 L: **albumin 8 g/L**. Kháng trị: rút định kỳ, TIPS, ghép gan.
+- **Tránh NSAID, ACEi/ARB, aminoglycoside**.
+## Viêm phúc mạc nhiễm khuẩn tự phát
+- Sốt, đau bụng, bệnh não gan, hoặc **không triệu chứng**. ==Bạch cầu đa nhân dịch báng ≥ 250/mm³== → điều trị ngay.
+- **Cefotaxime 2 g × 3 hoặc ceftriaxone 2 g/ngày, 5–7 ngày + albumin** (1,5 g/kg ngày 1, 1 g/kg ngày 3) khi creatinine > 1, BUN > 30 hoặc bilirubin > 4.
+- Nghi thứ phát (thủng): protein > 1 g/dL, glucose < 50, LDH cao hơn máu, nhiều loại vi khuẩn → CT, mổ.
+- Dự phòng: từng bị (norfloxacin), xuất huyết (ceftriaxone 7 ngày), protein báng < 1,5 kèm suy thận/gan nặng.
+## Bệnh não gan
+- Tìm yếu tố thúc đẩy: **xuất huyết, nhiễm trùng, táo bón, hạ kali, kiềm, an thần**. **Lactulose** (2–3 lần phân mềm/ngày) ± **rifaximin**. Không hạn chế đạm (1,2–1,5 g/kg).
+## Giãn tĩnh mạch thực quản
+- Chưa chảy, giãn vừa–lớn: **carvedilol/propranolol** hoặc thắt. Đang chảy: xem bài Xuất huyết tiêu hóa. Sau chảy: **thắt + chẹn beta**.
+## Hội chứng gan thận
+- AKI không đáp ứng ngưng lợi tiểu + albumin 1 g/kg/ngày 2 ngày, không sốc, không tổn thương thận. Điều trị: **terlipressin + albumin**; triệt để: ghép gan.
+>> Báng: "**SAAG cao – cửa cao**". Bệnh não gan: "**tìm mồi lửa trước khi dập lửa**".
+~~ PNT cho norfloxacin/ciprofloxacin dự phòng và lưu ý không hạn chế đạm. First Aid trùng khớp ở SAAG, ngưỡng 250, lactulose, albumin.
+## Mới: báng kháng trị và chọc dịch báng (Y Dược TP.HCM 2023)
+- **Tăng liều lợi tiểu**: spironolactone từ 100, tăng mỗi 72 giờ tới 400 mg; thêm furosemide từ 40 tới 160 mg khi giảm < 2 kg/tuần hoặc tăng kali. Ngưng furosemide khi **K < 3**, ngưng spironolactone khi **K > 6**.
+- **Báng kháng trị**: liều tối đa (400/160 mg) + ăn nhạt ≥ 1 tuần mà không đỡ, hoặc tái phát trong **4 tuần** sau tháo; hoặc không tăng liều nổi vì biến chứng.
+- **TIPS không đặt khi**: bilirubin > 3, tiểu cầu < 75.000, bệnh não gan độ ≥ 2, nhiễm trùng, suy tim, tăng áp phổi.
+- **Vị trí chọc**: góc dưới trái hoặc phải, **2–4 cm trong và trên gai chậu trước trên**; hoặc đường giữa dưới rốn 2 cm (đi tiểu trước). Không cần truyền huyết tương hay tiểu cầu thường quy trước chọc.
+- **Du khuẩn báng** (cấy dương, bạch cầu < 250): có triệu chứng thì trị; không triệu chứng thì chọc lại.
+- **Hội chứng gan thận – AKI** (tên cũ: típ 1): creatinine tăng ≥ 0,3 trong 48 giờ hoặc ≥ 50%, không đỡ sau 2 ngày albumin 1 g/kg. Có đáp ứng khi creatinine < 1,5 hoặc về cách nền ≤ 0,3.
+| Bệnh não gan (West Haven) | Dấu hiệu |
+| Độ 1 | Kém chú ý, đảo giấc ngủ |
+| Độ 2 | Thờ ơ, mất định hướng **thời gian**, **run vẫy** |
+| Độ 3 | Lơ mơ, mất định hướng **không gian**, còn đáp ứng |
+| Độ 4 | Hôn mê |
+- Lactulose 48 giờ không tỉnh: thêm **rifaximin 550 mg × 2**.
+== CORE
+- SAAG ≥ 1,1: tăng áp cửa.
+- **PMN ≥ 250** = viêm phúc mạc tự phát → ceftriaxone + albumin.
+- Báng: spironolactone 100 : furosemide 40; ≤ 0,5 kg/ngày.
+- Rút > 5 L: albumin 8 g/L.
+- Bệnh não gan: yếu tố thúc đẩy + lactulose. Đừng cắt đạm.
+- Giãn tĩnh mạch: chẹn beta không chọn lọc.
+- Hội chứng gan thận: terlipressin + albumin.
+- Xơ gan: siêu âm ± AFP mỗi 6 tháng, nội soi tầm soát.
+- Tránh NSAID, aminoglycoside, ACEi, an thần.
+- Child-Pugh: bilirubin, albumin, INR, báng, não.
+!! Bẫy thi: xơ gan báng nhập viện vì lý do bất kỳ, không sốt, không đau: vẫn phải chọc báng, vì viêm phúc mạc tự phát thường im lặng.
+== Q
+?P3
+Nam 55 tuổi, xơ gan rượu, bụng to 2 tuần, không sốt. Sao mạch ở ngực, lòng bàn tay son, lách to, phù nhẹ hai chân, bụng không đau. HA 112/68, Na 134, K 3,9 mmol/L, creatinine 0,9 mg/dL. Dịch báng: albumin 1,0 g/dL, protein 1,4 g/dL, PMN 80/mm³. Albumin máu 2,6 g/dL. Kết luận về SAAG và điều trị đầu tay?
++ SAAG 1,6; giảm muối và spironolactone :: 2,6 – 1,0 = 1,6 ≥ 1,1; PMN < 250 nên không nhiễm khuẩn.
+- SAAG 1,6; điều trị thử thuốc lao màng bụng :: Lao có SAAG < 1,1 và lympho ưu thế.
+- SAAG 0,6; tìm ung thư phúc mạc và hóa trị :: Tính sai.
+- Không cần tính SAAG; ceftriaxone ngay :: PMN 80 không phải viêm phúc mạc tự phát.
+! SAAG = máu trừ báng.
+?P4
+Nữ 61 tuổi, xơ gan do HCV, lú lẫn 1 ngày, không sốt, bụng căng, không đau. Dịch báng PMN 610/mm³, protein 0,8. Creatinine 1,6, bilirubin 5,2. HA 102/60, mạch 98, run vẫy, vàng da. INR 1,8, Na 131, K 4,0 mmol/L. X-quang phổi và nước tiểu bình thường, không dị ứng thuốc. Điều trị đầy đủ nhất?
++ Ceftriaxone 2 g/ngày kèm albumin truyền :: Viêm phúc mạc tự phát với creatinine > 1 và bilirubin > 4; albumin giảm hội chứng gan thận, giảm tử vong. Liều albumin: 1,5 g/kg ngày 1 và 1 g/kg ngày 3.
+- Gentamicin và metronidazole :: Aminoglycoside gây độc thận trong xơ gan.
+- Ceftriaxone, bỏ qua albumin :: Có tiêu chuẩn dùng albumin rõ ràng.
+- Đợi kết quả cấy dịch báng rồi mới chọn kháng sinh :: Cấy âm trong 40–60%; ngưỡng PMN đã đủ.
+! PMN ≥ 250: kháng sinh ngay hôm nay.
+?P5
+Nam 58 tuổi, xơ gan Child C, nhập viện vì viêm phúc mạc tự phát, đang ceftriaxone ngày 3. Creatinine 1,1 → 2,8 mg/dL. Đã ngưng lợi tiểu, truyền albumin 1 g/kg/ngày 2 ngày, creatinine vẫn 2,9. Na niệu 6, nước tiểu bình thường, siêu âm thận bình thường, HA 98/56. Điều trị kế tiếp?
++ Terlipressin kèm albumin :: Đủ tiêu chuẩn hội chứng gan thận–AKI; co mạch tạng cải thiện tưới máu thận. Liên hệ đánh giá ghép gan sớm.
+- Furosemide liều cao để có nước tiểu :: Làm nặng giảm thể tích tuần hoàn hiệu dụng.
+- NaCl 0,9% 3 L nhanh :: Đã thử thể tích bằng albumin; thêm muối làm nặng báng.
+- Sinh thiết thận :: Nước tiểu và hình ảnh bình thường, nguy cơ chảy máu.
+! AKI trong xơ gan: ngưng lợi tiểu → albumin 2 ngày → không đáp ứng thì terlipressin.
+?P5
+Nam 63 tuổi, xơ gan, lơ mơ, run vẫy. Uống furosemide gấp đôi tuần qua để bớt phù. K 2,7, HCO3 33, Na 131, Hb ổn, dịch báng PMN 90, không táo bón. Ammonia tăng. HA 104/62, mạch 96, nhiệt độ 36,8°C, môi khô, sụt 4 kg trong tuần. Creatinine 1,3 mg/dL, glucose 98 mg/dL, phân vàng, không uống thuốc ngủ. Điều trị trúng đích?
++ Bù kali, ngưng furosemide, lactulose :: Hạ kali và kiềm chuyển hóa làm tăng tạo ammonia tại thận và tăng NH3 qua hàng rào máu não.
+- Chỉ lactulose, tiếp tục furosemide :: Không loại bỏ yếu tố thúc đẩy.
+- Hạn chế đạm còn 0,5 g/kg/ngày :: Làm mất cơ, tăng tử vong.
+- Lorazepam để giảm run :: Benzodiazepine làm nặng bệnh não gan.
+! Hạ kali = nhiên liệu của bệnh não gan.
+?P4
+Nữ 50 tuổi, xơ gan còn bù, nội soi: giãn tĩnh mạch thực quản độ 3 có dấu đỏ, chưa từng chảy máu. HA 128/78, mạch 80, không hen. Child-Pugh A 5 điểm, tiểu cầu 78 G/L, lách to, không báng. PR 170 ms, EF 62%. Bà muốn uống thuốc thay vì thắt vòng qua nội soi. Dự phòng?
++ Carvedilol liều thấp tăng dần :: Chẹn beta không chọn lọc giảm áp cửa, giảm chảy máu lần đầu; thắt tĩnh mạch là lựa chọn thay thế.
+- Omeprazole dài ngày :: Không giảm áp cửa, tăng nhiễm khuẩn.
+- Isosorbide mononitrate đơn trị :: Không được khuyến cáo, tăng tử vong.
+- TIPS dự phòng :: Chỉ dùng khi chảy máu không kiểm soát được.
+! Giãn vừa–lớn chưa chảy: beta HOẶC thắt. Đã chảy: beta VÀ thắt.
+?E1.4
+Nam 60 tuổi, xơ gan, rút 8 L dịch báng. Trước thủ thuật HA 108/66, bụng căng tức, PMN dịch báng 60/mm³. Trong 3 giờ rút dịch ông chỉ được truyền 500 mL NaCl 0,9%; không sốt, không chảy máu. Ngày hôm sau creatinine 1,0 → 1,9, HA 88/54. Biện pháp nào đáng lẽ đã ngăn được?
++ Truyền albumin 8 g cho mỗi lít rút ra :: Ngừa rối loạn tuần hoàn sau chọc tháo báng khi rút > 5 L.
+- NaCl 3% truyền trong khi rút :: Tăng giữ muối, tăng báng.
+- Furosemide 80 mg trước rút :: Làm giảm thể tích thêm.
+- Kháng sinh dự phòng trước mỗi lần rút :: Không cần thường quy.
+! Rút > 5 L: 8 g/L.
+?E2.3T
+SAAG ≥ 1,1 g/dL gợi ý nguyên nhân nào?
++ Suy tim phải :: Tăng áp cửa sau xoang.
+- Lao màng bụng :: SAAG < 1,1.
+- Di căn phúc mạc :: SAAG < 1,1.
+- Hội chứng thận hư :: SAAG < 1,1.
+! Cao = tăng áp; thấp = viêm hoặc u.
+?E3.4
+Nam 52 tuổi, xơ gan, sốt, đau bụng dữ, gồng cứng. Nhiệt độ 39,4°C, mạch 126, HA 92/54, bụng không còn nhu động, lơ mơ nhẹ. Bạch cầu 19 G/L, lactate 3,8 mmol/L, creatinine 1,7 mg/dL. Dịch báng: PMN 8.400, protein 3,1, glucose 24, LDH gấp 3 lần máu, nhuộm Gram ra 3 loại vi khuẩn. Bước tiếp theo?
++ CT bụng khẩn và hội chẩn ngoại :: Viêm phúc mạc thứ phát do thủng tạng rỗng (≥ 2/3 tiêu chuẩn Runyon, đa vi khuẩn).
+- Ceftriaxone đơn thuần 5 ngày :: Không khống chế nguồn nhiễm.
+- Chờ cấy rồi mới chụp :: Trì hoãn mổ.
+- Tháo báng 5 L giảm đau :: Không điều trị nguyên nhân.
+! Nhiều loại vi khuẩn trong dịch báng: có lỗ thủng ở đâu đó.
+?E4.4
+Nữ 57 tuổi, xơ gan do rượu, Na 118 mmol/L, tỉnh. Đang spironolactone 200 mg, furosemide 80 mg. Báng vừa. Bà mệt, chuột rút, buồn nôn nhẹ, không co giật. HA 98/60, mạch 88, K 4,4 mmol/L, creatinine 1,4 mg/dL (nền 0,9); Na tháng trước là 130. Bước đầu tiên?
++ Ngưng lợi tiểu, hạn chế nước :: Hạ natri pha loãng nặng (< 125) khi dùng lợi tiểu là chỉ định ngưng.
+- NaCl 3% 500 mL truyền nhanh trong 1 giờ :: Dành cho triệu chứng thần kinh nặng, tăng quá nhanh gây hủy myelin.
+- Gấp đôi furosemide :: Làm nặng hạ natri và suy thận.
+- Desmopressin đơn thuần :: Giữ nước, giảm Na thêm.
+! Xơ gan Na < 125: dừng lợi tiểu trước.
+?E1.5
+Nam 49 tuổi, xơ gan HBV, Child-Pugh C 11 điểm, MELD-Na 27. Vừa hồi phục viêm phúc mạc tự phát lần 1. Dịch báng protein 0,9. HBV DNA 2 × 10^5 IU/mL, bilirubin 4,6 mg/dL, Na 129 mmol/L, creatinine 1,2 mg/dL. Siêu âm không có u gan, AFP 8 ng/mL; ông không uống rượu, gia đình ủng hộ điều trị. Chiến lược dài hạn hợp lý nhất?
++ Norfloxacin dự phòng, kháng virus, ghép gan :: Từng viêm phúc mạc tự phát thì tái phát 70% trong 1 năm; MELD ≥ 15 và biến chứng là chỉ định đánh giá ghép.
+- Theo dõi, chỉ điều trị khi tái phát :: Tử vong cao.
+- Rifaximin thay tất cả, không ghép :: Không đủ dữ liệu thay thế.
+- Lợi tiểu liều tối đa đến khi siêu âm hết hẳn báng :: Gây suy thận.
+! Mỗi biến chứng mất bù đầu tiên là lời nhắc gọi trung tâm ghép gan.
+
+#ID xhth
+#GROUP tieuhoa
+#TITLE Xuất huyết tiêu hóa
+#PNT Điều trị Nội khoa, bài 22 (tr. 425–446); Triệu chứng & Bệnh học Tập 2, bài 41 (tr. 70–83)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 313–318
+#YDS Điều trị bệnh Nội khoa 2023, bài 12 (tr. 222–236)
+== OVERVIEW
+## Định vị
+| | Trên (trước góc Treitz) | Dưới |
+| Biểu hiện | Nôn máu, bã cà phê, **tiêu phân đen** | **Tiêu máu đỏ** |
+| BUN/creatinine | > 30 : 1 | Bình thường |
+| Nguyên nhân | **Loét**, giãn tĩnh mạch, Mallory-Weiss, viêm trợt | **Túi thừa**, trĩ, dị sản mạch, ung thư, viêm ruột, thiếu máu |
+- Tiêu máu đỏ tươi **kèm tụt huyết áp**: nghĩ xuất huyết trên ồ ạt → nội soi trên trước.
+## Hồi sức – luôn là bước 1
+- A–B–C, **2 đường truyền lớn**, dịch tinh thể, thử nhóm máu, công thức máu (Hb lúc đầu có thể chưa giảm), INR, BUN, creatinine, lactate.
+- **Truyền hồng cầu khi Hb < 7 g/dL** (đích 7–9); **< 8 g/dL** khi có bệnh tim mạch hoặc theo PNT; sốc thì truyền không chờ Hb.
+- Tiểu cầu < 50.000: truyền. Kháng đông: cân nhắc đảo ngược. Đặt nội khí quản khi nôn máu ồ ạt, lơ mơ.
+| Mức độ (PNT) | Mất máu | Mạch | Hct |
+| Nhẹ | < 20% | < 100 | > 30% |
+| Trung bình | 20–30% | 100–120, HA kẹp | 20–30% |
+| Nặng | > 30% | > 120, tụt HA | < 20% |
+- **Blatchford** (trước nội soi: BUN, Hb, HA tâm thu, mạch, tiêu đen, ngất, bệnh gan, suy tim): 0–1 điểm có thể điều trị ngoại trú. **Rockall** đầy đủ cần kết quả nội soi.
+## Do loét
+- **PPI tĩnh mạch** (80 mg rồi 8 mg/giờ hoặc 40 mg × 2) trước nội soi. Erythromycin 250 mg 30–90 phút trước soi.
+- **Nội soi trong 24 giờ** sau khi hồi sức (PNT: nặng/nguy cơ cao trong 6–8 giờ).
+| Forrest | Hình ảnh | Xử trí |
+| **Ia, Ib** | Phun, rỉ | **Cầm máu nội soi** (2 phương pháp) + PPI liều cao 72 giờ |
+| **IIa** | Mạch lộ | Như trên |
+| IIb | Cục máu đông | Cân nhắc rửa bỏ, cầm máu |
+| IIc, III | Đốm đen, đáy sạch | PPI uống, ăn sớm, xuất viện sớm |
+- Chảy lại: soi lần 2 → thất bại: thuyên tắc mạch qua catheter hoặc mổ. Sau ổn: tìm **H. pylori**, ngưng NSAID.
+- Aspirin dự phòng thứ phát: dùng lại trong 1–7 ngày + PPI.
+## Do giãn tĩnh mạch thực quản
+- **Thuốc co mạch tạng ngay khi nghi ngờ** (terlipressin 2 mg/4 giờ, octreotide 50 µg rồi 50 µg/giờ) 2–5 ngày.
+- **Ceftriaxone 1 g/ngày tối đa 7 ngày** (giảm nhiễm khuẩn, giảm tử vong). Truyền máu **hạn chế** (Hb 7–8).
+- **Nội soi thắt tĩnh mạch trong 12 giờ**. Child C 10–13 hoặc B > 7 còn chảy: **TIPS sớm trong 72 giờ**. Kháng trị: bóng Sengstaken ≤ 24 giờ làm cầu nối.
+- Sau đó: thắt lặp lại + chẹn beta không chọn lọc; lactulose ngừa bệnh não gan.
+## Xuất huyết dưới
+- Ổn định: **nội soi đại tràng** sau chuẩn bị ruột. Chảy nhiều, không ổn: **CT mạch máu** → thuyên tắc. > 40–45 tuổi có tiêu máu: không quy cho trĩ khi chưa soi đại tràng.
+>> Giãn tĩnh mạch: "**3 thứ trước nội soi: terli, ceftri, truyền ít**".
+~~ PNT chọn ngưỡng truyền máu Hb < 8 (không bệnh tim), First Aid và ESGE 2021 chọn < 7. Khi thi nhớ: hạn chế truyền tốt hơn truyền rộng rãi, đặc biệt trong giãn tĩnh mạch.
+## Mới: thời điểm và thuốc sau nội soi (Y Dược TP.HCM 2023)
+- **Không hoãn nội soi khi INR < 2,5.** Truyền ≥ 4 đơn vị hồng cầu: xét thêm huyết tương và tiểu cầu.
+- Theo sách này, Blatchford **> 6** nên soi trong 12 giờ, còn lại trong 24 giờ. Mốc thi quen thuộc vẫn là trong 24 giờ sau hồi sức.
+- Forrest **Ia, Ib, IIa, IIb**: cầm máu bằng **clip hoặc nhiệt**, không chích đơn thuần. Sau 72 giờ PPI truyền: uống liều chuẩn **× 2/ngày tới ngày 14**, rồi × 1.
+- Loét dễ chảy lại: mặt sau tá tràng (động mạch vị tá), bờ cong nhỏ phần cao (động mạch vị trái), ổ loét > 1–2 cm.
+| Ngừa vỡ giãn tĩnh mạch | Khởi đầu | Tối đa | Theo dõi |
+| Propranolol | 10–20 mg × 2 | 320 mg (có báng: 160 mg) | Mạch 55–60, tâm thu ≥ 90 |
+| **Carvedilol** | 6,25 mg/ngày | 12,5 mg/ngày | Tâm thu ≥ 90 |
+- **Mổ khi**: kèm thủng, hoặc chảy lại có sốc mà nội soi và thuyên tắc đều thất bại.
+== CORE
+- Hồi sức trước, nội soi sau.
+- Nôn máu/phân đen + BUN tăng = trên. Tiêu máu đỏ + sốc = vẫn nghĩ trên.
+- Loét: PPI tĩnh mạch, nội soi < 24 giờ. Forrest I–IIa: cầm máu nội soi.
+- Giãn tĩnh mạch: **terlipressin/octreotide + ceftriaxone + thắt < 12 giờ**.
+- Truyền máu hạn chế Hb < 7 (tim mạch < 8).
+- Blatchford 0–1: có thể về nhà.
+- Sau cầm máu: diệt HP, ngưng NSAID.
+- Tái chảy: soi lần 2 → thuyên tắc mạch → mổ.
+- Phòng tái phát giãn tĩnh mạch: thắt + chẹn beta.
+- Túi thừa: nguyên nhân xuất huyết dưới hay gặp nhất, chảy nhiều, không đau.
+!! Bẫy thi: Hb 12 ngay sau nôn máu không loại trừ mất nhiều máu; cần 12–24 giờ để pha loãng. Nhìn mạch và huyết áp.
+== Q
+?P3
+Nam 48 tuổi, xơ gan rượu, nôn 1 L máu đỏ. HA 88/50, mạch 128, Hb 7,8, tỉnh. Lách to, sao mạch. SpO2 96%, da lạnh, báng ít, nhiệt độ 37,1°C. Tiểu cầu 82 G/L, INR 1,7, creatinine 1,1 mg/dL, ECG không có thiếu máu cục bộ. Sau hai đường truyền lớn, thuốc nào cần cho NGAY, trước nội soi?
++ Terlipressin và ceftriaxone :: Nghi vỡ giãn tĩnh mạch: co mạch tạng cải thiện cầm máu, kháng sinh giảm nhiễm khuẩn và tử vong.
+- Propranolol liều cao :: Gây tụt huyết áp nặng hơn khi đang chảy; dùng để phòng tái phát.
+- Vitamin K tĩnh mạch và chờ kết quả INR :: Không xử trí kịp chảy máu.
+- Metoclopramide và cimetidine :: Không có vai trò cấp cứu.
+! Xơ gan nôn máu: terli + ceftri trong 30 phút đầu.
+?P4
+Nam 66 tuổi, uống ibuprofen vì đau lưng, tiêu phân đen 2 ngày, chóng mặt. HA 104/62, mạch 108, Hb 8,9, BUN 48, creatinine 1,0. Da niêm nhợt, bụng mềm, ấn đau nhẹ thượng vị, thăm trực tràng có phân đen. Không bệnh gan, không dùng kháng đông, INR 1,0. Nội soi: loét hành tá tràng, mạch lộ không chảy. Điều trị đầy đủ?
++ Kẹp clip, PPI liều cao 72 giờ, tìm H. pylori :: Forrest IIa có nguy cơ chảy lại khoảng 40% nếu không can thiệp. Có thể đốt mạch thay cho clip; ngưng ibuprofen.
+- PPI uống, ăn sớm và cho về ngày hôm sau, tái khám 2 tuần :: Phù hợp Forrest IIc–III.
+- Truyền máu đến Hb 12 :: Không vượt đích, tăng tái xuất huyết.
+- Mổ cắt dạ dày cấp cứu :: Dành cho thất bại nội soi và can thiệp mạch.
+! Mạch lộ là mìn chưa nổ: phải xử lý.
+?P5
+Nữ 42 tuổi, xơ gan Child C (11 điểm), vỡ giãn tĩnh mạch đã thắt và terlipressin. 36 giờ sau nôn máu lại, thắt lần 2 còn rỉ. HA 94/56, tỉnh. Mạch 116, Hb 7,6 g/dL sau 3 đơn vị hồng cầu, INR 1,9, bilirubin 2,8 mg/dL. Không bệnh não gan, tĩnh mạch cửa thông, EF 60%. Trung tâm có can thiệp mạch. Bước tốt nhất?
++ TIPS khẩn, bóng chèn làm cầu nối nếu cần :: Chảy máu kháng trị; TIPS cứu vãn giảm áp cửa trực tiếp.
+- Tăng propranolol lên 160 mg/ngày :: Không dùng khi đang chảy, tụt áp.
+- Soi lại lần 3 sau 24 giờ, tiếp tục terlipressin liều cũ :: Trì hoãn, tử vong cao.
+- PPI liều gấp đôi :: Không ảnh hưởng áp cửa.
+! Hai lần nội soi thất bại: hạ áp cửa bằng TIPS.
+?P5
+Nam 72 tuổi, stent mạch vành 3 tháng trước, đang aspirin + clopidogrel, nôn máu. Soi: loét dạ dày chảy rỉ, đã kẹp clip thành công. HA 122/72, mạch 82, Hb 8,8 g/dL không đổi trong 24 giờ, không đau ngực, ECG không thay đổi. Stent phủ thuốc ở LAD được đặt vì nhồi máu cơ tim. Hiện ổn định. Kế hoạch kháng tiểu cầu hợp lý nhất?
++ Giữ aspirin kèm PPI, sớm dùng lại clopidogrel :: Ngưng cả hai trong 3 tháng đầu sau stent gây huyết khối stent, tử vong cao hơn tái chảy. Nếu đã ngưng thì dùng lại aspirin trong 1–3 ngày; hội chẩn tim mạch về clopidogrel.
+- Ngưng cả hai thuốc 6 tuần cho đến khi nội soi thấy loét lành :: Nguy cơ huyết khối stent rất cao.
+- Tiếp tục cả hai không PPI :: Tăng tái chảy.
+- Đổi sang warfarin :: Không ngừa được huyết khối stent.
+! Xuất huyết tiêu hóa sau stent: bác sĩ tiêu hóa và tim mạch phải nói chuyện với nhau.
+?P4
+Nam 68 tuổi, tiêu máu đỏ tươi nhiều 6 lần trong 3 giờ, không đau bụng. HA 86/48 sau 2 L dịch, mạch 124. Rửa dạ dày qua sonde ra dịch mật trong. Ông có THA, túi thừa đại tràng đã biết từ trước, không dùng kháng đông. Da lạnh, vã mồ hôi, bụng mềm. Hb 7,4 g/dL, INR 1,1, creatinine 1,1 mg/dL; đang truyền hồng cầu. Bước định vị tốt nhất?
++ CT mạch máu bụng, thuyên tắc nếu thoát mạch :: Không ổn định, có mật trong dịch dạ dày làm nguồn trên ít khả dĩ; CT mạch máu nhanh, định vị tốt.
+- Nội soi đại tràng sau 4 giờ uống thuốc xổ ruột :: Không phù hợp khi còn sốc.
+- Nội soi viên nang ruột non :: Quá chậm.
+- Cắt toàn bộ đại tràng ngay :: Chưa định vị.
+! Ổn: soi đại tràng. Không ổn: CT mạch.
+?E1.3T
+Tổn thương Forrest nào cần cầm máu nội soi bắt buộc?
++ Ib – máu rỉ :: Ia, Ib và IIa đều phải can thiệp.
+- IIc – đốm sắc tố đen :: Chỉ cần nội khoa.
+- III – đáy sạch :: Ăn sớm, xuất viện sớm.
+- Viêm trợt hang vị :: Điều trị nội khoa.
+! Đang chảy hoặc lộ mạch: can thiệp.
+?E2.4
+Nam 25 tuổi, uống rượu, nôn khan nhiều lần rồi nôn ra máu đỏ lượng ít. HA 124/78, mạch 88, Hb 14,2. Không đau ngực, không tràn khí dưới da. Anh tỉnh, bụng mềm, phân vàng, gan lách không to, không sao mạch. Tiểu cầu 248 G/L, INR 1,0, X-quang ngực bình thường. Chẩn đoán và diễn tiến?
++ Rách Mallory-Weiss, thường tự cầm :: Rách niêm mạc chỗ nối tâm vị sau nôn dữ dội; 80–90% tự cầm.
+- Hội chứng Boerhaave, mổ cấp cứu :: Thủng thực quản: đau ngực dữ, tràn khí trung thất, sốt.
+- Giãn tĩnh mạch thực quản vỡ :: Không dấu xơ gan, lượng ít.
+- Ung thư dạ dày :: Trẻ, bệnh cảnh cấp sau nôn.
+! Nôn nhiều rồi mới ra máu = Mallory-Weiss.
+?E3.4
+Nam 61 tuổi, Hb 6,4 ổn định sau cầm máu loét, HA 118/74, không đau ngực, không bệnh tim. Ông bị loét hành tá tràng, đã kẹp clip hôm qua, phân bớt đen. Mạch 88, SpO2 98%, tiểu tốt, ECG bình thường, INR 1,1, tiểu cầu 210 G/L. Kế hoạch truyền máu phù hợp?
++ Truyền từng đơn vị, đích Hb 7–9 :: Chiến lược hạn chế giảm tái xuất huyết và tử vong so với truyền rộng rãi.
+- Truyền liên tục cho đến khi Hb đạt 12 :: Không có lợi, tăng quá tải.
+- Không truyền vì ổn định :: Hb < 7 vẫn cần truyền.
+- Truyền huyết tương tươi 4 đơn vị :: INR không bất thường.
+! Truyền ít mà đúng.
+?E4.5
+Nữ 58 tuổi, Hb 9,1 MCV 70, đôi khi có máu dính giấy sau đi cầu, đã được chẩn đoán trĩ độ 1 hai năm trước, mẹ ung thư đại tràng tuổi 52. Ferritin 8. Bà mệt, sụt 3 kg, phân có lúc nhỏ dẹt. HA 124/76, mạch 88, bụng mềm, không sờ thấy khối. Mãn kinh 8 năm, không dùng NSAID. Kế hoạch đúng nhất?
++ Nội soi đại tràng toàn bộ và nội soi dạ dày :: Thiếu máu thiếu sắt ở phụ nữ mãn kinh có gia đình ung thư đại tràng: không được quy cho trĩ.
+- Thuốc trĩ và bổ sung sắt, tái khám 6 tháng :: Bỏ sót ung thư.
+- Nội soi hậu môn-trực tràng là đủ :: Bỏ sót tổn thương cao hơn.
+- CEA để tầm soát :: Không dùng tầm soát.
+! Trĩ là chẩn đoán loại trừ ở người thiếu máu thiếu sắt.
+
+#ID vtc
+#GROUP tieuhoa
+#TITLE Viêm tụy cấp
+#PNT Điều trị Nội khoa, bài 23 (tr. 447–454); Triệu chứng & Bệnh học Tập 2, bài 42 (tr. 84–94)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 382–386
+#YDS Điều trị bệnh Nội khoa 2023, bài 11 (tr. 210–221)
+== OVERVIEW
+## Nguyên nhân
+- **Sỏi mật** (hay gặp nhất) và **rượu**; **triglyceride > 1.000 mg/dL**; tăng canxi, sau ERCP, thuốc (azathioprine, valproate, GLP-1 RA hiếm), chấn thương, u tụy, tự miễn, di truyền.
+- **ALT > 3 lần bình thường (> 150)** trong 48 giờ gợi ý mạnh do **sỏi mật** → siêu âm bụng cho mọi bệnh nhân.
+## Chẩn đoán: 2/3 tiêu chuẩn
+- Đau thượng vị cấp, dữ dội, lan sau lưng, giảm khi cúi trước.
+- **Lipase** (nhạy, đặc hiệu, lâu hơn) hoặc amylase **> 3 lần** giới hạn trên.
+- Hình ảnh viêm tụy trên CT/MRI/siêu âm.
+- **Không cần CT ngay** khi đã đủ 2 tiêu chuẩn đầu. CT cản quang sau **72 giờ** nếu không cải thiện, nghi hoại tử, hoặc chẩn đoán không chắc. Mức men **không** tương quan mức nặng.
+- Dấu Cullen (quanh rốn), Grey-Turner (hông): hoại tử xuất huyết.
+## Phân độ Atlanta 2012
+| Độ | Suy tạng | Biến chứng |
+| Nhẹ | Không | Không |
+| Trung bình | Thoáng qua < 48 giờ | Hoặc biến chứng tại chỗ |
+| **Nặng** | **Kéo dài > 48 giờ** | ± |
+- Dự đoán nặng: **BISAP ≥ 3** (BUN > 25, tri giác giảm, SIRS, tuổi > 60, tràn dịch màng phổi); **Hct ≥ 44% không giảm sau 24 giờ**; CRP > 150 mg/L sau 48 giờ; BUN tăng.
+## Điều trị
+- **Ringer lactate** vừa phải: 5–10 mL/kg/giờ ban đầu nếu giảm thể tích, sau 1,5 mL/kg/giờ; đánh giá lại bằng mạch, nước tiểu ≥ 0,5 mL/kg/giờ, Hct, BUN. Truyền quá nhiều gây phù phổi, hội chứng khoang bụng. Tăng canxi máu: NaCl 0,9%.
+- **Giảm đau** đủ mạnh (opioid an toàn).
+- **Ăn sớm qua miệng trong 24 giờ** nếu dung nạp; không được thì **nuôi qua sonde dạ dày/hỗng tràng**; tránh dinh dưỡng tĩnh mạch.
+- ==Không dùng kháng sinh dự phòng==, kể cả viêm tụy hoại tử vô trùng. Kháng sinh (**carbapenem**) khi hoại tử nhiễm trùng (khí trong ổ hoại tử, sốt sau ngày 7–10).
+- Hoại tử nhiễm trùng: kháng sinh → trì hoãn can thiệp đến ≥ 4 tuần nếu được → **tiếp cận từng bước** (dẫn lưu trước, cắt lọc nội soi sau).
+| Nguyên nhân | Can thiệp |
+| Sỏi mật + **viêm đường mật** | **ERCP trong 24 giờ** |
+| Sỏi mật, viêm tụy nhẹ | **Cắt túi mật cùng đợt nhập viện** |
+| Triglyceride cao | Nhịn ăn, **insulin truyền** ± lọc huyết tương, đích < 500; sau đó fibrate |
+| Rượu | Tư vấn cai rượu |
+## Biến chứng
+- Sớm: sốc, ARDS, AKI, hạ canxi. Tụ dịch cấp → **nang giả tụy sau ≥ 4 tuần** (có vỏ); can thiệp khi có triệu chứng hoặc nhiễm trùng. Muộn: viêm tụy mạn, đái tháo đường.
+>> "**Đau + Lipase ×3 + Hình ảnh: 2 trong 3.**" Nguyên nhân: "**Sỏi – Rượu – Mỡ – Canxi**".
+~~ PNT theo dõi Hct, BUN, CRP như First Aid. PNT vẫn ghi octreotide và meperidine; các hướng dẫn mới (AGA 2018, WATERFALL 2022) không khuyến cáo octreotide thường quy và ưu tiên bù dịch vừa phải.
+## Mới: đích bù dịch và viêm tụy do mỡ máu (Y Dược TP.HCM 2023)
+- **Đủ dịch khi**: mạch < 120, huyết áp trung bình 65–85, nước tiểu > 0,5 mL/kg/giờ, Hct 35–44%, BUN giảm. Đánh giá lại nhiều lần trong **6 giờ đầu**; bù dịch có ích nhất trong 12–24 giờ đầu.
+- **Triglyceride cao**: insulin truyền **0,1–0,3 đơn vị/kg/giờ**, đường huyết 150–200 thì thêm glucose 5%, coi chừng hạ kali; đo triglyceride mỗi 12 giờ. Lọc huyết tương khi kèm suy tạng, hạ canxi hoặc toan lactic.
+- **Hoại tử**: khoảng 1/3 thành nhiễm trùng, thường **sau 10 ngày**; hoại tử rộng hay hẹp không đoán được có nhiễm hay không.
+- Viêm tụy nặng hay kèm **huyết khối tĩnh mạch lách, tĩnh mạch cửa**: thấy giãn tĩnh mạch phình vị thì nghĩ tới.
+== CORE
+- 2/3: đau, lipase > 3 lần, hình ảnh. Không cần CT nếu đủ hai cái đầu.
+- Siêu âm bụng cho tất cả. ALT > 150: sỏi mật.
+- Nặng: BISAP ≥ 3, suy tạng > 48 giờ, Hct ≥ 44 không giảm.
+- **Ringer lactate vừa phải, giảm đau, ăn sớm**.
+- Không kháng sinh dự phòng. Nhiễm trùng hoại tử: carbapenem, dẫn lưu trước.
+- ERCP khẩn chỉ khi có viêm đường mật.
+- Sỏi mật nhẹ: cắt túi mật cùng đợt.
+- Triglyceride > 1.000: insulin/lọc huyết tương, sau fibrate.
+- Nang giả tụy: sau 4 tuần, can thiệp khi có triệu chứng.
+!! Bẫy thi: amylase giảm về bình thường nhưng còn sốt, đau, bạch cầu tăng ở tuần 2: nghĩ hoại tử nhiễm trùng, chụp CT.
+== Q
+?P3
+Nữ 45 tuổi, BMI 31, đau thượng vị lan lưng 8 giờ, nôn. Lipase 2.400 (bình thường < 60), ALT 310, bilirubin 1,4. Không sốt, HA 124/78, mạch 98. Bà không uống rượu. Ấn đau thượng vị, không đề kháng. Triglyceride 168 mg/dL, canxi 9,1 mg/dL, creatinine 0,8 mg/dL. Bước hình ảnh đầu tiên?
++ Siêu âm bụng :: Đã đủ chẩn đoán (đau + lipase > 3 lần); ALT cao gợi ý sỏi mật, siêu âm tìm sỏi túi mật và giãn đường mật.
+- CT bụng cản quang ngay :: Không cần trong 72 giờ đầu khi chẩn đoán rõ.
+- ERCP cấp cứu :: Không có viêm đường mật.
+- X-quang bụng đứng :: Chỉ khi nghi thủng, tắc ruột.
+! Đủ 2/3 thì bỏ CT, tìm nguyên nhân bằng siêu âm.
+?P4
+Nữ 47 tuổi, viêm tụy cấp nhẹ, không suy tạng. Siêu âm: sỏi túi mật, ống mật chủ 5 mm. Bilirubin 1,0. Ngày 3 hết đau, ăn được, lipase giảm. BMI 28, HA 122/74, mạch 78, nhiệt độ 36,9°C, bụng mềm. Bạch cầu 8,4 G/L, ALT từ 280 còn 64 U/L; nguy cơ gây mê thấp. Kế hoạch trước xuất viện?
++ Cắt túi mật nội soi ngay đợt này :: Viêm tụy cấp nhẹ do sỏi: mổ sớm ngừa tái phát (25–30% trong vài tuần).
+- Xuất viện, hẹn mổ cắt túi mật sau 3 tháng :: Tăng tái phát viêm tụy và biến chứng đường mật.
+- Uống ursodiol 1 năm :: Không ngừa tái phát tốt bằng mổ.
+- ERCP cắt cơ vòng và không mổ :: Dành cho người không mổ được.
+! Sỏi mật gây viêm tụy nhẹ: đừng để về nhà còn túi mật.
+?P5
+Nam 52 tuổi, viêm tụy cấp do rượu ngày 16. Từng đỡ, nay sốt 39,1°C, mạch 122, bạch cầu 21 G/L. CT: hoại tử 40% tụy có bọt khí trong ổ. HA 104/62. Nhịp thở 26, SpO2 94%, thượng vị căng đau, creatinine 1,3 mg/dL, procalcitonin 8 ng/mL. Vùng hoại tử trên CT chưa có vỏ rõ. Xử trí đúng nhất?
++ Meropenem, dẫn lưu trước, hoãn cắt lọc đến khi có vỏ :: Hoại tử nhiễm trùng: tiếp cận từng bước giảm biến chứng so với mổ mở sớm. Dẫn lưu qua da hoặc nội soi khi không cải thiện với kháng sinh.
+- Mổ mở cắt lọc hoại tử cấp cứu ngay trong ngày, dẫn lưu rộng :: Tử vong cao khi mô hoại tử chưa phân giới.
+- Ngưng ăn hoàn toàn, chờ thêm 1 tuần :: Đang nhiễm trùng cần xử trí.
+- Ceftriaxone đơn thuần :: Thâm nhập tụy kém hơn carbapenem, thiếu dẫn lưu.
+! Khí trong ổ hoại tử = nhiễm trùng.
+?P5
+Nam 36 tuổi, BMI 32, đái tháo đường, đau bụng, lipase 1.900, huyết thanh đục, triglyceride 4.200 mg/dL, glucose 340, canxi 7,8, pH 7,31. Anh đau thượng vị lan lưng 12 giờ, nôn 5 lần, có sẩn vàng ở khuỷu. HA 108/66, mạch 118. Không uống rượu, siêu âm không có sỏi mật. Điều trị đặc hiệu?
++ Nhịn ăn, insulin truyền kèm glucose :: Tăng triglyceride: insulin kích hoạt lipoprotein lipase; hạ canxi, toan là tiêu chuẩn cân nhắc lọc huyết tương; đích < 500. Cân nhắc lọc huyết tương.
+- Atorvastatin 80 mg qua sonde dạ dày mỗi ngày :: Hầu như không ảnh hưởng ngay.
+- Heparin truyền kéo dài :: Làm giảm lipoprotein lipase về sau.
+- Truyền lipid để nuôi ăn :: Làm nặng tăng triglyceride.
+! Huyết thanh như sữa + viêm tụy: hạ mỡ bằng insulin.
+?P4
+Nam 58 tuổi, viêm tụy cấp, 24 giờ đầu truyền Ringer lactate 300 mL/giờ. Hct 47 → 39, BUN 28 → 18, nước tiểu 80 mL/giờ. Nay SpO2 91%, ran đáy phổi, bụng căng hơn, mạch 90. HA 126/74, nhịp thở 24, phù nhẹ hai chân, không sốt, đau bụng giảm. X-quang: tràn dịch màng phổi hai bên lượng ít; EF bình thường. Điều chỉnh?
++ Giảm dịch còn 1,5 mL/kg/giờ :: Đã đạt mục tiêu hồi sức; tiếp tục truyền nhanh gây quá tải, phù phổi, tăng áp ổ bụng.
+- Tăng dịch vì viêm tụy nặng :: Thử nghiệm WATERFALL cho thấy truyền mạnh gây quá tải.
+- Bolus thêm 2 L :: Đã đủ dịch, truyền thêm gây quá tải.
+- Ngưng hoàn toàn dịch và cho dopamine :: Huyết động ổn, không cần.
+! Dịch là thuốc: đủ liều thì giảm.
+?E1.3T
+Yếu tố nào KHÔNG thuộc thang điểm BISAP?
++ Amylase > 1.000 :: Mức men không tiên lượng nặng.
+- BUN > 25 mg/dL :: Chữ B.
+- Rối loạn tri giác :: Chữ I.
+- Tuổi > 60 :: Chữ A.
+! BISAP: BUN, Impaired, SIRS, Age, Pleural.
+?E2.4
+Nữ 63 tuổi, viêm tụy cấp do sỏi, 38,9°C, vàng da, rét run, bilirubin 7,2, ống mật chủ 12 mm có sỏi, HA 98/60. Mạch 122, SpO2 95%, ấn đau hạ sườn phải, lơ mơ nhẹ. Bạch cầu 19 G/L, lipase 1.650 U/L, INR 1,2, lactate 3,1 mmol/L. Ngoài kháng sinh và dịch, ưu tiên?
++ ERCP trong vòng 24 giờ :: Viêm đường mật cấp (tam chứng Charcot) kèm viêm tụy cấp: giải áp đường mật cứu sống.
+- Cắt túi mật mở ngay :: Không giải áp đường mật.
+- Chờ 72 giờ rồi CT :: Trì hoãn nguy hiểm.
+- MRCP rồi xem xét sau tuần sau :: Chẩn đoán đã rõ, cần can thiệp.
+! Viêm đường mật là lý do duy nhất để ERCP khẩn.
+?E3.4
+Nam 49 tuổi, viêm tụy cấp do rượu ngày 2, đau giảm, còn buồn nôn nhẹ. HA 124/76, mạch 84, SpO2 98%, bụng mềm, có nhu động ruột, đã trung tiện. BUN 14 mg/dL, Hct 40%, lipase còn 720 U/L, không suy tạng. Dinh dưỡng phù hợp nhất?
++ Cho ăn mềm, ít béo khi dung nạp được :: Ăn sớm giữ hàng rào ruột, giảm nhiễm trùng, rút ngắn nằm viện.
+- Nhịn ăn đến khi amylase và lipase về bình thường :: Quan niệm cũ, kéo dài nằm viện.
+- Dinh dưỡng tĩnh mạch hoàn toàn 7 ngày :: Tăng nhiễm trùng catheter.
+- Hút dạ dày liên tục 5 ngày :: Chỉ khi nôn nhiều, liệt ruột.
+! Đói thì cho ăn.
+?E4.4
+Nam 44 tuổi, 6 tuần sau viêm tụy cấp, no sớm, nôn. CT: ổ dịch 11 cm có vỏ rõ, chèn dạ dày. Anh sụt 5 kg, HA 122/74, mạch 82, sờ thấy khối căng ở thượng vị. Bạch cầu 8,1 G/L, lipase 140 U/L; CT không có giả phình mạch. Không sốt. Xử trí?
++ Dẫn lưu qua nội soi siêu âm :: Có triệu chứng chèn ép và vỏ đã trưởng thành ≥ 4 tuần.
+- Theo dõi thêm 6 tháng, nang sẽ tự hết :: Phù hợp khi không triệu chứng.
+- Chọc hút qua da nhiều lần :: Dễ tái phát, dò tụy.
+- Mổ cắt tụy :: Quá mức.
+! Nang giả tụy: triệu chứng và vỏ quyết định, không phải kích thước.
+?E3.5
+Nam 61 tuổi, viêm tụy cấp giờ 40. SpO2 88%, PaO2/FiO2 170, creatinine 2,6 (nền 0,9), HA 92/54 dù dịch. BUN 44, tràn dịch màng phổi trái. Nhiệt độ 37,9°C, mạch 128, bạch cầu 15 G/L, procalcitonin 0,3 ng/mL. CT: tụy phù nề, có vùng hoại tử nhỏ, không bọt khí. Phân độ và xử trí đúng?
++ Viêm tụy nặng; ICU, hỗ trợ tạng, chưa cho kháng sinh :: Suy hô hấp, thận, tuần hoàn; nếu > 48 giờ là nặng theo Atlanta. Chưa có bằng chứng nhiễm trùng. Nuôi ăn đường ruột sớm.
+- Viêm tụy nhẹ; theo dõi phòng thường :: Có suy đa tạng.
+- Viêm tụy nặng; ICU, imipenem dự phòng đủ 14 ngày :: Không giảm hoại tử nhiễm trùng, tăng kháng thuốc và nấm.
+- Mổ thăm dò cấp cứu :: Không có chỉ định ngoại khoa sớm.
+! Suy tạng là định nghĩa của "nặng".

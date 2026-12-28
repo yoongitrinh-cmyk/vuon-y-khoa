@@ -1,0 +1,133 @@
+id: 3
+title: Tiền mãn kinh – mãn kinh
+part: 1
+src: Giáo trình bài 3 · Slide 19 (QĐ 3977/QĐ-BYT 2024)
+lead: Chẩn đoán mãn kinh chủ yếu bằng lâm sàng, nhận ra dấu hiệu báo động, và chọn liệu pháp nội tiết đúng người, đúng đường dùng.
+%% learn
+## Định nghĩa
+| Khái niệm | Nội dung |
+| **Mãn kinh** | Hết kinh vĩnh viễn do buồng trứng ngừng hoạt động; xác lập sau **12 tháng** vô kinh liên tiếp |
+| Tiền mãn kinh | Từ lúc bắt đầu rối loạn chu kỳ đến kỳ kinh cuối |
+| Quanh mãn kinh | Từ khi có triệu chứng đến sau kỳ kinh cuối 12 tháng (kéo dài 3–5 năm) |
+| Hậu mãn kinh | Giai đoạn sau kỳ kinh tự nhiên cuối cùng |
+Tuổi mãn kinh trung bình ở Việt Nam 48–50. **Sớm < 40 tuổi, muộn > 55 tuổi** (muộn thì tầm soát ung thư nội mạc). Hút thuốc làm mãn kinh sớm 2–3 năm.
+## Chẩn đoán
+- **> 45 tuổi:** chẩn đoán lâm sàng đơn thuần, vô kinh 12 tháng và không dùng nội tiết. Không cần xét nghiệm.
+- **< 45 tuổi hoặc sau can thiệp** (cắt tử cung, hóa trị): cần xét nghiệm. **FSH > 40 mIU/mL trong 2 lần cách 4–6 tuần** kèm **estradiol < 25 pg/mL**.
+- Dưới 45 tuổi luôn loại trừ có thai, bệnh tuyến giáp, tăng prolactin.
+- Cắt tử cung còn buồng trứng: mất kinh nhưng **chưa** mãn kinh.
+## Sinh lý bệnh
+Số nang noãn giảm từ 6–7 triệu (thai 20 tuần) → 300.000 (dậy thì) → cạn kiệt.
+- **Quanh mãn kinh:** chu kỳ không rụng trứng → **progesterone giảm trước** → cường estrogen tương đối → rong kinh, tăng sinh nội mạc, đau vú.
+- **Sau mãn kinh:** estradiol giảm thấp, estrone (từ mô mỡ) chiếm ưu thế. FSH tăng khoảng 10 lần, LH tăng 3 lần. Inhibin giảm nên FSH vẫn cao dù đã bù estrogen.
+## Biểu hiện
+- **Vận mạch:** cơn bốc hỏa từ ngực lan lên cổ, mặt, kéo dài 2–4 phút, vã mồ hôi đêm, mất ngủ, hồi hộp (phải loại trừ loạn nhịp).
+- **Hội chứng niệu – dục (GSM):** khô rát, giao hợp đau, tiểu gấp, són tiểu, nhiễm trùng tái phát, sa tạng chậu.
+- **Tâm lý, nhận thức:** lo âu, khí sắc thất thường, giảm trí nhớ ngắn hạn. Phân biệt trầm cảm thật.
+- **Lâu dài:** loãng xương, bệnh tim mạch, đái tháo đường type 2, Alzheimer.
+| DEXA (T-score) | Phân loại | Chiến lược |
+| ≥ −1 | Bình thường | Dự phòng |
+| −1 đến > −2,5 | Thiểu xương | Dự phòng/điều trị sớm |
+| **≤ −2,5** | Loãng xương | Bắt buộc điều trị |
+| ≤ −2,5 + gãy xương | Loãng xương nặng | Can thiệp chuyên sâu |
+! **Ra máu âm đạo sau mãn kinh** là báo động đỏ: thường do viêm teo, nhưng bắt buộc loại trừ ung thư nội mạc tử cung (siêu âm nội mạc, sinh thiết).
+## Quản lý không nội tiết
+- BMI 18,5–24,9; canxi **1.000 mg/ngày**, vitamin D **1.000 UI/ngày**; đạm 0,8–1,2 g/kg.
+- Vận động 150 phút/tuần mức vừa hoặc 75 phút/tuần mức mạnh; CBT, vệ sinh giấc ngủ; bỏ thuốc lá.
+- Chất bôi trơn âm đạo, isoflavone (nhẹ), bisphosphonate cho loãng xương.
+## Liệu pháp nội tiết mãn kinh (MHT)
+**Chỉ định:** rối loạn vận mạch trung bình – nặng; suy buồng trứng sớm hoặc cắt buồng trứng (dùng ít nhất đến tuổi mãn kinh trung bình 50); GSM khu trú (ưu tiên **estrogen đặt âm đạo liều thấp**); ngừa mất xương nhóm nguy cơ cao.
+**Nguyên tắc vàng:**
+- **Cửa sổ cơ hội:** bắt đầu khi **< 60 tuổi hoặc mãn kinh < 10 năm**.
+- Liều thấp nhất có hiệu quả, cá thể hóa.
+- **Còn tử cung: estrogen + progestogen. Đã cắt tử cung: estrogen đơn thuần.**
+| Phác đồ | Dành cho |
+| Theo chu kỳ: E hằng ngày + P 12–14 ngày/tháng | Quanh mãn kinh, chấp nhận ra huyết |
+| Phối hợp liên tục E + P hằng ngày | Mãn kinh > 1 năm, không muốn có kinh |
+| Qua da (gel, dán) | Nguy cơ huyết khối, tăng triglyceride, ASCVD 5–10% |
+**Chống chỉ định tuyệt đối:** ung thư vú (đang mắc hoặc tiền sử), tiền sử huyết khối/đột quỵ, bệnh mạch vành, bệnh gan tiến triển, ra máu âm đạo chưa rõ nguyên nhân, tăng triglyceride nặng, nguy cơ ung thư nội mạc, đột biến yếu tố V Leiden.
+**Đánh giá trước dùng:** nguy cơ ung thư vú (Gail 5 năm > 1,7% thì thận trọng) và ASCVD 10 năm: < 5% dùng bình thường; **5–10% dùng đường qua da; > 10% chống chỉ định**.
+**Theo dõi:** 1 tháng (dung nạp) → 3 tháng (hiệu quả, chỉnh liều) → 6–12 tháng (nhũ ảnh, lipid, gan, siêu âm).
+%% core
+- Mãn kinh = **12 tháng vô kinh**; trên 45 tuổi **không cần xét nghiệm**.
+- Dưới 45 tuổi: **FSH > 40 hai lần cách 4–6 tuần, E2 < 25**; nhớ loại trừ thai, tuyến giáp, prolactin.
+- Quanh mãn kinh thiếu **progesterone trước**, nên rong kinh và tăng sinh nội mạc.
+- Ra máu sau mãn kinh: nghĩ **ung thư nội mạc** cho đến khi loại trừ.
+- MHT bắt đầu khi **< 60 tuổi hoặc mãn kinh < 10 năm**.
+- Còn tử cung **phải có progestogen**; cắt tử cung dùng **estrogen đơn thuần**.
+- Khô âm đạo đơn thuần: **estrogen tại chỗ**, không dùng toàn thân.
+%% num
+12 tháng :: Vô kinh để chẩn đoán mãn kinh
+< 40 / > 55 tuổi :: Mãn kinh sớm / muộn
+FSH > 40, E2 < 25 :: Ngưỡng xét nghiệm theo QĐ 3977 (sách: FSH > 30, E2 < 20)
+T-score ≤ −2,5 :: Loãng xương
+12–14 ngày/tháng :: Progestogen trong phác đồ chu kỳ
+5–10% / > 10% :: ASCVD: dùng đường qua da / chống chỉ định MHT
+1.000 mg + 1.000 UI :: Canxi và vitamin D mỗi ngày
+%% trap
+Cắt tử cung rồi hết kinh là mãn kinh. => Còn buồng trứng thì chưa mãn kinh; dựa vào triệu chứng và FSH.
+Phụ nữ 52 tuổi vô kinh 14 tháng cần đo FSH để chẩn đoán. => Không cần, chẩn đoán lâm sàng.
+Khô âm đạo thì cho MHT uống. => Ưu tiên estrogen âm đạo liều thấp.
+Bù estrogen đủ thì FSH về bình thường. => FSH vẫn cao vì inhibin giảm; không chỉnh liều theo FSH.
+%% algo
+Trước khi kê MHT
+- Có chỉ định không? (bốc hỏa vừa–nặng, POI, xương)
+- Có chống chỉ định không? (K vú, huyết khối, mạch vành, gan, ra máu chưa rõ)
+- < 60 tuổi hoặc < 10 năm mãn kinh?
+- ASCVD và Gail → chọn đường uống hay qua da
+- Còn tử cung? → thêm progestogen
+- Hẹn 1 – 3 – 6–12 tháng
+%% ask
+Vì sao quanh mãn kinh hay rong kinh? :: Chu kỳ không rụng trứng, thiếu progesterone, nội mạc bị estrogen kích thích liên tục.
+Khi nào chọn estrogen qua da? :: Nguy cơ huyết khối, tăng triglyceride, ASCVD 5–10%.
+%% quiz
+#3
+Bà H., 53 tuổi, PARA 2002, vô kinh 13 tháng, bốc hỏa 10 cơn/ngày, vã mồ hôi đêm, mất ngủ, ảnh hưởng công việc. Không tiền căn huyết khối, không ung thư. HA 120/75 mmHg, BMI 23, LDL 2,9 mmol/L, triglyceride 1,2 mmol/L, ASCVD 10 năm 2,1%. Tử cung bình thường, nội mạc 3 mm. Nhũ ảnh BI-RADS 1. Bà không muốn có kinh trở lại.
+? Điều trị phù hợp nhất?
+- Estrogen đặt âm đạo liều thấp
++ Estrogen + progestogen phối hợp liên tục
+- Estrogen đơn thuần đường uống
+- Estrogen hằng ngày + progestogen 12 ngày/tháng
+= Bốc hỏa nặng, dưới 60 tuổi, mới mãn kinh, không chống chỉ định: đủ điều kiện MHT. Còn tử cung nên cần progestogen; mãn kinh > 1 năm và không muốn có kinh nên chọn liên tục. Phác đồ chu kỳ gây ra huyết. Estrogen âm đạo chỉ giải quyết triệu chứng tại chỗ.
+#4
+Bà L., 61 tuổi, mãn kinh 9 năm, ra máu âm đạo ít, 3 lần trong tháng. BMI 32, đái tháo đường type 2, tăng huyết áp. Không dùng nội tiết. Khám: âm đạo teo nhẹ, cổ tử cung trơn láng, tử cung bình thường. Siêu âm: nội mạc 11 mm, không đều.
+? Bước tiếp theo quan trọng nhất?
+- Đặt estrogen âm đạo 2 tuần rồi khám lại
+- Siêu âm lại sau 3 tháng, đo nội mạc
++ Sinh thiết nội mạc tử cung
+- Đo FSH, estradiol, testosterone
+= Ra máu sau mãn kinh với nội mạc 11 mm và béo phì, đái tháo đường, tăng huyết áp: nguy cơ ung thư nội mạc cao, phải có mô học. Teo âm đạo thường gặp nhưng chỉ kết luận sau khi loại trừ ác tính. FSH không giúp gì. Chờ 3 tháng làm chậm chẩn đoán.
+#5
+Bà T., 50 tuổi, vô kinh 14 tháng, bốc hỏa 8 cơn/ngày, còn tử cung. Triglyceride 3,8 mmol/L, HA 135/85 mmHg đang uống amlodipine, hút thuốc 5 điếu/ngày, ASCVD 10 năm 7%. Không tiền căn huyết khối, nhũ ảnh bình thường.
+? Phương án nào cân bằng lợi ích – nguy cơ tốt nhất?
+- Không dùng nội tiết vì ASCVD > 5%, chỉ cai thuốc lá và kiểm soát lipid
+- Estrogen qua da đơn thuần, không cần progestogen vì hấp thu ít vào tử cung
+- Estrogen + progestogen uống liều chuẩn vì mới mãn kinh dưới 10 năm
++ Estrogen qua da liều thấp + progestogen, cai thuốc lá, kiểm soát HA và lipid
+= ASCVD 5–10% và triglyceride tăng: chọn đường qua da để tránh chuyển hóa qua gan bước đầu, không làm tăng triglyceride và ít nguy cơ huyết khối. > 10% mới chống chỉ định. Còn tử cung thì không được dùng estrogen đơn thuần. Đường uống làm tăng triglyceride.
+#4
+Chị N., 38 tuổi, vô kinh 9 tháng, bốc hỏa, khô âm đạo. PARA 1001, không phẫu thuật. BMI 22. β-hCG âm tính, TSH 2,1 mIU/L, prolactin 12 ng/mL. FSH 62 mIU/mL, E2 14 pg/mL; 5 tuần sau FSH 58 mIU/mL, E2 12 pg/mL. Siêu âm: buồng trứng nhỏ, ít nang.
+? Nhận định và hướng xử trí đúng?
++ Suy buồng trứng sớm, thay thế nội tiết đến khoảng 50 tuổi
+- Vô kinh hạ đồi, tăng cân, giảm stress, theo dõi 6 tháng
+- Mãn kinh sinh lý đến sớm, không cần điều trị
+- Tiền mãn kinh, progestin 10 ngày mỗi tháng để tạo kinh
+= Dưới 40 tuổi, FSH > 40 hai lần cách 5 tuần, E2 thấp: suy buồng trứng sớm. Thiếu estrogen kéo dài gây loãng xương và bệnh tim mạch nên phải bù đến tuổi mãn kinh trung bình. Vô kinh hạ đồi có FSH thấp. Progestin đơn thuần không bù được estrogen.
+#4
+Bà M., 47 tuổi, đã cắt tử cung vì u xơ 3 năm trước, còn hai buồng trứng. Nay hỏi mình đã mãn kinh chưa vì 3 năm không có kinh. Không bốc hỏa, không khô âm đạo, ngủ tốt.
+? Đánh giá nào đúng?
++ Chưa kết luận được từ vô kinh; dựa vào triệu chứng, FSH nếu cần
+- Cần siêu âm và sinh thiết nội mạc để xác định mãn kinh
+- Đã mãn kinh vì vô kinh trên 12 tháng ở tuổi trên 45
+- Mãn kinh do phẫu thuật cách đây 3 năm, nên bắt đầu estrogen
+= Tiêu chuẩn 12 tháng vô kinh chỉ có giá trị khi còn tử cung. Còn buồng trứng thì nội tiết vẫn hoạt động. Không triệu chứng nên không có chỉ định estrogen. Đã cắt tử cung nên không còn nội mạc.
+#5
+Bà K., 56 tuổi, mãn kinh 6 năm, ung thư vú ER(+) đã mổ và đang uống thuốc ức chế aromatase. Khô rát âm đạo, giao hợp đau, không bốc hỏa. DEXA cổ xương đùi T-score −2,7. Bà xin "uống nội tiết cho khỏe xương và hết khô".
+? Kế hoạch nào hợp lý nhất?
+- Không điều trị vì mọi thuốc đều chống chỉ định với ung thư vú, chỉ tập luyện
++ Dưỡng ẩm âm đạo không nội tiết, bisphosphonate, canxi, vitamin D, tập luyện
+- MHT phối hợp liên tục vì có cả chỉ định xương và niệu dục, theo dõi nhũ ảnh
+- Tibolone 2,5 mg/ngày vì không phải estrogen, vừa giữ xương vừa hết khô
+= Ung thư vú là chống chỉ định tuyệt đối của MHT toàn thân. Khô âm đạo xử trí trước bằng chất bôi trơn, dưỡng ẩm. T-score −2,7 là loãng xương, bắt buộc điều trị, bisphosphonate là lựa chọn không nội tiết. Tibolone cũng có hoạt tính nội tiết, không an toàn cho người ung thư vú.
+%% note
+Ngưỡng xét nghiệm khác nhau: sách ghi FSH > 30 mIU/mL và E2 < 20 pg/mL; slide theo QĐ 3977/2024 ghi FSH > 40 và E2 < 25. Trang này theo slide mới.

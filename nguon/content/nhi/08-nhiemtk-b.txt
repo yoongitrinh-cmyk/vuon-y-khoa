@@ -1,0 +1,609 @@
+#ID h64
+#GROUP nhiemtk
+#TITLE Co giật ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 64 (tr. 372–382)
+== OVERVIEW
+## Đồng hồ 5 phút
+- Cơn kéo dài **≥ 5 phút** hoặc nhiều cơn liên tiếp không tỉnh giữa cơn: xử trí như **trạng thái động kinh**.
+| Phút | Việc |
+| 0–5 | Nằm nghiêng, hút đàm, **oxy**, **thử đường huyết**, đường truyền |
+| **5–20 (bước 1)** | **Benzodiazepine**: diazepam 0,2–0,3 mg/kg tĩnh mạch; **chưa có đường truyền**: diazepam hậu môn 0,5 mg/kg, **midazolam** mũi 0,2 / má 0,5 mg/kg. Lặp lại **một lần** |
+| **20–40 (bước 2)** | **Levetiracetam** 40–60 mg/kg, **fosphenytoin/phenytoin 20 mg/kg**, **valproate** 20–40 mg/kg, hoặc **phenobarbital 15–20 mg/kg** (ưu tiên **sơ sinh**) |
+| **> 40–60 (bước 3)** | **Midazolam truyền**, propofol, thiopental, ketamine – **đặt nội khí quản**, điện não |
+## Tìm nguyên nhân **sửa được ngay**
+- **Hạ đường huyết** (< 60 mg/dL): dextrose 10% **2–5 mL/kg** (sơ sinh 2 mL/kg).
+- **Hạ natri** (< 120–125 có triệu chứng): **NaCl 3% 3–5 mL/kg**. **Hạ calci**: calci gluconate 10% 1–2 mL/kg chậm. Hạ magie.
+- **< 18 tháng, không rõ nguyên nhân, kháng thuốc**: **pyridoxine (B6) 50–100 mg** tĩnh mạch.
+| Tuổi | Nguyên nhân hay gặp |
+| Sơ sinh | Ngạt, xuất huyết não, hạ đường, hạ calci, nhiễm trùng, chuyển hóa |
+| 6 tháng – 5 tuổi | **Sốt co giật**, viêm màng não, viêm não, rối loạn điện giải |
+| Lớn | Động kinh, chấn thương, ngộ độc, u, tăng huyết áp |
+## Có phải co giật không?
+- **Ngất**: đứng lâu, tối sầm, xanh, tỉnh ngay. **Cơn khóc nín thở**: 6 tháng – 5 tuổi, **luôn có khóc, tức giận trước**, tím rồi ngất → trấn an, thử sắt. **Cơn giả**: nhắm mắt chặt, không tím, không cắn lưỡi.
+- Cơn run ở sơ sinh: **giữ chi thì ngưng**; co giật thì không ngưng.
+## Khi nào chụp, khi nào chọc dò?
+- **CT/MRI**: dấu khu trú, chấn thương, tăng áp lực sọ, không tỉnh lại. **Chọc dò**: sốt + dấu màng não, < 12 tháng, dùng kháng sinh trước đó.
+- Phenytoin: truyền **≤ 1 mg/kg/phút**, theo dõi ECG; **không pha glucose**.
+- **Valproate**: tránh < 2 tuổi, bệnh gan, bệnh chuyển hóa.
+>> "**Thở – Đường – Ben** (zodiazepine)" trong 5 phút đầu.
+!! **Đừng nhét muỗng** vào miệng trẻ đang co giật.
+== CORE
+- ≥ 5 phút: trạng thái động kinh.
+- **Oxy, đường huyết** trước.
+- Bước 1: **benzodiazepine**, tối đa 2 liều.
+- Bước 2: levetiracetam, phenytoin, valproate, phenobarbital.
+- Bước 3: midazolam truyền, nội khí quản.
+- Sơ sinh: **phenobarbital**.
+- Không đường truyền: midazolam mũi, diazepam hậu môn.
+- Natri thấp: **NaCl 3%**.
+- < 18 tháng kháng thuốc: **B6**.
+- Khóc rồi tím rồi ngất: cơn khóc nín thở.
+!! Bẫy thi: cho benzodiazepine **quá 2 liều** gây ngưng thở mà không cắt được cơn.
+== Q
+?P3
+Bé 3 tuổi 14 kg co giật toàn thân 7 phút, chưa lấy được đường truyền. Đường huyết 96. Thuốc nên dùng ngay?
++ Midazolam nhỏ mũi hoặc diazepam hậu môn :: Không chờ đường truyền.
+- Phenytoin truyền tĩnh mạch 20 mg/kg :: Là bước 2, cần đường truyền.
+- Propofol bơm chậm tĩnh mạch, nằm đầu cao :: Bước 3, cần nội khí quản.
+- Paracetamol đặt hậu môn rồi chờ cơn tự hết :: Không cắt cơn.
+! Không có ven thì có mũi.
+?P4
+Bé 5 tuổi trạng thái động kinh, đã diazepam tĩnh mạch 2 lần đúng liều, vẫn co giật phút thứ 22. Không bệnh gan. Bước tiếp?
++ Levetiracetam hoặc phenytoin tĩnh mạch :: Chuyển bước 2.
+- Diazepam thêm hai liều nữa cho mạnh :: Ngưng thở, không hiệu quả.
+- Magie sulfate tiêm bắp hai bên mông :: Dành cho sản giật.
+- Chụp MRI não ngay khi còn đang giật :: Cắt cơn trước.
+! Hai liều ben không được: đổi nhóm.
+?P5
+Bé 5 tháng co giật, mẹ pha sữa rất loãng vì hết tiền. Na 114 mmol/L, đường huyết 90, thân nhiệt 36,1 °C. Đã midazolam 1 lần, còn giật. Thuốc cắt cơn đúng nguyên nhân?
++ NaCl 3% 3–5 mL/kg :: Hạ natri do ngộ độc nước.
+- Phenobarbital 20 mg/kg :: Không sửa nguyên nhân.
+- Glucose 5% 20 mL/kg :: Hạ natri nặng thêm.
+- Calci gluconate 2 mL/kg :: Calci không được nêu thấp.
+! Sữa loãng, natri 114: muối ưu trương.
+?P4
+Bé 14 tháng bị lấy đồ chơi, khóc thét rồi nín, tím môi, mềm người 20 giây, tỉnh lại bình thường. Đã 4 lần, lần nào cũng sau khi khóc. Hb 9,4. Xử trí?
++ Trấn an, dặn an toàn, bù sắt :: Cơn khóc nín thở, thiếu sắt làm nặng.
+- Phenobarbital hằng ngày trong 2 năm :: Không phải động kinh.
+- Đặt máy tạo nhịp tim ngay lập tức :: Quá mức.
+- Truyền máu vì Hb thấp gây co giật :: Chỉ cần sắt.
+! Khóc – tím – mềm: cơn giận, không phải động kinh.
+?P5
+Bé 4 tháng co giật nhiều lần mỗi ngày từ tuần thứ 2 sau sinh, kháng phenobarbital, phenytoin, levetiracetam. Không sốt, MRI và chuyển hóa cơ bản bình thường. Nên thử?
++ Pyridoxine tĩnh mạch dưới theo dõi điện não :: Động kinh lệ thuộc B6 kháng thuốc.
+- Valproate liều cao đường uống mỗi 8 giờ :: Tránh ở nhũ nhi, nguy cơ suy gan.
+- Ngưng hết thuốc và quan sát thêm một tháng :: Não đang bị hại.
+- Phẫu thuật cắt bán cầu não trong tuần này :: Chưa thử điều trị đơn giản.
+! Dưới 18 tháng, lì thuốc: cho B6.
+?E5.3T
+Mốc thời gian để xử trí một cơn co giật như trạng thái động kinh?
++ 5 phút :: Cơn khó tự hết sau mốc này.
+- 1 phút :: Đa số cơn vẫn tự hết.
+- 15 phút :: Mốc phân loại sốt co giật phức tạp.
+- 30 phút :: Mốc cũ, đã hại não.
+! Năm phút.
+?E6.4
+Trẻ sơ sinh 2 ngày tuổi co giật do ngạt. Đường huyết, calci bình thường. Thuốc đầu tay?
++ Phenobarbital 20 mg/kg :: Lựa chọn đầu ở sơ sinh.
+- Valproate 40 mg/kg :: Chống chỉ định.
+- Carbamazepine uống :: Quá chậm.
+- Ethosuximide uống :: Dành cho cơn vắng.
+! Sơ sinh: "pheno" trước.
+?E1.4
+Bé 9 tháng ăn chay cùng mẹ, ít ra nắng, co giật không sốt, giữa các cơn tỉnh. Calci 5,9 mg/dL, phospho thấp, phosphatase kiềm rất cao. Điều trị cấp?
++ Calci gluconate tĩnh mạch chậm, sau đó vitamin D :: Hạ calci do còi xương.
+- Vitamin D liều cao đơn thuần, khỏi cần dùng calci :: Quá chậm trong cơn.
+- NaCl 3% bơm nhanh rồi thêm acetazolamide uống :: Natri không thấp.
+- Phenytoin duy trì suốt đời, khỏi đo lại calci máu :: Bỏ nguyên nhân.
+! Calci thấp: bù chậm, nhìn tim.
+?E2.5
+Bé 8 tuổi được cho là "co giật kháng trị": cơn 15 phút, mắt nhắm chặt, lắc đầu qua lại, chống lại khi vạch mắt, SpO₂ 99%, không tím, không cắn lưỡi, điện não trong cơn bình thường. Đã chuẩn bị đặt nội khí quản. Nên?
++ Dừng thêm thuốc, trấn an, hội chẩn tâm lý :: Cơn không do động kinh.
+- Đặt nội khí quản và truyền midazolam ngay :: Gây hại không cần thiết.
+- Thêm phenytoin và phenobarbital cùng lúc :: Độc tính.
+- Mắng trẻ vì giả vờ để trẻ sợ mà dừng lại :: Trẻ không cố ý, gây tổn thương.
+! Mắt nhắm chặt, điện não yên: đừng thêm thuốc.
+
+#ID h65
+#GROUP nhiemtk
+#TITLE Sốt co giật
+#PNT Nhi khoa PNT tập 2, bài 65 (tr. 383–390)
+== OVERVIEW
+## Định nghĩa
+- Co giật kèm **sốt ≥ 38 °C**, trẻ **6 tháng – 5 (6) tuổi** (đỉnh 12–18 tháng), **không nhiễm trùng thần kinh**, không rối loạn chuyển hóa, **chưa từng co giật không sốt**. Gặp 2–5% trẻ (châu Á 5–10%).
+| | **Đơn giản** (70%) | **Phức tạp** (25%) |
+| Kiểu | **Toàn thể** | **Cục bộ** |
+| Thời gian | **< 15 phút** | ≥ 15 phút |
+| Trong 24 giờ | **1 cơn** | ≥ 2 cơn |
+| Sau cơn | Tỉnh nhanh (< 1 giờ) | Có thể yếu liệt Todd |
+- **≥ 30 phút**: trạng thái động kinh do sốt (5%).
+## Cần làm gì?
+- **Tìm nguyên nhân sốt** là việc chính: viêm tai, họng, HHV-6, cúm, nhiễm trùng tiểu.
+- **Đơn giản**: **không cần** thường quy điện não, CT, MRI, điện giải.
+- **Chọc dò tủy sống** khi: **dấu màng não**, tri giác không hồi phục, **6–12 tháng chưa tiêm Hib, phế cầu**, **đã dùng kháng sinh**, phức tạp nghi viêm màng não.
+- **MRI**: cục bộ, kéo dài, hồi phục chậm, chậm phát triển.
+- **Dấu đỏ**: < 6 tháng hoặc > 5–6 tuổi, thóp phồng, cổ gượng, ói vọt, lơ mơ > 1 giờ.
+## Xử trí
+- Đang giật > 5 phút: benzodiazepine như bài co giật. **Hạ sốt giúp dễ chịu, không ngừa được cơn sau**.
+- **Không dùng thuốc chống động kinh dự phòng** thường quy. Diazepam từng đợt khi sốt: chỉ xét khi cơn kéo dài, tái phát nhiều, gia đình quá lo.
+## Tiên lượng – điều phụ huynh cần nghe
+- **Tái phát khoảng 1/3**. Yếu tố: **< 18 tháng**, **gia đình** sốt co giật, **sốt thấp lúc giật**, **sốt chưa tới 1 giờ**. 0 yếu tố ≈ 14%, 4 yếu tố ≈ 75%.
+- **Động kinh về sau**: đơn giản **≈ 1%** (gần như trẻ khác); phức tạp, chậm phát triển, gia đình động kinh: 5–10%.
+- **Không gây chậm trí tuệ, không gây chết não**.
+- Tái phát trạng thái động kinh do sốt, nửa người, trước 1 tuổi, sau vắc-xin hoặc tắm nước nóng: nghĩ **hội chứng Dravet (SCN1A)** – **tránh carbamazepine, phenytoin, lamotrigine**.
+>> Đơn giản là "**một – dưới mười lăm – toàn thân**".
+!! Trẻ **6–12 tháng** đang uống kháng sinh mà co giật: chọc dò.
+== CORE
+- 6 tháng – 5 tuổi, sốt, không nhiễm trùng thần kinh.
+- Đơn giản: **toàn thể, < 15 phút, 1 cơn/24 giờ**.
+- Đơn giản: **không điện não, không CT**.
+- Việc chính: **tìm ổ sốt**.
+- Chọc dò: dấu màng não, < 12 tháng chưa tiêm, đã kháng sinh.
+- Tái phát 1/3.
+- Động kinh về sau ≈ **1%**.
+- Hạ sốt không ngừa tái phát.
+- Không dự phòng thuốc thường quy.
+- Nặng, trước 1 tuổi, tái diễn: Dravet.
+!! Bẫy thi: tái phát sốt co giật ≠ **động kinh**.
+== Q
+?P3
+Bé 18 tháng sốt 39,6 °C do viêm họng, co giật toàn thân 3 phút, tỉnh sau 10 phút, chơi lại. Tiêm chủng đủ, cổ mềm. Xét nghiệm cần làm thêm?
++ Không cần điện não, CT hay chọc dò :: Sốt co giật đơn giản.
+- Điện não đồ trong vòng 24 giờ đầu :: Không dự đoán được gì.
+- CT sọ không cản quang ngay lúc này :: Nhiễm tia vô ích.
+- Chọc dò tủy sống cho mọi trường hợp :: Không có chỉ định.
+! Một – ngắn – toàn thân: tìm ổ sốt thôi.
+?P4
+Bé 9 tháng chưa tiêm Hib, phế cầu, uống amoxicillin 3 ngày vì viêm tai. Nay sốt 39 °C, co giật toàn thân 4 phút, còn quấy, cổ mềm. Việc cần làm?
++ Chọc dò tủy sống :: Dưới 12 tháng, chưa tiêm, đã dùng kháng sinh che dấu.
+- Cho về với thuốc hạ sốt :: Có thể bỏ sót viêm màng não.
+- Điện não đồ rồi quyết định :: Không loại được viêm màng não.
+- Valproate phòng ngừa 1 năm :: Không có chỉ định.
+! Kháng sinh che mắt: hãy nhìn dịch.
+?P5
+Mẹ bé 14 tháng vừa sốt co giật đơn giản hỏi: "Cháu có bị động kinh, có bị đần không?" Bé phát triển bình thường, bố từng sốt co giật. Trả lời đúng nhất?
++ Động kinh khoảng 1%, trí tuệ không ảnh hưởng, có thể tái phát :: Tái phát 1/3 hoặc hơn vì có gia đình.
+- Chắc chắn sẽ động kinh nên phải uống thuốc phòng trong nhiều năm :: Sai, gây hại.
+- Trí tuệ sẽ giảm dần sau mỗi cơn nên phải ngăn sốt bằng mọi giá :: Không đúng.
+- Sẽ không bao giờ tái phát nếu cho hạ sốt mỗi 4 giờ lúc bé bệnh :: Hạ sốt không ngừa được.
+! Tái phát thì có, động kinh thì hiếm.
+?P4
+Bé 2 tuổi sốt, co giật tay chân trái 25 phút, sau cơn yếu nửa người trái 1 giờ, vẫn ngủ gà. Phân loại và bước tiếp?
++ Phức tạp; nhập viện, MRI, xét chọc dò :: Cục bộ, > 15 phút, hồi phục chậm.
+- Đơn giản; cho về và hẹn tuần sau khám lại :: Có đủ dấu phức tạp.
+- Động kinh; carbamazepine suốt đời từ hôm nay :: Chưa đủ căn cứ.
+- Cơn khóc nín thở; trấn an gia đình là đủ :: Không có khóc trước, có liệt.
+! Một bên, lâu, chưa tỉnh: nhìn não.
+?P5
+Bé 11 tháng: lúc 5 tháng trạng thái động kinh do sốt nhẹ 38 °C sau tiêm ngừa, sau đó 4 lần co giật nửa người khi tắm nước ấm. Dùng carbamazepine thì nhiều cơn hơn. Chẩn đoán cần xác định?
++ Hội chứng Dravet, xét nghiệm gen SCN1A :: Thuốc chẹn kênh natri làm nặng.
+- Sốt co giật đơn giản, ngưng mọi thuốc :: Cơn kéo dài, nửa người, tái diễn.
+- Dị ứng vắc-xin, không tiêm chủng nữa :: Vắc-xin chỉ là yếu tố khởi phát.
+- Viêm màng não tái phát, kháng sinh dài :: Không có bằng chứng.
+! Nước ấm, nửa người, càng thuốc càng giật: Dravet.
+?E3.3T
+Tiêu chuẩn nào làm sốt co giật trở thành "phức tạp"?
++ Tái phát hai cơn trong 24 giờ :: Hoặc ≥ 15 phút, hoặc cục bộ.
+- Nhiệt độ trên 40 °C :: Không phải tiêu chuẩn.
+- Trẻ 13 tháng tuổi :: Tuổi điển hình.
+- Cơn toàn thể 4 phút :: Đơn giản.
+! Lâu, lặp lại, lệch bên.
+?E4.4
+Yếu tố nào làm tăng nguy cơ tái phát sốt co giật?
++ Cơn đầu lúc 10 tháng, sốt chỉ 38,2 °C :: < 18 tháng và sốt thấp lúc giật.
+- Cơn đầu lúc 4 tuổi, sốt 40,5 °C :: Nguy cơ thấp hơn.
+- Bé gái, không có ai trong nhà từng bị :: Không tăng nguy cơ.
+- Đã sốt cao hơn hai ngày trước khi co giật :: Sốt lâu mới giật: ít tái phát hơn.
+! Nhỏ tuổi, sốt nhẹ đã giật: dễ bị lại.
+?E5.4
+Ba của bé 2 tuổi từng sốt co giật hỏi cách ngừa cơn sau. Lời khuyên dựa trên bằng chứng?
++ Biết xử trí khi có cơn, gọi cấp cứu nếu quá 5 phút :: Không có thuốc dự phòng thường quy.
+- Uống paracetamol và ibuprofen luân phiên mỗi 3 giờ :: Không giảm tái phát.
+- Uống phenobarbital mỗi ngày cho đến khi đủ 6 tuổi :: Ảnh hưởng nhận thức.
+- Không cho tiêm vắc-xin nữa vì vắc-xin gây sốt :: Bệnh thật nguy hiểm hơn.
+! Dạy tay ba mẹ, không ép miệng con.
+?E6.5
+Bé 7 tuổi khỏe, sốt 38,5 °C, co giật toàn thân 4 phút. Đồng nghiệp ghi "sốt co giật đơn giản". Điểm không ổn?
++ Tuổi ngoài khoảng 6 tháng – 5 tuổi, phải tìm nguyên nhân khác :: Nghĩ viêm não, động kinh, chuyển hóa.
+- Không có gì sai vì cơn toàn thể, ngắn dưới 15 phút :: Bỏ qua tiêu chuẩn tuổi.
+- Sai vì nhiệt độ phải trên 40 °C mới gọi là sốt co giật :: Chỉ cần ≥ 38 °C.
+- Sai vì sốt co giật chỉ xảy ra ở bé trai có tiền sử gia đình :: Không đúng.
+! Lớn quá tuổi thì tên gọi không còn đúng.
+
+#ID h66
+#GROUP nhiemtk
+#TITLE Động kinh ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 66 (tr. 391–408)
+== OVERVIEW
+## Khi nào gọi là động kinh (ILAE)?
+- **≥ 2 cơn không yếu tố kích gợi, cách nhau > 24 giờ**; hoặc 1 cơn + nguy cơ tái phát **≥ 60%**; hoặc đã xác định **hội chứng động kinh**. Chẩn đoán chủ yếu bằng **lời kể, video**; điện não bình thường **không loại trừ**.
+## Hội chứng theo tuổi
+| Hội chứng | Dấu ấn | Điện não | Thuốc |
+| **Co thắt nhũ nhi (West)** | **3–12 tháng, gập người từng chùm** lúc thức dậy, **thoái lui** | **Hypsarrhythmia** | **ACTH/prednisolone; vigabatrin** (xơ củ) – **khẩn** |
+| **Cơn vắng thể nhỏ** | 4–10 tuổi, **ngừng vài giây**, thở nhanh gợi cơn | **3 Hz** gai sóng | **Ethosuximide**, valproate |
+| **Trung tâm – thái dương lành tính** (Rolando) | 3–13 tuổi, **trong ngủ**, giật một bên mặt, ú ớ | Gai trung tâm thái dương | Thường **không cần thuốc** |
+| **Giật cơ thiếu niên** | 12–18 tuổi, **rơi đồ buổi sáng**, thiếu ngủ | 4–6 Hz đa gai | Valproate, **levetiracetam** (bé gái); **suốt đời** |
+| **Lennox-Gastaut** | 1–8 tuổi, nhiều loại cơn, té, chậm trí tuệ | 1,5–2,5 Hz | Kháng thuốc |
+## Chọn thuốc
+- **Toàn thể**: valproate, levetiracetam, lamotrigine. **Cục bộ**: **oxcarbazepine/carbamazepine**, levetiracetam.
+- **Carbamazepine, phenytoin làm nặng cơn vắng, giật cơ**.
+| Thuốc | Độc tính |
+| **Valproate** | **Suy gan (< 2 tuổi)**, viêm tụy, **quái thai** |
+| Carbamazepine | Hạ natri, **SJS – HLA-B*15:02** (người châu Á) |
+| Lamotrigine | SJS nếu tăng nhanh |
+| Levetiracetam | Cáu gắt |
+| Topiramate | Sỏi thận, giảm mồ hôi |
+| Vigabatrin | Thu hẹp thị trường |
+- **Một thuốc, liều thấp tăng dần**. Ngưng sau **≥ 2 năm** hết cơn, giảm từ từ.
+- **Kháng trị**: thất bại **2 thuốc** đúng, đủ → đánh giá **phẫu thuật, chế độ ăn sinh ceton**.
+## Sống cùng động kinh
+- Ngủ đủ, không bỏ thuốc; **tắm vòi thay bồn, bơi có người kèm**, không leo cao; đi học bình thường.
+>> West "**gập**", vắng "**ngưng**", Rolando "**ngủ**", JME "**sáng rơi chén**".
+!! Nhũ nhi **gập người từng chùm**: điện não trong vài ngày, đừng nhầm với đau bụng hay giật mình.
+== CORE
+- ≥ 2 cơn không kích gợi, > 24 giờ.
+- West: **hypsarrhythmia, ACTH**; cấp cứu phát triển.
+- Cơn vắng: **3 Hz, ethosuximide**.
+- Rolando: ngủ, tự hết, có thể không thuốc.
+- JME: buổi sáng, valproate/levetiracetam.
+- Carbamazepine **làm nặng cơn vắng**.
+- Trước carbamazepine: thử **HLA-B*15:02**.
+- Valproate tránh < 2 tuổi và bé gái tuổi sinh đẻ.
+- Kháng 2 thuốc: phẫu thuật, ăn sinh ceton.
+- Ngưng sau ≥ 2 năm hết cơn.
+!! Bẫy thi: "**học kém, hay mơ màng**" nhiều lần/ngày, thở nhanh thì xuất hiện: **cơn vắng**.
+== Q
+?P3
+Bé gái 7 tuổi cô giáo báo hay "đứng hình" 5–10 giây, chớp mắt, rồi làm tiếp như không có gì, hàng chục lần/ngày. Cho thở nhanh 3 phút thì xuất hiện cơn. Thuốc đầu tay?
++ Ethosuximide :: Cơn vắng, điện não 3 Hz.
+- Carbamazepine :: Làm nặng cơn vắng.
+- Phenytoin :: Làm nặng cơn vắng.
+- Vigabatrin :: Dành cho co thắt nhũ nhi.
+! Đứng hình: "etho".
+?P4
+Bé 6 tháng 2 tuần nay hay gập đầu, dang tay từng chùm 10–20 cái lúc mới dậy, không còn cười, không lật nữa. Da có mảng giảm sắc tố hình lá. Điện não: hypsarrhythmia. Thuốc ưu tiên trong bệnh nền này?
++ Vigabatrin :: Co thắt nhũ nhi do xơ cứng củ.
+- Simethicone và theo dõi :: Nhầm với đau bụng, não thoái lui.
+- Phenytoin liều duy trì :: Không hiệu quả.
+- Ethosuximide mỗi ngày :: Dành cho cơn vắng.
+! Gập từng chùm và lá trắng: vigabatrin gấp.
+?P5
+Bé gái 15 tuổi co giật toàn thân lần đầu sáng sớm sau đêm thức khuya. Hỏi kỹ: cả năm nay sáng hay giật tay, rơi bàn chải. Điện não đa gai sóng 4–6 Hz. Chọn thuốc và lưu ý?
++ Levetiracetam, ngủ đủ, điều trị lâu dài :: Giật cơ thiếu niên; tránh valproate vì quái thai.
+- Carbamazepine, ngưng sau sáu tháng hết cơn :: Làm nặng giật cơ, hay tái phát.
+- Valproate liều cao, không cần tư vấn thêm gì :: Bé gái sắp tuổi sinh đẻ.
+- Không điều trị vì mới chỉ có một cơn co giật :: Đã xác định hội chứng, đã có nhiều cơn giật cơ.
+! Sáng rơi bàn chải: JME.
+?P4
+Bé trai 8 tuổi khỏe, học tốt, 3 cơn trong 1 năm: đang ngủ, méo một bên miệng, chảy nước miếng, ú ớ 1 phút, vẫn hiểu lời. Điện não gai vùng trung tâm – thái dương. Tư vấn?
++ Động kinh tự giới hạn, thường hết lúc dậy thì :: Có thể chưa cần thuốc.
+- Cần phẫu thuật cắt thùy thái dương trong năm :: Không có chỉ định.
+- Sẽ chậm trí tuệ và phải uống thuốc suốt đời :: Tiên lượng rất tốt.
+- Do bé gặp ác mộng, không liên quan đến não :: Điện não điển hình.
+! Méo miệng lúc ngủ, học vẫn giỏi: Rolando.
+?P5
+Bé 9 tuổi người Việt mới được kê carbamazepine 12 ngày: sốt, loét miệng, mắt đỏ, da đỏ đau và trợt. Điều đáng lẽ nên làm trước khi kê?
++ Xét nghiệm HLA-B*15:02 :: Allele hay gặp ở người Đông Nam Á, nguy cơ SJS/TEN.
+- Đo nồng độ vitamin B6 :: Không dự đoán được SJS.
+- Test da với thuốc ở cẳng tay :: Không có giá trị phòng ngừa.
+- Cho kèm kháng histamine :: Không ngừa SJS.
+! Người Việt + carbamazepine: hỏi B*15:02.
+?E1.3T
+Hình ảnh điện não đặc trưng của hội chứng West?
++ Hypsarrhythmia :: Hỗn loạn, biên độ cao.
+- Gai sóng 3 Hz :: Cơn vắng.
+- Gai trung tâm – thái dương :: Rolando.
+- Đa gai sóng 4–6 Hz :: Giật cơ thiếu niên.
+! West – hyps.
+?E2.4
+Bé 6 tuổi động kinh cục bộ, đã thất bại lần lượt oxcarbazepine rồi levetiracetam đủ liều, đúng loại. MRI: loạn sản vỏ não khu trú thùy trán phải. Bước hợp lý nhất?
++ Đánh giá phẫu thuật động kinh sớm :: Kháng trị, có sang thương khu trú cắt được.
+- Thử tiếp lần lượt năm loại thuốc khác nữa :: Khả năng hết cơn < 5% mỗi thuốc.
+- Ngưng hết thuốc vì không có hiệu quả nào :: Nguy cơ trạng thái động kinh.
+- Chờ đến tuổi trưởng thành rồi mới tính tiếp :: Hại phát triển não.
+! Hai thuốc thua, có đích để cắt: hỏi phẫu thuật.
+?E3.5
+Bé 10 tháng nghi bệnh ty thể, men gan tăng, động kinh. Thuốc nào phải tránh và vì sao?
++ Valproate, vì có thể gây suy gan cấp chết người :: Nhất là đột biến POLG, dưới 2 tuổi.
+- Levetiracetam, vì có thể gây sỏi thận hai bên :: Đó là topiramate.
+- Clobazam, vì gây hẹp thị trường không hồi phục :: Đó là vigabatrin.
+- Pyridoxine, vì gây hội chứng Stevens – Johnson :: Không đúng.
+! Nhỏ tuổi, bệnh gan, bệnh ty thể: không valproate.
+
+#ID h67
+#GROUP nhiemtk
+#TITLE Hội chứng Guillain-Barré
+#PNT Nhi khoa PNT tập 2, bài 67 (tr. 409–422)
+== OVERVIEW
+## Yếu từ dưới lên
+- 1–4 (–6) tuần sau **tiêu chảy do Campylobacter**, nhiễm trùng hô hấp, CMV, EBV, Zika. Kháng thể tấn công **myelin** (thể **AIDP** 80%) hoặc **sợi trục** (AMAN, AMSAN – nặng hơn).
+- **Yếu đối xứng, tiến triển từ chân lên, mất phản xạ gân cơ**, **đau lưng, đau chân** (trẻ nhỏ: không chịu đi, quấy), cảm giác rối loạn nhẹ, **cơ vòng bình thường**, **không sốt lúc yếu**.
+- **Liệt mặt hai bên**, nuốt khó. **Thần kinh thực vật**: mạch, huyết áp dao động, loạn nhịp. **Suy hô hấp 12–30%**.
+- **Miller Fisher**: **liệt vận nhãn – thất điều – mất phản xạ**; anti-GQ1b.
+## Xét nghiệm
+- **Dịch não tủy: phân ly đạm – tế bào** (đạm cao, tế bào < 10), rõ từ **tuần 2**; **tuần đầu 1/3 còn bình thường**. **Tế bào > 50**: nghĩ bệnh khác (HIV, Lyme, bại liệt).
+- Điện cơ: dẫn truyền chậm, block. MRI tủy: loại chèn ép; rễ bắt thuốc.
+| Phân biệt | Khác ở điểm |
+| **Viêm tủy cắt ngang** | **Mức cảm giác, bí tiểu**, sau đó tăng phản xạ |
+| **Bại liệt, EV-D68/A71** | Sốt, **không đối xứng**, tế bào dịch tăng |
+| Nhược cơ | Phản xạ còn, thay đổi trong ngày, mắt |
+| Ngộ độc botulinum | **Liệt từ trên xuống**, đồng tử giãn, mật ong |
+| Hạ kali, viêm cơ cấp | Kali thấp; CK rất cao, đau bắp chân, phản xạ còn |
+## Điều trị
+- Nhập viện mọi ca; **đo dung tích sống, đếm số một hơi, khả năng ho nuốt** mỗi 4–6 giờ.
+- **Đặt nội khí quản khi**: dung tích sống **< 12–15 mL/kg**, PaCO₂ > 48–50, SpO₂ giảm, liệt hầu họng nặng. **Đừng chờ SpO₂ tụt**. **Tránh succinylcholine** (tăng kali).
+- **IVIG 0,4 g/kg/ngày × 5 ngày** (hoặc 1 g/kg × 2 ngày) **hoặc** thay huyết tương; tốt nhất trong 2 tuần đầu, khi **không tự đi được** hoặc tiến triển nhanh. **Corticoid không có lợi**.
+- Giảm đau (gabapentin), ngừa huyết khối, tập vật lý trị liệu.
+## Tiên lượng
+- Nặng nhất ở tuần 2–4, rồi đứng yên, rồi hồi phục. Trẻ em **85–95% đi lại được** sau 6–12 tháng. **> 8 tuần hoặc tái phát ≥ 3 lần**: nghĩ **CIDP** (dùng corticoid được).
+>> "**Từ chân lên – mất phản xạ – đạm cao tế bào thấp**."
+!! Trẻ yếu chân mà **không đếm được tới 10 trong một hơi**: hồi sức.
+== CORE
+- Sau **Campylobacter**, 1–4 tuần.
+- Yếu **đối xứng, đi lên, mất phản xạ**.
+- **Phân ly đạm – tế bào** (tuần 2).
+- Cơ vòng, tri giác bình thường.
+- Theo dõi **dung tích sống**.
+- **IVIG hoặc thay huyết tương**; không corticoid.
+- Thần kinh thực vật: loạn nhịp.
+- Mức cảm giác, bí tiểu: viêm tủy.
+- Miller Fisher: mắt – thất điều – mất phản xạ.
+- > 8 tuần: CIDP.
+!! Bẫy thi: dịch não tủy **bình thường ngày thứ 3** không loại trừ.
+== Q
+?P3
+Bé 8 tuổi tiêu chảy 2 tuần trước, nay yếu hai chân 3 ngày lan lên tay, đau lưng, mất phản xạ gối gót, không sốt, tiểu bình thường. Dịch não tủy ngày 3 bình thường. Chẩn đoán?
++ Hội chứng Guillain-Barré :: Dịch có thể bình thường trong tuần đầu.
+- Viêm tủy cắt ngang :: Có mức cảm giác, bí tiểu.
+- Bại liệt cấp :: Sốt, không đối xứng.
+- Nhược cơ toàn thân :: Còn phản xạ, thay đổi trong ngày.
+! Đi lên, mất phản xạ: GBS dù dịch còn đẹp.
+?P4
+Bé 10 tuổi 30 kg GBS, nay nói nhỏ, đếm một hơi chỉ tới 7, nuốt sặc, dung tích sống 330 mL, SpO₂ 97%. Quyết định?
++ Đặt nội khí quản chủ động :: Dung tích sống 11 mL/kg, liệt hầu họng.
+- Oxy qua mũi, đo lại vào sáng mai :: SpO₂ tụt là quá trễ.
+- Prednisone liều cao tĩnh mạch :: Không có lợi trong GBS.
+- Cho ăn đặc để dễ nuốt hơn :: Nguy cơ sặc.
+! Dưới 12–15 mL/kg: đừng đợi SpO₂.
+?P5
+Bé 7 tuổi GBS không tự đi được, ngày 5 của bệnh. Gia đình hỏi vì sao không dùng corticoid như bệnh tự miễn khác. Trả lời và điều trị đúng?
++ Corticoid không giúp hồi phục; dùng IVIG hoặc thay huyết tương :: Bằng chứng thử nghiệm lâm sàng.
+- Corticoid là thuốc chính nhưng phải chờ hết nhiễm trùng mới dùng :: Sai.
+- Dùng cả IVIG rồi thay huyết tương ngay sau đó để tăng hiệu quả :: Thay huyết tương sẽ lấy mất IVIG.
+- Không cần điều trị gì vì tất cả trẻ em đều tự khỏi trong 1 tuần :: Có thể suy hô hấp.
+! Một trong hai: IVIG hoặc lọc, không steroid.
+?P4
+Bé 6 tuổi nhìn đôi, đi loạng choạng, mất phản xạ gân cơ, sức cơ tay chân gần bình thường, 10 ngày sau viêm họng. Kháng thể phù hợp?
++ Anti-GQ1b :: Hội chứng Miller Fisher.
+- Anti-AChR :: Nhược cơ, còn phản xạ.
+- Anti-NMDA :: Viêm não tự miễn.
+- Anti-aquaporin 4 :: Viêm tủy thị thần kinh.
+! Mắt – loạng choạng – mất phản xạ.
+?P5
+Bé 5 tháng táo bón 4 ngày, bú yếu, khóc nhỏ, sụp mi, đồng tử giãn phản xạ kém, cổ mềm oặt rồi yếu lan xuống tay chân. Bà nội rơ lưỡi bằng mật ong. Điểm nào chống lại GBS nhất?
++ Yếu từ đầu xuống, có táo bón và đồng tử giãn :: Ngộ độc botulinum ở nhũ nhi.
+- Yếu cả hai bên cơ thể, bé không sốt lúc yếu :: Gặp ở cả hai.
+- Trẻ còn nhỏ hơn một tuổi nên không thể yếu cơ :: Không đúng.
+- Khóc nhỏ và bú yếu dần trong vài ngày liền :: Gặp ở cả hai.
+! Mật ong, mắt sụp, đi xuống: botulinum.
+?E4.3T
+Dịch não tủy điển hình của Guillain-Barré ở tuần thứ 2?
++ Đạm 1,8 g/L, 3 bạch cầu, đường bình thường :: Phân ly đạm – tế bào.
+- Đạm 0,3 g/L, 2 bạch cầu, đường bình thường :: Bình thường.
+- Đạm 2,5 g/L, 1.800 neutrophil, đường thấp :: Viêm màng não mủ.
+- Đạm 0,8 g/L, 160 lympho, đường bình thường :: Viêm não, viêm màng não virus.
+! Đạm nhiều, tế bào vắng.
+?E5.4
+Bé 9 tuổi yếu hai chân 2 ngày, bí tiểu, mất cảm giác từ rốn trở xuống, phản xạ ban đầu giảm. Bước cấp cứu?
++ MRI tủy sống ngay :: Mức cảm giác, bí tiểu: bệnh tủy, loại chèn ép.
+- IVIG 5 ngày, khỏi cần chụp phim :: Bỏ sót chèn ép tủy.
+- Điện cơ sau hai tuần theo dõi :: Trễ.
+- Kali uống và cho về nhà nghỉ :: Không có hạ kali.
+! Có đường ranh cảm giác: chụp tủy.
+?E6.5
+Bé 11 tuổi được chẩn đoán GBS, đỡ sau IVIG, nhưng yếu tái phát lần thứ 4 vào tuần 12, vẫn mất phản xạ, đạm dịch não tủy cao. Hướng đổi chẩn đoán và thuốc?
++ CIDP; corticoid hoặc IVIG duy trì :: Tiến triển > 8 tuần, tái phát nhiều lần.
+- GBS nặng; chờ thêm vì sẽ tự hồi phục :: Vượt diễn tiến GBS.
+- Bại liệt sau tiêm chủng; chỉ vật lý trị liệu :: Không đối xứng, một lần.
+- Teo cơ tủy; khởi đầu nusinersen tủy sống :: Bệnh di truyền từ nhỏ, đạm bình thường.
+! GBS không chịu dừng sau 8 tuần: CIDP.
+
+#ID h68
+#GROUP nhiemtk
+#TITLE Teo cơ tủy sống (SMA)
+#PNT Nhi khoa PNT tập 2, bài 68 (tr. 423–435)
+== OVERVIEW
+## Em bé mềm mà ánh mắt rất sáng
+- **Lặn, nhiễm sắc thể 5q13**: **mất đồng hợp exon 7 gen SMN1** (95%) → tế bào sừng trước tủy chết → **yếu cơ, teo cơ, mất phản xạ**, **trí tuệ và cảm giác bình thường**.
+- Người mang gen khoảng **1/40–1/60**. Cả hai mang gen: con **25%** bệnh.
+- **SMN2** là "bản sao dự phòng": **càng nhiều bản, càng nhẹ**.
+| Type | Khởi phát | Vận động cao nhất | Không điều trị |
+| 0 | Trước sinh | Không | Mất sớm |
+| **1 (Werdnig-Hoffmann)** | **< 6 tháng** | **Không ngồi được** | Tử vong hoặc thở máy trước 2 tuổi |
+| **2** | 6–18 tháng | **Ngồi được, không đi được** | Vẹo cột sống, suy hô hấp |
+| **3** | > 18 tháng | **Đi được**, mất dần | Sống gần bình thường |
+| 4 | Người lớn | Đi được | Nhẹ |
+## Nhận ra type 1
+- **Mềm nhũn, nằm tư thế ếch, mất phản xạ, rung giật bó cơ lưỡi**, khóc yếu, **thở bụng (ngực hình chuông)**, cơ hoành còn tốt; mặt tươi, mắt linh hoạt. CK bình thường hoặc tăng nhẹ.
+| Trẻ mềm, phân biệt | Điểm khác |
+| Prader-Willi | Mềm lúc sinh, bú kém, **sau đó béo**, còn phản xạ |
+| Suy giáp, Down | Dấu toàn thân |
+| Loạn dưỡng cơ Duchenne | Trai 3–5 tuổi, **CK rất cao**, bắp chân to, Gowers |
+| Bệnh Pompe | **Tim to**, lưỡi to |
+| Bại não | Phản xạ **tăng** |
+## Chẩn đoán và điều trị: "**thời gian là tế bào vận động**"
+- **Xét nghiệm gen SMN1 ngay**; không cần sinh thiết cơ. Đếm **số bản SMN2** để tiên lượng.
+| Thuốc | Cách dùng |
+| **Nusinersen** | Tiêm vào **tủy sống**, nhắc mỗi 4 tháng |
+| **Risdiplam** | **Uống** mỗi ngày |
+| **Onasemnogene (gen trị liệu)** | Truyền **một lần**, < 2 tuổi; kèm **corticoid**, theo dõi **men gan**, tiểu cầu |
+- **Điều trị trước khi có triệu chứng** cho kết quả tốt nhất → **sàng lọc sơ sinh**.
+- Hỗ trợ: thở không xâm lấn ban đêm, máy ho, nuôi ăn qua mở dạ dày, chỉnh hình, vắc-xin cúm, phế cầu, RSV.
+## Tư vấn
+- Tầm soát người mang gen; sinh thiết gai nhau tuần 10–12 hoặc chọc ối tuần 15–18.
+>> "**Mềm – lưỡi run – mắt sáng – mất phản xạ**" = SMA.
+!! Chậm vài tuần là mất tế bào không lấy lại được: nghi là **gửi gen ngay**.
+== CORE
+- **SMN1**, lặn, 5q.
+- Yếu gốc chi, **mất phản xạ, rung lưỡi**, trí tuệ bình thường.
+- Type 1: không ngồi; 2: ngồi; 3: đi.
+- SMN2 nhiều: nhẹ hơn.
+- Chẩn đoán: **gen**, không sinh thiết.
+- Nusinersen tủy sống, risdiplam uống, gen trị liệu một lần.
+- Càng sớm càng tốt; sàng lọc sơ sinh.
+- Hỗ trợ hô hấp, dinh dưỡng.
+- Con sau: 25%.
+- CK không cao như Duchenne.
+!! Bẫy thi: SMA **còn cảm giác**, **cơ mắt không liệt**.
+== Q
+?P3
+Bé 3 tháng mềm nhũn, nằm như ếch, không giữ được đầu, mất phản xạ gân cơ, lưỡi rung lăn tăn, thở bụng, nhưng mắt nhìn theo linh hoạt và cười. Xét nghiệm đúng?
++ Tìm mất exon 7 gen SMN1 :: Teo cơ tủy sống type 1.
+- Sinh thiết cơ đùi và nhuộm men :: Xâm lấn, không cần.
+- MRI cột sống thắt lưng có thuốc :: Không phải bệnh chèn ép.
+- Kháng thể kháng thụ thể acetylcholine :: Nhược cơ, không rung lưỡi.
+! Lưỡi rung, mắt sáng: SMN1.
+?P4
+Bé 2 tuổi ngồi vững từ 8 tháng nhưng chưa từng đứng hay đi, run tay, mất phản xạ gối, trí tuệ tốt, SMN1 mất exon 7. Phân type?
++ Type 2 :: Ngồi được, không đi được.
+- Type 1 :: Không bao giờ ngồi được.
+- Type 3 :: Đi được một thời gian.
+- Type 0 :: Yếu ngay từ trước sinh.
+! Mốc cao nhất đặt tên type: ngồi là 2.
+?P5
+Sàng lọc sơ sinh: bé 10 ngày tuổi mất đồng hợp SMN1, 2 bản SMN2, khám hoàn toàn bình thường. Gia đình muốn "chờ có triệu chứng hãy chữa". Tư vấn?
++ Điều trị ngay, vì tế bào vận động mất không lấy lại được :: 2 bản SMN2 thường thành type 1.
+- Đồng ý chờ, vì hai bản SMN2 nghĩa là sẽ không phát bệnh :: Khoảng 80% là type 1.
+- Theo dõi mỗi năm một lần, chỉ chữa khi bé không ngồi được :: Quá trễ.
+- Không có thuốc nào hiệu quả, chỉ cần chăm sóc nâng đỡ thôi :: Đã có 3 thuốc.
+! Chữa lúc bé còn đạp khỏe.
+?P4
+Bé 9 tháng SMA type 1, vừa truyền onasemnogene 10 ngày trước, nay mệt, ALT 620, INR bình thường, tiểu cầu 90.000. Hướng xử trí?
++ Tăng và kéo dài corticoid, theo dõi sát :: Phản ứng miễn dịch với vector ở gan.
+- Truyền thêm một liều gen trị liệu nữa :: Chỉ dùng một lần.
+- Ngưng corticoid vì sợ nhiễm trùng gan :: Làm viêm gan nặng hơn.
+- Ghép gan khẩn cấp ngay trong ngày hôm nay :: INR bình thường, chưa có chỉ định.
+! Gen vào, gan kêu: steroid.
+?P5
+Bé trai 5 tuổi đi lạch bạch, đứng dậy phải vịn tay lên đùi, bắp chân to chắc, phản xạ gót còn, CK 14.000. Vì sao không phải SMA type 3?
++ CK rất cao và bắp chân to gợi ý loạn dưỡng cơ Duchenne :: SMA có CK gần bình thường.
+- SMA type 3 luôn khởi phát trước sáu tháng tuổi, không trễ hơn :: Đó là type 1.
+- SMA không bao giờ có dấu vịn tay lên đùi khi đứng dậy :: Có thể gặp vì yếu gốc chi.
+- SMA chỉ có ở bé gái nên bé trai 5 tuổi không thể mắc bệnh :: Lặn nhiễm sắc thể thường.
+! CK mười nghìn: bệnh ở cơ, không ở tủy.
+?E1.3T
+Kiểu di truyền của teo cơ tủy sống 5q?
++ Lặn, nhiễm sắc thể thường :: Cha mẹ mang gen, con 25% bệnh.
+- Trội, nhiễm sắc thể thường :: Không đúng.
+- Lặn liên kết giới tính X :: Đó là Duchenne.
+- Di truyền ty thể theo mẹ :: Không đúng.
+! Hai người khỏe mang gen: một phần tư.
+?E2.4
+Yếu tố di truyền nào giúp tiên lượng độ nặng của SMA?
++ Số bản sao gen SMN2 :: Càng nhiều càng nhẹ.
+- Nhóm máu ABO của mẹ :: Không liên quan.
+- Kích thước mất đoạn dystrophin :: Của Duchenne.
+- Số lần lặp CGG gen FMR1 :: Của hội chứng X dễ gãy.
+! SMN2 là bánh dự phòng.
+?E3.5
+Chị của một thai phụ có con mất vì SMA type 1. Thai phụ 9 tuần, chồng khỏe, không ai trong nhà chồng bị. Kế hoạch tư vấn hợp lý?
++ Xét nghiệm mang gen cho cả hai, cùng mang thì sinh thiết gai nhau :: Tần suất mang gen dân số khoảng 1/50.
+- Trấn an vì bệnh chỉ truyền qua người mẹ có con đã bị bệnh trước đó :: Thai phụ có 50% khả năng mang gen.
+- Đợi sinh xong rồi xét nghiệm bé khi bé có dấu hiệu yếu cơ rõ :: Trễ.
+- Siêu âm 4 chiều đếm cử động thai là đủ loại trừ bệnh teo cơ tủy :: Không nhạy.
+! Tầm soát cả hai người trước tuần 10–12.
+
+#ID h69
+#GROUP nhiemtk
+#TITLE Bệnh miễn dịch của hệ thần kinh trung ương
+#PNT Nhi khoa PNT tập 2, bài 69 (tr. 436–452)
+== OVERVIEW
+## Nhóm hủy myelin mắc phải
+| Bệnh | Tuổi | Lâm sàng | MRI |
+| **ADEM** | **< 10** | **Bệnh não (lơ mơ, kích thích)** + đa ổ, 1–3 tuần sau nhiễm trùng | **Tổn thương lớn > 1–2 cm, bờ mờ**, chất trắng, đồi thị |
+| **Viêm thị thần kinh** | Lớn hơn | **Đau khi liếc mắt**, giảm thị lực, mất màu đỏ | Dây thị bắt thuốc |
+| **Viêm tủy cắt ngang** | Mọi tuổi | **Yếu hai chân, mức cảm giác, bí tiểu** | Sáng trong tủy |
+| **NMOSD** | Thiếu niên | Thị thần kinh + **viêm tủy dài ≥ 3 đốt**, **nấc, ói dai dẳng** | **Anti-AQP4** |
+| **MOGAD** | Trẻ nhỏ | ADEM, viêm thị thần kinh hai bên, tái phát | **Anti-MOG** |
+| **Đa xơ cứng** | > 10–12 | Từng đợt, **không có bệnh não** | Ổ nhỏ quanh não thất, thể chai; dải oligoclonal |
+## Viêm não tự miễn
+- **Anti-NMDAR**: hành vi lạ, mất ngủ → co giật → **loạn động miệng mặt**, mất nói, rối loạn thực vật; **u quái buồng trứng** ở bé gái > 12 tuổi. **Anti-LGI1**: hiếm ở trẻ.
+- **Kháng thể trong dịch não tủy** nhạy hơn huyết thanh.
+## Hội chứng bệnh não do nhiễm trùng khởi phát (ITES)
+- **Bệnh não hoại tử cấp (ANE)**: sau **cúm**, HHV-6, hôn mê trong vài giờ, **tổn thương đồi thị đối xứng hai bên**; tử vong khoảng 28%. Điều trị **sớm**: methylprednisolone, tocilizumab, hồi sức.
+## Điều trị chung khi cấp
+- **Bậc 1**: **methylprednisolone 20–30 mg/kg/ngày (tối đa 1 g) × 3–5 ngày**, rồi prednisone giảm dần 4–6 tuần; **IVIG 2 g/kg** chia 2–5 ngày; **thay huyết tương** khi nặng, không đáp ứng.
+- **Bậc 2**: **rituximab**, cyclophosphamide. Phòng tái phát: NMOSD → rituximab, tocilizumab, satralizumab; MOGAD tái phát → IVIG, MMF.
+- **NMOSD không dùng interferon beta** (làm nặng).
+- Song song: **loại trừ nhiễm trùng** (HSV), hỗ trợ thở, bàng quang, phục hồi chức năng.
+>> ADEM: "**một lần, đa ổ, lơ mơ**". Đa xơ cứng: "**nhiều lần, ổ nhỏ, tỉnh**".
+!! Yếu chân + bí tiểu: **MRI tủy trong vài giờ** để loại chèn ép.
+== CORE
+- ADEM: < 10 tuổi, **có bệnh não**, sau nhiễm trùng.
+- ADEM: ổ lớn, bờ mờ → **methylprednisolone**.
+- MOG: trẻ nhỏ, hay tái phát.
+- AQP4: thị thần kinh + tủy dài, **nấc**.
+- Viêm tủy: mức cảm giác, bí tiểu.
+- Đa xơ cứng: từng đợt, không bệnh não.
+- Anti-NMDAR: hành vi, miệng, co giật.
+- ANE: sau cúm, **đồi thị hai bên**.
+- Bậc 1: steroid, IVIG, thay huyết tương; bậc 2: rituximab.
+- Loại HSV trước, cho acyclovir trong lúc chờ.
+!! Bẫy thi: viêm tủy **≥ 3 đốt sống** gợi NMOSD hoặc MOG, không phải đa xơ cứng.
+== Q
+?P3
+Bé 5 tuổi 2 tuần sau cúm: lơ mơ, đi không vững, yếu nửa người trái. MRI: nhiều ổ lớn 2–3 cm bờ mờ ở chất trắng hai bán cầu và đồi thị. PCR HSV âm. Chẩn đoán?
++ Viêm não tủy lan tỏa cấp (ADEM) :: Có bệnh não, đa ổ lớn sau nhiễm trùng.
+- Đa xơ cứng :: Không có bệnh não, ổ nhỏ, từng đợt.
+- Hội chứng Guillain-Barré :: Bệnh thần kinh ngoại biên.
+- Viêm màng não lao :: Bán cấp, đường thấp.
+! Lơ mơ và nhiều ổ to: ADEM.
+?P4
+Bé gái 13 tuổi mờ mắt trái, đau khi liếc 1 tháng trước. Nay nấc và ói 10 ngày, yếu hai chân, bí tiểu. MRI tủy sáng từ C4 đến T2. Kháng thể cần tìm?
++ Anti-aquaporin 4 :: NMOSD: thị thần kinh, vùng cuối hành não, tủy dài.
+- Anti-GQ1b :: Miller Fisher.
+- Anti-GAD65 :: Đái tháo đường, người cứng.
+- Anti-Jo-1 :: Viêm cơ.
+! Mắt – nấc – tủy dài: AQP4.
+?P5
+Bé gái 12 tuổi viêm thị thần kinh hai mắt và viêm tủy dài, kháng thể anti-AQP4 dương. Bác sĩ định dùng interferon beta "như đa xơ cứng". Góp ý đúng?
++ Không dùng, vì làm NMOSD nặng hơn; chọn rituximab :: Cơ chế do tế bào B và bổ thể.
+- Đồng ý, vì hai bệnh giống nhau và dùng thuốc như nhau :: Điều trị khác hẳn.
+- Không cần thuốc phòng vì NMOSD chỉ xảy ra một lần :: Tái phát nhiều, gây mù, liệt.
+- Dùng prednisone liều cao suốt đời là lựa chọn tốt nhất :: Độc tính lớn, đã có thuốc nhắm đích.
+! AQP4 không ưa interferon.
+?P4
+Bé 7 tuổi yếu hai chân từ sáng, bí tiểu, mất cảm giác đau từ ngang núm vú trở xuống, sốt nhẹ tuần trước. Bước đầu tiên?
++ MRI tủy cấp cứu :: Phải loại áp-xe, máu tụ, u chèn tủy.
+- Methylprednisolone rồi chụp tuần sau :: Có thể bỏ sót áp-xe ngoài màng cứng.
+- Điện cơ và tốc độ dẫn truyền thần kinh :: Không loại chèn ép.
+- Tập vật lý trị liệu và theo dõi ở nhà :: Mất cơ hội cứu tủy.
+! Có đường ranh cảm giác: chụp trong đêm.
+?P5
+Bé 4 tuổi cúm A ngày 2, sốt 40 °C, 6 giờ sau hôn mê, co giật. AST 900, tiểu cầu 88.000, NH₃ bình thường. MRI: tổn thương đồi thị đối xứng hai bên có xuất huyết. Điều trị cần khởi đầu sớm nhất?
++ Methylprednisolone xung, xét tocilizumab, hồi sức :: Bệnh não hoại tử cấp do bão cytokine.
+- Rituximab mỗi tuần trong bốn tuần, chờ kháng thể :: Miễn dịch bẩm sinh, không do kháng thể.
+- Chỉ oseltamivir và hạ sốt, theo dõi thêm ba ngày :: Tiến triển rất nhanh, tử vong cao.
+- Lactulose và hạn chế đạm vì bệnh não do suy gan cấp :: NH₃ bình thường.
+! Cúm, hôn mê vài giờ, đồi thị hai bên: ANE.
+?E4.3T
+Dấu hiệu bắt buộc để chẩn đoán ADEM ở trẻ em?
++ Bệnh não: thay đổi hành vi hoặc tri giác :: Không giải thích bằng sốt.
+- Đau khi liếc mắt :: Gợi viêm thị thần kinh.
+- Dải oligoclonal dịch não tủy :: Gợi đa xơ cứng.
+- Mất phản xạ gân cơ tứ chi :: Gợi Guillain-Barré.
+! E trong ADEM là não.
+?E5.4
+Bé 6 tuổi ADEM đã khỏi, 5 tháng sau viêm thị thần kinh hai bên. Kháng thể nào nhiều khả năng dương?
++ Anti-MOG :: Trẻ nhỏ, ADEM rồi viêm thị thần kinh, hay tái phát.
+- Anti-AQP4 :: Thiếu niên, tủy dài, nấc.
+- Anti-LGI1 :: Người lớn, cơn loạn trương lực mặt – tay.
+- Anti-MuSK :: Nhược cơ.
+! Trẻ nhỏ tái phát: MOG.
+?E6.5
+Bé gái 14 tuổi viêm não anti-NMDAR đã dùng methylprednisolone và IVIG 2 tuần chưa đỡ. Siêu âm có u quái buồng trứng phải 4 cm. Bước ưu tiên?
++ Cắt u, đồng thời bắt đầu rituximab :: Lấy nguồn kháng nguyên và chuyển bậc 2.
+- Lặp lại IVIG mỗi tháng, để u theo dõi đến 18 tuổi :: U còn kích thích kháng thể.
+- Ngưng mọi điều trị miễn dịch vì không có đáp ứng :: Cần leo thang.
+- Chuyển khoa tâm thần, tăng liều thuốc chống loạn thần :: Dễ gây hội chứng ác tính.
+! Còn u thì lửa còn củi.

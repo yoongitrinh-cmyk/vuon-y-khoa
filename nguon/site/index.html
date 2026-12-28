@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Vườn Y khoa</title>
+<meta name="claude:search" content="Trang tự học Nội khoa, Ngoại khoa, Sản Phụ khoa và Nhi khoa bằng tiếng Việt trong một chỗ. Có 184 bài: đọc tổng quan, ôn nhanh 80/20, trắc nghiệm ca lâm sàng có giải thích, thi thử hàng tuần 50 câu trong 50 phút, 80 ca lâm sàng kiểu USMLE Step 2 CK song ngữ Việt Anh. Giao diện pastel như trò chơi: mỗi môn là một ngôi nhà nấm, bài học là bông hoa, học xong được tặng bạn thú, mỗi ngày có hộp quà. Tên gọi khác: web ôn thi y khoa, question bank, medical quiz game.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&family=Nunito:wght@500..800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Tới nội dung chính</a>
+<header id="top">
+  <a class="brand" href="#hom-nay"><span id="logo"></span><b>Vườn Y khoa</b></a>
+  <nav id="menu" aria-label="Menu chính"></nav>
+  <div class="chips">
+    <a href="#tim-kiem" class="chip" id="tim" aria-label="Tìm trong mọi môn"></a>
+    <a href="#tien-do" class="chip" id="chip-streak"></a>
+    <a href="#bo-suu-tap" class="chip" id="chip-drop"></a>
+    <button class="chip" id="snd" type="button" aria-pressed="true"></button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="load"><div id="load-cat"></div><h1>Mèo Bông đang tưới vườn…</h1><p id="load-note">Đang mở sách</p><div class="bar"><i id="load-bar"></i></div></section>
+</main>
+<footer>
+  <p><b>Vườn Y khoa</b> · Bốn môn tóm lược từ giáo trình Trường ĐHYK Phạm Ngọc Thạch. Nội khoa đối chiếu thêm First Aid for the USMLE Step 2 CK, sách Tiếp cận chẩn đoán và Tiếp cận điều trị bệnh nội khoa của Đại học Y Dược TP.HCM. Sản Phụ khoa có thêm slide bài giảng. Câu hỏi do Claude tự biên soạn, kể cả các ca ở mục Quốc tế: viết theo khuôn đề, không lấy từ UWorld hay AMBOSS.</p>
+  <p>Trang dùng để ôn thi, không thay thế phác đồ bệnh viện. Trước khi áp dụng liều thuốc, bạn hãy kiểm tra lại với giáo trình và thầy cô.</p>
+</footer>
+<a id="pill" href="#dang-thi" hidden></a>
+<canvas id="fx" hidden aria-hidden="true"></canvas>
+<div id="say" role="status" aria-live="polite"></div>
+<dialog id="ask"><div id="ask-cat"></div><h2 id="ask-h"></h2><p id="ask-p"></p><div class="row"><button type="button" class="btn ghost" id="ask-no"></button><button type="button" class="btn" id="ask-yes"></button></div></dialog>
+<dialog id="gift"></dialog>
+<!-- du-lieu -->
+<script src="js/mon.js"></script>
+<script src="js/ban-thu.js"></script>
+<script src="js/art.js"></script>
+<script src="js/store.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/chung.js"></script>
+<script src="js/nha.js"></script>
+<script src="js/bai.js"></script>
+<script src="js/luyen.js"></script>
+<script src="js/thi.js"></script>
+<script src="js/quoc-te.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

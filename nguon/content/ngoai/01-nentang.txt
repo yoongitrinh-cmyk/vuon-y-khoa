@@ -1,0 +1,445 @@
+#ID g1
+#GROUP nentang
+#TITLE Nhiễm trùng ngoại khoa và kháng sinh trong phẫu thuật
+#PNT Ngoại khoa điều trị PNT 2023, bài 1 (tr. 14–50)
+== OVERVIEW
+## Vài khái niệm phải phân biệt
+| Tên | Nghĩa |
+| **Nhiễm trùng do phẫu thuật** (SSI) | Do cuộc mổ, theo dõi trong **30 ngày**; nếu có đặt mảnh ghép thì **1 năm** |
+| **Nhiễm trùng ngoại khoa** | Rộng hơn: nhiễm trùng cần mổ, hoặc là hậu quả của mổ (kể cả viêm phổi, nhiễm trùng tiểu sau mổ) |
+| **Sepsis** | Nhiễm trùng + **rối loạn chức năng cơ quan** |
+| **Sốc nhiễm trùng** | Sepsis + tụt huyết áp cần **vận mạch** + **lactate > 2 mmol/L** dù đã bù đủ dịch |
+- **SIRS** khi có ≥ 2: nhiệt độ > 38 hoặc < 36 °C; mạch > 90; thở > 20 (hoặc PaCO2 < 32 mmHg); bạch cầu > 12.000 hoặc < 4.000.
+- SIRS không đồng nghĩa nhiễm trùng: đa thương, bỏng, viêm tụy cũng có.
+## Điều gì làm dễ nhiễm trùng?
+- Người > 65 tuổi, đái tháo đường, dùng corticoid, béo phì, suy dinh dưỡng, ung thư.
+- **Thiếu oxy mô**: sốc, mất máu, hạ thân nhiệt, truyền máu nhiều.
+- Đường huyết > 200 mg/dL ngay ngày đầu sau mổ: nguy cơ tăng khoảng 4 lần. Đích hợp lý là **140–180 mg/dL**, đừng ép quá thấp.
+- Phòng ngừa: rửa tay, sát trùng da bằng **chlorhexidine-cồn**, **cắt lông** ngay trước mổ (không cạo), giữ ấm, thao tác nhẹ, cầm máu kỹ, rút ống sớm.
+## Kháng sinh dự phòng
+- Tiêm mạch **một liều, trong 30–60 phút trước rạch da** (vancomycin, fluoroquinolone: trong 120 phút vì truyền chậm).
+- **Lặp lại liều khi**: mổ kéo dài > 4 giờ (hoặc > 2 lần thời gian bán hủy), **mất máu nhiều**, tuần hoàn ngoài cơ thể.
+- **Ngưng trong 24 giờ** (mổ tim tối đa 48 giờ). Còn ống dẫn lưu không phải là lý do kéo dài.
+| Loại mổ | Thuốc thường dùng |
+| Mổ sạch cần dự phòng, dạ dày, đường mật nguy cơ cao | **Cefazolin** 1 g (2 g khi > 80 kg) |
+| Đại trực tràng, ruột thừa | Cefoxitin 2 g, hoặc cefazolin + metronidazole |
+| Dị ứng penicillin nặng | Clindamycin hoặc vancomycin |
+| Có tạng thủng, mủ | Đây là kháng sinh **điều trị**, không còn là dự phòng |
+- Mổ sạch không ghép gì (bướu mỡ, tuyến giáp) thường **không cần** dự phòng. Cần khi có vật liệu nhân tạo, mở xương ức, cơ địa nguy cơ cao, mổ > 4 giờ.
+## Sốt sau mổ: hỏi ngày thứ mấy
+| Lúc nào | Nghĩ đến |
+| **≤ 72 giờ** | Phần lớn không do nhiễm trùng: phản ứng mô, tụ máu, xẹp phổi |
+| Ngày 3–5 | Viêm phổi, nhiễm trùng tiểu, viêm tĩnh mạch nơi tiêm |
+| Từ ngày 4–5 trở đi | **Nhiễm trùng vết mổ**, huyết khối tĩnh mạch sâu, **áp xe, xì miệng nối**, sốt do thuốc |
+- Ngoại lệ sớm trong 24–48 giờ: **viêm mô hoại tử** do _Clostridium_ hoặc liên cầu nhóm A. Luôn mở băng nhìn vết mổ.
+## Điều trị nhiễm trùng ngoại khoa
+- Nguyên tắc số một: **có mủ thì phải thoát mủ**, lấy mô chết và vật lạ. Kháng sinh chỉ hỗ trợ vì ngấm rất kém vào ổ áp xe.
+- Vết mổ nhiễm trùng: cắt chỉ, mở, cấy, rửa. Áp xe trong bụng: dẫn lưu qua da dưới CT hoặc siêu âm; nhiều ổ thì mổ.
+- Viêm phúc mạc **nguyên phát** (xơ gan, thẩm phân): thường **một** loại vi trùng, dùng thuốc, không mổ. **Thứ phát** (thủng tạng): **nhiều** loại, phải mổ và phủ cả hiếu khí lẫn kỵ khí.
+- Sau 48–72 giờ không cải thiện: tìm ổ mủ sót và xem lại kháng sinh. Có kết quả cấy thì thu hẹp phổ.
+| Tình huống | Thời gian kháng sinh theo PNT |
+| Thủng tạng rỗng đến sớm, chưa lan tỏa | 12–24 giờ |
+| Ruột thừa vỡ, hoại thư | 3–5 ngày |
+| Viêm phúc mạc phân, suy giảm miễn dịch | 7–14 ngày |
+| Viêm phổi, du khuẩn huyết | 14–21 ngày |
+>> Mẹo nhớ sốt sau mổ: **Gió – Nước – Đi – Vết – Thuốc** (phổi, tiểu, tĩnh mạch, vết mổ, thuốc).
+!! Metronidazole hoặc clindamycin đơn thuần không trị được nhiễm trùng ổ bụng vì bỏ sót vi trùng Gram âm hiếu khí.
+~~ PNT còn nhắc kiểm soát đường huyết chặt < 110 mg/dL từng được khen, nhưng cũng kết luận nên giữ 140–180. Sách Âu Mỹ hiện khuyên viêm phổi bệnh viện khoảng 7 ngày, ngắn hơn mốc 14–21 ngày của PNT.
+== CORE
+- SSI: trong **30 ngày**, hoặc **1 năm** nếu có mảnh ghép.
+- Sepsis = nhiễm trùng + rối loạn cơ quan. Sốc = thêm **vận mạch và lactate > 2** dù đủ dịch.
+- Dự phòng: **1 liều, 30–60 phút trước rạch da**, ngưng trong 24 giờ.
+- Lặp liều khi mổ > 4 giờ hoặc mất máu nhiều.
+- **Cefazolin** cho đa số; đại tràng thêm phủ **kỵ khí**.
+- Cắt lông, không cạo. Chlorhexidine-cồn tốt hơn iod.
+- Sốt ≤ 72 giờ thường không phải nhiễm trùng. Nhiễm trùng vết mổ thường **từ ngày 4–5**.
+- Có mủ: **rạch thoát mủ**, kháng sinh chỉ đi kèm.
+- Viêm phúc mạc nguyên phát: 1 vi trùng, không mổ. Thứ phát: nhiều vi trùng, phải mổ.
+- Đường huyết quanh mổ: 140–180 mg/dL.
+!! Bẫy thi: "tiếp tục kháng sinh dự phòng đến khi rút dẫn lưu" là sai.
+== Q
+?P3
+Nữ 45 tuổi, 62 kg, chuẩn bị mổ chương trình cắt đại tràng phải vì ung thư. Bà không sốt, bạch cầu 7,2 G/L, không dị ứng thuốc, chức năng thận bình thường. Phòng mổ dự kiến rạch da lúc 8 giờ, thời gian mổ khoảng 3 giờ. Kháng sinh dự phòng tiêm mạch nên cho lúc nào?
++ Từ 7 giờ đến 7 giờ 30 :: Trong 30–60 phút trước rạch da, thuốc kịp đạt nồng độ cao ở mô.
+- Từ 20 giờ tối hôm trước :: Đến lúc rạch da thuốc đã thải gần hết.
+- Lúc bắt đầu cắt đại tràng :: Mô đã phơi nhiễm từ khi rạch da.
+- Ngay sau khi đóng da :: Vi trùng đã vào mô 3 giờ, dự phòng hầu như mất tác dụng.
+! Kháng sinh phải có mặt trong mô trước con dao.
+?P4
+Nam 38 tuổi, ngày thứ 6 sau mổ cắt ruột thừa vỡ. Sốt 38,8 °C từ hôm qua, mạch 104, đau tăng ở vết mổ. Da quanh vết mổ đỏ, nóng, ấn phập phều, rỉ ít dịch đục. Bụng mềm, ngoài vết mổ không đau, đã trung tiện. Bạch cầu 15,6 G/L. Đang dùng ceftriaxone và metronidazole. Xử trí quan trọng nhất?
++ Cắt chỉ, mở vết mổ thoát mủ và cấy :: Đã có mủ thì phải thoát mủ; kháng sinh ngấm kém vào ổ mủ.
+- Đổi sang meropenem rồi theo dõi thêm 48 giờ :: Đổi thuốc không thay được thoát mủ.
+- Mổ lại thám sát ổ bụng :: Bụng mềm, ruột đã hoạt động, ổ nhiễm nằm ở thành bụng.
+- Chườm ấm và thêm thuốc giảm đau :: Để ổ mủ lan sâu, có thể bung thành bụng.
+! Phập phều là có mủ, có mủ là mở.
+?P5
+Nam 56 tuổi, 30 giờ sau mổ thoát vị nghẹt có cắt ruột. Đau vết mổ dữ dội, sốt 39,4 °C, mạch 132, HA 86/50, lơ mơ. Vết mổ tím, có bóng nước, chảy dịch xám hôi, ấn nghe lép bép lan lên hông. Bạch cầu 24 G/L, CK 6.200 U/L, lactate 5,1 mmol/L. Bước tiếp theo đúng nhất?
++ Hồi sức, kháng sinh phổ rộng và cắt lọc khẩn :: Viêm mô hoại tử, có hơi trong mô: sống nhờ cắt bỏ mô chết sớm.
+- CT ngực bụng rồi hội chẩn sáng mai :: Mỗi giờ trễ làm tăng tử vong; chẩn đoán dựa vào lâm sàng.
+- Cắt vài mũi chỉ tại giường, thay băng mỗi ngày :: Hoại tử lan theo cân, mở nhỏ không đủ.
+- Kháng sinh phổ rộng đơn thuần, đánh giá lại sau 24 giờ :: Mô hoại tử không có máu nuôi nên thuốc không tới.
+! Sốt cao sớm + vết mổ tím, bóng nước, lép bép: mổ ngay.
+?P5
+Nữ 63 tuổi, đái tháo đường, thay khớp gối 7 tháng trước. Ba tuần nay đau và sưng khớp, đi lại khó, sốt nhẹ về chiều. Chọc dịch khớp: 48.000 bạch cầu/mm³, 92% đa nhân, cấy ra _Staphylococcus aureus_. Vết mổ cũ liền sẹo tốt. Bà chưa nhiễm trùng da nơi nào khác, siêu âm tim không có sùi. Gọi tên và ghi nhận tình huống này thế nào?
++ Nhiễm trùng do phẫu thuật, vì có mảnh ghép tính đến 1 năm :: Có vật liệu nhân tạo thì thời gian theo dõi kéo dài đến 1 năm.
+- Không liên quan cuộc mổ vì đã qua 30 ngày :: Mốc 30 ngày chỉ dùng khi không có mảnh ghép.
+- Nhiễm trùng cộng đồng vì xảy ra tại nhà :: Nơi phát bệnh không quyết định, quan trọng là vị trí mổ và vật liệu ghép.
+- Phản ứng thải mảnh ghép kim loại, không phải nhiễm trùng :: Cấy đã ra vi trùng, bạch cầu dịch khớp rất cao.
+! 30 ngày cho mổ thường, 1 năm cho mảnh ghép.
+?P4
+Nam 70 tuổi, xơ gan Child C, bụng báng to. Hai ngày nay sốt 38,4 °C, đau bụng âm ỉ khắp bụng, không co cứng. Dịch báng: 620 bạch cầu đa nhân/mm³, glucose 90 mg/dL, protein 0,8 g/dL, nhuộm Gram thấy một loại trực khuẩn Gram âm. X-quang không có hơi tự do. Hướng xử trí?
++ Kháng sinh tĩnh mạch, chưa cần mổ :: Viêm phúc mạc nguyên phát: một loại vi trùng, protein dịch thấp, glucose không giảm.
+- Mổ bụng thám sát ngay :: Không có dấu thủng tạng; mổ ở Child C nguy cơ tử vong rất cao.
+- Đặt dẫn lưu ổ bụng lưu dài ngày :: Tăng bội nhiễm, mất đạm, tụt huyết áp.
+- Chờ kết quả cấy rồi mới cho thuốc :: Đa nhân > 250/mm³ là phải điều trị ngay.
+! Một vi trùng + báng: thuốc. Nhiều vi trùng: tìm lỗ thủng.
+?E1.3T
+Bộ ba nào nói đúng về kháng sinh dự phòng trong mổ?
++ Một liều tĩnh mạch, trước rạch da 30–60 phút, ngưng trong 24 giờ :: Đúng nguyên tắc, đủ hiệu quả và ít sinh kháng thuốc.
+- Ba liều uống, bắt đầu từ tối hôm trước, dùng 3 ngày :: Uống không bảo đảm nồng độ, kéo dài gây kháng thuốc.
+- Một liều tĩnh mạch lúc đóng da, dùng đến khi rút dẫn lưu :: Quá muộn, và dẫn lưu không phải là lý do kéo dài.
+- Tiêm bắp trước 6 giờ, lặp lại mỗi ngày trong 1 tuần :: Sai cả thời điểm lẫn thời gian.
+! Đúng lúc quan trọng hơn dùng lâu.
+?E2.4
+Nam 66 tuổi, 74 kg, đang mổ cắt khối tá tụy, đã tiêm cefazolin lúc 7 giờ 30. Bây giờ là 12 giờ, còn khoảng 2 giờ mới xong; máu mất 1.700 mL, đã truyền 3 đơn vị hồng cầu. Thân nhiệt 36,2 °C, HA 108/66 với dịch truyền. Creatinine trước mổ bình thường. Về kháng sinh dự phòng, nên làm gì?
++ Tiêm nhắc một liều cefazolin ngay :: Mổ > 4 giờ và mất máu nhiều đều làm nồng độ thuốc tụt.
+- Không cần, một liều là đủ cho mọi cuộc mổ :: Một liều chỉ đủ khi mổ < 4 giờ và ít mất máu.
+- Chờ đóng bụng rồi dùng tiếp 5 ngày :: Vẫn để trống thuốc trong 2 giờ còn lại; kéo dài không có lợi.
+- Đổi sang gentamicin liều cao :: Không phủ tốt vi trùng da, độc thận.
+! Mổ lâu hoặc mất máu nhiều: tiêm nhắc.
+?E3.4
+Nữ 52 tuổi, 20 giờ sau mổ cắt túi mật mở. Nhiệt độ 38,2 °C, mạch 92, HA 122/76, SpO2 95%. Vết mổ khô, không đỏ. Phế âm giảm nhẹ hai đáy, thở nông vì đau. Bụng mềm, nước tiểu trong, bạch cầu 11,2 G/L. Người nhà lo lắng, xin thêm kháng sinh. Hướng xử trí phù hợp nhất?
++ Giảm đau, tập thở sâu, ho khạc, ngồi dậy :: Sốt nhẹ trong 72 giờ đầu thường không do nhiễm trùng; ở đây hợp với xẹp phổi nhẹ do đau.
+- Đổi kháng sinh sang carbapenem :: Chưa có bằng chứng nhiễm trùng, tăng nguy cơ kháng thuốc.
+- Cắt chỉ mở vết mổ để kiểm tra :: Vết mổ khô, quá sớm cho nhiễm trùng vết mổ thông thường.
+- CT bụng tìm áp xe tồn lưu ngay hôm nay :: Áp xe thường xuất hiện sau nhiều ngày; bụng đang mềm.
+! Ngày đầu có sốt: tập thở trước, kháng sinh sau.
+?E4.5
+Nam 59 tuổi, ngày thứ 7 sau mổ thủng đại tràng sigma. Sốt dao động 38,5–39 °C, bạch cầu từ 11 tăng lên 19 G/L dù dùng piperacillin-tazobactam đủ liều. Bụng hơi chướng, đau hố chậu trái, vết mổ sạch. CT: một ổ dịch 7 cm có vỏ và bóng khí cạnh đại tràng sigma, không có dịch tự do. HA 124/78. Chọn lựa hợp lý nhất?
++ Dẫn lưu qua da dưới CT, tiếp tục kháng sinh :: Một ổ đơn độc, đường vào được, huyết động ổn: dẫn lưu qua da là lựa chọn đầu.
+- Mổ mở lại rửa bụng và đặt lại dẫn lưu ngay :: Dành cho nhiều ổ, viêm phúc mạc lan tỏa hoặc dẫn lưu qua da thất bại.
+- Đổi sang meropenem đơn thuần 14 ngày :: Ổ mủ 7 cm có vỏ, thuốc ngấm rất kém.
+- Thêm fluconazole rồi theo dõi :: Chưa có bằng chứng nấm, vấn đề chính là ổ mủ.
+! Sốt dai sau 48–72 giờ kháng sinh: tìm mủ.
+?E1.5
+Nam 47 tuổi, 96 kg, đái tháo đường, chờ mổ thay van tim cơ học. Dị ứng penicillin: từng nổi mày đay toàn thân, tụt huyết áp 15 phút sau tiêm ampicillin. Bệnh viện có tỷ lệ tụ cầu kháng methicillin cao. eGFR 78. Kháng sinh dự phòng phù hợp nhất?
++ Vancomycin truyền chậm trước rạch da :: Bắt đầu trong 2 giờ trước rạch da. Phản vệ với penicillin và nguy cơ MRSA cao; phải truyền ≥ 60 phút nên cho sớm hơn.
+- Cefazolin 2 g tiêm mạch 30 phút trước mổ :: Tiền sử phản vệ nặng với penicillin và MRSA cao nên không phải lựa chọn an toàn nhất ở đây.
+- Không dùng thuốc vì mổ tim là mổ sạch :: Đặt van nhân tạo bắt buộc phải dự phòng.
+- Metronidazole truyền ngay trước mổ :: Không phủ tụ cầu, là tác nhân chính.
+! Vancomycin cần thời gian: truyền sớm, truyền chậm.
+?E2.3T
+Yếu tố nào phân biệt sốc nhiễm trùng với sepsis?
++ Cần vận mạch và lactate > 2 mmol/L dù đã bù đủ dịch :: Đây là tiêu chuẩn Sepsis-3 mà PNT cũng dùng.
+- Cấy máu dương tính với hai loại vi trùng Gram âm :: Cấy dương không quyết định mức độ.
+- Sốt trên 39 °C kèm rét run :: Có thể gặp ở nhiễm trùng nhẹ.
+- Bạch cầu trên 20.000/mm³ :: Chỉ là dấu của đáp ứng viêm.
+! Sốc = vận mạch + lactate.
+?E3.4
+Nữ 34 tuổi mổ lấy bướu mỡ 3 cm ở lưng, gây tê tại chỗ, dự kiến 20 phút. Khỏe mạnh, BMI 22, không dùng thuốc, không dị ứng. Da vùng mổ lành. Không đặt dẫn lưu hay vật liệu nào. Chị hỏi có cần kháng sinh để khỏi nhiễm trùng không. Câu trả lời đúng?
++ Không cần, chỉ cần vô trùng tốt :: Mổ sạch, ngắn, không mảnh ghép, cơ địa tốt.
+- Cần cefazolin một liều trước mổ :: Lợi ích không đáng kể, thêm nguy cơ dị ứng.
+- Cần amoxicillin uống 5 ngày sau mổ :: Dùng sau mổ không phải dự phòng.
+- Cần rắc bột kháng sinh vào vết mổ :: Không có lợi ích, gây viêm da tiếp xúc.
+! Mổ sạch, nhỏ, người khỏe: vô trùng là đủ.
+?E4.4T
+Vì sao kháng sinh toàn thân kém hiệu quả với ổ áp xe đã có vỏ?
++ Thuốc ngấm kém vào ổ mủ, vi trùng ít phân chia :: Vỏ dày, không có mạch máu nuôi, môi trường toan.
+- Vi trùng trong áp xe luôn đa kháng :: Vi trùng thường vẫn nhạy trên kháng sinh đồ.
+- Áp xe không chứa vi trùng sống :: Cấy mủ thường mọc.
+- Gan chuyển hóa hết thuốc trước khi tới được ổ mủ :: Không giải thích được vì thuốc vẫn đủ nồng độ trong máu.
+! Mủ phải ra, thuốc mới vào.
+
+#ID g2
+#GROUP nentang
+#TITLE Sự lành vết thương
+#PNT Ngoại khoa điều trị PNT 2023, bài 2 (tr. 51–59)
+== OVERVIEW
+## Ba giai đoạn (có cầm máu mở màn)
+| Giai đoạn | Thời gian | Nhân vật chính | Việc làm |
+| Cầm máu | Vài phút – 2 giờ | **Tiểu cầu** (đến đầu tiên) | Tạo cục máu, tiết PDGF, TGF-β |
+| **1. Viêm** | Ngày 1–4 | Đa nhân (48 giờ đầu) → **đại thực bào** (quan trọng nhất) | Dọn vi trùng, mô chết |
+| **2. Tăng sinh** | Ngày 4 – tuần 3 (PNT: có khi đến 6 tuần) | **Nguyên bào sợi**, tế bào nội mô | Mô hạt, mạch mới, collagen, phủ biểu mô |
+| **3. Trưởng thành** | Tuần 3 – 1 năm | Nguyên bào sợi, enzyme | Sắp lại collagen (loại III → I), sẹo phẳng và nhạt dần |
+- **Sức căng**: 1 tuần khoảng **5%**, 1 tháng khoảng **50%**, tối đa khoảng **80%** da lành. Không bao giờ về 100%.
+- Vì vậy sau mổ bụng: tránh khiêng nặng ít nhất 4–6 tuần.
+## Bốn cách để vết thương lành
+| Cách | Khi nào | Ưu và nhược |
+| **Thì đầu** (khâu ngay) | Vết mổ sạch, vết rách sạch đến sớm | Đẹp, nhanh; biểu mô phủ kín trong **24–48 giờ**. Nguy cơ nhiễm trùng khoang kín |
+| **Thì hai** (để hở) | Vết bẩn, nhiễm trùng, mất nhiều mô | An toàn với nhiễm trùng; lâu, tốn băng, sẹo xấu. Lành nhờ **mô hạt và co rút** (nguyên bào xơ cơ) |
+| **Thì ba** (khâu trì hoãn) | Vết nhiễm bẩn vừa: để hở, khoảng **ngày 4–5** sạch và có mô hạt thì khâu | Vừa ít nhiễm trùng vừa đẹp |
+| **Ghép da** | Mất da rộng | Da ghép mỏng sống 48 giờ đầu nhờ **thẩm thấu từ nền**, sau đó mới có mạch |
+- **Hút áp lực âm**: kéo mép, hút dịch, giữ ẩm, kích thích mô hạt. Không đặt lên mô hoại tử, viêm xương chưa trị, mô ung thư, hay mạch máu lộ.
+## Những thứ làm vết thương chậm lành
+- **Tại chỗ**: **nhiễm trùng** (hay gặp nhất), **thiếu máu nuôi**, mô chết, vật lạ, tụ máu, căng quá, xạ trị, phù.
+- **Toàn thân**: suy dinh dưỡng, đái tháo đường, hút thuốc, corticoid, hóa trị, suy thận, gan, tuổi cao.
+| Chất | Vai trò | Điều hay hỏi |
+| **Vitamin C** | Gắn chéo collagen | Thiếu: bệnh scurvy, nướu chảy máu, vết thương cũ bục |
+| **Kẽm** | Tăng sinh nguyên bào sợi, miễn dịch | Thiếu: lành chậm, viêm da quanh miệng |
+| **Vitamin A** | Kéo đại thực bào, tăng collagen | **Đối kháng tác hại của corticoid** (25.000 đơn vị/ngày) |
+| Protein | Nguyên liệu | Albumin < 3 g/dL là dấu xấu |
+- Khói thuốc: giảm oxy mô (CO, co mạch) và giảm tạo collagen. Nên ngưng ≥ 4 tuần trước mổ.
+## Vết thương mạn
+- Không lành sau khoảng 4–6 tuần, kẹt ở **giai đoạn viêm**. Ví dụ: loét bàn chân đái tháo đường, loét tĩnh mạch, loét tì đè.
+- Tìm nguyên nhân trước khi đổi băng: **mạch** (ABI), **nhiễm trùng, viêm xương**, **áp lực**, dinh dưỡng, đường huyết. Loét lâu năm đổi dạng: sinh thiết tìm ung thư gai (loét Marjolin).
+## Sẹo xấu
+- **Sẹo phì đại**: nằm trong ranh giới vết thương, có thể tự xẹp. **Sẹo lồi**: **vượt ranh giới**, hay tái phát sau cắt.
+>> Nhớ thứ tự tế bào: **Tiểu – Đa – Đại – Sợi** (tiểu cầu, đa nhân, đại thực bào, nguyên bào sợi).
+!! Vết thương nào cũng hỏi uốn ván. Vết cắn, vết bẩn đến muộn: rửa, cắt lọc và để hở.
+~~ PNT ghi giai đoạn tăng sinh ở hai chỗ khác nhau (4 ngày – 3 tuần, và kéo dài khoảng 6 tuần). Hai mốc này chồng nhau vì các giai đoạn gối lên nhau, không tách rời.
+== CORE
+- 3 giai đoạn: **viêm → tăng sinh → trưởng thành**.
+- Đến đầu tiên: **tiểu cầu**. Quan trọng nhất: **đại thực bào**. Tạo collagen: **nguyên bào sợi**.
+- Sức căng: 1 tuần 5%, 1 tháng 50%, tối đa **80%**.
+- Khâu thì đầu: biểu mô kín sau **24–48 giờ**.
+- Thì hai: để hở, lành nhờ mô hạt và **co rút**.
+- Thì ba: để hở rồi khâu lại khoảng **ngày 4–5**.
+- Cản trở hay gặp nhất: **nhiễm trùng**.
+- Vitamin A chống lại tác hại của **corticoid**. Thiếu vitamin C: collagen yếu.
+- Ghép da mỏng: 48 giờ đầu sống nhờ thẩm thấu.
+- Loét mạn đổi dạng: sinh thiết.
+!! Bẫy thi: tế bào **đầu tiên** là tiểu cầu, tế bào **quan trọng nhất** là đại thực bào.
+== Q
+?P3
+Nam 25 tuổi, vận động viên, mổ thoát vị rốn 7 ngày trước. Vết mổ khô, liền mép, không đau, không sưng. Anh muốn bơi và tập tạ lại ngay tuần này vì "vết mổ nhìn đã lành". BMI 23, không hút thuốc, không bệnh nền. Giải thích nào đúng?
++ Chưa, vết mổ mới đạt khoảng 5% sức căng :: Nghỉ gắng sức vài tuần. Da kín sớm nhưng collagen bên dưới còn rất yếu.
+- Được, vì sức căng đã đạt 80% :: 80% là mức tối đa sau nhiều tháng.
+- Được, vì biểu mô đã phủ kín vết mổ sau 48 giờ :: Biểu mô kín chỉ ngăn vi trùng, không chịu lực.
+- Không bao giờ được tập tạ lại :: Sau 4–6 tuần có thể tập lại dần.
+! Da kín không có nghĩa là chắc.
+?P4
+Nữ 49 tuổi mổ viêm ruột thừa vỡ có áp xe, chuyển mổ mở. Phẫu thuật viên khâu lớp cân, để hở da và mỡ dưới da, đắp gạc ẩm. Ngày thứ 5 sau mổ: bà không sốt, đáy vết thương hồng, ẩm, rớm máu khi chạm, không mủ, mép da mềm. Bước tiếp theo hợp lý?
++ Khâu da lại (lành thì ba) :: Vết sạch, có mô hạt vào ngày 4–5 là lúc thích hợp để khâu trì hoãn.
+- Tiếp tục để hở đến khi lành hẳn, không bao giờ khâu :: Làm được nhưng mất nhiều tuần, sẹo xấu, không cần thiết.
+- Cắt lọc lại toàn bộ mô hồng :: Đó là mô hạt lành mạnh.
+- Ghép da mỏng ngay :: Mép da còn khép được, không cần ghép.
+! Hồng, ẩm, dễ rớm máu: mô hạt tốt, khâu được.
+?P5
+Nữ 62 tuổi, viêm khớp dạng thấp, prednisolone 15 mg/ngày 5 năm. Ngày 12 sau mổ cắt đại tràng, vết mổ bụng sạch nhưng gần như chưa có mô hạt, mép da mỏng. Không sốt, bạch cầu bình thường, đường huyết 118 mg/dL, albumin 3,6 g/dL. Không thể ngưng corticoid. Chất bổ sung nào nhắm đúng cơ chế nhất?
++ Vitamin A :: Khôi phục đáp ứng viêm và đại thực bào bị corticoid ức chế.
+- Vitamin K :: Giúp đông máu, không sửa được tác hại của corticoid.
+- Vitamin C liều rất cao :: Chỉ có ích khi thiếu; không đối kháng corticoid.
+- Sắt tĩnh mạch :: Không có thiếu máu hay thiếu sắt được nêu.
+! Corticoid cản, vitamin A gỡ.
+?P4
+Nam 30 tuổi bị chó nhà cắn rách bắp chân 4 cm cách đây 14 giờ. Vết thương bẩn, mép dập, có đất, chưa có mủ. Mạch, cảm giác bàn chân bình thường. Anh không nhớ lần tiêm uốn ván gần nhất. Cách xử trí vết thương tốt nhất?
++ Rửa, cắt lọc, để hở, phòng uốn ván và dại :: Vết cắn bẩn, đến muộn, mô dập: khâu kín dễ nhiễm trùng.
+- Khâu kín thì đầu cho đẹp rồi cho kháng sinh :: Nhốt vi trùng và mô chết vào khoang kín.
+- Dán keo da và hẹn 7 ngày :: Cùng nguy cơ như khâu kín.
+- Chỉ sát trùng ngoài da, không cần rửa sâu :: Bỏ sót dị vật và mô dập.
+! Bẩn, dập, muộn: rửa kỹ và để hở.
+?P5
+Nam 68 tuổi, đái tháo đường 15 năm, loét gan bàn chân phải 3 tháng, đã thay 4 loại băng đắt tiền vẫn không lành. Loét 2 cm, bờ chai, đầu dò chạm xương. Mạch mu chân không bắt được, ABI 0,45. HbA1c 9,2%, CRP 38 mg/L. X-quang nghi hủy xương ngón. Bước nào phải làm trước khi bàn đến băng gạc hay ghép da?
++ Tái tưới máu và điều trị viêm xương :: Thiếu máu nuôi và nhiễm trùng xương là hai lý do không lành; không giải quyết thì băng nào cũng thất bại.
+- Đổi sang băng chứa yếu tố tăng trưởng :: Vô ích khi chi thiếu máu và còn nhiễm trùng.
+- Ghép da mỏng để rút ngắn thời gian :: Da ghép không sống trên nền thiếu máu, viêm xương.
+- Đặt máy hút áp lực âm ngay :: Không dùng khi còn viêm xương chưa trị và mô thiếu máu.
+! Vết thương mạn: hỏi mạch, hỏi xương, rồi mới hỏi băng.
+?E1.3T
+Tế bào nào xuất hiện ĐẦU TIÊN khi mô bị thương?
++ Tiểu cầu :: Gặp collagen lộ ra là dính, tạo cục máu và tiết PDGF, TGF-β.
+- Bạch cầu đa nhân :: Đến ngay sau đó, chiếm ưu thế 48 giờ đầu.
+- Đại thực bào :: Quan trọng nhất nhưng đến sau.
+- Nguyên bào sợi :: Chủ lực của giai đoạn tăng sinh, từ ngày 3–4.
+! Đầu tiên là tiểu cầu, quan trọng nhất là đại thực bào.
+?E2.3T
+Trong 48 giờ đầu sau ghép da mỏng, mảnh da sống nhờ cách nào?
++ Thẩm thấu dưỡng chất từ nền vết thương :: Mạch máu mới nối vào sau đó.
+- Mạch máu được khâu nối bằng kính vi phẫu :: Đó là vạt tự do, không phải ghép da mỏng.
+- Co rút của nguyên bào xơ cơ :: Giúp thu nhỏ vết thương, không nuôi da.
+- Dự trữ glycogen của lớp hạ bì mỡ :: Da ghép mỏng không mang theo lớp mỡ.
+! Ghép da: uống nước trước, nối ống sau.
+?E3.4
+Nữ 55 tuổi, ngày thứ 3 sau ghép da mỏng vùng cẳng chân do bỏng. Mảnh ghép phồng, tím nhạt ở giữa, sờ lùng nhùng dịch bên dưới, không mủ, không sốt. Bờ mảnh ghép dính tốt. Huyết động ổn, đường huyết bình thường. Nguyên nhân đe dọa mảnh ghép lúc này và cách xử trí?
++ Tụ dịch dưới mảnh ghép; rạch thoát dịch, băng ép :: Dịch ngăn mảnh ghép tiếp xúc nền, cản thẩm thấu và nối mạch.
+- Thải ghép miễn dịch; dùng corticoid :: Da tự thân không bị thải ghép.
+- Nhiễm nấm mảnh ghép; bôi thuốc kháng nấm hai tuần :: Không có dấu nhiễm trùng.
+- Diễn tiến bình thường; chờ 2 tuần :: Để lâu phần giữa sẽ hoại tử.
+! Kẻ thù của ghép da: máu tụ, xê dịch, nhiễm trùng.
+?E4.4
+Nam 44 tuổi, vết sẹo bỏng cũ ở khoeo 22 năm, 5 tháng nay loét, bờ gồ cứng, dễ chảy máu, mùi hôi, không lành dù thay băng đều. Hạch bẹn cùng bên 2 cm, chắc. Đường huyết bình thường, mạch mu chân rõ, ABI 1,0. Bước quan trọng nhất?
++ Sinh thiết bờ và đáy ổ loét :: Loét trên sẹo cũ có thể hóa ung thư gai (loét Marjolin).
+- Ghép da che phủ ngay :: Che mất ung thư, chậm chẩn đoán.
+- Cấy dịch, kháng sinh 6 tuần :: Không giải thích bờ gồ cứng và hạch chắc.
+- Siêu âm Doppler động mạch chi dưới :: Mạch và ABI đã bình thường.
+! Sẹo cũ loét lại, bờ gồ: sinh thiết.
+?E1.5
+Nữ 71 tuổi, sống một mình, mổ thoát vị bẹn 3 tuần trước, vết mổ tự hở lại dù không sưng đỏ. Bà chỉ ăn cháo trắng, nướu sưng dễ chảy máu, có chấm xuất huyết quanh chân lông ở cẳng chân, hai vết sẹo mổ cũ cũng đau và mềm. INR 1,0, tiểu cầu 260 G/L, đường huyết bình thường. Cơ chế giải thích đúng nhất?
++ Thiếu vitamin C làm collagen gắn chéo kém :: Nướu chảy máu, xuất huyết quanh nang lông, sẹo cũ bục là hình ảnh scurvy.
+- Thiếu vitamin K làm giảm yếu tố đông máu :: INR bình thường.
+- Giảm tiểu cầu miễn dịch :: Tiểu cầu bình thường.
+- Nhiễm trùng vết mổ tiềm ẩn :: Vết mổ không sưng đỏ, và không giải thích được sẹo cũ bục.
+! Nướu chảy máu + sẹo bục: nghĩ vitamin C.
+?E2.5
+Nam 58 tuổi, hút 1 gói/ngày, BMI 31, đái tháo đường HbA1c 8,9%, chờ mổ chương trình thoát vị vết mổ lớn có đặt lưới. Không đau nhiều, không nghẹt. Anh muốn mổ tuần sau cho tiện việc. Tư vấn tốt nhất?
++ Hoãn, ngưng thuốc lá, chỉnh đường huyết :: Ngưng thuốc lá ít nhất 4 tuần, giảm cân. Mổ chương trình, có thời gian sửa ba yếu tố làm vết thương hở và nhiễm lưới.
+- Mổ tuần sau, thêm kháng sinh 10 ngày sau mổ :: Kháng sinh dài ngày không bù được nguy cơ.
+- Mổ tuần sau nhưng để da hở hoàn toàn trên lưới :: Phơi lưới ra ngoài càng dễ nhiễm.
+- Không bao giờ mổ vì nguy cơ quá cao :: Các nguy cơ này sửa được.
+! Mổ chương trình: sửa người trước, sửa bụng sau.
+?E3.4T
+Lành thương thì hai khép nhỏ lại chủ yếu nhờ đâu?
++ Nguyên bào xơ cơ kéo các mép lại gần nhau :: Co rút mạnh nhất ở vùng da lỏng như bụng, mông.
+- Chỉ khâu tạo lực ép hai mép lại sát nhau :: Thì hai không khâu.
+- Biểu mô bò xuyên qua mô hạt :: Biểu mô chỉ bò trên bề mặt.
+- Mạch máu mới co thắt :: Mạch mới nuôi mô, không kéo mép.
+! Thì hai: mô hạt lấp, xơ cơ kéo.
+?E4.3
+Nữ 27 tuổi, xỏ lỗ tai 1 năm trước, dái tai có khối sẹo chắc, bóng, lan rộng ra ngoài lỗ xỏ, ngứa và vẫn lớn dần. Mẹ chị cũng bị sẹo tương tự ở ngực. Chị định đi cắt bỏ ngay. Loại sẹo và lưu ý đúng?
++ Sẹo lồi; cắt đơn thuần rất dễ tái phát :: Vượt ranh giới vết thương, có tính gia đình; cần phối hợp tiêm corticoid, ép, có khi xạ.
+- Sẹo phì đại; sẽ tự xẹp hết trong 1 năm :: Sẹo phì đại nằm trong ranh giới vết thương.
+- Ung thư gai; cần cắt rộng khẩn :: Không loét, tiến triển và tiền sử hợp với sẹo lồi.
+- Áp xe mạn; cần rạch thoát mủ :: Không đau, không đỏ, không phập phều.
+! Vượt rào là sẹo lồi.
+
+#ID g3
+#GROUP nentang
+#TITLE Chuẩn bị trước mổ và chăm sóc sau mổ
+#PNT Ngoại khoa điều trị PNT 2023, bài 3 (tr. 60–74)
+== OVERVIEW
+## Trước mổ: người bệnh chịu được cuộc mổ không?
+- Bác sĩ mổ phải **tự gặp và giải thích**: bệnh gì, mổ thế nào, lợi ích, tai biến, cách khác. Người bệnh đồng ý sau khi hiểu.
+- Hỏi: bệnh nền, dị ứng, **thuốc đang uống**, chảy máu bất thường, tiền sử gây mê của gia đình.
+| ASA | Nghĩa |
+| I | Khỏe mạnh |
+| II | Bệnh toàn thân nhẹ, kiểm soát tốt |
+| III | Bệnh toàn thân nặng, hạn chế chức năng |
+| IV | Nặng, **thường xuyên đe dọa tính mạng** |
+| V | Khó sống nếu không mổ |
+| VI | Chết não hiến tạng. Thêm chữ **E** nếu mổ cấp cứu |
+- **Sức gắng**: leo được 1–2 tầng lầu, làm việc nhà nặng (**≥ 4 MET**) là dự trữ tim đủ cho đa số cuộc mổ.
+- Nguy cơ tim theo loại mổ: < 1% (mắt, nha, tuyến giáp, da); 1–5% (trong bụng, đầu cổ, hông); > 5% (**động mạch chủ**, thực quản, tá tụy, ghép gan phổi).
+## Sửa gì trước khi mổ?
+| Vấn đề | Nên làm |
+| Mất nước, rối loạn điện giải | Bù theo mạch, HA, **nước tiểu ≥ 0,5 mL/kg/giờ** |
+| Thiếu máu | Người khỏe, mổ ít máu: chấp nhận Hb 7–8 g/dL. Già, bệnh tim: nâng cao hơn (PNT: ≥ 10) |
+| COPD, hút thuốc | Ngưng thuốc lá, khí dung, tập thở |
+| Đái tháo đường | Insulin quanh mổ, tránh hạ đường huyết |
+| Cường giáp | Về **bình giáp** trước mổ, tránh bão giáp |
+| Dùng corticoid lâu ngày | Tiếp tục và cho liều stress để tránh suy thượng thận cấp |
+| Xơ gan Child C | Tránh mổ chương trình |
+- **Nhịn ăn**: thức ăn đặc 6–8 giờ, nước trong 2 giờ. Mổ cấp cứu bụng đầy: đặt ống mũi dạ dày, khởi mê nhanh.
+- Aspirin thường giữ khi đã có bệnh tim mạch; clopidogrel ngưng 5–7 ngày; warfarin ngưng 5 ngày và kiểm INR.
+- Dinh dưỡng: **đường ruột tốt hơn đường tĩnh mạch** khi ruột còn dùng được.
+## Sau mổ: theo dõi gì?
+- Sinh hiệu mỗi 15–30 phút đến khi ổn, rồi mỗi giờ. Lượng nước vào ra, ống dẫn lưu, vết mổ.
+- Chưa tỉnh: nghiêng đầu để khỏi tụt lưỡi và hít sặc. Tỉnh: **thở sâu, ho, ngồi dậy và đi sớm**.
+## Biến chứng theo thời gian
+| Lúc nào | Biến chứng | Xử trí |
+| Vài giờ đầu | **Chảy máu** | Hồi sức, **mổ lại cầm máu** nếu máu ra nhiều hoặc sốc |
+| Ngày 1–2 | **Xẹp phổi** | Giảm đau, tập thở, hút đàm |
+| Ngày 1–3 | Bí tiểu, thiểu niệu | Chườm ấm, đứng tiểu, đặt thông. Thiểu niệu: nghĩ **thiếu dịch** đầu tiên |
+| Ngày 2–4 | Liệt ruột kéo dài | Ống mũi dạ dày, **bù kali**; loại tắc cơ học |
+| Ngày 4–7 | Nhiễm trùng vết mổ, **xì miệng nối** | Mở vết mổ; viêm phúc mạc thì mổ lại |
+| Ngày 5–10 | **Bung thành bụng**, **thuyên tắc phổi**, áp xe dưới hoành | Xem bên dưới |
+- **Bung thành bụng**: đột ngột thấm nhiều **dịch hồng** ở vết mổ. Lòi ruột: phủ gạc ẩm vô trùng, **không nhét vào**, đưa vào phòng mổ.
+- **Dãn dạ dày cấp**: khó thở, tức thượng vị, ói dịch, mạch nhanh, tụt huyết áp; đặt ống hút là đỡ ngay.
+- **Áp xe dưới hoành**: sốt, đau hạ sườn lan vai, nấc, tràn dịch màng phổi phản ứng; dẫn lưu qua da.
+- **Vàng da sau mổ**: trước gan (tán huyết), tại gan (thiếu máu gan, thuốc) điều trị nội; **sau gan (tắc mật) mới cần can thiệp**.
+>> Thiểu niệu sau mổ: đi theo dòng nước **trước thận → tại thận → sau thận**. Nhớ kiểm tra ống thông có bị nghẹt trước.
+!! Mạch nhanh không giải thích được ở ngày 3–7 sau nối ruột là xì miệng nối cho đến khi chứng minh ngược lại.
+~~ PNT dạy ngưỡng Hb 10 g/dL trước mổ. Hướng dẫn quốc tế nay truyền hạn chế: ngưỡng 7 g/dL, hoặc 8 g/dL khi có bệnh tim hay mổ chỉnh hình, tim. Thi ở trường thì trả lời theo PNT. PNT cũng còn dạy thụt tháo và nhịn ăn lâu; phác đồ hồi phục sớm (ERAS) cho uống nước trong đến 2 giờ trước mổ.
+== CORE
+- ASA III: nặng, hạn chế. ASA IV: **đe dọa tính mạng thường xuyên**. E: cấp cứu.
+- ≥ 4 MET: leo được 1–2 tầng lầu.
+- Cường giáp phải về bình giáp trước mổ.
+- Dùng corticoid lâu: coi chừng suy thượng thận quanh mổ.
+- Sốt ngày 1 + phế âm giảm: **xẹp phổi**, tập thở.
+- Vết mổ nhiễm trùng: ngày 4 trở đi.
+- **Xì miệng nối**: ngày 3–7, mạch nhanh, sốt, đau.
+- Bung thành bụng: **dịch hồng** thấm ướt băng.
+- Thiểu niệu: hỏi ống thông, rồi bù dịch, rồi mới nghĩ thận.
+- Vàng da sau gan và suy thận sau thận mới cần can thiệp ngoại.
+!! Bẫy thi: liệt ruột thì chướng mềm, không đau quặn, mất nhu động; tắc ruột sớm sau mổ thì đau từng cơn, nhu động tăng.
+== Q
+?P3
+Nam 64 tuổi, tăng huyết áp, đái tháo đường, suy tim EF 30%, khó thở khi đi vài bước trong nhà, đã nhập viện 2 lần trong 3 tháng vì phù phổi. Ông cần mổ cấp cứu vì thoát vị bẹn nghẹt. HA 100/64, SpO2 91% khí trời. Xếp loại ASA phù hợp?
++ ASA IV E :: Bệnh toàn thân nặng, thường xuyên đe dọa tính mạng, mổ cấp cứu.
+- ASA II E :: Loại II là bệnh nhẹ, không hạn chế hoạt động.
+- ASA III :: Khó thở khi nghỉ gần như thường xuyên và phù phổi tái diễn nặng hơn loại III; thiếu chữ E.
+- ASA V E :: Dành cho người khó sống nếu không mổ, như vỡ phình động mạch chủ đang sốc.
+! III là hạn chế, IV là đe dọa.
+?P4
+Nữ 48 tuổi, ngày thứ 7 sau mổ mở cắt dạ dày. Sau cơn ho mạnh, băng bụng ướt đẫm dịch hồng. Mở băng thấy vết mổ hở 6 cm, một quai ruột hồng nằm ngoài. Mạch 98, HA 118/70, bụng ít đau. Việc cần làm ngay?
++ Phủ gạc ẩm vô trùng, chuyển phòng mổ khâu lại :: Bung thành bụng lòi tạng là cấp cứu; giữ ruột ẩm và đóng bụng trong phòng mổ.
+- Đẩy ruột vào bụng rồi khâu da ngay tại giường :: Đưa vi trùng vào bụng, lớp cân vẫn hở.
+- Băng ép chặt, theo dõi 24 giờ :: Ruột có thể nghẹt, khô, hoại tử.
+- Chụp CT bụng có cản quang trước :: Chẩn đoán đã rõ, chỉ làm chậm.
+! Dịch hồng ướt băng: nghĩ bung cân.
+?P5
+Nam 61 tuổi, ngày thứ 5 sau cắt đại tràng phải nối ngay. Từ sáng mạch tăng dần 88 → 124, nhiệt độ 38,3 °C, HA 104/60, thở 24. Ông than đau bụng lan rộng hơn hôm qua, bụng chướng, đề kháng nhẹ bên phải. Bạch cầu 17,8 G/L, CRP 240 mg/L. ECG nhịp nhanh xoang. Chẩn đoán phải nghĩ đầu tiên?
++ Xì miệng nối :: Mạch nhanh, sốt, đau tăng, CRP cao ở ngày 3–7 sau nối ruột.
+- Đau do ngưng thuốc giảm đau :: Không giải thích sốt, CRP 240 và đề kháng.
+- Liệt ruột sau mổ đơn thuần :: Chướng mềm, ít đau, không sốt cao.
+- Lo âu gây nhịp nhanh :: Chỉ nghĩ đến khi đã loại nguyên nhân nguy hiểm.
+! Nối ruột + mạch nhanh: xì miệng nối cho đến khi chứng minh ngược lại.
+?P4
+Nữ 70 tuổi, 50 kg, 8 giờ sau mổ tắc ruột. Nước tiểu 60 mL trong 4 giờ qua. Mạch 108, HA 96/58, môi khô, áp lực tĩnh mạch trung tâm thấp. Ống thông tiểu bơm rửa thông, cầu bàng quang không có. Creatinine 1,3 mg/dL (trước mổ 0,9), Na niệu 8 mmol/L. Xử trí đầu tiên?
++ Truyền nhanh tinh thể rồi đánh giá lại :: Suy thận trước thận do thiếu dịch: Na niệu thấp, niêm khô, huyết áp thấp.
+- Furosemide tĩnh mạch để ra nước tiểu :: Làm thiếu dịch nặng hơn.
+- Lọc máu cấp cứu :: Chưa có chỉ định, nguyên nhân sửa được bằng dịch.
+- Siêu âm thận rồi mới quyết định :: Ống thông đã thông, không cầu bàng quang; đừng chờ.
+! Thiểu niệu sau mổ: nghĩ khát trước, nghĩ thận sau.
+?P5
+Nữ 39 tuổi, lupus, prednisolone 20 mg/ngày 3 năm, tự bỏ thuốc 2 ngày trước vì nhịn ăn chờ mổ. Bốn giờ sau cắt túi mật: HA 74/40, mạch 118, không đáp ứng 2,5 L dịch và noradrenaline. Bụng mềm, dẫn lưu ít dịch trong, Hb không đổi. Na 126, K 5,6 mmol/L, glucose 54 mg/dL. Thuốc cần cho ngay?
++ Hydrocortisone 100 mg tĩnh mạch :: Suy thượng thận cấp: tụt huyết áp kháng vận mạch, Na thấp, K cao, đường thấp.
+- Thêm 2 đơn vị hồng cầu lắng :: Hb không đổi, không có dấu chảy máu.
+- Tăng liều noradrenaline đơn thuần :: Thiếu cortisol thì mạch không đáp ứng vận mạch.
+- Adrenaline tiêm bắp như phản vệ :: Không có ban, khó thở hay tiếp xúc dị nguyên.
+! Sốc trơ sau mổ ở người dùng corticoid: hydrocortisone.
+?E1.3T
+Sau mổ, loại vàng da và loại suy thận nào thường cần can thiệp ngoại khoa?
++ Vàng da sau gan và suy thận sau thận :: Đều do tắc nghẽn cơ học: đường mật và đường tiểu.
+- Vàng da trước gan và suy thận trước thận :: Do tán huyết và thiếu dịch, điều trị nội.
+- Vàng da tại gan và suy thận tại thận :: Do tổn thương tế bào, điều trị nội, có khi lọc máu.
+- Vàng da trước gan và suy thận tại thận :: Cả hai đều điều trị nội.
+! Chữ "sau" là chữ của ngoại khoa.
+?E2.4
+Nam 55 tuổi, ngày thứ 3 sau mổ cắt lách do chấn thương. Bụng chướng mềm, không đau quặn, chưa trung tiện, ói 1 lần dịch xanh nhạt. Nhu động gần như mất. X-quang: hơi chướng đều cả ruột non lẫn đại tràng, có hơi ở trực tràng. K 2,7 mmol/L. Xử trí phù hợp?
++ Đặt ống mũi dạ dày, bù kali, theo dõi :: Liệt ruột sau mổ có hạ kali; hơi khắp ruột và trực tràng ủng hộ liệt ruột.
+- Mổ lại gỡ dính ngay :: Không có dấu tắc cơ học hay thắt nghẹt.
+- Thuốc tăng nhu động liều cao trước khi chỉnh kali :: Kém tác dụng khi kali thấp, và phải loại tắc cơ học trước.
+- Thụt tháo nhiều lần :: Không giải quyết nguyên nhân, có thể gây hại miệng khâu.
+! Bụng im + kali thấp: bù kali.
+?E3.4
+Nữ 66 tuổi, BMI 33, ngày thứ 8 sau mổ ung thư trực tràng. Đột ngột khó thở, đau ngực phải khi hít, mạch 126, thở 30, SpO2 86%, HA 108/70. Bắp chân trái sưng hơn phải 4 cm. X-quang ngực gần như bình thường. ECG nhịp nhanh, S1Q3T3. Chẩn đoán khả dĩ nhất?
++ Thuyên tắc phổi :: Sau mổ chậu, ung thư, béo phì, chân sưng một bên, thiếu oxy với phổi sáng.
+- Xẹp phổi do đàm :: Thường ngày 1–2, X-quang có mờ và kéo lệch.
+- Nhồi máu cơ tim thành dưới :: ECG và chân sưng không hợp.
+- Hít sặc :: X-quang thường có thâm nhiễm.
+! Khó thở đột ngột ngày 5–10, X-quang sạch: thuyên tắc phổi.
+?E4.5
+Nam 72 tuổi, ngày thứ 11 sau mổ thủng dạ dày. Sốt chiều 38,6 °C, nấc cụt, đau hạ sườn phải lan lên vai phải. Phổi phải giảm phế âm ở đáy. X-quang: vòm hoành phải cao, tràn dịch màng phổi ít, mức nước hơi dưới hoành. Bụng dưới mềm, đã đi cầu. Bước xử trí hợp lý nhất?
++ Dẫn lưu qua da ổ dịch dưới hoành :: Áp xe dưới hoành: sốt muộn, nấc, đau vai, hoành cao. Tràn dịch màng phổi chỉ là phản ứng.
+- Đặt dẫn lưu màng phổi phải :: Chỉ trị cái bóng, ổ mủ nằm dưới hoành.
+- Điều trị viêm phổi 10 ngày rồi tái khám :: Không giải thích mức nước hơi dưới hoành.
+- Mổ cắt dạ dày lại :: Chưa cần; ổ khu trú, bụng mềm.
+! Nấc + đau vai + sốt sau mổ bụng trên: nhìn dưới hoành.
+?E1.4
+Nữ 33 tuổi, bướu giáp độc, chờ cắt tuyến giáp chương trình. Hôm nay mạch 118, run tay, sụt 6 kg, FT4 gấp 3 lần bình thường, TSH < 0,01. Chị vừa bắt đầu methimazole 5 ngày. Gây mê hỏi có mổ được sáng mai không. Trả lời đúng?
++ Hoãn, điều trị đến bình giáp rồi mổ :: Mổ khi còn cường giáp dễ gây bão giáp.
+- Mổ được nếu cho propranolol trước rạch da :: Chẹn beta đơn thuần chưa đủ cho mổ chương trình.
+- Mổ được vì đã dùng thuốc 5 ngày :: Cần vài tuần để về bình giáp.
+- Chuyển mổ cấp cứu để hết nguồn hormone :: Không có dấu chèn ép cấp hay bão giáp trơ thuốc.
+! Tuyến giáp phải yên thì dao mới lên.
+?E2.5
+Nam 74 tuổi, 5 giờ sau mổ cắt đại tràng. Dẫn lưu ra 650 mL máu đỏ trong 2 giờ, bụng chướng dần. Mạch 134, HA 78/46, da lạnh. Hb từ 11,8 xuống 7,1 g/dL. INR 1,2, tiểu cầu 178 G/L, thân nhiệt 36,4 °C. Đã truyền 2 L dịch, huyết áp chỉ lên thoáng qua. Quyết định đúng?
++ Truyền máu và mổ lại cầm máu ngay :: Chảy máu ngoại khoa đang diễn tiến, đông máu bình thường.
+- Truyền huyết tương tươi rồi chờ 6 giờ :: Đông máu không rối loạn; chờ là mất người bệnh.
+- Kẹp ống dẫn lưu để tự ép cầm máu :: Che mất chảy máu, không cầm được.
+- CT mạch máu để tìm chỗ chảy trước :: Đang sốc, đáp ứng thoáng qua: không rời hồi sức đi CT.
+! Máu đỏ, đông máu tốt, còn sốc: mổ lại.
+?E3.3T
+Hoạt động nào tương đương khoảng 4 MET, cho thấy dự trữ tim đủ cho đa số cuộc mổ?
++ Leo một hai tầng lầu không phải nghỉ :: Đây là câu hỏi nhanh tại giường được dùng nhiều nhất.
+- Tự ăn uống và mặc quần áo :: Khoảng 1 MET.
+- Đi quanh trong nhà :: Khoảng 2 MET.
+- Bơi thi đấu, đá bóng :: Trên 7–10 MET, không cần cao tới vậy.
+! Hỏi cầu thang là hỏi tim.
+?E4.4
+Nam 28 tuổi mổ trĩ dưới tê tủy sống, 7 giờ sau mổ chưa tiểu được, tức vùng hạ vị, bồn chồn. Khám có khối tròn căng trên xương mu, gõ đục. Mạch 90, HA 128/80, không chảy máu. Đã uống và truyền khoảng 1,8 L. Anh ngại đặt thông tiểu. Bước đầu tiên hợp lý?
++ Giảm đau, cho đứng tiểu, chưa được thì đặt thông :: Bí tiểu sau tê và đau hậu môn thường tự giải; đặt thông khi thất bại.
+- Furosemide để tăng nước tiểu :: Bàng quang đã đầy, càng căng thêm.
+- Siêu âm thận khẩn, đo creatinine và chuẩn bị lọc máu :: Khối trên mu là bàng quang đầy, thận bình thường.
+- Mở bàng quang ra da ngay :: Chỉ khi không đặt được thông qua niệu đạo.
+! Bí tiểu khác vô niệu: có cầu bàng quang.

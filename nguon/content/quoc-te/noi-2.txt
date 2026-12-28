@@ -1,0 +1,258 @@
+@ qn11 cushing 4 C
+V Nữ 41 tuổi đến khám vì tăng 12 kg trong 1 năm, dễ bầm tím và khó đứng dậy khỏi ghế. Cô {{không dùng thuốc nào}}, kể cả thuốc bôi, thuốc hít hay thuốc nam. Huyết áp 158/96 mmHg, mạch 82 lần/phút. Mặt tròn đỏ, béo bụng, tay chân nhỏ, {{rạn da màu tím rộng hơn 1 cm}} ở bụng, yếu cơ gốc chi. Da không sạm.
+E A 41-year-old woman comes to the office because of a 12-kg (26-lb) weight gain over 1 year, easy bruising, and difficulty rising from a chair. She {{takes no medications}}, including topical, inhaled, or herbal products. Blood pressure is 158/96 mm Hg and pulse is 82/min. She has a round, plethoric face, central obesity with thin extremities, {{purple abdominal striae wider than 1 cm}}, and proximal muscle weakness. There is no hyperpigmentation.
+L Cortisol niệu 24 giờ (2 lần) ~ 24-hour urine free cortisol (two samples) | {{gấp 3.4 và 3.8 lần giới hạn trên ~ 3.4 and 3.8 times the upper limit}} | –
+L Cortisol sáng sau dexamethasone 1 mg ~ Morning cortisol after 1 mg dexamethasone | {{13.6 µg/dL}} | < 1.8
+L ACTH buổi sáng ~ Morning ACTH | {{< 5 pg/mL}} | 10–60
+L Kali ~ Potassium | 3.4 mEq/L | 3.5–5.0
+L Glucose lúc đói ~ Fasting glucose | 131 mg/dL (7.3 mmol/L) | 70–100
+Q Bước chẩn đoán tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in diagnosis?
+- Chụp CT ngực ~ CT scan of the chest :: Tìm u tiết ACTH lạc chỗ, tức khi ACTH cao. Người này ACTH bị ức chế.
++ Chụp CT tuyến thượng thận ~ CT scan of the adrenal glands :: Cortisol cao mà ACTH thấp nghĩa là tuyến thượng thận tự tiết. Bước tiếp theo là tìm khối u ở đó.
+- Chụp MRI tuyến yên ~ MRI of the pituitary gland :: Dành cho trường hợp ACTH bình thường hoặc cao. Chụp yên lúc này còn dễ tìm ra u nhỏ tình cờ, không liên quan.
+- Lấy mẫu máu xoang đá dưới ~ Inferior petrosal sinus sampling :: Dùng để phân biệt ACTH từ tuyến yên hay từ nơi khác khi ACTH cao mà MRI yên không rõ.
+- Test ức chế dexamethasone liều cao ~ High-dose dexamethasone suppression test :: Cũng chỉ có ý nghĩa khi ACTH không thấp, để phân biệt bệnh Cushing với ACTH lạc chỗ.
+T Đi đúng ba bậc: có thừa cortisol thật không, ACTH cao hay thấp, rồi mới chụp chỗ nào.
+X Bậc 1 đã xong: hai xét nghiệm khác nhau (cortisol niệu 24 giờ và dexamethasone 1 mg) đều bất thường, và đã loại trừ corticoid từ ngoài vào. Bậc 2: **ACTH dưới 5**, tuyến yên bị ức chế vì cortisol quá cao, nên nguồn nằm ở **tuyến thượng thận**. Bậc 3: chụp CT thượng thận.
+X Chụp hình trước khi có ACTH là lỗi hay gặp, vì u tuyến yên nhỏ và u thượng thận tình cờ đều phổ biến ở người khỏe mạnh. Đề kiểu Mỹ thường gài đúng chỗ này.
+| ACTH | Nguồn | Bước tiếp |
+| Thấp (< 5–10) | U hoặc tăng sản thượng thận | CT thượng thận |
+| Bình thường hoặc cao | Tuyến yên (hay gặp nhất) | MRI yên, dexamethasone liều cao |
+| Rất cao, kali thấp, sạm da | ACTH lạc chỗ | CT ngực, bụng |
+O Hội chứng Cushing đã xác nhận mà ACTH thấp: chụp CT tuyến thượng thận.
+N Đề Mỹ thường cho "không dùng thuốc" rồi đi thẳng vào Cushing nội sinh. Ở Việt Nam, thuốc trị đau khớp, thuốc nam trộn corticoid gặp nhiều, nên câu hỏi về thuốc phải đi đầu, và cortisol sáng thấp gợi ý Cushing do thuốc.
+R Endocrine Society, chẩn đoán hội chứng Cushing; First Aid Step 2 CK PDF tr. 230–233
+
+@ qn12 suythuongthan 3
+V Nữ 57 tuổi bị viêm khớp dạng thấp, tụt huyết áp vào ngày thứ nhất sau cắt túi mật nội soi. Ca mổ thuận lợi, mất máu ít. Bà {{uống prednisone 15 mg mỗi ngày suốt 2 năm}} nhưng {{hết thuốc từ 10 ngày trước}} và không báo khi nhập viện.
+V Bà lừ đừ, buồn nôn. Nhiệt độ 37,9°C, huyết áp {{74/42 mmHg sau khi truyền 2 lít Ringer lactate}} và đang chạy noradrenaline, mạch 118 lần/phút. Mặt tròn, da mỏng, {{không sạm da}}. Vết mổ khô, bụng mềm. Hemoglobin không đổi so với trước mổ.
+E A 57-year-old woman with rheumatoid arthritis develops hypotension on the first day after laparoscopic cholecystectomy. The operation was uncomplicated with minimal blood loss. She {{had taken prednisone 15 mg daily for 2 years}} but {{ran out of it 10 days ago}} and did not mention this on admission.
+E She is lethargic and nauseated. Temperature is 37.9°C (100.2°F), blood pressure is {{74/42 mm Hg after 2 L of lactated Ringer solution}} and during norepinephrine infusion, and pulse is 118/min. She has a round face and thin skin; {{there is no hyperpigmentation}}. The incisions are dry and the abdomen is soft. Hemoglobin concentration is unchanged from before surgery.
+L Natri ~ Sodium | 130 mEq/L | 136–146
+L Kali ~ Potassium | {{4.2 mEq/L}} | 3.5–5.0
+L Glucose ~ Glucose | {{56 mg/dL (3.1 mmol/L)}} | 70–100
+L Creatinine ~ Creatinine | 1.1 mg/dL (97 µmol/L) | 0.5–1.1
+L Lactate ~ Lactate | 2.1 mmol/L | 0.5–2.0
+Q Ngoài truyền glucose, bước xử trí tiếp theo nào phù hợp nhất?
+QE In addition to intravenous glucose, which of the following is the most appropriate next step?
+- Fludrocortisone đường uống ~ Oral fludrocortisone :: Suy thượng thận do ngưng corticoid là thể thứ phát, aldosterone vẫn còn nên không cần. Thuốc uống cũng không cứu kịp cơn cấp.
++ Hydrocortisone 100 mg tĩnh mạch ~ Intravenous hydrocortisone 100 mg :: Cơn suy thượng thận cấp phải được bù glucocorticoid ngay, không chờ xét nghiệm.
+- Làm test ACTH rồi chờ kết quả ~ ACTH stimulation test, then await results :: Có thể lấy máu đo cortisol trước khi tiêm, nhưng không được trì hoãn điều trị để chờ.
+- Levothyroxine tĩnh mạch ~ Intravenous levothyroxine :: Không có dấu suy giáp. Cho hormone giáp khi đang thiếu cortisol còn làm cơn suy thượng thận nặng thêm.
+- Tăng liều noradrenaline đơn thuần ~ Further increase in norepinephrine alone :: Thiếu cortisol thì mạch máu đáp ứng kém với catecholamine. Tăng liều mãi mà không bù cortisol thì huyết áp vẫn không lên.
+T Bệnh nhân sốc không đáp ứng dịch và vận mạch: lật lại danh sách thuốc đã dùng.
+X Uống prednisone kéo dài làm trục hạ đồi – tuyến yên – thượng thận ngủ quên. Ngưng đột ngột rồi gặp stress phẫu thuật, tuyến thượng thận không tiết đủ cortisol, gây **tụt huyết áp trơ với dịch và vận mạch, hạ đường huyết, hạ natri, buồn nôn, sốt nhẹ**.
+X Kali **bình thường** và da **không sạm** cho biết đây là thể thứ phát: thượng thận vẫn tiết aldosterone nhờ hệ renin, và ACTH không tăng. Hạ natri ở đây do thiếu cortisol làm tăng hormone chống bài niệu.
+| | Nguyên phát (Addison) | Thứ phát (ngưng corticoid) |
+| ACTH | Cao | Thấp |
+| Da | Sạm | Không sạm |
+| Kali | Cao | Bình thường |
+| Thuốc lâu dài | Hydrocortisone + fludrocortisone | Hydrocortisone |
+O Tụt huyết áp không đáp ứng dịch ở người mới ngưng corticoid kéo dài: tiêm ngay hydrocortisone 100 mg tĩnh mạch.
+R Endocrine Society, suy thượng thận; First Aid Step 2 CK PDF tr. 227–229
+
+@ qn13 suygiap 3 C
+V Nữ 46 tuổi đến khám vì tự sờ thấy khối ở cổ. Ba tháng nay cô hay hồi hộp, sợ nóng và {{sụt 3 kg}}. Không khàn tiếng, không nuốt vướng, chưa từng xạ trị vùng cổ, gia đình không ai bị ung thư tuyến giáp. Mạch 98 lần/phút, huyết áp 132/68 mmHg. Sờ thấy nhân chắc 2,5 cm ở thùy phải tuyến giáp, di động, không đau; không có hạch cổ, mắt bình thường.
+V Siêu âm: {{một nhân đặc 2,5 cm}}, đồng âm, bờ đều, không vi vôi hóa.
+E A 46-year-old woman comes to the office because she felt a lump in her neck. For 3 months she has had palpitations, heat intolerance, and {{a 3-kg (7-lb) weight loss}}. She has no hoarseness or dysphagia, no history of neck irradiation, and no family history of thyroid cancer. Pulse is 98/min and blood pressure is 132/68 mm Hg. There is a firm, mobile, nontender 2.5-cm nodule in the right thyroid lobe; there is no cervical lymphadenopathy, and the eyes are normal.
+E Ultrasonography shows {{a solitary 2.5-cm solid nodule}} that is isoechoic with regular margins and no microcalcifications.
+L TSH ~ TSH | {{0.03 µU/mL}} | 0.4–4.0
+L T4 tự do ~ Free T4 | 2.0 ng/dL (26 pmol/L) | 0.9–1.7
+Q Bước tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step?
+- Cắt toàn bộ tuyến giáp ~ Total thyroidectomy :: Chưa có chẩn đoán thì chưa mổ. Nhân nóng đơn độc nếu cần phẫu thuật cũng chỉ cắt một thùy.
+- Chọc hút tế bào bằng kim nhỏ ~ Fine-needle aspiration :: Là bước đúng khi TSH bình thường hoặc cao. Khi TSH thấp, nhân có thể là nhân nóng, rất hiếm khi ác tính và tế bào học dễ gây hiểu nhầm.
+- Levothyroxine để ức chế TSH ~ Levothyroxine for TSH suppression :: TSH đã gần bằng 0. Thêm hormone giáp chỉ làm cường giáp nặng hơn.
+- Siêu âm lại sau 12 tháng ~ Repeat ultrasonography in 12 months :: Cô đang cường giáp có triệu chứng, cần tìm nguyên nhân và điều trị ngay.
++ Xạ hình tuyến giáp ~ Thyroid scintigraphy :: TSH thấp nghĩa là có thể nhân tự tiết hormone. Xạ hình cho biết nhân nóng hay lạnh và quyết định bước sau.
+T Gặp nhân giáp, xét nghiệm đầu tiên là TSH. Kết quả TSH chọn đường đi tiếp cho bạn.
+X TSH 0,03 kèm T4 tự do cao: **cường giáp**. Với một nhân đơn độc, nghi ngờ hàng đầu là **u tuyến độc**: nhân tự tiết hormone, không cần TSH. Trên xạ hình, nhân này bắt thuốc mạnh ("nóng") còn mô giáp xung quanh gần như không bắt.
+X Nhân nóng có nguy cơ ung thư rất thấp (thường dưới 1–2%) nên **không cần chọc hút**, chuyển sang điều trị cường giáp: thuốc kháng giáp để chuẩn bị, rồi iod phóng xạ hoặc cắt thùy. Nếu nhân "lạnh" thì mới xét chọc hút theo kích thước và đặc điểm siêu âm.
+| TSH | Bước tiếp theo |
+| Thấp | Xạ hình: nóng thì điều trị cường giáp, lạnh thì xét chọc hút |
+| Bình thường hoặc cao | Chọc hút tùy kích thước và hình ảnh siêu âm |
+O Nhân giáp kèm TSH thấp: làm xạ hình trước; chỉ chọc hút tế bào khi nhân không bắt thuốc.
+R American Thyroid Association, nhân giáp; giáo trình trường, Điều trị Nội khoa bài 17–18
+
+@ qn14 xogan 3
+V Nam 56 tuổi bị xơ gan do viêm gan B, được đưa vào viện vì lừ đừ và đau bụng âm ỉ 2 ngày. Ông đang uống entecavir, spironolactone và furosemide. Nhiệt độ 37,9°C, huyết áp 102/62 mmHg, mạch 98 lần/phút. Vàng mắt, bụng căng, có dấu sóng vỗ, ấn đau nhẹ khắp bụng, không đề kháng. Run vẫy hai tay.
+V Dịch báng: màu vàng hơi đục, {{bạch cầu đa nhân 430/mm³}}, nhuộm Gram âm tính, SAAG 1,9 g/dL. Ông được tạm ngưng lợi tiểu, cho lactulose và {{ceftriaxone tĩnh mạch}}.
+E A 56-year-old man with cirrhosis due to hepatitis B is brought to the hospital because of 2 days of lethargy and dull abdominal pain. He takes entecavir, spironolactone, and furosemide. Temperature is 37.9°C (100.2°F), blood pressure is 102/62 mm Hg, and pulse is 98/min. He has scleral icterus, a distended abdomen with a fluid wave, and mild diffuse tenderness without guarding. Asterixis is present.
+E Ascitic fluid is slightly cloudy with {{430 neutrophils/mm³}}, a negative Gram stain, and a serum-ascites albumin gradient of 1.9 g/dL. Diuretics are withheld, and lactulose and {{intravenous ceftriaxone}} are begun.
+L Creatinine ~ Creatinine | {{1.8 mg/dL (159 µmol/L); tháng trước 1.0 ~ 1.8 mg/dL (159 µmol/L); 1.0 last month}} | 0.6–1.2
+L BUN ~ Urea nitrogen | 38 mg/dL (13.6 mmol/L) | 7–18
+L Bilirubin toàn phần ~ Total bilirubin | {{6.1 mg/dL (104 µmol/L)}} | 0.1–1.0
+L Albumin ~ Albumin | 2.3 g/dL | 3.5–5.5
+L INR ~ INR | 1.8 | 0.8–1.1
+Q Biện pháp nào thêm vào lúc này giúp giảm nguy cơ suy thận và tử vong?
+QE Which of the following additional measures is most likely to reduce the risk of renal failure and death?
++ Albumin tĩnh mạch ~ Intravenous albumin :: Đã được chứng minh giảm suy thận và tử vong trong viêm phúc mạc tự phát, rõ nhất khi creatinine > 1, BUN > 30 hoặc bilirubin > 4 mg/dL.
+- Chọc tháo 8 lít dịch báng ~ Large-volume paracentesis of 8 L :: Làm giảm thể tích tuần hoàn hiệu quả lúc thận đang yếu, dễ dẫn tới hội chứng gan thận.
+- Furosemide tĩnh mạch liều cao ~ High-dose intravenous furosemide :: Lợi tiểu khi đang tổn thương thận cấp và nhiễm trùng sẽ làm giảm tưới máu thận thêm.
+- Propranolol đường uống ~ Oral propranolol :: Có ích để phòng vỡ giãn tĩnh mạch, nhưng không nên bắt đầu lúc nhiễm trùng, huyết áp thấp và suy thận cấp.
+- Thêm gentamicin tĩnh mạch ~ Addition of intravenous gentamicin :: Aminoglycoside độc với thận, nên tránh ở người xơ gan. Ceftriaxone đã phủ các vi khuẩn hay gặp.
+T Kháng sinh đã đúng. Cơ quan nào ở bệnh nhân này sẽ hỏng tiếp theo?
+X Bạch cầu đa nhân dịch báng **≥ 250/mm³** là đủ chẩn đoán viêm phúc mạc tự phát, dù Gram và cấy âm tính. Nhiễm trùng làm giãn mạch nội tạng, thận bị thiếu máu nuôi, dẫn tới **hội chứng gan thận**, nguyên nhân tử vong chính.
+X Albumin kéo dịch vào lòng mạch và gắn bớt chất viêm. Liều kinh điển: **1,5 g/kg trong 6 giờ đầu, rồi 1 g/kg vào ngày thứ 3**. Sau khi khỏi, bệnh nhân cần kháng sinh dự phòng lâu dài và được đánh giá ghép gan.
+| Dịch báng | Nghĩ tới |
+| Đa nhân ≥ 250, một loại vi khuẩn hoặc cấy âm | Viêm phúc mạc tự phát |
+| Nhiều loại vi khuẩn, đạm cao, glucose thấp | Thủng tạng: chụp CT, hội chẩn ngoại |
+| Tế bào lympho ưu thế, SAAG < 1,1 | Lao màng bụng, ung thư |
+O Viêm phúc mạc tự phát: ceftriaxone kèm albumin tĩnh mạch để giảm hội chứng gan thận và tử vong.
+R AASLD 2021, báng bụng và hội chứng gan thận; giáo trình trường, Điều trị Nội khoa bài 21
+
+@ qn15 xhth 4
+V Nam 52 tuổi, uống rượu nhiều năm, được đưa vào cấp cứu sau khi {{nôn ra khoảng 600 mL máu đỏ tươi}}. Lúc đến, huyết áp 88/54 mmHg, mạch 122 lần/phút. Sau 1 lít Ringer lactate, huyết áp 104/64 mmHg, mạch 100 lần/phút. Ông tỉnh, nói rõ, không nôn thêm. Có {{sao mạch ở ngực, lách to, báng bụng ít}}.
+E A 52-year-old man with many years of heavy alcohol use is brought to the emergency department after {{vomiting approximately 600 mL of bright red blood}}. On arrival, blood pressure is 88/54 mm Hg and pulse is 122/min. After 1 L of lactated Ringer solution, blood pressure is 104/64 mm Hg and pulse is 100/min. He is alert, speaks clearly, and has not vomited again. There are {{spider angiomata on the chest, splenomegaly, and mild ascites}}.
+L Hemoglobin ~ Hemoglobin | {{7.8 g/dL}} | 13.5–17.5
+L Tiểu cầu ~ Platelets | 72,000/mm³ | 150,000–400,000
+L INR ~ INR | 1.7 | 0.8–1.1
+L BUN ~ Urea nitrogen | 34 mg/dL (12.1 mmol/L) | 7–18
+L Creatinine ~ Creatinine | 0.9 mg/dL (80 µmol/L) | 0.6–1.2
+Q Trong lúc chờ nội soi, bước xử trí nào phù hợp nhất?
+QE While endoscopy is being arranged, which of the following is the most appropriate next step?
+- Đặt cầu nối cửa – chủ qua tĩnh mạch cảnh (TIPS) ~ Transjugular intrahepatic portosystemic shunt (TIPS) :: Dành cho chảy máu không cầm được bằng thuốc và nội soi, hoặc nhóm nguy cơ cao sau khi đã nội soi cầm máu.
++ Octreotide và ceftriaxone tĩnh mạch ~ Intravenous octreotide and ceftriaxone :: Octreotide giảm áp lực cửa, ceftriaxone giảm nhiễm trùng, tái chảy máu và tử vong. Cả hai cho ngay khi nghi, trước nội soi.
+- Propranolol đường uống ~ Oral propranolol :: Chẹn beta dùng để phòng ngừa. Lúc đang chảy máu, thuốc làm tụt áp và che phản ứng tim nhanh.
+- Truyền hồng cầu đến khi Hb đạt 10 g/dL ~ Red blood cell transfusion to a hemoglobin of 10 g/dL :: Truyền quá mức làm tăng áp lực cửa và tái chảy máu. Ngưỡng truyền là Hb dưới 7, đích 7–8.
+- Truyền huyết tương để INR về bình thường ~ Fresh frozen plasma to normalize the INR :: INR ở người xơ gan không phản ánh đúng nguy cơ chảy máu. Truyền huyết tương làm quá tải thể tích và tăng áp lực cửa.
+T Người xơ gan nôn máu: hãy điều trị như giãn tĩnh mạch vỡ cho tới khi nội soi nói khác.
+X Sao mạch, lách to, báng, tiểu cầu thấp cho thấy **tăng áp cửa**, nên nguồn chảy máu khả dĩ nhất là **giãn tĩnh mạch thực quản**. Sau khi giữ đường thở và huyết động, có ba việc phải làm sớm: thuốc co mạch tạng, kháng sinh dự phòng, và **nội soi thắt trong 12 giờ**.
+X Kháng sinh hay bị quên. Người xơ gan chảy máu rất dễ nhiễm trùng, và nhiễm trùng lại làm chảy máu tái phát. Ceftriaxone 1 g mỗi ngày, tối đa 7 ngày, làm **giảm tử vong**.
+| Việc | Khi nào |
+| Truyền máu khi Hb < 7, đích 7–8 | Ngay |
+| Octreotide hoặc terlipressin | Ngay khi nghi, kéo dài 2–5 ngày |
+| Ceftriaxone | Ngay, tối đa 7 ngày |
+| Nội soi thắt giãn tĩnh mạch | Trong 12 giờ |
+| Chẹn beta + thắt lặp lại | Sau khi cầm máu, để phòng tái phát |
+O Nghi vỡ giãn tĩnh mạch thực quản: dùng ngay thuốc co mạch tạng và ceftriaxone, truyền máu hạn chế, nội soi trong 12 giờ.
+N Đề Mỹ gần như luôn viết octreotide, vì ở Mỹ terlipressin chỉ được duyệt cho hội chứng gan thận. Giáo trình trường và nhiều bệnh viện Việt Nam dùng terlipressin; hai thuốc cùng một vai trò.
+R AASLD, tăng áp cửa và xuất huyết do giãn tĩnh mạch; giáo trình trường, Điều trị Nội khoa bài 22
+
+@ qn16 vtc 3
+V Nữ 64 tuổi vào viện vì đau thượng vị lan ra lưng, nôn và {{sốt lạnh run}} từ hôm qua. Bà có sỏi túi mật, chưa mổ. Nhiệt độ {{39,5°C}}, huyết áp 92/56 mmHg, mạch 118 lần/phút, SpO2 95%. {{Vàng mắt}}, ấn đau thượng vị và hạ sườn phải. Bà trả lời chậm, hơi lú lẫn.
+V Siêu âm: nhiều sỏi túi mật, {{ống mật chủ giãn 12 mm}}. Bà được truyền Ringer lactate và piperacillin – tazobactam; sau 2 giờ huyết áp 106/64 mmHg.
+E A 64-year-old woman is admitted because of epigastric pain radiating to the back, vomiting, and {{fever with shaking chills}} since yesterday. She has gallstones and has not had surgery. Temperature is {{39.5°C (103.1°F)}}, blood pressure is 92/56 mm Hg, pulse is 118/min, and oxygen saturation is 95%. {{Scleral icterus}} is present, and there is epigastric and right upper quadrant tenderness. She answers slowly and is mildly confused.
+E Ultrasonography shows multiple gallstones and {{a common bile duct diameter of 12 mm}}. Lactated Ringer solution and piperacillin-tazobactam are begun; 2 hours later blood pressure is 106/64 mm Hg.
+L Bạch cầu ~ Leukocytes | 19,200/mm³ | 4,500–11,000
+L Bilirubin toàn phần / trực tiếp ~ Total / direct bilirubin | {{6.4 / 5.0 mg/dL}} | 0.1–1.0 / 0–0.3
+L ALP ~ Alkaline phosphatase | 428 U/L | 25–100
+L ALT ~ ALT | 296 U/L | 10–40
+L Lipase ~ Lipase | {{2,300 U/L}} | 13–60
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Cắt túi mật nội soi cấp cứu ~ Emergency laparoscopic cholecystectomy :: Nguồn nhiễm trùng nằm ở ống mật chủ. Cắt túi mật sẽ làm trong cùng đợt nằm viện, sau khi hết nhiễm trùng và viêm tụy lui.
+- Chụp cộng hưởng từ mật tụy (MRCP) theo lịch ~ Scheduled magnetic resonance cholangiopancreatography (MRCP) :: Hữu ích khi còn nghi ngờ có sỏi ống mật chủ. Ở đây đã rõ tắc mật kèm nhiễm trùng, chụp thêm chỉ làm trễ dẫn lưu.
+- Chụp CT bụng có cản quang tìm hoại tử tụy ~ Contrast CT scan to assess pancreatic necrosis :: Hoại tử chưa hiện rõ trong 48–72 giờ đầu, và lúc này việc gấp là thông đường mật.
++ Nội soi mật tụy ngược dòng (ERCP) trong 24 giờ ~ Endoscopic retrograde cholangiopancreatography (ERCP) within 24 hours :: Viêm tụy do sỏi kèm viêm đường mật cấp: phải lấy sỏi và dẫn lưu mật sớm.
+- Tiếp tục kháng sinh, đánh giá lại sau 72 giờ ~ Continue antibiotics and reassess in 72 hours :: Kháng sinh thấm kém vào đường mật đang tắc. Không dẫn lưu thì nhiễm trùng huyết quay lại.
+T Bà có hai bệnh cùng lúc. Bệnh nào giết người nhanh hơn?
+X Lipase tăng hơn 3 lần cùng đau kiểu tụy là **viêm tụy cấp**. Sốt, vàng da, đau hạ sườn phải (tam chứng Charcot) thêm tụt huyết áp và lú lẫn (ngũ chứng Reynolds) là **viêm đường mật cấp nặng**. Một viên sỏi kẹt ở bóng Vater gây ra cả hai.
+X Viêm tụy do sỏi **đơn thuần** không cần ERCP cấp, vì phần lớn sỏi tự trôi. Có **viêm đường mật** kèm theo thì cần ERCP trong 24 giờ. Đây là điểm phân biệt mà đề hay hỏi.
+| Tình huống viêm tụy do sỏi | Hướng xử trí |
+| Không viêm đường mật, bilirubin giảm dần | Điều trị nâng đỡ, cắt túi mật cùng đợt |
+| Chưa rõ còn sỏi ống mật chủ | MRCP hoặc siêu âm nội soi |
+| Có viêm đường mật | ERCP trong 24 giờ, rồi cắt túi mật |
+O Viêm tụy cấp do sỏi mật chỉ cần ERCP khẩn khi kèm viêm đường mật cấp.
+R ACG 2024, viêm tụy cấp; giáo trình trường, Điều trị Nội khoa bài 23
+
+@ qn17 tieuchay 3
+V Nữ 72 tuổi nằm viện vì viêm phổi, đã {{dùng ceftriaxone và clindamycin 8 ngày}}. Hôm nay bà {{tiêu phân nước 9 lần}}, đau quặn bụng dưới. Bà cũng đang uống omeprazole. Nhiệt độ 38,3°C, huyết áp 122/70 mmHg, mạch 102 lần/phút. Bụng chướng nhẹ, ấn đau hố chậu trái, {{nhu động ruột còn}}, không đề kháng.
+V Xét nghiệm phân: kháng nguyên GDH và {{độc tố Clostridioides difficile dương tính}}. Đây là lần đầu bà mắc. Ceftriaxone và clindamycin được ngưng.
+E A 72-year-old woman hospitalized for pneumonia {{has received ceftriaxone and clindamycin for 8 days}}. Today she has had {{nine watery stools}} and crampy lower abdominal pain. She also takes omeprazole. Temperature is 38.3°C (100.9°F), blood pressure is 122/70 mm Hg, and pulse is 102/min. The abdomen is mildly distended with left lower quadrant tenderness; {{bowel sounds are present}} and there is no guarding.
+E Stool testing is positive for glutamate dehydrogenase antigen and {{Clostridioides difficile toxin}}. This is her first episode. Ceftriaxone and clindamycin are discontinued.
+L Bạch cầu ~ Leukocytes | {{18,400/mm³}} | 4,500–11,000
+L Creatinine ~ Creatinine | {{1.7 mg/dL (150 µmol/L)}} | 0.5–1.1
+L Albumin ~ Albumin | 2.8 g/dL | 3.5–5.5
+Q Điều trị nào phù hợp nhất?
+QE Which of the following is the most appropriate pharmacotherapy?
+- Ciprofloxacin đường uống ~ Oral ciprofloxacin :: Fluoroquinolone là một trong những nhóm hay gây ra bệnh này và không diệt được C. difficile.
+- Loperamide đường uống ~ Oral loperamide :: Làm ruột ngừng co bóp, giữ độc tố lại, tăng nguy cơ phình đại tràng nhiễm độc.
+- Metronidazole đường uống ~ Oral metronidazole :: Kém hiệu quả hơn, nhất là ca nặng. Chỉ còn là phương án cuối cho ca nhẹ khi không có thuốc khác.
+- Vancomycin tĩnh mạch ~ Intravenous vancomycin :: Thuốc tiêm không vào được lòng đại tràng, nơi vi khuẩn đang sống.
++ Vancomycin đường uống ~ Oral vancomycin :: Không hấp thu qua ruột nên đạt nồng độ rất cao ngay tại chỗ. 125 mg, 4 lần mỗi ngày, trong 10 ngày.
+T Hai đáp án cùng tên thuốc, khác đường dùng. Vi khuẩn đang ở trong lòng ruột hay trong máu?
+X Tiêu chảy khởi phát trong viện sau nhiều ngày kháng sinh, bạch cầu tăng cao, độc tố dương tính: **viêm đại tràng do C. difficile**. Bạch cầu ≥ 15.000 hoặc creatinine > 1,5 mg/dL xếp loại **nặng**. Chưa có tụt huyết áp, liệt ruột hay phình đại tràng nên chưa phải thể tối cấp.
+X Vancomycin là trường hợp hiếm mà **thuốc uống mạnh hơn thuốc tiêm**. Việc đi kèm: ngưng kháng sinh gây bệnh, xem lại PPI có cần không, cách ly tiếp xúc và **rửa tay bằng xà phòng** (cồn không diệt được bào tử).
+| Mức độ | Dấu hiệu | Điều trị |
+| Không nặng | Bạch cầu < 15.000 và creatinine ≤ 1,5 | Fidaxomicin hoặc vancomycin uống |
+| Nặng | Bạch cầu ≥ 15.000 hoặc creatinine > 1,5 | Fidaxomicin hoặc vancomycin uống |
+| Tối cấp | Sốc, liệt ruột, phình đại tràng | Vancomycin uống 500 mg × 4 + metronidazole tĩnh mạch, hội chẩn ngoại |
+O Viêm đại tràng do C. difficile: vancomycin phải dùng đường uống; vancomycin tĩnh mạch không có tác dụng.
+N Hướng dẫn Mỹ năm 2021 ưu tiên fidaxomicin vì ít tái phát hơn, còn vancomycin uống vẫn được chấp nhận. Fidaxomicin rất đắt, nên nhiều nơi, trong đó có giáo trình trường, vẫn dùng vancomycin uống. Đề tốt sẽ không bắt bạn chọn giữa hai thuốc này.
+R IDSA/SHEA 2021, C. difficile; First Aid Step 2 CK PDF tr. 340
+
+@ qn18 aki 3
+V Nam 49 tuổi đến khám vì mệt, sốt nhẹ và {{nổi ban ở thân}} 5 ngày nay. {{Năm tuần trước, ông bắt đầu uống omeprazole}} vì ợ nóng. Ông không dùng kháng viêm, không tiểu buốt. Nhiệt độ 37,9°C, huyết áp 126/78 mmHg, mạch 84 lần/phút. Ban dát sẩn rải rác ở ngực và lưng. Không phù, không đau góc sườn sống. Uống nước bình thường, niêm mạc ẩm.
+V Siêu âm hai thận kích thước bình thường, không ứ nước. Soi nước tiểu: bạch cầu 25–30/quang trường, {{trụ bạch cầu}}, hồng cầu 2–4/quang trường, không có vi khuẩn. Cấy nước tiểu {{không mọc}}.
+E A 49-year-old man comes to the office because of 5 days of fatigue, low-grade fever, and {{a rash on his trunk}}. {{He began taking omeprazole 5 weeks ago}} for heartburn. He does not take anti-inflammatory drugs and has no dysuria. Temperature is 37.9°C (100.2°F), blood pressure is 126/78 mm Hg, and pulse is 84/min. There are scattered maculopapules on the chest and back. There is no edema or costovertebral angle tenderness. Oral intake has been normal and mucous membranes are moist.
+E Renal ultrasonography shows normal-sized kidneys without hydronephrosis. Urine microscopy shows 25–30 WBC/hpf, {{WBC casts}}, 2–4 RBC/hpf, and no bacteria. Urine culture shows {{no growth}}.
+L Creatinine ~ Creatinine | {{3.4 mg/dL (301 µmol/L); 3 tháng trước 0.9 ~ 3.4 mg/dL (301 µmol/L); 0.9 three months ago}} | 0.6–1.2
+L Kali ~ Potassium | 4.8 mEq/L | 3.5–5.0
+L Bạch cầu ái toan ~ Eosinophils | {{11%}} | 1–3
+L Protein niệu ~ Urine protein | 1+ | âm tính ~ negative
+Q Bước xử trí đầu tiên nào phù hợp nhất?
+QE Which of the following is the most appropriate initial step in management?
+- Chạy thận nhân tạo cấp cứu ~ Emergency hemodialysis :: Chỉ làm khi có tăng kali hoặc toan kháng trị, phù phổi, ngộ độc, hội chứng ure. Kali 4,8 và ông không có dấu nào.
+- Ciprofloxacin đường uống ~ Oral ciprofloxacin :: Trụ bạch cầu cũng gặp trong viêm đài bể thận, nhưng ông không đau hông lưng, không có vi khuẩn, cấy âm tính. Ciprofloxacin còn có thể gây thêm viêm thận kẽ.
++ Ngưng omeprazole ~ Discontinue omeprazole :: Viêm ống thận – mô kẽ cấp do thuốc: bỏ thuốc gây bệnh là bước đầu và quan trọng nhất.
+- Truyền nhanh 2 lít NaCl 0,9% ~ Rapid infusion of 2 L of 0.9% saline :: Dành cho tổn thương thận trước thận. Ông không mất nước, và trụ bạch cầu chỉ về mô kẽ.
+- Chụp CT hệ niệu có cản quang ~ CT urography with contrast :: Siêu âm đã loại trừ tắc nghẽn. Cản quang có thể làm thận xấu thêm.
+T Trụ trong nước tiểu cho biết bệnh ở đâu trong thận. Trụ bạch cầu mà cấy âm tính thì sao?
+X Creatinine tăng nhanh cùng **sốt, ban, tăng ái toan, trụ bạch cầu và cấy nước tiểu âm tính** sau vài tuần dùng thuốc mới: **viêm ống thận – mô kẽ cấp**. Đủ cả ba dấu sốt, ban, tăng ái toan chỉ gặp ở khoảng 10% bệnh nhân. Với PPI, bệnh thường kín đáo và khởi phát sau vài tuần đến vài tháng, nên hãy hỏi kỹ thuốc.
+X Sau khi ngưng thuốc, theo dõi creatinine trong 5–7 ngày. Không cải thiện, hoặc suy thận nặng, thì **sinh thiết thận** để xác định và cân nhắc corticoid.
+| Cặn nước tiểu | Nghĩ tới |
+| Trụ hạt nâu bùn | Hoại tử ống thận cấp |
+| Trụ hồng cầu, hồng cầu biến dạng | Viêm cầu thận |
+| Trụ bạch cầu, cấy âm | Viêm ống thận – mô kẽ cấp |
+| Trụ bạch cầu, cấy dương, đau hông lưng | Viêm đài bể thận |
+| Cặn sạch, trụ trong | Trước thận |
+O Suy thận cấp kèm trụ bạch cầu và cấy nước tiểu âm tính sau khi dùng thuốc mới (PPI, kháng sinh, NSAID): ngưng thuốc nghi ngờ trước tiên.
+R KDIGO, tổn thương thận cấp; First Aid Step 2 CK PDF tr. 965–969
+
+@ qn19 cauthan 4 C
+V Nam 47 tuổi mang HBsAg dương tính, được chẩn đoán {{bệnh cầu thận màng}} qua sinh thiết 4 tháng trước. Ông vào viện vì {{đau hông lưng trái đột ngột}} và tiểu ra máu từ hôm qua. Nhiệt độ 37,3°C, huyết áp 134/82 mmHg, mạch 92 lần/phút. Phù trắng hai chân tới đùi. Ấn đau hông lưng trái. {{Tĩnh mạch thừng tinh trái giãn, không xẹp khi nằm}}, tuần trước chưa có.
+V Siêu âm: {{thận trái to 14 cm}}, thận phải 11 cm; không ứ nước, không thấy sỏi.
+E A 47-year-old man with positive hepatitis B surface antigen was diagnosed with {{membranous nephropathy}} by biopsy 4 months ago. He comes to the hospital because of {{sudden left flank pain}} and blood in the urine since yesterday. Temperature is 37.3°C (99.1°F), blood pressure is 134/82 mm Hg, and pulse is 92/min. There is pitting edema to the thighs and left flank tenderness. There is {{a left-sided varicocele that does not decompress when he lies down}}; it was not present last week.
+E Ultrasonography shows {{a 14-cm left kidney}} and an 11-cm right kidney with no hydronephrosis or stones.
+L Albumin ~ Albumin | {{1.8 g/dL}} | 3.5–5.5
+L Protein niệu 24 giờ ~ 24-hour urine protein | {{9.2 g}} | < 0.15
+L Creatinine ~ Creatinine | 1.7 mg/dL (150 µmol/L); tuần trước 1.0 ~ 1.7 mg/dL (150 µmol/L); 1.0 last week | 0.6–1.2
+L LDH ~ Lactate dehydrogenase | {{690 U/L}} | 45–200
+Q Cơ chế nào giải thích đúng nhất tình trạng cấp tính hiện nay?
+QE Which of the following mechanisms best explains this patient's acute condition?
+- Kết tinh muối calci trong đài bể thận ~ Crystallization of calcium salts in the renal pelvis :: Sỏi gây đau quặn kèm ứ nước. Siêu âm không thấy sỏi hay ứ nước, và sỏi không làm thận to 14 cm.
+- Lắng đọng phức hợp miễn dịch tạo liềm cầu thận ~ Immune complex deposition with crescent formation :: Viêm cầu thận liềm ảnh hưởng hai thận như nhau, có trụ hồng cầu. Nó không giải thích được đau và to một bên.
++ Mất antithrombin qua nước tiểu gây tăng đông ~ Urinary loss of antithrombin causing hypercoagulability :: Hội chứng thận hư nặng làm mất antithrombin và gan tăng tổng hợp yếu tố đông máu, dẫn tới huyết khối tĩnh mạch thận trái.
+- Tế bào ung thư xâm lấn tĩnh mạch thận ~ Malignant invasion of the renal vein :: Ung thư thận trái cũng gây giãn tĩnh mạch thừng tinh, nhưng siêu âm không có khối u, và diễn tiến chỉ trong 1 ngày.
+- Vi khuẩn đi ngược dòng từ bàng quang ~ Ascending bacterial infection from the bladder :: Viêm đài bể thận có sốt cao, lạnh run, tiểu buốt. Ông không sốt, và nhiễm trùng không gây giãn tĩnh mạch thừng tinh.
+T Tĩnh mạch tinh hoàn trái đổ vào đâu? Trả lời được là có chẩn đoán.
+X Người bệnh cầu thận màng đang thận hư nặng (albumin 1,8, đạm niệu 9,2 g) đột ngột đau hông lưng, tiểu máu, LDH cao và một thận to: **huyết khối tĩnh mạch thận**. Máu không thoát ra được nên thận sưng và thiếu máu nuôi.
+X Manh mối giải phẫu: **tĩnh mạch tinh hoàn trái đổ vào tĩnh mạch thận trái**, còn bên phải đổ thẳng vào tĩnh mạch chủ dưới. Tắc tĩnh mạch thận trái làm máu tinh hoàn trái ứ lại, tạo búi giãn không xẹp khi nằm.
+X Thận hư gây tăng đông vì mất antithrombin qua nước tiểu, tăng fibrinogen và tăng kết tập tiểu cầu. Nguy cơ cao nhất ở **bệnh cầu thận màng**, nhất là khi albumin dưới 2,5 g/dL. Xác định bằng CT hoặc MRI mạch máu; điều trị bằng kháng đông.
+O Hội chứng thận hư, đặc biệt bệnh cầu thận màng, gây tăng đông do mất antithrombin; đau hông lưng và tiểu máu đột ngột gợi ý huyết khối tĩnh mạch thận.
+N Đề Mỹ hay gắn bệnh cầu thận màng với kháng thể anti-PLA2R hoặc ung thư. Ở Việt Nam viêm gan B phổ biến, nên gặp bệnh cầu thận màng nhớ thử HBsAg.
+R KDIGO 2021, bệnh cầu thận; First Aid Step 2 CK PDF tr. 976–977
+
+@ qn20 vknk 4
+V Nam 67 tuổi bị viêm khớp dạng thấp, đang tiêm {{adalimumab}} và uống {{prednisone 7,5 mg}} mỗi ngày. Ông cũng có tiền sử gút. Hai ngày nay {{gối phải}} sưng đau dữ dội, không đi được. Các khớp khác không thay đổi. Nhiệt độ {{37,8°C}}, huyết áp 128/76 mmHg, mạch 94 lần/phút. Gối phải nóng, đỏ, tràn dịch nhiều, đau khi cử động rất nhẹ.
+V Chọc dịch khớp gối: dịch đục, {{bạch cầu 82.000/mm³, 94% đa nhân}}, có {{vài tinh thể hình kim, lưỡng chiết quang âm}}. Nhuộm Gram: {{không thấy vi khuẩn}}. Đang chờ cấy dịch khớp và cấy máu.
+E A 67-year-old man with rheumatoid arthritis receives {{adalimumab}} and takes {{prednisone 7.5 mg}} daily. He also has a history of gout. For 2 days he has had severe pain and swelling of {{the right knee}} and cannot walk. His other joints are unchanged. Temperature is {{37.8°C (100.0°F)}}, blood pressure is 128/76 mm Hg, and pulse is 94/min. The right knee is warm and red with a large effusion and pain on slight movement.
+E Synovial fluid is cloudy with {{82,000 leukocytes/mm³ (94% neutrophils)}} and {{a few needle-shaped, negatively birefringent crystals}}. Gram stain shows {{no organisms}}. Synovial fluid and blood cultures are pending.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chờ kết quả cấy rồi mới dùng kháng sinh ~ Await culture results before giving antibiotics :: Sụn khớp có thể hỏng trong vài ngày. Đã lấy mẫu cấy rồi thì cho kháng sinh ngay.
+- Colchicine đường uống ~ Oral colchicine :: Tinh thể urat chỉ chứng minh ông có gút, không loại trừ nhiễm khuẩn. Trị gút đơn thuần sẽ bỏ sót bệnh nguy hiểm hơn.
+- Tăng liều prednisone ~ Increase in prednisone dose :: Đợt bùng phát viêm khớp dạng thấp thường đau nhiều khớp đối xứng. Tăng corticoid khi có nhiễm khuẩn rất nguy hiểm.
+- Tiêm triamcinolone vào khớp ~ Intra-articular triamcinolone injection :: Chống chỉ định khi chưa loại trừ khớp nhiễm khuẩn.
++ Kháng sinh tĩnh mạch và dẫn lưu khớp ~ Intravenous antibiotics and joint drainage :: Bạch cầu trên 50.000 ở người suy giảm miễn dịch: coi là nhiễm khuẩn cho đến khi loại trừ. Vancomycin kèm ceftriaxone, và hút hoặc rửa khớp.
+T Đề đưa cho bạn tinh thể để bạn dừng lại. Có gì trong dịch khớp mà gút đơn thuần khó giải thích?
+X Đây là ca về **lỗi chốt chẩn đoán quá sớm**. Gút và viêm khớp nhiễm khuẩn có thể xảy ra **cùng lúc**. Bạch cầu dịch khớp 82.000 với đa nhân ưu thế, một khớp đơn độc nặng hẳn lên ở người dùng thuốc sinh học và corticoid: phải điều trị như nhiễm khuẩn.
+X Nhuộm Gram chỉ dương tính ở khoảng một nửa số ca, nên **Gram âm tính không loại trừ**. Corticoid và thuốc kháng TNF còn làm sốt và CRP không tăng nhiều. Tụ cầu vàng hay gặp nhất, nên cần vancomycin; người suy giảm miễn dịch thêm ceftriaxone hoặc cefepime để phủ Gram âm. Tạm ngưng adalimumab.
+| Dịch khớp | Bạch cầu/mm³ | Gợi ý |
+| Không viêm | < 2.000 | Thoái hóa khớp |
+| Viêm | 2.000–50.000 | Viêm khớp dạng thấp, gút |
+| Nhiễm khuẩn | > 50.000, đa nhân > 75–90% | Viêm khớp nhiễm khuẩn |
+O Có tinh thể trong dịch khớp không loại trừ nhiễm khuẩn; một khớp sưng đột ngột với bạch cầu > 50.000/mm³ cần kháng sinh và dẫn lưu ngay.
+R Giáo trình trường, Triệu chứng & Bệnh học Tập 2 bài 58; First Aid Step 2 CK PDF tr. 467–470

@@ -1,0 +1,159 @@
+id: 7
+title: Rối loạn tăng huyết áp trong thai kỳ
+part: 2
+src: Giáo trình bài 7 · Slide Rối loạn tăng huyết áp thai kỳ
+lead: Gọi đúng tên 4 thể tăng huyết áp, nhận ra dấu hiệu nặng, xử trí sản giật và biết ai cần aspirin.
+%% learn
+## Bốn thể bệnh
+| Thể | Mốc nhận diện |
+| **Tăng huyết áp mạn** | Có trước thai hoặc trước 20 tuần, không về bình thường sau 12 tuần hậu sản |
+| **Tăng huyết áp thai kỳ** | Sau 20 tuần, không đạm niệu, về bình thường trong 12 tuần hậu sản |
+| **Tiền sản giật (TSG)** | Sau 20 tuần, HA cao kèm đạm niệu (hoặc tổn thương cơ quan) |
+| **TSG ghép trên THA mạn** | THA mạn, sau 20 tuần mới xuất hiện đạm niệu |
+**Sản giật** = TSG + co giật. Mọi cơn co giật trong thai kỳ là sản giật cho đến khi loại trừ được.
+> Ngoại lệ mốc 20 tuần: đa thai và **thai trứng** có thể gây TSG sớm hơn.
+## Tiêu chuẩn TSG
+- HA **≥ 140 và/hoặc ≥ 90 mmHg** sau 20 tuần, trước đó bình thường.
+- Đạm niệu **≥ 0,3 g/24 giờ**, hoặc **P/C ≥ 0,3**, hoặc que nhúng ≥ 1+.
+## Dấu hiệu nặng (chỉ cần một)
+| Nhóm | Dấu hiệu |
+| Huyết áp | **≥ 160 và/hoặc ≥ 110 mmHg**, đo 2 lần cách ≥ 15 phút |
+| Thần kinh | Nhức đầu, mờ mắt, rối loạn tri giác |
+| Gan | **Đau thượng vị / hạ sườn phải**, AST > 70 U/L |
+| Thận | Nước tiểu < 500 mL/24 giờ, creatinin > 1,2 mg/dL |
+| Máu | **Tiểu cầu < 100.000/mm³**, LDH ≥ 600 U/L |
+| Phổi | Phù phổi, tím tái |
+| Theo bài giảng | Đạm niệu > 5 g/24 giờ, thai chậm tăng trưởng |
+## Cơ chế: hai giai đoạn
+- **Giai đoạn 1:** động mạch xoắn không biến đổi → nhau thiếu máu.
+- **Giai đoạn 2:** nhau phóng yếu tố kháng tạo mạch (sFlt-1 tăng, PlGF giảm) → tổn thương nội mô toàn thân → **co mạch**, thoát dịch, tiêu thụ tiểu cầu. TXA2 trội hơn PGI2.
+- Hệ quả: máu cô đặc (Hct tăng), phù, đạm niệu, tăng phản xạ gân xương, thai chậm tăng trưởng.
+## Hội chứng HELLP
+- **H**emolysis: bilirubin > 1,2 mg/dL, LDH > 600, mảnh vỡ hồng cầu, nước tiểu xá xị.
+- **EL**: AST > 70 U/L. **LP**: tiểu cầu < 100.000/mm³.
+- Gặp 4–12% TSG/sản giật. **20% không tăng hoặc tăng nhẹ HA**, 5% không đạm niệu. Cần chấm dứt thai kỳ.
+## Cơn sản giật
+Xâm nhiễm (30 giây – 1 phút) → giật cứng (30 giây) → giật gián cách (1 phút) → hôn mê. Xảy ra **trước sinh 50%, trong sinh 25%, sau sinh 25%**.
+## Điều trị TSG nặng và sản giật
+### 1. Ngừa và cắt co giật: MgSO4
+| | Giáo trình | Slide |
+| Tấn công | 2–4 g tiêm TM chậm | 3–4,5 g truyền TM 15–20 phút |
+| Duy trì | 1 g/giờ | 1–2 g/giờ |
+| Ngưng | 24–48 giờ sau sinh | 24 giờ sau sinh |
+! Trước mỗi liều phải còn **phản xạ gân xương**, thở ≥ 16 lần/phút, nước tiểu ≥ 30 mL/giờ. Ngộ độc: ngưng thuốc, **calci gluconat 10% 10 mL** tiêm TM chậm.
+### 2. Hạ áp khi HA ≥ 160/110
+- **Hydralazin 5 mg** TM chậm, lặp sau 15–20 phút; hoặc **labetalol** 10–20 mg TM rồi tăng dần (không dùng khi hen, suy tim); hoặc **nicardipin** truyền; hoặc **nifedipin** uống.
+- Đích: tâm trương **90–100 mmHg**, không hạ dưới 140/90 vì giảm tưới máu nhau.
+- Duy trì: methyldopa, labetalol, nifedipin chậm. **Chống chỉ định ức chế men chuyển.** Lợi tiểu chỉ khi phù phổi.
+### 3. Chấm dứt thai kỳ: điều trị triệt để duy nhất
+- Ổn định 24 giờ (TSG nặng) hoặc 12 giờ (sản giật); hoặc ngay khi nội khoa thất bại.
+- **24–34 tuần:** betamethason 12 mg × 2 liều cách 24 giờ, hoặc dexamethason 6 mg × 4 liều cách 12 giờ.
+- Bishop > 5: khởi phát chuyển dạ. Không thuận lợi: mổ lấy thai. Chuyển dạ: giảm đau, rút ngắn giai đoạn sổ, chờ Nhi.
+! Băng huyết sau sinh ở người TSG: **không dùng ergometrin**.
+## TSG chưa có dấu hiệu nặng
+Theo dõi ngoại trú được: HA mỗi 4 giờ, cân, nước tiểu, cử động thai; NST 1–2 lần/tuần; sinh trắc mỗi 2 tuần. Đủ tháng: sinh chủ động.
+## Sàng lọc và dự phòng
+- Lúc **11–13+6 tuần**: yếu tố mẹ + HA trung bình + PI động mạch tử cung + PlGF (hoặc PAPP-A). Dự phòng khi nguy cơ **≥ 1/100**.
+- **Một yếu tố nguy cơ cao:** tiền sử TSG, đa thai, THA mạn, ĐTĐ type 1–2, bệnh thận, lupus/kháng phospholipid.
+- **Hai yếu tố trung bình:** con so, BMI > 30, mẹ/chị em bị TSG, > 35 tuổi, khoảng cách thai > 10 năm, tiền sử sinh nhẹ cân.
+- **Aspirin 81–150 mg** uống tối, từ 11–13+6 đến 36 tuần. Calci > 1 g/ngày nếu ăn thiếu calci.
+- Tỷ số **sFlt-1/PlGF ≤ 38**: gần như loại trừ TSG trong 1 tuần (NPV 99,3%).
+%% core
+- **20 tuần** tách THA mạn với THA do thai; **đạm niệu hoặc tổn thương cơ quan** tách THA thai kỳ với TSG.
+- Nặng khi có **một** dấu: HA **≥ 160/110**, nhức đầu/mờ mắt, đau thượng vị, tiểu cầu **< 100.000**, AST tăng, creatinin > 1,2, phù phổi, thiểu niệu.
+- **MgSO4** ngừa và cắt giật; theo dõi **phản xạ gân xương, nhịp thở, nước tiểu**; giải độc **calci gluconat**.
+- Hạ áp cấp khi **≥ 160/110**: hydralazin, labetalol, nicardipin, nifedipin. Đích tâm trương **90–100**.
+- Điều trị triệt để: **chấm dứt thai kỳ**. Thêm corticoid nếu 24–34 tuần và mẹ ổn.
+- HELLP có thể **HA bình thường** (20%): đau thượng vị cuối thai kỳ phải thử tiểu cầu, men gan.
+- Nguy cơ cao: **aspirin 81–150 mg tối**, bắt đầu 11–13+6 tuần, ngưng 36 tuần.
+%% num
+140/90 :: Ngưỡng tăng huyết áp
+160/110 :: Ngưỡng nặng, phải hạ áp cấp
+0,3 :: Đạm niệu g/24 giờ và P/C
+100.000/mm³ :: Tiểu cầu của TSG nặng và HELLP
+AST > 70, LDH > 600 :: HELLP
+≥ 16 lần/phút, ≥ 30 mL/giờ :: Nhịp thở và nước tiểu để tiếp tục MgSO4
+25% :: Sản giật xảy ra sau sinh
+≥ 1/100 :: Nguy cơ cần aspirin
+≤ 38 :: sFlt-1/PlGF loại trừ TSG trong 1 tuần
+%% trap
+MgSO4 là thuốc hạ áp. => MgSO4 ngừa co giật. Hạ áp cần thuốc riêng.
+Sinh xong là hết nguy cơ sản giật. => 25% xảy ra sau sinh, tiếp tục MgSO4 ít nhất 24 giờ.
+HA càng hạ nhanh về bình thường càng tốt. => Hạ quá mức làm giảm tưới máu nhau; giữ tâm trương 90–100.
+Đau thượng vị cuối thai kỳ là đau dạ dày. => Nghĩ TSG nặng/HELLP trước.
+Aspirin bắt đầu lúc 28 tuần vẫn dự phòng được. => Phải bắt đầu sớm; 3 tháng giữa muộn và 3 tháng cuối không còn chỉ định.
+%% algo
+Sản phụ đang co giật
+- Gọi hỗ trợ, nằm nghiêng trái, thông đường thở, oxy, tránh chấn thương
+- MgSO4 liều tấn công rồi duy trì
+- Hạ áp nếu ≥ 160/110
+- Lấy máu: CTM, tiểu cầu, men gan, creatinin, LDH, đông máu; đặt thông tiểu
+- Nghe tim thai sau khi mẹ ổn
+- Ổn định rồi chấm dứt thai kỳ, đường sinh theo Bishop và tình trạng thai
+- Tiếp tục MgSO4 ít nhất 24 giờ sau sinh
+%% ask
+Ba dấu theo dõi khi truyền MgSO4? :: Phản xạ gân xương còn, thở ≥ 16 lần/phút, nước tiểu ≥ 30 mL/giờ.
+THA thai kỳ khác THA mạn ở đâu? :: Xuất hiện sau 20 tuần và về bình thường trong 12 tuần hậu sản.
+Vì sao không dùng ergometrin? :: Gây co mạch, tăng vọt huyết áp, dễ xuất huyết não.
+%% quiz
+#4
+Chị H., 24 tuổi, PARA 0000, thai 34 tuần 3 ngày, đến vì đau thượng vị và buồn nôn từ sáng. HA 138/88 mmHg, mạch 92, thở 18. Phù nhẹ hai chân. Hb 9,8 g/dL, tiểu cầu 78.000/mm³, AST 210 U/L, ALT 180 U/L, LDH 890 U/L, bilirubin toàn phần 2,1 mg/dL, que nhúng đạm 1+. Tim thai 145 lần/phút.
+? Chẩn đoán phù hợp nhất?
+- Viêm dạ dày cấp
++ Hội chứng HELLP
+- Tiền sản giật chưa có dấu hiệu nặng
+- Viêm gan siêu vi cấp
+= Đủ ba thành phần: tán huyết (LDH, bilirubin tăng, thiếu máu), men gan tăng, tiểu cầu dưới 100.000. HA không cao không loại trừ được vì khoảng 20% HELLP có HA bình thường hoặc tăng nhẹ. Viêm gan siêu vi thường có AST/ALT hàng nghìn, không tán huyết.
+#3
+Chị L., 19 tuổi, con so 37 tuần, được đưa vào cấp cứu khi đang co giật toàn thân. Người nhà kể nhức đầu, mờ mắt từ tối qua. Sau cơn: lơ mơ, HA 175/115 mmHg, SpO2 90%, đạm niệu 3+, tim thai 100 lần/phút.
+? Thuốc cần dùng đầu tiên để kiểm soát co giật?
+- Diazepam truyền tĩnh mạch liên tục 24 giờ
+- Phenytoin 15 mg/kg truyền tĩnh mạch
+- Furosemid 40 mg tĩnh mạch giảm phù não
++ MgSO4 tấn công tĩnh mạch rồi duy trì
+= Co giật ở thai phụ có HA cao và đạm niệu là sản giật, MgSO4 là thuốc đầu tay. Song song: đường thở, oxy, nghiêng trái và thuốc hạ áp vì HA trên 160/110. Nhịp tim thai chậm ngay sau cơn thường hồi phục khi mẹ ổn. Furosemid chỉ dùng khi phù phổi.
+#4
+Sản phụ sản giật đã sinh, đang truyền MgSO4 duy trì 2 g/giờ, giờ thứ 10. Điều dưỡng báo: lơ mơ, phản xạ gối mất, thở 9 lần/phút, SpO2 91%, nước tiểu 15 mL/giờ, HA 130/85.
+? Xử trí đúng nhất?
++ Ngưng MgSO4, hỗ trợ hô hấp, calci gluconat 10% 10 mL TM chậm
+- Tăng MgSO4 lên 3 g/giờ vì tri giác giảm báo trước cơn giật
+- Giảm MgSO4 còn 1 g/giờ, truyền thêm 500 mL dịch, theo dõi
+- Giữ MgSO4, tiêm hydralazin 5 mg và furosemid 20 mg TM
+= Mất phản xạ gối, thở chậm và thiểu niệu là ngộ độc magnesi; thuốc thải qua thận nên tích lũy khi thiểu niệu. Phải ngưng hẳn, hỗ trợ hô hấp và dùng chất đối kháng. Giảm liều là chưa đủ khi đã ức chế hô hấp. HA 130/85 không cần hạ.
+#5
+Chị M., 30 tuổi, PARA 1001, thai 30 tuần 2 ngày. Nhức đầu, HA 170/112 mmHg (đo lại sau 15 phút 168/110), đạm niệu 3+. Tiểu cầu 160.000, AST 35, creatinin 0,8. EFW BPV 12, Doppler động mạch rốn bình thường, CTG tốt. Sau hydralazin và MgSO4: HA 148/96, hết nhức đầu.
+? Kế hoạch hợp lý nhất?
++ Nằm viện tuyến có NICU, corticoid, theo dõi sát, chấm dứt khi có dấu xấu
+- Cho về với nifedipin uống vì huyết áp đã ổn, tái khám sau 1 tuần
+- Khởi phát chuyển dạ ngay bằng oxytocin vì huyết áp đã kiểm soát được
+- Mổ lấy thai ngay trong hôm nay vì đã đủ tiêu chuẩn tiền sản giật nặng
+= Thai 30 tuần, mẹ đáp ứng điều trị, không có tổn thương gan, máu, thận và thai tốt: kéo dài có kiểm soát để đủ corticoid và giảm biến chứng non tháng. Phải ở nơi hồi sức được cả hai. Cần chấm dứt nếu HA không kiểm soát, HELLP, phù phổi, sản giật, nhau bong non hoặc suy thai. TSG nặng không theo dõi ngoại trú.
+#3
+Chị K., 36 tuổi, thai 12 tuần, PARA 1101, lần trước mổ lấy thai 31 tuần vì TSG nặng. BMI 27. HA 118/72. Không dị ứng thuốc, không loét dạ dày.
+? Dự phòng nào nên bắt đầu?
+- Methyldopa 250 mg x 3 lần/ngày
+- MgSO4 uống
++ Aspirin 81–150 mg uống buổi tối đến 36 tuần
+- Chờ tới 24 tuần, làm sFlt-1/PlGF rồi mới quyết định
+= Tiền sử TSG là yếu tố nguy cơ cao, chỉ một yếu tố là đủ chỉ định aspirin. Thời điểm hiệu quả là 11–13 tuần 6 ngày. Hạ áp không dự phòng TSG khi HA bình thường. Đợi 24 tuần là quá muộn để dự phòng.
+#5
+Chị Q., 28 tuổi, tăng huyết áp từ 2 năm trước, đang mang thai 9 tuần. Đang uống enalapril 10 mg/ngày, HA 132/84 mmHg. Đạm niệu âm, creatinin 0,7.
+? Kế hoạch tổng thể nào tốt nhất?
+- Đổi sang losartan và lợi tiểu thiazid, aspirin khi có đạm niệu dương tính
+- Ngưng mọi thuốc hạ áp, ăn nhạt tuyệt đối, dùng lại khi HA trên 160/110 mmHg
++ Đổi sang methyldopa/labetalol/nifedipin, xét nghiệm nền, aspirin từ 11–13 tuần
+- Tiếp tục enalapril vì HA đang ổn, thử đạm niệu mỗi tháng, aspirin từ 28 tuần
+= Ức chế men chuyển và ức chế thụ thể gây tổn thương thận thai, thiểu ối, FGR nên phải đổi. THA mạn là nguy cơ cao, cần aspirin đúng thời điểm. Đạm niệu và creatinin nền giúp nhận ra TSG ghép sau 20 tuần. Lợi tiểu làm giảm thể tích tuần hoàn, giảm tưới máu nhau.
+#4
+Chị T., 32 tuổi, sinh thường 3 ngày trước, thai kỳ bình thường. Nhức đầu dữ dội, nhìn mờ, HA 165/108 mmHg, phản xạ gối 3+, đạm niệu 2+. Không yếu liệt, không sốt.
+? Nhận định và xử trí ban đầu?
+- Viêm màng não, chọc dò tủy sống trước
++ Tiền sản giật nặng hậu sản, nhập viện, MgSO4 và hạ áp
+- Nhức đầu do thiếu ngủ, cho paracetamol và về nhà
+- Tăng huyết áp mạn mới phát hiện, hẹn khám tim mạch
+= TSG và sản giật có thể khởi phát sau sinh, 25% cơn giật là sau sinh. HA trên 160 kèm triệu chứng thần kinh là dấu nặng, cần ngừa giật ngay. Nếu có dấu thần kinh khu trú hoặc không đáp ứng, mới cần hình ảnh học não.
+%% note
+Liều MgSO4 khác nhau giữa giáo trình (tấn công 2–4 g) và slide (3–4,5 g). Khi thi, ghi theo tài liệu thầy cô yêu cầu; khi đi lâm sàng, theo phác đồ bệnh viện.
+Tài liệu ghi nifedipin nhỏ dưới lưỡi. Khuyến cáo hiện nay (WHO, ACOG) dùng đường uống vì ngậm dưới lưỡi có thể tụt HA đột ngột.
+Đạm niệu > 5 g và thai chậm tăng trưởng được bài giảng xếp là dấu nặng; ACOG hiện không còn dùng hai tiêu chuẩn này.
+Giáo trình in nhầm "protein/creatinine < 0,3" ở một chỗ; đúng là ≥ 0,3.

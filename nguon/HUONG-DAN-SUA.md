@@ -1,0 +1,152 @@
+# Hướng dẫn sửa trang Vườn Y khoa
+
+Dành cho người (hoặc đoạn chat Claude) sửa trang lần sau.
+
+## Cập nhật trang
+
+Mọi lệnh chạy trong thư mục `nguon/`.
+
+1. Sửa trong `content/` (bài, câu hỏi) hoặc `site/js`, `site/css` (giao diện). `site/data/` do máy tạo, không nằm trong kho.
+2. `python3 tools/build.py` phải báo 0 cảnh báo, 0 lỗi.
+3. Chạy kiểm thử.
+4. `python3 tools/xuat-github.py` để đặt trang mới ra ngoài cùng của kho.
+5. Đưa thay đổi lên nhánh `main`. Vài phút sau trang tự đổi.
+
+**Không đổi** các khóa lưu trên máy `vuon-y-khoa-1`, `vuon-y-khoa-run`, `vuon-y-khoa-da-nhap`, `vuon-y-khoa-mon`, `vuon-y-khoa-tieng`, và không đổi mã bài, mã câu: đổi là người học mất tiến độ.
+
+## Trang hoạt động thế nào
+
+- **Hôm nay:** bốn nhà nấm, việc hôm nay, hộp quà hằng ngày, tem tuần, ngày thi từng môn. Mỗi ngày trang mời vào 2 trong 4 môn, xoay vòng; môn đã đặt ngày thi thì ngày nào cũng có (hàm `luot` trong `nha.js`).
+- **Nhà của môn:** lối vào bốn mục và khu vườn. Mỗi bài là một bông hoa: đọc tổng quan → mầm, ôn 80/20 → nụ, trắc nghiệm từ 80% → nở.
+- **Tổng quan, 80/20, Trắc nghiệm, Thi tuần:** hàng nút đổi môn ở trên cùng, trang nhớ môn vừa xem.
+- **Quốc tế:** học 5 ca (có gợi ý, tô dữ kiện, giải thích từng đáp án), thi 20 ca trong 30 phút, đổi tiếng Việt – English, hộ chiếu dán tem 80 ca, trang "Ngoài kia họ ôn thi thế nào?". Ca này không lẫn vào đề tuần và đề trộn. Câu sai vẫn vào sổ câu sai.
+- **Bộ sưu tập 284 món:** 184 bạn thú theo bài học, 48 bạn thú phòng thi (đạt từ 1 sao, tuần 1–12, bốn môn), 36 họa tiết từ hộp quà hằng ngày, 16 bạn thú du lịch (cứ 5 ca quốc tế đúng được một bạn).
+- **Hộp quà:** khởi động 3 câu, học hoặc ôn 1 bài, trả lời đúng 5 câu → mở một hộp mỗi ngày.
+- **Trộn ca:** chọn môn, mức Bloom, số ca, luyện tập hoặc thi thử 90 giây mỗi ca.
+- **Đề thi:** tuần 1–4 cố định (Nhi là tuần 1–6); các tuần sau và đề trộn thì ghép từ câu có sẵn, ưu tiên câu từng sai và câu chưa gặp. Tạm dừng hoặc rời trang thì đồng hồ dừng.
+- **Tìm kiếm:** từ ngắn dưới 4 chữ chỉ khớp đầu từ; có bảng từ đồng nghĩa `SYN` và danh sách `RIENG` trong `bai.js`.
+- **Làm lại câu sai:** không tính điểm cho bài học, tránh việc làm lại 1–2 câu mà bài được 3 sao. Bấm liên kết vào Trắc nghiệm thì bắt đầu lượt mới; bấm Quay lại của trình duyệt thì vẫn thấy kết quả cũ.
+- **Nhắc ôn:** bài sau 1, 3, 7, 14, 30 ngày; câu sai sau 1, 3, 7 ngày.
+- **Giọt nước:** đọc bài 10, ôn 5, câu đúng 2, khởi động 3, mở quà 5, nộp đề 20 cộng số câu đúng.
+
+## Thêm bài, thêm môn
+
+Thêm bài vào môn có sẵn: viết vào `content/<môn>/`, sửa số bài ở dòng `MON` trong `tools/build.py`, rồi sửa các con số trong `site/index.html`, `chuc-nang.js`, `dong-bo.js`.
+
+Thêm một môn mới:
+1. `site/js/mon.js`: thêm một dòng với `open: 1`, `bloom`, `th` (số câu lý thuyết mỗi đề), `de` (số đề cố định nếu khác 4), `src`, `groups`. Mã phần chỉ gồm chữ thường không dấu và số, không trùng phần khác.
+2. `content/<môn>/*.txt` theo khuôn dưới.
+3. `tools/build.py`: thêm một dòng vào `MON`; nếu khác 4 đề thì thêm vào `SO_DE`.
+4. `site/js/art.js`: thêm mái nhà, hoa, thú phòng thi (`THI`, `AO`) và một khoảng `LECH` riêng để thú bài học không trùng.
+5. Sửa câu nguồn ở chân trang trong `site/index.html` và thẻ `claude:search`.
+6. Chạy `python3 tools/build.py`, rồi các bài kiểm thử ở phần Kiểm thử.
+
+Mã bài: Ngoại `g1`–`g27`, Nhi `h1`–`h86`, Sản `s1`–`s27`, Nội là chữ (`copd`, `tha`…).
+
+Khuôn một bài (xem mẫu thật trong `content/noi/`):
+
+```
+#ID mabai            (chữ thường không dấu và số, không trùng bài khác)
+#GROUP maphan
+#TITLE Tên bài
+#PNT Nguồn trong giáo trình trường
+#FA Nguồn First Aid  (không bắt buộc)
+#YDS Nguồn Đại học Y Dược TP.HCM hoặc hướng dẫn mới  (không bắt buộc)
+== OVERVIEW
+## Đề mục            (viết "## Mới: …" thì trang gắn nhãn Mới)
+- ý chính, **từ khóa**, ==tô vàng==, _nghiêng_
+- - ý con
+| cột | cột |        (dòng đầu là tiêu đề bảng)
+>> mẹo nhớ     !! lưu ý     ~~ so sánh hai sách
+== CORE
+- ý cốt lõi 80/20
+== Q
+?P4                  (ca luyện tập, Bloom 4; thêm T là câu lý thuyết: ?P3T)
+Đề bài và câu hỏi
++ đáp án đúng :: vì sao
+- đáp án sai :: vì sao
+- …
+- …
+! điểm mấu chốt
+?E1.3T               (câu đề thi, Bloom 3, lý thuyết)
+```
+
+Mỗi bài cần đúng 5 câu `?P` và ít nhất 4 câu `?E`; cả môn đủ 200 câu `?E` thì máy tự chia thành 4 đề (Nhi 300 câu, 6 đề). Trong file, đáp án đúng luôn đứng đầu; trang tự xáo khi hiện. Đừng đổi thứ tự lựa chọn của câu đã có, vì bài thi đang dở lưu theo thứ tự gốc. Môn Sản dùng khuôn riêng trong `content/san/`.
+
+### Thêm ca quốc tế
+
+Ca nằm trong `content/quoc-te/`, mỗi môn hai file (`noi-1.txt`, `noi-2.txt`, `ngoai-1.txt`…). Bài hướng dẫn nằm ở `huong-dan.md` cùng thư mục. Ca tự viết theo khuôn đề, không chép từ UWorld hay AMBOSS.
+
+```
+@ qn21 mabai 3 C       (mã ca, mã bài học liên quan, độ khó 1–5; C = câu chẩn đoán, không có C = câu xử trí)
+V Đoạn bệnh án tiếng Việt, {{dữ kiện quan trọng}}
+E Cùng đoạn đó bằng tiếng Anh, cùng số {{…}}
+L Natri ~ Sodium | 126 mEq/L | 136-146      (số viết kiểu Mỹ, bản tiếng Việt tự đổi dấu)
+Q Câu hỏi
+QE Câu hỏi tiếng Anh
++ đáp án đúng ~ tiếng Anh :: vì sao
+- đáp án sai ~ tiếng Anh :: vì sao           (đủ 4 dòng)
+T gợi ý
+X đoạn giải thích                            (nhiều dòng X, xen bảng | | được)
+O mục tiêu học tập
+N khác với Việt Nam                          (không bắt buộc)
+R nguồn
+```
+
+Mã ca: Nội `qn<số>`, Sản `qs<số>`, Ngoại `qg<số>`, Nhi `qh<số>`. Thêm ca thì sửa số 80 trong `chuc-nang.js`. Thi 20 ca lấy ngẫu nhiên, ưu tiên ca chưa làm và ca từng sai.
+
+## Bản đồ file
+
+| Chỗ | Nội dung |
+|---|---|
+| `content/` | Bài học và câu hỏi. Chỉ sửa nội dung ở đây. |
+| `content/san/ma-cau-cu.json` | Mã câu trang Sản cũ → mã mới. Giữ nguyên, không tạo lại. |
+| `tools/build.py` | Kiểm tra nội dung, ghi `site/data/` và `Vuon-Y-khoa.html` |
+| `site/js/mon.js` | Danh sách môn và phần |
+| `site/js/ban-thu.js`, `art.js` | Thú, họa tiết, nhà nấm, hoa, hộp quà |
+| `site/js/store.js` | Lưu tiến độ, đồng bộ, nhập từ trang cũ |
+| `site/js/fx.js` | Âm thanh, pháo giấy, mở quà |
+| `site/js/chung.js` | Menu, đồ dùng chung |
+| `site/js/nha.js` | Hôm nay, nhà của môn, bộ sưu tập, tiến độ |
+| `site/js/bai.js` | Danh sách bài, tìm kiếm, tổng quan, 80/20 |
+| `site/js/luyen.js` | Trắc nghiệm, khởi động, trộn ca |
+| `site/js/thi.js` | Bản đồ đề, phòng thi, kết quả |
+| `site/js/quoc-te.js` | Mục Quốc tế, hộ chiếu, trang Ngoài kia họ ôn thi thế nào |
+| `site/js/app.js` | Đường dẫn, phím tắt, tải dữ liệu |
+| `site/css/site.css` | Giao diện |
+| `tools/xuat-github.py` | Đặt trang mới ra ngoài cùng của kho GitHub |
+
+Mọi file js dùng chung một không gian tên và nạp theo thứ tự trong `index.html`.
+
+## Kiểm thử
+
+Chạy bằng `node`, cần Playwright. Các bài độc lập, chạy cùng lúc được.
+
+- `tools/kiem-thu/moi-trang.js 360`: mở mọi trang (879 trang mỗi cỡ; chạy mỗi cỡ một lệnh, song song; gồm từng ca quốc tế trước và sau khi trả lời), tìm lỗi mã, tràn ngang, chữ nhỏ, nút bé, chữ khó đọc.
+- `tools/kiem-thu/chuc-nang.js`: 19 tình huống dùng thật.
+- `tools/kiem-thu/dong-bo.js`: hai máy, mất kết nối, file không cần mạng, tải lỗi.
+- `tools/kiem-thu/nhap-trang-cu.js <file Sản cũ> <thư mục site của Nội cũ>`: học trên trang cũ rồi so tiến độ mang sang.
+- `tools/kiem-thu/chup-man-hinh.js`, `chup-dang-hoc.js`: chụp để xem bằng mắt.
+
+Lần chạy cuối ngày 28/12/2026: tất cả đạt; mọi trang ở các cỡ 320, 360, 390, 768, 1366. Riêng `chup-dang-hoc.js` viết từ lúc có hai môn, chưa chạy lại. Chưa thử trên điện thoại thật. Phần đồng bộ mới thử với kho giả lập, chưa thử hai máy thật.
+
+## Các quyết định về kiến thức và giao diện
+
+Nguyên tắc: thi ở trường theo giáo trình PNT, phần mới ghi riêng và nói rõ khác chỗ nào. Số liệu được đối chiếu qua trích đoạn tìm kiếm, mỗi điểm từ hai nguồn trở lên.
+
+| Vấn đề được góp ý | Kết luận | Đã làm |
+|---|---|---|
+| COPD: GOLD 2026 đổi nhóm E thành ≥ 1 đợt cấp | Đúng, nhưng đã có GOLD 2027 (nhóm A ưu tiên LAMA), và còn sót cách xếp độ nặng đợt cấp Rome | Bài `copd` có bảng so GOLD 2023 (PNT) với 2026, 2027 |
+| Tăng huyết áp: thêm ESC 2024 | Số đúng; bài cũ không sai. Sót ACC/AHA 2025 | Bài `tha` có bảng Việt Nam, châu Âu, Mỹ |
+| Metformin khi eGFR 30–45 | Đúng, bài cũ thiếu | Bài `dtd2`: không khởi trị; đang dùng thì tối đa 1.000 mg/ngày |
+| Ngưỡng tiểu cầu khi sinh, mổ, tê vùng chỉ cần ghi chú | Chưa đủ: `s19` và `s18` nói lệch nhau về ngưỡng tê vùng | Thống nhất: mổ lấy thai ≥ 50.000, tê vùng ≥ 70.000, ghi thêm mốc 75–80 nghìn của trường |
+| Tầm soát cổ tử cung 21 hay 25 tuổi | Cả hai đúng, tùy hướng dẫn | Ghi chú chéo ở `s2`, `s20`, thêm ACS 12/2025 và ACOG 2026 |
+| Bảng xét nghiệm bị cắt trên điện thoại | Đúng | Vuốt ngang được, chữ gọn lại |
+| Tìm "ra" ra kết quả lạ | Đúng | Sửa cả cách tìm từ ngắn |
+| Làm lại câu sai nên giữ `lesson` | Sai: làm lại 1–2 câu sẽ thành 3 sao | Ghi tên bài, không tính sao |
+| `q.s.length` có thể lỗi | Không xảy ra: mọi câu đều có `s` | Không sửa |
+| Thiếu từ nặng nề trong `HEAVY` | Đúng một phần | Mở rộng danh sách, bớt pháo giấy |
+| Trắc nghiệm kẹt ở kết quả cũ | Đúng | Sửa trong `app.js` |
+| Hết 36 quà thì thẻ quà nói sai | Đúng | Báo "5 giọt nước" |
+| Đáp án Nội luôn ở vị trí đầu | Chỉ ở file dữ liệu, trang luôn xáo | Không sửa, đổi là hỏng bài thi đang dở |
+| Báo trước giải thích chỉ có tiếng Việt | Nên có | Đã thêm |

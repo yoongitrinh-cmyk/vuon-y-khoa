@@ -1,0 +1,246 @@
+@ qs1 s1 2 C
+V Nữ 17 tuổi được mẹ đưa đến khám vì chưa có kinh lần nào. Vú bắt đầu phát triển từ năm 11 tuổi. Em học tốt, không bệnh mạn tính, không dùng thuốc. Chiều cao {{174 cm}}, cân nặng 62 kg, huyết áp 112/68 mmHg. Vú Tanner 5. {{Lông mu và lông nách rất thưa}}. Môi lớn, môi bé bình thường; {{âm đạo ngắn, tận cùng là túi bịt}}. Có khối nhỏ sờ được ở ống bẹn hai bên.
+V Siêu âm vùng chậu {{không thấy tử cung}}.
+E A 17-year-old girl is brought to the office because she has never had a menstrual period. Breast development began at age 11. She does well in school, has no chronic illness, and takes no medications. Height is {{174 cm (5 ft 9 in)}}, weight is 62 kg (137 lb), and blood pressure is 112/68 mm Hg. Breast development is Tanner stage 5. {{Pubic and axillary hair is sparse}}. The labia are normal; {{the vagina is short and ends in a blind pouch}}. Small masses are palpable in both inguinal canals.
+E Pelvic ultrasonography shows {{no uterus}}.
+L Testosterone ~ Testosterone | {{640 ng/dL (22 nmol/L)}} | 10–55
+L LH ~ LH | 24 mIU/mL | 2–15
+L FSH ~ FSH | 7 mIU/mL | 1–10
+Q Chẩn đoán nào phù hợp nhất?
+QE Which of the following is the most likely diagnosis?
++ Hội chứng không nhạy cảm androgen hoàn toàn ~ Complete androgen insensitivity syndrome :: Testosterone ở mức nam giới mà lông rất thưa: cơ thể không đáp ứng với androgen. Khối ở bẹn là tinh hoàn.
+- Hội chứng Kallmann ~ Kallmann syndrome :: Thiếu GnRH nên vú không phát triển, LH và FSH thấp, vẫn có tử cung và thường mất khứu giác.
+- Hội chứng Turner ~ Turner syndrome :: Người thấp, vú kém phát triển, FSH rất cao, vẫn có tử cung.
+- Thiếu men 5α-reductase ~ 5α-Reductase deficiency :: Testosterone vẫn tác động trực tiếp nên dậy thì có biểu hiện nam hóa (giọng trầm, cơ bắp, dương vật to ra) và vú không phát triển.
+- Bất sản ống Müller (MRKH) ~ Müllerian agenesis (MRKH) :: Cũng không có tử cung và âm đạo ngắn, nhưng là 46,XX: lông mu bình thường, testosterone ở mức nữ.
+T Có vú, không tử cung: chỉ còn hai bệnh. Lông mu chọn giúp bạn.
+X Trong **hội chứng không nhạy cảm androgen**, karyotype là 46,XY. Tinh hoàn tiết testosterone và hormone kháng ống Müller (AMH). AMH làm tử cung và phần trên âm đạo **không hình thành**. Thụ thể androgen hỏng nên cơ quan sinh dục ngoài thành nữ, lông mu ít. Testosterone dư được **chuyển thành estrogen**, nên vú phát triển tốt.
+X Bước tiếp là karyotype và tư vấn tâm lý nhẹ nhàng, đúng bản dạng giới của em. Tinh hoàn trong ổ bụng có nguy cơ hóa ác tính tăng dần sau tuổi dậy thì, nên thường được cắt **sau khi dậy thì hoàn tất**, rồi bù estrogen.
+| | Không nhạy cảm androgen | MRKH |
+| Karyotype | 46,XY | 46,XX |
+| Tuyến sinh dục | Tinh hoàn | Buồng trứng |
+| Lông mu | Thưa hoặc không có | Bình thường |
+| Testosterone | Mức nam | Mức nữ |
+| Cần kiểm tra thêm | Khối ở bẹn | Thận, cột sống |
+O Vô kinh nguyên phát có vú, không tử cung, lông mu thưa và testosterone mức nam: hội chứng không nhạy cảm androgen.
+R First Aid Step 1 2026 PDF tr. 677–678; giáo trình Sản, bài 1
+
+@ qs2 s3 3
+V Nữ 52 tuổi đến khám vì bốc hỏa 8–10 cơn mỗi ngày, đêm phải thay áo 2 lần nên mất ngủ. Kinh cuối cách đây 14 tháng. Hai năm trước bà được mổ và xạ trị {{ung thư vú giai đoạn I, thụ thể estrogen dương tính}}, hiện {{uống tamoxifen}} mỗi ngày. Bà đã mặc đồ mỏng, dùng quạt, bớt cà phê mà không đỡ. Huyết áp 118/74 mmHg, mạch 72 lần/phút. Khám không có gì đặc biệt.
+E A 52-year-old woman comes to the office because of 8 to 10 hot flashes daily and night sweats that disrupt her sleep. Her last menstrual period was 14 months ago. Two years ago she had surgery and radiation therapy for {{stage I, estrogen receptor–positive breast cancer}}, and she {{takes tamoxifen}} daily. Light clothing, a fan, and less coffee have not helped. Blood pressure is 118/74 mm Hg and pulse is 72/min. Examination shows no abnormalities.
+Q Thuốc nào phù hợp nhất để giảm bốc hỏa?
+QE Which of the following is the most appropriate pharmacotherapy for her hot flashes?
+- Estradiol dán kèm progesterone uống ~ Transdermal estradiol with oral progesterone :: Hiệu quả nhất với bốc hỏa nói chung, nhưng chống chỉ định ở người từng ung thư vú có thụ thể estrogen.
+- Estrogen đặt âm đạo liều thấp ~ Low-dose vaginal estrogen :: Chỉ điều trị khô âm đạo, hấp thu quá ít để giảm bốc hỏa.
+- Paroxetine ~ Paroxetine :: Có giảm bốc hỏa, nhưng ức chế mạnh men CYP2D6, men biến tamoxifen thành dạng có tác dụng.
+- Raloxifene ~ Raloxifene :: Điều hòa chọn lọc thụ thể estrogen, dùng cho loãng xương và làm bốc hỏa nặng thêm.
++ Venlafaxine ~ Venlafaxine :: Giảm rõ bốc hỏa, không chứa hormone và hầu như không ảnh hưởng CYP2D6 nên dùng chung với tamoxifen được.
+T Có hai thứ trong tiền sử loại bớt đáp án: bệnh cũ, và viên thuốc bà đang uống.
+X Bốc hỏa vừa đến nặng thì liệu pháp hormone hiệu quả nhất. Ung thư vú phụ thuộc hormone là chống chỉ định, nên phải chọn thuốc **không hormone**: SNRI (venlafaxine, desvenlafaxine), một số SSRI, gabapentin.
+X Tầng thứ hai của câu hỏi là **tương tác thuốc**. Tamoxifen là tiền chất, cần **CYP2D6** để thành endoxifen. Paroxetine và fluoxetine ức chế mạnh men này. Venlafaxine, citalopram, escitalopram ít ảnh hưởng nên được ưu tiên.
+| Thuốc giảm bốc hỏa | Dùng cùng tamoxifen? |
+| Venlafaxine, desvenlafaxine | Được |
+| Citalopram, escitalopram | Được |
+| Gabapentin (hợp khi bốc hỏa về đêm) | Được |
+| Paroxetine, fluoxetine | Nên tránh |
+| Estrogen, tibolone | Chống chỉ định |
+O Bốc hỏa ở người ung thư vú đang uống tamoxifen: chọn venlafaxine; tránh estrogen và tránh paroxetine vì ức chế CYP2D6.
+R The Menopause Society 2023, điều trị không hormone; giáo trình Sản, bài 3
+
+@ qs3 s5 2 C
+V Nữ 36 tuổi, mang thai lần hai, {{thai 12 tuần}}, đến nghe kết quả xét nghiệm. Xét nghiệm DNA thai tự do trong máu mẹ (NIPT) cho kết quả {{nguy cơ cao trisomy 21}}. Siêu âm: một thai sống, chiều dài đầu mông phù hợp 12 tuần 2 ngày, độ mờ da gáy 2,2 mm, có xương mũi. Chị khỏe, nhóm máu O Rh dương. Chị muốn {{biết chắc chắn càng sớm càng tốt}} trước khi quyết định bất cứ điều gì.
+E A 36-year-old woman, gravida 2, para 1, at {{12 weeks' gestation}} comes to the office to discuss test results. Maternal plasma cell-free fetal DNA testing shows {{high risk for trisomy 21}}. Ultrasonography shows a single live fetus with crown-rump length consistent with 12 weeks 2 days, nuchal translucency of 2.2 mm, and a visible nasal bone. She is healthy; blood type is O, Rh-positive. She wants {{a definitive answer as early as possible}} before making any decisions.
+Q Bước tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step?
+- Làm lại NIPT sau 2 tuần ~ Repeat cell-free DNA testing in 2 weeks :: Lặp lại một xét nghiệm tầm soát vẫn chỉ cho nguy cơ, không cho chẩn đoán.
+- Tầm soát bộ bốn lúc 16 tuần ~ Quadruple screening at 16 weeks :: Độ nhạy và độ đặc hiệu đều kém hơn NIPT. Đi lùi một bước mà còn mất thêm 4 tuần.
++ Sinh thiết gai nhau ~ Chorionic villus sampling :: Xét nghiệm chẩn đoán làm được lúc 10–13 tuần, cho karyotype thai. Hợp đúng tuổi thai và mong muốn của chị.
+- Trấn an vì độ mờ da gáy bình thường ~ Reassurance because nuchal translucency is normal :: Độ mờ da gáy bình thường không phủ định được NIPT nguy cơ cao. Nhiều thai trisomy 21 có siêu âm quý 1 bình thường.
+- Tư vấn chấm dứt thai kỳ ngay ~ Recommendation for pregnancy termination now :: Không quyết định điều không thể đảo ngược dựa vào xét nghiệm tầm soát, và bác sĩ không quyết định thay.
+T Tầm soát trả lời "nguy cơ bao nhiêu", chẩn đoán trả lời "có hay không". Tuổi thai 12 tuần chọn thủ thuật nào?
+X NIPT rất nhạy (khoảng 99% với trisomy 21) nhưng DNA phân tích đến từ **nhau thai**, nên có dương tính giả: khảm khu trú ở nhau, song thai tiêu biến, bất thường của mẹ. **Giá trị tiên đoán dương phụ thuộc tuổi mẹ**: khoảng 90% ở tuổi 36–40, chỉ khoảng 50% ở tuổi 25.
+X Mọi NIPT nguy cơ cao cần được xác nhận bằng thủ thuật. Nếu siêu âm bình thường, một số nơi khuyên chờ chọc ối để tránh khảm nhau; người muốn biết sớm vẫn được chọn sinh thiết gai nhau sau khi hiểu điểm này.
+| | Sinh thiết gai nhau | Chọc ối |
+| Tuổi thai | 10–13 tuần | Từ 15 tuần |
+| Mẫu | Nhau thai | Tế bào thai trong nước ối |
+| Điểm yếu | Có thể gặp khảm ở nhau | Có kết quả muộn hơn |
+| Đo AFP dịch ối | Không | Có |
+O NIPT là xét nghiệm tầm soát; kết quả nguy cơ cao phải được xác nhận bằng sinh thiết gai nhau (10–13 tuần) hoặc chọc ối (từ 15 tuần).
+N Ở Mỹ hiện nay NIPT được mời cho mọi thai phụ, bất kể tuổi. Quy trình trong giáo trình Sản của bạn đi từ combined test, rồi nguy cơ trung gian mới làm NIPT, vì chi phí. Nguyên tắc "tầm soát dương thì phải chẩn đoán" giống nhau.
+R ACOG Practice Bulletin 226 và 162; giáo trình Sản, bài 5
+
+@ qs4 s6 4
+V Nữ 29 tuổi, mang thai lần đầu, thai 34 tuần 2 ngày, tuổi thai tính theo siêu âm lúc 9 tuần. Chị có tăng huyết áp mạn, đang uống labetalol. Tuần trước, siêu âm thấy thai có {{cân nặng ước tính ở bách phân vị 3}} nên chị được nhập viện và {{đã tiêm đủ hai liều betamethasone 5 ngày trước}}.
+V Hôm nay huyết áp 138/86 mmHg, không nhức đầu, đạm niệu âm tính. Siêu âm: ngôi đầu, chỉ số ối 6 cm. Doppler động mạch rốn {{mất sóng tâm trương}}, giống kết quả hai ngày trước. Monitor tim thai: nhịp nền 140 lần/phút, dao động trung bình.
+E A 29-year-old primigravid woman is at 34 weeks 2 days' gestation dated by a 9-week ultrasound. She has chronic hypertension treated with labetalol. Last week, ultrasonography showed {{an estimated fetal weight at the 3rd percentile}}; she was admitted and {{completed two doses of betamethasone 5 days ago}}.
+E Today blood pressure is 138/86 mm Hg; she has no headache, and urine protein is negative. Ultrasonography shows cephalic presentation and an amniotic fluid index of 6 cm. Umbilical artery Doppler shows {{absent end-diastolic flow}}, unchanged from 2 days ago. The fetal heart rate baseline is 140/min with moderate variability.
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Bắt đầu aspirin liều thấp ~ Begin low-dose aspirin :: Aspirin chỉ có ích để dự phòng khi bắt đầu sớm, tốt nhất trước 16 tuần. Lúc này đã muộn.
++ Chấm dứt thai kỳ trong đợt nằm viện này ~ Delivery during this hospitalization :: Thai chậm tăng trưởng, mất sóng tâm trương động mạch rốn, đã trên 33–34 tuần và đủ corticoid: lợi ích của việc sinh đã lớn hơn nguy cơ non tháng.
+- Cho về, đếm cử động thai mỗi ngày ~ Discharge with daily fetal movement counts :: Mất sóng tâm trương có thể tiến tới đảo ngược sóng và thai chết lưu trong thời gian ngắn, không theo dõi tại nhà.
+- Doppler mỗi tuần, chờ đến 37 tuần ~ Weekly Doppler studies until 37 weeks :: Hợp lý khi sóng tâm trương chỉ giảm nhưng còn. Khi đã mất hẳn, chờ thêm 3 tuần là quá lâu.
+- Siêu âm đo tăng trưởng lại sau 3 tuần ~ Repeat growth ultrasound in 3 weeks :: Đã đủ dữ kiện để quyết định. Chờ xem thai có lớn thêm không là bỏ qua dấu hiệu suy nhau.
+T Đừng để monitor đẹp làm bạn yên tâm. Hãy cộng ba dữ kiện: tuổi thai, Doppler, corticoid.
+X Mất sóng tâm trương nghĩa là phần lớn giường mạch nhau đã bị tổn thương, máu không còn chảy tới nhau trong thì tâm trương. Monitor tim thai thường **còn bình thường** ở giai đoạn này và chỉ xấu đi muộn.
+X Quyết định dựa vào cân bằng giữa nguy cơ non tháng và nguy cơ chết lưu. Các mốc thường dùng:
+| Doppler động mạch rốn | Thời điểm sinh gợi ý |
+| Bình thường, bách phân vị 3–9 | 38–39 tuần |
+| Bình thường, dưới bách phân vị 3 | 37 tuần |
+| Trở kháng tăng, còn sóng tâm trương | Khoảng 37 tuần |
+| Mất sóng tâm trương | 33–34 tuần |
+| Đảo ngược sóng tâm trương | 30–32 tuần |
+X Chị đã 34 tuần 2 ngày và có đủ corticoid nên không còn lý do chờ. Đường sinh được cân nhắc riêng: mổ lấy thai hay được chọn vì thai dễ suy trong chuyển dạ.
+O Thai chậm tăng trưởng có mất sóng tâm trương động mạch rốn: chấm dứt thai kỳ ở 33–34 tuần, sau khi đã dùng corticoid.
+N Giáo trình Sản của bạn ghi thẳng: mất hoặc đảo ngược sóng tâm trương thì mổ lấy thai sau khi đủ corticoid. Hướng dẫn Mỹ nhấn vào mốc tuổi thai cho từng mức Doppler, còn mổ là "nên cân nhắc".
+R SMFM Consult Series 52; ACOG Practice Bulletin 227; giáo trình Sản, bài 6
+
+@ qs5 s7 3
+V Nữ 31 tuổi, {{sinh thường con đầu 6 ngày trước}}, vào cấp cứu vì {{nhức đầu dữ dội 2 ngày}} và nhìn thấy đốm sáng. Uống paracetamol không đỡ. Huyết áp suốt thai kỳ bình thường, chị không được gây tê ngoài màng cứng. Nhiệt độ 36,9°C, huyết áp {{176/112 mmHg}}, đo lại sau 15 phút 172/110 mmHg, mạch 84 lần/phút. Không yếu liệt, cổ mềm, phản xạ gân xương {{3+}}, phù nhẹ hai chân. Tử cung co hồi tốt, sản dịch ít.
+E A 31-year-old woman who {{had an uncomplicated vaginal delivery of her first child 6 days ago}} comes to the emergency department because of {{2 days of severe headache}} and flashing spots in her vision. Acetaminophen has not helped. Blood pressure was normal throughout pregnancy, and she did not receive neuraxial anesthesia. Temperature is 36.9°C (98.4°F), blood pressure is {{176/112 mm Hg}} and 172/110 mm Hg 15 minutes later, and pulse is 84/min. There is no focal weakness or neck stiffness. Deep tendon reflexes are {{3+}}, and there is mild leg edema. The uterus is firm and lochia is scant.
+L Tiểu cầu ~ Platelets | 138,000/mm³ | 150,000–400,000
+L AST ~ AST | 46 U/L | 12–38
+L Creatinine ~ Creatinine | 0.9 mg/dL (80 µmol/L) | 0.5–1.1
+L Protein niệu ~ Urine protein | 1+ | âm tính ~ negative
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Chọc dò dịch não tủy ~ Lumbar puncture :: Không sốt, cổ mềm, và huyết áp đã giải thích được nhức đầu. Phải kiểm soát huyết áp và ngừa co giật trước.
+- Hydrochlorothiazide uống, tái khám sau 1 tuần ~ Oral hydrochlorothiazide with follow-up in 1 week :: Huyết áp ≥ 160/110 kéo dài 15 phút là cấp cứu, phải hạ trong vòng 30–60 phút.
+- Ibuprofen và cho về nhà ~ Ibuprofen and discharge home :: Đây không phải nhức đầu căng cơ sau sinh. Cho về lúc này có thể dẫn tới sản giật hoặc xuất huyết não tại nhà.
++ Labetalol tĩnh mạch và magnesi sulfat ~ Intravenous labetalol and magnesium sulfate :: Tiền sản giật nặng khởi phát sau sinh: hạ áp ngừa đột quỵ, magnesi ngừa co giật, nhập viện theo dõi.
+- Sumatriptan tiêm dưới da ~ Subcutaneous sumatriptan :: Đốm sáng dễ làm nghĩ tới migraine, nhưng triptan gây co mạch và chống chỉ định khi huyết áp cao như vậy.
+T Đã sinh rồi thì có còn tiền sản giật được không?
+X Tiền sản giật có thể **xuất hiện lần đầu sau sinh**, nhiều nhất trong tuần đầu và có thể đến 6 tuần. Khoảng một phần tư số cơn sản giật xảy ra sau sinh. Huyết áp thai kỳ bình thường không bảo vệ được.
+X Huyết áp ≥ 160/110 kèm triệu chứng thần kinh là **mức độ nặng**, không cần chờ đạm niệu 24 giờ. Hai việc song song: hạ áp bằng labetalol, hydralazine tĩnh mạch hoặc nifedipine uống tác dụng nhanh, và **magnesi sulfat trong 24 giờ**. Nếu có dấu thần kinh khu trú, co giật kéo dài hoặc nhức đầu không đỡ sau khi hạ áp thì chụp hình não tìm xuất huyết, huyết khối tĩnh mạch não.
+| Nhức đầu sau sinh | Gợi ý |
+| Huyết áp cao, phản xạ tăng, đốm sáng | Tiền sản giật |
+| Đứng đau, nằm đỡ, từng gây tê | Thủng màng cứng |
+| Đau tăng dần, co giật, yếu nửa người | Huyết khối tĩnh mạch não |
+| Đau như sét đánh, đạt đỉnh trong giây lát | Xuất huyết dưới nhện, co mạch não |
+O Tiền sản giật có thể khởi phát sau sinh; huyết áp ≥ 160/110 mmHg kèm nhức đầu cần hạ áp cấp cứu và magnesi sulfat.
+R ACOG Practice Bulletin 222; First Aid Step 2 CK PDF tr. 634–635; giáo trình Sản, bài 7
+
+@ qs6 s8 2
+V Nữ 33 tuổi, mang thai lần hai, {{thai 30 tuần}}, đến tái khám. Chị được chẩn đoán đái tháo đường thai kỳ lúc 27 tuần. {{Ba tuần nay}} chị theo đúng chế độ ăn của chuyên viên dinh dưỡng, đi bộ 30 phút mỗi ngày và ghi nhật ký đường huyết đầy đủ. BMI trước mang thai 31 kg/m². Huyết áp 116/72 mmHg. Bề cao tử cung 31 cm. Siêu âm: thai ở bách phân vị 74, nước ối bình thường. Sổ đường huyết tuần qua:
+E A 33-year-old woman, gravida 2, para 1, at {{30 weeks' gestation}} comes to the office for follow-up. Gestational diabetes mellitus was diagnosed at 27 weeks. {{For 3 weeks}} she has followed the diet planned by her dietitian, walked 30 minutes daily, and kept a complete glucose log. Prepregnancy BMI is 31 kg/m². Blood pressure is 116/72 mm Hg. Fundal height is 31 cm. Ultrasonography shows a fetus at the 74th percentile and normal amniotic fluid. Her glucose log from the past week shows:
+L Lúc đói ~ Fasting | {{101–109 mg/dL (5.6–6.1 mmol/L)}} | < 95
+L 1 giờ sau ăn ~ 1 hour after meals | 124–137 mg/dL (6.9–7.6 mmol/L) | < 140
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
++ Insulin NPH trước khi ngủ ~ NPH insulin at bedtime :: Đường huyết đói vượt đích dù đã thay đổi lối sống đủ. NPH buổi tối nhắm đúng vào đường huyết sáng sớm.
+- Khởi phát chuyển dạ lúc 37 tuần ~ Induction of labor at 37 weeks :: Kiểm soát được đường huyết bằng thuốc thì thường sinh ở 39 tuần. Sinh sớm chỉ khi kiểm soát kém hoặc có biến chứng.
+- Làm lại nghiệm pháp dung nạp glucose ~ Repeat oral glucose tolerance test :: Đã có chẩn đoán rồi. Theo dõi bằng nhật ký đường huyết.
+- Metformin kết hợp insulin nhanh trước mỗi bữa ~ Metformin plus rapid-acting insulin before each meal :: Đường huyết sau ăn đã đạt. Insulin nhanh trước bữa chỉ làm tăng nguy cơ hạ đường huyết.
+- Tiếp tục chế độ ăn thêm 4 tuần ~ Continue diet therapy for 4 more weeks :: Hai tuần không đạt đích là đủ để thêm thuốc. Chờ thêm là để thai tiếp xúc đường huyết cao trong giai đoạn tăng cân nhanh.
+T Nhìn xem con số nào vượt đích, rồi chọn loại insulin tác động vào đúng giờ đó.
+X Đích đường huyết thai kỳ: **đói < 95, sau ăn 1 giờ < 140, sau ăn 2 giờ < 120 mg/dL**. Chị chỉ vượt lúc đói. Đường huyết đói phụ thuộc lượng glucose gan tạo ra ban đêm, nên cần insulin tác dụng trung bình hoặc dài vào buổi tối.
+X **Insulin là lựa chọn đầu tiên** vì không qua nhau đáng kể. Metformin và glibenclamide (đề Mỹ gọi là glyburide) qua nhau, chỉ dùng khi không thể hoặc không muốn tiêm insulin.
+| Con số vượt đích | Chọn insulin |
+| Lúc đói | NPH trước ngủ hoặc insulin nền |
+| Sau bữa sáng | Insulin nhanh trước bữa sáng |
+| Cả hai | Nền + nhanh trước bữa ăn |
+O Đái tháo đường thai kỳ không đạt đích sau 1–2 tuần ăn uống và vận động: thêm insulin, chọn loại theo thời điểm đường huyết cao.
+N Ở Mỹ đa số tầm soát theo **hai bước**: uống 50 g không cần nhịn đói, nếu cao mới làm 100 g trong 3 giờ và cần 2 giá trị bất thường. Việt Nam làm **một bước** 75 g, chỉ cần 1 giá trị (92 – 180 – 153 mg/dL). Đọc đề Mỹ thấy "50-g glucose challenge" thì đó là tầm soát, chưa phải chẩn đoán.
+R ACOG Practice Bulletin 190; ADA Standards of Care; giáo trình Sản, bài 8
+
+@ qs7 s9 4
+V Nữ 27 tuổi, mang thai lần đầu, {{thai 29 tuần}}, vào cấp cứu vì khó thở nặng dần 3 ngày, phải ngồi mới thở được. Lúc nhỏ chị ở quê, có đợt {{sốt kèm sưng đau nhiều khớp}}. Nhiệt độ 36,8°C, huyết áp 106/68 mmHg, mạch {{128 lần/phút, đều}}, nhịp thở 30 lần/phút, SpO2 90%. Ran ẩm hai đáy phổi. {{Tiếng T1 đanh, có tiếng clắc mở van và rù tâm trương ở mỏm}}.
+V Điện tâm đồ: nhịp nhanh xoang, lớn nhĩ trái. Siêu âm tim: {{diện tích lỗ van hai lá 1,2 cm²}}, nhĩ trái giãn, phân suất tống máu 63%. Tim thai 150 lần/phút. Chị được thở oxy và tiêm furosemide.
+E A 27-year-old primigravid woman at {{29 weeks' gestation}} comes to the emergency department because of 3 days of worsening dyspnea and inability to breathe unless sitting. During childhood in a rural area she had an illness with {{fever and pain and swelling of several joints}}. Temperature is 36.8°C (98.2°F), blood pressure is 106/68 mm Hg, pulse is {{128/min and regular}}, respirations are 30/min, and oxygen saturation is 90%. Crackles are heard at both lung bases. {{S1 is loud, and there is an opening snap followed by a diastolic rumble at the apex}}.
+E ECG shows sinus tachycardia and left atrial enlargement. Echocardiography shows {{a mitral valve area of 1.2 cm²}}, a dilated left atrium, and an ejection fraction of 63%. Fetal heart rate is 150/min. Oxygen and furosemide are given.
+Q Thêm thuốc hoặc biện pháp nào là phù hợp nhất?
+QE Which of the following is the most appropriate additional treatment?
+- Dobutamine truyền tĩnh mạch ~ Intravenous dobutamine :: Sức co bóp thất trái bình thường (63%). Dobutamine làm tim nhanh hơn, đúng thứ cần tránh.
+- Lisinopril đường uống ~ Oral lisinopril :: Thuốc ức chế men chuyển gây độc cho thận thai và chống chỉ định trong thai kỳ. Vấn đề ở đây cũng không phải suy thất trái.
++ Metoprolol ~ Metoprolol :: Làm chậm nhịp, kéo dài thì tâm trương để nhĩ trái kịp đổ máu qua van hẹp, giảm áp lực mao mạch phổi.
+- Mổ lấy thai cấp cứu ~ Emergency cesarean delivery :: Thai ổn, 29 tuần còn rất non. Phẫu thuật và lượng máu dồn về tim sau sinh có thể làm phù phổi nặng thêm.
+- Truyền nhanh 1 lít NaCl 0,9% ~ Rapid infusion of 1 L of 0.9% saline :: Bà mẹ đang phù phổi. Thêm dịch làm áp lực nhĩ trái tăng tiếp.
+T Van hẹp cần thời gian để máu chảy qua. Nhịp tim 128 lấy mất thời gian của thì nào?
+X **Hẹp van hai lá hậu thấp** thường im lặng cho tới khi mang thai: thể tích máu và cung lượng tăng 30–50%, nhịp tim tăng. Máu ứ lại ở nhĩ trái, dồn về phổi. Van hẹp chứ cơ tim không yếu, nên phân suất tống máu vẫn bình thường.
+X Nhịp càng nhanh thì **thì tâm trương càng ngắn**. Vì vậy trị phù phổi ở đây gồm **chẹn beta chọn lọc β1** (metoprolol) và lợi tiểu. Có rung nhĩ thì thêm kháng đông bằng heparin. Nếu vẫn khó thở nặng, nong van bằng bóng qua da có thể làm trong thai kỳ, tốt nhất sau 20 tuần.
+X Lúc nguy hiểm nhất còn ở phía trước: chuyển dạ và **24–48 giờ sau sinh**, khi máu từ tử cung dồn về tim.
+O Phù phổi do hẹp van hai lá khi mang thai: kiểm soát nhịp tim bằng chẹn beta cùng với lợi tiểu.
+N Trong đề Mỹ, hẹp van hai lá hay đi kèm chi tiết "nhập cư từ nước đang phát triển", vì thấp tim ở đó hiếm. Ở Việt Nam bạn gặp bệnh này thật, nên đừng chờ có chi tiết đó mới nghĩ tới.
+R ESC 2025, bệnh tim mạch và thai kỳ; giáo trình Sản, bài 9
+
+@ qs8 s10 3
+V Nữ 26 tuổi, mang thai lần đầu, {{thai 9 tuần}}, đến khám vì {{nôn 6–8 lần mỗi ngày}} trong 2 tuần và sụt 3 kg. Chị không có bệnh tuyến giáp, gia đình cũng không. Nhiệt độ 36,8°C, huyết áp 104/66 mmHg, mạch 106 lần/phút. Niêm mạc khô. {{Tuyến giáp không to, không có âm thổi; mắt bình thường}}; không run tay. Siêu âm: {{song thai}}, cả hai có tim thai.
+E A 26-year-old primigravid woman at {{9 weeks' gestation}} comes to the office because of {{vomiting 6 to 8 times daily}} for 2 weeks and a 3-kg (7-lb) weight loss. She has no personal or family history of thyroid disease. Temperature is 36.8°C (98.2°F), blood pressure is 104/66 mm Hg, and pulse is 106/min. Mucous membranes are dry. {{The thyroid gland is not enlarged and has no bruit; the eyes are normal}}, and there is no tremor. Ultrasonography shows {{a twin gestation}} with cardiac activity in both fetuses.
+L TSH ~ TSH | {{0.03 µU/mL}} | 0.1–2.5 (quý 1) ~ 0.1–2.5 (first trimester)
+L T4 tự do ~ Free T4 | 2.0 ng/dL (26 pmol/L) | 0.9–1.7
+L T3 toàn phần ~ Total T3 | 180 ng/dL (2.8 nmol/L) | 100–200
+L Kháng thể thụ thể TSH (TRAb) ~ TSH receptor antibody | {{âm tính ~ negative}} | âm tính ~ negative
+L Kali ~ Potassium | 3.1 mEq/L | 3.5–5.0
+L Ceton niệu ~ Urine ketones | 3+ | âm tính ~ negative
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Cắt tuyến giáp trong ba tháng giữa ~ Thyroidectomy in the second trimester :: Dành cho Basedow nặng không dung nạp thuốc. Tình trạng của chị sẽ tự hết trước lúc đó.
+- Đo độ bắt iod phóng xạ ~ Radioactive iodine uptake measurement :: Chống chỉ định khi mang thai.
+- Methimazole ~ Methimazole :: Không cần thuốc kháng giáp, và methimazole trong quý 1 còn liên quan dị tật thai.
+- Propylthiouracil ~ Propylthiouracil :: Là thuốc đúng cho Basedow ở quý 1. Chị không có bướu, mắt bình thường, TRAb âm tính nên không phải Basedow.
++ Truyền dịch, bù kali, chống nôn và thử lại tuyến giáp sau ~ Fluids, potassium, antiemetics, and repeat thyroid tests later :: Cường giáp thoáng qua do hCG: điều trị nghén và mất nước, hormone giáp tự về bình thường trước 18–20 tuần.
+T Hormone nào đang ở đỉnh vào tuần 8–11 và có cấu trúc giống TSH?
+X hCG và TSH có chung tiểu đơn vị alpha, nên **hCG rất cao sẽ kích thích tuyến giáp**. Nồng độ này cao nhất lúc 8–11 tuần và cao hơn ở **đa thai, thai trứng, nghén nặng**. Kết quả là TSH bị ức chế, T4 tự do tăng nhẹ, T3 thường bình thường.
+X Phân biệt với Basedow bằng khám và TRAb. Mạch 106 ở đây chủ yếu do mất nước. Bù vitamin **B1 (thiamine) trước khi truyền dịch có đường** cho người nôn kéo dài, để tránh bệnh não Wernicke.
+| | Do hCG | Basedow |
+| Triệu chứng trước mang thai | Không | Thường có |
+| Bướu giáp, mắt | Không | Có |
+| TRAb | Âm tính | Dương tính |
+| T3 | Bình thường hoặc tăng nhẹ | Tăng rõ |
+| Điều trị | Bù dịch, chống nôn | PTU quý 1, sau đó methimazole |
+O TSH thấp trong quý 1 kèm nghén nặng, không bướu, TRAb âm tính là cường giáp thoáng qua do hCG: chỉ điều trị nâng đỡ.
+R ATA 2017, bệnh tuyến giáp và thai kỳ; giáo trình Sản, bài 10
+
+@ qs9 s11 2 C
+V Nữ 28 tuổi, mang thai lần hai, {{thai 24 tuần}}, vào cấp cứu vì đau bụng 18 giờ. Đau bắt đầu quanh rốn, giờ {{khu trú ở bên phải ngang rốn}}, kèm chán ăn và nôn 2 lần. Chị không ra huyết, không ra nước âm đạo. Nhiệt độ {{38,2°C}}, huyết áp 114/70 mmHg, mạch 106 lần/phút. Ấn đau và {{đề kháng nhẹ bên phải bụng}}; tử cung mềm, không có cơn co. Không đau góc sườn sống. Tim thai 148 lần/phút.
+V Siêu âm bụng: {{không thấy ruột thừa}}, thận phải ứ nước nhẹ, hai phần phụ bình thường, nhau bám đáy.
+E A 28-year-old woman, gravida 2, para 1, at {{24 weeks' gestation}} comes to the emergency department because of 18 hours of abdominal pain. The pain began around the umbilicus and is now {{localized to the right side at the level of the umbilicus}}. She has anorexia and has vomited twice. She has no vaginal bleeding or fluid leakage. Temperature is {{38.2°C (100.8°F)}}, blood pressure is 114/70 mm Hg, and pulse is 106/min. There is tenderness with {{mild guarding on the right side of the abdomen}}; the uterus is soft without contractions. There is no costovertebral angle tenderness. Fetal heart rate is 148/min.
+E Abdominal ultrasonography {{does not visualize the appendix}} and shows mild right hydronephrosis, normal adnexa, and a fundal placenta.
+L Bạch cầu ~ Leukocytes | 18,100/mm³ | 4,500–11,000
+L Nước tiểu ~ Urinalysis | {{bình thường ~ normal}} | bình thường ~ normal
+Q Bước tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step?
+- Chụp CT bụng có cản quang ~ CT scan of the abdomen with contrast :: Chính xác nhưng có tia xạ. Chỉ dùng khi không có MRI và chậm trễ sẽ nguy hiểm.
++ Chụp MRI bụng không gadolinium ~ MRI of the abdomen without gadolinium :: Chính xác cao, không tia xạ. Là bước tiếp theo khi siêu âm không thấy ruột thừa ở thai phụ.
+- Kháng sinh điều trị viêm đài bể thận ~ Antibiotics for pyelonephritis :: Nước tiểu bình thường, không đau hông lưng. Thận phải ứ nước nhẹ là thay đổi sinh lý của thai kỳ.
+- Mổ lấy thai kèm cắt ruột thừa ~ Cesarean delivery with appendectomy :: Thai 24 tuần, tim thai tốt, không có chỉ định sản khoa. Cắt ruột thừa không cần lấy thai ra.
+- Theo dõi thêm 48 giờ ~ Observation for 48 hours :: Trì hoãn trên 24 giờ làm tăng vỡ ruột thừa, và khi vỡ thì nguy cơ mất thai tăng rất nhiều.
+T Ruột thừa của thai phụ có thể nằm cao hơn bạn nghĩ. Siêu âm "không thấy" có nghĩa là "không có bệnh" không?
+X Đau chuyển từ quanh rốn sang bên phải, chán ăn, sốt, đề kháng thành bụng: nghĩ nhiều tới **viêm ruột thừa**. Tử cung lớn có thể đẩy ruột thừa lên cao, nên điểm đau không nhất thiết ở hố chậu phải.
+X Hai chi tiết gây nhiễu: bạch cầu tăng tới 15.000–16.000 có thể là **sinh lý khi mang thai**, và **thận phải ứ nước nhẹ** cũng vậy. Siêu âm là bước đầu; không thấy ruột thừa nghĩa là **chưa kết luận được**. Khi MRI xác nhận thì cắt ruột thừa nội soi ngay ở mọi tuổi thai.
+| Đau bụng phải ở thai phụ | Dấu hiệu nghiêng về |
+| Viêm ruột thừa | Đau chuyển chỗ, chán ăn, đề kháng |
+| Viêm đài bể thận | Rét run, đau góc sườn sống, tiểu ra bạch cầu |
+| Xoắn phần phụ | Đau đột ngột từng cơn, có khối phần phụ |
+| Nhau bong non | Tử cung cứng, đau liên tục, ra huyết |
+O Nghi viêm ruột thừa ở thai phụ mà siêu âm không kết luận: chụp MRI không gadolinium, không trì hoãn phẫu thuật khi đã xác định.
+R ACOG Committee Opinion 723; giáo trình Sản, bài 11
+
+@ qs10 s13 3 C
+V Nữ 24 tuổi, {{quê ở Việt Nam}}, mang thai lần đầu, thai 11 tuần, đến nghe kết quả xét nghiệm. Chị hơi mệt, ngoài ra khỏe. Từ nhỏ chị đã được nói là "thiếu máu nhẹ" và {{từng uống sắt nhiều lần mà không đỡ}}. Khám: niêm mạc hơi nhạt, lách không to. Phết máu: hồng cầu nhỏ, có hồng cầu bia. Xét nghiệm:
+E A 24-year-old primigravid woman who {{was born in Vietnam}} is at 11 weeks' gestation and comes to the office for test results. She feels mildly tired but is otherwise well. Since childhood she has been told she has "mild anemia" and {{has taken iron several times without improvement}}. Conjunctivae are slightly pale; the spleen is not enlarged. Blood smear shows microcytes and target cells. Laboratory studies show:
+L Hemoglobin ~ Hemoglobin | 10.3 g/dL | ≥ 11 (quý 1) ~ ≥ 11 (first trimester)
+L Số lượng hồng cầu ~ Red blood cell count | {{5.7 triệu/mm³ ~ 5.7 million/mm³}} | 3.5–5.0
+L MCV ~ MCV | {{64 µm³ (fL)}} | 80–100
+L RDW ~ RDW | 13.8% | 11.5–14.5
+L Ferritin ~ Ferritin | {{72 ng/mL}} | 30–200
+L HbA2 ~ HbA2 | {{5.6%}} | 2.0–3.3
+Q Bước tiếp theo nào quan trọng nhất cho thai kỳ này?
+QE Which of the following is the most important next step for this pregnancy?
+- Sắt uống liều điều trị trong 3 tháng ~ Therapeutic oral iron for 3 months :: Ferritin 72 nghĩa là dự trữ sắt đủ. Thêm sắt không nâng được Hb và về lâu dài có hại.
+- Sinh thiết tủy xương ~ Bone marrow biopsy :: Đã có chẩn đoán bằng HbA2. Thủ thuật này không cần thiết.
+- Tiêm vitamin B12 ~ Vitamin B12 injections :: Thiếu B12 gây hồng cầu to, không phải nhỏ.
+- Truyền hồng cầu lắng ~ Packed red blood cell transfusion :: Hb 10,3 và triệu chứng nhẹ, không có chỉ định.
++ Xét nghiệm công thức máu và điện di hemoglobin cho chồng ~ Blood count and hemoglobin electrophoresis for the father :: Nếu chồng cũng mang gen β-thalassemia hoặc HbE, thai có 25% nguy cơ bệnh nặng và cần chẩn đoán trước sinh sớm.
+T Người mẹ không cần điều trị gì nhiều. Câu hỏi thật sự là về ai?
+X MCV rất thấp nhưng **số lượng hồng cầu cao, RDW bình thường, ferritin đủ** và **HbA2 tăng**: chị **mang gen β-thalassemia**. Chỉ số Mentzer (MCV chia số triệu hồng cầu) là 64 ÷ 5,7 ≈ 11, dưới 13 nên nghiêng về thalassemia; thiếu sắt thường trên 13.
+X Người mang gen khỏe mạnh. Mối lo là em bé: β-thalassemia nặng nếu cả hai vợ chồng cùng mang gen, và **HbE/β-thalassemia** nếu chồng mang HbE, gen rất phổ biến ở Đông Nam Á. Thai mới 11 tuần, vẫn kịp sinh thiết gai nhau hoặc chọc ối nếu cần. Chị vẫn dùng acid folic và sắt liều dự phòng theo ferritin.
+| | Thiếu sắt | Mang gen β-thalassemia |
+| Số lượng hồng cầu | Thấp | Bình thường hoặc cao |
+| RDW | Cao | Bình thường |
+| Ferritin | Thấp | Bình thường |
+| HbA2 | Bình thường hoặc thấp | > 3,5% |
+| Mentzer | > 13 | < 13 |
+O Thai phụ có hồng cầu nhỏ, ferritin bình thường, HbA2 tăng là người mang gen β-thalassemia: phải xét nghiệm người chồng ngay.
+N Đề Mỹ dùng "born in Vietnam", "Mediterranean descent" làm gợi ý vì thalassemia ở đó hiếm. Ở Việt Nam, giáo trình Sản dặn tầm soát mọi thai phụ khi MCV < 80 hoặc MCH < 27, không cần hỏi quê quán.
+R ACOG Practice Advisory về bệnh hemoglobin; giáo trình Sản, bài 13

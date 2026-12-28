@@ -1,0 +1,133 @@
+id: 23
+title: Thai trứng
+part: 3
+src: Giáo trình bài 23 · Slide Thai trứng
+lead: Nhận ra thai trứng, phân biệt toàn phần với bán phần, hút nạo an toàn và theo dõi β-hCG đến nơi đến chốn.
+%% learn
+## Thai trứng là gì?
+Thai kỳ bất thường: **nguyên bào nuôi tăng sinh** và **gai nhau thoái hóa thành bọc nước** 1–30 mm.
+### Yếu tố nguy cơ
+- Tuổi mẹ **< 20 hoặc > 35–40**; châu Á; **tiền căn thai trứng** (tái phát ~1%, hai lần: tới 20%).
+- Thiếu vitamin A, caroten; đa sản. Bệnh viện Từ Dũ 2009: 1/100 thai kỳ.
+## Toàn phần và bán phần
+| | Toàn phần | Bán phần |
+| Nhiễm sắc thể | **46,XX (90%)**, 46,XY; toàn bộ từ cha | **Tam bội 69,XXX/XXY** |
+| Cơ chế | Noãn **rỗng** + tinh trùng tự nhân đôi (hoặc 2 tinh trùng) | Noãn **bình thường** + 2 tinh trùng |
+| Phôi thai, hồng cầu thai | **Không** | **Có**, thường dị tật |
+| Gai nhau phù, nguyên bào nuôi tăng sinh | **Toàn bộ, lan tỏa** | Từng vùng |
+| Tử cung | Thường **lớn hơn** tuổi thai | Nhỏ hơn hoặc tương ứng |
+| β-hCG > 100.000 mIU/mL | > 50% | < 10% |
+| Nang hoàng tuyến | 25–30% | Hiếm |
+| p57 | **Âm** | **Dương** |
+| Thành tân sinh nguyên bào nuôi (GTN) | **15–20%** | 1–5% |
+## Lâm sàng
+- **Ra huyết** âm đạo tam cá nguyệt 1 (89–97%), rỉ rả, đỏ sẫm; có thể ra bọc trứng.
+- **Nghén nặng** (25–30%); tử cung lớn hơn tuổi thai (50%), không có tim thai.
+- **Tiền sản giật trước 20 tuần** (27%): nghĩ thai trứng.
+- **Cường giáp** (7%): chuỗi α của hCG giống TSH. **Kiểm soát bằng chẹn beta trước hút nạo**.
+- **Nang hoàng tuyến** hai bên, nhiều thùy; tự hết sau khoảng 8 tuần. Chỉ mổ khi xoắn, vỡ.
+- **Suy hô hấp** quanh lúc hút (2%): thuyên tắc nguyên bào nuôi, quá tải dịch, bão giáp.
+Ngày nay phát hiện sớm khoảng 9 tuần nên triệu chứng thường **không điển hình**. Bán phần hay giống **sẩy thai/thai lưu**, nên luôn gửi mô sẩy làm giải phẫu bệnh.
+## Cận lâm sàng
+- **Siêu âm:** toàn phần **"bão tuyết", "chùm nho"**, không có phôi. Bán phần: nang rải rác trong nhau, có thai hoặc túi thai.
+- **β-hCG định lượng** (mốc theo dõi sau này).
+- Công thức máu, nhóm máu + **Rh**, đông máu, gan, thận, **TSH/FT4**, **X-quang phổi**.
+## Điều trị
+### 1. Ổn định
+Chỉnh thiếu máu, huyết áp, cường giáp, điện giải; dự trữ máu.
+### 2. Hút nạo buồng tử cung
+- **Hút chân không** (hướng dẫn siêu âm); **oxytocin** truyền sau khi nong cổ tử cung và bắt đầu hút.
+- Tử cung to, mềm: nguy cơ **thủng, băng huyết**. Tử cung > 14 tuần: tay trên bụng xoa đáy.
+- Gửi **giải phẫu bệnh**. Nạo lại sau 2–3 ngày khi siêu âm còn sót.
+- Rh âm: **anti-D**.
+- **> 40 tuổi, đủ con**: cân nhắc cắt tử cung. Vẫn phải theo dõi hCG.
+### 3. Theo dõi β-hCG
+| Giai đoạn | Lịch |
+| Ngay sau hút | 48 giờ, rồi **mỗi tuần** |
+| Âm tính 3 tuần liên tiếp | **Mỗi tháng trong 6 tháng** |
+| Sau đó | Mỗi 3 tháng, đủ ít nhất 12 tháng (theo giáo trình) |
+**Tránh thai** suốt thời gian theo dõi: bao cao su hoặc **thuốc tránh thai uống**. **Không đặt dụng cụ tử cung** khi hCG chưa âm.
+! Có thai trong lúc theo dõi làm mất chỉ điểm hCG, không phân biệt được GTN.
+### Chẩn đoán GTN sau thai trứng (FIGO)
+- hCG **bình nguyên** (±10%) 4 lần trong 3 tuần (ngày 1, 7, 14, 21).
+- hCG **tăng ≥ 10%** 3 lần trong 2 tuần.
+- Giải phẫu bệnh **choriocarcinoma**.
+- Giáo trình thêm: hCG > 20.000 sau 4 tuần, > 500 sau 8 tuần, hoặc còn > 5 sau 6 tháng.
+### Hóa dự phòng
+Cân nhắc khi **nguy cơ cao** và khó theo dõi: tuổi > 40, hCG > 100.000, nang hoàng tuyến > 6 cm, tử cung lớn hơn tuổi thai nhiều, tái phát. **Methotrexat** 1 mg/kg TB ngày 1-3-5-7 + acid folinic ngày 2-4-6-8; men gan cao: **actinomycin D**.
+%% core
+- Toàn phần **46,XX từ cha**, không phôi, p57 âm, GTN **15–20%**.
+- Bán phần **69,XXX/XXY**, có phôi, p57 dương, GTN 1–5%.
+- Dấu hiệu: ra huyết, nghén nặng, tử cung to, **tiền sản giật < 20 tuần**, cường giáp.
+- Siêu âm **bão tuyết**; β-hCG thường > 100.000.
+- Điều trị: **hút nạo + oxytocin**, giải phẫu bệnh.
+- Theo dõi **β-hCG mỗi tuần đến âm 3 tuần**, rồi mỗi tháng 6 tháng; tránh thai, không vòng khi hCG chưa âm.
+- Sau hút trứng, nghĩ GTN khi **hCG không giảm hoặc tăng lại**.
+%% num
+15–20% / 1–5% :: Thành GTN: toàn phần / bán phần
+> 100.000 mIU/mL :: β-hCG hay gặp ở toàn phần
+3 tuần âm liên tiếp :: Rồi mới chuyển sang theo dõi mỗi tháng
+> 6 cm :: Nang hoàng tuyến được xem là yếu tố nguy cơ cao
+±10% / ≥ 10% :: Ngưỡng bình nguyên / tăng của hCG theo FIGO
+%% trap
+Có tim thai thì không phải thai trứng. => Bán phần có thể có thai sống, dị tật.
+Nang hoàng tuyến 8 cm phải mổ cắt. => Tự thoái triển, chỉ mổ khi xoắn hoặc vỡ.
+Cắt tử cung rồi thì không cần theo dõi hCG. => Vẫn phải, GTN còn 3–5%.
+hCG âm lần đầu thì có thai lại được ngay. => Phải đủ thời gian theo dõi.
+%% algo
+Nghi thai trứng
+- Siêu âm, β-hCG, máu, tuyến giáp, X-quang phổi
+- Ổn định huyết áp, cường giáp, thiếu máu
+- Hút nạo + oxytocin, gửi giải phẫu bệnh
+- β-hCG 48 giờ, mỗi tuần đến âm 3 tuần
+- Mỗi tháng 6 tháng, tránh thai
+- hCG bình nguyên/tăng: loại thai mới, chụp ngực, bụng, tính điểm FIGO/WHO, hóa trị
+%% ask
+Vì sao thai trứng gây cường giáp? :: Chuỗi α của hCG giống TSH, hCG rất cao kích thích tuyến giáp.
+Vì sao phải tránh thai? :: Thai mới làm hCG tăng, che mất dấu hiệu GTN.
+%% quiz
+#4
+Chị L., 41 tuổi, PARA 2002, trễ kinh 11 tuần, ra huyết đỏ sẫm 5 ngày, nôn 10 lần/ngày. HA 156/98, đạm niệu 2+. Tử cung bằng 16 tuần, không tim thai. β-hCG 286.000 mIU/mL. Siêu âm: buồng tử cung có nhiều nang nhỏ, không phôi, hai buồng trứng nang 7 cm nhiều thùy.
+? Chẩn đoán và bước sau khi ổn định?
+- Đa thai kèm nghén nặng, bù dịch, siêu âm và thử lại β-hCG sau 2 tuần
+- Tiền sản giật nặng, MgSO4, khởi phát chuyển dạ bằng oxytocin liều cao
+- Ung thư buồng trứng hai bên, mổ cắt hai phần phụ và lấy hạch chậu
++ Thai trứng toàn phần, hút nạo với oxytocin, bàn cắt tử cung vì đã đủ con
+= Tiền sản giật trước 20 tuần, tử cung to, hCG rất cao và hình ảnh nang: thai trứng toàn phần. Nang hoàng tuyến tự hết nên không cắt buồng trứng. Trên 40 tuổi, đủ con: cắt tử cung có thể được chọn.
+#4
+Chị H., 25 tuổi, sau hút thai trứng toàn phần: hCG 98.000 → 11.200 → 1.900 → 1.950 → 1.880 → 1.930 (đo mỗi tuần, 4 lần cuối cách nhau 7 ngày). Uống thuốc tránh thai đều. Siêu âm không thai, không sót nhau, khối tăng âm 2 cm trong cơ tử cung.
+? Đánh giá đúng?
+- Sót nhau, nạo buồng tử cung lặp lại mỗi tuần đến khi hCG âm tính
+- Có thai mới do quên thuốc, siêu âm lại sau 2 tuần rồi quyết định
+- Diễn tiến bình thường vì hCG đã giảm trên 95%, đo lại sau 1 tháng
++ Tân sinh nguyên bào nuôi: tìm di căn, tính điểm FIGO, hóa trị
+= Bốn giá trị chênh nhau dưới 10% trong 3 tuần là bình nguyên theo FIGO. Khối cơ tử cung gợi ý xâm lấn. Cần X-quang/CT ngực, bụng, tính điểm FIGO/WHO; nguy cơ thấp dùng methotrexat hoặc actinomycin D.
+#3
+Chị N., 28 tuổi, 5 tuần sau hút thai trứng bán phần, hCG 42 mIU/mL, còn rỉ huyết. Muốn tránh thai "ít phải nhớ nhất". HA 112/70, không hút thuốc.
+? Tư vấn tốt nhất lúc này?
+- Đặt dụng cụ tử cung đồng ngay hôm nay vì không có hormon ảnh hưởng hCG
++ Bao cao su hoặc thuốc uống; dụng cụ tử cung chỉ khi hCG đã âm và hết rong huyết
+- Chưa cần tránh thai vì đang ra huyết và hCG còn cao nên không rụng trứng
+- Triệt sản qua nội soi vì đã một lần thai trứng, nguy cơ tái phát cao
+= hCG còn dương và tử cung mềm: đặt vòng tăng nguy cơ thủng, ra huyết gây nhiễu. Thuốc tránh thai uống không làm tăng GTN theo hướng dẫn hiện nay.
+#4
+Trong lúc hút thai trứng 18 tuần, chị K. khó thở, SpO2 84%, mạch 140, ran hai bên. Mất máu 400 mL, đã truyền 1,2 L dịch, FT4 tăng nhẹ, HA 118/70.
+? Nguyên nhân cần nghĩ và xử trí?
++ Thuyên tắc nguyên bào nuôi/quá tải dịch: hỗ trợ hô hấp, hạn chế dịch, lấy mô nhanh
+- Phản vệ với thuốc tê: adrenalin tiêm bắp, corticoid, truyền 1 L dịch
+- Sốc mất máu do đờ tử cung: truyền nhanh thêm 2 L dịch và 2 đơn vị máu
+- Thuyên tắc ối: ngưng thủ thuật, đưa về phòng theo dõi, hẹn hút lại sau 1 tuần
+= Tử cung lớn hơn 16 tuần có nguy cơ suy hô hấp quanh thủ thuật do thuyên tắc nguyên bào nuôi, quá tải dịch, tăng tuần hoàn cường giáp. Huyết áp ổn nên không phải sốc mất máu. Lấy hết mô giảm nguồn thuyên tắc.
+#5
+Chị T., 34 tuổi, sẩy thai 9 tuần. Mô có gai nhau phù từng vùng và mô thai. Kết quả: thai trứng, p57 dương, tam bội. hCG 2 tuần sau: 180 mIU/mL. Chị nói "bác sĩ nói tôi bị ung thư, phải hóa trị phải không?".
+? Giải thích đúng?
+- Đã thành ung thư nguyên bào nuôi, cần methotrexat ngay trong tuần này
+- Thai trứng toàn phần, nguy cơ thành ung thư 15–20%, nên hóa dự phòng
+- Sẩy thai thường có phù gai nhau, không cần theo dõi, có thai lại lúc nào cũng được
++ Thai trứng bán phần, nguy cơ GTN khoảng 1–5%, theo dõi hCG và tránh thai
+= Có mô thai, tam bội và p57 dương: bán phần. Đa số khỏi hoàn toàn, chỉ hóa trị khi hCG không giảm. Phải giải thích để giảm lo nhưng nhấn mạnh việc theo dõi đủ hCG.
+%% note
+Bảng 23.1 của giáo trình ghi nhầm cột ở hai dòng gai nhau và nguyên bào nuôi: "toàn bộ, lan tỏa" là của thai trứng TOÀN phần. Một câu ở phần định nghĩa cũng lặp "toàn phần cao hơn toàn phần", đúng là cao hơn BÁN phần.
+Giáo trình ghi Hb < 10 g/L; đúng là g/dL.
+Thời gian theo dõi khác nhau: giáo trình 12–24 tháng; slide dẫn RCOG/FIGO: bán phần đến khi hCG âm hai lần cách ≥ 4 tuần, toàn phần 6 tháng sau khi hCG âm.
+Ngưỡng nguy cơ cao: slide ghi hCG > 100.000 mIU/mL nước tiểu 24 giờ hay 40.000 IU/L máu; giáo trình dùng bảng điểm WHO 1983 (≥ 4 điểm là cao). Hiện xếp loại GTN dùng điểm FIGO/WHO 2000, nguy cơ cao ≥ 7.

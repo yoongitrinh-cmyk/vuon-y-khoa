@@ -1,0 +1,178 @@
+id: 24
+title: Các biện pháp tránh thai
+part: 4
+src: Giáo trình bài 24 · 4 slide: BPTT tạm thời – vĩnh viễn (Y20), Thuốc tránh thai nội tiết, BPTT tạm thời, Triệt sản nữ
+lead: Nhớ cơ chế, cách dùng, chống chỉ định và cách xử trí khi quên thuốc, mất dây vòng, ra huyết.
+%% learn
+## Bản đồ các biện pháp
+| Nhóm | Gồm | Hiệu quả |
+| **Dài hạn, hồi phục được (LARC)** | Que cấy, dụng cụ tử cung (DCTC), thuốc tiêm | Cao nhất vì **không phụ thuộc trí nhớ** |
+| Ngắn hạn nội tiết | Viên kết hợp, viên chỉ progestin, miếng dán, vòng âm đạo | Cao nếu dùng đúng |
+| Rào chắn | Bao cao su, màng ngăn, mũ chụp, diệt tinh trùng | Thấp hơn; **bao cao su phòng bệnh lây** |
+| Tự nhiên | Tính ngày, thân nhiệt, chất nhầy, xuất tinh ngoài, cho bú vô kinh | Thấp |
+| Vĩnh viễn | Triệt sản nữ, triệt sản nam | Rất cao |
+## Thuốc viên kết hợp (COC)
+Ethinyl estradiol (EE) 20–35 µg + progestin.
+### Cơ chế
+**Ức chế rụng trứng** là chính (estrogen ức chế FSH, progestin ức chế đỉnh LH). Phụ: đặc chất nhầy, mỏng nội mạc, giảm nhu động vòi.
+### Cách uống
+- Viên đầu **ngày 1–5** của chu kỳ, mỗi ngày 1 viên, giờ cố định. Vỉ 21: nghỉ 7 ngày. Vỉ 28: uống liên tục.
+- Sau sẩy, hút thai: **dùng ngay**. Sau sinh không cho bú: từ 4 tuần (≥ 21 ngày và không có nguy cơ huyết khối).
+### Quên thuốc (theo slide)
+| Quên | Làm gì |
+| 1 viên | Uống ngay khi nhớ, viên sau đúng giờ |
+| 2 viên | Uống ngay, ngày kế uống 2 viên, rồi như cũ |
+| ≥ 3 viên | Thêm biện pháp khác (bao cao su) |
+### Lợi ích ngoài tránh thai
+Giảm thống kinh, rong kinh, thiếu máu, mụn, rậm lông, nang cơ năng. **Giảm 50% ung thư nội mạc, 40–80% ung thư buồng trứng**, giảm ung thư đại tràng.
+### Chống chỉ định phải thuộc
+- **Huyết khối** hiện tại hoặc tiền căn, tăng đông.
+- **≥ 35 tuổi và hút thuốc.**
+- **Tăng huyết áp**, bệnh mạch vành, đột quỵ, bệnh van tim biến chứng.
+- **Đau nửa đầu có tiền triệu (aura)**; đau nửa đầu + hút thuốc tăng đột quỵ 34 lần.
+- **Ung thư vú**; bệnh gan nặng; đái tháo đường có biến chứng mạch.
+- Có thai, ra huyết chưa rõ nguyên nhân; **cho bú < 6 tuần**.
+- Ngưng COC **4–6 tuần trước mổ lớn**.
+Số huyết khối /100.000 phụ nữ/năm: không dùng 5–11, dùng COC 30, **mang thai 60**.
+### Tương tác
+**Rifampicin, phenytoin, carbamazepin** làm giảm tác dụng.
+### Tư vấn tác dụng phụ
+Buồn nôn, căng vú, ra máu thấm giọt: thường hết sau **3 tháng**. Đau ngực, đau đầu dữ dội, khó thở, đau bắp chân, nhìn mờ: **ngưng, khám ngay**.
+## Miếng dán và vòng âm đạo
+- **Miếng dán**: mỗi tuần 1 miếng, dán 3 tuần, nghỉ 1 tuần. Bụng, mông, cánh tay, lưng; **không dán lên vú**.
+- **Vòng âm đạo**: để 3 tuần, bỏ 1 tuần.
+Có estrogen nên chống chỉ định như COC. Hợp với người hay nôn, tiêu chảy.
+## Chỉ có progestin
+| Loại | Dùng | Ghi nhớ |
+| **Viên progestin (mini-pill)** | Uống liên tục, **không nghỉ**, đúng giờ | **Cho con bú**, chống chỉ định estrogen. Quên 2 viên: dùng biện pháp khác |
+| **DMPA 150 mg** | Tiêm bắp **mỗi 3 tháng** | Rối loạn kinh, vô kinh, tăng cân, giảm mật độ xương hồi phục được, **chậm có thai lại** |
+| **Que cấy** | Dưới da mặt trong cánh tay không thuận, **3–5 năm** | Hiệu quả > 99%; ~30% vô kinh; tháo là có thai lại nhanh |
+| **DCTC levonorgestrel** | Trong tử cung, **5 năm** | **Giảm máu kinh**, trị tăng sinh nội mạc, lạc nội mạc |
+Chống chỉ định chung: có thai, **ung thư vú**, ra huyết chưa rõ, bệnh gan nặng. Que cấy: đang huyết khối cấp, lupus có kháng thể kháng phospholipid.
+## Dụng cụ tử cung (DCTC)
+| | Đồng (TCu 380A) | Levonorgestrel |
+| Cơ chế | Ion đồng diệt tinh trùng, viêm nội mạc vô khuẩn | Đặc chất nhầy, teo nội mạc |
+| Thời gian | **10 năm** | 5 năm |
+| Kinh nguyệt | **Nhiều hơn, đau hơn** | **Ít, vô kinh** |
+| Đặc biệt | **Tránh thai khẩn cấp trong 5 ngày** | Điều trị rong kinh |
+### Chống chỉ định
+Có thai, **viêm vùng chậu/STI đang có**, ra huyết chưa rõ, ung thư sinh dục, **buồng tử cung dị dạng/u xơ dưới niêm**, sau thai trứng khi hCG còn. **Wilson, dị ứng đồng** (loại đồng); **ung thư vú** (loại LNG). Từ 48 giờ đến 4 tuần sau sinh: không đặt.
+### Khi nào đặt?
+Bất kỳ ngày nào khi chắc chắn không có thai, dễ nhất **ngay sau sạch kinh**; sau sinh 4–6 tuần; sau hút thai không sót nhau.
+### Dấu báo động PAINS
+**P** trễ kinh, ra huyết · **A** đau bụng · **I** nhiễm trùng · **N** sốt, lạnh run · **S** mất dây, dây dài/ngắn.
+### Xử trí
+| Tình huống | Cách làm |
+| **Không thấy dây** | Thử thai → siêu âm → X-quang bụng. Trong buồng: để yên hoặc lấy. **Trong ổ bụng: phẫu thuật** |
+| Ra huyết sau 3 tháng | Khám tìm nguyên nhân, tháo nếu nhiều |
+| Nhiễm trùng | Kháng sinh; tháo khi nặng/không đáp ứng |
+| **Có thai trong tử cung** | Sẩy ~50%; thấy dây thì **rút sớm** dù giữ thai |
+| Rơi vòng ≥ 2 lần | Đổi biện pháp |
+## Tránh thai khẩn cấp
+| Cách | Hạn | Ghi nhớ |
+| **Levonorgestrel 1,5 mg** | **72 giờ**, càng sớm càng tốt | 1 liều hoặc 0,75 mg × 2 cách 12 giờ. Nôn trong 2 giờ: uống lại |
+| Yuzpe | 72 giờ | Nôn nhiều |
+| **DCTC đồng** | **5 ngày** | Hiệu quả nhất |
+Không dùng thường quy. Trễ kinh > 1 tuần: thử thai.
+## Rào chắn và tự nhiên
+- **Bao cao su:** dùng thực tế thất bại 2–15%; phòng STI/HIV. Mang từ trước khi tiếp xúc.
+- **Màng ngăn:** để trong ít nhất 6 giờ, tối đa 24 giờ. **Mũ chụp:** tối đa 48 giờ.
+- **Ogino:** phóng noãn ngày 12–16 trước kỳ kinh sau. Chu kỳ không đều (Chartier): ngày đầu = 10 + (ngắn nhất – 28); ngày cuối = 17 + (dài nhất – 28).
+- **Thân nhiệt:** an toàn sau 3 ngày nhiệt độ cao liên tiếp.
+- **Cho bú vô kinh (LAM):** đủ 3 điều kiện: **< 6 tháng, vô kinh, bú hoàn toàn**.
+- Xuất tinh ngoài: thất bại cao.
+## Triệt sản
+### Nữ
+- **Pomeroy**: cắt đoạn **eo** vòi trứng, qua đường mổ nhỏ < 5 cm.
+- Thời điểm: **7 ngày đầu sau sinh** hoặc sau 6 tuần; trong 7 ngày sau phá thai; kèm mổ lấy thai.
+- **Hoãn** khi: có thai, TSG nặng/sản giật, nhiễm khuẩn, băng huyết, Hb < 7, viêm cổ tử cung do Chlamydia/lậu.
+- Thất bại hiếm, nhưng nếu có thai thì **nguy cơ thai ngoài tử cung cao** (10–65%).
+### Nam
+- Đơn giản hơn, tê tại chỗ, 20–30 phút.
+- **Chưa có tác dụng ngay**: dùng biện pháp khác **≥ 12 tuần**/~20 lần xuất tinh, đến khi tinh dịch đồ sạch.
+%% core
+- **LARC (que cấy, DCTC)** hiệu quả nhất vì không cần nhớ.
+- COC: **ức chế rụng trứng**; ngày 1–5; sau sinh không cho bú từ 4 tuần.
+- **Không COC**: ≥ 35 tuổi hút thuốc, tăng huyết áp, huyết khối, **migraine aura**, ung thư vú, cho bú < 6 tuần.
+- Cho bú: **progestin đơn thuần** hoặc DCTC.
+- **Mất dây vòng**: thử thai, siêu âm, X-quang bụng.
+- Khẩn cấp: LNG trong **72 giờ**, DCTC đồng trong **5 ngày**.
+- Triệt sản nam: tránh thai thêm **12 tuần**.
+%% num
+72 giờ / 5 ngày :: Hạn LNG 1,5 mg / DCTC đồng khẩn cấp
+150 mg mỗi 3 tháng :: DMPA tiêm bắp
+10 năm / 5 năm :: DCTC đồng / LNG
+12 tuần :: Triệt sản nam chờ đến khi hiệu quả
+< 6 tháng :: Giới hạn cho bú vô kinh
+30 / 60 trên 100.000 :: Huyết khối khi dùng COC / khi mang thai
+%% trap
+COC gây ung thư nên phải nghỉ định kỳ. => Không cần nghỉ; COC giảm ung thư buồng trứng, nội mạc.
+Chưa sinh thì không được đặt vòng. => Được, nếu không có chống chỉ định.
+DCTC gây thai ngoài tử cung. => Không làm tăng số ca; nhưng nếu có thai khi mang vòng thì phải loại thai ngoài tử cung.
+Bú mẹ là đủ tránh thai đến 1 năm. => Chỉ khi < 6 tháng, vô kinh, bú hoàn toàn.
+%% algo
+Không thấy dây dụng cụ tử cung
+- Thử thai
+- Khám, dùng chổi tế bào tìm dây trong kênh
+- Siêu âm: trong buồng thì để yên hoặc lấy dưới soi
+- Không thấy trên siêu âm: X-quang bụng
+- Trong ổ bụng: nội soi lấy ra
+- Không thấy ở đâu: đã rơi, chọn biện pháp mới
+%% ask
+Vì sao progestin đơn thuần dùng được cho người cho bú? :: Không giảm lượng sữa và không tăng huyết khối như estrogen.
+Cách ghi nhớ PAINS? :: Trễ kinh, đau bụng, nhiễm trùng, sốt, mất dây.
+%% quiz
+#4
+Chị H., 37 tuổi, PARA 2002, hút 10 điếu/ngày, HA 146/94, kinh nhiều 8 ngày, Hb 10,1. Muốn tránh thai 5 năm. Tử cung bình thường, không STI.
+? Lựa chọn phù hợp nhất?
++ DCTC levonorgestrel
+- Miếng dán
+- DCTC đồng
+- Viên kết hợp EE 20 µg
+= Trên 35 tuổi hút thuốc và tăng huyết áp: chống chỉ định mọi biện pháp có estrogen. DCTC đồng làm ra máu nhiều hơn, thiếu máu nặng thêm. DCTC levonorgestrel giảm máu kinh và dùng 5 năm.
+#3
+Bạn L., 20 tuổi, dùng COC vỉ 21, uống lúc 21 giờ. Trưa thứ Năm phát hiện quên viên tối thứ Tư. Đang tuần thứ 2, đã uống đều 10 viên trước đó.
+? Hướng dẫn đúng?
+- Bỏ vỉ đang uống, chờ có kinh rồi bắt đầu vỉ mới
+- Uống LNG 1,5 mg hôm nay rồi nghỉ COC 7 ngày
++ Uống ngay viên quên, tối nay uống viên thường lệ
+- Uống 2 viên mỗi ngày đến hết vỉ, kèm bao cao su
+= Quên 1 viên, dưới 24 giờ: uống ngay khi nhớ, viên kế đúng giờ. Không cần khẩn cấp. Quên từ 3 viên thì phải thêm bao cao su.
+#4
+Chị M., 29 tuổi, đặt vòng đồng 2 năm. Tự kiểm không sờ thấy dây. Kinh cuối 7 tuần trước, đau bụng dưới phải. Test thử thai dương.
+? Việc cần làm đầu tiên?
+- Mifepriston và misoprostol, vì thai 7 tuần khi mang vòng khó giữ
+- X-quang bụng đứng tìm vòng, vì không thấy dây là vòng đã xuyên cơ
++ Siêu âm ngả âm đạo tìm vị trí thai và vòng, loại thai ngoài tử cung
+- Nong cổ tử cung lấy vòng ngay để giảm nguy cơ sẩy nhiễm trùng
+= Có thai khi mang vòng phải loại thai ngoài tử cung trước. X-quang tránh khi có thai. Nếu thai trong tử cung và thấy dây, rút vòng sớm để giảm sẩy và nhiễm trùng.
+#4
+Chị T., 26 tuổi, sinh thường 5 tuần, đang cho bú hoàn toàn. Muốn dùng "loại thuốc uống phổ biến nhất". Chồng đi công tác nhiều. HA 118/74, chưa có kinh.
+? Tư vấn đúng?
+- Vòng âm đạo từ hôm nay vì hormon chỉ tác dụng tại chỗ, không vào sữa
++ Viên progestin đơn thuần từ 6 tuần hoặc que cấy; LAM chỉ đến 6 tháng khi chưa có kinh
+- Viên kết hợp liều thấp từ hôm nay vì đã qua 4 tuần và huyết áp bình thường
+- Chưa cần biện pháp nào đến khi cai sữa vì cho bú hoàn toàn đã ức chế rụng trứng
+= Cho bú dưới 6 tuần: không dùng estrogen (giảm sữa, huyết khối). Progestin đơn thuần theo slide bắt đầu từ tuần 6. LAM chỉ được 6 tháng và mất hiệu quả ngay khi có kinh hoặc cho ăn dặm.
+#5
+Chị N., 24 tuổi, bao cao su bị rách cách đây 4 ngày. Chu kỳ 28 ngày, hôm nay ngày 15. BMI 31. Không viêm nhiễm, HIV của bạn tình âm. Chị cũng muốn một biện pháp dài hạn, kinh hiện ít.
+? Phương án tốt nhất?
+- Levonorgestrel 1,5 mg
+- Yuzpe
++ DCTC đồng hôm nay
+- Chờ kinh rồi tính
+= Đã quá 72 giờ nên LNG hiệu quả thấp, càng thấp ở người béo phì. DCTC đồng trong 5 ngày hiệu quả nhất và để lại làm biện pháp dài hạn. Kinh ít nên chấp nhận được việc ra máu nhiều hơn.
+#5
+Anh K., 38 tuổi, triệt sản nam cách đây 5 tuần, vợ trễ kinh 9 ngày, test dương. Vết mổ lành tốt. Hai người đã quan hệ không bảo vệ từ tuần thứ 2.
+? Giải thích hợp lý nhất?
+- Có thai từ người khác là lời giải thích duy nhất vì triệt sản có tác dụng ngay
+- Test thai dương giả do stress, chờ thêm 2 tuần rồi thử lại, chưa cần làm gì
+- Ống dẫn tinh chắc chắn thắt sai chỗ, cần mổ lại ngay để tránh có thai lần nữa
++ Tinh trùng còn tồn ở phần xa trong 12 tuần đầu; cần tinh dịch đồ, tư vấn thai kỳ
+= Triệt sản nam chỉ hiệu quả sau khi hết tinh trùng tồn đọng, khoảng 12 tuần hoặc 20 lần xuất tinh, xác nhận bằng tinh dịch đồ. Phải dùng bao cao su trong thời gian đó. Hai mẫu sạch mới yên tâm.
+%% note
+Slide ghi levonorgestrel khẩn cấp "75 ug" và "150 ug"; đúng là 0,75 mg và 1,5 mg.
+Slide ghi DMPA dưới da 150 mg; chế phẩm dưới da có hàm lượng 104 mg.
+Slide cũ ghi DCTC đồng "không nên dùng cho người chưa có đủ con, thiếu máu". WHO MEC hiện xếp chưa sinh là loại 2 (dùng được).
+Phân độ quên thuốc ở đây theo slide. WHO hiện hướng dẫn: quên ≥ 2 viên (> 48 giờ): uống viên gần nhất, dùng thêm bao cao su 7 ngày.
+Triệt sản nam: giáo trình đòi 2 mẫu liên tiếp không có tinh trùng di động.

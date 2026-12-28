@@ -1,0 +1,513 @@
+#ID utin
+#GROUP than
+#TITLE Nhiễm trùng tiểu
+#PNT Triệu chứng & Bệnh học Tập 2, bài 50 (tr. 223–239)
+#FA Step 2 CK 11e, chương Renal/Genitourinary và Infectious Disease, PDF tr. 996–1001
+#YDS Điều trị bệnh Nội khoa 2023, bài 23 và 25; Chẩn đoán bệnh Nội khoa 2023, bài 15
+== OVERVIEW
+## Phân loại
+| | Viêm bàng quang (dưới) | Viêm đài bể thận (trên) |
+| Triệu chứng | Tiểu gắt, buốt, lắt nhắt, đau trên xương mu | **Sốt, rét run, đau hông lưng, nôn** ± triệu chứng dưới |
+| Khám | Ấn đau hạ vị | **Rung thận (+)** |
+| Nước tiểu | Bạch cầu, nitrite | Thêm **trụ bạch cầu** |
+- **Đơn thuần**: phụ nữ khỏe, không thai. **Phức tạp**: nam, thai, đái tháo đường, bế tắc, sỏi, ống thông, ghép thận, bất thường đường niệu, triệu chứng toàn thân.
+- Tác nhân: **E. coli (75–90%)**, Klebsiella, Proteus (**sỏi struvite, pH kiềm**), S. saprophyticus (nữ trẻ), Enterococcus, Pseudomonas (ống thông).
+- Đường vào: ngược dòng là chủ yếu. Yếu tố thuận lợi: nữ, quan hệ tình dục, mãn kinh, thai, sỏi, đái tháo đường, đặt thông.
+## Chẩn đoán
+- Que nhúng: **leukocyte esterase** (nhạy), **nitrite** (đặc hiệu; âm tính với Enterococcus, S. saprophyticus).
+- Cấy nước tiểu giữa dòng: **≥ 10^5 CFU/mL**; có triệu chứng thì 10^2–10^3 đã có ý nghĩa.
+- **Viêm bàng quang đơn thuần: điều trị theo triệu chứng, không cần cấy.** Cấy khi: phức tạp, viêm đài bể thận, tái phát, thất bại điều trị, thai.
+- CT/siêu âm khi: không đỡ sau **48–72 giờ**, nghi tắc nghẽn, sỏi, sốc, áp-xe.
+## Vi khuẩn niệu không triệu chứng – CHỈ điều trị khi
+- **Thai kỳ** (tầm soát tuần 12–16), hoặc **trước thủ thuật niệu có chảy máu**. ==Không điều trị== ở người già, đái tháo đường, đặt thông tiểu.
+## Điều trị
+| Bệnh cảnh | Kháng sinh |
+| Viêm bàng quang đơn thuần | **Nitrofurantoin 5 ngày, fosfomycin 1 liều 3 g**, TMP-SMX 3 ngày nếu kháng < 20% |
+| Viêm đài bể thận ngoại trú | Ceftriaxone 1 liều rồi cefpodoxime/ciprofloxacin 7 ngày (levofloxacin 5–7 ngày) theo kháng sinh đồ |
+| Viêm đài bể thận nhập viện | **Ceftriaxone**; nguy cơ ESBL/sốc: **carbapenem** |
+| Thai kỳ | Cephalexin, nitrofurantoin (tránh 3 tháng cuối), fosfomycin; viêm đài bể thận thì nhập viện ceftriaxone. **Tránh quinolone, tetracycline**, TMP-SMX quý 1 và gần sinh |
+| Viêm tiền liệt tuyến cấp | Quinolone hoặc TMP-SMX 2–4 tuần; không xoa bóp tuyến |
+| Tắc nghẽn + nhiễm trùng | **Dẫn lưu khẩn** (JJ hoặc mở thận qua da) + kháng sinh |
+- Nitrofurantoin **không dùng cho viêm đài bể thận** (không đạt nồng độ mô), eGFR < 30.
+- Tái phát ≥ 2 lần/6 tháng hoặc ≥ 3 lần/năm: uống nhiều nước, đi tiểu sau quan hệ, estrogen âm đạo ở mãn kinh, methenamine, kháng sinh dự phòng.
+- Đặt thông: rút hoặc thay ống thông khi điều trị.
+>> "**Bàng quang: nitro. Thận: ceftri. Tắc: dẫn lưu.**"
+~~ PNT phân loại theo giải phẫu, lâm sàng, tái phát và cơ chế bám dính của E. coli. First Aid ngắn hơn nhưng thêm quản lý thai kỳ và viêm tiền liệt tuyến. Nội dung thống nhất.
+## Mới: bao nhiêu khúm là có ý nghĩa (Y Dược TP.HCM 2023)
+| Mẫu nước tiểu | Ngưỡng (CFU/mL) |
+| Giữa dòng, viêm bàng quang ở nữ | ≥ 10² |
+| Giữa dòng, viêm đài bể thận | ≥ 10⁴ |
+| Nam có triệu chứng | ≥ 10³ |
+| Nữ không triệu chứng | ≥ 10⁵, **2 lần liên tiếp** |
+| Ống thông lưu, có triệu chứng | ≥ 10³ (lấy qua ống **mới thay**) |
+| Chọc hút trên xương mu | Bất kỳ vi khuẩn nào |
+- Gửi mẫu trong **2 giờ**, trễ hơn thì để lạnh; để lâu vi khuẩn tự sinh thêm, bạch cầu vỡ bớt.
+- **Áp-xe vỏ thận** thường do S. aureus theo đường máu, hợp kháng sinh. **Áp-xe vỏ–tủy** do vi khuẩn ngược dòng, hay cần dẫn lưu. Chẩn đoán bằng CT.
+- **Viêm thận sinh hơi** (đái tháo đường, khí trong thận): chỉ kháng sinh thì tử vong 60–80%, dẫn lưu hoặc cắt thận kéo xuống khoảng 20%.
+- Kháng sinh dự phòng giảm khoảng **95%** tái phát: uống liều thấp hằng ngày, hoặc 1 liều sau quan hệ.
+== CORE
+- Dưới: tiểu gắt buốt, không sốt. Trên: sốt, đau hông lưng, trụ bạch cầu.
+- Tác nhân số 1: E. coli. Proteus: sỏi struvite.
+- Bàng quang đơn thuần: nitrofurantoin 5 ngày hoặc fosfomycin 1 liều, không cần cấy.
+- Viêm đài bể thận: cấy + ceftriaxone, không dùng nitrofurantoin.
+- Vi khuẩn niệu không triệu chứng: chỉ trị thai phụ hoặc trước thủ thuật niệu.
+- Không đỡ sau 48–72 giờ: CT tìm áp-xe, sỏi.
+- Sỏi tắc + sốt: **dẫn lưu khẩn**.
+- Nitrite âm không loại trừ (Enterococcus).
+- Nam giới: luôn cấy, nghĩ tuyến tiền liệt.
+!! Bẫy thi: bà cụ lú lẫn, không sốt, không tiểu gắt, nước tiểu có vi khuẩn: tìm nguyên nhân lú lẫn khác, đừng quy ngay cho nhiễm trùng tiểu.
+== Q
+?P3
+Nữ 26 tuổi, tiểu gắt, buốt, lắt nhắt 2 ngày. Không sốt, không đau hông lưng, không khí hư, không thai. Que nhúng: leukocyte esterase (+), nitrite (+). HA 114/70, mạch 76, ấn đau nhẹ trên xương mu, vỗ hông lưng không đau. Chị không dị ứng thuốc, 6 tháng nay chưa dùng kháng sinh, eGFR 105. Xử trí?
++ Nitrofurantoin 100 mg × 2/ngày, 5 ngày :: Viêm bàng quang đơn thuần, chẩn đoán lâm sàng, không cần cấy.
+- Ciprofloxacin 14 ngày sau khi có kết quả cấy :: Quá mức, để dành quinolone.
+- Ceftriaxone tĩnh mạch nhập viện :: Không có dấu nhiễm trùng trên.
+- Siêu âm hệ niệu trước điều trị :: Không cần khi đơn thuần.
+! Nữ trẻ, không sốt, không khí hư: nitro.
+?P4
+Nữ 37 tuổi, viêm đài bể thận phải, ceftriaxone 72 giờ, E. coli nhạy. Vẫn sốt 39°C, đau hông tăng, bạch cầu 19 G/L. HA 112/68, mạch 108, vỗ hông phải rất đau, còn nôn. Creatinine từ 0,8 lên 1,3 mg/dL, không có thai; tiền sử sỏi thận. Bước tiếp theo?
++ CT hệ niệu có cản quang :: Không đáp ứng sau 48–72 giờ dù vi khuẩn nhạy: áp-xe quanh thận, sỏi tắc nghẽn.
+- Đổi sang nitrofurantoin :: Không trị được nhu mô thận.
+- Thêm corticoid :: Không có vai trò.
+- Cấy nước tiểu lại và chờ 3 ngày :: Trì hoãn chẩn đoán áp-xe.
+! Vi khuẩn nhạy mà không đỡ: tìm mủ hoặc sỏi.
+?P5
+Nữ 54 tuổi, đái tháo đường, 39,6°C, HA 84/50, mạch 126, đau hông trái. Nhịp thở 26, lơ mơ nhẹ, tiểu ít. Bạch cầu 23 G/L, lactate 4,6 mmol/L, creatinine 2,4 mg/dL, glucose 312 mg/dL, INR 1,1. CT: sỏi niệu quản trái 9 mm, thận ứ nước độ 3, bạch cầu niệu nhiều. Ngoài kháng sinh phổ rộng và dịch, hành động quyết định?
++ Dẫn lưu thận khẩn (JJ hoặc qua da) :: Nhiễm khuẩn trên tắc nghẽn là mủ dưới áp lực; không dẫn lưu thì kháng sinh không vào được, tử vong.
+- Tán sỏi ngoài cơ thể ngay :: Làm vi khuẩn lan vào máu, chống chỉ định khi nhiễm trùng.
+- Tamsulosin và uống nhiều nước chờ sỏi ra :: Sỏi 9 mm có sốc nhiễm trùng, không chờ tống sỏi.
+- Mổ cắt thận :: Chưa cần.
+! Tắc + sốt = cấp cứu niệu khoa.
+?P5
+Nữ 81 tuổi, sa sút trí tuệ, đặt thông tiểu dài ngày. Người nhà đưa đến vì nước tiểu đục, mùi hôi. Không sốt, tỉnh như bình thường, HA 134/76. Mạch 78, SpO2 97%, ăn uống như mọi ngày, vỗ hông lưng không đau, bụng mềm. Bạch cầu 7,2 G/L, CRP 4 mg/L, creatinine không đổi. Cấy: Klebsiella 10^5 đa kháng. Quyết định đúng?
++ Không kháng sinh; chăm sóc ống thông :: Vi khuẩn niệu không triệu chứng: điều trị chỉ tạo kháng thuốc. Thay ống nếu tắc.
+- Meropenem 14 ngày theo kháng sinh đồ :: Không lợi, tăng C. difficile và kháng thuốc.
+- Nitrofurantoin suốt đời :: Độc phổi, không chỉ định.
+- Nhập viện truyền dịch :: Không có nhiễm trùng toàn thân.
+! Nước tiểu hôi không phải bệnh.
+?P4
+Nam 32 tuổi, sốt 38,8°C, tiểu gắt, đau tầng sinh môn. Thăm trực tràng: tuyến tiền liệt căng, rất đau. Cấy: E. coli. Anh rét run, tia tiểu yếu nhưng còn tiểu được. HA 122/74, mạch 102, bạch cầu 16 G/L, QTc 410 ms. Xét nghiệm lậu và Chlamydia âm tính, không dị ứng thuốc. Điều trị?
++ Levofloxacin 2–4 tuần :: Viêm tiền liệt tuyến cấp do vi khuẩn; thuốc thấm tuyến tốt, xoa bóp gây nhiễm khuẩn huyết. Không xoa bóp tuyến tiền liệt.
+- Nitrofurantoin 5 ngày :: Không thấm vào tuyến.
+- Doxycycline 1 liều :: Không đủ cho E. coli.
+- Sinh thiết tuyến ngay hôm nay :: Chống chỉ định khi viêm cấp.
+! Tuyến tiền liệt: thuốc thấm mỡ, kéo dài.
+?E1.3T
+Vi khuẩn nào thường tạo nước tiểu kiềm và sỏi struvite san hô?
++ Proteus mirabilis :: Urease phân hủy ure thành ammonia, kiềm hóa nước tiểu.
+- Escherichia coli :: Tác nhân thường gặp nhưng không có urease.
+- Staphylococcus saprophyticus :: Có urease nhưng ít gây sỏi san hô.
+- Enterococcus faecalis :: Không có urease.
+! pH > 7,5 + sỏi san hô: Proteus.
+?E2.4
+Nữ 29 tuổi, thai 14 tuần, khám thai. Không triệu chứng. Cấy nước tiểu: E. coli > 10^5 CFU/mL, nhạy cephalexin. HA 108/66, nhiệt độ 36,8°C, vỗ hông lưng không đau, tử cung đúng tuổi thai. Cấy lần hai vẫn ra cùng vi khuẩn; chị không dị ứng thuốc. Xử trí?
++ Cephalexin 5–7 ngày, cấy lại sau điều trị :: Vi khuẩn niệu ở thai phụ làm tăng viêm đài bể thận và sinh non.
+- Không điều trị vì không triệu chứng :: Thai kỳ là ngoại lệ.
+- Ciprofloxacin 3 ngày :: Tránh trong thai kỳ.
+- Theo dõi lại ở tuần 28 :: Bỏ lỡ thời điểm.
+! Thai kỳ + vi khuẩn niệu: luôn điều trị.
+?E3.4
+Nữ 48 tuổi, viêm bàng quang, que nhúng leukocyte (+), nitrite (–). Cấy sau 2 ngày: Enterococcus faecalis nhạy ampicillin. Bà còn tiểu buốt, không sốt, không đau hông lưng, HA 126/78, eGFR 88, siêu âm hệ niệu bình thường. Ba tuần trước bà mổ và được đặt thông tiểu 2 ngày. Diễn giải và điều trị?
++ Nitrite âm là phù hợp; amoxicillin :: Kết quả nitrite phụ thuộc loại vi khuẩn.
+- Nitrite âm nên không có nhiễm trùng :: Âm tính giả thường gặp.
+- Nitrite âm nghĩa là Gram âm; ceftriaxone :: Cephalosporin không có hoạt tính trên Enterococcus.
+- Ciprofloxacin 14 ngày :: Không cần, kém hiệu quả.
+! Enterococcus: cephalosporin vô hiệu, dùng ampicillin.
+?E4.3T
+Trường hợp nào ĐƯỢC khuyến cáo điều trị vi khuẩn niệu không triệu chứng?
++ Trước cắt tuyến tiền liệt nội soi :: Thủ thuật gây chảy máu niêm mạc có thể gây nhiễm khuẩn huyết.
+- Phụ nữ đái tháo đường khỏe mạnh, đang ổn định :: Không giảm biến chứng.
+- Người già ở viện dưỡng lão :: Không lợi, tăng kháng thuốc.
+- Người đặt thông tiểu lâu ngày :: Tái nhiễm ngay.
+! Hai chỉ định: thai và dao kéo đường niệu.
+?E1.4
+Nữ 23 tuổi, 4 đợt viêm bàng quang trong năm qua, mỗi đợt khoảng 24 giờ sau quan hệ. Cấy các lần: E. coli. Đã uống đủ nước. Ngoài các đợt này chị không triệu chứng. Siêu âm hệ niệu bình thường, không sỏi, tiểu hết. Không có thai, không dị ứng thuốc, không dùng thuốc diệt tinh trùng. Dự phòng hiệu quả nhất?
++ Một liều kháng sinh sau quan hệ :: Tái phát liên quan quan hệ tình dục; liều đơn sau quan hệ hiệu quả và ít thuốc hơn liên tục. Thường dùng nitrofurantoin hoặc TMP-SMX.
+- Nội soi và cắt bàng quang một phần :: Không cần thiết.
+- Đặt thông tiểu ngắt quãng :: Tăng nhiễm trùng.
+- Uống ciprofloxacin mỗi ngày trọn đời :: Quá mức.
+! Tìm thời điểm tái phát để chọn cách phòng.
+
+#ID aki
+#GROUP than
+#TITLE Tổn thương thận cấp
+#PNT Điều trị Nội khoa, bài 30 (tr. 512–535); Triệu chứng & Bệnh học Tập 2, bài 51 và 53 (tr. 240–273, 285–305)
+#FA Step 2 CK 11e, chương Renal, PDF tr. 965–969
+#YDS Điều trị bệnh Nội khoa 2023, bài 22 (tr. 355–374); Chẩn đoán bệnh Nội khoa 2023, bài 17
+== OVERVIEW
+## Định nghĩa (KDIGO 2012) – một trong ba
+- Creatinine tăng **≥ 0,3 mg/dL trong 48 giờ**; hoặc **≥ 1,5 lần** nền trong 7 ngày; hoặc nước tiểu **< 0,5 mL/kg/giờ trong 6 giờ**.
+| Giai đoạn | Creatinine | Nước tiểu |
+| 1 | 1,5–1,9 lần | < 0,5 mL/kg/giờ, 6–12 giờ |
+| 2 | 2–2,9 lần | < 0,5 mL/kg/giờ, ≥ 12 giờ |
+| 3 | ≥ 3 lần hoặc ≥ 4 mg/dL hoặc lọc máu | < 0,3 mL/kg/giờ ≥ 24 giờ hoặc vô niệu ≥ 12 giờ |
+## Ba nhóm nguyên nhân
+| | Trước thận | Hoại tử ống thận cấp (ATN) | Sau thận |
+| Ví dụ | Mất nước, chảy máu, suy tim, NSAID, ACEi | Thiếu máu kéo dài, sốc, **aminoglycoside, cản quang**, myoglobin | Phì đại tiền liệt, sỏi, u |
+| BUN/creatinine | > 20 | < 15–20 | Thay đổi |
+| **FENa** | **< 1%** | **> 2%** | Thay đổi |
+| Na niệu | < 20 | > 40 | |
+| ALTT niệu | > 500 | < 350–400 | |
+| Cặn lắng | Trụ trong | **Trụ hạt nâu bùn** | Bình thường/hồng cầu |
+- Đang dùng lợi tiểu: dùng **FEUrea < 35%** cho trước thận.
+- **Trụ hồng cầu**: viêm cầu thận. **Trụ bạch cầu, bạch cầu ái toan**: viêm ống thận mô kẽ cấp (kháng sinh β-lactam, **PPI**, NSAID; sốt, phát ban, tăng eosinophil).
+## Tiếp cận
+- 1. Loại trừ bế tắc: **siêu âm thận – bàng quang**, đặt thông. 2. Đánh giá thể tích. 3. Phân tích nước tiểu. 4. Xem lại thuốc. 5. Khẩn: K, pH, quá tải.
+- Tăng nhanh + protein, hồng cầu biến dạng: viêm cầu thận tiến triển nhanh → sinh thiết.
+## Điều trị
+- **Trước thận**: dịch đẳng trương. **Sau thận**: thông tắc. **ATN**: nâng đỡ, 1–3 tuần, cẩn thận giai đoạn đa niệu.
+- Ngưng NSAID, ACEi/ARB, metformin, aminoglycoside; chỉnh liều thuốc. Furosemide chỉ để giảm quá tải, không làm hồi phục thận.
+- Tăng K > 6 hoặc ECG đổi: **canxi gluconate** (bảo vệ tim) → **insulin + glucose**, salbutamol → thải K: nhựa trao đổi, lợi tiểu, **lọc máu**.
+## Chỉ định lọc máu khẩn – AEIOU
+- **A**cidosis pH < 7,1 kháng trị; **E**lectrolyte K > 6,5 kháng trị; **I**ngestion (methanol, ethylene glycol, lithium, salicylate); **O**verload kháng lợi tiểu; **U**remia (viêm màng ngoài tim, bệnh não, chảy máu).
+## Tiêu cơ vân
+- CK > 5.000, nước tiểu nâu, **que nhúng máu (+) nhưng không có hồng cầu**; K, phosphate tăng, canxi giảm. **NaCl 0,9% sớm**, nước tiểu 200–300 mL/giờ.
+## Phòng ngừa do cản quang
+- Đánh giá lợi ích, bù NaCl 0,9% trước và sau khi eGFR < 30; ngưng NSAID, metformin.
+>> "**Trước thì khô, trong thì hư, sau thì tắc.**"
+~~ PNT dùng ngưỡng ure/creatinine > 0,1 (đơn vị mmol/µmol) và FENa < 1%, > 2%, trùng First Aid (đơn vị mg/dL: > 20 : 1). Khi làm đề, xem kỹ đơn vị.
+## Mới: tính cho đúng, gọi tên cho đúng (Y Dược TP.HCM 2023)
+- **FENa** = (Na niệu × creatinine máu) ÷ (Na máu × creatinine niệu) × 100.
+- **FEUrea**: < 35% trước thận, **> 50%** hoại tử ống thận cấp. Dùng khi người bệnh đã uống lợi tiểu.
+- Creatinine nền đã **> 2 mg/dL**: đừng dựa vào mức tăng 0,3, hãy xem có tăng **≥ 50%** không.
+- **AKD (bệnh thận cấp)**: tổn thương hoặc giảm chức năng thận kéo dài **dưới 3 tháng**, nằm giữa AKI và bệnh thận mạn. Vì vậy phải hẹn khám lại sau 3 tháng.
+- Thiểu niệu < 400 mL/ngày, vô niệu < 100 mL/ngày. Vô niệu hoàn toàn (< 50): nghĩ tắc nghẽn, tắc mạch thận, viêm cầu thận liềm.
+- Khoảng 30% AKI để lại bệnh thận mạn.
+== CORE
+- AKI: creatinine +0,3 trong 48 giờ, ×1,5 trong 7 ngày, hoặc tiểu < 0,5 mL/kg/giờ × 6 giờ.
+- FENa < 1%: trước thận. > 2%: ATN. Dùng lợi tiểu: FEUrea.
+- Trụ hạt nâu: ATN. Trụ hồng cầu: cầu thận. Trụ bạch cầu: viêm mô kẽ.
+- Siêu âm trước để loại trừ tắc.
+- PPI, kháng sinh + sốt + ban + eosinophil = viêm ống thận mô kẽ cấp → ngưng thuốc.
+- K cao: canxi → insulin glucose → thải K/lọc máu.
+- **AEIOU** = lọc máu khẩn.
+- Tiêu cơ vân: NaCl sớm; que máu (+) không hồng cầu.
+- Ngưng: NSAID, ACEi, metformin, aminoglycoside.
+!! Bẫy thi: hoại tử ống thận do cản quang, tiêu cơ vân hoặc viêm cầu thận cũng có thể có FENa < 1%.
+== Q
+?P3
+Nam 72 tuổi, tiêu chảy 4 ngày, đang ramipril và ibuprofen. HA 96/58, niêm khô. Creatinine 2,8 (nền 1,0), BUN 74, FENa 0,4%, nước tiểu trong, ALTT niệu 620. Mạch 112, tĩnh mạch cổ xẹp, tiểu 20 mL/giờ, K 5,2 mmol/L, HCO3 18 mmol/L. Siêu âm hai thận bình thường, không ứ nước. Xử trí đầu tiên?
++ NaCl 0,9%, ngưng hai thuốc :: Tổn thương thận trước thận do giảm thể tích, bị nặng thêm bởi hai thuốc.
+- Furosemide 80 mg tĩnh mạch để tăng nước tiểu :: Làm mất nước thêm.
+- Lọc máu khẩn :: Không có tiêu chuẩn AEIOU.
+- Prednisone 60 mg :: Không có bằng chứng viêm mô kẽ hay cầu thận.
+! Khô + FENa thấp: tưới nước, ngưng thuốc.
+?P4
+Nam 68 tuổi, sau 10 ngày omeprazole và amoxicillin-clavulanate, sốt nhẹ, phát ban, creatinine 3,1 (nền 0,9). Nước tiểu: bạch cầu, trụ bạch cầu, cấy âm. Eosinophil 11%. HA 134/80, đau khớp nhẹ, không phù, tiểu 1,2 L/ngày. FENa 2,3%, đạm niệu 0,6 g/ngày, siêu âm hai thận hơi to, không ứ nước. Xử trí tốt nhất?
++ Ngưng cả hai thuốc, cân nhắc corticoid :: Viêm ống thận mô kẽ cấp do thuốc; PPI và β-lactam là hai nguyên nhân hàng đầu. Xem xét corticoid nếu không cải thiện sau vài ngày.
+- Ciprofloxacin vì viêm đài bể thận :: Cấy âm, phát ban, eosinophil.
+- NaCl 3 L vì trước thận :: Bạch cầu niệu, trụ không phù hợp.
+- Chỉ ngưng amoxicillin, tiếp tục omeprazole :: PPI là thủ phạm hay bị bỏ quên.
+! Hỏi về PPI trong mọi suy thận không rõ nguyên nhân.
+?P5
+Nam 27 tuổi, bị đè chân 8 giờ trong sập nhà. Creatinine 2,9, K 7,1, ECG QRS rộng và T nhọn, CK 62.000, canxi 6,8 mg/dL. Nước tiểu nâu, que máu 3+, không hồng cầu. HA 106/64, mạch 112, đùi phải căng cứng, mạch mu chân còn bắt được, tiểu 15 mL/giờ, pH 7,21. Hành động đầu tiên và tiếp theo?
++ Canxi gluconate, insulin + glucose, NaCl 0,9% :: Tiêu cơ vân có tăng K đe dọa tính mạng: canxi trước khi QRS rộng tiến đến rung thất. Chuẩn bị lọc máu.
+- Kayexalate uống và theo dõi 6 giờ :: Quá chậm khi QRS rộng.
+- Bicarbonate liều cao kéo dài kèm furosemide tĩnh mạch :: Không ưu tiên khi hạ canxi.
+- Furosemide đơn thuần :: Chỉ giảm thể tích, không bảo vệ tim.
+! QRS rộng do kali: canxi đi trước mọi thứ.
+?P5
+Nữ 70 tuổi, đái tháo đường, eGFR 28, chụp CT có cản quang lúc cấp cứu vì nghi thuyên tắc phổi. 48 giờ sau creatinine 2,1 → 3,0, tiểu 900 mL/ngày, FENa 0,8%, trụ hạt nâu. HA 132/78, mạch 84, không phù, phổi trong, không ban da. Siêu âm: không ứ nước, tĩnh mạch thận thông. Cặn lắng và diễn biến chỉ điểm gì, hướng xử trí?
++ Hoại tử ống thận do cản quang; điều trị hỗ trợ :: Khởi phát 24–48 giờ sau cản quang; FENa có thể < 1% do co mạch thận. Tránh thuốc độc thận; thường hồi phục trong 7–10 ngày.
+- Trước thận đơn thuần; bù 4 L dịch :: Có trụ hạt, bối cảnh cản quang.
+- Viêm cầu thận tiến triển nhanh; sinh thiết và methylprednisolone :: Không protein, hồng cầu nhiều.
+- Huyết khối tĩnh mạch thận; tiêu sợi huyết :: Không có dữ kiện.
+! FENa thấp không loại trừ ATN do cản quang.
+?P4
+Nam 79 tuổi, đau hạ vị, tiểu nhỏ giọt 3 ngày, creatinine 6,4 (nền 1,1), K 6,0, ECG bình thường. Khối căng trên xương mu. Siêu âm: bàng quang 1,1 L, ứ nước hai thận. HA 152/88, mạch 88, không sốt, phổi trong, HCO3 18 mmol/L. Bốn ngày nay ông uống thuốc cảm có pseudoephedrine và chlorpheniramine. Bước đầu tiên?
++ Đặt thông tiểu ngay :: AKI sau thận do phì đại tuyến tiền liệt; thông tắc sửa nguyên nhân, nước tiểu có thể > 200 mL/giờ. Theo dõi đa niệu sau thông tắc.
+- Lọc máu ngay :: K 6,0 không đổi ECG, sẽ giảm nhanh sau thông.
+- NaCl 0,9% 3 L trước khi thông :: Làm bàng quang căng hơn.
+- MRI thận có gadolinium :: Tránh gadolinium khi suy thận nặng.
+! Bàng quang căng: ống thông là thuốc.
+?E1.4
+Nam 61 tuổi, AKI giai đoạn 3 sau sốc nhiễm trùng. Ngày 4: K 7,0 dù điều trị, pH 7,05, vô niệu, phù phổi không đáp ứng furosemide. Ông đang thở máy FiO2 70%, HA 118/70 với noradrenaline liều thấp. Creatinine 5,6 mg/dL, BUN 96 mg/dL; ECG sóng T nhọn, QRS hơi rộng. Quyết định?
++ Lọc máu khẩn :: Tăng kali kháng trị, toan nặng, quá tải kháng lợi tiểu: ba tiêu chuẩn AEIOU.
+- Tăng furosemide lên 500 mg :: Đã không đáp ứng.
+- Chỉ bicarbonate :: Không đủ khi vô niệu, làm quá tải thêm.
+- Chờ creatinine đạt 10 mg/dL :: Chỉ định theo biến chứng, không theo con số.
+! AEIOU, một chữ là đủ.
+?E2.3T
+Chỉ số nào ủng hộ AKI trước thận hơn hoại tử ống thận cấp?
++ FENa 0,5% :: Ống thận còn hoạt động, giữ natri.
+- Trụ hạt nâu :: Hoại tử ống thận.
+- Na niệu 58 mmol/L :: Hoại tử ống thận.
+- ALTT niệu 290 mOsm/kg :: Mất khả năng cô đặc.
+! Thận khô giữ muối; thận hư để muối chảy ra.
+?E3.4
+Nữ 66 tuổi, suy tim, furosemide 80 mg/ngày, creatinine 2,2 (nền 1,1). Bà nôn 3 ngày, sụt 3 kg, HA 98/60, mạch 96, niêm khô, không phù, phổi trong. Siêu âm không ứ nước, cặn lắng chỉ có trụ trong. FENa 2,4%, FEUrea 22%, BUN 71. Nước tiểu trong. Diễn giải đúng?
++ Trước thận; tin FEUrea hơn FENa :: Furosemide làm tăng thải natri nên FENa không dùng được.
+- Hoại tử ống thận cấp vì FENa trên 2% :: Không có trụ hạt, có lợi tiểu.
+- Viêm cầu thận vì BUN cao :: Không có hồng cầu, protein.
+- Tắc nghẽn vì FENa cao :: Phải siêu âm, không suy ra từ FENa.
+! Đang dùng lợi tiểu: FEUrea.
+?E4.4
+Nam 49 tuổi, uống chất chống đông xe ô tô 8 giờ trước. pH 7,08, HCO3 7, anion gap 32, creatinine 2,8, tinh thể oxalat trong nước tiểu, khoảng trống thẩm thấu cao. Ông lơ mơ, nhịp thở 32, HA 142/86, mạch 108. Glucose 104 mg/dL, ceton âm tính, lactate 2,4 mmol/L, canxi 7,6 mg/dL, không có ethanol trong máu. Điều trị?
++ Fomepizole và lọc máu :: Ngộ độc ethylene glycol: ức chế alcohol dehydrogenase, lọc máu loại chất độc và sửa toan.
+- Than hoạt :: Không hấp phụ alcohol, quá trễ.
+- N-acetylcysteine truyền 21 giờ :: Dành cho paracetamol.
+- Naloxone :: Dành cho opioid.
+! Tinh thể oxalat + anion gap cao = chống đông xe hơi.
+?E2.4
+Nữ 58 tuổi, hai ngày sau chụp mạch vành: ngón chân tím, mạng tím lưới ở đùi, creatinine tăng từ 1,2 lên 2,9 trong 10 ngày, eosinophil 9%, C3 thấp. Mạch mu chân rõ. HA 146/82, không sốt, không phát ban. Đạm niệu ít, cặn lắng gần như sạch, siêu âm hai thận không ứ nước. Chẩn đoán?
++ Thuyên tắc cholesterol :: Thủ thuật động mạch, xơ vữa, mạng tím lưới, eosinophil và C3 giảm; suy thận tiến triển từ từ.
+- Hoại tử ống thận do cản quang :: Creatinine đỉnh ngày 3–5 rồi giảm, không ban da.
+- Tắc động mạch chi cấp :: Mạch còn.
+- Viêm mô kẽ cấp do thuốc :: Không giải thích ngón chân tím.
+! Sau can thiệp mạch: chân tím + thận xấu dần = cholesterol.
+
+#ID ckd
+#GROUP than
+#TITLE Bệnh thận mạn
+#PNT Điều trị Nội khoa, bài 31 (tr. 536–570); Triệu chứng & Bệnh học Tập 2, bài 54 (tr. 306–322)
+#FA Step 2 CK 11e, chương Renal, PDF tr. 967–970
+#YDS Điều trị bệnh Nội khoa 2023, bài 21 (tr. 342–354); Chẩn đoán bệnh Nội khoa 2023, bài 18
+== OVERVIEW
+## Định nghĩa và phân giai đoạn (KDIGO)
+- Bất thường cấu trúc hoặc chức năng thận **≥ 3 tháng**: eGFR < 60, **hoặc** dấu tổn thương (albumin niệu ≥ 30 mg/g, cặn lắng, hình ảnh, ghép thận).
+| GFR | mL/phút/1,73 m² | Albumin niệu (ACR) |
+| G1 | ≥ 90 (có tổn thương) | **A1** < 30 mg/g |
+| G2 | 60–89 (có tổn thương) | **A2** 30–300 mg/g |
+| **G3a / G3b** | 45–59 / 30–44 | **A3** > 300 mg/g |
+| G4 | 15–29 | |
+| **G5** | < 15 | |
+- Nguyên nhân: **đái tháo đường** và **tăng huyết áp** đứng đầu, rồi viêm cầu thận, thận đa nang (trội, có phình mạch não).
+- Phân biệt mạn với cấp: **thận teo nhỏ hai bên**, thiếu máu, PTH cao, creatinine cao lâu. Ngoại lệ thận to: đái tháo đường, amyloid, đa nang, HIV.
+## Biến chứng – nhớ theo eGFR giảm
+| Biến chứng | Xử trí |
+| **Thiếu máu** (thiếu EPO) | Bù sắt trước (TSAT ≤ 30%, ferritin ≤ 500), EPO khi Hb < 10, đích **10–11,5**; không > 13 |
+| **Rối loạn khoáng xương**: P tăng, Ca giảm, PTH tăng | Hạn chế phospho, **chất gắn phosphate** (sevelamer, canxi), vitamin D, cinacalcet |
+| **Toan chuyển hóa** | Bicarbonate khi HCO3 < 22 |
+| **Tăng K** | Chế độ ăn, lợi tiểu, chất gắn K; xem lại ACEi |
+| Tim mạch (nguyên nhân tử vong hàng đầu) | Statin cho ≥ 50 tuổi |
+| Ure máu cao | Chảy máu do rối loạn tiểu cầu: **desmopressin** |
+## Làm chậm tiến triển
+- **HA < 130/80** (KDIGO 2021: tâm thu < 120 nếu dung nạp).
+- **ACEi hoặc ARB** khi ACR > 30 (đái tháo đường) hoặc > 300; chấp nhận creatinine tăng ≤ 30%, K ≤ 5,5.
+- **SGLT2i** khi eGFR ≥ 20 (có hoặc không đái tháo đường). **Finerenone** cho đái tháo đường có albumin niệu.
+- HbA1c khoảng 7%. **Đạm 0,6–0,8 g/kg/ngày** (PNT), muối < 5 g/ngày. Bỏ NSAID, thuốc nam không rõ, thuốc lá. Tiêm viêm gan B, cúm, phế cầu.
+## Thay thế thận
+- Chuẩn bị khi **eGFR < 20–30**: tư vấn, tạo **fistula động-tĩnh mạch ≥ 6 tháng trước**, bảo vệ tĩnh mạch tay không thuận.
+- Bắt đầu khi có triệu chứng (ure máu, quá tải, tăng K kháng trị, suy dinh dưỡng), không theo creatinine đơn thuần. Lựa chọn: **ghép thận** (tốt nhất, có thể ghép trước lọc), chạy thận, lọc màng bụng.
+>> "**A-P-A-K-U**" theo thứ tự xuất hiện: **A**nemia, **P**hosphate/PTH, **A**cid, **K**ali, **U**remia.
+~~ PNT và First Aid cùng theo KDIGO. PNT nhấn mạnh tính liều thuốc bằng Cockcroft-Gault (không dùng cho người rất béo, phù) và chế độ đạm.
+## Mới: theo dõi dày hay thưa (Y Dược TP.HCM 2023)
+- **Tiến triển nhanh**: eGFR giảm **> 5 mL/phút/1,73 m² mỗi năm**.
+| Số lần khám mỗi năm | A1 (< 30 mg/g) | A2 (30–300) | A3 (> 300) |
+| G1, G2 | 1 | 1 | 2 |
+| G3a | 1 | 2 | 3 |
+| G3b | 2 | 3 | 3 |
+| G4 | 3 | 3 | ≥ 4 |
+| G5 | ≥ 4 | ≥ 4 | ≥ 4 |
+- Chuyển bác sĩ thận khi eGFR < 30, đạm niệu A3 kéo dài, giảm nhanh, tăng kali hoặc THA khó trị.
+- **SGLT2i** làm eGFR giảm nhẹ lúc đầu, đó là bình thường, không cần ngưng. Dặn giữ vệ sinh ngừa nấm sinh dục.
+- Ăn nhiều rau quả theo kiểu DASH tốt ở giai đoạn sớm, nhưng **không hợp giai đoạn 4–5** vì dễ tăng kali.
+== CORE
+- CKD: ≥ 3 tháng, eGFR < 60 hoặc có dấu tổn thương.
+- G3a 45–59, G3b 30–44, G4 15–29, G5 < 15. A1 < 30, A2 30–300, A3 > 300.
+- Nguyên nhân số 1: đái tháo đường, THA.
+- Chậm tiến triển: ACEi/ARB + **SGLT2i** + HA < 130/80.
+- Creatinine tăng ≤ 30% sau ACEi: tiếp tục.
+- Thiếu máu: sắt trước, EPO, đích Hb 10–11,5.
+- PTH tăng, P tăng, Ca giảm → chất gắn phosphate, vitamin D.
+- Chảy máu do ure: desmopressin.
+- Fistula làm trước ≥ 6 tháng; bảo vệ mạch tay.
+- Tử vong hàng đầu: tim mạch.
+!! Bẫy thi: Hb 9,8 trong CKD: kiểm tra ferritin và TSAT trước khi tiêm EPO; thiếu sắt làm EPO vô hiệu.
+== Q
+?P3
+Nữ 58 tuổi, đái tháo đường 15 năm, eGFR 52 và ACR 220 mg/g ổn định suốt 6 tháng. HA 146/84, K 4,6. Chưa dùng thuốc bảo vệ thận. Bà có bệnh võng mạc đái tháo đường, HbA1c 7,3% với metformin. Không phù, không nhiễm trùng tiểu, siêu âm hai thận kích thước bình thường. Phân giai đoạn và thuốc phù hợp?
++ G3a A2; losartan và empagliflozin :: eGFR 45–59 và ACR 30–300; ARB giảm albumin niệu, SGLT2i làm chậm bệnh thận.
+- G3b A3; chỉ amlodipine :: Phân loại sai, amlodipine không giảm albumin niệu.
+- G2 A2; chưa cần thuốc :: eGFR < 60.
+- G3a A2; losartan phối hợp perindopril :: Phối hợp A + A tăng tăng K, AKI.
+! ACR và eGFR phải luôn được đọc cùng nhau.
+?P4
+Nam 63 tuổi, CKD G4, Hb 8,9 g/dL, MCV 80, ferritin 62 ng/mL, TSAT 13%. Nội soi tiêu hóa không chảy máu. Ông mệt khi leo cầu thang, HA 138/80, mạch 84, eGFR 22. Vitamin B12, folate, TSH bình thường, CRP 3 mg/L; chưa từng dùng EPO. Bước đầu tiên điều trị thiếu máu?
++ Bổ sung sắt trước :: Thiếu sắt tuyệt đối phải sửa trước hoặc cùng với EPO. Ưu tiên tĩnh mạch nếu đường uống không đáp ứng.
+- EPO ngay để đưa Hb lên 14 :: Hb > 13 tăng đột quỵ, và thiếu sắt làm EPO không hiệu quả.
+- Truyền máu thường quy :: Mẫn cảm kháng nguyên, ảnh hưởng ghép thận.
+- Theo dõi, vì thiếu máu là sinh lý ở CKD :: Có triệu chứng và điều trị được.
+! Sắt trước, EPO sau, không đuổi theo Hb bình thường.
+?P5
+Nữ 51 tuổi, CKD G5 chưa lọc máu. Ca 7,8 mg/dL, P 7,4 mg/dL, PTH 620 pg/mL, 25-OH vitamin D 11 ng/mL. HA 142/84, eGFR 12, HCO3 21 mmol/L, K 4,9 mmol/L, albumin 3,8 g/dL. Bà hay ăn phô mai và uống nước ngọt có ga. Đau xương. Điều trị ban đầu theo thứ tự hợp lý?
++ Sevelamer, ăn ít phospho, bù vitamin D :: Cường cận giáp thứ phát: hạ phosphate trước, bù vitamin D; vitamin D hoạt tính khi P đã giảm để tránh vôi hóa. Sau đó mới xem xét vitamin D hoạt tính hoặc cinacalcet.
+- Calcitriol liều cao ngay dù phospho đang 7,4 mg/dL :: Tăng P và nguy cơ vôi hóa mạch.
+- Cắt tuyến cận giáp ngay :: Khi PTH rất cao kháng trị.
+- Canxi gluconate truyền liên tục :: Không có tetany.
+! Phosphate xuống trước, vitamin D hoạt tính sau.
+?P5
+Nam 60 tuổi, đái tháo đường, CKD ACR 640, bắt đầu ramipril 5 mg. Sau 10 ngày: creatinine 1,5 → 1,8 (tăng 20%), K 5,3, HA 128/76. Ông không tiêu chảy, không dùng NSAID, siêu âm thận không ứ nước. HA trước điều trị là 152/90. Đồng nghiệp muốn ngưng thuốc. Quyết định?
++ Tiếp tục, giảm kali ăn, thử lại sau 1–2 tuần :: Tăng ≤ 30% là huyết động dự kiến, đi kèm bảo vệ thận lâu dài. Xem xét thêm SGLT2i.
+- Ngưng vì creatinine tăng :: Mất lợi ích giảm albumin niệu.
+- Tăng ngay gấp đôi liều và thêm spironolactone :: K 5,3 nguy cơ tăng K cao.
+- Đổi sang phối hợp aliskiren và ramipril để giảm đạm niệu :: Phối hợp kép ức chế renin có hại.
+! Creatinine tăng nhẹ sau A là tín hiệu thuốc đang hoạt động.
+?P4
+Nam 65 tuổi, CKD G4, eGFR 19 giảm 5 mL/phút mỗi năm. Muốn chạy thận nhân tạo sau này. HA 134/78, K 4,8 mmol/L, Hb 10,9 g/dL, ăn ngon, không phù, không ngứa. Tĩnh mạch hai tay nhìn rõ, mạch quay đều nhau, EF 58%. Tay thuận phải. Việc nên làm bây giờ?
++ Tạo fistula tay trái, giữ gìn tĩnh mạch tay này :: Fistula cần nhiều tháng để trưởng thành; bảo vệ tĩnh mạch. Không lấy máu, không đặt đường truyền ở tay trái.
+- Đợi có triệu chứng ure rồi đặt catheter tĩnh mạch cảnh :: Catheter nhiễm trùng và tử vong cao hơn.
+- Đặt PICC tay trái để tiện xét nghiệm :: Gây hẹp tĩnh mạch, mất đường làm fistula.
+- Đặt fistula tay thuận :: Ưu tiên tay không thuận.
+! CKD G4: gìn giữ cánh tay không thuận như gìn giữ thận.
+?E1.3T
+Đặc điểm nào ủng hộ bệnh thận mạn hơn tổn thương thận cấp?
++ Thận hai bên teo nhỏ 7,5 cm trên siêu âm :: Phản ánh xơ hóa lâu ngày.
+- Creatinine tăng gấp đôi trong 3 ngày :: Cấp.
+- Thận kích thước bình thường và trụ hạt nâu :: Hoại tử ống thận cấp.
+- Nước tiểu giảm sau tiêu chảy hôm qua :: Cấp.
+! Thận nhỏ là thận đã lâu.
+?E2.4
+Nữ 70 tuổi, CKD G5, chảy máu mũi kéo dài sau nhổ răng. HA 144/82, da nhiều mảng bầm. BUN 128 mg/dL, creatinine 7,9 mg/dL, Na 138, K 5,0 mmol/L, Hb 9,6 g/dL. Bà không dùng aspirin hay kháng đông. Tiểu cầu 210 G/L, INR 1,0, PTT bình thường, thời gian chảy máu dài. Trước khi có lọc máu, thuốc nào hiệu quả nhanh?
++ Desmopressin tĩnh mạch :: Ure máu cao làm rối loạn chức năng tiểu cầu; DDAVP giải phóng yếu tố von Willebrand.
+- Truyền 1 khối tiểu cầu gạn tách :: Tiểu cầu mới cũng bị ure làm rối loạn.
+- Vitamin K :: INR bình thường.
+- Heparin :: Làm nặng chảy máu.
+! Tiểu cầu đủ mà không làm việc: DDAVP.
+?E3.4
+Nam 56 tuổi, CKD G4 do đái tháo đường, đau gối, tự uống naproxen 2 tuần. eGFR 26 → 15, K 5,9. HA 158/92, phù nhẹ hai chân, ECG không có sóng T nhọn, siêu âm không ứ nước. Naproxen đã ngưng; đau gối 5/10, X-quang thoái hóa độ II. Kế hoạch giảm đau tương lai?
++ Paracetamol và NSAID bôi :: NSAID uống giảm tưới máu thận, tăng K, tăng nguy cơ tim mạch ở CKD.
+- Celecoxib vì chọn lọc COX-2 :: Ảnh hưởng thận tương tự.
+- Diclofenac uống kèm PPI bảo vệ dạ dày :: PPI bảo vệ dạ dày, không bảo vệ thận.
+- Morphine liều cao thường quy :: Chất chuyển hóa tích lũy trong suy thận.
+! COX-2 cũng hại thận như NSAID thường.
+?E4.4
+Nam 38 tuổi, đau hông, THA, siêu âm: hai thận to nhiều nang, gan có nang. Cha chết vì xuất huyết dưới nhện. eGFR 58. HA 152/96, không sốt, nước tiểu có ít hồng cầu. Anh không đau đầu, không yếu liệt, làm nghề lái xe đường dài; chú ruột đang lọc máu. Bước tầm soát thêm?
++ MRA mạch não :: Thận đa nang trội có phình mạch não, chỉ định khi gia đình có xuất huyết dưới nhện.
+- Nội soi đại tràng mỗi năm :: Túi thừa có thể gặp, không phải tầm soát ưu tiên.
+- PET/CT toàn thân :: Không cần.
+- Sinh thiết nang thận :: Chẩn đoán đã rõ bằng hình ảnh.
+! Thận đa nang + gia đình xuất huyết não: MRA.
+?E4.3T
+Mức eGFR và ACR nào tương ứng CKD giai đoạn G3b A3?
++ eGFR 38, ACR 420 mg/g :: G3b: 30–44; A3: > 300.
+- eGFR 52, ACR 420 mg/g :: G3a A3.
+- eGFR 38, ACR 180 mg/g :: G3b A2.
+- eGFR 22, ACR 640 mg/g :: G4 A3.
+! G3b là 30–44.
+
+#ID cauthan
+#GROUP than
+#TITLE Bệnh cầu thận: viêm thận và thận hư
+#PNT Điều trị Nội khoa, bài 32 (tr. 571–606); Triệu chứng & Bệnh học Tập 2, bài 52 (tr. 274–284)
+#FA Step 2 CK 11e, chương Renal, PDF tr. 970–977
+#YDS Chẩn đoán bệnh Nội khoa 2023, bài 14 (mười hội chứng thận học) và bài 16; Điều trị bệnh Nội khoa 2023, bài 25 (lấy nước tiểu, tr. 418–430)
+== OVERVIEW
+## Hai hội chứng
+| | Viêm thận (nephritic) | Thận hư (nephrotic) |
+| Đạm niệu | < 3,5 g/ngày | **≥ 3,5 g/ngày** |
+| Albumin máu | Giảm nhẹ | **< 3–3,5 g/dL** |
+| Hồng cầu | **Hồng cầu biến dạng, trụ hồng cầu** | Ít hoặc không |
+| Phù | Nhẹ–vừa, mặt | **Nặng**, mi mắt buổi sáng |
+| HA, creatinine | **Tăng** | Bình thường hoặc tăng |
+| Khác | Thiểu niệu | **Tăng lipid, tăng đông**, trụ mỡ |
+## Viêm thận: bổ thể giúp định hướng
+| Bổ thể **thấp** | Bổ thể **bình thường** |
+| **Hậu nhiễm liên cầu** (C3 thấp, trở lại sau 6–8 tuần) | **IgA** (tiểu máu 1–3 ngày sau viêm họng) |
+| **Lupus** (C3, C4 thấp) | ANCA: GPA (c-ANCA, xoang), MPA (p-ANCA) |
+| Viêm cầu thận tăng sinh màng | Goodpasture (**anti-GBM**, ho máu) |
+| Viêm nội tâm mạc, cryoglobulin (**HCV**, C4 rất thấp) | Alport (điếc, mắt) |
+- **Hậu nhiễm liên cầu**: 1–3 tuần sau viêm họng, 3–6 tuần sau nhiễm trùng da; ASO/anti-DNase B; điều trị hỗ trợ, lợi tiểu, hạ áp. IgA: ACEi, kiểm soát đạm niệu, SGLT2i, corticoid chọn lọc.
+- **Viêm cầu thận tiến triển nhanh**: creatinine tăng trong vài ngày–tuần, **liềm** trên sinh thiết → **methylprednisolone tĩnh mạch + cyclophosphamide/rituximab**; anti-GBM thêm **lọc huyết tương**.
+## Thận hư: nguyên nhân
+| Bệnh | Điểm nhớ | Điều trị |
+| **Sang thương tối thiểu** | Trẻ em; sau NSAID, lymphoma Hodgkin | **Prednisone**, rất tốt |
+| Xơ chai cầu thận khu trú từng phần | HIV, heroin, béo phì | Corticoid, ACEi; đáp ứng kém |
+| **Bệnh cầu thận màng** | Người lớn; **anti-PLA2R**; HBV, ung thư | Nguy cơ thấp: theo dõi; cao: rituximab |
+| Đái tháo đường | Nốt Kimmelstiel-Wilson | ACEi, SGLT2i, finerenone |
+| Amyloid | Đa u tủy, viêm mạn; đỏ Congo | Trị bệnh nền |
+| Lupus lớp V | Dày màng | Hydroxychloroquine ± mycophenolate |
+## Điều trị chung thận hư
+- Muối < 5 g (Na < 2 g/ngày), **furosemide** ± thiazide, giảm ≤ 1 kg/ngày. **ACEi/ARB** giảm đạm niệu. Statin.
+- **Tăng đông**: huyết khối tĩnh mạch thận (đau hông, tiểu máu, đạm niệu tăng đột ngột), hay gặp nhất ở **bệnh cầu thận màng**. Kháng đông dự phòng khi albumin < 2,5 g/dL và nguy cơ chảy máu thấp.
+- Nhiễm trùng: tiêm phế cầu, cúm. Trước ức chế miễn dịch: tầm soát lao, HBV, HCV, HIV, **giun lươn**.
+- Sinh thiết: hầu hết người lớn; trẻ em điển hình thì thử steroid trước.
+>> Bổ thể thấp "**Liên – Lu – Màng – Nội – Cryo**": Liên cầu, Lupus, tăng sinh Màng, viêm Nội tâm mạc, Cryoglobulin.
+~~ PNT theo KDIGO 2021, có lưu đồ kháng đông theo albumin và cách dùng thuốc ức chế miễn dịch. First Aid tập trung nhận dạng: bổ thể, sinh thiết, bệnh đi kèm.
+## Mới: gọi tên hội chứng trước, tìm bệnh sau (Y Dược TP.HCM 2023)
+- Mười hội chứng thận học: **thận hư, viêm thận cấp, bất thường nước tiểu không triệu chứng, bệnh ống thận – mô kẽ, nhiễm trùng tiểu, tắc nghẽn, sỏi, tăng huyết áp, suy thận cấp, suy thận mạn**. Một người có thể mang nhiều hội chứng.
+- **Đạm niệu đơn độc** < 1 g/ngày, không tiểu máu, huyết áp và thận bình thường: hay gặp là lành tính; loại trừ đạm niệu **tư thế** bằng mẫu nước tiểu đầu tiên buổi sáng.
+- **Thận đa nang**: di truyền trội, PKD1 khoảng 85%; đau hông, tiểu máu, **THA từ tuổi 20–34**, nang gan 90%, phình mạch não 8%.
+- **Bệnh thận IgA**: chấm điểm **Oxford MEST-C** trên sinh thiết để đoán tiên lượng (gian mạch, nội mao, xơ hóa, teo ống thận, liềm).
+- **Nước tiểu 24 giờ**: bỏ lần tiểu đầu tiên buổi sáng, gom mọi lần sau đó tới hết lần tiểu đầu của sáng hôm sau. Kiểm tra gom đủ bằng creatinine niệu: nam 18–25, nữ 15–20 mg/kg/ngày.
+== CORE
+- Viêm thận: hồng cầu biến dạng, trụ hồng cầu, THA, đạm < 3,5 g.
+- Thận hư: đạm ≥ 3,5 g, albumin thấp, phù, lipid cao, tăng đông.
+- C3 thấp sau viêm họng 2 tuần: hậu nhiễm liên cầu. Tiểu máu 1–3 ngày sau viêm họng: IgA.
+- Trẻ em thận hư: sang thương tối thiểu → prednisone.
+- Bệnh cầu thận màng: anti-PLA2R, huyết khối tĩnh mạch thận.
+- Ho máu + suy thận: Goodpasture hoặc ANCA → anti-GBM, ANCA, sinh thiết, methylprednisolone.
+- ACEi giảm đạm niệu.
+- Nhiễm trùng, huyết khối là hai biến chứng chính của thận hư.
+!! Bẫy thi: C3 còn thấp sau 8–12 tuần thì không còn là hậu nhiễm liên cầu: sinh thiết tìm viêm cầu thận tăng sinh màng.
+== Q
+?P3
+Bé trai 7 tuổi, tiểu nước màu coca 2 ngày, phù mặt buổi sáng, HA 142/92. Đau họng 2 tuần trước. Đạm niệu 1 g/ngày, trụ hồng cầu. C3 thấp, C4 bình thường, ASO cao. Cháu tỉnh, SpO2 97%, ran ẩm ít hai đáy, tiểu 350 mL/ngày. Creatinine 0,9 mg/dL, K 4,8 mmol/L, albumin 3,4 g/dL; không đau khớp, không ban. Xử trí?
++ Giảm muối, furosemide, thuốc hạ áp :: Viêm cầu thận hậu nhiễm liên cầu; đa số tự hồi phục, C3 về bình thường trong 8 tuần. Theo dõi C3 trở về bình thường.
+- Prednisone 60 mg/ngày :: Không cải thiện kết cục.
+- Sinh thiết thận ngay trong tuần này :: Chỉ khi diễn biến không điển hình hoặc C3 thấp > 8–12 tuần.
+- Cyclophosphamide :: Không chỉ định.
+! Hậu liên cầu: chống phù, hạ áp, chờ đợi có theo dõi.
+?P4
+Bé gái 4 tuổi, phù toàn thân 1 tuần. Đạm niệu 4+, albumin 1,6 g/dL, cholesterol 410, creatinine và C3 bình thường, không hồng cầu, HA bình thường. Cháu tăng 3 kg, mi mắt sưng, báng bụng ít, không sốt, không đau bụng. Không ban, không đau khớp, HBsAg âm tính; hai tuần trước bị cảm nhẹ. Bước tiếp theo?
++ Prednisone, chưa cần sinh thiết :: Thận hư điển hình ở trẻ 1–10 tuổi: sang thương tối thiểu khoảng 80–90%, đáp ứng steroid.
+- Sinh thiết thận trước khi điều trị :: Dành cho kháng steroid, bất thường.
+- Rituximab :: Khi tái phát nhiều, lệ thuộc.
+- Chỉ furosemide liều cao :: Gây giảm thể tích, huyết khối.
+! Trẻ thận hư "sạch": thử steroid.
+?P5
+Nam 34 tuổi, ho máu, khó thở, creatinine 1,1 → 5,8 trong 2 tuần, trụ hồng cầu. X-quang mờ hai phổi, Hb 7,9. Anti-GBM dương tính mạnh, ANCA âm. HA 156/94, SpO2 86%, tiểu 200 mL/ngày, K 5,4 mmol/L, có hút thuốc. Siêu âm hai thận kích thước bình thường, cấy đàm âm tính. Điều trị cấp?
++ Lọc huyết tương, methylprednisolone, cyclophosphamide :: Bệnh Goodpasture với xuất huyết phổi và viêm cầu thận liềm: trì hoãn sẽ mất thận vĩnh viễn.
+- Chờ kết quả sinh thiết thận 5–7 ngày rồi mới điều trị :: Đủ dữ kiện để bắt đầu khẩn.
+- Kháng sinh vì viêm phổi :: Không giải thích trụ hồng cầu, anti-GBM.
+- ACEi và theo dõi 1 tháng :: Mất thận.
+! Phổi chảy máu + thận hỏng nhanh: thuốc bắn tỉa trong ngày.
+?P5
+Nam 55 tuổi, bệnh cầu thận màng, đạm niệu 9 g/ngày, albumin 1,9. Đột ngột đau hông trái, tiểu máu, creatinine tăng 1,0 → 1,7, chân trái sưng. HA 138/84, không sốt, SpO2 97%. LDH 620 U/L, D-dimer tăng cao. Siêu âm: thận trái to, không ứ nước, không thấy sỏi. Chẩn đoán và điều trị?
++ Huyết khối tĩnh mạch thận; kháng đông :: Thận hư nặng, nhất là bệnh màng: mất antithrombin; CT tĩnh mạch hoặc Doppler xác định.
+- Sỏi niệu; tamsulosin :: Không giải thích chân sưng, creatinine tăng.
+- Hoại tử nhú thận; ngưng NSAID :: Không có tiền sử NSAID.
+- Viêm đài bể thận; ceftriaxone tĩnh mạch :: Không sốt, không mủ.
+! Thận hư + đau hông + tiểu máu: tĩnh mạch thận.
+?P4
+Nữ 29 tuổi, tiểu máu đại thể lần thứ 3, mỗi lần 1–2 ngày sau viêm họng. HA 138/88, ACR 900 mg/g, creatinine 0,9, C3 C4 bình thường. Chị không phù, không ban xuất huyết, không đau khớp, không có thai. eGFR 92, albumin 3,9 g/dL, có trụ hồng cầu, siêu âm thận bình thường. Điều trị ban đầu phù hợp nhất?
++ Ức chế men chuyển, kiểm soát huyết áp :: Bệnh thận IgA; giảm đạm niệu là yếu tố tiên lượng chính.
+- Penicillin dự phòng suốt đời và cắt amidan :: Không ngừa tái phát.
+- Cắt thận :: Không.
+- Lọc huyết tương :: Không chỉ định khi thận ổn.
+! IgA: tiểu máu "đồng thời" với viêm họng; hậu liên cầu thì "đến sau".
+?E1.3T
+Bệnh nào làm GIẢM C3 máu?
++ Hậu nhiễm liên cầu :: Hoạt hóa bổ thể theo đường tắt.
+- Bệnh thận IgA :: C3 bình thường.
+- Hội chứng Goodpasture :: C3 bình thường.
+- Viêm mạch máu nhỏ do ANCA :: C3 bình thường, pauci-immune.
+! Bổ thể thấp là chìa khóa phân loại đầu tiên.
+?E2.4
+Nữ 27 tuổi, phù, ban cánh bướm, đau khớp. Đạm niệu 3,8 g/ngày, hồng cầu biến dạng, C3 C4 thấp, anti-dsDNA cao, creatinine 1,3. HA 148/94, rụng tóc, loét miệng không đau. Albumin 2,6 g/dL, Hb 10,2 g/dL, tiểu cầu 128 G/L, INR 1,0; siêu âm hai thận bình thường. Bước cần thiết trước khi quyết định cường độ điều trị?
++ Sinh thiết thận phân lớp :: Lớp III–IV cần mycophenolate/cyclophosphamide + corticoid; lớp V điều trị khác.
+- Bắt đầu lọc máu :: Chức năng thận còn tốt.
+- Chỉ NSAID cho khớp :: Hại thận.
+- Đợi 3 tháng xem đạm niệu có tự hết :: Mất thận.
+! Lupus + đạm niệu ≥ 500 mg/ngày: sinh thiết.
+?E3.4
+Nam 63 tuổi, phù, đạm niệu 7 g/ngày, albumin 2,0. Anti-PLA2R âm tính. Hút thuốc, sụt 6 kg, ho kéo dài. HA 134/80, ngón tay dùi trống, hạch thượng đòn trái 1,5 cm. Creatinine 1,0 mg/dL; HBsAg, anti-HCV, ANA âm tính; không dùng NSAID. Sinh thiết: bệnh cầu thận màng. Đánh giá thêm quan trọng?
++ Tìm ung thư, bắt đầu bằng CT ngực :: Bệnh cầu thận màng PLA2R âm ở người lớn tuổi hay thứ phát do u đặc (phổi, đại tràng).
+- Rituximab ngay, không cần tìm gì thêm :: Bỏ sót nguyên nhân điều trị được.
+- Đo cortisol :: Không liên quan.
+- Tầm soát phình mạch não :: Liên quan thận đa nang.
+! Thận màng ở người già: đi tìm khối u.
+?E4.4
+Nam 42 tuổi, viêm xoang mạn chảy máu, loét mũi, ho máu, creatinine 3,6, trụ hồng cầu. c-ANCA/PR3 dương tính. HA 152/90, SpO2 93%, nhiệt độ 37,8°C, sụt 5 kg. X-quang: nhiều nốt có hang ở hai phổi. Anti-GBM, HBsAg, IGRA và cấy máu đều âm tính. Điều trị tạo lui bệnh?
++ Methylprednisolone và rituximab :: U hạt với viêm đa mạch; dự phòng Pneumocystis kèm theo. Cyclophosphamide là lựa chọn thay thế rituximab.
+- TMP-SMX đơn thuần :: Chỉ hỗ trợ thể nhẹ, dự phòng.
+- Lọc huyết tương thay cho thuốc ức chế miễn dịch :: Không thay thế được ức chế miễn dịch.
+- Kháng sinh viêm xoang 14 ngày :: Bỏ sót viêm mạch.
+! Mũi – phổi – thận + c-ANCA: GPA.
+?E3.3T
+Biến chứng nào thường gặp do mất antithrombin qua nước tiểu trong hội chứng thận hư?
++ Huyết khối tĩnh mạch :: Mất antithrombin III, protein S; gan tăng tổng hợp yếu tố đông máu.
+- Chảy máu tự phát :: Ngược lại, tăng đông.
+- Hạ cholesterol :: Lipid tăng.
+- Tăng IgG gây dị ứng :: IgG mất qua nước tiểu, dễ nhiễm trùng.
+! Thận hư: mất đạm chống đông → máu đông.

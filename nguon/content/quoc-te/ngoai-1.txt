@@ -1,0 +1,236 @@
+@ qg1 g4 2
+V Nam 27 tuổi được đưa vào cấp cứu 20 phút sau khi xe máy va vào dải phân cách. Anh kích thích, kêu khó thở. Trên đường đi anh đã được thở oxy qua mặt nạ và đặt một đường truyền.
+V Mạch 136 lần/phút, huyết áp {{82/50 mmHg}}, nhịp thở 36 lần/phút, SpO2 84%. {{Tĩnh mạch cổ nổi, khí quản lệch sang trái}}. Ngực phải nhô, ít di động, {{gõ vang và mất phế âm bên phải}}. Tiếng tim đều, rõ. Bụng mềm, khung chậu vững.
+E A 27-year-old man is brought to the emergency department 20 minutes after his motorcycle struck a median barrier. He is agitated and says he cannot breathe. He received oxygen by face mask and one intravenous line en route.
+E Pulse is 136/min, blood pressure is {{82/50 mm Hg}}, respirations are 36/min, and oxygen saturation is 84%. {{Neck veins are distended and the trachea is shifted to the left}}. The right chest is hyperexpanded and moves poorly, with {{hyperresonance and absent breath sounds on the right}}. Heart sounds are regular and clear. The abdomen is soft and the pelvis is stable.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chụp X-quang ngực tại giường ~ Portable chest x-ray :: Đây là chẩn đoán bằng tay và tai nghe. Chờ phim là mất thêm vài phút trong khi tim đang không có máu về.
++ Giải áp ngực phải ngay tại chỗ ~ Immediate decompression of the right chest :: Tụt huyết áp, tĩnh mạch cổ nổi, khí quản lệch trái, phổi phải gõ vang và im lặng: tràn khí màng phổi áp lực bên phải. Giải áp trước, chụp phim sau.
+- Chọc dịch màng ngoài tim dưới siêu âm ~ Ultrasound-guided pericardiocentesis :: Chèn ép tim cũng tụt huyết áp và nổi tĩnh mạch cổ, nhưng phổi hai bên đều nghe được, khí quản không lệch và tiếng tim mờ.
+- Đặt nội khí quản và thở máy ~ Endotracheal intubation and mechanical ventilation :: Thở áp lực dương khi chưa giải áp đẩy thêm khí vào khoang màng phổi, có thể làm ngưng tim.
+- Truyền nhanh 2 lít dung dịch tinh thể ~ Rapid infusion of 2 L of crystalloid :: Vấn đề là máu bị chặn không về tim, chưa phải thiếu máu. Truyền dịch có thể làm kèm, nhưng không thay cho giải áp.
+T Tĩnh mạch cổ nổi thì sốc này không phải do mất máu đơn thuần. Hai nguyên nhân còn lại phân biệt bằng gì khi nghe phổi?
+X Khí vào khoang màng phổi mà không ra được sẽ đẩy trung thất sang bên lành, gập tĩnh mạch chủ và làm **máu không về tim**. Vì vậy vừa suy hô hấp vừa sốc, mà tĩnh mạch cổ vẫn căng.
+X Giải áp bằng kim lớn ở **khoang liên sườn 4–5, trước đường nách giữa** (người lớn, theo ATLS ấn bản 10), hoặc mở ngực bằng ngón tay. Ngay sau đó phải **đặt ống dẫn lưu màng phổi**, vì kim chỉ mua được vài phút.
+| | Tràn khí áp lực | Chèn ép tim | Tràn máu màng phổi nhiều |
+| Tĩnh mạch cổ | Nổi | Nổi | Xẹp |
+| Khí quản | Lệch sang bên lành | Giữa | Thường giữa |
+| Gõ | Vang | Bình thường | Đục |
+| Phế âm | Mất một bên | Còn hai bên | Giảm một bên |
+O Tràn khí màng phổi áp lực được chẩn đoán trên lâm sàng và giải áp ngay, không chờ X-quang.
+N Giáo trình trong nước còn ghi chọc kim ở khoang liên sườn 2 đường trung đòn. ATLS bản 10 chuyển xuống khoang 4–5 cho người lớn. Đề trường hỏi vị trí thì bạn trả lời theo giáo trình.
+R ATLS ấn bản 10, chương Chấn thương ngực; First Aid Step 2 CK, chương Phẫu thuật và cấp cứu
+
+@ qg2 g5 3
+V Nữ 34 tuổi được đưa vào cấp cứu sau tai nạn ô tô, chị ngồi ghế phụ và có thắt dây an toàn. Chị tỉnh, kêu đau bụng. Chị không có bệnh gì trước đây. Chị đã nhận {{1 lít tinh thể và 2 đơn vị hồng cầu nhóm O}}.
+V Sau truyền, mạch 132 lần/phút, huyết áp {{78/46 mmHg}}, nhịp thở 24 lần/phút, SpO2 97%. Phế âm đều hai bên. Bụng chướng nhẹ, ấn đau lan tỏa, có vết bầm ngang theo dây an toàn. Khung chậu vững. X-quang ngực bình thường. Siêu âm FAST: {{dịch tự do ở khoang gan – thận và quanh lách}}, không có dịch màng ngoài tim.
+E A 34-year-old woman is brought to the emergency department after a motor vehicle collision in which she was a restrained front-seat passenger. She is awake and reports abdominal pain. She has no medical history. She has received {{1 L of crystalloid and 2 units of type O packed red blood cells}}.
+E After transfusion, pulse is 132/min, blood pressure is {{78/46 mm Hg}}, respirations are 24/min, and oxygen saturation is 97%. Breath sounds are equal. The abdomen is mildly distended and diffusely tender with a transverse seat-belt bruise. The pelvis is stable. Chest x-ray is normal. FAST examination shows {{free fluid in the hepatorenal and perisplenic spaces}} and no pericardial fluid.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chụp CT bụng chậu có cản quang ~ CT scan of the abdomen and pelvis with contrast :: CT cho biết tạng nào vỡ và độ mấy, nhưng chỉ dành cho người huyết động ổn. Đưa chị vào máy CT lúc này là đưa vào nơi khó cấp cứu nhất.
+- Chọc rửa ổ bụng chẩn đoán ~ Diagnostic peritoneal lavage :: Dùng khi không có siêu âm hoặc FAST không rõ. FAST đã cho câu trả lời rồi.
+- Truyền thêm 2 lít tinh thể rồi đánh giá lại ~ An additional 2 L of crystalloid and reassessment :: Chị đang chảy trong bụng. Tinh thể nhiều làm loãng yếu tố đông máu, hạ thân nhiệt và chảy nhiều hơn.
++ Mở bụng cấp cứu ~ Emergency laparotomy :: Chấn thương bụng kín, tụt huyết áp không đáp ứng truyền máu, FAST có dịch: nguồn chảy nằm trong bụng và chỉ dừng khi phẫu thuật viên cầm được.
+- Chụp mạch và thuyên tắc động mạch lách ~ Angiography with splenic artery embolization :: Hợp với vỡ lách đã thấy trên CT ở người ổn định hoặc đáp ứng với hồi sức. Chị đang sốc và chưa biết tạng nào chảy.
+T Ổn định hay không ổn định? Câu trả lời này quyết định CT hay phòng mổ.
+X Trong chấn thương bụng kín chỉ có hai nhánh lớn. **Huyết động ổn**: chụp CT để biết tạng nào, độ mấy, phần lớn vỡ gan, vỡ lách được theo dõi không mổ. **Không ổn và FAST dương tính**: vào thẳng phòng mổ.
+X Chị vẫn 78/46 sau 1 lít dịch và 2 đơn vị máu, tức là **không đáp ứng hồi sức**. Song song với việc mở bụng, nên kích hoạt truyền máu lượng lớn với hồng cầu, huyết tương, tiểu cầu gần tỉ lệ 1:1:1 và dùng tranexamic acid trong 3 giờ đầu.
+| | FAST dương tính | FAST âm tính |
+| Không ổn định | Mở bụng | Tìm nguồn khác: ngực, khung chậu, sau phúc mạc, ngoài cơ thể |
+| Ổn định | CT có cản quang | Khám lại, CT nếu còn nghi ngờ |
+O Chấn thương bụng kín có tụt huyết áp dai dẳng và FAST dương tính là chỉ định mở bụng cấp cứu, không qua CT.
+R ATLS ấn bản 10, chương Chấn thương bụng và khung chậu
+
+@ qg3 g6 3
+V Nam 41 tuổi bị kẹp đùi và khung chậu trong tai nạn lao động, vào cấp cứu sau 45 phút. Anh vã mồ hôi, lơ mơ. Đùi trái biến dạng, khung chậu đã được cố định bằng đai.
+V Nhiệt độ {{35,1°C}}, mạch 144 lần/phút, huyết áp {{74/40 mmHg}}. FAST không thấy dịch. Trong 30 phút anh đã nhận 2 lít natri clorua 0,9% và 4 đơn vị hồng cầu, huyết áp vẫn quanh 80. Máu rỉ ra ở các chỗ chích.
+E A 41-year-old man is brought to the emergency department 45 minutes after a crush injury to the thigh and pelvis at work. He is diaphoretic and lethargic. The left thigh is deformed, and a pelvic binder has been applied.
+E Temperature is {{35.1°C (95.2°F)}}, pulse is 144/min, and blood pressure is {{74/40 mm Hg}}. FAST shows no free fluid. Over 30 minutes he has received 2 L of 0.9% saline and 4 units of packed red blood cells, but systolic pressure remains near 80 mm Hg. Blood is oozing from venipuncture sites.
+L Hemoglobin ~ Hemoglobin | 7.4 g/dL | 13.5–17.5
+L Tiểu cầu ~ Platelets | {{88,000/mm³}} | 150,000–400,000
+L INR ~ INR | {{1.9}} | 0.8–1.1
+L Lactate ~ Lactate | 8.2 mmol/L | 0.5–2.0
+Q Ngoài việc chuẩn bị cầm máu, bước hồi sức nào phù hợp nhất lúc này?
+QE In addition to preparing for hemorrhage control, which of the following is the most appropriate resuscitation strategy?
++ Truyền hồng cầu, huyết tương, tiểu cầu cân bằng ~ Balanced transfusion of red blood cells, plasma, and platelets :: Anh chảy máu ồ ạt và đã rối loạn đông máu. Truyền gần tỉ lệ 1:1:1 vừa trả lại hồng cầu vừa trả lại khả năng đông.
+- Truyền thêm 2 lít natri clorua 0,9% ấm ~ An additional 2 L of warmed 0.9% saline :: Thêm nước muối làm loãng yếu tố đông máu và gây toan do tăng clo. Đó là hai cạnh của tam giác tử vong.
+- Truyền albumin 5% ~ Infusion of 5% albumin :: Không mang oxy, không có yếu tố đông máu và chưa chứng minh được lợi ích trong sốc mất máu do chấn thương.
+- Bắt đầu norepinephrine để đạt huyết áp trung bình 85 ~ Norepinephrine to a mean arterial pressure of 85 mm Hg :: Lòng mạch đang rỗng, co mạch thêm làm mô thiếu máu nặng hơn. Đích quá cao khi chưa cầm máu còn làm chảy nhiều hơn.
+- Chỉ truyền thêm hồng cầu tới khi hemoglobin đạt 10 g/dL ~ Red blood cells alone to a hemoglobin of 10 g/dL :: Truyền riêng hồng cầu làm INR và tiểu cầu xấu thêm. Hemoglobin cũng không phản ánh kịp lượng máu đang mất.
+T Nhìn ba thứ cùng lúc: nhiệt độ, lactate, INR. Chúng đang kéo nhau đi xuống.
+X **Hạ thân nhiệt, toan máu và rối loạn đông máu** nuôi lẫn nhau, gọi là tam giác tử vong. Muốn phá vòng này thì phải cầm máu sớm, ủ ấm và trả lại đủ thành phần máu, không phải trả bằng nước muối.
+X Hồi sức kiểu hạn chế tổn hại gồm: dùng **ít dịch tinh thể**, truyền các chế phẩm máu cân bằng, chấp nhận **tâm thu khoảng 80–90 mmHg** đến khi cầm được máu (trừ khi có chấn thương sọ não), **tranexamic acid trong 3 giờ đầu**, bù canxi khi truyền nhiều máu.
+| Độ mất máu | Lượng máu mất | Mạch | Huyết áp |
+| I | < 15% | < 100 | Bình thường |
+| II | 15–30% | 100–120 | Bình thường, hiệu áp hẹp |
+| III | 31–40% | 120–140 | Giảm |
+| IV | > 40% | > 140 | Giảm nhiều |
+O Sốc mất máu do chấn thương cần truyền máu cân bằng và cầm máu sớm, hạn chế dịch tinh thể.
+R ATLS ấn bản 10, chương Sốc; thử nghiệm PROPPR và CRASH-2
+
+@ qg4 g7 3
+V Nữ 72 tuổi đến cấp cứu vì {{chân trái đau dữ dội, lạnh và tê từ 3 giờ trước}}, xảy ra đột ngột khi bà đang nấu ăn. Bà có tăng huyết áp và {{rung nhĩ}}, đã tự ngưng thuốc kháng đông 2 tháng nay. Trước đó bà đi bộ 2 km không đau chân.
+V Mạch 104 lần/phút không đều, huyết áp 148/86 mmHg. Chân trái nhợt, lạnh từ dưới gối. Không bắt được mạch khoeo và mạch mu chân trái, chân phải mạch rõ. Cảm giác nông ở các ngón chân giảm, {{cử động ngón và cổ chân hơi yếu}}. Doppler: mất tín hiệu động mạch, {{còn tín hiệu tĩnh mạch}}.
+E A 72-year-old woman comes to the emergency department because of {{severe pain, coldness, and numbness of the left leg for 3 hours}}, which began suddenly while she was cooking. She has hypertension and {{atrial fibrillation}} and stopped taking her anticoagulant 2 months ago. She previously walked 2 km without leg pain.
+E Pulse is 104/min and irregular, and blood pressure is 148/86 mm Hg. The left leg is pale and cold below the knee. Left popliteal and pedal pulses are absent; right-sided pulses are strong. Light touch is decreased in the toes, and {{toe and ankle movement is mildly weak}}. Doppler shows no arterial signal but {{an audible venous signal}}.
+Q Sau khi truyền heparin tĩnh mạch, bước nào phù hợp nhất?
+QE After intravenous heparin is started, which of the following is the most appropriate next step in management?
+- Đo chỉ số cổ chân – cánh tay và hẹn khám mạch máu ~ Ankle-brachial index and outpatient vascular referral :: Dành cho bệnh động mạch mạn tính. Chân bà có thể không cứu được nếu để thêm vài giờ.
+- Cilostazol và tập đi bộ có giám sát ~ Cilostazol and supervised exercise therapy :: Điều trị cho đau cách hồi mạn. Bà chưa bao giờ đau cách hồi.
+- Cắt cụt trên gối ~ Above-knee amputation :: Dành cho chân đã chết: liệt cứng, mất hết cảm giác, da nổi vân tím cố định, mất cả tín hiệu tĩnh mạch.
+- Theo dõi bằng heparin đơn thuần trong 24 giờ ~ Heparin alone with reassessment in 24 hours :: Heparin ngăn cục máu lan thêm nhưng không làm tan nó. Đã yếu cơ thì phải tái thông ngay.
++ Lấy huyết khối cấp cứu ~ Emergency embolectomy :: Chân bị đe dọa ngay (yếu cơ nhẹ, mất tín hiệu động mạch, còn tín hiệu tĩnh mạch), thuyên tắc từ tim trên nền mạch vốn tốt: lấy cục máu bằng ống Fogarty là nhanh nhất.
+T Có yếu cơ chưa? Còn tín hiệu tĩnh mạch không? Hai câu này xếp được độ và chọn được cách xử trí.
+X Đau chân đột ngột, mạch nhảy ở chân bên kia, rung nhĩ không kháng đông: **thuyên tắc động mạch từ tim**. Huyết khối trên mạch xơ vữa thì thường có đau cách hồi từ trước và mạch hai chân cùng yếu.
+X Bảng Rutherford giúp chọn hướng. Yếu cơ xuất hiện là **độ IIb: tái thông ngay lập tức**. Sau khi tái thông phải canh **chèn ép khoang** (đau khi kéo thụ động ngón chân) và tăng kali do máu về từ cơ thiếu oxy. Về lâu dài bà cần kháng đông trở lại.
+| Độ | Cảm giác, vận động | Doppler | Hướng xử trí |
+| I | Bình thường | Còn động mạch | Chụp mạch, tái thông có chuẩn bị |
+| IIa | Giảm cảm giác ngón | Mất động mạch, còn tĩnh mạch | Tái thông sớm |
+| IIb | Yếu cơ | Mất động mạch, còn tĩnh mạch | Tái thông ngay |
+| III | Liệt, mất cảm giác | Mất cả hai | Thường phải cắt cụt |
+O Thiếu máu chi cấp có yếu cơ mà còn tín hiệu tĩnh mạch cần heparin và tái thông ngay lập tức.
+R Hướng dẫn ESVS 2020 về thiếu máu chi cấp
+
+@ qg5 g3 4
+V Nam 62 tuổi khám tiền mê để mổ {{thoát vị bẹn không triệu chứng}} theo chương trình vào tuần sau. Ông bị nhồi máu cơ tim cấp không ST chênh lên và được {{đặt stent phủ thuốc cách đây 2 tháng}}. Từ đó ông không đau ngực, leo 2 tầng lầu không mệt.
+V Thuốc: aspirin, {{ticagrelor}}, atorvastatin, bisoprolol. Huyết áp 126/74 mmHg, mạch 62 lần/phút. Khám tim phổi bình thường. Khối thoát vị bẹn phải mềm, đẩy vào được dễ dàng. ECG không đổi so với lúc ra viện, creatinine bình thường.
+E A 62-year-old man is seen for preoperative evaluation before elective repair of an {{asymptomatic inguinal hernia}} next week. He had a non–ST-elevation myocardial infarction treated with {{a drug-eluting stent 2 months ago}}. Since then he has had no chest pain and climbs 2 flights of stairs without symptoms.
+E Medications are aspirin, {{ticagrelor}}, atorvastatin, and bisoprolol. Blood pressure is 126/74 mm Hg and pulse is 62/min. Cardiopulmonary examination is normal. The right inguinal hernia is soft and easily reducible. ECG is unchanged from discharge, and serum creatinine is normal.
+Q Khuyến cáo nào phù hợp nhất?
+QE Which of the following is the most appropriate recommendation?
+- Ngưng cả aspirin và ticagrelor 7 ngày, mổ đúng lịch ~ Stop aspirin and ticagrelor for 7 days and operate as scheduled :: Stent mới 2 tháng, chưa có lớp nội mạc che kín. Ngưng cả hai thuốc trong giai đoạn này rất dễ gây huyết khối trong stent, tử vong cao.
+- Ngưng ticagrelor, bắc cầu bằng heparin, mổ đúng lịch ~ Stop ticagrelor, bridge with heparin, and operate as scheduled :: Heparin chống đông máu chứ không ức chế tiểu cầu, nên không bảo vệ được stent.
++ Hoãn mổ, tiếp tục hai thuốc kháng tiểu cầu ~ Postpone surgery and continue dual antiplatelet therapy :: Mổ chương trình, thoát vị không triệu chứng thì chờ được. Sau hội chứng vành cấp nên đợi đủ khoảng 12 tháng.
+- Siêu âm tim gắng sức trước mổ ~ Preoperative stress echocardiography :: Ông gắng sức tốt và đã tái thông. Kết quả không làm thay đổi việc phải giữ thuốc kháng tiểu cầu.
+- Vẫn uống cả hai thuốc và mổ đúng lịch ~ Continue both drugs and operate as scheduled :: Chảy máu, tụ máu bìu nhiều hơn mà không có lý do gì phải mổ ngay lúc này.
+T Hỏi trước khi hỏi về thuốc: ca mổ này có bắt buộc làm bây giờ không?
+X Bẫy của câu này là mọi lựa chọn đều bàn cách mổ, trong khi đáp án là **chưa mổ**. Thoát vị bẹn không triệu chứng ở nam có thể theo dõi, nguy cơ nghẹt mỗi năm thấp.
+X Sau đặt stent do hội chứng vành cấp, kháng tiểu cầu kép nên đủ **12 tháng**. Mổ chương trình không gấp nên lùi tới lúc đó. Nếu buộc phải mổ sớm (ví dụ ung thư), cố gắng để qua ít nhất 3–6 tháng, giữ aspirin và ngưng thuốc thứ hai thời gian ngắn nhất.
+| Thuốc | Ngưng trước mổ nếu cần |
+| Aspirin | Thường giữ lại |
+| Ticagrelor | 3–5 ngày |
+| Clopidogrel | 5 ngày |
+| Prasugrel | 7 ngày |
+O Trong những tháng đầu sau đặt stent phủ thuốc, hoãn mổ chương trình an toàn hơn ngưng kháng tiểu cầu kép.
+R Hướng dẫn ACC/AHA 2024 về đánh giá tim mạch quanh mổ ngoài tim
+
+@ qg6 g1 3
+V Nam 56 tuổi, đái tháo đường kiểm soát kém, đến cấp cứu vì đau bắp chân phải tăng nhanh. Hôm qua ông bị xước da khi làm vườn, sáng nay chân bắt đầu đỏ. Ông mô tả {{cơn đau vượt xa những gì nhìn thấy}} trên da.
+V Nhiệt độ 39,2°C, mạch 126 lần/phút, huyết áp {{88/54 mmHg}}. Bắp chân phải sưng căng, đỏ không rõ bờ, có {{vài bóng nước xuất huyết và tiếng lép bép khi ấn}}. Vùng đỏ đã lan qua đường bút vẽ lúc nhập viện 1 giờ trước. Ông được truyền dịch, meropenem, vancomycin và clindamycin.
+E A 56-year-old man with poorly controlled diabetes mellitus comes to the emergency department because of rapidly worsening pain in the right calf. He scratched the skin while gardening yesterday, and redness began this morning. He describes {{pain far out of proportion to the visible skin changes}}.
+E Temperature is 39.2°C (102.6°F), pulse is 126/min, and blood pressure is {{88/54 mm Hg}}. The right calf is tense and swollen with ill-defined erythema, {{several hemorrhagic bullae, and crepitus}}. The erythema has spread past a line drawn on arrival 1 hour ago. Intravenous fluids, meropenem, vancomycin, and clindamycin are started.
+L Bạch cầu ~ Leukocytes | 24,600/mm³ | 4,500–11,000
+L Natri ~ Sodium | 129 mEq/L | 136–146
+L Creatinine ~ Creatinine | 2.1 mg/dL | 0.6–1.2
+L CRP ~ C-reactive protein | 310 mg/L | < 10
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chụp MRI cẳng chân có cản từ ~ MRI of the leg with contrast :: MRI nhạy nhưng mất hàng giờ. Khi lâm sàng đã rõ và bệnh nhân sốc, chờ hình ảnh làm tăng tử vong.
+- Sinh thiết da và chờ kết quả vi sinh ~ Skin biopsy and await culture results :: Mẫu mô sẽ được lấy ngay trong lúc mổ. Không chờ kết quả để quyết định.
+- Tiếp tục kháng sinh và đánh giá lại sau 24 giờ ~ Continued antibiotics and reassessment in 24 hours :: Mô hoại tử không còn mạch máu nên kháng sinh không tới được. Chờ 24 giờ có thể mất chân hoặc mất mạng.
++ Phẫu thuật mở rộng, cắt lọc mô hoại tử ngay ~ Emergent surgical exploration and debridement :: Đau quá mức, lan nhanh, bóng nước xuất huyết, lép bép và sốc: viêm cân mạc hoại tử. Cắt lọc sớm là điều quyết định sống còn.
+- Rạch dẫn lưu tại phòng cấp cứu dưới tê tại chỗ ~ Bedside incision and drainage under local anesthesia :: Đây không phải ổ mủ khu trú. Hoại tử chạy dọc cân mạc nên cần phẫu trường rộng dưới mê.
+T Đau nhiều hơn mức da đỏ, lan qua vạch bút trong 1 giờ. Chỗ hư nằm sâu hơn lớp da bạn đang nhìn.
+X Viêm cân mạc hoại tử lan dọc lớp cân, nơi ít mạch máu. Giai đoạn đầu da trông chỉ hơi đỏ nhưng **đau dữ dội không tương xứng**. Bóng nước xuất huyết, lép bép, mất cảm giác da là dấu hiệu muộn.
+X Chẩn đoán chắc chắn khi mổ: cân mạc xám, bở, ngón tay tách lớp dễ dàng, dịch đục như nước rửa chén. Phải **mổ lại sau 24 giờ** để cắt tiếp nếu còn mô chết. Clindamycin được thêm vào để **giảm tạo độc tố**. Thang LRINEC chỉ hỗ trợ, điểm thấp không loại trừ được bệnh.
+| | Viêm mô tế bào | Viêm cân mạc hoại tử |
+| Đau | Tương xứng với vùng đỏ | Vượt xa vùng đỏ |
+| Tốc độ lan | Theo ngày | Theo giờ |
+| Toàn thân | Thường nhẹ | Sốc, lú lẫn |
+| Điều trị chính | Kháng sinh | Phẫu thuật cắt lọc |
+O Nghi viêm cân mạc hoại tử thì cắt lọc ngay, không chờ hình ảnh hay kết quả cấy.
+R IDSA, hướng dẫn nhiễm trùng da và mô mềm
+
+@ qg7 g2 2
+V Nam 70 tuổi, ngày thứ 7 sau mổ mở cắt đại tràng phải do ung thư. Ông có COPD, ho nhiều mấy ngày nay. Sáng nay sau một cơn ho mạnh, ông thấy "bụng bung ra". Hôm qua điều dưỡng ghi {{băng thấm nhiều dịch hồng loãng}}.
+V Nhiệt độ 37,2°C, mạch 102 lần/phút, huyết áp 134/80 mmHg. Vết mổ đường giữa hở khoảng 8 cm, {{thấy quai ruột non hồng, ướt lồi ra ngoài}}. Bụng mềm.
+E A 70-year-old man is on postoperative day 7 after open right hemicolectomy for cancer. He has COPD and has been coughing heavily. This morning, after a forceful cough, he felt his belly "pop open." Yesterday the nurse noted {{copious pink, serous drainage on the dressing}}.
+E Temperature is 37.2°C (99°F), pulse is 102/min, and blood pressure is 134/80 mm Hg. The midline incision is open for about 8 cm, with {{pink, moist loops of small bowel protruding}}. The abdomen is soft.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
++ Phủ ruột bằng gạc ẩm vô khuẩn rồi mổ khẩn ~ Cover the bowel with sterile saline-moistened gauze and return to the operating room urgently :: Bung thành bụng có lòi ruột. Giữ ruột ẩm, ấm, sạch rồi đóng lại thành bụng dưới gây mê.
+- Đẩy ruột vào lại tại giường rồi băng ép thật chặt ~ Push the bowel back at the bedside and apply a tight binder :: Dễ làm rách ruột và đưa vi khuẩn vào ổ bụng. Chỗ hở sẽ bung lại ở lần ho tiếp theo.
+- Khâu da tại giường bằng chỉ không tan ~ Bedside skin closure with nonabsorbable suture :: Lớp cân đã bung mới là vấn đề. Khâu da chỉ che đi, ruột có thể nghẹt bên dưới.
+- Đặt máy hút áp lực âm trực tiếp lên ruột ~ Negative-pressure wound therapy placed directly on the bowel :: Xốp hút áp thẳng lên ruột gây rò ruột. Hút áp lực âm chỉ dùng cho vết hở mà cân còn nguyên.
+- Thay băng ngày 2 lần, để tự lành ~ Twice-daily dressing changes and healing by secondary intention :: Dùng cho vết mổ nhiễm trùng hở lớp nông, không dùng khi ruột đã ra ngoài.
+T Dịch hồng thấm băng hôm qua đã báo trước chuyện sáng nay. Lớp nào của thành bụng bị bung?
+X **Dịch hồng loãng (nước rửa thịt) chảy đột ngột ở vết mổ bụng ngày 5–8** là dấu hiệu báo lớp cân đang bung. Gặp dấu này phải mở băng, thăm khám cân ngay, đừng chỉ thay băng.
+X Trong lúc chờ mổ: gạc tẩm nước muối ấm, cho nằm gập gối để giảm căng, nhịn ăn, truyền dịch, kháng sinh dự phòng. Yếu tố nguy cơ gồm ho, béo phì, dinh dưỡng kém, dùng corticoid, nhiễm trùng vết mổ và **kỹ thuật khâu cân**.
+| | Bung thành bụng | Thoát vị vết mổ |
+| Thời gian | Vài ngày đầu | Vài tháng tới vài năm |
+| Da | Hở hoặc thấm dịch hồng | Lành |
+| Xử trí | Mổ khẩn | Mổ chương trình, đặt lưới |
+O Lòi ruột qua vết mổ là cấp cứu ngoại khoa: gạc ẩm vô khuẩn rồi vào phòng mổ.
+R Schwartz's Principles of Surgery, chương Biến chứng sau mổ
+
+@ qg8 g8 3
+V Nữ 45 tuổi được cắt toàn bộ tuyến giáp do ung thư dạng nhú. Sáu giờ sau mổ, tại phòng bệnh, chị kêu {{nghẹt cổ và khó thở tăng dần}}. Mổ diễn ra thuận lợi, không ghi nhận tổn thương dây thần kinh.
+V Mạch 118 lần/phút, huyết áp 156/90 mmHg, nhịp thở 30 lần/phút, SpO2 92% với oxy mặt nạ. Chị phải ngồi, {{thở rít thì hít vào}}. {{Cổ sưng căng, bầm dưới vết mổ}}, ống dẫn lưu có rất ít máu. Dấu Chvostek âm tính.
+E A 45-year-old woman undergoes total thyroidectomy for papillary thyroid cancer. Six hours later, on the surgical ward, she reports {{tightness in her neck and increasing difficulty breathing}}. The operation was uncomplicated with no recognized nerve injury.
+E Pulse is 118/min, blood pressure is 156/90 mm Hg, respirations are 30/min, and oxygen saturation is 92% on a face mask. She is sitting upright with {{inspiratory stridor}}. {{The neck is tense and swollen with bruising beneath the incision}}; the drain contains little blood. Chvostek sign is absent.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chụp CT cổ có cản quang ~ CT scan of the neck with contrast :: Cho chị nằm đầu bằng trong máy CT lúc này có thể làm tắc hẳn đường thở.
+- Truyền calci gluconate tĩnh mạch ~ Intravenous calcium gluconate :: Hạ calci sau cắt giáp thường xuất hiện sau 24–48 giờ, kèm tê quanh miệng, co rút tay, Chvostek dương tính. Cổ không sưng căng.
++ Mở vết mổ lấy máu tụ tại giường ~ Open the incision at the bedside to evacuate the hematoma :: Tụ máu sau mổ giáp gây ứ máu tĩnh mạch và phù thanh quản. Tháo chỉ, mở các lớp, lấy máu tụ giúp đường thở thông lại trong vài giây.
+- Phun khí dung adrenaline và theo dõi ~ Nebulized epinephrine and observation :: Có thể đỡ phù niêm mạc chút ít, nhưng khối máu vẫn lớn dần và chèn thêm.
+- Nội soi thanh quản đánh giá dây thanh ~ Laryngoscopy to evaluate vocal cord movement :: Liệt hai dây thanh cũng gây thở rít nhưng xuất hiện ngay khi rút ống, cổ không căng. Soi lúc này làm chậm việc cứu.
+T Ống dẫn lưu ít máu không có nghĩa là không chảy máu. Nhìn vào cổ.
+X Chảy máu sau cắt giáp hay xảy ra trong **24 giờ đầu**, phần lớn trong 6 giờ. Máu tụ trong khoang kín cản trở tĩnh mạch và bạch huyết về, làm **thanh quản phù**. Vì vậy đặt nội khí quản lúc này rất khó nếu chưa giải áp.
+X Trình tự: gọi hỗ trợ, cho ngồi, thở oxy, **mở vết mổ tại giường** (tháo da, tháo cơ dưới móng, lấy máu tụ), sau đó mới đặt nội khí quản và vào phòng mổ cầm máu. Luôn có sẵn bộ tháo chỉ ở đầu giường người mới mổ tuyến giáp.
+| Biến chứng | Thời điểm | Nét chính |
+| Tụ máu cổ | Vài giờ đầu | Cổ căng, thở rít |
+| Liệt hai dây thanh | Ngay khi rút ống | Thở rít, cổ xẹp |
+| Hạ calci | 24–72 giờ | Tê quanh miệng, co rút |
+| Cơn bão giáp | Trong và sau mổ | Sốt cao, nhịp nhanh, lú lẫn |
+O Cổ sưng căng kèm thở rít sau cắt giáp: mở vết mổ lấy máu tụ ngay tại giường.
+R Schwartz's Principles of Surgery, chương Tuyến giáp
+
+@ qg9 g9 4
+V Nam 66 tuổi, hút thuốc lá 50 gói-năm và bỏ 2 năm nay, được phát hiện nốt phổi khi chụp CT tầm soát. Ông không ho, không sụt cân. Phim cách đây 3 năm không có nốt này.
+V Khám bình thường. CT ngực: {{nốt đặc 2,2 cm bờ tua gai}} ở thùy trên phải, không vôi hóa, hạch trung thất không to. PET: {{nốt tăng hấp thu mạnh}}, không có ổ nào khác. {{FEV1 82%, DLCO 78%}} giá trị dự đoán. Ông đi bộ 3 km mỗi ngày.
+E A 66-year-old man with a 50-pack-year smoking history who quit 2 years ago is found to have a lung nodule on screening CT. He has no cough or weight loss. The nodule was not present on imaging 3 years ago.
+E Examination is normal. Chest CT shows {{a 2.2-cm solid nodule with spiculated margins}} in the right upper lobe without calcification and without mediastinal adenopathy. PET shows {{intense uptake in the nodule}} and no other foci. {{FEV1 is 82% and DLCO is 78%}} of predicted. He walks 3 km daily.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Chụp lại CT sau 6 tháng ~ Repeat CT scan in 6 months :: Theo dõi dành cho nốt nhỏ, nguy cơ thấp. Nốt mới, 2,2 cm, tua gai, PET dương tính ở người hút 50 gói-năm: xác suất ung thư rất cao.
+- Kháng sinh 2 tuần rồi chụp lại ~ Two weeks of antibiotics and repeat imaging :: Không sốt, không ho, bờ tua gai. Không có gì gợi ý nhiễm trùng.
+- Xét nghiệm tế bào học đàm ~ Sputum cytology :: Độ nhạy thấp, nhất là với nốt ngoại vi. Âm tính cũng không thay đổi hướng xử trí.
+- Hóa trị trước, xét mổ sau ~ Neoadjuvant chemotherapy followed by reassessment :: Dành cho giai đoạn II–III. Nốt 2,2 cm chưa có hạch là giai đoạn I.
++ Phẫu thuật cắt phổi và vét hạch ~ Surgical resection with intraoperative frozen section and lymph node sampling :: Xác suất ác tính cao, bệnh còn khu trú, chức năng phổi đủ. Mổ vừa cho chẩn đoán vừa là điều trị triệt để.
+T Ước lượng xác suất ung thư trước. Rất cao mà mổ được, thì sinh thiết kim âm tính có làm bạn yên tâm không?
+X Với nốt phổi đơn độc đặc > 8 mm, câu hỏi đầu tiên là **xác suất ác tính**. Tuổi, thuốc lá, kích thước, bờ tua gai, thùy trên, nốt mới lớn và PET dương tính đều đẩy xác suất lên.
+X Xác suất **rất cao (> 65%) và mổ được**: đi thẳng tới phẫu thuật, vì sinh thiết kim âm tính vẫn không loại trừ được ung thư. Trước mổ phải trả lời hai câu: **bệnh có lan chưa** (PET, hạch trung thất) và **người bệnh chịu nổi không** (FEV1, DLCO sau mổ dự đoán).
+| Xác suất ác tính | Hướng đi (nốt đặc > 8 mm) |
+| Rất thấp, < 5% | CT theo dõi |
+| 5–65% | PET, sinh thiết |
+| > 65%, mổ được | Phẫu thuật |
+O Nốt phổi nghi ác tính cao, chưa di căn, chức năng phổi tốt thì cắt bỏ để vừa chẩn đoán vừa điều trị.
+N Ở Việt Nam lao còn nhiều, u lao cũng có thể tua gai và PET dương tính. Nhiều nơi sinh thiết kim qua da hoặc xét nghiệm lao trước khi quyết định mổ.
+R Hướng dẫn ACCP về nốt phổi đơn độc; NCCN ung thư phổi không tế bào nhỏ
+
+@ qg10 g12 3
+V Nam 24 tuổi đến khám vì đau bụng và sốt {{8 ngày nay}}. Ban đầu đau quanh rốn rồi khu trú hố chậu phải, có 1 ngày đỡ hẳn, sau đó đau âm ỉ trở lại. Anh tự uống thuốc giảm đau ở nhà.
+V Nhiệt độ 38,4°C, mạch 96 lần/phút, huyết áp 122/74 mmHg. Hố chậu phải có {{khối ấn đau khoảng 6 cm}}, không đề kháng, không cảm ứng phúc mạc. Phần bụng còn lại mềm. CT: {{ổ tụ dịch 5 cm có vỏ bắt thuốc}} cạnh manh tràng, mỡ xung quanh thâm nhiễm, không có khí tự do.
+E A 24-year-old man comes to the physician because of abdominal pain and fever for {{8 days}}. Pain began around the umbilicus and moved to the right lower quadrant, resolved for 1 day, and then returned as a dull ache. He took analgesics at home.
+E Temperature is 38.4°C (101.1°F), pulse is 96/min, and blood pressure is 122/74 mm Hg. There is {{a tender 6-cm mass in the right lower quadrant}} without guarding or rebound. The rest of the abdomen is soft. CT shows {{a 5-cm rim-enhancing fluid collection}} next to the cecum with surrounding fat stranding and no free air.
+L Bạch cầu ~ Leukocytes | 17,200/mm³ | 4,500–11,000
+Q Ngoài kháng sinh tĩnh mạch, bước nào phù hợp nhất?
+QE In addition to intravenous antibiotics, which of the following is the most appropriate management?
+- Cắt ruột thừa nội soi trong 24 giờ ~ Laparoscopic appendectomy within 24 hours :: Dành cho viêm ruột thừa chưa có ổ áp-xe. Ngày thứ 8, mô dính và bở, mổ dễ rách manh tràng, có khi phải cắt cả hồi manh tràng.
++ Dẫn lưu ổ áp-xe qua da dưới hướng dẫn hình ảnh ~ Image-guided percutaneous drainage :: Áp-xe ruột thừa đã khu trú, có vỏ, 5 cm, bệnh nhân ổn định. Dẫn lưu và kháng sinh giải quyết được phần lớn trường hợp.
+- Mở bụng thám sát và rửa ổ bụng ~ Exploratory laparotomy and peritoneal lavage :: Dành cho viêm phúc mạc toàn thể hoặc sốc. Bụng anh mềm, ổ mủ đã được khoanh lại.
+- Nội soi đại tràng trong lúc nằm viện ~ Colonoscopy during this admission :: Bơm hơi khi manh tràng đang viêm dễ gây vỡ. Nội soi có thể cân nhắc sau vài tuần, chủ yếu ở người trên 40 tuổi.
+- Kháng sinh uống tại nhà, hẹn 1 tuần ~ Oral antibiotics at home with follow-up in 1 week :: Anh còn sốt, bạch cầu cao và ổ mủ 5 cm. Kháng sinh khó thấm vào ổ mủ lớn.
+T Ngày thứ 8, sờ thấy khối, bụng còn lại mềm. Cơ thể đã tự khoanh vùng rồi, mổ ngay có giúp thêm không?
+X Đau giảm rồi trở lại là lúc ruột thừa vỡ. Mạc nối và quai ruột kéo tới bọc lại, sau vài ngày thành **đám quánh hoặc áp-xe**. Mổ cắt ruột thừa vào lúc này khó và nhiều biến chứng.
+X Ổ dịch **trên khoảng 3–4 cm** thì dẫn lưu qua da kèm kháng sinh; nhỏ hơn hoặc chỉ là đám quánh thì kháng sinh đơn thuần. Cắt ruột thừa muộn sau 6–8 tuần là lựa chọn, không bắt buộc cho mọi người. Người **trên 40 tuổi** cần soi đại tràng sau đó để không bỏ sót u manh tràng.
+| Bệnh cảnh | Xử trí |
+| Viêm ruột thừa chưa vỡ | Cắt ruột thừa nội soi |
+| Vỡ, viêm phúc mạc toàn thể | Hồi sức và mổ cấp cứu |
+| Đám quánh | Kháng sinh, theo dõi |
+| Áp-xe khu trú, ổn định | Kháng sinh và dẫn lưu qua da |
+O Áp-xe ruột thừa khu trú ở người ổn định: kháng sinh và dẫn lưu qua da, chưa mổ cắt ngay.
+R Hướng dẫn WSES 2020 về viêm ruột thừa cấp

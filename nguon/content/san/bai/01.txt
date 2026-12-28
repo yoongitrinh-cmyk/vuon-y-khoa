@@ -1,0 +1,147 @@
+id: 1
+title: Tuổi dậy thì
+part: 1
+src: Giáo trình bài 1 · Slide 25 Tuổi dậy thì
+lead: Nhận ra dậy thì bình thường theo tuổi và trình tự, từ đó phát hiện dậy thì sớm, dậy thì muộn và vô kinh nguyên phát.
+%% learn
+## Dậy thì là gì, khởi động thế nào?
+Dậy thì là giai đoạn chuyển từ trẻ em sang người trưởng thành, kết thúc khi có khả năng sinh sản: phóng noãn ở nữ, sinh tinh ở nam. Hai trục luôn phải đánh giá: **thời điểm** (sớm/muộn) và **trình tự** (ví dụ có kinh trước khi có vú là bất thường).
+- **Khởi phát**: trục hạ đồi – tuyến yên – tuyến sinh dục được tái hoạt. Xung **GnRH** tăng biên độ và tần số, LH lúc đầu tăng về đêm.
+- **Kisspeptin** (KISS1/KISS1R) là chất kích thích GnRH mạnh nhất. Đột biến **MKRN3** gây dậy thì sớm trung ương gia đình.
+- **Leptin** đóng vai trò cho phép: báo đủ năng lượng dự trữ, nên trẻ béo phì dậy thì sớm hơn.
+| | Adrenarche | Gonadarche |
+| Cơ quan | Lớp lưới vỏ thượng thận | Buồng trứng, tinh hoàn |
+| Hormone | DHEA, DHEA-S | Estradiol, testosterone (nhờ LH, FSH) |
+| Biểu hiện | Lông mu, lông nách, mùi cơ thể, mụn | Nụ vú; tinh hoàn to ra |
+| Liên hệ | Bắt đầu 6–8 tuổi, đi trước vài năm | Phụ thuộc xung GnRH |
+> Hai quá trình này độc lập. Lông mu sớm đơn độc nghĩa là có adrenarche mà chưa có gonadarche.
+## Yếu tố ảnh hưởng tuổi dậy thì
+- **Di truyền** là yếu tố chính (giải thích 50–80% khác biệt); tuổi có kinh của mẹ, con, chị em thường giống nhau.
+- Dinh dưỡng và mỡ cơ thể: béo phì dậy thì sớm; gầy, tập nặng dậy thì muộn.
+- Chủng tộc, địa lý (thành thị, gần xích đạo sớm hơn), stress gia đình, nhẹ cân lúc sinh, chất gây rối loạn nội tiết.
+## Phân độ Tanner
+| Độ | Vú (B) | Lông mu (PH) |
+| 1 | Chỉ có núm vú nhô | Không có |
+| 2 | **Nụ vú**, quầng vú rộng ra | Lông thưa, mảnh, hơi sậm, dọc môi lớn/gốc dương vật |
+| 3 | Vú và quầng vú to thêm, chưa tách đường viền | Sậm, thô, quăn hơn; lan thưa lên gò mu |
+| 4 | Quầng vú và núm vú tạo **gò thứ phát** | Kiểu người lớn nhưng chưa lan mặt trong đùi |
+| 5 | Quầng vú lùi về cùng đường viền | Lan mặt trong đùi |
+Ở trẻ trai, dấu hiệu đầu tiên là **tinh hoàn ≥ 4 mL** (G2, dài 2,5–3,2 cm). Tinh hoàn to hai bên gợi ý nguyên nhân trung ương; tinh hoàn nhỏ mà nam hóa thì nghĩ thượng thận; to một bên thì nghĩ u.
+## Trình tự bình thường
+- **Trẻ gái**: nụ vú (≈ 10 tuổi) → lông mu (10,5–11) → đỉnh tăng chiều cao (≈ 11,5; 8–9 cm/năm) → **có kinh (≈ 12,5, dao động 10–16)**, tức 2–3 năm sau nụ vú.
+- **Trẻ trai**: tinh hoàn to (≈ 11,5) → lông mu (≈ 12) → xuất tinh lần đầu (13–14) → đỉnh tăng chiều cao, vỡ giọng (13,5–14) → râu, lông nách (14–15).
+- Sau lần có kinh đầu, trẻ gái thường chỉ cao thêm 5–7 cm. Estrogen làm cốt hóa sụn đầu xương ở cả hai giới, nên dậy thì sớm làm **giảm chiều cao cuối cùng**.
+- 1–2 năm đầu chu kỳ thường không phóng noãn nên kinh không đều. Kinh bình thường tuổi này: chu kỳ 21–45 ngày, hành kinh ≤ 7 ngày.
+! Rong kinh nặng ngay từ lần có kinh đầu tiên: phải tầm soát rối loạn đông máu (von Willebrand).
+## Tâm lý vị thành niên (10–19 tuổi, WHO)
+| Giai đoạn | Đặc điểm |
+| Sớm 10–13 | Chú ý ngoại hình, coi trọng bạn bè, tò mò, bốc đồng, tư duy còn cụ thể |
+| Giữa 14–16 | Tách khỏi gia đình, chịu ảnh hưởng mạnh của bạn bè, thử thách giới hạn, có thể bắt đầu quan hệ |
+| Muộn 17–19 | Hình ảnh bản thân ổn định, chín chắn, định hướng nghề nghiệp |
+## Dậy thì sớm
+Đặc điểm sinh dục thứ phát xuất hiện **trước 8 tuổi ở gái, trước 9 tuổi ở trai**.
+| Thể | Cơ chế | Nguyên nhân hay gặp |
+| Trung ương | Phụ thuộc GnRH; đúng trình tự; LH tăng | Gái > 90% vô căn; trai hay có tổn thương thực thể (u mô thừa hạ đồi, u thần kinh đệm) |
+| Ngoại biên đồng giới | Không phụ thuộc GnRH; LH, FSH bị ức chế, estrogen cao | Nang buồng trứng chức năng, u tế bào hạt, McCune–Albright, suy giáp nặng kéo dài |
+| Ngoại biên dị giới | Thừa androgen ở gái | Tăng sản thượng thận bẩm sinh, u tiết androgen, Cushing |
+| Biến thể bình thường | Một đặc điểm đơn độc, tuổi xương bình thường | Nụ vú sớm đơn độc (< 2 tuổi), lông mu sớm đơn độc |
+**Tiếp cận:** hỏi bệnh, Tanner, biểu đồ tăng trưởng, X-quang bàn tay trái đo tuổi xương → tiến triển nhanh, tuổi xương tăng thì định lượng LH, FSH, estradiol ± test GnRH.
+- **LH nền > 0,3 IU/L hoặc đỉnh LH sau kích thích > 5 IU/L** → trung ương → MRI não cho mọi trẻ trai, trẻ gái < 6 tuổi, hoặc có dấu thần kinh/tiến triển nhanh.
+- LH, FSH bị ức chế, steroid cao → ngoại biên → siêu âm buồng trứng, thượng thận; 17-OHP, DHEA-S, β-hCG, TSH.
+**Điều trị:** trung ương dùng **đồng vận GnRH tác dụng kéo dài** (lợi chiều cao rõ nhất khi bắt đầu trước 6 tuổi), ngưng khoảng 11 tuổi ở gái, 12 tuổi ở trai. Ngoại biên điều trị nguyên nhân. Biến thể bình thường thì trấn an, theo dõi 3–6 tháng.
+! Ra huyết âm đạo trước tuổi dậy thì không mặc định là có kinh sớm. Phải loại trừ dị vật (hay gặp nhất: giấy vệ sinh), viêm, u, chấn thương và xâm hại tình dục.
+## Dậy thì muộn và vô kinh nguyên phát
+- **Dậy thì muộn:** gái chưa có vú lúc **13 tuổi**; trai tinh hoàn < 4 mL lúc **14 tuổi**. Gặp ở khoảng 2–3% trẻ.
+- **Vô kinh nguyên phát:** chưa có kinh lúc **15 tuổi**, hoặc 3 năm sau nụ vú.
+- Trẻ trai đa số do chậm dậy thì thể tạng (60–65%). Trẻ gái tỷ lệ bệnh lý cao hơn nhiều nên luôn đánh giá đầy đủ.
+| Nhóm | Gợi ý |
+| FSH, LH cao | Suy buồng trứng nguyên phát: **Turner (45,X)** hay gặp nhất, loạn sản tuyến sinh dục, Swyer (46,XY) |
+| FSH, LH thấp/bình thường | Vô kinh hạ đồi chức năng, thể tạng, Kallmann (mất khứu giác), tăng prolactin, u sọ hầu |
+| Có vú, không tử cung | **MRKH** (46,XX, lông mu bình thường) hoặc **không nhạy cảm androgen** (46,XY, ít lông mu, testosterone mức nam) |
+| Có vú, đau bụng chu kỳ | Tắc đường ra: màng trinh không thủng, vách ngăn âm đạo |
+**Điều trị:** thể tạng thì trấn an, có thể dùng liệu trình steroid ngắn; hạ đồi chức năng thì bù năng lượng; suy sinh dục dùng estrogen liều thấp tăng dần rồi thêm progestin; có nhiễm sắc thể Y thì cắt tuyến sinh dục vì nguy cơ u tế bào mầm; MRKH nong âm đạo đầu tay.
+%% core
+- Dậy thì bắt đầu khi **xung GnRH** được tái hoạt (kisspeptin là chất kích thích mạnh nhất).
+- Trình tự ở gái: **vú → lông mu → đỉnh cao → kinh**. Ở trai: **tinh hoàn ≥ 4 mL** đi đầu.
+- Sớm: **< 8 tuổi (gái), < 9 tuổi (trai)**. Muộn: chưa có vú lúc **13**, tinh hoàn < 4 mL lúc **14**, chưa có kinh lúc **15**.
+- LH phân biệt hai thể dậy thì sớm: **LH tăng = trung ương**, **LH bị ức chế = ngoại biên**.
+- Trung ương điều trị bằng **đồng vận GnRH**; mục tiêu là giữ chiều cao cuối cùng.
+- Vô kinh nguyên phát: có vú không? có tử cung không? FSH cao hay thấp? Ba câu này chia được hầu hết nguyên nhân.
+- MRKH là **46,XX, lông mu bình thường**; AIS là **46,XY, ít lông mu**.
+%% num
+8 / 9 tuổi :: Mốc dậy thì sớm: gái / trai
+13 / 14 tuổi :: Mốc dậy thì muộn: gái chưa có vú / trai tinh hoàn < 4 mL
+15 tuổi :: Vô kinh nguyên phát (hoặc 3 năm sau nụ vú)
+4 mL :: Thể tích tinh hoàn đánh dấu bắt đầu dậy thì
+2–3 năm :: Từ nụ vú đến lần có kinh đầu tiên
+> 0,3 / > 5 IU/L :: LH nền / đỉnh LH kích thích: dậy thì sớm trung ương
+21–45 ngày :: Chu kỳ bình thường ở vị thành niên
+%% trap
+Bé gái dậy thì sớm luôn phải chụp MRI não. => MRI cho mọi trẻ trai; trẻ gái khi < 6 tuổi, có dấu thần kinh hoặc tiến triển nhanh.
+PH2 là lông thô, dài, xoăn. => PH2 là lông thưa, mảnh, hơi sậm. Thô và xoăn là PH3–PH4.
+Ra huyết âm đạo ở bé 5 tuổi là có kinh sớm. => Loại trừ dị vật, viêm, u, xâm hại trước.
+Gái 15 tuổi chưa có kinh, cứ chờ vì "cơ địa". => Ở trẻ gái nguyên nhân bệnh lý nhiều, phải đánh giá đủ.
+%% algo
+Vô kinh nguyên phát
+- Khám: Tanner vú, tử cung, dấu Turner, màng trinh, khứu giác; luôn thử β-hCG
+- Siêu âm chậu + FSH, LH, E2, TSH, prolactin
+- Không tử cung → karyotype + testosterone → MRKH hoặc AIS
+- Có tử cung, FSH cao → karyotype → Turner, loạn sản tuyến sinh dục
+- Có tử cung, FSH thấp/bình thường → PRL, TSH, năng lượng, MRI khi nghi tổn thương trung ương
+%% ask
+Dấu hiệu dậy thì đầu tiên quan sát được ở trẻ gái và trẻ trai là gì? :: Gái: nụ vú (B2). Trai: tinh hoàn ≥ 4 mL (G2).
+Vì sao dậy thì sớm làm trẻ thấp khi trưởng thành? :: Estrogen (kể cả từ aromatase ở trai) làm cốt hóa sụn đầu xương sớm.
+Bốn thể của dậy thì sớm? :: Trung ương, ngoại biên đồng giới, ngoại biên dị giới, biến thể bình thường.
+Hai xét nghiệm phân biệt MRKH và không nhạy cảm androgen? :: Karyotype và testosterone.
+%% quiz
+#3
+Bé gái 6 tuổi 10 tháng, mẹ thấy ngực to dần 8 tháng nay, có lông mu 2 tháng. Cao 128 cm (> bách phân vị 97), năm qua cao thêm 9 cm. Khám: B3, PH2, không mảng da cà phê sữa, thần kinh bình thường. Tuổi xương 9 tuổi. LH nền 1,4 IU/L, FSH 4,2 IU/L, estradiol 32 pg/mL. Siêu âm: tử cung 4 cm, hai buồng trứng to hơn tuổi, không u.
+? Chẩn đoán phù hợp nhất là gì?
+- Dậy thì sớm dị giới do tăng sản thượng thận bẩm sinh
+- Dậy thì sớm ngoại biên do u tế bào hạt
++ Dậy thì sớm trung ương
+- Nụ vú sớm đơn độc
+= LH nền 1,4 IU/L (> 0,3) chứng tỏ trục hạ đồi – tuyến yên đã hoạt động, kèm đúng trình tự, tăng chiều cao nhanh và tuổi xương tăng hơn 2 năm. U tế bào hạt sẽ làm LH, FSH bị ức chế và thấy khối buồng trứng. Nụ vú sớm đơn độc không tiến triển, tuổi xương bình thường. Tăng sản thượng thận gây nam hóa, không làm vú phát triển.
+#4
+Nữ 16 tuổi chưa từng có kinh. Cao 162 cm, BMI 20,5. Vú B5, lông mu và lông nách rất thưa (PH1–2). Âm đạo ngắn, tận cùng túi bịt. Siêu âm: không thấy tử cung, có hai khối nhỏ ở ống bẹn. FSH 9 IU/L, LH 18 IU/L, testosterone 620 ng/dL.
+? Phân tích nào đúng nhất về ca này?
+- Hội chứng MRKH (46,XX), giữ hai buồng trứng và tư vấn mang thai hộ
+- Turner thể khảm (45,X/46,XX), dùng estrogen để vú phát triển thêm
+- Màng trinh không thủng gây ứ máu kinh, rạch dẫn lưu trong tuần này
++ Không nhạy cảm androgen hoàn toàn (46,XY), cắt tuyến sinh dục sau dậy thì
+= Vú phát triển tốt nhưng rất ít lông mu, không tử cung, testosterone ở mức nam: androgen có mà cơ quan đích không đáp ứng. MRKH có lông mu và testosterone bình thường của nữ. Turner thì lùn, vú không phát triển, FSH cao. Màng trinh không thủng thì vẫn có tử cung và đau bụng chu kỳ. Tuyến sinh dục mang Y có nguy cơ u tế bào mầm; ở thể hoàn toàn được phép chờ hết dậy thì.
+#3
+Nữ 14 tuổi, đau hạ vị từng đợt mỗi tháng 5 tháng nay, mỗi đợt 3–4 ngày, lần này bí tiểu. Chưa có kinh. Vú B4, PH4. Mạch 88 l/ph, HA 110/70 mmHg, không sốt. Khám: khối hạ vị cách khớp vệ 6 cm; nhìn âm hộ thấy màng căng phồng, tím, bít kín lỗ âm đạo. β-hCG âm tính.
+? Xử trí phù hợp nhất?
+- Xét nghiệm FSH, LH, karyotype trước khi can thiệp
+- Kháng sinh và theo dõi vì nghĩ viêm vùng chậu
+- Đồng vận GnRH để ngừng kinh
++ Rạch màng trinh dẫn lưu máu kinh ứ
+= Dậy thì đủ, đau bụng theo chu kỳ, màng tím căng phồng là màng trinh không thủng gây ứ máu âm đạo, bí tiểu do chèn ép. Điều trị là rạch màng trinh. Nội tiết và karyotype chỉ cần khi không có vú hoặc không có tử cung. Không có sốt hay quan hệ tình dục gợi ý viêm vùng chậu.
+#4
+Bé gái 7 tuổi, vú to nhanh 3 tháng, ra huyết âm đạo 2 lần. Không có lông mu. Da có mảng cà phê sữa bờ nham nhở ở lưng. Tuổi xương 9 tuổi. LH < 0,1 IU/L, FSH < 0,3 IU/L, estradiol 96 pg/mL. X-quang xương đùi: loạn sản xơ. Siêu âm: nang buồng trứng phải 3,5 cm.
+? Lựa chọn điều trị hợp lý nhất?
+- Hydrocortison liều thay thế, theo dõi 17-OHP
+- Nội soi cắt buồng trứng phải trong tuần này
++ Letrozole hoặc tamoxifen, theo dõi nang buồng trứng
+- Đồng vận GnRH (leuprolide depot) mỗi 4 tuần
+= Tam chứng dậy thì sớm, mảng cà phê sữa, loạn sản xơ xương là McCune–Albright: dậy thì sớm ngoại biên, LH bị ức chế nên đồng vận GnRH không hiệu quả. Nang chức năng thường tự thoái triển, không cắt buồng trứng. Glucocorticoid dành cho tăng sản thượng thận bẩm sinh.
+#5
+Nữ 15 tuổi, vận động viên điền kinh, tập 5 giờ/ngày, chưa có kinh. Vú B3 từ lúc 12 tuổi. Cao 160 cm, nặng 41 kg (BMI 16). Mạch 52 l/ph, HA 95/60 mmHg. Tử cung bình thường trên siêu âm. β-hCG âm tính, FSH 2,1, LH 0,8 IU/L, E2 18 pg/mL, TSH và prolactin bình thường, khứu giác bình thường. Có 4 kế hoạch được đề nghị.
+? Kế hoạch nào nên ưu tiên?
+- Trấn an là chậm dậy thì thể tạng, không can thiệp, hẹn khám lại lúc 18 tuổi
++ Tăng năng lượng ăn vào, giảm tập, phối hợp dinh dưỡng – tâm lý, theo dõi mật độ xương
+- Viên tránh thai kết hợp để có kinh đều, giữ nguyên lịch tập, tái khám sau 1 năm
+- Làm karyotype tìm nhiễm sắc thể Y và lên kế hoạch cắt tuyến sinh dục
+= Đã 3 năm sau nụ vú mà chưa có kinh, FSH/LH thấp, BMI 16, tập nặng: vô kinh hạ đồi chức năng. Phải sửa nguyên nhân là thiếu năng lượng. Viên kết hợp chỉ tạo ra huyết, che lấp bệnh và không bù được xương. Ở gái không nên trấn an khi chưa xử lý nguyên nhân. Karyotype chỉ định khi FSH cao hoặc không có tử cung.
+#5
+Nữ 17 tuổi, cao 138 cm, cổ có màng, cẳng tay cong ra ngoài, vú B1, PH2. FSH 78 IU/L, LH 32 IU/L, E2 < 10 pg/mL. Siêu âm: tử cung nhỏ, không thấy buồng trứng. Karyotype 45,X. Tuổi xương 13 tuổi. Mẹ hỏi: "Cho cháu uống thuốc ngừa thai ngay để có vú được không?"
+? Tư vấn nào đúng nhất?
+- Chỉ dùng GH đến khi đủ chiều cao, không cần estrogen vì buồng trứng đã suy hẳn
+- Đồng vận GnRH để kéo dài thời gian lớn, sau 18 tuổi mới bắt đầu estrogen
++ Estrogen liều thấp tăng dần, thêm progestin sau khoảng 2 năm; tầm soát tim, thận, giáp, thính lực
+- Viên tránh thai kết hợp đủ liều ngay từ đầu để vú phát triển nhanh; tầm soát tim khi có triệu chứng
+= Turner là suy sinh dục vĩnh viễn, cần thay thế hormone lâu dài. Estrogen khởi đầu liều thấp để vú phát triển sinh lý và không cốt hóa xương sớm; progestin thêm sau để bảo vệ nội mạc. Tầm soát tim (động mạch chủ), thận, tuyến giáp, thính lực là bắt buộc. Tuổi xương 13 nên còn cơ hội hưởng lợi từ GH.
+%% note
+Sách ghi mốc dậy thì sớm là "trước 8 tuổi" chung cho trẻ; slide mới tách rõ gái < 8, trai < 9. Trang này theo slide.
+Sách nêu u tế bào hạt chiếm 60% dậy thì sớm ngoại biên; slide ghi nang buồng trứng chức năng thường gặp nhất. Khi thi, đọc kỹ câu hỏi hỏi theo tài liệu nào.

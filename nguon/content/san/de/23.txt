@@ -1,0 +1,61 @@
+#3t
+? Thai trứng có karyotype 46,XX nhưng mọi nhiễm sắc thể đều của cha, không có phôi. Cơ chế nào đúng?
++ Noãn rỗng thụ tinh với một tinh trùng rồi nhân đôi
+- Noãn bình thường thụ tinh với hai tinh trùng
+- Noãn lưỡng bội tự phát triển mà không cần tinh trùng
+- Hợp tử bình thường bị mất nhiễm sắc thể Y
+= Đây là thai trứng toàn phần: noãn không có vật liệu di truyền, bộ gen của cha 23,X nhân đôi. Noãn bình thường với hai tinh trùng cho bộ tam bội, tức thai trứng bán phần.
+#4t
+? Vì sao nhuộm p57 âm tính ở thai trứng toàn phần?
+- Nguyên bào nuôi quá non chưa tạo được protein
+- β-hCG cao ức chế quá trình nhuộm mô
++ Gen p57 chỉ hoạt động từ bản sao của mẹ, mà ở đây không có
+- p57 nằm trên nhiễm sắc thể Y nên thai trứng 46,XX không thể có
+= p57 là gen in dấu, chỉ bản sao từ mẹ hoạt động. Thai trứng toàn phần chỉ có gen của cha nên âm tính. Bán phần còn bộ gen của mẹ nên dương tính.
+#4t
+? Khi hút thai trứng, vì sao chỉ truyền oxytocin sau khi đã nong cổ tử cung và bắt đầu hút?
+- Oxytocin làm tăng β-hCG nên phải dùng muộn
+- Oxytocin không có tác dụng lên cơ tử cung khi thai dưới 20 tuần
+- Dùng sớm sẽ làm vỡ nang hoàng tuyến
++ Co bóp khi cổ còn đóng có thể đẩy mô trứng vào tĩnh mạch
+= Tử cung co mà chưa có đường thoát làm tăng nguy cơ thuyên tắc nguyên bào nuôi lên phổi. Sau khi đã hút, oxytocin giúp tử cung co lại, giảm chảy máu và thủng.
+#3c
+Chị H., 20 tuổi, trễ kinh 11 tuần, ra máu đỏ sẫm. Siêu âm hình "bão tuyết", β-hCG 420.000 mIU/mL. Mạch 128 lần/phút, run tay, da ấm ẩm, HA 132/70 mmHg. TSH < 0,01, FT4 gấp 3 lần. Đã có lịch hút nạo.
+? Chuẩn bị nào quan trọng nhất trước khi hút?
+- Iod phóng xạ để hạ hormone giáp
+- Phẫu thuật cắt tuyến giáp
++ Chẹn beta kiểm soát triệu chứng cường giáp
+- Methotrexat dự phòng rồi chờ 2 tuần cho hCG giảm
+= Cường giáp do hCG: gây mê và hút nạo có thể khởi phát bão giáp. Chẹn beta làm chậm nhịp trước thủ thuật. Hút hết trứng thì hCG giảm và cường giáp tự khỏi.
+#3c
+Mười ngày sau hút thai trứng toàn phần, chị D., 23 tuổi, siêu âm thấy hai buồng trứng to 8 cm, nhiều thùy nước trong. Không đau bụng, không sốt, sinh hiệu ổn. β-hCG đang giảm đều.
+? Xử trí hai khối này thế nào?
++ Theo dõi, sẽ tự nhỏ lại khi hCG giảm
+- Mổ bóc nang hai bên vì trên 6 cm
+- Chọc hút nang qua siêu âm
+- Hóa trị vì thai trứng đã di căn buồng trứng
+= Đây là nang hoàng tuyến do hCG kích thích, tự hết sau khoảng 8 tuần. Chỉ mổ khi xoắn hoặc vỡ. Dặn chị khám ngay nếu đau bụng đột ngột. Nang > 6 cm là yếu tố nguy cơ cao, cần theo dõi hCG chặt hơn.
+#3c
+Sau hút thai trứng, β-hCG của chị L., 29 tuổi, đo mỗi tuần: 38.000 → 2.900 → 210 → 14 → âm tính ba tuần liên tiếp. Chị đang uống thuốc tránh thai, hết ra máu, muốn có con sớm.
+? Kế hoạch tiếp theo nào đúng?
+- Ngưng theo dõi, có thai ngay được
+- Tiếp tục đo mỗi tuần trong 1 năm
+- Bắt đầu methotrexat dự phòng
++ Đo mỗi tháng trong 6 tháng, tiếp tục tránh thai
+= Đủ 3 tuần âm tính thì chuyển sang đo hằng tháng. Vẫn tránh thai vì có thai sẽ làm mất chỉ điểm hCG. Hóa trị dự phòng chỉ dành cho nhóm nguy cơ cao khó theo dõi.
+#4c
+Chị N., 26 tuổi, hút thai trứng toàn phần 5 tháng trước, β-hCG âm tính 3 tháng nay, hay quên thuốc tránh thai. Trễ kinh 2 tuần, buồn nôn, β-hCG 6.200 mIU/mL. X-quang phổi bình thường.
+? Bước đầu tiên để phân biệt có thai và tân sinh nguyên bào nuôi?
+- Methotrexat ngay vì hCG tăng lại
+- Nạo buồng tử cung lấy mô
++ Siêu âm ngả âm đạo tìm túi thai
+- Chụp CT toàn thân tìm di căn
+= hCG 6.200 đủ để thấy túi thai trong tử cung nếu là thai mới. Nạo hoặc hóa trị khi chưa siêu âm có thể làm mất một thai bình thường. Không thấy thai mới tìm GTN.
+#4c
+Chị B., 38 tuổi, sau hút thai trứng toàn phần: β-hCG tuần 3 là 1.200, tuần 4 là 1.560, tuần 5 là 2.050 mIU/mL. Siêu âm: buồng tử cung sạch, trong cơ có vùng tăng sinh mạch 2 cm. X-quang phổi: 2 nốt mờ nhỏ. Có tránh thai chắc chắn.
+? Nhận định và xử trí nào đúng?
+- Sót trứng, hút nạo lại buồng tử cung
++ Tân sinh nguyên bào nuôi, xếp giai đoạn rồi hóa trị
+- Diễn tiến bình thường sau hút trứng, đo lại sau 1 tháng
+- Viêm phổi kèm có thai lại, dùng kháng sinh
+= hCG tăng ≥ 10% qua 3 lần đo trong 2 tuần đủ tiêu chuẩn FIGO, kèm tổn thương trong cơ và nốt phổi. Không cần sinh thiết vì dễ chảy máu. Chuyển nơi điều trị GTN để tính điểm nguy cơ và hóa trị.

@@ -1,0 +1,153 @@
+id: 25
+title: Lựa chọn biện pháp tránh thai
+part: 4
+src: Giáo trình bài 25 · Slide Lựa chọn phương pháp ngừa thai · Slide Thuốc tránh thai nội tiết (nhóm đặc biệt)
+lead: Đi đúng 4 bước tư vấn và dùng phân loại WHO 1–4 để chọn biện pháp an toàn nhất cho từng người.
+%% learn
+## Bốn tiêu chí của một biện pháp phù hợp
+**Hiệu quả**, **an toàn**, **kinh tế** và **khả năng chấp nhận** của người dùng. Biện pháp tốt nhất là biện pháp an toàn, hợp với người đó và được dùng đúng.
+## 1. Hiệu quả: chỉ số Pearl
+**Số thai kỳ trên 100 phụ nữ dùng trong 1 năm** (100 năm phụ nữ). Càng **thấp** càng hiệu quả.
+> Pearl = (số thai kỳ ÷ tổng số chu kỳ quan sát) × 1.200, hoặc × 1.300 khi tính 13 chu kỳ 28 ngày mỗi năm.
+Ví dụ: 200 phụ nữ dùng 12 tháng (2.400 chu kỳ), có 4 thai: 4 ÷ 2.400 × 1.200 = **2**.
+Pearl phản ánh **dùng hoàn hảo**. Hiệu quả thật còn phụ thuộc sự tuân thủ.
+| Biện pháp | Pearl (giáo trình) |
+| Dụng cụ tử cung | **0,8** |
+| Thuốc viên | 1 |
+| Bao cao su | 2 |
+| Màng ngăn, mũ chụp… | 6–16 |
+| Tránh ngày phóng noãn | 25 |
+| Xuất tinh ngoài | 27 |
+### Ba bậc hiệu quả thực tế
+- **Cao nhất:** dụng cụ tử cung (DCTC), que cấy.
+- **Hiệu quả:** thuốc tiêm, viên uống, miếng dán, vòng âm đạo.
+- **Kém nhất:** mũ chụp, bao cao su, diệt tinh trùng, tính ngày.
+## 2. An toàn: WHO loại 1–4
+| Loại | Ý nghĩa | Cách nhớ |
+| **1** | Không có gì phải lo ngại | Dùng thoải mái |
+| **2** | Lợi ích **vượt trội** nguy cơ | Dùng được, theo dõi |
+| **3** | Nguy cơ **lớn hơn** lợi ích | Thường không dùng |
+| **4** | Nguy cơ rõ ràng | **Không dùng** |
+! Cùng một người, loại có thể đổi theo **thời điểm**. Ví dụ: đang cho bú.
+### Biện pháp kết hợp (có estrogen)
+| Tình huống | Loại |
+| < 40 tuổi / ≥ 40 tuổi | 1 / 2 |
+| Cho bú < 6 tuần | **4** |
+| Cho bú 6 tuần – 6 tháng | **3** |
+| Cho bú ≥ 6 tháng | 1 theo bảng này |
+| Không cho bú, < 21 ngày, không / có nguy cơ huyết khối | 3 / **4** |
+| Không cho bú, 21–42 ngày, không / có nguy cơ huyết khối | 2 / 3 |
+| > 42 ngày | 1 |
+### Progestin đơn thuần khi cho bú
+| Thời điểm | Uống, cấy | Tiêm | DCTC levonorgestrel |
+| < 48 giờ | 2 | 3 | 2 |
+| 48 giờ – 4 tuần | 2 | 3 | **3** |
+| 4–6 tuần | 2 | 3 | 1 |
+| ≥ 6 tuần | 1 | 1 | 1 |
+### Vài tình huống khác
+- **Tránh thai khẩn cấp:** tiền căn thai ngoài tử cung loại 1; cho bú, migraine, bệnh tim mạch nặng, bệnh gan nặng loại 2.
+- **Nguy cơ cao STI:** đặt DCTC lần đầu loại 3; đang mang sẵn loại 2.
+- **HIV giai đoạn 3–4:** DCTC levonorgestrel loại 3; nội tiết khác loại 1.
+## 3. Kinh tế
+Không đồng nghĩa với **giá một đơn vị**. Phải tính cả khám định kỳ, xử lý thất bại, xử lý biến chứng (ví dụ vòng di trú phải mổ) cho **cá nhân và cộng đồng**.
+## 4. Bốn bước tư vấn
+1. **Sàng lọc an toàn**: huyết khối, mạch máu, nhiễm trùng, bệnh lệ thuộc steroid, thuốc cảm ứng men gan, ra huyết bất thường, thống kinh nặng.
+2. **Lập danh sách ưu tiên**: loại 1 trước, loại 2 sau; trong mỗi loại xếp **hiệu quả giảm dần**. Không đưa loại 3, 4 vào.
+3. **Người dùng chọn** từ danh sách đó.
+4. **Chỉ định cụ thể**: tên thuốc, hàm lượng, sản phẩm sẵn có ổn định.
+## Gợi ý theo nhóm người dùng
+| Người dùng | Nên | Tránh |
+| Vị thành niên | **Bao cao su + nội tiết** (bảo vệ kép), que cấy | Triệt sản |
+| ≥ 35 tuổi, hút thuốc | Progestin, DCTC | **Có estrogen** |
+| Tăng huyết áp | Progestin, DCTC | **Có estrogen** |
+| Đái tháo đường có biến chứng mạch | DCTC, progestin (cân nhắc) | Có estrogen |
+| Tiền căn huyết khối | DCTC, progestin | **Có estrogen** |
+| Migraine có aura | Progestin, DCTC | **Có estrogen** |
+| Rong kinh, thiếu máu | DCTC levonorgestrel, COC | DCTC đồng |
+| Đang cho bú | Progestin, DCTC | Có estrogen |
+| Sau hút thai | Bất kỳ, **bắt đầu ngay** | DCTC khi nhiễm trùng |
+| Dùng rifampicin, phenytoin | DCTC, thuốc tiêm | Viên, que cấy |
+| Quanh mãn kinh | DCTC levonorgestrel | COC khi có nguy cơ tim mạch |
+%% core
+- Bốn tiêu chí: **hiệu quả, an toàn, kinh tế, chấp nhận**.
+- **Pearl** = số thai /100 phụ nữ/năm, càng thấp càng tốt.
+- WHO: **1–2 dùng, 3–4 không**.
+- **Cho bú < 6 tuần: estrogen loại 4**; 6 tuần–6 tháng loại 3.
+- DCTC levonorgestrel **48 giờ–4 tuần sau sinh: loại 3**.
+- Bốn bước: **sàng lọc → danh sách → người dùng chọn → chỉ định cụ thể**.
+- Kinh tế không phải là giá rẻ, mà là tổng chi phí.
+%% num
+× 1.200 hoặc × 1.300 :: Hệ số Pearl theo tháng / theo chu kỳ 28 ngày
+0,8 / 1 / 2 / 25 / 27 :: Pearl của DCTC / viên / bao cao su / tính ngày / xuất tinh ngoài
+6 tuần, 6 tháng :: Hai mốc của estrogen khi cho bú
+21 và 42 ngày :: Hai mốc của estrogen khi không cho bú
+48 giờ và 4 tuần :: Khoảng không đặt DCTC sau sinh
+%% trap
+Pearl càng cao càng tốt. => Càng thấp càng tốt.
+Loại 3 là "dùng được, theo dõi". => Đó là loại 2. Loại 3: nguy cơ lớn hơn lợi ích.
+Bác sĩ chọn giúp biện pháp tốt nhất. => Bác sĩ lập danh sách an toàn, người dùng chọn.
+Vòng đồng rẻ nên kinh tế nhất cho mọi người. => Phải tính chi phí theo dõi và biến chứng.
+%% algo
+Tư vấn chọn biện pháp
+- Chắc chắn không có thai
+- Hỏi 7 nhóm yếu tố giới hạn, đo huyết áp
+- Gạch bỏ loại 3, 4
+- Xếp loại 1 rồi loại 2 theo hiệu quả
+- Trình bày ưu, nhược, giá; người dùng chọn
+- Kê sản phẩm cụ thể, hẹn tái khám, dặn dấu báo động
+%% ask
+WHO loại 2 khác loại 3 ở đâu? :: Loại 2 lợi ích vượt nguy cơ; loại 3 nguy cơ vượt lợi ích.
+Vì sao không chỉ nhìn chỉ số Pearl? :: Vì Pearl nói về dùng hoàn hảo; thực tế phụ thuộc tuân thủ và đặc điểm người dùng.
+%% quiz
+#3
+Nghiên cứu theo dõi 500 phụ nữ dùng một loại thuốc uống trong 12 tháng (mỗi người 12 chu kỳ). Ghi nhận 15 thai kỳ.
+? Chỉ số Pearl và cách hiểu đúng?
++ 3; cứ 100 phụ nữ dùng 1 năm có 3 thai
+- 15; cứ 100 người dùng thì 15 người có thai mỗi năm
+- 36; kém hơn tính ngày
+- 0,25; rất hiệu quả
+= Tổng chu kỳ 500 × 12 = 6.000. Pearl = 15 ÷ 6.000 × 1.200 = 3. Pearl càng thấp càng hiệu quả, nên kém hơn DCTC (0,8) nhưng tốt hơn tính ngày (25).
+#3
+Chị V., 30 tuổi, sinh thường 10 ngày, không cho bú vì điều trị thuốc. BMI 33, tiền căn băng huyết sau sinh phải truyền máu, nằm bất động 4 ngày. Muốn uống viên kết hợp ngay.
+? Xếp loại WHO cho viên kết hợp lúc này?
+- Loại 2
++ Loại 4
+- Loại 1
+- Loại 3
+= Dưới 21 ngày sau sinh và có yếu tố nguy cơ huyết khối (béo phì, băng huyết/truyền máu, bất động): loại 4. Nếu không có nguy cơ thì loại 3. Có thể dùng progestin đơn thuần.
+#4
+Chị Q., 36 tuổi, PARA 2002, không hút thuốc, HA 118/70, BMI 22. Động kinh đang uống carbamazepin. Kinh đều, 3 ngày. Muốn tránh thai ít nhất 5 năm, hiệu quả cao, "không phụ thuộc trí nhớ".
+? Danh sách ưu tiên hợp lý nhất?
+- Viên kết hợp EE 50 µg, rồi que cấy levonorgestrel
+- Miếng dán tránh thai, rồi vòng âm đạo nội tiết
++ DCTC đồng hoặc levonorgestrel, rồi thuốc tiêm DMPA
+- Que cấy etonogestrel, rồi viên progestin đơn thuần
+= Carbamazepin cảm ứng men gan làm giảm nồng độ hormon của viên uống, que cấy. DCTC tác dụng tại chỗ, DMPA ít bị ảnh hưởng. DCTC đứng đầu vì hiệu quả cao nhất và dùng dài hạn.
+#4
+Bạn Y., 17 tuổi, có bạn trai, quan hệ thỉnh thoảng, từng điều trị Chlamydia 3 tháng trước (đã xét nghiệm lại âm tính). Kinh đau nhiều. HA 108/66, không migraine, không hút thuốc.
+? Tư vấn phù hợp nhất?
+- Tính ngày kèm đo thân nhiệt vì em chỉ quan hệ thỉnh thoảng
+- Màng ngăn kèm thuốc diệt tinh trùng vì không có hormon
+- COC đơn thuần vì giảm đau bụng kinh và em đã khỏi Chlamydia
++ Bao cao su mọi lần kết hợp COC hoặc que cấy, tư vấn riêng tư
+= Vị thành niên cần bảo vệ kép: bao cao su phòng STI, nội tiết tránh thai hiệu quả và giảm đau bụng kinh. Tính ngày thất bại cao, nhất là khi chu kỳ chưa ổn định.
+#5
+Chị B., 41 tuổi, HA 150/96 đang điều trị, rong kinh do adenomyosis, Hb 9,6. Chị đã xem mạng và nhất quyết chọn "vòng đồng vì rẻ nhất và không có hormone".
+? Cách tư vấn đúng nguyên tắc nhất?
+- Từ chối vòng đồng và đặt vòng levonorgestrel luôn vì bác sĩ biết điều gì tốt cho chị hơn
+- Đồng ý đặt vòng đồng ngay vì khách hàng có quyền tự quyết, kê thêm viên sắt uống kèm
++ Nói rõ vòng đồng làm ra máu nhiều hơn, so tổng chi phí, gợi ý vòng levonorgestrel, để chị quyết
+- Kê COC 3 tháng để giảm kinh và nâng Hb trước, sau đó đặt vòng đồng theo ý chị
+= Người dùng chọn, nhưng phải chọn từ thông tin đầy đủ. Vòng đồng làm nặng rong kinh. Rẻ một đơn vị không phải kinh tế nếu phải điều trị thiếu máu. COC chống chỉ định vì tăng huyết áp.
+#5
+Hai trạm y tế có số người đặt vòng như nhau. Trạm A phát cho mọi người một tờ "vòng là tốt nhất", 40% bỏ dùng trong 1 năm. Trạm B hỏi bảng kiểm an toàn, đưa ra 3 lựa chọn, 12% bỏ dùng.
+? Đánh giá hợp lý nhất về khác biệt này?
+- Trạm B chọn người dùng dễ tính hơn, nên không cần đổi cách tư vấn
++ Trạm A bỏ qua sàng lọc và quyền chọn của người dùng nên bỏ dùng nhiều
+- Trạm A dùng vòng kém chất lượng, cần đổi nhà cung cấp trước tiên
+- Khác biệt do ngẫu nhiên vì số người bằng nhau, nên giữ nguyên cách làm
+= Bước 1 đến 3 quyết định tính phù hợp và tuân thủ. Người dùng tự chọn từ danh sách an toàn thì tiếp tục dùng lâu hơn. Muốn kết luận chắc cần so sánh thêm đặc điểm hai nhóm, nhưng quy trình của trạm A thiếu hai bước.
+%% note
+Bảng của slide và giáo trình ghi viên kết hợp sau 6 tháng cho bú là loại 1; WHO MEC 2015 xếp loại 2.
+Slide xếp béo phì là loại 1 cho tránh thai khẩn cấp, giáo trình xếp loại 2; WHO MEC 2015 xếp loại 1.
+Bảng Pearl trong giáo trình ghi thuốc viên 1 và bao cao su 2, tính theo dùng hoàn hảo; dùng thực tế cao hơn nhiều.

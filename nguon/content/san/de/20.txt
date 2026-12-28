@@ -1,0 +1,61 @@
+#4t
+? Vì sao HPV âm tính được hẹn lại sau 5 năm, còn Pap đơn thuần âm tính chỉ 3 năm?
+- HPV rẻ hơn nên làm thưa được
+- Pap làm tổn thương cổ tử cung nên phải kiểm tra lại
+- HPV âm tính nghĩa là đã miễn dịch suốt đời
++ HPV nhạy hơn, âm tính thì rất ít bỏ sót tổn thương
+= Độ nhạy của một lần Pap thường thấp (khoảng 58% theo slide) nên phải lặp lại dày hơn. HPV âm tính cho giá trị tiên đoán âm cao, và từ nhiễm mới đến ung thư mất nhiều năm.
+#3t
+? Kết quả Pap ghi "không thấy tế bào cổ trong". Điều này có ý nghĩa gì?
++ Có thể chưa lấy trúng vùng chuyển tiếp
+- Chắc chắn có tổn thương trong kênh cổ tử cung
+- Người bệnh đã mãn kinh, không cần làm lại
+- Mẫu bị nhiễm máu nên không đọc được
+= Tế bào cổ trong chứng tỏ que đã lấy qua vùng chuyển tiếp, nơi phát sinh hầu hết tổn thương. Khoảng 60% âm tính giả là do khâu lấy mẫu.
+#4t
+? Vì sao ACS 2020 không khuyến cáo thử HPV cho người dưới 25 tuổi?
+- HPV không lây ở nhóm tuổi này
+- Mẫu bệnh phẩm khó lấy ở người trẻ
++ Nhiễm rất hay gặp nhưng đa số tự khỏi, dễ điều trị quá mức
+- Vắc xin làm xét nghiệm HPV dương tính giả ở phần lớn người trẻ
+= Ở tuổi này nhiễm HPV thoáng qua rất phổ biến, ung thư lại hiếm. Tầm soát sớm dẫn đến soi, sinh thiết, khoét chóp không cần thiết và tăng nguy cơ sinh non sau này.
+#3c
+Chị P., 29 tuổi, đã tiêm đủ 3 mũi vắc xin HPV năm 16 tuổi, có một bạn tình, chưa từng tầm soát, không triệu chứng. Chị hỏi có cần xét nghiệm nữa không.
+? Tư vấn nào đúng?
+- Không cần, vắc xin đã bảo vệ hoàn toàn
+- Chỉ cần tiêm nhắc một mũi mỗi 10 năm
+- Chỉ xét nghiệm khi có ra máu sau giao hợp
++ Vẫn xét nghiệm HPV mỗi 5 năm từ bây giờ
+= Vắc xin không bao phủ mọi type nguy cơ cao nên vẫn tầm soát như người chưa tiêm: 25–65 tuổi, HPV mỗi 5 năm là ưu tiên. Đợi ra máu mới khám thì thường đã muộn.
+#3c
+Bà N., 68 tuổi, PARA 5005, mãn kinh 17 năm, chưa từng làm Pap hay HPV. Khám vì sa sinh dục nhẹ. Cổ tử cung teo, trơn láng, không ra máu.
+? Về tầm soát ung thư cổ tử cung, nên làm gì?
+- Không cần vì đã trên 65 tuổi và không triệu chứng
++ Vẫn tầm soát vì chưa từng có kết quả âm tính
+- Chỉ siêu âm đo nội mạc tử cung
+- Cắt tử cung dự phòng
+= Chỉ ngưng sau 65 tuổi khi đã có 3 Pap âm hoặc 2 co-test âm trong 10 năm, lần gần nhất trong 5 năm. Bà chưa đủ điều kiện. Teo niêm mạc thì dùng estrogen tại chỗ trước khi lấy mẫu.
+#4c
+Chị B., 33 tuổi, PARA 1001, không triệu chứng. Pap: ASC-H. Mỏ vịt thấy cổ tử cung bình thường. Chị hỏi có thể thử HPV trước, âm tính thì khỏi soi được không.
+? Trả lời nào đúng?
+- Được, nếu HPV âm tính thì hẹn lại sau 5 năm
+- Lặp lại Pap sau 4–6 tháng
+- Khoét chóp ngay, không cần soi
++ Cần soi cổ tử cung, bất kể kết quả HPV
+= ASC-H nghĩa là chưa loại trừ được HSIL, nguy cơ CIN 2+ đủ cao để soi ngay. Dùng HPV để phân loại hoặc lặp Pap chỉ áp dụng cho ASC-US.
+#4c
+Bà L., 52 tuổi, cắt tử cung toàn phần 3 năm trước vì u xơ to. Giải phẫu bệnh tình cờ có CIN 3 ở cổ tử cung, bờ cắt âm tính. Nay không triệu chứng, mỏm âm đạo trơn láng.
+? Theo dõi nào đúng?
+- Không cần vì không còn cổ tử cung
++ Tiếp tục tầm soát ở mỏm âm đạo đủ 25 năm
+- Chỉ khám khi ra máu âm đạo
+- CT bụng chậu mỗi năm một lần
+= Người cắt tử cung toàn phần chỉ được ngưng nếu không có CIN 2+ trong 25 năm. Bà có CIN 3 nên còn nguy cơ tổn thương ở âm đạo, phải tiếp tục lấy mẫu mỏm cắt.
+#3c
+Tại trạm y tế xã, chị D., 36 tuổi, được bôi acid acetic 5%. Sau 1 phút, mép trước vùng chuyển tiếp hiện mảng trắng đục, bờ rõ, chiếm 1/4 chu vi. Không khối sùi, không loét.
+? Kết luận và bước tiếp theo?
+- VIA âm tính, hẹn lại sau 5 năm
+- Ung thư cổ tử cung, chuyển cắt tử cung toàn phần
++ VIA dương tính, chuyển soi và sinh thiết
+- Viêm cổ tử cung, đặt thuốc 7 ngày
+= Vùng trắng đục bờ rõ ở vùng chuyển tiếp là VIA dương tính. VIA là tầm soát, chưa phải chẩn đoán, nên cần soi và sinh thiết để có mô học.

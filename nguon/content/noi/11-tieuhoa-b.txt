@@ -1,0 +1,591 @@
+#ID loetdd
+#GROUP tieuhoa
+#TITLE Loét dạ dày – tá tràng và H. pylori
+#PNT Điều trị Nội khoa, bài 24–25 (tr. 455–469); Triệu chứng & Bệnh học Tập 2, bài 47 (tr. 170–183)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 319–323
+#YDS Điều trị bệnh Nội khoa 2023, bài 9 (tr. 172–192); Chẩn đoán bệnh Nội khoa 2023, bài 13
+== OVERVIEW
+## Nguyên nhân và phân biệt
+- **H. pylori** và **NSAID/aspirin** chiếm phần lớn. Hiếm: **Zollinger-Ellison** (gastrinoma: loét nhiều, xa tá tràng, tiêu chảy), Crohn, stress (bỏng – Curling, chấn thương sọ – Cushing).
+| | Loét tá tràng | Loét dạ dày |
+| Đau | **Khi đói, đêm, giảm khi ăn** | Tăng khi ăn, sụt cân |
+| H. pylori | > 90% | ~70% |
+| Ác tính | Không cần sinh thiết | **Luôn sinh thiết, soi lại sau 8–12 tuần** |
+## Chẩn đoán
+- **Nội soi khi**: tuổi (PNT/VNAGE 2022: **nữ > 35, nam > 40**; Mỹ: ≥ 60) hoặc **dấu báo động**: sụt cân, nôn máu, phân đen, thiếu máu, nuốt nghẹn, nôn kéo dài, khối bụng, gia đình ung thư dạ dày.
+- Trẻ, không báo động: **test hơi thở urea hoặc kháng nguyên phân** rồi điều trị.
+| Test H. pylori | Dùng khi |
+| Urease nhanh, mô học | Đang nội soi |
+| **Hơi thở urea, kháng nguyên phân** | Chẩn đoán và **xác nhận diệt trừ** |
+| Huyết thanh | Đang chảy máu/đang dùng PPI; **không** dùng xác nhận diệt trừ |
+- Trước test: **ngưng PPI 2 tuần, kháng sinh và bismuth 4 tuần**.
+## Diệt H. pylori (14 ngày)
+| Phác đồ | Thành phần |
+| **4 thuốc có bismuth** (ưu tiên ở Việt Nam do kháng clarithromycin cao) | PPI × 2 + bismuth × 4 + tetracycline 500 × 4 + metronidazole 500 × 3 |
+| 4 thuốc đồng thời | PPI + amoxicillin + clarithromycin + metronidazole |
+| Thất bại | Phác đồ có levofloxacin hoặc bismuth, chọn theo kháng sinh đồ |
+- **Không dùng PPI + clarithromycin + amoxicillin 3 thuốc** nơi kháng clarithromycin > 15%.
+- Xác nhận diệt trừ **≥ 4 tuần** sau kháng sinh, ở mọi bệnh nhân.
+- Chỉ định diệt trừ: loét, MALT lymphoma, sau cắt ung thư dạ dày sớm, người thân ung thư dạ dày, dùng aspirin/NSAID dài ngày, thiếu máu thiếu sắt không rõ nguyên nhân, xuất huyết giảm tiểu cầu miễn dịch, khó tiêu.
+## Lành loét và phòng ngừa
+- PPI 4–8 tuần tá tràng, 8–12 tuần dạ dày (PNT ghi dạ dày 12 tuần). Ngưng NSAID, thuốc lá.
+- Phải tiếp tục NSAID: **celecoxib + PPI** khi nguy cơ tiêu hóa cao. Từng loét mà cần aspirin: diệt HP + PPI.
+## Biến chứng
+- **Xuất huyết** (hay gặp nhất; loét mặt sau tá tràng ăn động mạch vị tá). **Thủng**: đau dữ đột ngột, bụng cứng như gỗ, **liềm hơi dưới hoành** → mổ. **Hẹp môn vị**: nôn thức ăn cũ, óc ách lúc đói, **kiềm chuyển hóa hạ clo, hạ kali**. Ung thư (dạ dày).
+>> "Đói đau – **Đ**uodenum. **G**astric: ăn vào thì **G**ắt."
+~~ PNT/VNAGE hạ ngưỡng tuổi nội soi (35–40) vì ung thư dạ dày ở Việt Nam trẻ hóa; First Aid dùng 60 tuổi. PNT cũng nhấn mạnh phác đồ có bismuth do kháng clarithromycin cao.
+## Mới: chọn NSAID theo hai trục nguy cơ
+| | Tiêu hóa thấp | Tiêu hóa trung bình (1–2 yếu tố) | Tiêu hóa cao (≥ 3 yếu tố hoặc từng biến chứng) |
+| Tim mạch **thấp** | NSAID ít gây loét, liều thấp nhất | NSAID + PPI | Tránh; nếu buộc phải dùng: ức chế COX-2 + PPI |
+| Tim mạch **cao** (đang cần aspirin) | **Naproxen + PPI** | **Naproxen + PPI** | ==Tránh mọi NSAID== |
+- **Loét kháng trị**: chưa lành sau 8–12 tuần. Kiểm tra H. pylori âm tính giả, còn lén dùng NSAID, ung thư, Zollinger-Ellison; rồi PPI liều gấp đôi thêm 12 tuần.
+- **Zollinger-Ellison**: gastrin > 1.000 pg/mL kèm pH dạ dày < 2.
+- PPI duy trì khi: tiệt trừ H. pylori thất bại, loét tái phát, loét > 2 cm ở người > 50 tuổi, bệnh nền nặng.
+## Mới: khó tiêu chức năng (Rome IV)
+- Đau hoặc nóng rát thượng vị, đầy bụng sau ăn, ăn mau no; kéo dài **≥ 3 tháng**, khởi phát ≥ 6 tháng, và **nội soi bình thường**.
+| Hội chứng | Nét chính | Thuốc chọn trước |
+| Đau thượng vị | Đau, nóng rát ≥ 1 ngày/tuần | **PPI** liều chuẩn (gấp đôi không hơn) |
+| Khó chịu sau ăn | Đầy bụng, mau no ≥ 3 ngày/tuần | **Prokinetic** (domperidone, itopride, mosapride) |
+- Thứ tự: tìm và diệt **H. pylori** → PPI hoặc prokinetic → sau 8 tuần không đỡ: thuốc điều hòa thần kinh (amitriptyline liều thấp) → trị liệu tâm lý.
+- PPI có đáp ứng thì thử ngưng sau mỗi 6–12 tháng. Có dấu báo động thì phải nội soi trước khi gọi là "chức năng".
+== CORE
+- Tá tràng: đau khi đói, giảm khi ăn. Dạ dày: ngược lại, **phải sinh thiết**.
+- Dấu báo động hoặc > 35–40 tuổi (VN): nội soi.
+- Test HP: ngưng PPI 2 tuần, kháng sinh 4 tuần. Hơi thở/phân để chẩn đoán và xác nhận.
+- VN: **4 thuốc có bismuth 14 ngày**.
+- Xác nhận diệt trừ ≥ 4 tuần sau.
+- Loét + NSAID: ngưng, hoặc celecoxib + PPI.
+- Thủng: liềm hơi → mổ.
+- Hẹp môn vị: kiềm chuyển hóa hạ clo, hạ K.
+- Loét nhiều, xa tá tràng, tiêu chảy: **gastrin**.
+!! Bẫy thi: huyết thanh HP dương tính sau điều trị không có nghĩa là thất bại; kháng thể tồn tại hàng năm.
+== Q
+?P3
+Nam 32 tuổi, đau thượng vị khi đói và lúc 2 giờ sáng, đỡ khi ăn, 2 tháng. Không sụt cân, không thiếu máu, không dùng NSAID. Không nôn, không nuốt nghẹn, phân vàng, gia đình không ai bị ung thư dạ dày. HA 118/72, ấn đau nhẹ thượng vị, Hb 14,6 g/dL. Bước phù hợp?
++ Test hơi thở urea và diệt trừ nếu dương tính :: Trẻ, không dấu báo động: chiến lược xét nghiệm và điều trị.
+- Nội soi dạ dày bắt buộc hôm nay :: Chỉ định khi có dấu báo động hoặc quá ngưỡng tuổi.
+- Omeprazole 1 năm không cần xét nghiệm :: Bỏ sót nguyên nhân chữa khỏi được.
+- Huyết thanh HP và điều trị theo đó :: Không phân biệt đang nhiễm và đã khỏi.
+! Đói đau, ăn đỡ, trẻ: thổi hơi thở.
+?P4
+Nữ 47 tuổi, loét hành tá tràng, HP dương tính bằng urease nhanh. Dị ứng penicillin (nổi mề đay). Bà từng uống clarithromycin nhiều lần vì viêm họng, chưa từng điều trị H. pylori. Hb 12,9 g/dL, eGFR 90, không có thai, không chảy máu tiêu hóa. Phác đồ phù hợp nhất ở Việt Nam?
++ PPI, bismuth, tetracycline, metronidazole 14 ngày :: Không chứa penicillin, hiệu quả khi kháng clarithromycin cao.
+- PPI, amoxicillin, clarithromycin 7 ngày :: Chứa penicillin, thời gian quá ngắn, kháng thuốc cao.
+- PPI, clarithromycin, metronidazole 7 ngày :: Kháng cả hai thuốc thường gặp, quá ngắn.
+- Chỉ PPI 8 tuần :: Loét lành nhưng tái phát cao khi còn HP.
+! Dị ứng penicillin: phác đồ bismuth là đáp án.
+?P5
+Nam 39 tuổi, diệt HP bằng phác đồ 4 thuốc bismuth 14 ngày, xong 4 tuần trước. Nội soi trước điều trị: loét hành tá tràng 8 mm. Anh uống đủ thuốc, từ đó đến nay không dùng kháng sinh nào khác. Không nôn máu, không sụt cân, Hb 14,1 g/dL. Đang uống esomeprazole mỗi ngày. Còn đau nhẹ. Test hơi thở hôm nay: âm tính. Kết luận đúng?
++ Ngưng PPI 2 tuần rồi thử lại :: PPI ức chế HP và gây âm tính giả.
+- Đã khỏi, không cần theo dõi :: Có thể âm tính giả.
+- Thất bại, điều trị lại ngay :: Chưa có bằng chứng.
+- Làm huyết thanh để khẳng định đã khỏi hẳn :: Kháng thể còn dương dù đã khỏi.
+! PPI 2 tuần, kháng sinh và bismuth 4 tuần, nhịn ăn 4 giờ.
+?P5
+Nữ 71 tuổi, thoái hóa khớp nặng, từng loét dạ dày chảy máu, nhồi máu cơ tim 2 năm trước đang aspirin 81 mg, eGFR 62. HA 134/78, EF 54%, Hb 12,8 g/dL. Đau hai gối 6/10, không sưng nóng. Lần chảy máu dạ dày cách đây 4 năm, H. pylori đã được diệt. Muốn uống giảm đau hằng ngày. Kế hoạch an toàn nhất?
++ Paracetamol, NSAID bôi, giữ aspirin kèm PPI :: Vừa nguy cơ tiêu hóa cao vừa nguy cơ tim mạch cao: tránh mọi NSAID uống nếu có thể. Kiểm tra chắc chắn HP đã được diệt.
+- Diclofenac uống kèm PPI :: Tăng nhồi máu và chảy máu.
+- Celecoxib liều cao mỗi ngày, ngưng aspirin để bảo vệ dạ dày :: Mất bảo vệ tim, coxib tăng biến cố tim mạch.
+- Ibuprofen trước khi uống aspirin :: Ibuprofen cản trở tác dụng của aspirin.
+! Tim nguy cơ cao + dạ dày nguy cơ cao: đường uống NSAID đóng cửa.
+?P4
+Nam 55 tuổi, loét tá tràng lâu năm, nôn thức ăn ngày hôm trước, sụt 5 kg. Óc ách thượng vị lúc đói. pH 7,54, HCO3 38, Cl 84, K 2,8. HA 96/58, mạch 108, da khô, Na 134 mmol/L, creatinine 1,4 mg/dL. Sonde dạ dày ra 1,2 L dịch lẫn thức ăn cũ. Hồi sức ban đầu và chẩn đoán?
++ Hẹp môn vị; NaCl 0,9% và KCl :: Mất HCl gây kiềm chuyển hóa hạ clo; NaCl 0,9% cung cấp clo, sửa kiềm. Hút dạ dày rồi nội soi.
+- Nhiễm toan ceton; insulin :: pH tăng, không toan.
+- Tắc ruột non; mổ ngay :: Nôn thức ăn cũ, óc ách khu trú dạ dày.
+- Hẹp môn vị; bicarbonate tĩnh mạch :: Làm nặng kiềm chuyển hóa.
+! Nôn kéo dài: mất acid, clo, kali. Bù muối và kali.
+?E1.3T
+Loét nào LUÔN cần sinh thiết khi nội soi?
++ Loét dạ dày :: Có thể là ung thư; cần sinh thiết nhiều mảnh bờ và đáy, soi lại sau điều trị.
+- Loét hành tá tràng :: Hầu như không ác tính.
+- Viêm trợt tá tràng :: Không cần thường quy.
+- Mallory-Weiss :: Không cần.
+! Dạ dày: sinh thiết. Tá tràng: không.
+?E2.4
+Nam 43 tuổi, đau thượng vị dữ dội đột ngột 2 giờ, bụng cứng như gỗ. HA 104/62, mạch 114. X-quang: liềm hơi dưới hoành phải. Anh hay uống diclofenac vì đau lưng. Nhiệt độ 37,6°C, gõ mất vùng đục trước gan. Bạch cầu 15 G/L, lipase 88 U/L, lactate 2,4 mmol/L. Bước quyết định?
++ Kháng sinh, PPI, mổ khâu thủng :: Thủng ổ loét: viêm phúc mạc, cần mổ cấp cứu.
+- Nội soi dạ dày cấp cứu :: Bơm khí làm nặng thủng.
+- PPI uống và theo dõi ngoại trú :: Nguy cơ tử vong.
+- CT cản quang rồi theo dõi thêm 12 giờ :: Trì hoãn không cần thiết khi đã rõ.
+! Bụng gỗ + liềm hơi = gọi ngoại.
+?E3.4
+Nam 46 tuổi, loét tá tràng nhiều ổ, có ổ ở hỗng tràng, tiêu chảy phân mỡ. HP âm, không dùng NSAID. Gastrin lúc đói 1.450 pg/mL khi pH dạ dày 1,2. Ông đau bụng và tiêu chảy 8 tháng, sụt 6 kg. Mẹ bị sỏi thận và tăng canxi máu. Canxi 11,2 mg/dL, creatinine 0,9 mg/dL; PPI đã ngưng trước khi đo gastrin. Bước tiếp theo?
++ Định vị gastrinoma và tầm soát MEN1 :: Gastrin > 1.000 với pH acid xác định hội chứng Zollinger-Ellison; đi kèm cường cận giáp, u yên.
+- Diệt HP theo kinh nghiệm :: HP âm.
+- Phẫu thuật cắt dạ dày toàn bộ ngay :: Hiện nay có PPI liều cao.
+- Ngưng PPI lâu dài :: Có thể gây biến chứng loét nặng.
+! Loét ở nơi lạ + tiêu chảy: gastrin.
+?E4.4
+Nữ 58 tuổi, loét bờ cong nhỏ dạ dày, đã sinh thiết lành tính, dùng PPI 8 tuần, hết đau. Bà không sụt cân, Hb 12,6 g/dL, không dùng NSAID; H. pylori đã điều trị và test hơi thở âm tính. Cha bà mất vì ung thư dạ dày. Bước tiếp theo?
++ Nội soi và sinh thiết lại đến khi lành :: Lấy mẫu lần đầu có thể bỏ sót ung thư; hết triệu chứng không loại trừ ác tính.
+- Ngưng theo dõi vì đã hết đau :: Ung thư dạ dày có thể giảm đau với PPI.
+- Uống PPI suốt đời thay cho nội soi kiểm tra :: Che dấu triệu chứng.
+- CEA mỗi 3 tháng :: Không dùng để loại trừ ung thư dạ dày.
+! Loét dạ dày chỉ yên tâm khi đã thấy nó lành.
+
+#ID gerd
+#GROUP tieuhoa
+#TITLE Bệnh trào ngược dạ dày – thực quản
+#PNT Điều trị Nội khoa, bài 26 (tr. 470–479); Triệu chứng & Bệnh học Tập 2, bài 43 (tr. 95–110)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 303–312
+#YDS Điều trị bệnh Nội khoa 2023, bài 9 (tr. 172–192); Chẩn đoán bệnh Nội khoa 2023, bài 13
+== OVERVIEW
+## Triệu chứng
+- Điển hình: **ợ nóng, ợ trớ**, tăng sau ăn no, khi nằm, cúi. Không điển hình: ho mạn, khàn tiếng, hen về đêm, đau ngực.
+- **Đau ngực: phải loại trừ bệnh mạch vành trước** khi gán cho trào ngược.
+- **Dấu báo động**: nuốt nghẹn, nuốt đau, sụt cân, thiếu máu, xuất huyết, nôn kéo dài.
+## Chẩn đoán
+- Triệu chứng điển hình, không báo động: **thử PPI 1 lần/ngày 8 tuần** (chẩn đoán kiêm điều trị).
+- **Nội soi khi**: dấu báo động, thất bại PPI, nhiều yếu tố nguy cơ Barrett (nam, > 50 tuổi, béo, hút thuốc, > 5 năm), hoặc ngưỡng tuổi VN. Nội soi có thể **bình thường** trong 60–70%.
+- **pH-trở kháng 24 giờ**: triệu chứng không điển hình, trước phẫu thuật, nội soi bình thường mà không đáp ứng.
+| Los Angeles | Tổn thương |
+| A | Vết trợt < 5 mm |
+| B | > 5 mm, không liên tiếp |
+| C | Nối qua ≥ 2 nếp, < 75% chu vi |
+| D | ≥ 75% chu vi |
+## Điều trị
+- **Lối sống**: giảm cân (mạnh nhất), không ăn trong 2–3 giờ trước ngủ, kê cao đầu giường 15–20 cm, nằm nghiêng trái, bỏ thuốc lá, tránh thức ăn gây triệu chứng.
+- **PPI** 1 lần/ngày, **uống 30–60 phút trước bữa sáng**, 8 tuần. Đáp ứng một phần: hỏi cách uống → tăng 2 lần/ngày hoặc đổi PPI. Ổn: giảm liều thấp nhất hoặc dùng khi cần.
+- **Duy trì PPI**: viêm thực quản LA C–D, Barrett, chít hẹp.
+- H2RA buổi tối cho triệu chứng đêm (lờn sau vài tuần). Alginate, antacid: dùng khi cần, an toàn cho thai phụ.
+- **Phẫu thuật tạo phình vị**: không dung nạp thuốc, ợ trớ nhiều, thoát vị hoành lớn; đo áp lực thực quản trước.
+## Biến chứng
+- Viêm thực quản, chít hẹp, **Barrett** (chuyển sản ruột → ung thư tuyến), hen, viêm thanh quản.
+| Barrett | Theo dõi |
+| Không loạn sản | Nội soi mỗi 3–5 năm |
+| Loạn sản độ thấp | Cắt đốt nội soi hoặc 6–12 tháng |
+| Loạn sản độ cao | **Cắt đốt nội soi** |
+## Bệnh thực quản khác cần phân biệt
+- **Nuốt nghẹn cả đặc lẫn lỏng ngay từ đầu** → rối loạn vận động: **achalasia** (hình mỏ chim, đo áp lực cơ thắt dưới không giãn), co thắt thực quản lan tỏa. **Nuốt nghẹn đặc rồi tới lỏng** → tắc cơ học: ung thư, hẹp, vòng Schatzki.
+- Viêm thực quản tăng bạch cầu ái toan: trẻ, cơ địa dị ứng, mắc nghẹn thức ăn, vòng nhẫn. HIV: Candida (mảng trắng), CMV (loét dọc), HSV (loét tròn nhỏ).
+>> PPI "**uống trước ăn sáng 30 phút**": hỏi câu này trước khi nói "kháng PPI".
+~~ PNT theo ACG 2022, thêm alginate và nhấn mạnh PPI dài hạn an toàn về xương, B12, thận. First Aid cảnh báo thêm C. difficile, viêm phổi, hạ magie khi PPI kéo dài.
+## Mới: sau 8 tuần PPI thì làm gì (Y Dược TP.HCM 2023)
+| Diễn tiến | Hướng đi |
+| Triệu chứng thưa, < 2 lần/tuần | Alginate hoặc antacid khi cần, chưa cần PPI hằng ngày |
+| Hết, tái phát **sau hơn 3 tháng** | Lặp lại một đợt PPI |
+| Hết, tái phát **trong 3 tháng** | Duy trì PPI liều thấp nhất còn hiệu quả |
+| Vẫn còn dù PPI × 2 đúng cách | Nội soi, rồi **đo pH – trở kháng** |
+- Nội soi lại khi: viêm thực quản **LA C–D** (xem đã lành và tìm Barrett), hoặc kháng PPI liều gấp đôi 4–8 tuần.
+- Yếu tố nguy cơ ở người Việt: nam, hút thuốc, **béo bụng** (dù BMI chưa cao), thoát vị hoành.
+== CORE
+- Đau ngực: tim trước, trào ngược sau.
+- Điển hình, không báo động: PPI 8 tuần, không cần nội soi.
+- PPI uống 30–60 phút trước ăn sáng.
+- Nội soi khi báo động, thất bại PPI, nguy cơ Barrett.
+- Lối sống: giảm cân, kê đầu giường, không ăn trước ngủ.
+- LA C–D, Barrett: PPI duy trì.
+- Barrett loạn sản cao: cắt đốt nội soi.
+- Nuốt nghẹn cả đặc và lỏng: vận động (achalasia). Đặc trước: cơ học.
+- pH-trở kháng: trước mổ hoặc nghi ngờ chẩn đoán.
+!! Bẫy thi: ợ nóng nhiều năm rồi hết hẳn mà nuốt nghẹn xuất hiện: không phải khỏi bệnh, mà có thể chít hẹp hoặc ung thư.
+== Q
+?P3
+Nữ 36 tuổi, BMI 29, ợ nóng 4 lần/tuần, tăng khi nằm sau ăn, 3 tháng. Không nuốt nghẹn, không sụt cân. ECG bình thường. Chị hay ăn khuya, uống 3 ly cà phê mỗi ngày, không hút thuốc. HA 126/78, khám bụng bình thường, Hb 13,2 g/dL; gia đình không ai bị ung thư dạ dày. Bước phù hợp nhất?
++ Omeprazole 8 tuần và giảm cân :: Triệu chứng điển hình không báo động: thử PPI vừa chẩn đoán vừa điều trị.
+- Đo pH 24 giờ ngay :: Dành cho trường hợp không rõ hoặc trước mổ.
+- Nội soi dạ dày mỗi năm :: Không có chỉ định.
+- Diệt HP theo kinh nghiệm, không xét nghiệm :: HP không gây trào ngược.
+! Ợ nóng điển hình = PPI 8 tuần.
+?P4
+Nam 49 tuổi, ợ nóng còn dù esomeprazole 40 mg 6 tuần. Anh uống cùng ly cà phê sau bữa trưa. Anh không nuốt nghẹn, không sụt cân, không dùng NSAID. BMI 26, HA 128/80, Hb 14,8 g/dL, ECG gắng sức bình thường. Nội soi năm ngoái: LA A. Bước tiếp theo?
++ Hướng dẫn uống trước bữa sáng 30–60 phút :: PPI chỉ khóa bơm đang hoạt động khi ăn; uống sai giờ là lý do thất bại hay gặp nhất.
+- Phẫu thuật tạo phình vị :: Chưa tối ưu thuốc.
+- Tăng gấp bốn liều PPI :: Không sửa được sai giờ.
+- Thêm metoclopramide dài ngày để tăng làm rỗng dạ dày :: Loạn vận động muộn, lợi ích ít.
+! "Kháng PPI" thường là "uống sai PPI".
+?P5
+Nam 62 tuổi, trào ngược 12 năm, béo, hút thuốc. Nội soi: đoạn niêm mạc hồng nhung 4 cm trên chỗ nối; sinh thiết: chuyển sản ruột, loạn sản độ cao (2 chuyên gia giải phẫu bệnh đồng ý), không ung thư. Ông không nuốt nghẹn, không sụt cân, BMI 31, HA 136/82, EF 60%. Tổn thương phẳng, không có nốt. Xử trí tốt nhất?
++ Điều trị cắt đốt nội soi và PPI lâu dài :: Barrett loạn sản độ cao có nguy cơ tiến triển ung thư tuyến cao; can thiệp nội soi thay cho cắt thực quản.
+- Nội soi lại sau 3–5 năm :: Khoảng cách cho Barrett không loạn sản.
+- Phẫu thuật tạo phình vị thay cho theo dõi :: Không loại bỏ nguy cơ ung thư.
+- Cắt thực quản toàn bộ :: Xâm lấn hơn cần thiết khi chưa có ung thư xâm lấn.
+! Loạn sản càng cao, đường dao càng gần.
+?P5
+Nam 34 tuổi, 2 năm nuốt nghẹn cả cơm lẫn nước, ợ thức ăn không chua về đêm, sụt 6 kg, ho đêm. Barium: thực quản giãn, đoạn cuối hẹp như mỏ chim. BMI 19, HA 112/70, phổi trong, Hb 13,4 g/dL, không hút thuốc. X-quang ngực có mức nước – hơi sau bóng tim. Bước tiếp theo để xác định và loại trừ ác tính?
++ Nội soi dạ dày rồi đo áp lực thực quản :: Achalasia; nội soi loại trừ giả achalasia do ung thư tâm vị, đo áp lực xác định cơ thắt dưới không giãn.
+- PPI liều gấp đôi 8 tuần :: Ợ không chua, nghẹn cả lỏng: không phải trào ngược.
+- Đo pH 24 giờ :: Không giúp chẩn đoán.
+- Tiêm botulinum cơ thắt dưới ngay, không cần nội soi :: Bỏ sót ung thư.
+! Nghẹn nước ngay từ đầu: rối loạn vận động.
+?P4
+Nữ 50 tuổi, đái tháo đường, THA, đau rát sau xương ức khi đi bộ lên dốc, đỡ khi nghỉ, uống thuốc dạ dày không đỡ. ECG lúc nghỉ bình thường. Mỗi cơn kéo dài 5 phút, kèm vã mồ hôi, không liên quan bữa ăn hay tư thế nằm. HA 148/88, mạch 82, LDL 156 mg/dL, HbA1c 8,3%. Bước ưu tiên?
++ Đánh giá bệnh mạch vành :: Đau liên quan gắng sức ở người nhiều nguy cơ: tim trước.
+- Nội soi dạ dày :: Chỉ sau khi loại trừ tim.
+- PPI gấp đôi thêm 8 tuần :: Trì hoãn chẩn đoán có thể gây tử vong.
+- Đo áp lực thực quản :: Không ưu tiên.
+! "Nóng rát" khi leo dốc là tim cho đến khi chứng minh khác.
+?E1.3T
+Dấu hiệu nào yêu cầu nội soi ngay ở người có ợ nóng?
++ Nuốt nghẹn tiến triển :: Dấu báo động gợi ý hẹp hoặc ung thư.
+- Ợ nóng ban đêm :: Triệu chứng thường gặp.
+- Ho khan nhẹ sau ăn :: Không phải dấu báo động đơn độc.
+- Đỡ khi dùng antacid :: Ủng hộ trào ngược.
+! Nuốt nghẹn, sụt cân, thiếu máu, xuất huyết: nội soi.
+?E2.4
+Nam 27 tuổi, hen, viêm da cơ địa, 2 lần thịt mắc trong thực quản. Nội soi: vòng nhẫn, rãnh dọc, sinh thiết > 40 bạch cầu ái toan/vi trường. Anh không sụt cân, HA 118/72, ái toan máu 620/µL; ống soi qua thực quản dễ dàng, không có chỗ hẹp. Không đáp ứng đủ với PPI 8 tuần. Điều trị tiếp?
++ Budesonide nuốt tại chỗ :: Viêm thực quản tăng bạch cầu ái toan; steroid nuốt giảm viêm niêm mạc. Chế độ ăn loại trừ là lựa chọn khác.
+- Prednisone 60 mg suốt đời :: Tác dụng toàn thân nặng, không cần.
+- Fluconazole :: Dành cho Candida.
+- Nong thực quản ngay lần đầu :: Chỉ khi hẹp nhiều, phối hợp thuốc.
+! Dị ứng + mắc nghẹn + vòng nhẫn: ái toan.
+?E3.4
+Nam 40 tuổi, HIV CD4 38, nuốt đau dữ 5 ngày, miệng có mảng trắng cạo ra được. Anh chưa dùng thuốc kháng HIV, sụt 4 kg, nhiệt độ 37,4°C, còn uống được nước. Không loét môi, không ban da; men gan và QTc bình thường. Điều trị ban đầu?
++ Fluconazole uống 14–21 ngày :: Nấm miệng kèm nuốt đau: viêm thực quản do Candida, điều trị thử được; không đỡ sau 72 giờ thì nội soi.
+- Ganciclovir :: Dành cho CMV đã chứng minh.
+- Nội soi sinh thiết trước khi điều trị :: Chỉ khi không đáp ứng.
+- PPI liều cao :: Không điều trị nấm.
+! Mảng trắng + nuốt đau: thử fluconazole trước.
+?E4.4
+Thai phụ 26 tuổi, thai 20 tuần, ợ nóng tăng sau khi thay đổi lối sống. Chị đã chia nhỏ bữa ăn và kê cao đầu giường 3 tuần. HA 108/68, không nuốt nghẹn, không nôn máu, tăng cân đúng chuẩn, Hb 11,8 g/dL. Thuốc thêm phù hợp nhất đầu tiên?
++ Alginate hoặc antacid chứa canxi :: Hầu như không hấp thu, an toàn trong thai kỳ; tiếp theo có thể H2RA, PPI.
+- Misoprostol :: Gây sẩy thai, chống chỉ định.
+- Bismuth subsalicylate liều cao :: Salicylate không khuyến cáo trong thai kỳ.
+- Phẫu thuật tạo phình vị :: Không cần.
+! Thai kỳ: lối sống → alginate/antacid → H2RA/PPI.
+
+#ID tieuchay
+#GROUP tieuhoa
+#TITLE Viêm dạ dày – ruột cấp và tiêu chảy cấp
+#PNT Điều trị Nội khoa, bài 27 (tr. 480–488)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 324–332
+== OVERVIEW
+## Định nghĩa và phân loại
+- Tiêu chảy: ≥ 3 lần phân lỏng/ngày. **Cấp < 14 ngày**, kéo dài 14–30 ngày, mạn > 4 tuần. Đa số do **virus**, tự khỏi.
+| | Không viêm (ruột non) | Có viêm (đại tràng) |
+| Phân | Nhiều nước, ít lần hơn | Ít, nhiều lần, **nhầy máu, mót rặn** |
+| Sốt | Nhẹ hoặc không | Có |
+| Bạch cầu trong phân | (–) | (+) |
+| Tác nhân | Virus, ETEC, **tả**, Giardia, độc tố | **Shigella, Salmonella, Campylobacter**, EIEC, EHEC, C. difficile, amip |
+## Gợi ý tác nhân từ bệnh sử
+| Bối cảnh | Tác nhân |
+| Nôn 1–6 giờ sau ăn, cơm chiên, bánh kem | Độc tố S. aureus, B. cereus |
+| Phân nước như nước vo gạo, mất nước nặng | **Vibrio cholerae** |
+| Thịt bò tái, phân máu, **không sốt** | **EHEC O157:H7** |
+| Gà, trứng, bò sát | Salmonella |
+| Gà, sau đó yếu chi (Guillain-Barré) | **Campylobacter** |
+| Hải sản sống, bệnh gan | Vibrio vulnificus |
+| Vừa dùng kháng sinh, nằm viện | **C. difficile** |
+| Uống nước suối, phân mỡ, đầy hơi | Giardia |
+| Lỵ kéo dài, đau hạ sườn phải, sốt | Entamoeba → áp-xe gan |
+## Đánh giá – mất nước quyết định
+- Nhẹ: khát. Vừa: mạch nhanh, da khô, tiểu ít. Nặng: tụt huyết áp, lơ mơ, chi lạnh.
+- **Xét nghiệm phân khi**: máu, sốt > 38,5°C, mất nước nặng, > 7 ngày, suy giảm miễn dịch, ≥ 65 tuổi, dịch, dùng kháng sinh gần đây.
+## Điều trị
+- **Bù nước: ORS** cho nhẹ–vừa. Nặng: **Ringer lactate** tĩnh mạch.
+- **Loperamide** được dùng ở tiêu chảy nước, không sốt, không máu. **Cấm khi sốt cao, phân máu, C. difficile**.
+- Kháng sinh kinh nghiệm chỉ khi: sốt cao + lỵ, nặng, suy giảm miễn dịch: **azithromycin** (Campylobacter ở châu Á kháng quinolone), ciprofloxacin.
+- ==EHEC: không kháng sinh, không loperamide== (nguy cơ **hội chứng tán huyết ure máu cao**: thiếu máu tán huyết, giảm tiểu cầu, suy thận).
+- Tả: bù dịch + doxycycline/azithromycin.
+- **C. difficile**: phân GDH + độc tố. **Vancomycin uống 125 mg × 4 hoặc fidaxomicin 10 ngày**; tối cấp: vancomycin uống liều cao + metronidazole tĩnh mạch, hội chẩn ngoại. Ngưng kháng sinh gây bệnh, rửa tay **xà phòng**.
+- Giardia: tinidazole/metronidazole. Amip: metronidazole rồi **paromomycin** diệt bào nang.
+>> "**Nước thì bù, máu thì tìm, O157 thì đừng.**"
+~~ PNT tập trung cơ chế xâm lấn/độc tố và dùng bạch cầu trong phân; First Aid và IDSA 2017 ưu tiên xét nghiệm PCR phân, và nhấn mạnh azithromycin thay quinolone ở Đông Nam Á.
+== CORE
+- Virus là nguyên nhân hàng đầu; bù nước là điều trị chính.
+- Phân máu, sốt, mót rặn: đại tràng, xét nghiệm phân.
+- Mất nước nhẹ–vừa: ORS. Nặng: Ringer lactate.
+- EHEC: phân máu không sốt → **không kháng sinh, không loperamide** → theo dõi HUS.
+- Sau kháng sinh: C. difficile → **vancomycin uống**.
+- Nôn trong 6 giờ sau ăn: độc tố.
+- Campylobacter → Guillain-Barré.
+- Lỵ nặng: azithromycin.
+- Amip gan: metronidazole + paromomycin, thường không cần chọc.
+!! Bẫy thi: vancomycin TĨNH MẠCH không trị được C. difficile vì không vào lòng ruột.
+== Q
+?P3
+Nam 23 tuổi, 3 giờ sau khi ăn bánh kem tiệc cưới: nôn nhiều, tiêu lỏng 2 lần, đau quặn. 37,2°C, mạch 92, HA 112/70. Nhiều người cùng bị. Phân không máu, bụng mềm, môi hơi khô, mắt không trũng, vẫn tiểu được. Anh khỏe mạnh, không đi du lịch, không dùng thuốc gì. Xử trí?
++ Bù ORS, chống nôn, không cần kháng sinh :: Độc tố tụ cầu có sẵn trong thức ăn, khởi phát < 6 giờ, tự hết trong 24 giờ.
+- Ciprofloxacin 5 ngày :: Kháng sinh không trung hòa được độc tố.
+- Loperamide liều cao để giữ độc tố :: Không cần, có hại khi dùng sai.
+- Nội soi dạ dày cấp cứu :: Không chỉ định.
+! Càng sớm sau ăn, càng là độc tố.
+?P4
+Nữ 68 tuổi, sau 9 ngày ceftriaxone vì viêm phổi, tiêu nước 10 lần/ngày, đau bụng, 38,4°C. Bạch cầu 19 G/L, creatinine 1,1. Xét nghiệm phân: độc tố C. difficile (+). HA 116/70, mạch 102, bụng chướng nhẹ, không phản ứng thành bụng, K 3,3 mmol/L. Bà đang dùng omeprazole; đây là lần mắc đầu tiên. Điều trị phù hợp?
++ Vancomycin uống 125 mg × 4 lần/ngày :: Viêm đại tràng do C. difficile; fidaxomicin là lựa chọn thay thế, ít tái phát hơn. Ngưng ceftriaxone nếu được.
+- Vancomycin tĩnh mạch 1 g × 2 lần/ngày :: Không đạt nồng độ trong lòng ruột.
+- Loperamide và ciprofloxacin :: Giảm nhu động gây phình đại tràng nhiễm độc; ciprofloxacin là nguy cơ.
+- Chỉ probiotic :: Không điều trị được.
+! C. diff: vancomycin phải uống.
+?P5
+Bé gái 6 tuổi, ăn hamburger tái, tiêu máu 4 ngày, không sốt. Nay xanh, tiểu ít. Hb 7,6, tiểu cầu 48 G/L, creatinine 3,1, mảnh vỡ hồng cầu trên phết. HA 118/78, mạch 124, phù nhẹ mi mắt, chấm xuất huyết ở chân. Coombs âm tính, PT và aPTT bình thường, LDH 1.480 U/L. Điều nào làm bệnh nặng thêm nếu đã dùng?
++ Kháng sinh :: HUS do EHEC: kháng sinh có thể tăng giải phóng độc tố Shiga; điều trị là hỗ trợ và lọc máu khi cần.
+- ORS :: Bù nước là cần thiết, cẩn thận khi suy thận.
+- Lọc máu :: Điều trị hỗ trợ có thể cứu sống.
+- Theo dõi tiểu cầu :: Cần thiết.
+! Máu trong phân mà KHÔNG sốt: nghĩ O157, đừng vội kháng sinh.
+?P5
+Nam 38 tuổi, công nhân, 6 tuần sau du lịch: sốt 39°C, đau hạ sườn phải lan vai phải, ấn kẽ sườn đau. Siêu âm: ổ 7 cm thùy phải bờ rõ. Huyết thanh Entamoeba histolytica dương tính cao. Cấy máu âm. HA 118/72, mạch 104, gan to và đau, không vàng da. Bạch cầu 14 G/L, ALP tăng nhẹ, vòm hoành phải nhô cao trên X-quang. Điều trị đúng?
++ Metronidazole 7–10 ngày rồi paromomycin :: Áp-xe gan amip; sau đó diệt bào nang ruột để ngừa tái phát và lây lan.
+- Mổ dẫn lưu mở ngay :: Đa số khỏi bằng thuốc; chọc khi > 10 cm, dọa vỡ, không đáp ứng.
+- Ceftriaxone + metronidazole 6 tuần :: Phù hợp áp-xe do vi khuẩn (nhiều ổ, cấy máu dương).
+- Praziquantel :: Dành cho sán lá.
+! Áp-xe gan đơn độc + huyết thanh amip: metronidazole + paromomycin.
+?P4
+Nam 41 tuổi, tiêu phân nước như nước vo gạo 25 lần trong 12 giờ. Mắt trũng, chi lạnh, HA 76/40, mạch 138, lơ mơ, K 3,0. Không sốt, bụng mềm, không đau, mạch quay khó bắt, 6 giờ chưa tiểu. Glucose 78 mg/dL, HCO3 10 mmol/L, creatinine 2,2 mg/dL. Vùng đang có dịch. Ưu tiên?
++ Ringer lactate truyền nhanh, sau đó doxycycline :: Tả thể nặng mất hơn 10% trọng lượng; bù dịch là cứu sống, kháng sinh rút ngắn thời gian. Khi tỉnh và ổn thì chuyển ORS.
+- Doxycycline trước, dịch sau :: Tử vong do mất nước.
+- ORS đơn thuần qua sonde dạ dày vì ORS luôn đủ :: Lơ mơ, sốc phải truyền tĩnh mạch.
+- Loperamide :: Không giảm tiết dịch do độc tố, có hại.
+! Tả giết người bằng mất nước, không bằng nhiễm trùng.
+?E1.3T
+Thuốc nào CHỐNG CHỈ ĐỊNH trong tiêu chảy máu kèm sốt cao?
++ Loperamide :: Giảm nhu động giữ lại vi khuẩn, độc tố, nguy cơ phình đại tràng.
+- ORS :: Điều trị nền.
+- Azithromycin :: Lựa chọn khi có chỉ định.
+- Paracetamol :: Hạ sốt được.
+! Lỵ + loperamide = không.
+?E2.4
+Nam 31 tuổi, 12 ngày sau khi tiêu chảy do ăn gà nướng tái, yếu hai chân tăng dần lên, mất phản xạ gân gối, tê ngón. Không sốt, không rối loạn cơ tròn, HA dao động quanh 148/86, mạch 104. Dịch não tủy: protein 96 mg/dL, 3 tế bào/mm³. Tác nhân gây tiêu chảy khả dĩ nhất?
++ Campylobacter jejuni :: Tác nhân thường gặp nhất đi trước hội chứng Guillain-Barré do bắt chước phân tử.
+- Rotavirus :: Trẻ nhỏ, không liên quan mạnh.
+- Bacillus cereus sinh độc tố :: Độc tố, không gây tự miễn.
+- Giardia lamblia :: Tiêu chảy mỡ kéo dài.
+! Gà tái → tiêu chảy → liệt lên dần.
+?E3.4
+Nam 35 tuổi, Malaysia về, sốt 39,4°C, tiêu nhầy máu, mót rặn 8 lần/ngày 2 ngày. HA 114/72. Mạch 104, đau quặn hố chậu trái, không phản ứng thành bụng. Soi phân: nhiều bạch cầu và hồng cầu, không thấy amip. Creatinine 1,0 mg/dL, không dị ứng thuốc. Kháng sinh kinh nghiệm phù hợp nhất ở Đông Nam Á?
++ Azithromycin :: Campylobacter và Shigella ở châu Á kháng fluoroquinolone cao.
+- Ciprofloxacin :: Kháng cao trong khu vực.
+- Amoxicillin :: Kháng cao ở Shigella, Salmonella.
+- Vancomycin uống :: Chỉ cho C. difficile.
+! Du lịch châu Á + lỵ: azithromycin.
+?E4.4
+Nam 29 tuổi, leo núi uống nước suối, 3 tuần tiêu phân mỡ hôi, đầy hơi, sụt 3 kg, không sốt, không máu. Bạn cùng đoàn cũng bị. HA 118/74, bụng chướng nhẹ. Công thức máu và TSH bình thường, anti-tTG âm tính, soi phân không có bạch cầu. Chẩn đoán và điều trị?
++ Giardia; tinidazole hoặc metronidazole :: Ruột non, kém hấp thu, không viêm; tìm kháng nguyên trong phân.
+- Shigella; azithromycin :: Gây lỵ, sốt.
+- Hội chứng ruột kích thích; loperamide :: Có sụt cân, phân mỡ.
+- Bệnh celiac; chế độ không gluten suốt đời :: Bối cảnh phơi nhiễm gợi ý Giardia.
+! Nước suối + phân mỡ + đầy hơi: Giardia.
+
+#ID ibsibd
+#GROUP tieuhoa
+#TITLE Hội chứng ruột kích thích và bệnh viêm ruột mạn
+#PNT Điều trị Nội khoa, bài 28 (tr. 489–498); Triệu chứng & Bệnh học Tập 2, bài 44 (tr. 111–141)
+#FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 343–355
+== OVERVIEW
+## Ruột kích thích (IBS) – chẩn đoán dương tính theo Rome IV
+- **Đau bụng tái phát ≥ 1 ngày/tuần trong 3 tháng gần đây** (khởi phát ≥ 6 tháng) + **≥ 2/3**: liên quan đi cầu; đổi số lần đi cầu; đổi hình dạng phân.
+- Phân nhóm: táo bón (IBS-C), tiêu chảy (IBS-D), hỗn hợp.
+- **Dấu báo động** (phải nội soi): ≥ 45–50 tuổi mới khởi phát, máu trong phân, sụt cân, thiếu máu, **triệu chứng đánh thức ban đêm**, sốt, gia đình ung thư đại tràng/IBD, khối bụng.
+- Xét nghiệm tối thiểu: công thức máu, CRP hoặc **calprotectin phân**, TSH; tiêu chảy: huyết thanh celiac. PNT yêu cầu thêm máu ẩn, ký sinh trùng phân, khảo sát đại tràng.
+| Thể | Điều trị |
+| Mọi thể | Giải thích, tập thể dục, **chế độ ít FODMAP**, chất xơ hòa tan (psyllium), bạc hà |
+| Đau | Chống co thắt, **amitriptyline liều thấp** (tiêu chảy) |
+| Tiêu chảy | Loperamide, **rifaximin**, eluxadoline |
+| Táo bón | PEG, **linaclotide**, lubiprostone |
+| Trầm cảm, lo âu | SSRI, liệu pháp hành vi |
+## Bệnh viêm ruột (IBD)
+| | Viêm loét đại tràng | Crohn |
+| Vị trí | Trực tràng lên **liên tục**, chỉ đại tràng | **Miệng đến hậu môn**, hay hồi tràng cuối, **ngắt quãng** |
+| Độ sâu | Niêm mạc | **Xuyên thành** |
+| Triệu chứng | **Tiêu máu nhầy**, mót rặn | Đau hố chậu phải, tiêu chảy, sụt cân, rò, áp-xe quanh hậu môn |
+| Mô học | Áp-xe hốc tuyến | **U hạt không bã đậu** |
+| Biến chứng | **Phình đại tràng nhiễm độc, ung thư** | Rò, hẹp, thiếu B12, sỏi mật, sỏi thận oxalat |
+| Huyết thanh | p-ANCA | ASCA |
+| Thuốc lá | Giảm triệu chứng | **Làm nặng** |
+- Ngoài ruột: viêm khớp, hồng ban nút, viêm mống mắt, **viêm đường mật xơ hóa nguyên phát (UC)**, viêm cột sống dính khớp.
+- **Nặng (Truelove-Witts)**: ≥ 6 lần phân máu/ngày + ≥ 1: mạch > 90, sốt > 37,8°C, Hb < 10,5, VS > 30.
+## Điều trị IBD
+- UC nhẹ–vừa: **mesalamine** (đặt/uống). Vừa–nặng: corticoid tạo lui bệnh, duy trì azathioprine, anti-TNF, vedolizumab, ức chế JAK.
+- UC cấp nặng: nhập viện, **methylprednisolone tĩnh mạch**, loại trừ C. difficile và **CMV**, dự phòng huyết khối, tránh opioid/kháng cholinergic. Ngày 3 không đáp ứng: **infliximab hoặc cyclosporine**, hoặc cắt đại tràng.
+- Crohn: budesonide (hồi manh tràng), corticoid, **anti-TNF ± azathioprine**; rò: kháng sinh + dẫn lưu + anti-TNF. Bỏ thuốc lá. Mổ không chữa khỏi.
+- Trước anti-TNF: tầm soát **lao tiềm ẩn, HBV**.
+- Ung thư đại tràng: nội soi tầm soát từ **8 năm** sau chẩn đoán; có viêm đường mật xơ hóa: ngay và mỗi năm.
+>> IBS **không bao giờ**: sụt cân, máu, sốt, thức giấc vì đau.
+~~ PNT có bài riêng về IBS, IBD nằm trong bài bệnh đại tràng Tập 2. First Aid xếp cả hai cạnh nhau, thi rất hay bắt phân biệt. Ở Việt Nam luôn phân biệt Crohn với **lao ruột** (u hạt bã đậu).
+== CORE
+- IBS Rome IV: đau ≥ 1 ngày/tuần + 2/3 (đi cầu, số lần, hình dạng).
+- Dấu báo động: không phải IBS cho đến khi soi.
+- IBS: FODMAP thấp, psyllium; tiêu chảy: rifaximin; táo bón: linaclotide.
+- UC: liên tục từ trực tràng, niêm mạc, tiêu máu. Crohn: ngắt quãng, xuyên thành, rò, u hạt.
+- UC nặng: methylprednisolone tĩnh mạch; ngày 3 đánh giá → infliximab.
+- Trước anti-TNF: lao và HBV.
+- Tầm soát ung thư: từ năm thứ 8; PSC: ngay.
+- Thuốc lá làm nặng Crohn.
+- Lao ruột giống Crohn: u hạt bã đậu.
+!! Bẫy thi: viêm loét đại tràng nặng, bụng căng, đại tràng 7 cm trên X-quang: phình đại tràng nhiễm độc. Không loperamide, không nội soi, gọi ngoại.
+== Q
+?P3
+Nữ 28 tuổi, 8 tháng đau quặn bụng dưới 2 ngày/tuần, đỡ sau đi cầu, phân lỏng 4 lần/ngày khi đau. Không sụt cân, không máu, không thức giấc. Công thức máu, CRP, TSH, calprotectin bình thường. Đau tăng vào những tuần thi cử. BMI 21, HA 112/70, bụng mềm. Anti-tTG âm tính; gia đình không ai bị viêm ruột hay ung thư ruột. Hướng xử trí?
++ Ruột kích thích thể tiêu chảy; ăn ít FODMAP :: Đủ Rome IV, không báo động, xét nghiệm viêm âm tính. Giải thích rõ về bệnh là một phần điều trị.
+- Nội soi đại tràng ngay :: Không báo động, < 45 tuổi.
+- Viêm loét đại tràng giai đoạn sớm; prednisone thử 2 tuần :: Calprotectin bình thường, không máu.
+- CT bụng toàn thân mỗi 6 tháng :: Không có lợi.
+! IBS là chẩn đoán có tiêu chuẩn, không phải chẩn đoán "không tìm ra gì".
+?P4
+Nam 27 tuổi, tiêu chảy, đau hố chậu phải, sụt 7 kg trong 5 tháng, rò cạnh hậu môn. Nội soi: loét sâu ngắt quãng, trực tràng bình thường, hồi tràng cuối "đá lát"; sinh thiết: u hạt không bã đậu. Quantiferon âm, HBsAg âm. Hút thuốc. Điều trị tạo và duy trì lui bệnh phù hợp nhất?
++ Kháng TNF kèm dẫn lưu rò, và cai thuốc lá :: Crohn có rò là thể phức tạp: anti-TNF sớm; thuốc lá làm nặng và tăng tái phát.
+- Mesalamine đặt trực tràng đơn thuần :: Dùng cho viêm loét đại tràng, trực tràng bệnh nhân bình thường.
+- Prednisone suốt đời :: Corticoid không dùng duy trì.
+- Cắt đoạn hồi tràng chữa khỏi hẳn :: Phẫu thuật không chữa khỏi, tái phát cao.
+! Rò quanh hậu môn: Crohn và anti-TNF.
+?P5
+Nữ 33 tuổi, viêm loét đại tràng, 12 lần phân máu/ngày, 38,6°C, mạch 118, Hb 9,8, CRP 142. Methylprednisolone 60 mg/ngày ngày 3: còn 10 lần, CRP 128. C. difficile âm. X-quang bụng bình thường. HA 104/66, bụng mềm, albumin 2,6 g/dL, K 3,6 mmol/L. Soi trực tràng: loét sâu, sinh thiết không có CMV; tầm soát lao và viêm gan B đều âm tính. Quyết định đúng?
++ Infliximab hoặc cyclosporine cứu vãn :: Không đáp ứng corticoid ngày 3; > 8 lần hoặc CRP > 45 dự báo thất bại; không trì hoãn thêm. Chuẩn bị khả năng cắt đại tràng.
+- Đợi đủ 10 ngày corticoid tĩnh mạch rồi đánh giá :: Tăng biến chứng và tử vong.
+- Tăng mesalamine lên 4,8 g :: Không đủ trong bệnh nặng.
+- Loperamide để giảm số lần đi cầu :: Nguy cơ phình đại tràng nhiễm độc.
+! Ngày 3 là ngày quyết định.
+?P5
+Nam 25 tuổi, viêm loét đại tràng nặng, bụng căng, đau, 39,2°C, mạch 134, lơ mơ. X-quang: đại tràng ngang 7,5 cm, mất nếp. HA 88/52, bạch cầu 22 G/L, Hb 8,9 g/dL, K 2,9 mmol/L, lactate 3,4 mmol/L. Mất nhu động ruột, không có hơi tự do dưới hoành. Đang ondansetron, morphine. Xử trí ngay?
++ Hồi sức, kháng sinh, corticoid, hội chẩn mổ :: Phình đại tràng nhiễm độc (> 6 cm + toàn thân nặng); nguy cơ thủng. Ngưng morphine và mọi thuốc giảm nhu động; mổ nếu không cải thiện trong 24–72 giờ.
+- Nội soi đại tràng toàn bộ để đánh giá mức độ và giải áp :: Nguy cơ thủng.
+- Thụt barium :: Nguy cơ thủng.
+- Loperamide và cho về :: Làm nặng.
+! > 6 cm + độc = ngoại khoa phải có mặt.
+?P4
+Nữ 40 tuổi, tiêu chảy, đau hố chậu phải 4 tháng, sốt chiều, ra mồ hôi đêm, từng lao phổi. Nội soi: loét ngang hồi manh tràng, van hồi manh hở rộng; sinh thiết: u hạt bã đậu, nhuộm kháng acid âm. BMI 17,8, HA 104/66, sờ thấy khối ở hố chậu phải. Hb 9,8 g/dL, CRP 46 mg/L, IGRA dương tính, HIV âm tính; X-quang ngực có xơ sẹo đỉnh phải. Bước đúng nhất?
++ Thuốc lao và đánh giá đáp ứng :: U hạt bã đậu, loét ngang, van hở, tiền sử lao: lao ruột; dùng ức chế miễn dịch sẽ làm lao lan tỏa.
+- Infliximab vì chẩn đoán Crohn hồi tràng :: Nguy cơ lao tiến triển.
+- Prednisone 60 mg thử :: Tương tự.
+- Ceftriaxone 5 ngày :: Không phù hợp.
+! Trước khi gọi là Crohn ở Việt Nam: loại lao.
+?E1.3T
+Đặc điểm nào ủng hộ viêm loét đại tràng hơn Crohn?
++ Liên tục từ trực tràng đi lên :: Crohn ngắt quãng và có thể chừa trực tràng.
+- Rò bàng quang-ruột :: Crohn, xuyên thành.
+- Loét ở hồi tràng và miệng :: Crohn.
+- U hạt không bã đậu trên sinh thiết :: Crohn.
+! UC: liên tục, nông, trực tràng, chảy máu.
+?E2.4
+Nam 31 tuổi, viêm loét đại tràng, ngứa, phosphatase kiềm 480, bilirubin 2,1. MRCP: ống mật hẹp và giãn xen kẽ như chuỗi hạt. Viêm toàn bộ đại tràng được chẩn đoán năm ngoái, nay lui bệnh với mesalamine. Không sốt, không sụt cân, ALT 62 U/L, INR 1,0. Kế hoạch tầm soát ung thư đại tràng?
++ Nội soi đại tràng ngay rồi mỗi năm :: Viêm đường mật xơ hóa nguyên phát làm tăng rất cao nguy cơ ung thư đại tràng và đường mật.
+- Bắt đầu sau 8 năm mắc bệnh, mỗi 2 năm :: Áp dụng khi không có viêm đường mật xơ hóa.
+- Bắt đầu lúc 45 tuổi :: Dành cho dân số chung.
+- Không cần nếu đã lui bệnh :: Vẫn cần.
+! UC + "chuỗi hạt" = soi mỗi năm.
+?E3.4
+Nữ 55 tuổi, tiêu chảy mới xuất hiện 3 tháng, bác sĩ nói "ruột kích thích". Đêm thức dậy đi cầu, sụt 4 kg, Hb 10,4. Bà không dùng nhuận trường hay metformin, không đi du lịch. HA 118/70, TSH bình thường, CRP 22 mg/L, calprotectin phân 480 µg/g. Anh trai bị ung thư đại tràng. Đánh giá phù hợp?
++ Nội soi đại tràng có sinh thiết :: Nhiều dấu báo động: tuổi, thức giấc, sụt cân, thiếu máu; sinh thiết còn tìm viêm đại tràng vi thể.
+- Thử rifaximin 14 ngày :: Bỏ sót ung thư hoặc viêm ruột.
+- Chế độ ít FODMAP 6 tuần :: Không giải thích được báo động.
+- Trấn an và tái khám sau 1 năm :: Nguy hiểm.
+! IBS không đánh thức người bệnh lúc nửa đêm.
+?E4.4
+Nam 38 tuổi, Crohn hồi tràng, chuẩn bị dùng adalimumab. Ông vẫn đau bụng, tiêu lỏng 5 lần/ngày dù đã dùng budesonide và azathioprine. HA 116/70, không sốt, CRP 34 mg/L, EF 60%. Người mẹ sống cùng nhà ho kéo dài. Xét nghiệm nào bắt buộc trước?
++ Tầm soát lao và viêm gan B :: Anti-TNF làm tái hoạt lao tiềm ẩn và viêm gan B.
+- ANA mỗi tháng :: Không bắt buộc trước điều trị.
+- Nội soi thực quản :: Không liên quan.
+- Xét nghiệm gen NUDT15 và TPMT :: Trước azathioprine, không phải adalimumab.
+! Anti-TNF: lao và viêm gan B.
+?E3.3T
+Biện pháp đầu tay cho IBS thể táo bón còn triệu chứng sau PEG?
++ Linaclotide :: Tăng tiết dịch ruột và giảm đau bụng.
+- Loperamide :: Dùng cho thể tiêu chảy.
+- Rifaximin :: Dùng cho thể tiêu chảy.
+- Prednisone :: Không có vai trò.
+! PEG giúp phân mềm nhưng ít giảm đau; linaclotide giúp cả hai.
+
+#ID daubung
+#GROUP tieuhoa
+#TITLE Đau bụng cấp
+#PNT Điều trị Nội khoa, bài 29 (tr. 499–510); Triệu chứng & Bệnh học Tập 2, bài 40 (tr. 57–69)
+#FA Step 2 CK 11e, chương Gastrointestinal và Surgery, PDF tr. 303–390
+== OVERVIEW
+## Ba kiểu đau
+- **Đau tạng**: mơ hồ, đường giữa, quặn, kèm nôn, vã mồ hôi. **Đau thành**: khu trú rõ, tăng khi cử động, đề kháng. **Đau quy chiếu**: xa tạng (túi mật → vai phải; tụy → lưng; tim → thượng vị).
+- Viêm ruột thừa: quanh rốn (tạng) → hố chậu phải (thành).
+## Việc phải làm trước
+- Sinh hiệu, **dấu viêm phúc mạc** (đề kháng, cảm ứng, bụng gồng). Phụ nữ tuổi sinh đẻ: **β-hCG**. Đau thượng vị > 40 tuổi, đái tháo đường: **ECG**.
+- Cho **giảm đau sớm**, không làm mất chẩn đoán. Công thức máu, CRP, lipase, men gan, ure, creatinine, glucose, nước tiểu.
+## Vị trí – chẩn đoán
+| Vị trí | Nghĩ đến |
+| Thượng vị | Loét, viêm tụy, **nhồi máu cơ tim**, viêm túi mật sớm |
+| Hông phải trên | **Viêm túi mật**, sỏi mật, viêm đường mật, áp-xe gan, viêm đáy phổi |
+| Hông trái trên | Lách, viêm tụy đuôi, viêm đáy phổi trái |
+| Hố chậu phải | **Viêm ruột thừa**, Crohn, viêm túi thừa Meckel, lao, thai ngoài tử cung |
+| Hố chậu trái | **Viêm túi thừa**, xoắn buồng trứng, thai ngoài tử cung |
+| Hông lưng | Sỏi niệu, viêm đài bể thận, **vỡ phình động mạch chủ** |
+| Lan tỏa | Thủng, tắc ruột, **thiếu máu mạc treo**, viêm phúc mạc, DKA, suy thượng thận |
+## Bốn cấp cứu không được bỏ sót
+- **Thủng tạng rỗng**: đau đột ngột, bụng gỗ, liềm hơi.
+- **Vỡ phình động mạch chủ bụng**: > 60 tuổi, hút thuốc, đau lưng/hông + tụt huyết áp + khối đập: không ổn định → **vào phòng mổ/siêu âm tại giường, không CT**.
+- **Thiếu máu mạc treo cấp**: rung nhĩ, **đau dữ hơn dấu hiệu khám**, lactate tăng → **CT mạch máu**, heparin, tái thông.
+- **Thai ngoài tử cung vỡ**: trễ kinh, tụt huyết áp, β-hCG (+).
+## Viêm túi mật và đường mật
+| | Cơn đau sỏi mật | Viêm túi mật cấp | Viêm đường mật cấp |
+| Thời gian | < 6 giờ | > 6 giờ | |
+| Sốt | Không | Có | Có |
+| Vàng da | Không | Hiếm | **Có** (Charcot) |
+| Khám | Bình thường | **Murphy (+)** | Đau hạ sườn phải; Reynolds: + sốc + lú lẫn |
+| Xử trí | Cắt túi mật chương trình | Kháng sinh + **cắt túi mật ≤ 72 giờ** | Kháng sinh + **ERCP ≤ 24 giờ** |
+## Áp-xe gan
+- Sốt, đau hạ sườn phải, gan to đau. Vi khuẩn (**Klebsiella** ở Việt Nam, đái tháo đường): nhiều ổ, cấy máu dương: kháng sinh + **dẫn lưu qua da** (> 3–5 cm). Amip: một ổ thùy phải, huyết thanh: metronidazole. Biến chứng: vỡ vào phổi, màng tim, phúc mạc.
+>> "**Tim – Thai – Mạch – Thủng**": bốn thứ phải loại trừ trước khi viết "đau dạ dày".
+~~ PNT trình bày theo cơ chế đau và sơ đồ tiếp cận; áp-xe gan có bài riêng ở Tập 2. First Aid chia theo từng tạng trong chương tiêu hóa và ngoại khoa.
+== CORE
+- Đau tạng mơ hồ giữa bụng; đau thành khu trú, có đề kháng.
+- Phụ nữ tuổi sinh đẻ: β-hCG. Đau thượng vị > 40: ECG.
+- Đau > khám + rung nhĩ + lactate = thiếu máu mạc treo → CT mạch.
+- Đau lưng + tụt áp + khối đập = vỡ phình động mạch chủ → mổ, không CT.
+- Murphy + sốt = viêm túi mật → cắt túi mật ≤ 72 giờ.
+- Charcot (đau, sốt, vàng da) → ERCP ≤ 24 giờ.
+- Viêm túi thừa: hố chậu trái + sốt → CT.
+- Áp-xe gan Klebsiella: dẫn lưu + kháng sinh; amip: metronidazole.
+- DKA, suy thượng thận, bệnh porphyrin cũng gây đau bụng.
+!! Bẫy thi: người già, đang uống corticoid: viêm phúc mạc có thể không đề kháng, không sốt. CT sớm.
+== Q
+?P3
+Nữ 27 tuổi, đau hố chậu phải 6 giờ, chóng mặt, trễ kinh 2 tuần. HA 92/58, mạch 118, bụng đề kháng nhẹ. Chị ra ít huyết âm đạo màu nâu, đau lan lên vai phải khi nằm. Nhiệt độ 37,2°C, Hb 9,8 g/dL, đã đặt hai đường truyền lớn. Xét nghiệm cần có kết quả đầu tiên?
++ β-hCG :: Nghi thai ngoài tử cung vỡ; quyết định siêu âm, hội chẩn phụ khoa ngay.
+- CT bụng cản quang :: Chỉ sau khi loại trừ thai và ổn định.
+- Lipase :: Không ưu tiên.
+- Nội soi đại tràng :: Không phù hợp.
+! Nữ tuổi sinh đẻ + đau bụng: thử thai.
+?P4
+Nam 74 tuổi, rung nhĩ không dùng kháng đông, đau bụng quanh rốn dữ dội 3 giờ, nôn, tiêu lỏng một lần. Bụng mềm, ấn đau ít. HA 132/80, lactate 5,1, bạch cầu 18 G/L. Mạch 122 không đều, nhiệt độ 37,3°C, phân lẫn ít máu. pH 7,27, creatinine 1,1 mg/dL; X-quang bụng không có hơi tự do. Bước chẩn đoán?
++ CT mạch máu bụng khẩn :: Đau nhiều hơn dấu khám ở người rung nhĩ: tắc động mạch mạc treo tràng trên do thuyên tắc.
+- Siêu âm bụng thường quy :: Ruột hơi che, không loại trừ được.
+- Theo dõi vì bụng mềm :: Bụng mềm là giai đoạn sớm, còn cứu được ruột.
+- Nội soi dạ dày :: Không giải thích được lactate cao.
+! "Đau quá mà khám chẳng thấy gì" + rung nhĩ: mạch mạc treo.
+?P5
+Nam 69 tuổi, hút thuốc, đau lưng và hông trái đột ngột 1 giờ, ngất. HA 78/46, mạch 128. Siêu âm tại giường: động mạch chủ bụng 7,2 cm, dịch sau phúc mạc. Da lạnh, lơ mơ, bụng có khối đập theo nhịp mạch. Hb 8,6 g/dL, ECG: nhịp nhanh xoang, không ST chênh. Phòng mổ mạch máu đã sẵn sàng. Hành động đúng?
++ Chuyển phòng mổ ngay, truyền máu, hạ áp cho phép :: Vỡ phình động mạch chủ không ổn định: không chờ CT; giữ tâm thu khoảng 70–90 cho đến khi kẹp mạch.
+- CT cản quang động mạch chủ trước mổ để lập kế hoạch stent :: Bệnh nhân không ổn định, chậm trễ là tử vong.
+- Bù dịch đến tâm thu 140 :: Tăng chảy máu.
+- Giảm đau và theo dõi sỏi niệu :: Chẩn đoán nhầm kinh điển.
+! Đau hông + sốc + tuổi > 60: động mạch chủ trước sỏi thận.
+?P5
+Nữ 58 tuổi, đái tháo đường kiểm soát kém, sốt rét run 6 ngày, đau hạ sườn phải. Siêu âm: 2 ổ gan 6 và 4 cm có vách. Cấy máu Klebsiella pneumoniae tăng nhầy. Nay nhìn mờ mắt trái đột ngột. HA 108/66, mạch 112, bạch cầu 21 G/L, glucose 386 mg/dL. Kháng sinh đồ: nhạy ceftriaxone. Kế hoạch đầy đủ nhất?
++ Ceftriaxone, dẫn lưu ổ gan, khám mắt khẩn :: Klebsiella siêu độc lực ở châu Á di căn xa: viêm nội nhãn, áp-xe não; mất thị lực trong vài giờ. Chụp hình ảnh não tìm áp-xe di căn.
+- Metronidazole đơn thuần vì áp-xe amip :: Cấy máu Klebsiella, nhiều ổ.
+- Chờ kháng sinh 2 tuần rồi khám mắt :: Có thể mù.
+- Mổ cắt phần gan có áp-xe ngay, kháng sinh sau mổ :: Dẫn lưu qua da là đầu tay.
+! Klebsiella gan + mắt mờ: cấp cứu nhãn khoa.
+?P4
+Nam 63 tuổi, 38,7°C, vàng da, đau hạ sườn phải, rét run 1 ngày. HA 86/50, lú lẫn. Mạch 124, SpO2 94%, bạch cầu 22 G/L, lactate 4,1 mmol/L, INR 1,3, creatinine 1,8 mg/dL; có sỏi ở đoạn cuối ống mật chủ. Bilirubin 6,8, phosphatase kiềm cao, siêu âm ống mật chủ 14 mm. Sau kháng sinh và hồi sức, bước quyết định?
++ ERCP giải áp đường mật trong 24 giờ :: Ngũ chứng Reynolds: viêm đường mật nặng; giải áp là cứu sống.
+- Cắt túi mật nội soi trong 72 giờ :: Dành cho viêm túi mật, không giải áp ống mật chủ.
+- Ursodeoxycholic acid :: Không có vai trò cấp.
+- CT rồi theo dõi 3 ngày :: Trì hoãn.
+! Charcot + sốc + lú lẫn = Reynolds.
+?E1.3T
+Đau bụng do viêm phúc mạc thành có đặc điểm nào?
++ Khu trú rõ, tăng khi ho :: Sợi A-delta, định khu theo khoanh da.
+- Mơ hồ ở đường giữa :: Đau tạng.
+- Quặn từng cơn kèm bồn chồn, lăn lộn :: Đau tạng do co thắt.
+- Lan lên vai mà không đau bụng :: Đau quy chiếu.
+! Bệnh nhân viêm phúc mạc nằm yên; bệnh nhân sỏi niệu lăn lộn.
+?E2.4
+Nam 57 tuổi, đái tháo đường, đau thượng vị, buồn nôn, vã mồ hôi 2 giờ. Bụng mềm, không đau khi ấn. HA 98/62, mạch 52. Ông hút thuốc, có THA. SpO2 96%, phổi trong, da lạnh, tĩnh mạch cổ nổi nhẹ. Không tiêu phân đen, glucose 218 mg/dL. Bước đầu tiên?
++ ECG 12 chuyển đạo và V4R :: Nhồi máu cơ tim thành dưới hay biểu hiện như đau dạ dày; mạch chậm gợi ý thêm.
+- PPI tĩnh mạch rồi nội soi :: Nguy hiểm khi chưa loại trừ tim.
+- X-quang bụng đứng :: Không ưu tiên khi bụng mềm.
+- Siêu âm túi mật :: Sau ECG.
+! Đau thượng vị + vã mồ hôi: ECG trong 10 phút.
+?E3.4
+Nam 66 tuổi, đau hố chậu trái 2 ngày, 38,2°C, ấn đau khu trú, không đề kháng toàn bụng. CT: thành đại tràng sigma dày, túi thừa, không áp-xe, không thủng. Ăn uống được. HA 132/78, mạch 86, bạch cầu 12,4 G/L, CRP 48 mg/L, creatinine 1,0 mg/dL. Đây là đợt đầu; ông không suy giảm miễn dịch, sống cùng vợ, chưa từng soi đại tràng. Điều trị phù hợp?
++ Ngoại trú, ăn lỏng, soi đại tràng sau 6–8 tuần :: Viêm túi thừa không biến chứng; nội soi sau để loại trừ ung thư, không soi lúc cấp. Kháng sinh chỉ dùng chọn lọc.
+- Nội soi đại tràng ngay hôm nay :: Nguy cơ thủng lúc viêm cấp.
+- Cắt đại tràng sigma cấp cứu và làm hậu môn tạm :: Dành cho thủng, viêm phúc mạc.
+- Prednisone :: Che dấu, tăng thủng.
+! Túi thừa viêm: CT bây giờ, soi về sau.
+?E4.4
+Nữ 48 tuổi, đau hạ sườn phải 14 giờ, 38,3°C, Murphy (+), bạch cầu 15 G/L. Siêu âm: sỏi kẹt cổ túi mật, thành dày 6 mm. Bilirubin 0,9. HA 128/78, mạch 98, không vàng da, ống mật chủ 5 mm, lipase 42 U/L, ALT 30 U/L. BMI 29, không bệnh tim phổi, nguy cơ gây mê thấp. Kế hoạch?
++ Kháng sinh, cắt túi mật trong 72 giờ :: Mổ sớm giảm thời gian nằm viện, không tăng biến chứng so với mổ muộn.
+- Kháng sinh và mổ sau 3 tháng :: Tăng tái phát, tăng chuyển mổ mở.
+- ERCP cấp cứu cắt cơ vòng và lấy sỏi :: Bilirubin bình thường, ống mật chủ không giãn.
+- Chỉ giảm đau và cho về :: Viêm tiến triển, nguy cơ hoại tử.
+! Viêm túi mật: mổ sớm trong đợt này.

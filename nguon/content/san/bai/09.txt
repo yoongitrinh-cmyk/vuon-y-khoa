@@ -1,0 +1,135 @@
+id: 9
+title: Bệnh tim mạch trong thai kỳ
+part: 2
+src: Giáo trình bài 9 · Slide 16 (ESC 2025)
+lead: Tách khó thở sinh lý với suy tim, phân tầng bằng mWHO và lập kế hoạch sinh an toàn.
+%% learn
+## Năm câu phải trả lời khi gặp thai phụ có bệnh tim
+1. Bệnh tim thật hay thay đổi sinh lý? 2. Nguy cơ mức nào? 3. Theo dõi ở đâu, với ai? 4. Sinh khi nào, đường nào? 5. Hậu sản và tránh thai ra sao?
+## Thay đổi huyết động bình thường
+| Chỉ số | Thay đổi |
+| Thể tích huyết tương | Tăng **40–50%** (từ tuần 6) |
+| Cung lượng tim | Tăng **30–50%** |
+| Nhịp tim | Tăng **10–20 nhịp/phút** |
+| Kháng lực ngoại biên | **Giảm**, HA giảm nhẹ |
+| Mỗi cơn co chuyển dạ | Tống thêm 300–500 mL máu, cung lượng tăng 20% |
+### Ba cửa sổ dễ mất bù
+**Cuối thai kỳ**, **chuyển dạ**, **24–48 giờ sau sinh** (hết chèn tĩnh mạch chủ, máu từ tử cung dồn về tim).
+## Sinh lý hay báo động?
+| Có thể bình thường | **Dấu báo động** |
+| Mệt nhẹ, khó thở nhẹ khi gắng sức | **Khó thở khi nằm**, kịch phát về đêm |
+| Nhịp xoang nhanh nhẹ | Nhịp nhanh dai dẳng, loạn nhịp |
+| Phù chân cuối ngày | Tĩnh mạch cổ nổi, ran phổi |
+| Thổi tâm thu tống máu nhẹ | **Thổi tâm trương** hoặc tâm thu ≥ 3/6 |
+| | Đau ngực, ngất khi gắng sức, SpO2 thấp, tím |
+> Có dấu báo động hoặc tiền căn tim: **ECG + siêu âm tim** ± hội chẩn. Tránh xét nghiệm có tia nếu không thật cần.
+## NYHA
+I: không giới hạn · II: khó chịu khi hoạt động thường ngày · III: khó chịu khi hoạt động nhẹ · IV: khó chịu cả lúc nghỉ.
+## Phân tầng mWHO (2.0, ESC 2025)
+| Nhóm | Biến cố mẹ | Ví dụ | Theo dõi |
+| **I** | 2,5–5% | Sa van hai lá, TLN/TLT/còn ống ĐM **đã sửa tốt**, ngoại tâm thu đơn độc | 1–2 lần |
+| **II** | 5,7–10,5% | TLN/TLT chưa sửa, Fallot đã sửa | Mỗi 3 tháng |
+| **II–III** | 10–19% | Hẹp hai lá nhẹ, EF > 45%, bệnh cơ tim phì đại | Mỗi 2 tháng, **Heart Team** |
+| **III** | 19–27% | **Van cơ học**, EF 30–45%, tim tím chưa sửa, Fontan | Mỗi 1–2 tháng, trung tâm |
+| **IV** | 40–100% | **Tăng áp phổi/Eisenmenger**, EF < 30% hoặc NYHA III–IV, **hẹp hai lá nặng**, hẹp chủ nặng có triệu chứng, Marfan ĐMC > 45 mm, bệnh cơ tim chu sinh chưa hồi phục | Mỗi tháng; tư vấn không nên mang thai |
+**mWHO ≥ II–III → Pregnancy Heart Team** (Sản + Tim mạch + Gây mê, mở rộng Sơ sinh, Di truyền).
+## Vài bệnh cần nhớ
+- **Hẹp hai lá:** nhịp nhanh và thể tích tăng → giảm thời gian đổ đầy thất trái → tăng áp nhĩ trái → **phù phổi**. Tránh quá tải dịch, kiểm soát nhịp.
+- **Eisenmenger/tăng áp phổi:** không có ngưỡng áp lực an toàn. Tránh tụt kháng lực hệ thống và thiếu oxy.
+- **Bệnh cơ tim chu sinh:** suy tim cuối thai kỳ hoặc các tháng sau sinh, không nguyên nhân khác. **EF chưa hồi phục: không nên có thai lại.**
+- **Van cơ học:** thai kỳ nguy cơ huyết khối, kháng vitamin K qua nhau; kế hoạch chuyển thuốc trước sinh.
+- Cha/mẹ có tim bẩm sinh: **siêu âm tim thai 18–22 tuần**.
+## Quản lý
+- Nghỉ ngơi, ăn ít muối, điều trị thiếu máu, nhiễm trùng, HA. Theo dõi thai: FGR, sinh non, TSG.
+! Không dùng trong thai kỳ: **ACE-I, ARB, ARNI, kháng aldosteron (MRA), SGLT2i**. Không tự ngưng thuốc tim khác.
+### Cuộc sinh
+- Mẹ và thai ổn: **không sinh sớm trước 39 tuần chỉ vì bệnh tim**.
+- **Sinh ngả âm đạo là lựa chọn đầu** cho đa số. Mổ khi: chỉ định sản khoa, đang dùng kháng vitamin K trong 2 tuần gần sinh mà chuyển dạ, bệnh ĐMC nguy cơ cao, suy tim cấp kháng trị.
+- Chuyển dạ: nằm đầu cao, oxy, giảm đau ngoài màng cứng chuẩn độ, hạn chế dịch. Báo động suy tim: mạch > 100, thở > 28.
+- Rút ngắn giai đoạn sổ bằng dụng cụ **khi giảm gắng sức có lợi** (không áp dụng cho mọi ca).
+- Sổ nhau: **oxytocin truyền chậm/liều thấp**, không bolus nhanh. Tránh ergometrin; thận trọng carboprost khi tăng áp phổi.
+### Hậu sản
+Theo dõi sát 24–48 giờ (nặng: ICU). Vận động sớm phòng huyết khối. Tư vấn tránh thai hiệu quả cao trước khi xuất viện.
+%% core
+- Cung lượng tim tăng **30–50%**; dễ mất bù **cuối thai kỳ, chuyển dạ, 24–48 giờ sau sinh**.
+- **Khó thở khi nằm, thổi tâm trương, tĩnh mạch cổ nổi, ran phổi, ngất** không bao giờ là sinh lý.
+- Nghi bệnh tim: **ECG + siêu âm tim**.
+- **mWHO ≥ II–III** cần Pregnancy Heart Team; **mWHO IV** (tăng áp phổi, EF < 30%, hẹp hai lá nặng) không nên mang thai.
+- **Sinh ngả âm đạo** là lựa chọn đầu; không sinh trước **39 tuần** chỉ vì bệnh tim.
+- Tránh **ACE-I, ARB, ARNI, MRA, SGLT2i**; tránh **ergometrin**; oxytocin truyền chậm.
+- Hẹp hai lá: kẻ thù là **nhịp nhanh và quá tải dịch**.
+%% num
+40–50% / 30–50% :: Tăng thể tích huyết tương / cung lượng tim
+300–500 mL :: Máu tử cung tống về mỗi cơn co
+24–48 giờ :: Cửa sổ mất bù sau sinh
+> 100 lần/phút, > 28 lần/phút :: Mạch và nhịp thở báo suy tim trong chuyển dạ
+18–22 tuần :: Siêu âm tim thai khi cha/mẹ tim bẩm sinh
+< 40 mm / > 45 mm :: ĐMC có thể sinh âm đạo / cân nhắc mổ
+%% trap
+Có bệnh tim thì mổ lấy thai cho an toàn. => Mổ mất máu nhiều hơn, tăng huyết khối và không cải thiện kết cục mẹ ở đa số.
+Sinh xong là hết nguy hiểm. => 24–48 giờ đầu là lúc máu dồn về tim, dễ phù phổi.
+Mọi sản phụ bệnh tim đều phải sinh forceps. => Chỉ khi giảm gắng sức mang lại lợi ích.
+Kháng sinh dự phòng viêm nội tâm mạc cho mọi bệnh tim. => Chỉ cân nhắc ở nhóm nguy cơ cao.
+%% algo
+Thai phụ nghi bệnh tim
+- Hỏi: tiền căn, khó thở nằm, ngất, đột tử gia đình
+- Khám: mạch, HA, SpO2, tĩnh mạch cổ, ran, thổi tâm trương
+- ECG + siêu âm tim
+- Phân tầng mWHO
+- I–II: theo dõi tại tuyến đủ năng lực; ≥ II–III: Heart Team và kế hoạch sinh
+- Dấu báo động/mất bù: nhập viện, chuyển tuyến khẩn
+%% ask
+Ba cửa sổ dễ mất bù? :: Cuối thai kỳ, chuyển dạ, 24–48 giờ sau sinh.
+Vì sao hẹp hai lá dễ phù phổi khi có thai? :: Nhịp nhanh rút ngắn tâm trương, cộng thể tích tăng, làm tăng áp nhĩ trái.
+%% quiz
+#4
+Chị S., 29 tuổi, thai 28 tuần, từng thấp tim lúc nhỏ. Hai tuần nay khó thở khi nằm. Mạch 112, HA 105/65, SpO2 94%, ran ẩm hai đáy phổi, rù tâm trương ở mỏm tim. Tim thai 150.
+? Đánh giá và bước tiếp theo đúng nhất?
++ Nghi hẹp hai lá mất bù: nhập viện, siêu âm tim, hội chẩn tim – sản, hạn chế dịch
+- Viêm phổi cộng đồng: kháng sinh uống, X-quang phổi sau sinh, theo dõi ngoại trú
+- Khó thở sinh lý thai kỳ: nằm đầu cao, bổ sung sắt, hẹn khám lại sau 2 tuần
+- Thiếu dịch: truyền 1 L Ringer lactat vì mạch nhanh và huyết áp thấp
+= Khó thở khi nằm, SpO2 giảm, ran và rù tâm trương là dấu báo động, không phải sinh lý. Tiền căn thấp tim hướng tới hẹp hai lá. Truyền dịch làm phù phổi nặng hơn. Cần siêu âm đánh giá mức hẹp và áp lực phổi.
+#3
+Chị G., 26 tuổi, thai 20 tuần, thông liên nhĩ đã đóng lúc 6 tuổi. Không khó thở, SpO2 99%. Siêu âm tim: EF 65%, không shunt tồn lưu, áp lực phổi bình thường.
+? Tư vấn đúng nhất?
+- mWHO I, không cần siêu âm tim thai vì lỗ thông đã đóng hoàn toàn
+- mWHO IV, khuyên chấm dứt thai kỳ sớm và triệt sản sau đó
+- mWHO III, khám tim mỗi 2 tuần, mổ lấy thai chủ động lúc 37 tuần
++ mWHO I, siêu âm tim thai 18–22 tuần, dự kiến sinh ngả âm đạo đủ tháng
+= Tổn thương đơn giản đã sửa tốt là mWHO I. Mẹ có tim bẩm sinh nên cần siêu âm tim thai 18–22 tuần. Không có chỉ định tim mạch cho mổ. Vẫn khám tim 1–2 lần trong thai kỳ.
+#5
+Chị N., 27 tuổi, thai 9 tuần, thông liên thất lớn không mổ, tím nhẹ từ thiếu niên. SpO2 82%, ngón tay dùi trống, T2 mạnh. Siêu âm: shunt phải–trái, áp lực ĐMP tâm thu 95 mmHg. Chị rất muốn giữ con.
+? Tư vấn nào phù hợp nhất?
+- Eisenmenger là mWHO III; giữ thai, thở oxy tại nhà, khám tim mỗi 3 tháng tại địa phương
+- Shunt lớn còn đảo ngược được; mổ đóng lỗ thông ngay trong tam cá nguyệt 2 rồi giữ thai
+- Tăng áp phổi do thai; dùng thuốc giãn mạch ngoại biên để giảm shunt và theo dõi SpO2
++ Eisenmenger là mWHO IV, tử vong mẹ rất cao; tư vấn chấm dứt sớm tại trung tâm có Heart Team
+= Shunt đảo chiều với áp phổi rất cao là Eisenmenger. Đóng lỗ thông lúc này chống chỉ định. Giãn mạch hệ thống làm tăng shunt phải–trái, thiếu oxy nặng hơn. Tư vấn phải nói rõ nguy cơ và tôn trọng quyết định; nếu giữ thai phải theo dõi ở trung tâm chuyên sâu.
+#4
+Chị L., 30 tuổi, mWHO II–III (hẹp hai lá nhẹ), sinh thường được 1 giờ, mất máu 300 mL. Đột ngột khó thở, bọt hồng, mạch 130, HA 100/60, SpO2 86%, ran ẩm khắp phổi. Đã truyền 2 L dịch trong chuyển dạ.
+? Chẩn đoán và xử trí đầu tiên?
+- Thuyên tắc ối: đặt nội khí quản, truyền huyết tương tươi, oxytocin
++ Phù phổi cấp do máu dồn về tim: ngồi, oxy, furosemid TM, kiểm soát nhịp
+- Cơn hen cấp: khí dung salbutamol, corticoid TM, theo dõi SpO2
+- Sốc mất máu sau sinh: nằm đầu thấp, oxy, truyền nhanh thêm 1 L dịch
+= Sau sổ nhau máu tự truyền từ tử cung và hết chèn tĩnh mạch chủ làm tăng tiền tải, cộng 2 L dịch, trên nền hẹp hai lá. Bọt hồng và ran ẩm khắp phổi gợi ý phù phổi. Salbutamol làm nhanh nhịp, rút ngắn đổ đầy thất trái. Mất 300 mL không gây sốc.
+#4
+Chị V., 32 tuổi, sinh mổ 5 tuần trước. Khó thở tăng dần, phù chân, ho về đêm. Mạch 118, HA 110/75, T3, ran đáy phổi. Siêu âm: thất trái giãn, EF 28%, không bệnh van, không bệnh mạch vành. Trước thai khỏe mạnh.
+? Chẩn đoán và lời khuyên quan trọng nhất cho lần mang thai sau?
+- Thuyên tắc phổi; tránh thai 3 tháng, kháng đông ở thai kỳ sau
+- Hẹp hai lá chưa phát hiện; nong van rồi mang thai lại
+- Thiếu máu hậu sản; có thể mang thai lại khi Hb trên 11 g/dL
++ Bệnh cơ tim chu sinh; không nên có thai lại nếu EF chưa hồi phục
+= Suy tim mới, EF < 45% trong các tháng sau sinh, không nguyên nhân khác: bệnh cơ tim chu sinh. EF chưa hồi phục thuộc mWHO IV. Cần tư vấn tránh thai hiệu quả cao ngay trước khi xuất viện.
+#5
+Chị T., 31 tuổi, van hai lá cơ học, uống warfarin 6 mg/ngày, thai 39 tuần, vào viện vì chuyển dạ: cổ tử cung mở 4 cm, tim thai 140. INR 3,1. Mẹ ổn định huyết động.
+? Hướng xử trí hợp lý nhất?
+- Sinh thường vì cổ tử cung đang mở tốt, giác hút khi mở trọn để giảm gắng sức
+- Tiêm vitamin K 10 mg cho mẹ rồi sinh thường ngay trong 1–2 giờ tới
+- Ngưng warfarin, bắc cầu heparin, cắt gò và chờ 5 ngày cho INR về bình thường
++ Mổ lấy thai có chuẩn bị đảo ngược chống đông, chế phẩm máu, đội liên chuyên khoa
+= Warfarin qua nhau, thai cũng bị chống đông; sinh ngả âm đạo và đặc biệt giác hút có nguy cơ xuất huyết não thai. Chuyển dạ khi còn dùng kháng vitamin K trong 2 tuần là chỉ định mổ. Vitamin K cho mẹ không điều chỉnh kịp cho thai. Đang chuyển dạ nên không thể chờ.
+%% note
+Slide theo ESC 2025 khác giáo trình (ESC 2018) ở hai điểm: không dùng forceps thường quy cho mọi bệnh tim và không kháng sinh dự phòng thường quy. Khi trả lời nên theo ESC 2025.
+Giáo trình in "nhóm mWHO VI"; đúng là nhóm IV.

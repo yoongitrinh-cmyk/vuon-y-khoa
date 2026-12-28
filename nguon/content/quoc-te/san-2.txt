@@ -1,0 +1,226 @@
+@ qs11 s14 4
+V Nữ 35 tuổi, PARA 3003, thai 31 tuần, được chuyển đến để lên kế hoạch sinh. Chị đã {{mổ lấy thai ba lần}}. Hai tuần trước chị ra huyết đỏ tươi, không đau, lượng ít, tự cầm. Huyết áp 112/70 mmHg, mạch 82 lần/phút. Tử cung mềm, không cơn co. Tim thai 144 lần/phút. Hb 11,4 g/dL.
+V Siêu âm ngả âm đạo: {{nhau bám mặt trước, che kín lỗ trong cổ tử cung}}; trong bánh nhau có {{nhiều hồ máu hình dạng bất thường}}, mất khoảng sáng sau nhau, đường ranh với bàng quang gián đoạn, tăng sinh mạch máu.
+E A 35-year-old woman, gravida 4, para 3, at 31 weeks' gestation is referred for delivery planning. She has had {{three cesarean deliveries}}. Two weeks ago she had a small amount of painless, bright red vaginal bleeding that stopped on its own. Blood pressure is 112/70 mm Hg and pulse is 82/min. The uterus is soft without contractions. Fetal heart rate is 144/min. Hemoglobin is 11.4 g/dL.
+E Transvaginal ultrasonography shows {{an anterior placenta completely covering the internal cervical os}} with {{multiple irregular placental lacunae}}, loss of the retroplacental clear zone, interruption of the bladder line, and increased vascularity.
+Q Kế hoạch sinh nào phù hợp nhất?
+QE Which of the following is the most appropriate delivery plan?
+- Mổ cấp cứu ngay hôm nay ~ Emergency cesarean delivery today :: Mẹ và thai đang ổn, thai mới 31 tuần. Mổ gấp khi chưa chuẩn bị máu và ê-kíp là tình huống cần tránh.
+- Mổ lấy thai lúc 39 tuần và bóc nhau bằng tay ~ Cesarean delivery at 39 weeks with manual removal of the placenta :: Chờ đến 39 tuần dễ chuyển dạ hoặc chảy máu ồ ạt trước đó. Bóc nhau cài răng lược gây băng huyết đe dọa tính mạng.
++ Mổ lấy thai kèm cắt tử cung lúc 34–35 tuần ~ Planned cesarean hysterectomy at 34 to 35 weeks :: Nghi nhau cài răng lược: mổ chủ động ở trung tâm đủ máu và nhiều chuyên khoa, để nguyên bánh nhau tại chỗ và cắt tử cung.
+- Siêu âm lại lúc 38 tuần rồi quyết định ~ Repeat ultrasonography at 38 weeks before deciding :: Hình ảnh đã điển hình. Đợi đến 38 tuần thì nhiều khả năng đã phải mổ cấp cứu.
+- Sinh ngả âm đạo lúc 39 tuần ~ Vaginal delivery at 39 weeks :: Nhau che kín lỗ trong là chống chỉ định tuyệt đối của sinh ngả âm đạo.
+T Nhau tiền đạo cộng với ba vết mổ cũ thì bằng bệnh gì? Rồi hãy hỏi: bóc hay không bóc nhau?
+X **Nhau tiền đạo + mổ lấy thai nhiều lần** là công thức của **nhau cài răng lược**. Ở người có nhau tiền đạo, nguy cơ này khoảng 3% nếu chưa mổ lần nào, 11% sau 1 lần mổ, 40% sau 2 lần và 61% sau 3 lần. Hồ máu trong nhau, mất khoảng sáng sau nhau, ranh giới bàng quang gián đoạn đều ủng hộ.
+X Gai nhau ăn vào cơ tử cung nên bánh nhau **không tự bong**. Cố bóc sẽ mở toang các mạch máu lớn. Kế hoạch chuẩn: chuyển tới trung tâm có kinh nghiệm, corticoid trưởng thành phổi, dự trữ nhiều máu, mổ chủ động lúc **34 tuần 0 ngày đến 35 tuần 6 ngày**.
+| Tình huống | Thời điểm sinh gợi ý |
+| Nhau tiền đạo không biến chứng | 36–37 tuần 6 ngày |
+| Nghi nhau cài răng lược | 34–35 tuần 6 ngày |
+| Chảy máu nặng, mẹ hoặc thai không ổn | Mổ ngay, mọi tuổi thai |
+O Nhau tiền đạo ở người có nhiều vết mổ cũ kèm hình ảnh nhau cài răng lược: mổ chủ động kèm cắt tử cung lúc 34–35 tuần, không bóc nhau.
+R ACOG/SMFM Obstetric Care Consensus 7; giáo trình Sản, bài 14
+
+@ qs12 s15 2
+V Nữ 33 tuổi, PARA 1001, thai 39 tuần 4 ngày, đang chuyển dạ. Con đầu {{mổ lấy thai với đường rạch ngang đoạn dưới}} 3 năm trước. Chị chọn thử sinh ngả âm đạo và được gây tê ngoài màng cứng, truyền oxytocin. Một giờ trước, cổ tử cung mở 8 cm, đầu thai ở {{vị trí +1}}.
+V Đột nhiên chị đau nhói ở vết mổ cũ dù đang gây tê. Huyết áp 92/58 mmHg, mạch 126 lần/phút. Tim thai {{giảm còn 70 lần/phút và không hồi phục sau 4 phút}}. Cơn co yếu hẳn. Khám âm đạo: ra ít máu, đầu thai {{lùi lên vị trí −3}}.
+E A 33-year-old woman, gravida 2, para 1, at 39 weeks 4 days' gestation is in labor. Her first child was delivered by {{cesarean with a low transverse incision}} 3 years ago. She chose a trial of labor and has epidural analgesia and an oxytocin infusion. One hour ago, the cervix was 8 cm dilated and the fetal head was at {{+1 station}}.
+E She suddenly has sharp pain at the old scar despite the epidural. Blood pressure is 92/58 mm Hg and pulse is 126/min. The fetal heart rate {{falls to 70/min and has not recovered after 4 minutes}}. Contractions become weak. Vaginal examination shows a small amount of blood, and the fetal head is {{at −3 station}}.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Giúp sinh bằng forceps ~ Forceps-assisted delivery :: Cổ tử cung chưa mở trọn và đầu thai ở −3. Kéo forceps lúc này không thực hiện được và làm rách thêm.
++ Mổ bụng cấp cứu ~ Emergency laparotomy :: Vỡ tử cung: mổ ngay để lấy thai và cầm máu. Thai cần ra trong khoảng 10–30 phút để giảm tổn thương não.
+- Tăng liều oxytocin ~ Increase in oxytocin infusion rate :: Cơn co yếu vì tử cung đã rách, không phải vì cơn co kém. Oxytocin phải ngưng.
+- Tiêm terbutaline và theo dõi ~ Terbutaline and observation :: Giảm co dùng khi cơn co quá dày làm tim thai chậm. Ở đây cơn co đã mất.
+- Truyền dịch vào buồng ối ~ Amnioinfusion :: Dùng cho nhịp giảm bất định do chèn ép dây rốn, không dùng cho tim thai chậm kéo dài do vỡ tử cung.
+T Đầu thai đang xuống mà lại đi lên. Có mấy bệnh làm được điều đó?
+X Bốn mảnh ghép: **vết mổ cũ, đau đột ngột, tim thai chậm kéo dài, ngôi thai lùi lên cao**. Ngôi lùi lên là dấu hiệu gần như đặc trưng, vì thai bị đẩy vào ổ bụng qua chỗ rách. Dấu hiệu **sớm và hay gặp nhất** của vỡ tử cung là **nhịp tim thai bất thường**, không phải đau hay ra huyết.
+X Máu chảy vào ổ bụng nên ra huyết âm đạo ít không nói lên mức độ nặng. Không chờ siêu âm. Sau khi lấy thai, khâu tử cung nếu vết rách gọn và huyết động ổn; cắt tử cung nếu không cầm được máu.
+| Loại sẹo tử cung | Nguy cơ vỡ khi thử sinh thường |
+| Ngang đoạn dưới, 1 lần | 0,5–0,9% |
+| Dọc thân hoặc chữ T | 4–9%: không thử sinh thường |
+| Từng vỡ tử cung | Chống chỉ định |
+O Thử sinh thường trên vết mổ cũ mà tim thai chậm đột ngột, đau và ngôi thai lùi lên: vỡ tử cung, mổ bụng cấp cứu ngay.
+R ACOG Practice Bulletin 205; giáo trình Sản, bài 15
+
+@ qs13 s16 3
+V Nữ 30 tuổi, mang thai lần hai, {{thai 33 tuần}}, được đưa vào cấp cứu 1 giờ sau khi {{ô tô bị tông từ phía sau}}. Chị thắt dây an toàn, không va đầu. Chị thấy bụng gò nhẹ. Huyết áp 118/74 mmHg, mạch 88 lần/phút, SpO2 99%. Có vết bầm theo dây an toàn ở bụng dưới. Tử cung mềm giữa các cơn co; {{khoảng 5 phút có một cơn co}}. Không ra huyết, không ra nước ối. Cổ tử cung đóng.
+V Tim thai 145 lần/phút, có nhịp tăng. Siêu âm: ngôi đầu, nước ối bình thường, {{không thấy máu tụ sau nhau}}. Siêu âm ổ bụng tìm dịch âm tính. Nhóm máu A Rh dương.
+E A 30-year-old woman, gravida 2, para 1, at {{33 weeks' gestation}} is brought to the emergency department 1 hour after {{her car was struck from behind}}. She was wearing a seat belt and did not hit her head. She feels mild abdominal tightening. Blood pressure is 118/74 mm Hg, pulse is 88/min, and oxygen saturation is 99%. There is a seat belt bruise across the lower abdomen. The uterus is soft between contractions, {{which occur about every 5 minutes}}. There is no vaginal bleeding or fluid leakage. The cervix is closed.
+E Fetal heart rate is 145/min with accelerations. Ultrasonography shows cephalic presentation, normal amniotic fluid, and {{no retroplacental hematoma}}. Focused abdominal ultrasonography shows no free fluid. Blood type is A, Rh-positive.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Cho về, hẹn khám lại sau 1 tuần ~ Discharge with follow-up in 1 week :: Siêu âm bình thường không loại trừ nhau bong non, và chị đang có cơn co đều.
+- Chụp CT bụng chậu ~ CT scan of the abdomen and pelvis :: Huyết động ổn, bụng mềm, siêu âm không có dịch. Chưa có lý do chụp CT.
+- Mổ lấy thai cấp cứu ~ Emergency cesarean delivery :: Mẹ ổn và tim thai tốt. Mổ chỉ khi tim thai xấu hoặc mẹ mất máu.
+- Siêu âm lại sau 24 giờ ~ Repeat ultrasonography in 24 hours :: Siêu âm bỏ sót hơn một nửa số ca nhau bong non, nên lặp lại siêu âm không phải cách theo dõi.
++ Theo dõi liên tục tim thai và cơn co ~ Continuous fetal heart rate and contraction monitoring :: Cách nhạy nhất để phát hiện nhau bong non sau chấn thương. Theo dõi ít nhất 4 giờ, và 24 giờ nếu còn cơn co đều.
+T Tai nạn nhẹ, siêu âm đẹp, mẹ khỏe. Vậy cái gì trong đề vẫn chưa yên?
+X Khi xe dừng đột ngột, tử cung đàn hồi còn bánh nhau thì không, nên nhau có thể **bong ra dù va chạm nhẹ**. Đa số ca bong nhau sau chấn thương lộ ra trong **4 giờ đầu** (hiếm khi đến 24–48 giờ). Mốc theo dõi tối thiểu tùy hướng dẫn là 4 hoặc 6 giờ.
+X Siêu âm chỉ phát hiện khoảng 25–60% nhau bong non, vì máu tụ mới có độ phản âm giống bánh nhau. **Cơn co đều** và thay đổi tim thai xuất hiện sớm hơn. Có từ 6 cơn co mỗi giờ trở lên, đau tử cung, ra huyết hoặc tim thai bất thường thì kéo dài theo dõi đến 24 giờ. Người Rh âm cần thêm anti-D.
+| Sau chấn thương, thai từ 23–24 tuần | Việc cần làm |
+| Không triệu chứng, ít hơn 6 cơn co mỗi giờ | Theo dõi 4–6 giờ rồi cho về |
+| Cơn co đều, đau tử cung, ra huyết | Theo dõi 24 giờ |
+| Tim thai xấu hoặc mẹ mất máu | Hồi sức và mổ lấy thai |
+O Chấn thương ở nửa sau thai kỳ: theo dõi liên tục tim thai và cơn co ít nhất 4 giờ; siêu âm bình thường không loại trừ nhau bong non.
+R AAFP 2014 và hướng dẫn EAST, chấn thương trong thai kỳ; giáo trình Sản, bài 16
+
+@ qs14 s17 3
+V Nữ 29 tuổi, mang thai lần đầu, thai 36 tuần 5 ngày, đến khám thai. Chị được phát hiện nhiễm HIV lúc 30 tuần và uống tenofovir – lamivudine – dolutegravir từ đó. Chị nói {{hay quên thuốc}} trong tháng qua vì buồn nôn. Hiện chị không có cơn co, {{màng ối còn nguyên}}. Nhiệt độ 36,8°C, huyết áp 114/70 mmHg. Ngôi đầu, tim thai 142 lần/phút.
+E A 29-year-old primigravid woman at 36 weeks 5 days' gestation comes to the office for prenatal care. HIV infection was diagnosed at 30 weeks, and she has since been prescribed tenofovir, lamivudine, and dolutegravir. She says she {{has missed many doses}} during the past month because of nausea. She has no contractions, and {{the membranes are intact}}. Temperature is 36.8°C (98.2°F) and blood pressure is 114/70 mm Hg. The fetus is in cephalic presentation with a heart rate of 142/min.
+L Tải lượng HIV, tuần này ~ HIV RNA, this week | {{5,200 copies/mL}} | < 50
+L CD4 ~ CD4+ count | 410/mm³ | ≥ 500
+L Hemoglobin ~ Hemoglobin | 11.2 g/dL | ≥ 11
+Q Ngoài việc giúp chị uống thuốc đều, kế hoạch sinh nào phù hợp nhất?
+QE In addition to adherence support, which of the following is the most appropriate delivery plan?
+- Bấm ối và khởi phát chuyển dạ lúc 39 tuần ~ Amniotomy and labor induction at 39 weeks :: Ối vỡ lâu và chuyển dạ làm thai tiếp xúc nhiều hơn với virus. Đây là điều cần tránh khi tải lượng cao.
+- Chờ chuyển dạ tự nhiên, sinh ngả âm đạo ~ Await spontaneous labor and vaginal delivery :: An toàn khi tải lượng đã ức chế tốt. Với 5.200 bản sao/mL, nguy cơ lây trong chuyển dạ còn đáng kể.
+- Mổ lấy thai lúc 39 tuần, không dùng zidovudine ~ Cesarean delivery at 39 weeks without zidovudine :: Chờ đến 39 tuần dễ chuyển dạ hoặc vỡ ối trước. Tải lượng trên 1.000 cần zidovudine tĩnh mạch.
++ Mổ lấy thai lúc 38 tuần kèm zidovudine tĩnh mạch ~ Cesarean delivery at 38 weeks with intravenous zidovudine :: Tải lượng trên 1.000 bản sao/mL gần ngày sinh: mổ trước chuyển dạ và trước vỡ ối làm giảm lây cho con.
+- Ngưng thuốc kháng virus cho đến sau sinh ~ Stop antiretroviral therapy until after delivery :: Tải lượng sẽ tăng vọt và dễ kháng thuốc. Thuốc phải uống liên tục, suốt đời.
+T Một con số quyết định đường sinh. Ngưỡng của nó là bao nhiêu?
+X Phần lớn lây truyền mẹ – con xảy ra **quanh lúc chuyển dạ**. Yếu tố quyết định là **tải lượng virus gần ngày sinh**, đo lúc 34–36 tuần. Trên 1.000 bản sao/mL: mổ chủ động lúc **38 tuần**, sớm hơn mốc 39 tuần thông thường để đi trước chuyển dạ và vỡ ối. Zidovudine tĩnh mạch bắt đầu khoảng 3 giờ trước mổ.
+X Em bé thuộc nhóm **nguy cơ cao**, cần phối hợp nhiều thuốc kháng virus, bắt đầu càng sớm càng tốt, trong vòng 6 giờ sau sinh. Chẩn đoán cho bé bằng xét nghiệm RNA/DNA của virus, không dùng kháng thể trước 18 tháng.
+| Tải lượng gần sinh (bản sao/mL) | Đường sinh | Zidovudine tĩnh mạch |
+| < 50 | Theo chỉ định sản khoa | Không cần |
+| 50–1.000 | Theo chỉ định sản khoa, bàn bạc thêm | Có thể cân nhắc |
+| > 1.000 hoặc không rõ | Mổ chủ động 38 tuần | Có |
+O Mẹ nhiễm HIV có tải lượng trên 1.000 bản sao/mL gần ngày sinh: mổ lấy thai chủ động lúc 38 tuần kèm zidovudine tĩnh mạch.
+N Ở Mỹ, mổ trong tình huống này gần như là chuẩn. Giáo trình Sản của bạn viết dè dặt hơn: trên 1.000 bản sao/mL thì hội chẩn, cân nhắc mổ chủ động 38 tuần. Trọng tâm ở Việt Nam là uống thuốc đủ và đều để không phải mổ.
+R Hướng dẫn HIV chu sinh của NIH/HHS; First Aid Step 2 CK PDF tr. 1035; giáo trình Sản, bài 17
+
+@ qs15 s19 3
+V Nữ 31 tuổi, mang thai lần đầu, {{thai 35 tuần}}, đến khám thai định kỳ. Chị khỏe, không bầm tím, không chảy máu chân răng hay chảy máu mũi. Huyết áp {{112/70 mmHg}}. Không có ban xuất huyết, lách không to, không phù. Tim thai 140 lần/phút. Chị lo lắng hỏi có phải mổ không, vì kết quả máu có một dòng in đậm:
+E A 31-year-old primigravid woman at {{35 weeks' gestation}} comes to the office for a routine prenatal visit. She feels well and has had no bruising, gum bleeding, or nosebleeds. Blood pressure is {{112/70 mm Hg}}. There are no petechiae, splenomegaly, or edema. Fetal heart rate is 140/min. She is worried and asks whether she needs a cesarean delivery because one result is flagged:
+L Tiểu cầu ~ Platelets | {{96,000/mm³; quý 1 là 214,000 ~ 96,000/mm³; 214,000 in the first trimester}} | 150,000–400,000
+L Hemoglobin ~ Hemoglobin | 11.6 g/dL | ≥ 11
+L AST / ALT ~ AST / ALT | {{21 / 18 U/L}} | 12–38 / 10–40
+L LDH ~ Lactate dehydrogenase | 164 U/L | 45–200
+L Protein niệu ~ Urine protein | âm tính ~ negative | âm tính ~ negative
+L Phết máu ~ Blood smear | {{không có mảnh vỡ hồng cầu, không vón tiểu cầu ~ no schistocytes or platelet clumping}} | –
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Mổ lấy thai để tránh xuất huyết não cho bé ~ Cesarean delivery to prevent fetal intracranial hemorrhage :: Bệnh này không làm giảm tiểu cầu của thai. Mổ chỉ theo chỉ định sản khoa.
+- Prednisone đường uống ~ Oral prednisone :: Dùng cho giảm tiểu cầu miễn dịch khi dưới 30.000 hoặc có chảy máu. Chị không thuộc nhóm đó.
+- Truyền globulin miễn dịch ~ Intravenous immune globulin :: Cũng dành cho giảm tiểu cầu miễn dịch nặng, thường ngay trước sinh.
+- Truyền tiểu cầu trước khi chuyển dạ ~ Platelet transfusion before labor :: Không cần ở mức 96.000 khi không chảy máu. Sinh thường an toàn từ khoảng 50.000.
++ Trấn an, đếm lại tiểu cầu định kỳ ~ Reassurance and periodic platelet counts :: Giảm tiểu cầu thai kỳ: lành tính, hay gặp ở quý 3, tự hết sau sinh.
+T Có khi đáp án đúng là không làm gì thêm. Bạn đã loại trừ đủ những bệnh nguy hiểm chưa?
+X Giảm tiểu cầu nhẹ, xuất hiện **muộn trong thai kỳ**, quý 1 bình thường, không triệu chứng, huyết áp và men gan bình thường: **giảm tiểu cầu thai kỳ**, chiếm khoảng 70–80% các ca giảm tiểu cầu ở thai phụ. Tiểu cầu thường trên 100.000, hiếm khi dưới 70.000–80.000.
+X Đề đã giúp bạn loại từng bệnh: huyết áp và đạm niệu bình thường (tiền sản giật), men gan và LDH bình thường (HELLP), không có mảnh vỡ hồng cầu (bệnh vi mạch huyết khối), quý 1 bình thường (giảm tiểu cầu miễn dịch thường thấp từ sớm). Chị sinh thường và gây tê được nếu tiểu cầu giữ trên khoảng 70.000–80.000. Đếm lại mỗi 1–2 tuần và 1–3 tháng sau sinh.
+| | Giảm tiểu cầu thai kỳ | Miễn dịch (ITP) | HELLP |
+| Thời điểm | Giữa quý 2 đến quý 3 | Bất kỳ, hay từ quý 1 | Sau 20 tuần, hậu sản |
+| Tiểu cầu | Thường > 80.000 | Có thể < 50.000 | < 100.000 |
+| Men gan, LDH | Bình thường | Bình thường | Tăng |
+| Con bị giảm tiểu cầu | Không | Có thể | Hiếm |
+O Tiểu cầu giảm nhẹ ở quý 3, không triệu chứng, xét nghiệm khác bình thường là giảm tiểu cầu thai kỳ: chỉ theo dõi, không đổi cách sinh.
+R ACOG Practice Bulletin 207; giáo trình Sản, bài 19
+
+@ qs16 s20 3 C
+V Nữ 34 tuổi đến nghe kết quả tầm soát ung thư cổ tử cung. Chị không có triệu chứng gì. {{Kết quả tầm soát 5 năm trước bình thường}}. Chị khỏe, không hút thuốc, không suy giảm miễn dịch, không mang thai. Khám mỏ vịt: cổ tử cung trơn láng, không có tổn thương. Kết quả lần này:
+E A 34-year-old woman comes to the office to discuss her cervical cancer screening results. She has no symptoms. {{Screening 5 years ago was normal}}. She is healthy, does not smoke, is not immunocompromised, and is not pregnant. Speculum examination shows a smooth cervix without lesions. Results show:
+L Tế bào học ~ Cytology | {{không có tổn thương trong biểu mô (NILM) ~ negative for intraepithelial lesion (NILM)}} | NILM
+L HPV nguy cơ cao ~ High-risk HPV | {{dương tính, týp 16 ~ positive, type 16}} | âm tính ~ negative
+Q Bước tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step?
+- Khoét chóp bằng vòng điện (LEEP) ~ Loop electrosurgical excision (LEEP) :: Điều trị khi chưa thấy tổn thương là quá tay, và làm tăng nguy cơ sinh non sau này.
+- Làm lại cả hai xét nghiệm sau 1 năm ~ Repeat cotesting in 1 year :: Đúng nếu HPV dương tính là các týp khác 16/18 và tế bào học bình thường. Týp 16 nguy hiểm hơn hẳn.
+- Làm lại cả hai xét nghiệm sau 5 năm ~ Repeat cotesting in 5 years :: Chỉ dành cho người có HPV âm tính.
++ Soi cổ tử cung ~ Colposcopy :: HPV 16 hoặc 18 dương tính thì soi cổ tử cung, kể cả khi tế bào học bình thường.
+- Tiêm vắc xin HPV rồi tầm soát theo lịch cũ ~ HPV vaccination and routine screening :: Vắc xin phòng nhiễm mới, không chữa nhiễm sẵn có, nên không thay được bước đánh giá này.
+T Hai xét nghiệm nói ngược nhau. Bạn tin cái nhạy hơn hay cái đặc hiệu hơn?
+X Tế bào học có thể bỏ sót tổn thương, còn **HPV 16** là týp gây ung thư mạnh nhất. Người có HPV 16 dù tế bào học bình thường vẫn có nguy cơ CIN 3 trước mắt đủ cao để **soi cổ tử cung ngay**. HPV 18 cũng soi, vì liên quan ung thư tuyến nằm trong kênh, tế bào học dễ sót.
+X Tư duy hiện nay ở Mỹ là **quản lý theo nguy cơ**: ước tính nguy cơ CIN 3 trước mắt; từ 4% trở lên thì soi, từ 25% trở lên thì có thể điều trị luôn. Kết quả cũ cũng được tính vào.
+| Kết quả ở người từ 25–30 tuổi | Bước tiếp |
+| HPV âm, tế bào bình thường | Tầm soát lại sau 5 năm |
+| HPV dương (không phải 16/18), tế bào bình thường | Làm lại sau 1 năm |
+| HPV 16 hoặc 18 dương, tế bào bất kỳ | Soi cổ tử cung |
+| HPV dương, ASC-US hoặc LSIL | Soi cổ tử cung |
+| HSIL kèm HPV 16 | Soi, hoặc điều trị ngay |
+O HPV 16 hoặc 18 dương tính là chỉ định soi cổ tử cung, dù tế bào học bình thường.
+R ASCCP 2019, quản lý theo nguy cơ; giáo trình Sản, bài 20
+
+@ qs17 s22 3
+V Nữ 31 tuổi, chưa sinh con, đến nghe kết quả sinh thiết nội mạc tử cung. Chị bị buồng trứng đa nang, kinh thưa từ nhỏ và {{rong huyết kéo dài 7 tháng nay}}. BMI {{42 kg/m²}}. Vợ chồng chị {{rất mong có con}}. Huyết áp 124/78 mmHg. Tử cung kích thước bình thường. Thử thai âm tính.
+V Sinh thiết: {{tăng sinh nội mạc không điển hình}}, không thấy ung thư xâm lấn. Soi buồng tử cung kèm nạo lấy mẫu cho cùng kết quả. MRI vùng chậu không thấy xâm lấn cơ tử cung.
+E A 31-year-old nulligravid woman comes to the office to discuss endometrial biopsy results. She has polycystic ovary syndrome with infrequent menses since adolescence and {{7 months of prolonged bleeding}}. BMI is {{42 kg/m²}}. She and her husband {{strongly desire children}}. Blood pressure is 124/78 mm Hg. The uterus is normal in size. A pregnancy test is negative.
+E Biopsy shows {{atypical endometrial hyperplasia (endometrial intraepithelial neoplasia)}} without invasive carcinoma. Hysteroscopy with curettage confirms the result. Pelvic MRI shows no myometrial invasion.
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Cắt tử cung toàn phần ~ Total hysterectomy :: Là điều trị chuẩn cho người đã đủ con, vì có tới 40% kèm ung thư. Chị còn mong có con nên được chọn điều trị bảo tồn có theo dõi chặt.
+- Đốt nội mạc tử cung ~ Endometrial ablation :: Chống chỉ định. Mô còn sót bị sẹo che lại, không theo dõi được, và cũng không mang thai an toàn được nữa.
++ Đặt dụng cụ tử cung levonorgestrel, sinh thiết lại mỗi 3 tháng ~ Levonorgestrel intrauterine device with repeat biopsy every 3 months :: Progestin tại chỗ làm nội mạc thoái triển ở đa số bệnh nhân, đồng thời giữ được tử cung.
+- Kích thích rụng trứng bằng letrozole ngay ~ Immediate ovulation induction with letrozole :: Phải điều trị cho nội mạc trở về bình thường trước, rồi mới hỗ trợ có thai.
+- Siêu âm theo dõi mỗi 6 tháng ~ Surveillance ultrasonography every 6 months :: Siêu âm không thấy được tế bào. Không điều trị thì khoảng 30% tiến triển thành ung thư.
+T Bệnh lý nói một điều, mong muốn của bệnh nhân nói điều khác. Có cách nào an toàn cho cả hai không?
+X Không rụng trứng (buồng trứng đa nang) cộng với béo phì tạo ra **estrogen không có progesterone đối kháng**, làm nội mạc tăng sinh. Loại **không điển hình** là tổn thương tiền ung thư, có thể đã kèm ung thư ở **khoảng 40%**, nên phải soi buồng, nạo lấy đủ mẫu và chụp MRI trước khi điều trị bảo tồn.
+X Điều trị bảo tồn: dụng cụ tử cung levonorgestrel 52 mg, có thể kèm progestin uống, giảm cân, **sinh thiết lại mỗi 3 tháng (3–6 tháng)** cho đến khi hết. Khi nội mạc đã lành thì nên có thai sớm; sinh đủ con thì cắt tử cung vì hay tái phát. Không đáp ứng sau 6–12 tháng thì chuyển sang phẫu thuật.
+| Kết quả sinh thiết | Đã đủ con | Còn mong có con |
+| Tăng sinh, không có tế bào không điển hình | Progestin, theo dõi | Progestin, theo dõi |
+| Tăng sinh không điển hình | Cắt tử cung | Progestin, sinh thiết mỗi 3–6 tháng |
+O Tăng sinh nội mạc không điển hình ở người còn mong có con: progestin (ưu tiên dụng cụ tử cung levonorgestrel) kèm sinh thiết lặp lại định kỳ.
+R ACOG Clinical Consensus 5 (2023); giáo trình Sản, bài 22
+
+@ qs18 s23 4
+V Nữ 27 tuổi đến tái khám {{7 tuần sau khi hút thai trứng toàn phần}}. Chị đang dùng que cấy tránh thai, không ra huyết, không ho, không nhức đầu. Huyết áp 116/72 mmHg. Tử cung kích thước bình thường, âm đạo không có tổn thương. Siêu âm: {{buồng tử cung trống}}, không có thai. X-quang phổi bình thường. β-hCG đo mỗi tuần:
+E A 27-year-old woman comes to the office for follow-up {{7 weeks after suction curettage for a complete hydatidiform mole}}. She has a contraceptive implant and has no bleeding, cough, or headache. Blood pressure is 116/72 mm Hg. The uterus is normal in size, and there are no vaginal lesions. Ultrasonography shows {{an empty uterus}} and no pregnancy. Chest x-ray is normal. Weekly serum β-hCG values are shown:
+L Tuần 4 ~ Week 4 | {{3,150 mIU/mL}} | –
+L Tuần 5 ~ Week 5 | {{3,080 mIU/mL}} | –
+L Tuần 6 ~ Week 6 | {{3,240 mIU/mL}} | –
+L Tuần 7 ~ Week 7 | {{3,120 mIU/mL}} | < 5
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Cắt tử cung toàn phần ~ Total hysterectomy :: Bệnh nguy cơ thấp chữa khỏi gần 100% bằng hóa trị một thuốc. Chị còn trẻ, không cần mất tử cung.
+- Hóa trị phối hợp nhiều thuốc (EMA-CO) ~ Multiagent chemotherapy (EMA-CO) :: Dành cho nhóm nguy cơ cao, điểm FIGO/WHO từ 7 trở lên.
++ Methotrexate ~ Methotrexate :: hCG không giảm qua 4 lần đo trong 3 tuần là tân sinh nguyên bào nuôi sau thai trứng. Điểm nguy cơ thấp nên dùng một thuốc.
+- Rút que cấy vì gây hCG dương tính ~ Remove the implant because it raises hCG :: Tránh thai nội tiết không làm tăng hCG và rất cần trong thời gian theo dõi, để không nhầm với thai mới.
+- Tiếp tục đo β-hCG mỗi tuần thêm 3 tháng ~ Continue weekly β-hCG for 3 more months :: Đúng khi hCG vẫn đang giảm. Ở đây hCG đã đứng yên, đủ tiêu chuẩn chẩn đoán.
+T Vẽ nhanh bốn con số lên giấy. Đường đó đang đi xuống, đi ngang hay đi lên?
+X Tiêu chuẩn FIGO cho **tân sinh nguyên bào nuôi sau thai trứng**, chỉ cần một: hCG **đi ngang** (chênh trong 10%) qua **4 lần đo trong ít nhất 3 tuần**; hCG **tăng trên 10%** qua 3 lần đo trong ít nhất 2 tuần; hoặc mô học là ung thư nguyên bào nuôi. Không cần sinh thiết, vì mô dễ chảy máu ồ ạt.
+X Trước khi điều trị: loại trừ thai mới (đã siêu âm), chụp phổi, xếp giai đoạn và **tính điểm FIGO/WHO**. Chị dưới 40 tuổi, sau thai trứng, dưới 4 tháng, hCG dưới 10.000, không di căn: nguy cơ **thấp (0–6 điểm)**. Methotrexate hoặc actinomycin D chữa khỏi gần như tất cả và vẫn giữ khả năng sinh con.
+| hCG sau hút trứng | Ý nghĩa | Việc làm |
+| Giảm đều tới âm tính | Diễn tiến tốt | Theo dõi tiếp theo lịch |
+| Đi ngang 4 lần trong 3 tuần | Tân sinh nguyên bào nuôi | Xếp giai đoạn, hóa trị |
+| Tăng > 10% qua 3 lần trong 2 tuần | Tân sinh nguyên bào nuôi hoặc thai mới | Siêu âm trước, rồi hóa trị |
+O hCG đi ngang (4 lần trong 3 tuần) sau hút thai trứng là tân sinh nguyên bào nuôi; nguy cơ thấp thì điều trị bằng methotrexate.
+R FIGO 2021, bệnh nguyên bào nuôi; giáo trình Sản, bài 23
+
+@ qs19 s24 2
+V Nữ 30 tuổi đến khám vì quan hệ {{không dùng biện pháp tránh thai 4 ngày trước}}. Chị lo có thai và cũng muốn một cách tránh thai {{lâu dài, không phải nhớ mỗi ngày}}. Kinh đều 28 ngày, ngày đầu kỳ kinh cuối cách đây {{16 ngày}}. Chị có hai con, sinh thường. BMI {{34 kg/m²}}. Huyết áp 122/76 mmHg. Khám vùng chậu bình thường, không khí hư bất thường. Thử thai âm tính.
+E A 30-year-old woman comes to the office because she had {{unprotected intercourse 4 days ago}}. She is worried about pregnancy and also wants contraception that is {{long-term and does not require daily attention}}. Menses occur regularly every 28 days; her last menstrual period began {{16 days ago}}. She has two children, both delivered vaginally. BMI is {{34 kg/m²}}. Blood pressure is 122/76 mm Hg. Pelvic examination is normal without abnormal discharge. A pregnancy test is negative.
+Q Biện pháp nào phù hợp nhất?
+QE Which of the following is the most appropriate recommendation?
+- Chờ đến ngày có kinh rồi thử thai lại ~ Wait for expected menses, then repeat the pregnancy test :: Vẫn còn trong thời gian tránh thai khẩn cấp. Chờ đợi là bỏ lỡ cơ hội.
++ Đặt dụng cụ tử cung chứa đồng ~ Copper intrauterine device insertion :: Hiệu quả nhất trong tránh thai khẩn cấp (trên 99%), đặt được trong 5 ngày, không phụ thuộc cân nặng và dùng tiếp được 10 năm.
+- Levonorgestrel 1,5 mg uống một liều ~ Single oral dose of levonorgestrel 1.5 mg :: Tốt nhất trong 72 giờ, giảm hiệu quả sau đó và ở người BMI ≥ 30. Cũng không tránh thai lâu dài.
+- Tiêm medroxyprogesterone acetate ~ Depot medroxyprogesterone acetate injection :: Là cách tránh thai lâu dài, nhưng không có tác dụng khẩn cấp cho lần quan hệ đã qua.
+- Viên tránh thai phối hợp liều cao ~ High-dose combined oral contraceptive pills :: Kém hiệu quả nhất trong các cách khẩn cấp và gây nôn nhiều.
+T Đề cho ba con số: 4 ngày, ngày thứ 16, BMI 34. Cả ba đều đẩy về cùng một phía.
+X Chị quan hệ vào khoảng **ngày thứ 12**, sát ngày rụng trứng (khoảng ngày 14), nên khả năng có thai cao. Thuốc uống khẩn cấp hoạt động bằng cách **trì hoãn rụng trứng**; nếu trứng đã rụng thì gần như không còn tác dụng. Ion đồng gây độc cho tinh trùng nên vẫn hiệu quả quanh lúc rụng trứng.
+X Dụng cụ tử cung giải quyết **hai việc bằng một lần**: tránh thai khẩn cấp và tránh thai lâu dài. Dụng cụ tử cung levonorgestrel 52 mg cũng được chứng minh không kém trong 5 ngày đầu, nhưng không có trong lựa chọn.
+| Cách khẩn cấp | Thời hạn | Ghi chú |
+| Dụng cụ tử cung đồng | 5 ngày | Hiệu quả nhất, mọi cân nặng |
+| Ulipristal 30 mg | 5 ngày | Tốt hơn levonorgestrel sau 72 giờ và khi thừa cân |
+| Levonorgestrel 1,5 mg | 3 ngày (giảm dần đến 5 ngày) | Kém hơn khi BMI ≥ 30 |
+O Tránh thai khẩn cấp trong 5 ngày, nhất là khi BMI ≥ 30 hoặc muốn tránh thai lâu dài: dụng cụ tử cung chứa đồng hiệu quả nhất.
+R CDC 2024, thực hành tránh thai; giáo trình Sản, bài 24
+
+@ qs20 s25 3
+V Nữ 29 tuổi đến tư vấn tránh thai. Chị muốn {{cách hiệu quả cao}}, chưa định có con trong 5 năm tới. Chị có những cơn nhức đầu nửa bên, {{trước đó nhìn thấy đường zíc zắc sáng khoảng 20 phút}}, 1–2 lần mỗi tháng. Kinh đều nhưng {{ra nhiều, kéo dài 8 ngày}}, phải thay băng mỗi 2 giờ. Chị không hút thuốc. Huyết áp 116/72 mmHg. Khám vùng chậu và siêu âm bình thường. Thử thai âm tính. Hb {{10,2 g/dL}}, ferritin 9 ng/mL.
+E A 29-year-old woman comes to the office for contraceptive counseling. She wants {{a highly effective method}} and does not plan to have children for at least 5 years. She has unilateral headaches once or twice monthly {{preceded by about 20 minutes of shimmering zigzag lines}}. Menses are regular but {{heavy, lasting 8 days}}, and she changes pads every 2 hours. She does not smoke. Blood pressure is 116/72 mm Hg. Pelvic examination and ultrasonography are normal. A pregnancy test is negative. Hemoglobin is {{10.2 g/dL}}, and ferritin is 9 ng/mL.
+Q Biện pháp nào phù hợp nhất?
+QE Which of the following is the most appropriate contraceptive method?
+- Dụng cụ tử cung chứa đồng ~ Copper intrauterine device :: An toàn với migraine và rất hiệu quả, nhưng làm kinh ra nhiều hơn. Chị đã thiếu máu thiếu sắt.
++ Dụng cụ tử cung levonorgestrel 52 mg ~ Levonorgestrel 52-mg intrauterine device :: Hiệu quả trên 99%, không có estrogen và giảm mạnh lượng máu kinh. Đáp ứng cả ba yêu cầu.
+- Miếng dán tránh thai ~ Transdermal contraceptive patch :: Có estrogen, chống chỉ định khi migraine có tiền triệu.
+- Viên tránh thai phối hợp ~ Combined oral contraceptive pills :: Estrogen làm tăng nguy cơ đột quỵ thiếu máu ở người migraine có tiền triệu, ở mọi lứa tuổi.
+- Vòng đặt âm đạo ~ Vaginal contraceptive ring :: Cũng chứa estrogen, hấp thu vào máu, cùng chống chỉ định.
+T Lập ba cột: loại vì nguy hiểm, loại vì làm bệnh khác nặng hơn, còn lại gì?
+X Đường zíc zắc sáng 20 phút trước khi đau đầu là **tiền triệu của migraine**. Migraine có tiền triệu tự nó đã tăng nguy cơ đột quỵ, thêm **estrogen** thì tăng nữa: loại 4 theo CDC và WHO, tức không được dùng. Ba đáp án viên, dán và vòng âm đạo **cùng chứa estrogen** nên sai vì cùng một lý do.
+X Còn lại hai dụng cụ tử cung, và chi tiết **rong kinh, thiếu máu thiếu sắt** chọn giúp bạn. Loại levonorgestrel giảm lượng máu kinh tới 70–95%, thường được coi là điều trị nội khoa hiệu quả nhất cho kinh nhiều. Nhớ bù sắt và hẹn khám lại; nếu kinh nhiều từ lần đầu có kinh thì tìm thêm bệnh von Willebrand.
+| Tình huống | Estrogen | Chỉ progestin | Vòng đồng |
+| Migraine có tiền triệu | Không | Được | Được |
+| ≥ 35 tuổi, hút ≥ 15 điếu mỗi ngày | Không | Được | Được |
+| Từng huyết khối | Không | Được, xét từng ca | Được |
+| Kinh nhiều, thiếu máu | Được nếu không có chống chỉ định | Tốt nhất: vòng levonorgestrel | Tránh nếu có cách khác |
+O Migraine có tiền triệu chống chỉ định mọi biện pháp có estrogen; nếu kèm kinh nhiều, dụng cụ tử cung levonorgestrel là lựa chọn tốt nhất.
+R CDC US MEC 2024; giáo trình Sản, bài 25

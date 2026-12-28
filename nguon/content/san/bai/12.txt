@@ -1,0 +1,96 @@
+id: 12
+title: COVID-19 và thai kỳ
+part: 2
+src: Giáo trình bài 12
+lead: Thai phụ dễ nặng hơn, khó thở là dấu báo động, vắc-xin an toàn và mẹ vẫn được cho bú.
+%% learn
+## Tác nhân và cơ chế
+- **SARS-CoV-2:** virus ARN, họ Coronaviridae. Protein **S** gắn thụ thể **ACE2**, cần TMPRSS2 để vào tế bào.
+- ACE2 có nhiều ở **phế bào type II** (tạo surfactant), ruột, tim, thận.
+- Nặng lên khi interferon type I chậm → bão cytokin (IL-6, TNF) → tổn thương phế nang, **ARDS**, **vi huyết khối** (PAI-1 tăng, ức chế tiêu sợi huyết).
+- Lây qua giọt bắn, tiếp xúc; ít gặp phân – miệng. Ủ bệnh **4–5 ngày**. Nặng thường khoảng **1 tuần** sau khởi phát.
+## Vì sao thai phụ dễ nặng?
+| Hệ | Thay đổi khi có thai | Hậu quả |
+| Miễn dịch | Lệch về Th2, giảm NK và tế bào hình tua gai | Thải virus chậm |
+| Hô hấp | Cơ hoành nâng, **giảm dung tích cặn chức năng**, tăng tiêu thụ oxy | Tụt oxy nhanh |
+| Đông máu | **Tăng đông** sinh lý | Cộng thêm huyết khối do COVID |
+Số liệu CDC so với phụ nữ không có thai cùng tuổi: ICU **gấp 3**, thở máy **gấp 2,9**, tử vong **gấp 1,7**.
+## Ảnh hưởng lên thai kỳ
+- 3 tháng đầu: ít bằng chứng ảnh hưởng.
+- 3 tháng cuối: tăng **sinh non**, FGR, thai lưu, TSG.
+- **Lây dọc** có thể xảy ra nhưng hiếm; trẻ thường nhẹ hoặc không triệu chứng.
+## Chẩn đoán
+RT-PCR là tiêu chuẩn vàng. Triệu chứng như người không mang thai: sốt, ho, mất mùi, đau họng, tiêu chảy.
+> Khó thở nhẹ do thai kỳ không làm tụt SpO2. **SpO2 < 95%** ở thai phụ là bất thường.
+## Xử trí thực hành
+- Nhẹ: theo dõi tại nhà, hạ sốt, uống nước, theo dõi SpO2 và cử động thai.
+- SpO2 < 95%, thở > 24–30 lần/phút, khó thở tăng: nhập viện, **oxy đích SpO2 ≥ 95%**, nằm nghiêng trái.
+- **Corticoid** khi cần oxy; **heparin** dự phòng huyết khối khi nằm viện.
+- COVID không phải chỉ định mổ lấy thai. Chấm dứt thai kỳ theo chỉ định sản hoặc khi mẹ suy hô hấp nặng cần cải thiện thông khí.
+## Mẹ và bé
+WHO: vẫn **da kề da** và **bú mẹ** kể cả khi mẹ nhiễm: mang khẩu trang, rửa tay, vệ sinh bề mặt.
+## Vắc-xin
+- Vắc-xin mRNA: không tăng sẩy thai, sinh non, FGR. Tin đồn phản ứng chéo với syncytin-1 của nhau là **sai**.
+- Khuyến cáo tiêm cho thai phụ, nhất là nhân viên y tế và người có bệnh nền.
+%% core
+- Protein **S** gắn **ACE2**; nặng do bão cytokin và **vi huyết khối**.
+- Thai phụ: ICU **×3**, thở máy **×2,9**, tử vong **×1,7**.
+- **SpO2 < 95%** là bất thường, không giải thích bằng "thai kỳ khó thở".
+- COVID nặng gây **sinh non, FGR, thai lưu**; lây dọc hiếm.
+- Nhập viện: oxy ≥ 95%, corticoid khi cần oxy, **heparin** dự phòng.
+- **Da kề da, bú mẹ** khi mẹ nhiễm; đeo khẩu trang.
+- **Vắc-xin mRNA an toàn**, nên tiêm.
+%% num
+4–5 ngày :: Ủ bệnh trung bình
+× 3 / × 2,9 / × 1,7 :: ICU / thở máy / tử vong so với không mang thai
+≥ 95% :: SpO2 đích của thai phụ
+Khoảng 1 tuần :: Thời điểm bệnh hay trở nặng
+%% trap
+Mẹ nhiễm COVID thì phải mổ lấy thai. => Đường sinh theo chỉ định sản khoa.
+Phải tách bé và ngưng sữa mẹ. => WHO khuyến khích da kề da và bú mẹ kèm phòng lây.
+Khó thở do bụng to nên không cần đo SpO2. => Thai kỳ bình thường không làm SpO2 dưới 95%.
+Vắc-xin mRNA gây sẩy thai. => Dữ liệu không cho thấy tăng sẩy thai.
+%% algo
+Thai phụ nghi COVID-19
+- Mang khẩu trang, test nhanh/RT-PCR
+- Đo SpO2, nhịp thở, mạch; khám sản, tim thai
+- SpO2 ≥ 95%, thở < 24: điều trị tại nhà, dặn dấu báo động
+- SpO2 < 95% hoặc khó thở: nhập viện, oxy, corticoid, heparin
+- Đánh giá thai theo tuổi thai; chấm dứt theo chỉ định sản hoặc suy hô hấp không kiểm soát
+%% ask
+Vì sao thai phụ tụt oxy nhanh? :: Dung tích cặn chức năng giảm trong khi tiêu thụ oxy tăng.
+%% quiz
+#4
+Chị P., 31 tuổi, thai 30 tuần, COVID-19 ngày thứ 7. Hôm nay khó thở khi đi lại trong phòng. Nhịp thở 28, mạch 114, SpO2 91% khí trời, HA 112/70, nhiệt độ 38,2°C. X-quang: mờ hai đáy ngoại vi. CTG có đáp ứng.
+? Kế hoạch phù hợp nhất?
+- Theo dõi tại nhà vì khó thở do thai to, đo SpO2 hai lần mỗi ngày, uống nhiều nước
++ Nhập viện, oxy giữ SpO2 ≥ 95%, dexamethason, heparin dự phòng, theo dõi thai
+- Azithromycin uống, hạ sốt, vật lý trị liệu hô hấp, tái khám sau 3 ngày
+- Mổ lấy thai ngay hôm nay để cải thiện hô hấp, dexamethason sau mổ
+= Tuần thứ hai là lúc bệnh trở nặng. SpO2 91% là bất thường ở thai phụ. Corticoid giảm tử vong khi cần oxy; COVID cộng thai kỳ làm tăng đông nên cần heparin. Thai đang tốt, 30 tuần: chưa có lý do chấm dứt.
+#3
+Chị M., thai 16 tuần, điều dưỡng, chưa tiêm vắc-xin COVID-19 vì sợ sẩy thai.
+? Tư vấn dựa bằng chứng?
++ Nên tiêm vắc-xin mRNA; không tăng sẩy thai, còn COVID thai kỳ dễ nặng
+- Hoãn đến sau khi cai sữa vì chưa có dữ liệu an toàn cho mẹ và bé
+- Tiêm vắc-xin sống giảm độc lực để tạo miễn dịch bền hơn cho con
+- Chống chỉ định mọi vắc-xin trong thai kỳ, chỉ mang khẩu trang N95
+= Nhân viên y tế là nhóm phơi nhiễm cao. Theo dõi hàng nghìn thai phụ tiêm mRNA không ghi nhận tăng biến cố thai kỳ. Vắc-xin sống mới là loại tránh trong thai kỳ.
+#3
+Chị T. sinh thường tại bệnh viện, test COVID-19 dương tính, triệu chứng nhẹ, SpO2 98%. Bé 3.100 g khỏe.
+? Hướng dẫn chăm sóc bé?
+- Vắt sữa bỏ đi trong 1 tuần để duy trì sữa, bé uống sữa công thức
++ Da kề da và bú mẹ, mẹ mang khẩu trang, rửa tay trước khi chạm bé
+- Chỉ cho bé bú trực tiếp sau khi mẹ có hai lần xét nghiệm âm tính
+- Cách ly bé 14 ngày ở phòng riêng, dùng sữa công thức
+= WHO khuyến khích da kề da và bú mẹ dù mẹ nhiễm. Virus hầu như không lây qua sữa; nguy cơ chính là giọt bắn nên cần khẩu trang và rửa tay.
+#5
+Chị K., thai 32 tuần, COVID nguy kịch, thở máy FiO2 0,9, PaO2/FiO2 75, nằm sấp khó do bụng lớn, huyết động nâng đỡ noradrenalin liều thấp. Đã đủ corticoid phổi thai. CTG giảm dao động nội tại. Bác sĩ hồi sức xin ý kiến sản khoa.
+? Quyết định nào có cân nhắc tốt nhất?
+- Khởi phát bằng prostaglandin, chờ sinh thường để tránh gánh nặng mổ
++ Hội chẩn đa chuyên khoa, nghiêng về mổ lấy thai tại nơi có hồi sức
+- Chuyển ngay sang viện chuyên phổi bằng xe cứu thương, mổ tại đó
+- Không can thiệp sản khoa đến 37 tuần, tiếp tục thở máy nằm ngửa
+= Suy hô hấp kháng trị, tử cung to hạn chế cơ hoành, tim thai xấu, thai 32 tuần tiên lượng tốt: lợi ích của lấy thai cao cho cả hai. Khởi phát chuyển dạ kéo dài không phù hợp khi mẹ nguy kịch. COVID đơn thuần không là chỉ định mổ, nhưng suy hô hấp kháng trị thì có.
+%% note
+Giáo trình tập trung cơ chế và dịch tễ. Phần nhận định SpO2, corticoid, heparin được bổ sung theo hướng dẫn điều trị hiện hành để làm được ca lâm sàng.

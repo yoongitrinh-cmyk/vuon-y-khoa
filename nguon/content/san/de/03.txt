@@ -1,0 +1,61 @@
+#3t
+? Phụ nữ quanh mãn kinh có chu kỳ không rụng trứng, rong kinh, căng vú. Thay đổi nội tiết nào đến trước và giải thích các triệu chứng này?
+- Estradiol tụt nhanh, LH tăng sớm hơn FSH
++ Progesteron giảm trước, estrogen trội tương đối
+- Prolactin tăng làm nội mạc tử cung dày lên và căng vú
+- Estrone từ mô mỡ tăng và ức chế FSH
+= Không rụng trứng thì không có hoàng thể nên progesteron giảm trước. Estrogen không bị đối kháng gây rong kinh, đau vú, tăng sinh nội mạc. Estradiol chỉ tụt sâu ở giai đoạn sau.
+#4t
+? Bà 53 tuổi dùng nội tiết mãn kinh đúng liều, hết bốc hỏa nhưng FSH vẫn 45 mIU/mL. Giải thích nào hợp lý nhất?
+- Thuốc không được hấp thu, cần tăng liều estrogen
+- Có u tuyến yên tiết FSH, cần chụp MRI
++ Hết nang noãn nên inhibin thấp, FSH vẫn cao
+- Progestogen kích thích tuyến yên tiết FSH
+= FSH chịu ức chế của cả estrogen và inhibin. Bù estrogen không tạo lại inhibin nên FSH vẫn cao. Vì vậy theo dõi hiệu quả bằng triệu chứng, không chỉnh liều theo FSH.
+#3t
+? Phụ nữ còn tử cung phải dùng thêm progestogen khi bù estrogen. Mục đích chính là gì?
+- Giảm nguy cơ ung thư vú do dùng estrogen kéo dài
+- Tăng hiệu quả chống loãng xương
+- Giảm nguy cơ huyết khối tĩnh mạch
++ Ngăn nội mạc tử cung tăng sinh quá mức
+= Estrogen đơn độc làm nội mạc tăng sinh, có thể tiến triển thành ung thư. Progestogen đối kháng tác dụng đó. Đã cắt tử cung thì không cần, vì progestogen không làm giảm nguy cơ ung thư vú hay huyết khối.
+#3c
+Bà Đ., 51 tuổi, đã cắt tử cung vì u xơ 6 năm trước, còn hai buồng trứng. Năm tháng nay bốc hỏa 9 cơn/ngày, vã mồ hôi đêm. FSH 62 rồi 58 mIU/mL sau 5 tuần, estradiol 14 pg/mL. HA 118/74 mmHg, BMI 23, nguy cơ ASCVD 10 năm 2%, nhũ ảnh bình thường, không tiền căn huyết khối.
+? Phác đồ nào phù hợp?
+- Estrogen kèm progestogen 12–14 ngày mỗi tháng
+- Estrogen kèm progestogen liên tục hằng ngày
++ Estrogen đơn thuần, liều thấp nhất có hiệu quả
+- Estrogen đặt âm đạo liều thấp
+= Không còn tử cung thì chỉ cần estrogen. Bà dưới 60 tuổi, bốc hỏa nặng, nguy cơ tim mạch thấp nên có chỉ định. Estrogen đặt âm đạo chỉ trị khô rát tại chỗ, không hết bốc hỏa.
+#4c
+Bà Q., 58 tuổi, mãn kinh 4 năm, bốc hỏa mức trung bình. Hút thuốc 10 điếu/ngày, HA 148/92 mmHg, LDL 4,1 mmol/L, nguy cơ ASCVD 10 năm là 12%. Nhũ ảnh bình thường. Bà muốn dùng nội tiết "cho trẻ lại".
+? Hướng xử trí nào đúng?
+- Nội tiết uống liều thấp vì mãn kinh chưa quá 10 năm
+- Nội tiết qua da vì tránh chuyển hóa qua gan
+- Nội tiết uống kèm statin và thuốc hạ áp
++ Không dùng nội tiết, chỉnh nguy cơ tim mạch trước
+= Cửa sổ 10 năm là điều kiện cần nhưng chưa đủ. ASCVD > 10% là chống chỉ định; đường qua da chỉ dành cho nhóm 5–10%. Bỏ thuốc lá, hạ áp, statin và điều trị bốc hỏa không nội tiết.
+#3c
+Bà S., 60 tuổi, mãn kinh 11 năm, gãy đầu dưới xương quay khi ngã ở tư thế đứng. BMI 19. DEXA cổ xương đùi T-score −2,8. Calci, vitamin D, TSH, creatinin bình thường. Không bốc hỏa.
+? Phân loại và điều trị nào đúng?
+- Thiểu xương; calci, vitamin D, đo lại sau 2 năm
+- Loãng xương; nội tiết phối hợp liên tục kèm calci, vitamin D
++ Loãng xương nặng; bisphosphonat, calci, vitamin D
+- Loãng xương; tập luyện và uống nhiều sữa
+= T-score ≤ −2,5 kèm gãy xương do chấn thương nhẹ là loãng xương nặng, phải dùng thuốc chống hủy xương. Bà đã 60 tuổi, mãn kinh trên 10 năm và không bốc hỏa nên không bắt đầu nội tiết.
+#4c
+Bà N., 54 tuổi, mãn kinh 3 năm, dùng nội tiết phối hợp liên tục 14 tháng nay. Hai tuần nay ra máu âm đạo thấm băng. BMI 29. Cổ tử cung trơn láng, không tổn thương. Siêu âm: nội mạc 9 mm, không đồng nhất.
+? Bước tiếp theo nào đúng?
+- Tăng liều progestogen, siêu âm lại sau 3 tháng
+- Đổi sang phác đồ chu kỳ để có kinh đều
+- Làm Pap, nếu bình thường thì yên tâm
++ Ngưng nội tiết và sinh thiết nội mạc tử cung
+= Ra máu lại sau hơn một năm dùng nội tiết liên tục, nội mạc 9 mm không đồng nhất: phải loại ung thư nội mạc bằng mô học. Pap không khảo sát được nội mạc.
+#3c
+Chị Y., 44 tuổi, kinh thưa dần rồi mất kinh 4 tháng, bốc hỏa nhẹ. Ba tuần nay buồn nôn buổi sáng, căng vú. PARA 2002, không ngừa thai vì "nghĩ mình mãn kinh". HA 116/70 mmHg. Tử cung mềm, to như thai 8–10 tuần.
+? Việc cần làm đầu tiên?
++ Thử β-hCG
+- Đo FSH và estradiol hai lần
+- Bắt đầu nội tiết theo chu kỳ
+- Sinh thiết nội mạc tử cung
+= Dưới 45 tuổi mà mất kinh luôn phải loại trừ có thai trước. Buồn nôn, căng vú, tử cung to mềm càng gợi ý. Quanh mãn kinh vẫn có thể rụng trứng nên vẫn cần ngừa thai.

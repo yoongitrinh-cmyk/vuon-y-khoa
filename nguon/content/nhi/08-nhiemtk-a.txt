@@ -1,0 +1,513 @@
+#ID h59
+#GROUP nhiemtk
+#TITLE Viêm màng não do vi khuẩn ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 59 (tr. 236–247)
+== OVERVIEW
+## Vi trùng theo tuổi
+| Tuổi | Vi trùng | Kháng sinh ban đầu |
+| **< 1 (–3) tháng** | **Liên cầu nhóm B, E. coli, Listeria** | **Cefotaxime + ampicillin** ± gentamicin |
+| **> 1–3 tháng** | **Phế cầu, não mô cầu**, Hib | **Ceftriaxone 100 mg/kg/ngày + vancomycin 60 mg/kg/ngày** |
+| Sau mổ, dẫn lưu, chấn thương sọ | Tụ cầu, Gram âm | Vancomycin + ceftazidime hoặc meropenem |
+## Dấu hiệu theo tuổi
+- **Nhũ nhi**: sốt hoặc **hạ thân nhiệt**, bú kém, **thóp phồng**, khóc thét, ói, co giật. **Cổ gượng thường không có dưới 12–18 tháng**.
+- Trẻ lớn: sốt, nhức đầu, ói, **cổ gượng, Kernig, Brudzinski**, sợ ánh sáng. **Tử ban** → não mô cầu.
+## Dịch não tủy
+| | **Vi khuẩn** | **Virus** | **Lao** |
+| Màu | **Đục** | Trong | Vàng chanh |
+| Bạch cầu | **> 1.000, neutrophil** | < 1.000, lympho | 50–500, lympho |
+| Đạm (g/L) | **> 1** | < 1 | 1–5 |
+| **Đường (dịch/máu)** | **< 0,4–0,5** | Bình thường | **Rất thấp** |
+| **Lactate** | **> 3–3,5** | Bình thường | Cao |
+- **Đã uống kháng sinh**: cấy âm nhưng tế bào, đạm, đường vẫn gợi ý; làm **PCR**.
+- **Hoãn chọc dò** khi: tăng áp lực nội sọ, dấu thần kinh khu trú, hôn mê, **sốc, rối loạn đông máu**. → **Cấy máu, cho kháng sinh ngay, rồi CT**. **Không bao giờ hoãn kháng sinh**.
+## Điều trị
+- **Dexamethasone 0,15 mg/kg mỗi 6 giờ × 2–4 ngày**, cho **trước hoặc cùng** liều kháng sinh đầu: giảm **điếc** (rõ với **Hib**). Không cho trẻ sơ sinh.
+- Thời gian: **não mô cầu 5–7 ngày; Hib 7–10; phế cầu 10–14; liên cầu B 14–21; Gram âm 21**.
+- Hỗ trợ: dịch đủ, chống co giật, theo dõi natri (**SIADH** hay mất muối não).
+## Biến chứng
+- **Điếc** (hay gặp nhất, nhất là phế cầu) → **đo thính lực trước khi về hoặc trong 4 tuần**. **Tụ dịch dưới màng cứng**: sốt kéo dài, vòng đầu to, thóp phồng. Não úng thủy, áp-xe, động kinh.
+## Phòng
+- Vắc-xin Hib, phế cầu, não mô cầu. **Người tiếp xúc gần với não mô cầu: rifampicin 10 mg/kg × 2 lần/ngày × 2 ngày**, hoặc ceftriaxone một liều, ciprofloxacin.
+>> "**Kháng sinh không chờ CT, không chờ kim**."
+!! Trẻ < 1 tuổi sốt + co giật: đừng gọi "sốt co giật" khi chưa nghĩ viêm màng não.
+== CORE
+- Sơ sinh: **liên cầu B, E. coli, Listeria** → cefotaxime + ampicillin.
+- Sau 3 tháng: **phế cầu, não mô cầu** → ceftriaxone + vancomycin.
+- Nhũ nhi: **thóp phồng**, không có cổ gượng.
+- Dịch: đục, neutrophil, **đường thấp, đạm cao, lactate cao**.
+- Có dấu tăng áp lực sọ: kháng sinh trước.
+- Dexamethasone trước kháng sinh: giảm điếc.
+- **Đo thính lực** sau bệnh.
+- Sốt lại, vòng đầu to: tụ dịch dưới màng cứng.
+- Não mô cầu: 5–7 ngày; phòng người tiếp xúc.
+- Theo dõi natri.
+!! Bẫy thi: ceftriaxone **không** diệt được **Listeria**; trẻ nhỏ phải có ampicillin.
+== Q
+?P3
+Bé 20 ngày tuổi sốt 38,4 °C, bú kém, thóp phồng. Dịch não tủy đục, 2.400 bạch cầu, 85% neutrophil, đường 18 mg/dL. Kháng sinh ban đầu?
++ Cefotaxime và ampicillin :: Phủ liên cầu B, E. coli và Listeria.
+- Ceftriaxone đơn thuần :: Không phủ Listeria, tránh ở sơ sinh vàng da.
+- Vancomycin đơn thuần :: Không phủ Gram âm.
+- Azithromycin uống :: Không vào dịch não tủy.
+! Sơ sinh: đừng quên ampicillin.
+?P4
+Bé 5 tuổi sốt, nhức đầu, cổ gượng, lơ mơ Glasgow 9, đồng tử phải 5 mm phản xạ chậm. Trình tự đúng?
++ Cấy máu, dexamethasone, kháng sinh rồi CT sọ :: Có dấu tăng áp lực nội sọ, hoãn chọc dò.
+- Chọc dò tủy sống ngay rồi mới cho kháng sinh :: Nguy cơ tụt não.
+- CT sọ, đợi đọc kết quả rồi mới cho kháng sinh :: Trễ kháng sinh, tăng tử vong.
+- Mannitol rồi theo dõi, chưa cần dùng kháng sinh :: Không chữa nhiễm trùng.
+! Thuốc trước, máy sau, kim cuối.
+?P5
+Bé 8 tháng viêm màng não do phế cầu, hết sốt ngày 3, nay ngày 8 sốt lại 38,8 °C, quấy, vòng đầu tăng 2 cm, thóp phồng. Dịch não tủy đang tốt lên. Bước tiếp?
++ Siêu âm hoặc CT tìm tụ dịch dưới màng cứng :: Biến chứng hay gặp ở nhũ nhi.
+- Đổi sang kháng sinh uống và cho xuất viện :: Đang có biến chứng.
+- Ngưng hết kháng sinh vì nghĩ là sốt do thuốc :: Vòng đầu tăng, thóp phồng.
+- Truyền thêm dịch vì thóp phồng do thiếu nước :: Thiếu nước thì thóp lõm.
+! Sốt lại, đầu to ra: có dịch.
+?P4
+Bé 4 tuổi vừa khỏi viêm màng não do phế cầu, sắp xuất viện, khám thần kinh bình thường. Việc bắt buộc trước khi về hoặc trong 4 tuần?
++ Đo thính lực :: Điếc là di chứng thường gặp nhất, can thiệp sớm.
+- Chụp MRI não mỗi tháng :: Không cần khi ổn.
+- Sinh thiết màng não :: Không có chỉ định.
+- Uống phenobarbital 2 năm :: Không dự phòng thường quy.
+! Màng não khỏi, hỏi đôi tai.
+?P5
+Trường mẫu giáo có một bé nhập viện vì viêm màng não não mô cầu. Nhóm nào cần uống thuốc dự phòng ngay?
++ Người nhà ở chung và bạn cùng lớp tiếp xúc gần :: Trong 24 giờ, rifampicin, ceftriaxone hoặc cipro.
+- Mọi trẻ trong toàn quận và các quận lân cận :: Quá mức, không cần.
+- Chỉ người đã có sốt và nhức đầu, cổ gượng :: Những người này cần điều trị, không phải dự phòng.
+- Không ai, vì chỉ cần tiêm vắc-xin là đủ rồi :: Vắc-xin cần 1–2 tuần mới có tác dụng.
+! Gần – chung nhà – chung hơi thở: uống ngay.
+?E5.3T
+Dịch não tủy nào phù hợp viêm màng não mủ?
++ 3.200 bạch cầu, 90% neutrophil, đường 12 mg/dL :: Đục, đường rất thấp.
+- 120 bạch cầu, 90% lympho, đường 62 mg/dL :: Virus.
+- 4 bạch cầu, 100% lympho, đường 60 mg/dL :: Bình thường.
+- 260 bạch cầu, 80% lympho, đường 22 mg/dL :: Lao, đạm rất cao.
+! Neutrophil nhiều, đường hết.
+?E6.4
+Bé 3 tuổi viêm màng não mủ, natri 121 mmol/L, tỉ trọng niệu cao, natri niệu 80, huyết áp và tưới máu bình thường, tăng cân 300 g. Xử trí chính?
++ Hạn chế dịch, theo dõi natri :: SIADH, đẳng tích.
+- Bolus NaCl 0,9% nhiều lần :: Không thiếu thể tích.
+- Truyền glucose 5% tự do :: Hạ natri nặng hơn.
+- Desmopressin xịt mũi :: Làm nặng thêm.
+! Natri thấp mà không khô: giữ nước.
+?E1.4
+Bé 2 tuổi đã uống cefixime 3 ngày, nay cổ gượng. Dịch: 900 bạch cầu, 70% neutrophil, đường thấp, nhuộm Gram và cấy âm. Xét nghiệm tìm mầm bệnh nên thêm?
++ PCR vi khuẩn trong dịch não tủy :: Vẫn dương khi vi khuẩn đã chết vì kháng sinh.
+- Cấy lại dịch não tủy sau hai tuần nữa :: Quá trễ, ít giá trị.
+- Kháng thể ASO trong huyết thanh bé :: Không tìm được phế cầu.
+- Test da với tuberculin, chờ sau 72 giờ :: Không phải hướng chính.
+! Cấy câm thì hỏi gen.
+?E2.5
+Bé 14 tháng chưa tiêm Hib, viêm màng não. Bác sĩ định cho dexamethasone sau liều kháng sinh đầu 12 giờ. Nhận xét đúng?
++ Quá trễ; phải cho trước hoặc cùng liều đầu :: Mục đích là chặn bão viêm khi vi khuẩn vỡ.
+- Đúng lúc; dexamethasone cho lúc nào cũng được :: Hiệu quả mất sau vài giờ.
+- Không bao giờ dùng dexamethasone cho trẻ em :: Có lợi, nhất là Hib.
+- Phải đợi cấy dương tính với Hib rồi mới dùng :: Trễ nhiều ngày.
+! Dexa đi trước, kháng sinh theo sau.
+
+#ID h60
+#GROUP nhiemtk
+#TITLE Viêm não ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 60 (tr. 248–284)
+== OVERVIEW
+## Khi nào là viêm não?
+- **Thay đổi tri giác, hành vi ≥ 24 giờ** không do nguyên nhân khác **+** ≥ 2–3 dấu: sốt, co giật, dấu thần kinh khu trú, bạch cầu dịch não tủy ≥ 5, hình ảnh hoặc điện não bất thường.
+| Nguyên nhân | Gợi ý | Điều trị |
+| **Viêm não Nhật Bản** | 2–8 tuổi, nông thôn, mùa mưa; run, loạn trương lực; **đồi thị** trên MRI; **IgM** dịch não tủy | Hỗ trợ; **vắc-xin** |
+| **Herpes simplex** | Khu trú, nói lạ, **thùy thái dương** một bên, có hồng cầu; **PCR** | **Acyclovir** |
+| **Enterovirus A71** | Tay chân miệng, **giật mình, run**, thân não | Theo phân độ |
+| **Tự miễn (anti-NMDA)** | **Hành vi lạ → co giật → múa miệng tay → mất nói**, rối loạn thực vật | **Corticoid, IVIG, thay huyết tương**; tìm **u quái buồng trứng** |
+| **ADEM, MOG** | 1–3 tuần sau nhiễm trùng, đa ổ chất trắng | Methylprednisolone |
+## Cấp cứu trước
+- ABC, chống co giật, chống phù não (đầu cao 30°, mannitol hoặc NaCl 3%), đường huyết, natri.
+- **Acyclovir tĩnh mạch ngay khi nghi viêm não**, không chờ PCR: 10–15 mg/kg mỗi 8 giờ (**sơ sinh 20 mg/kg**), **14–21 ngày**. Truyền chậm, đủ nước (**tinh thể thận**).
+- **PCR HSV âm trong 72 giờ đầu** chưa loại trừ: **chọc lại sau 3–7 ngày** nếu còn nghi.
+- Kháng sinh phủ viêm màng não mủ cho đến khi loại trừ.
+## Xét nghiệm
+- Dịch não tủy: trong, lympho, đạm tăng nhẹ, đường bình thường. **MRI** nhạy hơn CT. Điện não: HSV có sóng nhọn chu kỳ thùy thái dương; anti-NMDA có **delta brush**. **JEV IgM** dương từ ngày 4–7.
+## Tiên lượng
+- **Viêm não Nhật Bản**: tử vong 20–30%, di chứng 30–50%. HSV không điều trị: tử vong > 70%. Anti-NMDA: đa số hồi phục nếu chữa sớm.
+- Sau HSV mà **xấu lại với múa vờn, rối loạn hành vi**: nghĩ **anti-NMDA sau HSV**.
+## Phòng
+- Vắc-xin viêm não Nhật Bản, diệt muỗi, ngủ mùng; sởi, thủy đậu; rửa tay.
+>> **Nhật Bản – đồi thị; Herpes – thái dương; EV71 – thân não.**
+!! Sốt + rối loạn hành vi ở trẻ **đừng vội gọi là tâm thần**.
+== CORE
+- Rối loạn tri giác **≥ 24 giờ** + sốt, co giật.
+- **Acyclovir ngay**, không chờ.
+- HSV: **thùy thái dương**, PCR.
+- Nhật Bản: **đồi thị**, IgM, không thuốc đặc hiệu.
+- EV71: giật mình, thân não.
+- Anti-NMDA: hành vi lạ, múa miệng; tìm **u quái buồng trứng**.
+- ADEM: đa ổ sau nhiễm trùng → corticoid.
+- MRI > CT.
+- PCR âm sớm: **làm lại**.
+- Vắc-xin viêm não Nhật Bản.
+!! Bẫy thi: dịch não tủy **bình thường** ngày đầu vẫn có thể là viêm não.
+== Q
+?P3
+Bé 6 tuổi ở vùng trồng lúa, sốt 39,5 °C 3 ngày, ói, lơ mơ, run tay, cứng người. Chưa tiêm đủ vắc-xin. Dịch não tủy 80 lympho, đường bình thường. MRI tăng tín hiệu đồi thị hai bên. Xét nghiệm xác định?
++ IgM viêm não Nhật Bản trong dịch não tủy :: Đồi thị, mùa mưa, trẻ chưa tiêm.
+- PCR lao trong dịch não tủy lần thứ hai :: Đường phải thấp, bán cấp.
+- Kháng thể kháng dsDNA trong huyết thanh :: Không phù hợp.
+- Cấy máu tìm não mô cầu trong hai tuần :: Không phù hợp dịch lympho.
+! Đồi thị và đồng lúa: Nhật Bản.
+?P4
+Bé 4 tuổi sốt, co giật cục bộ tay phải, nói nhảm 1 ngày. Dịch não tủy 60 lympho, 200 hồng cầu. PCR HSV gửi đi, 48 giờ mới có. Xử trí hôm nay?
++ Acyclovir tĩnh mạch ngay :: Trễ làm tăng tử vong, di chứng.
+- Chờ PCR dương tính rồi mới cho :: Mất 48 giờ vàng.
+- Methylprednisolone xung đơn thuần :: Chưa có cơ sở, chưa phủ HSV.
+- Oseltamivir uống trong năm ngày :: Dành cho cúm.
+! Nghi viêm não là treo acyclovir.
+?P5
+Bé gái 13 tuổi 3 tuần nay nói lộn xộn, hoang tưởng, được gửi khoa tâm thần. Nay co giật, miệng chép liên tục, tay múa, mất nói, mạch và huyết áp dao động. Dịch 25 lympho, PCR HSV âm, điện não delta brush. Cần tìm thêm gì?
++ U quái buồng trứng bằng siêu âm hoặc MRI :: Viêm não anti-NMDA thường kèm u ở bé gái lớn.
+- Sán não bằng xét nghiệm huyết thanh, soi phân :: Không giải thích bệnh cảnh.
+- U tuyến yên bằng định lượng prolactin và GH :: Không liên quan.
+- Ngộ độc chì bằng chụp X-quang bụng và xương :: Không phù hợp.
+! Hành vi lạ rồi múa miệng: tìm u quái.
+?P4
+Bé 5 tuổi lên thủy đậu 2 tuần trước, nay lơ mơ, yếu hai chân, nhìn mờ. MRI: nhiều ổ lớn bờ mờ ở chất trắng và đồi thị. Dịch: 30 lympho, không vi trùng. Điều trị đầu tay?
++ Methylprednisolone tĩnh mạch liều cao :: ADEM sau nhiễm trùng.
+- Ceftriaxone và vancomycin trong 21 ngày :: Không phải vi khuẩn.
+- Thuốc kháng lao bốn thứ trong 12 tháng :: Không phù hợp.
+- Interferon beta kéo dài suốt nhiều năm :: Cho đa xơ cứng, chưa có chẩn đoán.
+! Đa ổ sau virus: corticoid.
+?P5
+Bé 7 tuổi viêm não HSV đã đủ 21 ngày acyclovir, khá lên. Hai tuần sau kích động, múa vờn, mất ngủ, mất nói. PCR HSV lần này âm tính. Nguyên nhân nhiều khả năng?
++ Viêm não tự miễn anti-NMDA sau HSV :: Đáp ứng với liệu pháp miễn dịch.
+- HSV kháng acyclovir, cần tăng liều gấp đôi :: PCR âm.
+- Rối loạn tâm lý do nằm viện lâu ngày :: Có dấu thần kinh rõ.
+- Di chứng cố định, không cần làm thêm gì :: Đang xấu lại sau khi khá.
+! Khá rồi xấu lại, PCR âm: tự miễn.
+?E3.3T
+Vùng não thường bị tổn thương nhất trong viêm não Herpes simplex ở trẻ lớn?
++ Thùy thái dương :: Thường một bên, xuất huyết.
+- Đồi thị hai bên :: Viêm não Nhật Bản.
+- Thân não :: Enterovirus A71.
+- Tiểu não :: Hay gặp sau thủy đậu.
+! Herpes ở thái dương.
+?E4.4
+Bé đang truyền acyclovir ngày thứ 3, creatinine tăng từ 0,4 lên 1,3 mg/dL, tiểu ít, đang bị hạn chế dịch. Cách phòng đáng lẽ phải làm?
++ Bù đủ nước, truyền chậm trên 1 giờ :: Acyclovir kết tinh trong ống thận.
+- Cho uống sữa trước mỗi liều thuốc :: Không tác dụng.
+- Truyền nhanh trong 5 phút cho gọn :: Làm kết tinh nhiều hơn.
+- Dùng cùng gentamicin để giảm liều :: Thêm độc thận.
+! Acyclovir cần nhiều nước và thời gian.
+?E5.5
+Bé 3 tuổi nghi viêm não HSV, triệu chứng 24 giờ, PCR HSV đầu tiên âm. MRI: tổn thương thái dương trái. Có ngưng acyclovir không?
++ Không, tiếp tục và làm lại PCR sau 3–7 ngày :: PCR có thể âm trong 72 giờ đầu.
+- Ngưng ngay vì PCR có độ đặc hiệu tuyệt đối :: Vấn đề là âm giả sớm.
+- Đổi sang uống cho đủ năm ngày rồi xuất viện :: Không đủ nồng độ, thời gian.
+- Ngưng và chuyển sang điều trị động kinh thôi :: Bỏ sót nhiễm trùng.
+! Hình ảnh nói có, PCR nói không: hỏi lại.
+
+#ID h61
+#GROUP nhiemtk
+#TITLE Viêm gan siêu vi ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 61 (tr. 285–316)
+== OVERVIEW
+| | **A** | **B** | **C** | **E** |
+| Đường lây | **Phân – miệng** | **Mẹ – con**, máu, tình dục | Mẹ – con (5%), máu | Phân – miệng, nước |
+| Mạn tính | **Không** | **90% nếu lây lúc sinh**; 5% người lớn | 55–80% | Hiếm |
+| Vắc-xin | Có | **Có** | Không | Một số nước |
+| Chẩn đoán | **Anti-HAV IgM** | HBsAg, anti-HBc IgM | **HCV RNA** | IgM |
+| Điều trị | Hỗ trợ | Theo giai đoạn | **DAA từ 3 tuổi, khỏi > 95%** | Hỗ trợ |
+- Trẻ nhỏ viêm gan A thường **không vàng da**. **D** chỉ gặp khi có B.
+## Đọc xét nghiệm viêm gan B
+| HBsAg | Anti-HBs | Anti-HBc | Nghĩa |
+| + | − | **IgM +** | **Cấp** |
+| + > 6 tháng | − | IgG + | **Mạn** |
+| − | **+** | − | **Đã tiêm vắc-xin** |
+| − | + | + | Đã nhiễm, đã khỏi |
+| − | − | IgM + | **Cửa sổ** |
+## Viêm gan B mạn ở trẻ
+- **Dung nạp miễn dịch**: HBeAg +, DNA rất cao, **ALT bình thường** → **chưa điều trị**, theo dõi 3–6 tháng.
+- **Hoạt động**: ALT > 1,5–2 lần kéo dài 6 tháng + DNA > 2.000–20.000 → **entecavir (≥ 2 tuổi), tenofovir** hoặc peg-interferon.
+- Theo dõi ung thư gan: siêu âm ± AFP.
+## Phòng lây mẹ sang con
+- Mẹ HBsAg (+): **HBIG 0,5 mL + vắc-xin trong 12 giờ đầu**, tiêm **hai chỗ khác nhau**; đủ 3–4 mũi; **thử HBsAg, anti-HBs lúc 9–12 (–15) tháng**. **Mẹ DNA > 200.000 IU/mL**: tenofovir từ **28 tuần**. **Vẫn bú mẹ được**.
+- Mẹ HCV: bé thử **RNA sau 2 tháng** hoặc **anti-HCV sau 18 tháng**.
+## Suy gan cấp – đừng nhìn men gan
+- **INR ≥ 1,5 không sửa được bằng vitamin K + bệnh não gan**, hoặc INR ≥ 2 dù chưa có bệnh não. **Men gan tụt nhanh + bilirubin, INR tăng** = gan hết tế bào. **Hạ đường huyết** hay gặp. → hồi sức, trung tâm ghép.
+- Trẻ > 3 tuổi viêm gan không rõ nguyên nhân: tìm **Wilson**, tự miễn, thuốc (paracetamol → N-acetylcysteine).
+>> "**A, E ăn vào; B, C qua máu; chỉ B, C ở lại**."
+!! Viêm gan mà **ngủ gà, INR tăng**: suy gan cấp, chuyển ngay.
+== CORE
+- A: phân – miệng, không mạn.
+- B lây lúc sinh: **90% mạn**.
+- Mẹ HBsAg (+): **HBIG + vắc-xin trong 12 giờ**.
+- Bú mẹ được.
+- Anti-HBs đơn độc: do vắc-xin.
+- Dung nạp miễn dịch: chưa điều trị.
+- C: RNA, thuốc uống khỏi > 95%.
+- Trẻ mẹ HCV: anti-HCV chỉ tin sau **18 tháng**.
+- Suy gan: **INR**, không phải ALT.
+- Viêm gan lạ > 3 tuổi: Wilson.
+!! Bẫy thi: ALT **giảm nhanh** khi INR **tăng** là xấu đi, không phải khỏi.
+== Q
+?P3
+Mẹ HBsAg (+), HBeAg (+). Bé vừa chào đời, đủ tháng. Việc trong 12 giờ đầu?
++ HBIG và vắc-xin viêm gan B, hai chỗ tiêm khác nhau :: Giảm lây 90–95%.
+- Vắc-xin viêm gan B đơn thuần lúc được hai tháng tuổi :: Quá trễ.
+- Cấm bú mẹ, không cần tiêm vắc-xin hay HBIG gì thêm :: Bú mẹ được, phải tiêm.
+- Entecavir uống cho bé trong sáu tháng đầu sau sinh :: Không có chỉ định.
+! 12 giờ, hai mũi, hai bên đùi.
+?P4
+Bé 6 tuổi viêm gan A, vàng da 8 ngày. ALT từ 3.200 còn 240, bilirubin từ 8 lên 21 mg/dL, INR 1,4 lên 3,1 sau vitamin K, ngủ gà. Đánh giá?
++ Suy gan cấp, cần hồi sức và liên hệ trung tâm ghép :: Tế bào gan hết, ALT tụt giả.
+- Đang hồi phục vì ALT giảm nhanh, có thể cho về :: Hiểu sai, nguy hiểm.
+- Vàng da tắc mật do sỏi, cần mổ lấy sỏi trong ngày :: INR không sửa được bằng vitamin K.
+- Thiếu vitamin K, tiêm lặp lại cho đến khi INR đẹp :: Đã tiêm mà không đáp ứng.
+! ALT xuống, INR lên: gan đang chết.
+?P5
+Bé 9 tuổi HBsAg (+) từ nhỏ, HBeAg (+), HBV DNA 8 × 10⁸ IU/mL, ALT 22–28 U/L trong 2 năm, siêu âm gan bình thường. Mẹ xin thuốc diệt virus. Tư vấn?
++ Giai đoạn dung nạp miễn dịch, theo dõi mỗi 6 tháng :: Thuốc ít hiệu quả lúc này.
+- Tenofovir ngay vì DNA quá cao, uống đủ sáu tháng :: Không có chỉ định thường quy.
+- Ghép gan sớm để tránh bị ung thư gan khi trưởng thành :: Gan đang bình thường.
+- Đã khỏi hẳn vì ALT bình thường, không cần theo dõi :: Vẫn mạn, có nguy cơ về sau.
+! Virus đông mà men yên: chờ thời điểm.
+?P4
+Bé 7 tháng, mẹ nhiễm HCV. Anti-HCV của bé dương tính. Bé khỏe, ALT bình thường. Bước đúng?
++ Làm HCV RNA, chưa kết luận bằng anti-HCV :: Kháng thể mẹ còn tới 18 tháng.
+- Chẩn đoán viêm gan C mạn, điều trị DAA ngay :: Chưa đủ căn cứ, thuốc từ 3 tuổi.
+- Tiêm vắc-xin viêm gan C để loại virus ra ngoài :: Chưa có vắc-xin.
+- Ngưng bú mẹ vì HCV lây chủ yếu qua sữa mẹ :: Không phải đường lây chính.
+! Dưới 18 tháng: kháng thể có thể của mẹ.
+?P5
+Bé trai 11 tuổi vàng da, tán huyết Coombs âm, INR 2,4, ALT 90, AST 210, phosphatase kiềm rất thấp, viêm gan A, B, C âm tính. Bệnh cần nghĩ và xét nghiệm?
++ Bệnh Wilson; ceruloplasmin, đồng niệu, đèn khe :: Suy gan kèm tán huyết, ALP thấp.
+- Viêm gan E; chỉ cần nghỉ ngơi và theo dõi tại nhà :: Không giải thích tán huyết Coombs âm.
+- Hội chứng Gilbert; không cần làm thêm xét nghiệm :: Không có INR kéo dài.
+- Teo đường mật bẩm sinh; mổ Kasai trong tuần này :: Biểu hiện từ sơ sinh.
+! Gan suy, hồng cầu vỡ, tuổi học trò: đồng.
+?E6.3T
+Kết quả nào cho biết trẻ có miễn dịch nhờ tiêm vắc-xin viêm gan B?
++ HBsAg âm, anti-HBs dương, anti-HBc âm :: Vắc-xin chỉ chứa HBsAg.
+- HBsAg âm, anti-HBs dương, anti-HBc dương :: Đã nhiễm và khỏi.
+- HBsAg dương, anti-HBs âm, anti-HBc dương :: Đang nhiễm.
+- HBsAg âm, anti-HBs âm, anti-HBc âm :: Chưa có miễn dịch.
+! Chỉ có "s" là do tiêm.
+?E1.4
+Bé 12 tháng con của mẹ HBsAg (+), đã tiêm HBIG và đủ vắc-xin. HBsAg âm, anti-HBs 4 mIU/mL. Làm gì tiếp?
++ Tiêm lại loạt vắc-xin rồi thử lại anti-HBs :: Chưa đủ bảo vệ (< 10 mIU/mL).
+- Không cần làm gì vì HBsAg đã âm tính rồi :: Còn sống chung với nguồn lây.
+- Entecavir phòng ngừa trong một năm liền :: Không nhiễm, không điều trị.
+- HBIG mỗi tháng cho đến khi bé đi học :: Không thực tế, không cần.
+! Dưới 10: tiêm lại.
+?E2.5
+Thai phụ 26 tuần HBsAg (+), HBV DNA 4 × 10⁷ IU/mL, ALT bình thường. Biện pháp thêm nào giảm lây cho con ngoài HBIG và vắc-xin lúc sinh?
++ Tenofovir cho mẹ từ tuần 28 :: DNA > 200.000 dễ thất bại dự phòng.
+- Mổ lấy thai chủ động ở tuần 37 :: Không chứng minh giảm lây thêm.
+- Ribavirin cho mẹ trong ba tháng :: Gây quái thai, không trị HBV.
+- Cấm cho con bú trong một năm đầu :: Không cần khi bé đã được tiêm.
+! Virus của mẹ quá đông: hạ trước khi sinh.
+
+#ID h62
+#GROUP nhiemtk
+#TITLE Sốt xuất huyết Dengue ở trẻ em
+#PNT Nhi khoa PNT tập 2, bài 62 (tr. 317–351)
+== OVERVIEW
+## Ba giai đoạn
+- **Sốt (ngày 1–3)** → **nguy hiểm (ngày 4–6, lúc hạ sốt): thoát huyết tương 24–48 giờ, sốc, xuất huyết** → **hồi phục (sau 48–72 giờ): tái hấp thu dịch**, mạch chậm, ngứa, **dễ quá tải** nếu còn truyền.
+- Xét nghiệm: **NS1 ngày 1–5 (–7)**; **IgM từ ngày 5**. Hct ↑, tiểu cầu ↓, bạch cầu ↓.
+## Phân độ (Bộ Y tế 2023)
+| Độ | Dấu hiệu |
+| **Dengue** | Sốt < 7 ngày + 2 dấu: nôn, phát ban, đau cơ khớp, nhức hai hố mắt, xuất huyết da, dây thắt (+), Hct bình thường, bạch cầu giảm |
+| **Dấu hiệu cảnh báo** | **Lừ đừ, vật vã; đau bụng nhiều; nôn ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ; xuất huyết niêm; gan > 2 cm; tiểu ít; Hct tăng kèm tiểu cầu giảm nhanh; AST/ALT ≥ 400; tràn dịch** |
+| **Nặng** | **Sốc, ứ dịch gây suy hô hấp; xuất huyết nặng; suy tạng (AST/ALT ≥ 1.000, rối loạn tri giác, tim)** |
+## Xử trí theo độ
+- **Không dấu cảnh báo**: ngoại trú, **uống nhiều nước**, **paracetamol 10–15 mg/kg**, **không aspirin, ibuprofen**, tái khám **mỗi ngày**. Nhập viện nếu nhũ nhi, béo phì, bệnh nền, nhà xa.
+- **Có dấu cảnh báo cần truyền** (nôn nhiều, lừ đừ, không uống được, Hct tăng cao): **Ringer lactate 6–7 mL/kg/giờ × 1–3 giờ → 5 mL/kg/giờ × 2–4 giờ → 3 mL/kg/giờ**, thường ngưng sau 24–48 giờ.
+- **Sốc Dengue** (mạch nhẹ, **hiệu áp ≤ 20**, tay chân lạnh): **Ringer lactate 20 mL/kg/giờ**; cải thiện → 10 → 7 → 5 → 3.
+- **Sốc nặng** (mạch không bắt được, HA không đo được): **20 mL/kg trong 15 phút** → **cao phân tử** 10–20 mL/kg/giờ.
+- Không cải thiện: xem **Hct** – **tăng** → **cao phân tử hoặc albumin**; **giảm nhanh ≥ 20% hoặc < 35%** → **xuất huyết, truyền máu**.
+- Sửa: toan, **hạ calci, hạ đường**, xuất huyết (**ABCS**: Acidosis, Bleeding, Calcium, Sugar).
+- **Không truyền tiểu cầu dự phòng**; chỉ khi < 50.000 kèm xuất huyết nặng.
+- Ngưng dịch khi vào hồi phục; quá tải: ngưng dịch, **furosemide**.
+>> "**Hết sốt mà mệt hơn**" là câu nguy hiểm nhất.
+!! Trẻ **béo phì**: tính dịch theo **cân nặng hiệu chỉnh**; quá tải rất dễ.
+== CORE
+- Nguy hiểm **ngày 4–6**, lúc **hạ sốt**.
+- NS1 sớm, IgM từ ngày 5.
+- Dấu cảnh báo: đau bụng, nôn, lừ đừ, gan to, Hct tăng.
+- Sốc: hiệu áp **≤ 20**, tay chân lạnh.
+- Sốc: **Ringer 20 mL/kg/giờ**; nặng: 20 mL/kg/15 phút.
+- Hct tăng: cao phân tử; **Hct tụt: máu**.
+- Chỉ paracetamol.
+- Không tiểu cầu dự phòng.
+- Hồi phục: **ngưng dịch**, coi chừng phù phổi.
+- Kháng trị: ABCS.
+!! Bẫy thi: Hct **giảm** ở bệnh nhân **còn sốc** là **chảy máu**, không phải khá lên.
+== Q
+?P3
+Bé 8 tuổi 25 kg, ngày 5, hết sốt sáng nay nhưng lừ đừ, tay chân lạnh, mạch 134 nhẹ, HA 90/72, gan 3 cm, Hct 48%. Xử trí?
++ Ringer lactate 20 mL/kg/giờ :: Sốc Dengue: hiệu áp 18 mmHg.
+- Uống Oresol, chiều tái khám :: Đang sốc.
+- Truyền tiểu cầu dự phòng ngay :: Không giải quyết thoát huyết tương.
+- Furosemide 1 mg/kg tiêm mạch :: Làm chết trẻ.
+! Hết sốt, lạnh tay, hiệu áp hẹp: truyền ngay.
+?P4
+Bé 10 tuổi sốc Dengue, đã Ringer 40 mL/kg và cao phân tử 20 mL/kg, còn mạch nhanh nhẹ. Hct từ 50% còn 31%, bụng chướng, tiêu phân đen. Bước tiếp?
++ Truyền hồng cầu lắng hoặc máu tươi :: Hct tụt khi còn sốc là xuất huyết.
+- Tiếp tục cao phân tử liều gấp đôi :: Loãng máu thêm.
+- Giảm dịch vì Hct đã tốt lên nhiều :: Hiểu sai.
+- Chỉ dùng dopamine để nâng huyết áp :: Thiếu máu chưa bù.
+! Hct xuống mà mạch vẫn nhẹ: chảy máu.
+?P5
+Bé 9 tuổi 60 kg (béo phì), ngày 7, đã ổn 24 giờ, tiểu nhiều, thèm ăn, Hct 36% nhưng dịch vẫn chạy 5 mL/kg/giờ. Nay khó thở, ran hai đáy, HA 130/60, mạch 76 đập mạnh. Xử trí?
++ Ngưng dịch, furosemide :: Giai đoạn tái hấp thu, quá tải.
+- Tăng dịch vì nghi tái sốc :: Mạch mạnh, huyết áp cao, tiểu nhiều.
+- Truyền cao phân tử giữ mạch :: Phù phổi nặng hơn.
+- Kháng sinh vì viêm phổi mới :: Bệnh cảnh là quá tải.
+! Đã đói và tiểu nhiều: khóa dịch.
+?P4
+Bé 6 tuổi ngày 4 Dengue, còn uống được chút ít, nôn 5 lần trong 6 giờ, đau bụng nhiều, HA 100/65, mạch 110 rõ, Hct 44% (nền 37). Kế hoạch?
++ Nhập viện, Ringer 6–7 mL/kg/giờ, theo dõi Hct :: Dấu cảnh báo có chỉ định truyền dịch.
+- Về nhà uống Oresol, ba ngày sau tái khám lại :: Nguy cơ vào sốc trong đêm.
+- Cao phân tử 20 mL/kg bơm trong 15 phút ngay :: Chưa sốc.
+- Ibuprofen giảm đau bụng, theo dõi ở phòng khám :: Tăng xuất huyết.
+! Đau bụng, nôn, Hct lên: truyền có tính toán.
+?P5
+Bé 7 tuổi sốc Dengue kháng trị sau nhiều loại dịch. Hct 40%, siêu âm: IVC tạm đủ, EF giảm nhẹ. pH 7,12, calci ion 0,8 mmol/L, đường huyết 48. Việc cần làm ngay?
++ Bù calci, đường, sửa toan, xét vận mạch :: ABCS: các nguyên nhân làm sốc kháng trị.
+- Thêm 60 mL/kg cao phân tử trong hai giờ :: Thể tích đã đủ, sẽ quá tải.
+- Truyền tiểu cầu cho đến khi trên 100.000 :: Không sửa sốc.
+- Prednisone uống vì Dengue là bệnh miễn dịch :: Không có lợi.
+! Sốc lì: nhớ ABCS.
+?E3.3T
+Xét nghiệm nào chẩn đoán Dengue tốt nhất vào ngày sốt thứ 2?
++ Kháng nguyên NS1 :: Dương từ ngày 1, tốt nhất trong 5 ngày đầu.
+- IgM kháng Dengue :: Từ ngày 5 trở đi.
+- IgG kháng Dengue :: Tăng muộn khi nhiễm lần đầu.
+- Dấu dây thắt :: Không đặc hiệu.
+! Sớm: NS1.
+?E4.4
+Bé 5 tuổi Dengue ngày 3 không dấu cảnh báo, sốt 39,5 °C. Bà mua aspirin cho cháu. Lời dặn đúng nhất?
++ Chỉ dùng paracetamol, uống nhiều nước, khám mỗi ngày :: Aspirin gây xuất huyết, Reye.
+- Dùng aspirin nửa viên, xen kẽ với ibuprofen mỗi 4 giờ :: Tăng xuất huyết.
+- Dùng paracetamol 30 mg/kg mỗi 3 giờ cho mau hạ sốt :: Quá liều, hại gan.
+- Truyền dịch tại nhà mỗi ngày một chai cho mau khỏe lại :: Nguy cơ quá tải, nhiễm trùng.
+! Một thuốc, nhiều nước, mỗi ngày.
+?E5.4
+Bé Dengue ngày 5 tỉnh, ăn được, tiểu cầu 18.000, chỉ có chấm xuất huyết da. Người nhà đòi truyền tiểu cầu. Trả lời?
++ Không cần, vì không chảy máu nặng :: Truyền dự phòng vô ích, thêm nguy cơ.
+- Cần truyền ngay cho đến khi hơn 50.000 :: Không có lợi.
+- Cần vì dưới 20.000 chắc chắn xuất huyết não :: Không đúng.
+- Cần truyền huyết tương tươi thay cho tiểu cầu :: Không có chỉ định.
+! Chữa chảy máu, không chữa con số.
+?E6.5
+Bé 11 tuổi Dengue ngày 5, tỉnh, không sốc, AST 4.200, ALT 2.900, INR 2,1, ngủ gà, đường huyết 52. Đã uống paracetamol 90 mg/kg/ngày trong 4 ngày. Phân độ và xử trí thêm?
++ Dengue nặng thể suy gan; N-acetylcysteine, glucose :: AST ≥ 1.000, có góp phần quá liều paracetamol.
+- Dengue có dấu cảnh báo; uống nước và theo dõi tại nhà :: Đã suy tạng.
+- Dengue thường; tiếp tục paracetamol khi có sốt lại :: Hại gan thêm.
+- Viêm gan A; không liên quan Dengue, chỉ cần nghỉ ngơi :: Bỏ sót.
+! Men gan nghìn là Dengue nặng dù chưa sốc.
+
+#ID h63
+#GROUP nhiemtk
+#TITLE Bệnh tay chân miệng
+#PNT Nhi khoa PNT tập 2, bài 63 (tr. 352–371)
+== OVERVIEW
+## Nhận bệnh
+- **Enterovirus**: **Coxsackie A16** (nhẹ), **Enterovirus A71** (nặng thần kinh, tim phổi). Trẻ **< 5 tuổi (nhất là < 3)**, lây phân – miệng, giọt bắn.
+- **Loét miệng + bóng nước nhỏ 2–10 mm, không đau không ngứa** ở **lòng bàn tay, bàn chân, gối, mông**. Sốt nhẹ, bỏ ăn, chảy nước miếng.
+- Biến chứng thường **ngày 2–5**; diễn tiến có thể trong **vài giờ**.
+## Phân độ (phải thuộc)
+| Độ | Dấu hiệu |
+| **1** | Chỉ loét miệng, bóng nước |
+| **2a** | Giật mình < 2 lần/30 phút theo bệnh sử, **không thấy lúc khám**; hoặc sốt > 39 °C hay > 2 ngày kèm nôn, lừ đừ, quấy |
+| **2b nhóm 1** | **Giật mình lúc khám**, hoặc ≥ 2 lần/30 phút, hoặc giật mình + ngủ gà / mạch > 130 |
+| **2b nhóm 2** | Nhóm 1 + sốt ≥ 39 không đáp ứng thuốc; **mạch > 150**; **run, thất điều**, rung giật nhãn cầu, yếu chi, liệt thần kinh sọ, rối loạn tri giác |
+| **3** | **Mạch > 170**, **huyết áp cao**, thở nhanh, rút lõm, SpO₂ < 94%, **vã mồ hôi, da nổi bông**, chi lạnh |
+| **4** | **Ngưng thở, tím, phù phổi, sốc** |
+## Điều trị theo độ
+- **Độ 1**: ngoại trú, paracetamol, ăn lỏng mát, dặn dấu nặng, tái khám **mỗi 1–2 ngày**.
+- **Độ 2a**: **nhập viện theo dõi**, **phenobarbital uống** 5–7 mg/kg/ngày.
+- **2b nhóm 1**: phenobarbital tĩnh mạch; xét IVIG nếu sau 6 giờ không cải thiện. **2b nhóm 2: IVIG 1 g/kg/ngày × 2 ngày**, đầu cao 30°, oxy.
+- **Độ 3**: hồi sức, **đặt nội khí quản sớm**, **IVIG**, **milrinone** khi huyết áp cao; **dobutamine** (không dopamine), hạ sốt tích cực, xét lọc máu liên tục.
+- **Độ 4**: thở máy, chống sốc 5 mL/kg/15 phút có theo dõi, dobutamine, adrenaline, lọc máu, ECMO.
+- **Không corticoid thường quy, không kháng sinh** khi không bội nhiễm.
+- Xét nghiệm báo nặng: bạch cầu > 16.000, **đường huyết > 160–180 mg/dL**, troponin, lactate tăng.
+## Phòng
+- **Rửa tay xà phòng, lau đồ chơi bằng chloramine B**, nghỉ học **10–14 ngày**. Vắc-xin EV71 (tùy nước). **Cồn ít tác dụng** với enterovirus.
+>> "**Giật mình** là chuông thứ nhất, **mạch – mồ hôi – huyết áp** là chuông cuối."
+!! Sốt cao **khó hạ**, ói nhiều, **giật mình chới với lúc thiu thiu ngủ**: vào viện ngay.
+== CORE
+- EV-A71 gây ca nặng.
+- Bóng nước tay, chân, mông, gối; **loét miệng**.
+- Giật mình **lúc khám: 2b**.
+- Run, thất điều, mạch > 150: **2b nhóm 2 → IVIG**.
+- Mạch > 170, HA cao, vã mồ hôi: **độ 3 → milrinone, thở máy sớm**.
+- Phù phổi, sốc: độ 4, dobutamine.
+- Phù phổi do **thần kinh**, tim không to.
+- Không corticoid thường quy.
+- Rửa tay **xà phòng**, không chỉ cồn.
+- Nghỉ học 10–14 ngày.
+!! Bẫy thi: trẻ độ 3 có **huyết áp cao**, không phải thấp; tụt huyết áp là độ 4.
+== Q
+?P3
+Bé 2 tuổi loét miệng, bóng nước lòng bàn tay chân, sốt 38,2 °C 1 ngày, chơi được, ăn ít, không giật mình. Mạch 110. Phân độ và nơi điều trị?
++ Độ 1, ngoại trú, dặn dấu nặng, tái khám sớm :: Chỉ có sang thương da, miệng.
+- Độ 2a, nhập viện dùng phenobarbital uống :: Chưa có dấu thần kinh.
+- Độ 2b, truyền IVIG liên tục trong hai ngày :: Chưa đủ tiêu chuẩn.
+- Độ 3, đặt nội khí quản và cho milrinone :: Sai mức độ.
+! Chỉ da và miệng: độ 1.
+?P4
+Bé 20 tháng tay chân miệng ngày 3, sốt 39,4 °C, trong lúc khám giật mình chới với 3 lần, đi loạng choạng, mạch 156 khi ngủ. Điều trị đặc hiệu?
++ IVIG 1 g/kg/ngày trong 2 ngày :: Độ 2b nhóm 2: thất điều, mạch > 150.
+- Acyclovir tĩnh mạch 10 mg/kg :: Không tác dụng trên enterovirus.
+- Methylprednisolone 30 mg/kg :: Không dùng thường quy.
+- Ceftriaxone 100 mg/kg/ngày :: Không bội nhiễm.
+! Loạng choạng, mạch nhanh: globulin.
+?P5
+Bé 18 tháng tay chân miệng ngày 4, vã mồ hôi, da nổi bông, mạch 188, HA 128/80, thở 58 rút lõm, SpO₂ 92%, phổi chưa ran. Thuốc tim mạch phù hợp lúc này?
++ Milrinone :: Độ 3: huyết áp cao do bão giao cảm.
+- Dopamine :: Tăng co mạch, tăng nhịp, hại thêm.
+- Noradrenaline :: Huyết áp đang cao.
+- Truyền nhanh NaCl 40 mL/kg :: Gây phù phổi.
+! Huyết áp cao, mồ hôi, mạch 188: milrinone và thở máy.
+?P4
+Bé 3 tuổi tay chân miệng đột ngột tím, sùi bọt hồng, SpO₂ 74%, HA 60/30. X-quang: mờ hình cánh bướm hai bên, bóng tim bình thường. Cơ chế phù phổi?
++ Tổn thương thân não gây bão giao cảm :: Phù phổi thần kinh, tim không to.
+- Hở van hai lá cấp do thấp tim tiến triển :: Tim sẽ có âm thổi, to.
+- Quá tải dịch do suy thận cấp giai đoạn cuối :: Không có tiền sử, diễn tiến quá nhanh.
+- Viêm phổi do phế cầu lan tỏa cả hai bên phổi :: Không trào bọt hồng tức thì.
+! Phổi ngập vì não.
+?P5
+Nhà trẻ có 4 ca tay chân miệng trong tuần. Biện pháp nào hiệu quả nhất?
++ Rửa tay xà phòng, khử trùng đồ chơi, cho trẻ bệnh nghỉ :: Lây phân – miệng, virus sống lâu trên bề mặt.
+- Cho tất cả trẻ uống kháng sinh phòng ngừa trong 5 ngày :: Bệnh do virus.
+- Chỉ dùng gel cồn cho cô giáo, không cần rửa đồ chơi :: Cồn kém tác dụng với enterovirus.
+- Truyền IVIG cho mọi trẻ trong lớp để phòng biến chứng :: Không khả thi, không chỉ định.
+! Xà phòng thắng cồn.
+?E1.3T
+Tác nhân nào thường gây tay chân miệng có biến chứng thần kinh nặng?
++ Enterovirus A71 :: Ái lực với thân não.
+- Coxsackie A16 :: Thường nhẹ.
+- Virus varicella zoster :: Gây thủy đậu.
+- Rotavirus :: Gây tiêu chảy.
+! A71.
+?E2.4
+Bé 15 tháng tay chân miệng. Mẹ kể đêm qua giật mình 1 lần; lúc khám không thấy giật mình, sốt 38,5 °C, mạch 118, tỉnh. Phân độ?
++ Độ 2a :: Giật mình < 2 lần/30 phút theo bệnh sử, không thấy lúc khám.
+- Độ 1 :: Không có giật mình.
+- Độ 2b nhóm 1 :: Phải thấy lúc khám hoặc ≥ 2 lần/30 phút.
+- Độ 3 :: Phải có rối loạn thần kinh thực vật.
+! Mẹ kể một lần, mắt mình không thấy: 2a.
+?E3.4
+Dấu hiệu nào phân biệt thủy đậu với tay chân miệng?
++ Bóng nước nhiều lứa tuổi, chủ yếu ở thân mình, ngứa :: Thủy đậu.
+- Bóng nước nhỏ ở lòng bàn tay, lòng bàn chân và mông :: Tay chân miệng.
+- Loét miệng đau làm bé chảy nước miếng và bỏ bú :: Hay gặp ở tay chân miệng.
+- Có giật mình chới với lúc bé vừa thiu thiu ngủ :: Biến chứng tay chân miệng.
+! Thủy đậu ở thân, tay chân miệng ở đầu chi.
+?E4.5
+Bé 2 tuổi tay chân miệng độ 2b đang theo dõi: 2 giờ qua mạch 148 → 172, HA 98 → 124, đường huyết 212 mg/dL, bắt đầu vã mồ hôi. Quyết định?
++ Chuyển hồi sức, đặt nội khí quản sớm, milrinone :: Đang vào độ 3, không chờ phù phổi.
+- Theo dõi thêm sáu giờ rồi đánh giá lại phân độ :: Có thể chết trong vài giờ.
+- Tiêm insulin vì đường huyết trên 200 mg/dL :: Tăng đường do stress.
+- Cho thuốc hạ sốt và phenobarbital liều cao hơn :: Không đủ.
+! Xu hướng xấu quan trọng hơn con số một lần.

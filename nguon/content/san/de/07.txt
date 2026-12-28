@@ -1,0 +1,91 @@
+#4t
+? Trong tiền sản giật, dung tích hồng cầu tăng dù thai phụ phù nhiều. Cơ chế nào giải thích?
+- Tủy xương tăng tạo hồng cầu để bù cho nhau thiếu oxy
++ Tổn thương nội mô làm huyết tương thoát ra mô kẽ
+- Thận giữ muối làm tăng thể tích huyết tương
+- Tan máu giải phóng hemoglobin tự do
+= Nội mô tổn thương nên huyết tương thoát ra ngoài: vừa phù, vừa cô đặc máu. Lòng mạch thực ra thiếu dịch, vì vậy không dùng lợi tiểu thường quy.
+#3t
+? Thai phụ 24 tuần khám lần đầu, HA 150/95 mmHg, không biết trị số trước đó. Dữ kiện nào giúp phân biệt tiền sản giật với tăng huyết áp mạn?
+- Mức độ phù hai chân
+- Trị số huyết áp tâm trương ở lần khám đầu tiên
+- Tuổi của thai phụ
++ Đạm niệu và diễn tiến huyết áp sau sinh
+= Tiền sản giật có đạm niệu hoặc tổn thương cơ quan mới xuất hiện và huyết áp về bình thường trong 12 tuần hậu sản. Tăng huyết áp mạn vẫn cao sau 12 tuần. Phù và mức huyết áp không phân biệt được.
+#4t
+? Vì sao không hạ huyết áp về 120/80 mmHg trong tiền sản giật nặng?
+- Huyết áp thấp làm MgSO4 mất tác dụng
+- Dễ gây phù phổi do giảm hậu tải
++ Tưới máu nhau phụ thuộc áp lực, thai dễ suy
+- Thuốc hạ áp tích lũy gây ức chế hô hấp của mẹ và thai
+= Tuần hoàn tử cung nhau không tự điều hòa, hạ quá thấp làm thai thiếu oxy. Đích tâm trương 90–100 mmHg, không xuống dưới 140/90, đủ để ngừa xuất huyết não.
+#3t
+? Thuốc nào KHÔNG được dùng khi băng huyết sau sinh ở sản phụ tiền sản giật nặng?
+- Oxytocin truyền tĩnh mạch
+- Misoprostol đặt hậu môn
+- Acid tranexamic
++ Ergometrin
+= Ergometrin co mạch toàn thân, làm huyết áp tăng vọt và có thể gây xuất huyết não. Ba thuốc còn lại dùng được.
+#4t
+? Phát biểu nào đúng về hội chứng HELLP?
+- Luôn kèm huyết áp từ 160/110 mmHg trở lên
++ Có thể gặp khi huyết áp bình thường hoặc tăng nhẹ
+- Loại trừ được khi que nhúng đạm âm tính
+- Điều trị khỏi bằng corticoid liều cao, không cần cho sinh
+= Khoảng 20% ca HELLP không tăng hoặc chỉ tăng nhẹ huyết áp, 5% không có đạm niệu. Vì vậy đau thượng vị cuối thai kỳ luôn phải thử tiểu cầu và men gan. Điều trị là chấm dứt thai kỳ.
+#3c
+Chị U., 26 tuổi, PARA 0000, thai 29 tuần. HA 144/92 mmHg, đo lại sau 4 giờ 142/90 (quý 1: 110/70). Không nhức đầu, không đau thượng vị. P/C 0,12; tiểu cầu 232.000/mm³; AST 24 U/L; creatinin 0,6 mg/dL. Thai ở bách phân vị 40.
+? Chẩn đoán nào đúng?
+- Tăng huyết áp mạn
++ Tăng huyết áp thai kỳ
+- Tiền sản giật
+- Tiền sản giật ghép
+= Huyết áp tăng sau 20 tuần, trước đó bình thường, P/C < 0,3 và không tổn thương cơ quan: tăng huyết áp thai kỳ. Vẫn theo dõi sát vì có thể tiến triển thành tiền sản giật.
+#4c
+Chị P., 38 tuổi, tăng huyết áp mạn 5 năm, uống methyldopa, HA ổn khoảng 135/85 mmHg đến 26 tuần. Nay 31 tuần: HA 156/100, P/C 1,8 (lúc 12 tuần là 0,08), tiểu cầu 148.000/mm³, AST 31 U/L. Uống thuốc đều.
+? Chẩn đoán nào phù hợp nhất?
+- Tăng huyết áp mạn nặng lên đơn thuần do đề kháng thuốc
+- Tăng huyết áp thai kỳ
++ Tiền sản giật ghép trên tăng huyết áp mạn
+- Bệnh thận mạn do tăng huyết áp
+= Tăng huyết áp có từ trước, sau 20 tuần mới xuất hiện đạm niệu và huyết áp xấu đi: tiền sản giật ghép. P/C bình thường lúc 12 tuần giúp loại bệnh thận có sẵn.
+#3c
+Chị L., 33 tuổi, hen phế quản đang dùng corticoid hít, thai 35 tuần, tiền sản giật. HA 172/114 mmHg, sau 15 phút 170/112, mạch 84 lần/phút. Đang truyền MgSO4.
+? Thuốc hạ áp nào cần TRÁNH ở chị L.?
+- Hydralazin tiêm tĩnh mạch
+- Nifedipin uống
+- Nicardipin truyền tĩnh mạch
++ Labetalol tiêm tĩnh mạch
+= Labetalol chẹn beta không chọn lọc, có thể gây co thắt phế quản ở người hen. Ba thuốc còn lại dùng được để đưa tâm trương về 90–100 mmHg.
+#4c
+Chị D., 29 tuổi, PARA 1001, thai 33 tuần, mệt, buồn nôn, nước tiểu sẫm. HA 142/90 mmHg. Hb 9,1 g/dL, tiểu cầu 62.000/mm³, AST 310 U/L, LDH 980 U/L, bilirubin 2,4 mg/dL, fibrinogen 3,8 g/L, đường huyết 88 mg/dL. Đạm niệu 2+. Tim thai 140.
+? Chẩn đoán nào phù hợp nhất?
+- Viêm gan siêu vi cấp
+- Gan nhiễm mỡ cấp thai kỳ
++ Hội chứng HELLP
+- Giảm tiểu cầu miễn dịch
+= Đủ tan máu (LDH, bilirubin tăng), men gan tăng, tiểu cầu < 100.000 kèm tăng huyết áp và đạm niệu. Gan nhiễm mỡ cấp thường hạ đường huyết và fibrinogen giảm sâu. Giảm tiểu cầu miễn dịch không làm tăng men gan.
+#3c
+Chị T., 22 tuổi, con so 36 tuần, vừa co giật toàn thân 1 phút ở phòng khám, nay lơ mơ. HA 168/112 mmHg, SpO2 90%. Tim thai 100 lần/phút trong 3 phút rồi tăng dần lên 130. Cổ tử cung đóng.
+? Trình tự xử trí nào đúng?
+- Mổ lấy thai ngay vì nhịp tim thai chậm
++ Đường thở, oxy, MgSO4, hạ áp, rồi cho sinh
+- Diazepam, chụp CT sọ não, sau đó mới dùng MgSO4
+- Hạ áp về 120/80, theo dõi chờ đủ 37 tuần
+= Tim thai chậm sau cơn giật thường hồi phục khi mẹ đủ oxy. Ổn định mẹ trước: đường thở, oxy, MgSO4, hạ áp, rồi chấm dứt thai kỳ. Mổ khi mẹ chưa ổn định làm tăng tử vong mẹ.
+#4c
+Chị N., 31 tuổi, tiền sản giật nặng, đang truyền MgSO4 2 g/giờ. Giờ thứ 6: phản xạ gối còn, thở 18 lần/phút, nước tiểu 4 giờ qua được 60 mL, creatinin tăng từ 0,9 lên 1,7 mg/dL. Tỉnh, SpO2 97%.
+? Việc cần làm với MgSO4?
+- Tiếp tục 2 g/giờ vì phản xạ gối còn
+- Tăng lên 3 g/giờ vì chức năng thận đang xấu đi
+- Tiêm calci gluconat rồi giữ nguyên liều
++ Tạm ngưng hoặc giảm liều, đo magnesi máu
+= Magnesi thải qua thận. Nước tiểu 15 mL/giờ (< 30) và creatinin tăng nên thuốc sẽ tích lũy, dù chưa có dấu ngộ độc. Chưa mất phản xạ, chưa suy hô hấp nên chưa cần calci gluconat.
+#4c
+Chị O., 28 tuổi, thai 35 tuần, HA 138/86 mmHg, nhức đầu thoáng qua, đạm niệu vết. Men gan, creatinin, tiểu cầu bình thường. Tỷ số sFlt-1/PlGF = 22.
+? Dùng kết quả này thế nào cho đúng?
+- Chẩn đoán tiền sản giật, nhập viện dùng MgSO4
+- Chấm dứt thai kỳ trong vòng 24 giờ
++ Ít khả năng tiền sản giật trong 1 tuần, tái khám hẹn
+- Loại trừ tiền sản giật đến hết thai kỳ
+= Tỷ số ≤ 38 có giá trị tiên đoán âm 99,3% trong 1 tuần, không phải cho cả thai kỳ. Theo dõi ngoại trú, dặn dấu nặng và đo lại huyết áp.

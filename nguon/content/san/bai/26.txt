@@ -1,0 +1,144 @@
+id: 26
+title: Các phương pháp phá thai ngoài ý muốn
+part: 4
+src: Giáo trình bài 26 · Slide Bệnh viện Từ Dũ
+lead: Chọn phương pháp theo tuổi thai, nhớ liều thuốc, nhận ra tai biến và tư vấn tránh thai ngay sau đó.
+%% learn
+## Chọn phương pháp theo tuổi thai
+| Tuổi thai | Phương pháp |
+| Đến hết **9 tuần** (63 ngày) | Thuốc phác đồ 1; hoặc hút chân không từ 6 tuần |
+| **10–12 tuần** (64–84 ngày) | Thuốc phác đồ 2; hoặc hút chân không |
+| **6–12 tuần** | **Hút chân không** |
+| 8–12 tuần | Nong và nạo: **chỉ khi nơi đó chưa hút được** |
+| **13–18 tuần** | **Nong và gắp** (có siêu âm) |
+Tuổi thai tính từ **ngày đầu kinh cuối**; siêu âm khi cần (nhớ nghi, không thấy túi thai).
+> Tuyến 1 (xã): chỉ hút đến **7 tuần** theo giáo trình. Tuyến 2, 3: đến hết 12 tuần, và nong gắp.
+## Tư vấn
+Mục đích: giúp khách hàng **tự quyết định**. Nơi tư vấn: **riêng tư, kín đáo**, thoải mái, không bị gián đoạn.
+### Năm nội dung
+1. Thăm khám, xét nghiệm, thủ tục.
+2. **Hai lựa chọn**: tiếp tục mang thai hoặc phá thai.
+3. Quá trình thủ thuật: thời gian, giảm đau, tai biến.
+4. **Tránh thai ngay sau thủ thuật** (có thể có thai lại rất sớm).
+5. Tự chăm sóc, dấu hiệu khám ngay, hẹn khám.
+### Nhóm cần lưu ý
+- **Vị thành niên:** dành đủ thời gian, bí mật, bao cao su (phòng cả STI). **Nong gắp dưới 18 tuổi**: cần cam kết của cha, mẹ hoặc người giám hộ.
+- **Bị bạo hành:** đồng cảm, giới thiệu dịch vụ xã hội, biện pháp tránh thai **chị tự chủ động được**.
+## Phá thai bằng thuốc
+**Mifepriston** đối kháng progesterone (bong màng rụng, mềm cổ tử cung). **Misoprostol** là prostaglandin gây co tử cung.
+| | Đến hết 63 ngày | 64–84 ngày |
+| Mifepriston | **200 mg uống**, theo dõi 15 phút | 200 mg uống |
+| Sau | 24–48 giờ | 24–48 giờ |
+| Misoprostol | **800 µg ngậm dưới lưỡi/má**, 1 liều | **800 µg đặt âm đạo**, rồi **400 µg ngậm mỗi 3 giờ, tối đa 4 liều** |
+| Theo dõi | 4 giờ tại cơ sở | Đến khi sẩy hoàn toàn |
+Giảm đau: ibuprofen hoặc paracetamol. Nơi ở cách cơ sở y tế **≤ 30 phút**.
+### Chống chỉ định của thuốc
+- Hẹp van hai lá, **tắc mạch** hoặc tiền sử tắc mạch.
+- **Suy thượng thận**; đang dùng **corticoid toàn thân** lâu dài.
+- **Rối loạn đông máu**, đang kháng đông; **thiếu máu nặng, vừa**.
+- Dị ứng thuốc. Giáo trình: đang cho con bú.
+- Nghi **thai ngoài tử cung**: loại trừ trước. Còn vòng: tháo trước.
+### Tái khám sau 2 tuần
+| Kết quả | Xử trí |
+| Sẩy hết, hết ra máu | Xong |
+| **Sẩy không trọn/sót** | Misoprostol **400 µg ngậm** hoặc **600 µg uống**, hoặc hút |
+| **Thai tiếp tục phát triển** | **Hút thai** |
+! Khám ngay khi **ướt đẫm 2 băng dày trong 1 giờ, kéo dài 2 giờ liên tiếp**, sốt, đau tăng, dịch hôi.
+## Hút chân không
+Chống chỉ định: **viêm cấp đường sinh dục** (điều trị trước). Nơi không có hồi sức, phẫu thuật: không làm khi có u xơ to, **vết mổ tử cung**, sau sinh < 6 tháng, dị dạng.
+1. Giảm đau trước 30 phút. Thai **9–12 tuần**: **misoprostol 400 µg** trước 3 giờ.
+2. Khám tư thế tử cung, sát khuẩn, kẹp cổ tử cung **12 giờ** (hoặc 6 giờ).
+3. Tê cạnh cổ tử cung, **tránh 3 giờ và 9 giờ** (động mạch).
+4. Đo buồng, nong nếu cần. **Ống hút số = tuổi thai hoặc trừ 1**.
+5. Hút xoay ống; hết khi cảm giác sạch, bọt hồng.
+6. **Kiểm tra mô**: có gai nhau; gửi giải phẫu bệnh.
+7. Theo dõi ít nhất **30 phút**; kháng sinh; tái khám 2 tuần (slide: 1 tuần).
+! Không thấy gai nhau trong mô hút: nghĩ **thai ngoài tử cung** hoặc hút sót, siêu âm và đo β-hCG.
+## Nong và gắp 13–18 tuần
+- Từ 13 tuần (CRL 52 mm) đến hết 18 tuần (BPD 40 mm).
+- **Misoprostol 400 µg ngậm má**, chờ **4–6 giờ**; **không làm khi cổ tử cung chưa mềm**.
+- Nong từ số nhỏ, không nhảy số; hút ối, gắp, siêu âm hướng dẫn, **kiểm đủ các phần thai**.
+- Theo dõi **4 giờ**, kháng sinh, tái khám 2 tuần. Thận trọng: **sẹo mổ, u xơ**.
+## Tai biến
+| Sớm | Muộn |
+| Sốc, **chảy máu**, **thủng tử cung**, rách cổ tử cung | **Sót**, nhiễm khuẩn, ứ máu |
+**Nghi thủng:** dụng cụ vào sâu hơn số đo, đau đột ngột, thấy mỡ/ruột. **Ngưng ngay**, theo dõi sinh hiệu, siêu âm; chảy máu trong hoặc tổn thương ruột: phẫu thuật.
+## Tránh thai sau phá thai
+Rụng trứng có thể trở lại **trong 2 tuần**. COC, thuốc tiêm, que cấy: **bắt đầu ngay**. DCTC: ngay khi buồng sạch, không nhiễm trùng.
+%% core
+- ≤ 9 tuần: **mifepriston 200 mg → 24–48 giờ → misoprostol 800 µg** ngậm.
+- 10–12 tuần: 800 µg âm đạo + **400 µg mỗi 3 giờ, tối đa 4**.
+- **Hút chân không 6–12 tuần**; ống hút = tuần hoặc tuần – 1.
+- **Nong gắp 13–18 tuần**, misoprostol trước 4–6 giờ.
+- Tê cổ tử cung **tránh 3 và 9 giờ**.
+- Loại **thai ngoài tử cung** trước và xem gai nhau sau hút.
+- **Tránh thai ngay** sau thủ thuật.
+%% num
+200 mg / 800 µg :: Mifepriston / misoprostol đến 63 ngày
+84 ngày :: Giới hạn phá thai bằng thuốc (12 tuần)
+2 băng/giờ × 2 giờ :: Ra máu phải khám ngay
+400 µg trước 3 giờ :: Chuẩn bị cổ tử cung trước hút 9–12 tuần
+30 phút / 4 giờ :: Theo dõi sau hút / sau nong gắp
+%% trap
+Hết ra máu thì không cần tái khám. => Phải khám sau 2 tuần, thai vẫn có thể phát triển.
+Thiếu máu nên chọn thuốc vì nhẹ nhàng hơn. => Thuốc ra máu nhiều và lâu hơn; thiếu máu vừa, nặng là chống chỉ định.
+Nạo là lựa chọn đầu ở 8–12 tuần. => Chỉ khi không hút được.
+Phải chờ kinh lại rồi mới tránh thai. => Bắt đầu ngay.
+%% algo
+Yêu cầu chấm dứt thai
+- Xác định thai trong tử cung và tuổi thai
+- Tư vấn hai lựa chọn, bảo mật
+- Loại chống chỉ định, viêm cấp, thiếu máu
+- ≤ 12 tuần: thuốc hoặc hút; 13–18 tuần: nong gắp
+- Kiểm tra mô, theo dõi, kháng sinh
+- Tránh thai ngay, tái khám 2 tuần
+%% ask
+Cơ chế mifepriston và misoprostol? :: Đối kháng progesterone làm bong màng rụng; prostaglandin làm mềm cổ tử cung và co tử cung.
+Khi nào nghi thủng tử cung? :: Dụng cụ sâu hơn số đo, đau đột ngột, thấy mỡ hoặc ruột.
+%% quiz
+#3
+Chị H., 28 tuổi, PARA 1001, kinh cuối cách 53 ngày. Siêu âm: túi thai trong buồng tử cung, CRL 12 mm, tim thai +. Hb 12,4, không bệnh nền, không dị ứng. Nhà cách bệnh viện 15 phút. Đã được tư vấn và chọn thuốc.
+? Phác đồ đúng theo giáo trình?
+- Misoprostol 800 µg ngậm ngay hôm nay, không cần mifepriston; tái khám 2 tuần
+- Mifepriston 200 mg, rồi misoprostol 400 µg mỗi 3 giờ, tối đa 5 liều tại nhà
+- Mifepriston 600 mg uống một liều duy nhất tại nhà; tái khám khi còn ra máu
++ Mifepriston 200 mg uống; 24–48 giờ sau misoprostol 800 µg ngậm; tái khám 2 tuần
+= 53 ngày thuộc nhóm đến 63 ngày. Mifepriston trước giúp tăng thành công. Lặp misoprostol mỗi 3 giờ là phác đồ của 64–84 ngày.
+#4
+Chị T., 35 tuổi, thai 10 tuần 2 ngày, sẹo mổ lấy thai 2 lần, lupus đang uống prednisolon 15 mg/ngày 3 năm. Hb 8,6. Muốn chấm dứt thai.
+? Hướng xử trí an toàn nhất?
+- Hút chân không tại trạm y tế xã vì gần nhà, tái khám sau 2 tuần
+- Phá thai bằng thuốc tại nhà vì không xâm lấn, tránh đụng sẹo mổ
+- Nong nạo tại phòng khám dưới tiền mê, uống sắt sau thủ thuật
++ Hút chân không tại bệnh viện có phẫu thuật, hồi sức, chuẩn bị máu
+= Corticoid kéo dài và thiếu máu vừa là chống chỉ định phá thai bằng thuốc. Sẹo mổ cần nơi có khả năng phẫu thuật. Phải tính đến corticoid để dùng liều stress nếu cần.
+#4
+Bạn P., 22 tuổi, hút thai "6 tuần" ở phòng khám. Mô hút ít, không thấy gai nhau. Sáu giờ sau đau hố chậu trái, mạch 104, HA 100/64. β-hCG 2.850 mIU/mL. Siêu âm: buồng trống, khối cạnh buồng trứng trái 22 mm, dịch túi cùng ít.
+? Chẩn đoán và bước tiếp?
+- Sót thai, hút lại buồng tử cung dưới siêu âm
+- Đau co tử cung sau hút, giảm đau và cho về
+- Viêm vùng chậu sau hút, kháng sinh ngoại trú
++ Thai ngoài tử cung, nhập viện, chuẩn bị nội soi
+= Không có gai nhau và β-hCG dương với buồng trống: thai ngoài tử cung. Đau, dịch túi cùng và mạch nhanh gợi ý đang rỉ máu. Hút lại không giải quyết và làm chậm chẩn đoán.
+#4
+Đang hút thai 11 tuần cho chị K., 31 tuổi, tử cung gập sau. Đo buồng ban đầu 10 cm. Ống hút đột ngột vào 14 cm, không cảm giác chạm đáy, chị đau chói. HA 112/70, mạch 92, ra máu ít.
+? Việc làm ngay?
++ Ngưng thủ thuật, nghi thủng tử cung, theo dõi sát, siêu âm, sẵn sàng mổ
+- Tiếp tục hút nhanh cho xong rồi siêu âm, vì sót mô nguy hiểm hơn
+- Truyền oxytocin, kháng sinh, cho về trong ngày vì ra máu ít
+- Rút ống, nong thêm và đổi ống hút lớn hơn để rút ngắn thời gian
+= Dụng cụ vào sâu hơn số đo và đau đột ngột là dấu thủng. Hút tiếp có thể hút phải ruột. Nếu ổn, có thể theo dõi; có tổn thương ruột, chảy máu trong thì mổ.
+#5
+Bạn L., 16 tuổi, thai 14 tuần, đi cùng bạn, xin phá thai và nài đừng gọi cha mẹ. Trên tay có vết bầm cũ, nói "ở nhà con sợ lắm". HA 104/64, thai trong tử cung.
+? Cách xử trí phù hợp nhất?
++ Tư vấn riêng, đánh giá an toàn, tìm người giám hộ an toàn, kết nối bảo vệ trẻ em
+- Từ chối và cho về, hẹn quay lại khi có đủ cha mẹ ký đơn cam kết theo quy định
+- Gọi ngay cho cha đến ký giấy, vì dưới 18 tuổi thì người nhà phải được báo trước
+- Làm ngay trong hôm nay không cần giấy tờ, vì em đã tự nguyện và cần giữ bí mật
+= Nong gắp dưới 18 tuổi cần cam kết của cha, mẹ hoặc người giám hộ. Nghi bạo hành phải bảo vệ an toàn trước, không báo cho người có thể gây hại. Ở tuổi 16 cũng cần đánh giá xâm hại, STI và bàn tránh thai chủ động.
+%% note
+Slide Từ Dũ (cũ) và giáo trình khác nhau: slide giới hạn thuốc đến 49 ngày với misoprostol 400 µg uống sau 48 giờ; giáo trình đến 84 ngày với 800 µg. Bài học theo giáo trình.
+Tuyến xã: slide ghi đến hết 6 tuần, giáo trình ghi đến 7 tuần (36–42 ngày). 36–42 ngày thật ra là đến hết 6 tuần.
+Slide giáo dục giới tính ghi có thể phá đến 22 tuần ở cơ sở đủ điều kiện; giáo trình trình bày đến 18 tuần.
+Giáo trình liệt kê "liều misoprostol thứ 5" gồm liều 800 µg đầu và 4 liều 400 µg.
+Giáo trình coi cho con bú là chống chỉ định thuốc; nhiều hướng dẫn quốc tế hiện cho phép.

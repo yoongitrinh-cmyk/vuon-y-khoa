@@ -1,0 +1,137 @@
+id: 8
+title: Đái tháo đường thai kỳ
+part: 2
+src: Giáo trình bài 8
+lead: Biết tầm soát ai, khi nào, đọc nghiệm pháp 75 g, đặt đích đường huyết và chuẩn bị cuộc sinh an toàn.
+%% learn
+## Hai khái niệm phải tách riêng
+| | ĐTĐ rõ trong thai kỳ (overt) | ĐTĐ thai kỳ (GDM) |
+| Thời điểm | Thường phát hiện 3 tháng đầu | 3 tháng giữa và cuối |
+| Tiêu chuẩn | Như người không mang thai | Ngưỡng thấp hơn, dùng 75 g |
+| Nguy cơ riêng | **Dị tật bẩm sinh**, sẩy thai | **Thai to**, hạ đường huyết sơ sinh |
+## Sinh lý bệnh
+- Thai kỳ bình thường: đường huyết đói **thấp** (thai lấy glucose liên tục), nhưng sau ăn **kháng insulin** tăng dần do **HPL**, progesteron, cortisol của nhau.
+- Kháng insulin thấp nhất khoảng tuần 8, tăng từ nửa sau thai kỳ, **giảm nhanh sau sổ nhau**. Vì vậy tầm soát ở **24–28 tuần** và phải giảm insulin ngay sau sinh.
+- GDM khi tụy không bù nổi.
+## Ảnh hưởng
+| Lên thai | Lên mẹ |
+| Dị tật: ống thần kinh, tim, thận, thoái triển vùng đuôi (HbA1c > 8,5%: 22,4%; < 8,5%: 3,4%) | Tăng huyết áp, TSG |
+| Thai to, kẹt vai, gãy xương đòn | Sinh khó, rách tầng sinh môn, băng huyết, mổ |
+| **Hạ đường huyết**, hạ calci, tăng bilirubin, đa hồng cầu, suy hô hấp | ĐTĐ type 2 về sau: **gấp 7 lần** |
+| Thai lưu, sinh non | |
+> Vì sao bé hạ đường huyết? Glucose mẹ qua nhau, **insulin mẹ không qua**. Tụy thai phì đại tiết nhiều insulin; cắt rốn mất nguồn đường mà insulin còn cao.
+## Tầm soát và chẩn đoán
+### Lần khám đầu, thai phụ nguy cơ cao
+Béo phì, gia đình ĐTĐ, từng rối loạn dung nạp, từng sinh con to, có đường trong nước tiểu. Chẩn đoán **ĐTĐ rõ** khi có một:
+- HbA1c **≥ 6,5%**
+- Đường huyết đói **≥ 126 mg/dL** (7,0 mmol/L)
+- Đường huyết bất kỳ **≥ 200 mg/dL** (11,1 mmol/L) kèm triệu chứng
+### Tất cả: 24–28 tuần
+| Cách làm | Lúc đói | 1 giờ | 2 giờ | 3 giờ | Kết luận |
+| **Một bước, 75 g** (IADPSG, Việt Nam đang dùng) | **≥ 92** | **≥ 180** | **≥ 153** | – | **≥ 1 giá trị** |
+| Hai bước: 50 g rồi 100 g | ≥ 95 | ≥ 180 | ≥ 155 | ≥ 140 | Bước 1 dương khi 1 giờ ≥ 140 |
+Đổi đơn vị 75 g: 5,1 – 10,0 – 8,5 mmol/L.
+## Điều trị theo bậc
+### Bậc 1: Dinh dưỡng và vận động
+- Tối thiểu 175 g carbohydrate, 71 g đạm, 28 g chất xơ/ngày; ưu tiên **GI thấp**. Chia **3 bữa chính, 2–3 bữa phụ**; bữa phụ tối chống ceton máu. Bữa sáng ít tinh bột vì cortisol buổi sáng cao.
+- Vận động 30 phút mỗi ngày.
+### Đích đường huyết
+| Lúc đói | Sau ăn 1 giờ | Sau ăn 2 giờ |
+| **< 95 mg/dL** (5,3) | **< 140 mg/dL** (7,8) | **< 120 mg/dL** (6,7) |
+### Bậc 2: Insulin khi tiết chế không đạt đích
+- Tổng liều khởi đầu khoảng **0,7 đơn vị/kg/ngày**. Chia hai lần: 2/3 trước ăn sáng, 1/3 trước ăn chiều (nhanh + NPH).
+- Cảnh báo hạ đường huyết: đói, run, vã mồ hôi. Tỉnh: uống 15 g đường. Nặng: glucose 30% 25–50 mL TM.
+## Cuộc sinh và sau sinh
+- Ổn định bằng tiết chế, thai tốt: chờ chuyển dạ, chọn thời điểm từ **39 tuần**. Kiểm soát kém: cân nhắc 38–39 tuần. Phổi thai **trưởng thành chậm hơn**.
+- Thai **> 4.000 g** (giáo trình): nên mổ lấy thai.
+- Chuyển dạ: đường huyết mẹ 3,3–5,6 mmol/L, đo mỗi 1–2 giờ, CTG liên tục. Mẹ > 8,3 mmol/L dễ gây thiếu oxy thai.
+- Sau sổ nhau: nhu cầu insulin **giảm mạnh**, đề phòng mẹ hạ đường huyết.
+- Con: bú sớm, đo đường huyết trong 1–3 giờ đầu và 3 ngày. **< 2,8 mmol/L (50 mg/dL)**: cho ăn; vẫn thấp hoặc nặng: glucose 10% 2 mL/kg TM rồi truyền.
+- Mẹ: làm lại nghiệm pháp **75 g lúc 6–12 tuần sau sinh**, sau đó tầm soát ĐTĐ định kỳ.
+%% core
+- Tầm soát đại trà **24–28 tuần** bằng **75 g/2 giờ**; nguy cơ cao tầm soát ngay lần khám đầu.
+- Chẩn đoán GDM khi **≥ 1 giá trị**: **92 – 180 – 153 mg/dL**.
+- ĐTĐ rõ: đói **≥ 126**, bất kỳ **≥ 200** kèm triệu chứng, HbA1c **≥ 6,5%**.
+- Đích: đói **< 95**, 1 giờ **< 140**, 2 giờ **< 120 mg/dL**.
+- Bậc thang: **dinh dưỡng, vận động → insulin**.
+- Biến chứng hay hỏi: **thai to, kẹt vai, hạ đường huyết sơ sinh, TSG**. Dị tật là của ĐTĐ có trước thai.
+- Sau sinh giảm/ngưng insulin; **75 g lúc 6–12 tuần**; nguy cơ ĐTĐ type 2 gấp **7 lần**.
+%% num
+92 – 180 – 153 :: Ngưỡng 75 g (mg/dL): đói – 1 giờ – 2 giờ
+95 – 140 – 120 :: Đích điều trị (mg/dL): đói – 1 giờ – 2 giờ
+24–28 tuần :: Tầm soát đại trà
+≥ 126, ≥ 200, ≥ 6,5% :: ĐTĐ rõ: đói, bất kỳ, HbA1c
+0,7 đơn vị/kg/ngày :: Liều insulin khởi đầu
+< 2,8 mmol/L :: Hạ đường huyết sơ sinh cần xử trí
+6–12 tuần :: Làm lại 75 g sau sinh
+%% trap
+Cần 2 giá trị bất thường mới chẩn đoán với 75 g. => Chỉ cần một.
+Đường huyết đói 100 mg/dL ở thai phụ là bình thường. => ≥ 92 mg/dL đã đủ chẩn đoán GDM ở 24–28 tuần.
+Mẹ GDM thì con dễ tăng đường huyết sau sinh. => Con hạ đường huyết vì insulin thai còn cao.
+GDM gây dị tật tim. => Dị tật liên quan đường huyết cao trong 7 tuần đầu, tức ĐTĐ có trước thai.
+Giữ nguyên liều insulin sau sinh. => Mất HPL, mẹ dễ hạ đường huyết nếu không giảm.
+%% algo
+Từ tầm soát đến sau sinh
+- Khám đầu: phân nguy cơ; nguy cơ cao thử đói/HbA1c ngay
+- 24–28 tuần: 75 g cho tất cả
+- Bất thường: dinh dưỡng, vận động, đo đường huyết 1–2 tuần
+- Không đạt đích: insulin
+- Siêu âm tăng trưởng, ối; theo dõi TSG
+- Chọn thời điểm và đường sinh theo kiểm soát và cân thai
+- Theo dõi bé; mẹ 75 g lúc 6–12 tuần
+%% ask
+Vì sao tầm soát ở 24–28 tuần? :: Kháng insulin do hormon nhau tăng rõ, còn đủ thời gian can thiệp trước khi thai to.
+Đường huyết nào liên quan thai to nhất? :: Đường huyết sau ăn.
+%% quiz
+#3
+Chị A., 31 tuổi, PARA 1001 (con đầu 3.600 g), thai 26 tuần, BMI trước thai 24. Nghiệm pháp 75 g: đói 88 mg/dL, 1 giờ 186 mg/dL, 2 giờ 149 mg/dL. HA 110/70.
+? Kết luận nào đúng?
+- Nghi ngờ, cần làm thêm nghiệm pháp 100 g – 3 giờ để xác nhận
+- Đái tháo đường type 2 có từ trước, nhập viện tiêm insulin ngay
++ Đái tháo đường thai kỳ, bắt đầu tiết chế và theo dõi đường huyết
+- Bình thường vì chỉ một trong ba giá trị vượt ngưỡng, không cần theo dõi
+= Theo IADPSG chỉ cần một giá trị vượt ngưỡng 92–180–153; ở đây 1 giờ 186. Không cần nghiệm pháp thứ hai trong chiến lược một bước. Chưa đạt tiêu chuẩn ĐTĐ rõ. Bước đầu là dinh dưỡng và vận động, chưa phải insulin.
+#4
+Chị B., 34 tuổi, GDM, thai 31 tuần, đã theo đúng chế độ ăn và đi bộ 30 phút/ngày trong 2 tuần. Nhật ký: đói 101–108 mg/dL; 2 giờ sau ăn 128–142 mg/dL. Ceton niệu âm. Thai BPV 88, AFI 22 cm. Nặng 70 kg.
+? Bước tiếp theo hợp lý nhất?
++ Thêm insulin khoảng 0,7 đơn vị/kg/ngày chia liều, vẫn tiết chế
+- Cắt hẳn tinh bột trong ngày, kiểm tra lại nhật ký sau 2 tuần
+- Tiêm corticoid và chấm dứt thai kỳ sớm vì thai to, ối nhiều
+- Tiếp tục tiết chế và tăng đi bộ lên 60 phút thêm 4 tuần nữa
+= Cả đói (đích < 95) và sau ăn 2 giờ (đích < 120) đều vượt dù tuân thủ 2 tuần: đủ chỉ định insulin. Cắt tinh bột gây ceton máu, hại thai. Thai và ối đang tăng theo hướng xấu nên không chờ. 31 tuần không có lý do chấm dứt thai.
+#4
+Chị C., 29 tuổi, thai 8 tuần, BMI 32, mẹ ruột ĐTĐ. Đường huyết đói 138 mg/dL, HbA1c 8,9%. Chưa từng thử đường.
+? Nhận định và tư vấn đúng nhất?
+- Đường huyết tăng sinh lý do hormon nhau, thử lại sau khi hết nghén
+- Đái tháo đường thai kỳ: tiết chế, làm lại nghiệm pháp 75 g lúc 24 tuần
+- Rối loạn đường huyết đói: acid folic liều thường, HbA1c mỗi 3 tháng
++ Đái tháo đường có từ trước thai: kiểm soát ngay, siêu âm hình thái và tim thai
+= Đói ≥ 126 và HbA1c ≥ 6,5% ở quý 1 là ĐTĐ rõ. HbA1c > 8,5% kèm tỷ lệ dị tật khoảng 22%. Cơ quan hình thành sớm nên phải kiểm soát ngay, và khảo sát kỹ ống thần kinh, tim. Đợi 24 tuần là bỏ mất giai đoạn quan trọng.
+#4
+Bé trai sinh mổ 38 tuần, 4.150 g, mẹ GDM kiểm soát kém. 90 phút tuổi: bú yếu, run, thở 58 lần/phút. Đường huyết mao mạch 1,9 mmol/L (34 mg/dL). Bé còn phản xạ nuốt.
+? Xử trí đầu tiên phù hợp?
++ Glucose 10% 2 mL/kg TM ngay, rồi truyền duy trì và cho ăn
+- Cho bú mẹ, ủ ấm và đo lại đường huyết sau 6 giờ
+- Glucose 30% 5 mL/kg TM nhanh, không cần truyền duy trì
+- Calci gluconat 10% TM chậm vì run ở con mẹ đái tháo đường
+= Hạ đường huyết có triệu chứng cần nâng đường huyết ngay bằng glucose 10% 2 mL/kg, rồi truyền 6–8 mg/kg/phút. Nguyên nhân là tăng insulin ở thai. Calci chỉ xem khi vẫn run sau khi đường huyết đã bình thường.
+#5
+Chị D., 35 tuổi, GDM điều trị insulin, thai 38 tuần 2 ngày. EFW 4.450 g, AC > BPV 97. Con đầu 3.900 g sinh thường kẹt vai, bé liệt đám rối cánh tay. Bishop 7. Đường huyết ổn 1 tuần nay. CTG tốt.
+? Kế hoạch sinh nào có cân bằng lợi ích – nguy cơ tốt nhất?
+- Sinh thường ở tuần 39, giác hút chủ động để rút ngắn giai đoạn sổ
++ Mổ lấy thai chủ động khoảng 39 tuần, kiểm soát đường huyết, chuẩn bị Nhi
+- Chờ chuyển dạ tự nhiên đến 41 tuần vì đường huyết ổn và CTG tốt
+- Khởi phát chuyển dạ hôm nay vì Bishop thuận lợi, chuẩn bị xử trí kẹt vai
+= Thai trên 4.000 g ở mẹ ĐTĐ (vai và bụng to so với đầu), tiền sử kẹt vai có tổn thương thần kinh: nguy cơ tái phát cao. Mổ chủ động khoảng 39 tuần vì phổi thai trưởng thành chậm. Giác hút làm tăng kẹt vai. Bishop tốt không xóa nguy cơ này.
+#3
+Chị E., GDM dùng insulin 40 đơn vị/ngày, sinh thường 2 giờ trước, bé khỏe. Đường huyết mẹ 74 mg/dL.
+? Hướng dẫn phù hợp?
++ Ngưng insulin, nghiệm pháp 75 g lúc 6–12 tuần, khuyến khích cho bú
+- Tiếp tục 40 đơn vị/ngày đến lần khám hậu sản rồi đo HbA1c
+- Giảm còn 30 đơn vị/ngày vì cho con bú làm tăng nhu cầu insulin
+- Ngưng insulin, không cần xét nghiệm lại vì bệnh khỏi sau sinh
+= HPL mất nhanh sau sổ nhau nên hết kháng insulin; giữ liều sẽ hạ đường huyết. Nguy cơ ĐTĐ type 2 gấp 7 lần nên phải kiểm tra 6–12 tuần và định kỳ. Cho bú giúp chuyển hóa của mẹ.
+%% note
+Giáo trình in công thức cân nặng chuẩn "0,22 × chiều cao²"; ví dụ trong sách (1,6 m → 1.408 kcal) cho thấy đúng là 22 × chiều cao² (m).
+Tốc độ truyền glucose sơ sinh trong sách ghi 6–8 mL/kg/phút; đúng là 6–8 mg/kg/phút.
+Ngưỡng mổ vì thai to: giáo trình dùng > 4.000 g; ACOG cân nhắc từ 4.500 g ở mẹ ĐTĐ.

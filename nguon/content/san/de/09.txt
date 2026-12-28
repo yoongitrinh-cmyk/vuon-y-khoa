@@ -1,0 +1,61 @@
+#4t
+? Vì sao 24–48 giờ đầu sau sinh là lúc người hẹp van hai lá dễ phù phổi?
+- Kháng lực mạch phổi giảm đột ngột ngay sau khi sổ nhau
++ Máu từ tử cung dồn về tim, tiền tải tăng nhanh
+- Mất máu khi sinh làm nhịp tim chậm lại
+- Áp lực keo tăng nhanh ngay sau sinh
+= Tử cung co hồi và hết chèn tĩnh mạch chủ dưới nên máu dồn về tim. Van hai lá hẹp không cho máu xuống thất trái kịp, áp lực nhĩ trái và mao mạch phổi tăng, gây phù phổi.
+#3t
+? Dấu hiệu nào ở thai phụ 30 tuần KHÔNG thể coi là thay đổi sinh lý?
+- Nhịp tim lúc nghỉ 92 lần/phút
+- Thổi tâm thu 2/6 ở bờ trái xương ức
++ Tiếng rung tâm trương ở mỏm tim
+- Phù nhẹ mắt cá chân cuối ngày
+= Thổi tâm trương luôn là bệnh lý, ở đây gợi ý hẹp hai lá: cần ECG và siêu âm tim. Ba dấu còn lại hay gặp do tăng cung lượng tim và chèn tĩnh mạch chủ.
+#3t
+? Nhóm thuốc tim mạch nào có thể tiếp tục trong thai kỳ khi có chỉ định?
+- Ức chế men chuyển
+- Ức chế SGLT2
+- Kháng aldosteron
++ Chẹn beta
+= Ức chế men chuyển gây suy thận và thiểu ối cho thai; SGLT2 và kháng aldosteron cũng không dùng. Chẹn beta dùng được khi cần kiểm soát nhịp, có theo dõi tăng trưởng thai.
+#3c
+Chị E., 25 tuổi, thai 12 tuần, thông liên nhĩ lỗ nhỏ chưa sửa, phát hiện tình cờ. Áp lực động mạch phổi bình thường, EF 66%, NYHA I, SpO2 99%.
+? Phân nhóm mWHO và theo dõi nào đúng?
+- Nhóm I, khám tim 1–2 lần trong cả thai kỳ
++ Nhóm II, khám tim khoảng mỗi 3 tháng
+- Nhóm III, khám ở trung tâm mỗi tháng
+- Nhóm IV, tư vấn chấm dứt thai kỳ
+= Thông liên nhĩ chưa sửa thuộc nhóm II (nguy cơ 5,7–10,5%), khám khoảng mỗi 3 tháng. Đã sửa tốt mới thuộc nhóm I. Tăng áp phổi mới đẩy lên nhóm IV.
+#4c
+Chị Q., 24 tuổi, thai 7 tuần, khó thở NYHA III. Siêu âm: còn ống động mạch lớn, áp lực động mạch phổi tâm thu 98 mmHg, dòng thông phải – trái. SpO2 ở tay 93%, ở chân 84%.
+? Tư vấn nào phù hợp nhất?
+- Theo dõi mỗi 3 tháng, sinh thường đủ tháng
+- Đóng ống động mạch ngay bằng dụng cụ rồi giữ thai tiếp
+- Dùng ức chế men chuyển để giảm hậu tải
++ Nguy cơ tử vong rất cao, nên chấm dứt thai kỳ sớm
+= SpO2 chân thấp hơn tay và shunt đảo chiều là hội chứng Eisenmenger, mWHO IV (40–100% biến cố). Khi shunt đã đảo thì không đóng ống được nữa. Chấm dứt sớm ở trung tâm có tim mạch, gây mê.
+#3c
+Chị H., 28 tuổi, hẹp hai lá nhẹ, thai 39 tuần, chuyển dạ cổ tử cung mở 8 cm, đau nhiều. Mạch 112 lần/phút, thở 26 lần/phút, HA 118/70 mmHg, phổi trong, SpO2 97%. Dịch truyền đang chảy 150 mL/giờ. CTG bình thường.
+? Biện pháp nào phù hợp nhất lúc này?
+- Nằm ngửa thẳng, tăng tốc độ dịch truyền
+- Mổ lấy thai cấp cứu vì mẹ bệnh tim
++ Đầu cao, hạn chế dịch, giảm đau ngoài màng cứng
+- Tiêm ergometrin dự phòng trước khi sổ thai
+= Mạch > 100 báo động suy tim. Đau và nhịp nhanh làm giảm thời gian đổ đầy qua van hẹp, nên giảm đau, giảm dịch, nằm đầu cao. Bệnh tim tự nó không phải chỉ định mổ. Ergometrin phải tránh.
+#4c
+Chị Y., 34 tuổi, bị bệnh cơ tim chu sinh 2 năm trước, EF thấp nhất 28%. Hiện không khó thở, uống thuốc đều, EF 44%. Chị muốn sinh thêm con.
+? Tư vấn nào đúng?
+- Có thai được vì đã hết triệu chứng
+- Có thai được nếu ngưng hết thuốc tim
+- Có thai được, mổ lấy thai chủ động lúc 37 tuần
++ Không nên có thai vì EF chưa hồi phục
+= Bệnh cơ tim chu sinh chưa hồi phục EF thuộc mWHO IV: thai lần sau dễ tái phát và tử vong, dù hiện hết triệu chứng. Tư vấn tránh thai hiệu quả cao, không chứa estrogen.
+#4c
+Chị M., 30 tuổi, hội chứng Marfan, thai 20 tuần. Gốc động mạch chủ 47 mm, không đau ngực, HA 126/78 mmHg, đang uống chẹn beta.
+? Đánh giá nào đúng?
+- Nguy cơ thấp vì chưa có triệu chứng
+- mWHO II, theo dõi và sinh thường ở tuyến huyện
++ mWHO IV, theo dõi ở trung tâm, thiên về mổ
+- Nên ngưng chẹn beta vì làm thai chậm lớn
+= Marfan có động mạch chủ > 45 mm là mWHO IV, nguy cơ bóc tách cao nhất cuối thai kỳ và khi rặn. Giữ chẹn beta, kiểm soát huyết áp, cân nhắc mổ lấy thai có ê-kíp tim mạch.

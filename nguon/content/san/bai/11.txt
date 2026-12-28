@@ -1,0 +1,114 @@
+id: 11
+title: Viêm ruột thừa trong thai kỳ
+part: 2
+src: Giáo trình bài 11 · Slide 18
+lead: Không bỏ sót viêm ruột thừa khi bụng đã đổi vị trí, và mổ sớm trong 24 giờ.
+%% learn
+## Vì sao quan trọng?
+- Là **phẫu thuật ngoài sản khoa thường gặp nhất** trong thai kỳ; tần suất khoảng 1/800 – 1/1.500.
+- Tần suất không tăng, nhưng **tỷ lệ vỡ tăng 2–3 lần** do chẩn đoán chậm và mạc nối bị đẩy, không khu trú được ổ nhiễm.
+| Tình huống | Con số |
+| Vỡ khi mổ trễ **> 24 giờ** | **66%** |
+| Mổ trong 24 giờ đầu | Gần 0% |
+| Mất thai khi chưa vỡ | 1,5–2% |
+| Mất thai khi vỡ, viêm phúc mạc | **20–36%** |
+> "Tử vong của viêm ruột thừa trong thai kỳ là tử vong do chậm trễ" (Babler, 1908).
+## Vì sao khó chẩn đoán?
+1. **Tử cung đẩy ruột thừa lên trên và ra ngoài**; quý 3 có thể đau ở hạ sườn phải hoặc hông.
+2. Phúc mạc bị tách khỏi ruột thừa nên **phản ứng dội, đề kháng yếu**.
+3. Buồn nôn, chán ăn, táo bón giống triệu chứng thai kỳ.
+4. **Bạch cầu tới 15.000–16.000** vẫn có thể bình thường.
+! Dù vậy, **đau hố chậu phải vẫn là triệu chứng hay gặp nhất** ở mọi tuổi thai. Khám lâm sàng là công cụ đáng tin nhất.
+## Lâm sàng
+- Đau quanh rốn chuyển xuống hố chậu phải, chán ăn, nôn, sốt nhẹ.
+- Dấu: McBurney, Rovsing, cơ thăn (sau manh tràng), cơ bịt (tiểu khung), Dunphy (ho đau).
+- Gần niệu quản/bàng quang: tiểu máu, bạch cầu niệu nhẹ → **dễ lầm viêm đài bể thận**.
+## Hình ảnh học: theo thứ tự
+| Bước | Phương tiện | Tiêu chuẩn |
+| 1 | **Siêu âm đè ép** | Đường kính **> 6 mm**, không xẹp, ít di động, ấn đau |
+| 2 | **MRI không gadolinium** | Độ nhạy rất cao, không tia xạ |
+| 3 | CT | Khi siêu âm không rõ và không có MRI; cân nhắc lợi ích, giáo trình khuyên tránh 6 tháng đầu và không cản quang |
+## Chẩn đoán phân biệt
+| Ngoại – nội | Sản phụ khoa |
+| **Viêm đài bể thận** (hay lầm nhất), sỏi niệu | **Xoắn phần phụ**, vỡ nang hoàng thể |
+| Viêm túi mật, viêm tụy | **Nhau bong non**, chuyển dạ sinh non |
+| Viêm hạch mạc treo, viêm túi thừa | U xơ thoái hóa, thai ngoài tử cung, viêm màng ối |
+## Điều trị
+- Đã chẩn đoán hoặc nghi ngờ cao: **mổ cắt ruột thừa ngay**, không chờ sinh.
+- Quý 1–2: **nội soi** là lựa chọn đầu. Quý 3: nội soi hoặc mổ mở tùy kinh nghiệm; nghiêng trái, áp lực ổ bụng < 12 mmHg.
+- Tránh mổ lấy thai cùng lúc nếu không có chỉ định sản khoa.
+- Kháng sinh: chưa vỡ → dự phòng (cephalosporin thế hệ 2). Vỡ/áp-xe → phổ rộng gồm **Gram âm, Gram dương và kỵ khí**.
+- "Mổ trắng" 13–35% là chấp nhận được; khi đó phải tìm xoắn phần phụ, u nang, manh tràng.
+- Giảm gò khi có gò tử cung; thận trọng phù phổi nếu nhiễm trùng nặng. Corticoid nếu 24–34 tuần và có nguy cơ sinh non.
+%% core
+- **Vỡ gấp 2–3 lần**; mổ trễ > 24 giờ vỡ 66%, mất thai lên **20–36%**.
+- Đau **hố chậu phải** vẫn thường nhất; quý 3 có thể lên **hạ sườn phải**.
+- Bạch cầu **≤ 16.000**, chán ăn, nôn: không giúp loại trừ hay khẳng định.
+- Siêu âm thấy ruột thừa **> 6 mm, đè không xẹp**; không rõ thì **MRI không gadolinium**.
+- Hay lầm nhất: **viêm đài bể thận**; đừng quên **xoắn phần phụ, nhau bong non**.
+- Điều trị: **cắt ruột thừa sớm**, ưu tiên nội soi; không mổ lấy thai trừ chỉ định sản.
+%% num
+1/800 – 1/1.500 :: Tần suất trong thai kỳ
+> 6 mm :: Đường kính ruột thừa trên siêu âm
+15.000–16.000 :: Bạch cầu có thể bình thường khi có thai
+24 giờ :: Mốc phải mổ
+20–36% :: Mất thai khi đã vỡ
+< 12 mmHg :: Áp lực bơm hơi khi nội soi
+%% trap
+Bạch cầu 13.000 chứng tỏ viêm ruột thừa. => Có thể là sinh lý thai kỳ; phải dựa khám và hình ảnh.
+Không đau hố chậu phải ở thai 32 tuần thì loại trừ. => Ruột thừa có thể nằm gần hạ sườn phải.
+Chờ đủ tháng rồi mổ. => Chờ làm vỡ ruột thừa, tăng mất thai.
+Nội soi chống chỉ định khi có thai. => Nội soi an toàn, là lựa chọn đầu ở quý 1–2.
+%% algo
+Thai phụ đau bụng phải cấp
+- Sinh hiệu, khám bụng, khám sản, CTG nếu ≥ 24 tuần
+- CTM, CRP, tổng phân tích nước tiểu
+- Siêu âm bụng đè ép + siêu âm thai, phần phụ
+- Không rõ: MRI không cản từ
+- Dương tính/nghi cao: kháng sinh, mổ trong 24 giờ
+- Theo dõi gò tử cung và tim thai sau mổ
+%% ask
+Vì sao vỡ ruột thừa trong thai kỳ dễ thành viêm phúc mạc toàn thể? :: Mạc nối bị tử cung đẩy nên không bọc được ổ viêm.
+%% quiz
+#4
+Chị A., 27 tuổi, thai 18 tuần, đau quanh rốn từ tối qua, nay chuyển xuống hố chậu phải 14 giờ, nôn 2 lần. Nhiệt độ 37,9°C, mạch 96. Ấn đau và phản ứng dội hố chậu phải, Rovsing dương. Bạch cầu 15.800, CRP 48 mg/L, nước tiểu 5–10 bạch cầu, nitrit âm. Siêu âm: ruột thừa 9 mm, đè không xẹp, mỡ quanh dày.
+? Xử trí đúng nhất?
++ Phẫu thuật nội soi cắt ruột thừa sớm, kháng sinh dự phòng
+- Kháng sinh uống cho viêm đài bể thận, tái khám
+- Theo dõi thêm 48 giờ vì bạch cầu 15.800 là sinh lý
+- Mổ lấy thai kèm cắt ruột thừa
+= Đau di chuyển, dấu phúc mạc, ruột thừa 9 mm đè không xẹp: đủ chẩn đoán. Bạch cầu niệu nhẹ do ruột thừa gần niệu quản. Quý 2 nội soi an toàn; chờ thêm làm tăng nguy cơ vỡ. Thai 18 tuần không có chỉ định mổ lấy thai.
+#4
+Chị B., 32 tuổi, thai 33 tuần, đau hạ sườn phải tăng dần 20 giờ, chán ăn, nhiệt độ 38,1°C, mạch 108, HA 112/70. Ấn đau hạ sườn và hông phải, không đề kháng rõ. Bạch cầu 17.500, đa nhân 88%, men gan và tiểu cầu bình thường, nước tiểu không vi trùng. Siêu âm: túi mật bình thường, không thấy ruột thừa. CTG bình thường.
+? Bước chẩn đoán tiếp theo phù hợp nhất?
+- Cho về theo dõi, hẹn siêu âm bụng lại sau 24 giờ
+- Chụp dạ dày – ruột có baryt để tìm vị trí ruột thừa
++ MRI bụng không cản từ, hội chẩn ngoại khoa ngay
+- Kết luận HELLP, truyền MgSO4 và chấm dứt thai kỳ
+= Ruột thừa ở thai 33 tuần có thể nằm hạ sườn phải và siêu âm quý 3 thường không thấy. Men gan và tiểu cầu bình thường nên không phải HELLP. MRI có độ nhạy cao, không tia xạ. Siêu âm không thấy ruột thừa không loại trừ được bệnh.
+#4
+Chị C., 25 tuổi, thai 11 tuần, có thai sau kích trứng. Đột ngột đau hố chậu phải dữ dội từng đợt, nôn nhiều. Nhiệt độ 37°C, mạch 100. Bạch cầu 11.000. Siêu âm: buồng trứng phải 9 cm, phù nề, Doppler không thấy dòng chảy; thai sống trong tử cung.
+? Chẩn đoán ưu tiên và xử trí?
+- Quá kích buồng trứng, bù dịch, chờ nang nhỏ lại
++ Xoắn phần phụ, nội soi tháo xoắn sớm, giữ thai
+- Viêm ruột thừa cấp, kháng sinh bảo tồn 48 giờ
+- Thai ngoài tử cung vỡ, nội soi cắt vòi trứng phải
+= Đau đột ngột từng đợt, không sốt, buồng trứng to sau kích trứng, mất tín hiệu Doppler: xoắn phần phụ. Mổ sớm cứu được buồng trứng. Nếu cắt nang hoàng thể trước 10–12 tuần phải bổ sung progesteron. Thai đang ở trong tử cung.
+#5
+Chị D., 30 tuổi, thai 29 tuần, đau bụng 3 ngày, tự uống kháng sinh. Nhiệt độ 39,2°C, mạch 124, HA 98/60, bụng co cứng toàn thể. Bạch cầu 24.000, lactat 3,1. Siêu âm: dịch ổ bụng, ruột thừa không rõ. Gò 3 cơn/10 phút, cổ tử cung đóng, tim thai 172.
+? Kế hoạch nào đầy đủ nhất?
+- Mổ lấy thai trước để cứu con, kháng sinh, rồi mổ ruột thừa sau vài ngày khi mẹ ổn định
+- Kháng sinh tĩnh mạch, hạ sốt, chờ MRI sáng mai để xác định ruột thừa rồi mới quyết định mổ
+- Salbutamol TM liều cao để cắt cơn gò, corticoid, theo dõi bụng mỗi 6 giờ và cấy máu
++ Hồi sức, kháng sinh phổ rộng có kỵ khí, mổ cấp cứu, corticoid; mổ lấy thai khi có chỉ định sản
+= Viêm phúc mạc kèm nhiễm trùng huyết: không trì hoãn để thêm hình ảnh. Kiểm soát ổ nhiễm là điều trị tốt nhất cho mẹ và thai; tim thai nhanh có thể do sốt mẹ. Thuốc đồng vận beta trong nhiễm trùng nặng dễ gây phù phổi. Corticoid hợp với 29 tuần.
+#3
+Đang mổ nội soi vì nghi viêm ruột thừa ở thai 20 tuần, ruột thừa hồng, mềm, 4 mm.
+? Việc cần làm tiếp?
+- Cắt buồng trứng phải dự phòng xoắn trong thai kỳ
++ Khảo sát kỹ phần phụ, tử cung, đoạn cuối hồi tràng
+- Mổ lấy thai để tìm nguyên nhân trong buồng tử cung
+- Đóng bụng ngay để giảm thời gian mổ và cơn gò
+= "Mổ trắng" gặp ở 13–35%. Khi ruột thừa bình thường phải tìm nguyên nhân khác: xoắn phần phụ, vỡ nang, u xơ thoái hóa, Crohn, túi thừa. Đóng bụng ngay có thể bỏ sót nguyên nhân thật.
+%% note
+Slide cho thấy liều tia của CT hiện đại dưới ngưỡng gây hại thai và dùng được khi cần; giáo trình thận trọng hơn. Điểm chung: siêu âm trước, MRI sau, CT chỉ khi không còn cách khác.

@@ -1,0 +1,347 @@
+#ID mangtim
+#GROUP timmach
+#TITLE Bệnh màng ngoài tim
+#PNT Điều trị Nội khoa, bài 12 (tr. 216–232); Triệu chứng & Bệnh học Tập 1, bài 25 (tr. 594–615)
+#FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 107–112
+== OVERVIEW
+## Viêm màng ngoài tim cấp
+- Đa số **vô căn/siêu vi**. Khác: lao (quan trọng ở Việt Nam), ure máu cao, ung thư, sau nhồi máu, lupus, xạ trị.
+- Chẩn đoán khi có **≥ 2/4**: (1) **đau ngực kiểu màng ngoài tim** – nhói, tăng khi hít sâu và nằm ngửa, **giảm khi ngồi cúi ra trước**; (2) **tiếng cọ màng tim** (thay đổi theo giờ); (3) **ST chênh lên lan tỏa kèm PR chênh xuống**; (4) tràn dịch màng ngoài tim mới.
+| | Viêm màng ngoài tim | Nhồi máu cơ tim |
+| ST | Lan tỏa, lõm lên | Khu trú theo vùng, vòm lên |
+| Soi gương | Không (trừ aVR) | Có |
+| PR | Chênh xuống | Bình thường |
+| T âm | Sau khi ST về đẳng điện | Cùng lúc ST còn chênh |
+- **Điều trị**: **NSAID (ibuprofen 600–800 mg × 3 hoặc aspirin 750–1.000 mg × 3) 1–2 tuần + colchicine 3 tháng** (giảm tái phát), kèm bảo vệ dạ dày, hạn chế gắng sức.
+- Corticoid chỉ khi chống chỉ định/thất bại NSAID, bệnh tự miễn, thai kỳ, suy thận; dùng sớm làm **tăng tái phát**. Phải loại trừ lao và mủ trước.
+- Ure máu cao: **lọc máu**. Sau nhồi máu: **aspirin**, tránh NSAID khác.
+- Nhập viện nếu nguy cơ cao: sốt > 38°C, bán cấp, tràn dịch > 20 mm, chèn ép, thất bại NSAID 7 ngày, dùng kháng đông, tăng troponin.
+## Tràn dịch và chèn ép tim
+- **Tam chứng Beck**: tụt huyết áp + tĩnh mạch cổ nổi + tiếng tim mờ. **Mạch nghịch**: tâm thu giảm > 10 mmHg khi hít vào.
+- Tốc độ thành lập dịch quan trọng hơn lượng dịch: 150–200 mL cấp tính đã gây chèn ép.
+- ECG: điện thế thấp, **so le điện thế**. X-quang: tim hình bầu nước. **Siêu âm: xẹp nhĩ phải tâm thu, xẹp thất phải tâm trương**, tĩnh mạch chủ dưới giãn không xẹp.
+- Xử trí: **chọc tháo dịch cấp cứu dưới siêu âm**, truyền dịch tạm thời; **tránh lợi tiểu, giãn mạch, thở áp lực dương**. Rút 100–200 mL đã cải thiện huyết động. Chèn ép do bóc tách động mạch chủ hoặc vỡ tim: phẫu thuật.
+## Viêm màng ngoài tim co thắt
+- Màng tim dày xơ, vôi: sau **lao**, xạ trị, phẫu thuật tim. Suy tim phải nổi bật: phù, cổ trướng, gan to, **dấu Kussmaul** (tĩnh mạch cổ nổi thêm khi hít vào), **tiếng gõ màng tim** (pericardial knock).
+- X-quang/CT: vôi hóa màng tim. Thông tim: áp lực cuối tâm trương 4 buồng bằng nhau, dạng dấu căn bậc hai. Điều trị triệt để: **cắt màng ngoài tim**.
+>> "Đau **nằm** tăng, **ngồi cúi** giảm, ST lên **khắp nơi**": viêm màng ngoài tim.
+~~ Hai nguồn thống nhất NSAID + colchicine. First Aid nhấn mạnh xạ trị và lupus; ở Việt Nam luôn nghĩ **lao** khi tràn dịch lượng nhiều, bán cấp, có sụt cân, sốt chiều.
+== CORE
+- ≥ 2/4 tiêu chuẩn: đau, cọ, ST lan tỏa, tràn dịch.
+- ST lên **lan tỏa + PR xuống**; không soi gương.
+- NSAID 1–2 tuần + **colchicine 3 tháng**. Tránh corticoid sớm.
+- Ure máu cao → lọc máu.
+- Beck: tụt áp, tĩnh mạch cổ nổi, tiếng tim mờ. Mạch nghịch > 10 mmHg.
+- Chèn ép: **chọc dịch ngay**, tránh lợi tiểu và thở áp lực dương.
+- Kussmaul + tiếng gõ + vôi hóa = co thắt → cắt màng tim.
+- Kussmaul thường **vắng** trong chèn ép tim, mạch nghịch thường **có**.
+- Dịch máu, tái lập nhanh: ung thư, lao.
+!! Bẫy thi: chèn ép tim trên ECG: điện thế thấp + so le điện thế, KHÔNG phải ST chênh lên.
+== Q
+?P3
+Nam 28 tuổi, 1 tuần sau cảm cúm, đau ngực trái nhói 2 ngày, tăng khi nằm và hít sâu, đỡ khi ngồi cúi trước. 37,9°C, HA 122/76. ECG: ST chênh lên lõm ở DI, DII, aVF, V2–V6, PR chênh xuống DII, ST chênh xuống aVR. Troponin bình thường, siêu âm dịch 5 mm. Điều trị phù hợp?
++ Ibuprofen 1–2 tuần kèm colchicine 3 tháng :: Đủ ≥ 2 tiêu chuẩn viêm màng ngoài tim cấp; colchicine giảm tái phát một nửa.
+- Prednisone 40 mg/ngày trong 1 tuần rồi ngưng :: Corticoid đầu tay làm tăng tái phát.
+- PCI cấp cứu :: ST lan tỏa, PR chênh xuống, không soi gương, troponin bình thường.
+- Chọc dịch màng ngoài tim :: Lượng dịch ít, không chèn ép.
+! ST lên nhiều vùng mạch vành khác nhau thì không phải tắc một mạch.
+?P4
+Nữ 49 tuổi, ung thư vú di căn, khó thở tăng dần 5 ngày. HA 88/70, mạch 126, tĩnh mạch cổ nổi, tiếng tim mờ, phổi trong. HA tâm thu hít vào 70, thở ra 88. ECG: điện thế thấp, QRS cao thấp xen kẽ. Xử trí ngay?
++ Siêu âm tim tại giường và chọc tháo dịch màng ngoài tim :: Chèn ép tim: tam chứng Beck, mạch nghịch 18 mmHg, so le điện thế.
+- Furosemide 40 mg tĩnh mạch vì tĩnh mạch cổ nổi :: Giảm tiền tải làm trụy mạch.
+- CT ngực tìm thuyên tắc phổi trước :: Bệnh nhân không ổn định, dấu hiệu chèn ép tim rõ.
+- Đặt nội khí quản thở máy trước :: Áp lực dương giảm hồi lưu tĩnh mạch, có thể gây ngưng tim.
+! Beck + phổi trong + mạch nghịch: kim, không phải lợi tiểu.
+?P4
+Nam 56 tuổi, suy thận mạn giai đoạn cuối, bỏ lọc máu 2 tuần. Đau ngực, cọ màng ngoài tim, ure 62 mmol/L, K 5,9. Siêu âm: dịch 12 mm, không chèn ép. ECG không ST chênh lên điển hình. HA 138/86, mạch 96, nhiệt độ 37,6°C, không mạch nghịch. Ông buồn nôn, ngứa, lơ mơ nhẹ, tay run vẫy. Điều trị ưu tiên?
++ Lọc máu cấp cứu, hạn chế heparin :: Viêm màng ngoài tim do ure máu cao là chỉ định lọc máu; heparin gây nguy cơ chảy máu màng tim.
+- Ibuprofen liều cao :: Hại thận còn lại, chảy máu, không giải quyết nguyên nhân.
+- Colchicine liều chuẩn 3 tháng :: Tích lũy độc tính khi suy thận nặng.
+- Cắt màng ngoài tim :: Chỉ cho co thắt mạn.
+! "UE" trong AEIOU: Uremia với viêm màng ngoài tim → lọc máu.
+?P5
+Nam 44 tuổi, từng lao phổi, 8 tháng phù chân, bụng to dần, mệt. Tĩnh mạch cổ nổi, tăng khi hít vào, gan to, cổ trướng, có tiếng đanh sớm tâm trương. Albumin 3,4, men gan gần bình thường, siêu âm gan không xơ. EF 60%, e' vách bình thường. X-quang nghiêng: viền vôi quanh tim. Điều trị triệt để?
++ Phẫu thuật cắt màng ngoài tim :: Viêm màng ngoài tim co thắt mạn, hậu quả lao: Kussmaul, tiếng gõ, vôi hóa.
+- Chọc tháo cổ trướng định kỳ :: Chỉ điều trị triệu chứng.
+- Ghép gan :: Không xơ gan; đây là "giả xơ gan" do tim.
+- Tăng dần carvedilol và ACEi :: Bệnh nhân co thắt phụ thuộc nhịp tim và tiền tải; không cải thiện nguyên nhân.
+! Cổ trướng + tĩnh mạch cổ nổi: nhìn tim trước khi đổ cho gan.
+?P5
+Nữ 35 tuổi, viêm màng ngoài tim tái phát lần thứ 3 trong 14 tháng. Các lần trước: lần đầu dùng prednisone 40 mg giảm liều trong 2 tuần, sau đó ibuprofen 5 ngày. Chưa bao giờ dùng colchicine. ANA âm, Quantiferon âm. Yếu tố góp phần tái phát và hướng xử trí đúng?
++ Do corticoid sớm; nay dùng NSAID kèm colchicine ≥ 6 tháng :: Corticoid đầu tay và thiếu colchicine là hai nguyên nhân phòng tránh được của tái phát.
+- Do viêm co thắt; cần cắt màng ngoài tim ngay :: Chỉ là phương án cuối cho tái phát kháng trị.
+- Do liều corticoid chưa đủ; dùng prednisone 60 mg kéo dài 6 tháng :: Lặp lại sai lầm, lệ thuộc corticoid.
+- Do nhiễm khuẩn; kháng sinh phổ rộng 4 tuần :: Không có bằng chứng mủ.
+! Colchicine: 3 tháng cho lần đầu, ≥ 6 tháng cho tái phát.
+?E1.3T
+Dấu hiệu siêu âm nào gợi ý chèn ép tim?
++ Xẹp thất phải kỳ tâm trương :: Áp lực màng tim vượt áp lực thất phải lúc đổ đầy; độ đặc hiệu cao.
+- Rối loạn vận động vùng thành trước :: Gợi ý thiếu máu cục bộ.
+- Thất trái dày không đối xứng :: Bệnh cơ tim phì đại.
+- Sùi van động mạch chủ :: Viêm nội tâm mạc.
+! Buồng tim phải mỏng nên xẹp trước.
+?E2.4
+Nam 38 tuổi, HIV, sốt chiều, sụt 6 kg, khó thở 6 tuần. Tim to hình bầu nước, dịch màng ngoài tim 28 mm có vách fibrin, HA 116/74, không mạch nghịch. Mạch 102, nhiệt độ 37,9°C, tĩnh mạch cổ nổi nhẹ, tiếng tim xa xăm. Người cùng nhà đang điều trị lao phổi. CD4 140/µL. Dịch: đỏ, protein 5,6 g/dL, lympho 82%, ADA 74 U/L. Điều trị phù hợp nhất?
++ Phác đồ thuốc kháng lao 4 thuốc :: Dịch tiết lympho, ADA cao là lao màng ngoài tim; corticoid cân nhắc để giảm co thắt, thận trọng ở HIV. Corticoid phối hợp chỉ chọn lọc.
+- Ibuprofen + colchicine đơn thuần 3 tháng :: Không phải viêm vô căn, bệnh cảnh bán cấp có sụt cân.
+- Vancomycin + ceftriaxone :: Không phải mủ (lympho ưu thế).
+- Theo dõi, hẹn 3 tháng :: Nguy cơ chèn ép và co thắt cao.
+! Tràn dịch màng tim lượng nhiều bán cấp ở Việt Nam: lao đứng đầu danh sách.
+?E3.4
+Nữ 62 tuổi, STEMI 3 ngày trước đã đặt stent, đau ngực nhói tăng khi hít sâu, có cọ màng tim. Troponin tiếp tục giảm, ST lan tỏa nhẹ. HA 122/74, mạch 88, nhiệt độ 37,7°C, phổi trong, không âm thổi mới. Siêu âm: EF 48%, dịch màng ngoài tim rất ít. Hb 12,8 g/dL, creatinine 0,9 mg/dL. Đang aspirin 81 mg, ticagrelor. Thuốc giảm đau, kháng viêm phù hợp?
++ Aspirin liều kháng viêm ngắn ngày :: Viêm màng ngoài tim sớm sau nhồi máu; aspirin không cản trở lành sẹo và không giảm tác dụng kháng tiểu cầu. Thêm colchicine nếu cần.
+- Ibuprofen 800 mg × 3 :: Cản trở aspirin, ảnh hưởng lành sẹo cơ tim, tăng nguy cơ vỡ tim.
+- Methylprednisolone tĩnh mạch 3 ngày :: Làm mỏng sẹo cơ tim.
+- Heparin liều điều trị :: Nguy cơ tràn máu màng ngoài tim.
+! Sau nhồi máu: aspirin, không phải ibuprofen.
+?E4.3T
+Đặc điểm nào giúp phân biệt viêm màng ngoài tim co thắt với chèn ép tim cấp?
++ Dấu Kussmaul, tiếng gõ màng tim :: Thường có trong co thắt; chèn ép tim thường không có Kussmaul, thay vào đó có mạch nghịch.
+- Tĩnh mạch cổ nổi khi nằm đầu cao 45° :: Có ở cả hai.
+- Huyết áp giảm :: Có thể ở cả hai, nổi bật hơn ở chèn ép.
+- Khó thở :: Không đặc hiệu.
+! Co thắt: Kussmaul + knock. Chèn ép: mạch nghịch + Beck.
+
+#ID vntm
+#GROUP timmach
+#TITLE Viêm nội tâm mạc nhiễm trùng
+#PNT Điều trị Nội khoa, bài 13 (tr. 233–258); Triệu chứng & Bệnh học Tập 1, bài 24 (tr. 579–593)
+#FA Step 2 CK 11e, chương Infectious Disease/Cardiovascular, PDF tr. 113–116
+== OVERVIEW
+## Cơ địa và tác nhân
+| Bối cảnh | Tác nhân thường gặp |
+| Van tự nhiên, bán cấp, sau làm răng | **Streptococcus nhóm viridans** |
+| Tiêm chích, cấp tính, **van ba lá**, da | **S. aureus** (hay gặp nhất chung) |
+| Van nhân tạo sớm (< 1 năm) | **S. epidermidis**, S. aureus, Gram âm, nấm |
+| Thủ thuật tiết niệu, tiêu hóa | Enterococcus |
+| Ung thư đại tràng | **S. gallolyticus (bovis)** → nội soi đại tràng |
+| Cấy máu âm tính | Đã dùng kháng sinh, HACEK, Coxiella, Bartonella |
+## Lâm sàng
+- **Sốt + âm thổi mới** là hai dấu gợi ý chính. Sụt cân, lách to, thiếu máu.
+- Dấu ngoại biên: **Osler** (nút đau đầu ngón), **Janeway** (dát không đau lòng bàn tay chân), xuất huyết dưới móng, đốm Roth ở võng mạc.
+- Biến chứng: **suy tim** (nguyên nhân tử vong hàng đầu), thuyên tắc não, lách, thận; **áp-xe vòng van (PR kéo dài, block mới)**; phình mạch nấm; viêm cầu thận. Van ba lá: thuyên tắc phổi nhiễm trùng, nhiều nốt hang hai phổi.
+## Tiêu chuẩn Duke cải biên
+| 2 tiêu chuẩn chính | 5 tiêu chuẩn phụ |
+| **Cấy máu dương tính** (vi khuẩn điển hình ≥ 2 mẫu, hoặc dương tính kéo dài) | Cơ địa: bệnh tim, tiêm chích |
+| **Bằng chứng tổn thương nội tâm mạc**: sùi, áp-xe, hở van mới | Sốt ≥ 38°C |
+| | Hiện tượng mạch máu (thuyên tắc, Janeway) |
+| | Hiện tượng miễn dịch (Osler, Roth, RF, viêm cầu thận) |
+| | Vi sinh không đủ tiêu chuẩn chính |
+- **Chắc chắn**: 2 chính; hoặc 1 chính + 3 phụ; hoặc 5 phụ. **Có thể**: 1 chính + 1 phụ, hoặc 3 phụ.
+- **Cấy máu ≥ 3 mẫu ở các vị trí khác nhau TRƯỚC kháng sinh.** Siêu âm qua thành ngực trước; **qua thực quản** khi van nhân tạo, nghi áp-xe, âm tính mà vẫn nghi.
+## Kháng sinh
+- Nguyên tắc: **diệt khuẩn, liều cao, tĩnh mạch, kéo dài 4–6 tuần** (tính từ ngày cấy máu âm đầu tiên).
+| Tác nhân | Phác đồ |
+| Kinh nghiệm, van tự nhiên | Oxacillin (hoặc vancomycin) + ampicillin/ceftriaxone ± gentamicin |
+| Viridans nhạy penicillin | Penicillin G hoặc ceftriaxone **4 tuần** |
+| MSSA | Oxacillin/cefazolin **6 tuần** |
+| MRSA | Vancomycin 6 tuần |
+| Enterococcus | Ampicillin + gentamicin (hoặc + ceftriaxone) 4–6 tuần |
+| Van nhân tạo | Vancomycin + gentamicin + **rifampicin** ≥ 6 tuần |
+- **Không khởi kháng đông mới** vì viêm nội tâm mạc; nguy cơ xuất huyết não.
+## Chỉ định mổ sớm
+- **Suy tim do hở/tắc van**; **áp-xe vòng van**, block mới, không khống chế nhiễm trùng (sốt, cấy máu dương > 5–7 ngày), nấm hoặc vi khuẩn kháng thuốc; **sùi > 10 mm kèm thuyên tắc**.
+## Dự phòng
+- **Amoxicillin 2 g uống 30–60 phút trước thủ thuật răng có chảy máu**, chỉ cho nguy cơ cao: van nhân tạo, từng viêm nội tâm mạc, tim bẩm sinh tím chưa sửa, bệnh van sau ghép tim. Không dự phòng cho thủ thuật tiêu hóa, tiết niệu.
+>> Dấu ngoại biên: **FROM JANE** – **F**ever, **R**oth, **O**sler, **M**urmur, **J**aneway, **A**nemia, **N**ail hemorrhage, **E**mboli.
+~~ PNT theo ESC 2015 và First Aid giống nhau về Duke, kháng sinh và dự phòng. Duke-ISCVID 2023 (mới) thêm PET/CT và nới danh sách vi khuẩn điển hình.
+== CORE
+- Sốt + âm thổi mới = cấy máu 3 mẫu **trước** kháng sinh + siêu âm tim.
+- Duke: 2 chính; 1 chính + 3 phụ; 5 phụ.
+- S. aureus: hay gặp nhất, tiêm chích, van ba lá. Viridans: bán cấp, sau răng. S. bovis → **nội soi đại tràng**.
+- 4 tuần viridans, 6 tuần tụ cầu và van nhân tạo; van nhân tạo thêm rifampicin.
+- **PR kéo dài mới** = áp-xe vòng van → siêu âm qua thực quản, mổ.
+- Mổ: suy tim, áp-xe, nhiễm trùng không khống chế, sùi > 10 mm có thuyên tắc.
+- Dự phòng răng: amoxicillin 2 g, chỉ nhóm nguy cơ cao.
+- Không dùng kháng đông vì viêm nội tâm mạc.
+!! Bẫy thi: sa van hai lá, hẹp chủ do thoái hóa, hở van do thấp KHÔNG có chỉ định kháng sinh dự phòng khi nhổ răng.
+== Q
+?P3
+Nam 47 tuổi, hở hai lá do thấp, sốt nhẹ kéo dài 5 tuần, sụt cân, 3 tuần trước nhổ răng. Khám: âm thổi hở hai lá to hơn trước, xuất huyết dưới móng. Nhiệt độ 38,2°C, mạch 94, HA 118/68, không khó thở, lách to 2 cm. Hb 10,4 g/dL, VS 82 mm/giờ, tiểu máu vi thể. Ông chưa dùng kháng sinh nào. Bước tiếp theo đúng nhất trước khi cho kháng sinh?
++ Cấy máu ≥ 3 mẫu ở các vị trí khác nhau, siêu âm tim :: Bệnh cảnh bán cấp, ổn định: đủ thời gian lấy cấy máu để xác định vi khuẩn, quyết định phác đồ hàng tuần.
+- Amoxicillin uống 7 ngày rồi tái khám :: Làm cấy máu âm tính giả và không điều trị được sùi.
+- Chờ siêu âm thấy sùi rồi mới cấy máu, tránh cấy thừa :: Mất thời gian; hai xét nghiệm song song.
+- Vancomycin tĩnh mạch ngay, cấy máu sau nếu còn sốt :: Chỉ nhiễm trùng huyết nặng mới cần kháng sinh gấp, và vẫn phải cấy trước.
+! Cấy máu là tiêu chuẩn chính, đừng làm hỏng bằng viên kháng sinh vội.
+?P4
+Nữ 26 tuổi, tiêm chích ma túy, sốt 39,8°C, đau ngực, ho máu 4 ngày. Âm thổi tâm thu bờ trái thấp xương ức tăng khi hít vào. CT: nhiều nốt ngoại vi hai phổi, vài nốt tạo hang. Cấy máu 2/2 S. aureus nhạy oxacillin. Chẩn đoán và kháng sinh?
++ Viêm nội tâm mạc van ba lá; oxacillin tĩnh mạch :: Cấy máu điển hình, cơ địa tiêm chích, sốt, thuyên tắc; MSSA dùng β-lactam hiệu quả hơn vancomycin. Các đốm ở phổi là thuyên tắc nhiễm trùng; cefazolin là lựa chọn tương đương.
+- Lao phổi; phác đồ 4 thuốc :: Diễn tiến cấp, cấy máu ra tụ cầu.
+- Viêm nội tâm mạc; vancomycin 6 tuần vì tiêm chích :: Vi khuẩn nhạy oxacillin, vancomycin kém hiệu quả hơn với MSSA.
+- Viêm phổi cộng đồng; ceftriaxone + azithromycin 5 ngày :: Thời gian và phổ không phù hợp.
+! Âm thổi tăng khi hít vào = tim phải.
+?P5
+Nam 58 tuổi, viêm nội tâm mạc van động mạch chủ do S. aureus, ngày thứ 6 oxacillin. Vẫn sốt 38,6°C. ECG lúc vào PR 160 ms, nay 280 ms. HA 118/60. Siêu âm qua thành ngực: sùi 7 mm, hở chủ vừa. Bạch cầu 17 G/L, cấy máu ngày 4 còn dương tính. Phổi không ran, không dấu thần kinh khu trú. Bước đúng nhất?
++ Siêu âm qua thực quản khẩn, hội chẩn mổ tim :: PR kéo dài mới và sốt dai dẳng gợi ý áp-xe vòng van động mạch chủ, là chỉ định mổ sớm; sẵn sàng tạo nhịp.
+- Đổi sang vancomycin và chờ đáp ứng thêm 1 tuần :: Vấn đề là ổ áp-xe, không phải phổ kháng sinh.
+- Ngưng kháng sinh vì nghi sốt do thuốc :: Nguy hiểm khi nhiễm trùng chưa khống chế.
+- Thêm amiodarone :: Không có loạn nhịp nhanh, amiodarone làm block nặng hơn.
+! Theo dõi PR mỗi ngày trong viêm nội tâm mạc van động mạch chủ.
+?P5
+Nữ 63 tuổi, viêm nội tâm mạc van hai lá, cấy máu Streptococcus gallolyticus (bovis). Điều trị ceftriaxone, đáp ứng tốt. Bà hết sốt từ ngày 4, cấy máu lại âm tính, sùi 6 mm, hở hai lá nhẹ, không suy tim. Gần đây đi tiêu lúc táo lúc lỏng, sụt 3 kg, chưa từng tầm soát ung thư. Hb 10,2, MCV 74. Việc nào bắt buộc phải làm trước khi kết thúc điều trị?
++ Nội soi đại tràng :: S. gallolyticus liên quan mạnh với ung thư và polyp đại tràng; thiếu máu thiếu sắt càng ủng hộ.
+- Chụp CT sọ thường quy :: Chỉ khi có triệu chứng thần kinh.
+- Nội soi bàng quang :: Liên quan với Enterococcus sau thủ thuật tiết niệu.
+- Khám răng, không cần gì thêm :: Hợp lý với viridans, nhưng bỏ sót đại tràng.
+! Bovis → Bowel.
+?P4
+Khoa răng hàm mặt gửi hội chẩn bốn người sắp nhổ răng khôn, dự kiến có chảy máu. Cả bốn không dị ứng penicillin và chưa từng bị viêm nội tâm mạc. Bệnh nhân nào CẦN kháng sinh dự phòng trước khi nhổ răng?
++ Nam 60 tuổi, van động mạch chủ cơ học :: Van nhân tạo là nguy cơ cao nhất.
+- Nữ 45 tuổi, sa van hai lá có hở nhẹ :: Không còn khuyến cáo dự phòng.
+- Nam 70 tuổi, đặt stent mạch vành :: Không phải nguy cơ viêm nội tâm mạc.
+- Nữ 30 tuổi, thông liên nhĩ lỗ thứ phát :: Tim bẩm sinh không tím, dòng áp lực thấp, không cần.
+! Dự phòng cho: van nhân tạo, từng bị, bẩm sinh tím chưa sửa, ghép tim có bệnh van.
+?E1.4
+Nam 66 tuổi, thay van động mạch chủ sinh học 5 tháng trước, sốt 3 tuần. Cấy máu 3/3: Staphylococcus epidermidis kháng methicillin. Siêu âm qua thực quản: sùi 9 mm. Ông mệt, sụt 3 kg, nhiệt độ 38,4°C, mạch 92, HA 124/66, có âm thổi tâm trương nhẹ mới xuất hiện. PR 170 ms, creatinine 1,0 mg/dL, không dị ứng thuốc, không suy tim. Phác đồ phù hợp?
++ Vancomycin + rifampicin + gentamicin :: Phác đồ chuẩn cho tụ cầu kháng methicillin trên van nhân tạo; rifampicin thấm màng sinh học. Hai thuốc đầu ≥ 6 tuần, gentamicin 2 tuần đầu.
+- Ceftriaxone 4 tuần :: Không có hoạt tính trên tụ cầu kháng methicillin.
+- Coi là nhiễm bẩn vì S. epidermidis :: 3/3 mẫu trên van nhân tạo là tác nhân thật.
+- Vancomycin đơn thuần 2 tuần rồi uống linezolid :: Thiếu thời gian và thiếu thuốc diệt màng sinh học.
+! Van nhân tạo + tụ cầu = 3 thuốc, 6 tuần.
+?E2.3T
+Tiêu chuẩn nào thuộc nhóm CHÍNH trong tiêu chuẩn Duke cải biên?
++ Hình ảnh sùi trên siêu âm tim :: Bằng chứng tổn thương nội tâm mạc.
+- Sốt 38,5°C :: Tiêu chuẩn phụ.
+- Nốt Osler ở đầu ngón tay :: Tiêu chuẩn phụ (miễn dịch).
+- Tiền sử tiêm chích ma túy :: Tiêu chuẩn phụ (cơ địa).
+! Chính chỉ có hai: cấy máu và tổn thương nội tâm mạc.
+?E3.5
+Nữ 39 tuổi, viêm nội tâm mạc van hai lá, sùi 14 mm di động, đang kháng sinh ngày 4. Sáng nay yếu tay phải 2 giờ rồi hồi phục; MRI: 2 ổ nhồi máu não nhỏ, không xuất huyết. Nhiệt độ 37,8°C, HA 122/70, mạch 88, phổi trong. Cấy máu ra Streptococcus viridans; siêu âm: hở hai lá nặng, EF 64%. Không suy tim. Quyết định tốt nhất?
++ Hội chẩn mổ sớm, không dùng kháng đông :: Sùi > 10 mm kèm biến cố thuyên tắc dù đã kháng sinh là chỉ định mổ khẩn; nhồi máu nhỏ không xuất huyết không cản trở mổ.
+- Heparin liều điều trị ngăn thuyên tắc tiếp :: Kháng đông không giảm thuyên tắc trong viêm nội tâm mạc, tăng xuất huyết não.
+- Alteplase tĩnh mạch :: Chống chỉ định do nguy cơ xuất huyết từ phình mạch nấm.
+- Hoàn tất 6 tuần kháng sinh rồi xem xét mổ :: Nguy cơ thuyên tắc cao nhất trong 2 tuần đầu.
+! Sùi to + đã bắn một lần: đừng đợi lần hai.
+?E4.4
+Nam 52 tuổi, hở van động mạch chủ do van hai mảnh đã biết từ lâu, sốt 2 tuần. Đã được phòng khám cho cefixime 5 ngày. Cấy máu 3 mẫu âm tính sau 5 ngày. Siêu âm: sùi 8 mm van động mạch chủ, 38,4°C, RF dương tính, nốt Osler. Phân loại Duke hiện tại?
++ Chắc chắn (1 chính + 3 phụ) :: Chính: sùi. Phụ: sốt, hiện tượng miễn dịch, cơ địa bệnh tim (hở chủ nền). Cấy máu âm do kháng sinh trước đó.
+- Loại trừ vì cấy máu âm tính ba lần :: Cấy máu âm gặp khoảng 10%, nhất là sau kháng sinh.
+- Có thể (1 chính + 1 phụ) :: Có nhiều hơn một tiêu chuẩn phụ.
+- Không đủ, chỉ có sốt và âm thổi :: Bỏ sót sùi và hiện tượng miễn dịch.
+! Cấy máu âm: tìm lại đơn thuốc trước khi tìm vi khuẩn lạ.
+
+#ID loannhip
+#GROUP timmach
+#TITLE Rối loạn nhịp tim
+#PNT Điều trị Nội khoa, bài 14 (tr. 259–270)
+#FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 57–68
+#YDS Điều trị bệnh Nội khoa 2023, bài 8 (xoa xoang cảnh, tr. 163–171)
+== OVERVIEW
+## Tiếp cận chung
+- Bệnh nhân có triệu chứng nhịp tim: hồi hộp, ngất, khó thở. Hỏi: khởi phát, thuốc, bệnh tim, tiền sử gia đình đột tử. ECG 12 chuyển đạo, siêu âm tim, Holter, điện giải, TSH.
+- Câu hỏi đầu tiên: **Có mạch không? Có ổn định không?** Không ổn định = tụt huyết áp, đau ngực, phù phổi, rối loạn tri giác.
+| | QRS hẹp (< 120 ms) | QRS rộng (≥ 120 ms) |
+| Đều | Nhịp nhanh xoang, AVNRT/AVRT, cuồng nhĩ 2:1 | **Nhịp nhanh thất** (mặc định), nhịp nhanh trên thất dẫn truyền lệch |
+| Không đều | **Rung nhĩ**, cuồng nhĩ dẫn truyền thay đổi, nhịp nhanh nhĩ đa ổ | Rung nhĩ + WPW, xoắn đỉnh |
+## Rung nhĩ
+- ECG: không có sóng P, đáp ứng thất không đều hoàn toàn. Nguyên nhân: THA, van hai lá, mạch vành, **cường giáp**, rượu, thuyên tắc phổi, ngưng thở khi ngủ.
+- **Không ổn định**: sốc điện đồng bộ 120–200 J ngay.
+- **Kiểm soát tần số** (đích < 110, có triệu chứng < 80): chẹn beta, diltiazem/verapamil (tránh khi EF giảm), digoxin.
+- **Kiểm soát nhịp**: trong 12 tháng đầu, trẻ, còn triệu chứng, suy tim: sốc điện, amiodarone, flecainide (tim cấu trúc bình thường), triệt đốt.
+- **Trước chuyển nhịp**: khởi phát > 48 giờ hoặc không rõ → **kháng đông 3 tuần** (hoặc siêu âm thực quản loại trừ huyết khối) và **4 tuần sau**.
+- **CHA2DS2-VASc**: suy tim 1, THA 1, tuổi ≥ 75 **2**, đái tháo đường 1, đột quỵ/TIA **2**, bệnh mạch máu 1, 65–74 tuổi 1, nữ 1. **Kháng đông: nam ≥ 2, nữ ≥ 3**; cân nhắc khi nam 1, nữ 2.
+- DOAC ưu tiên. **Warfarin bắt buộc** khi hẹp hai lá vừa–nặng hoặc van cơ học (INR 2–3 hoặc cao hơn). Aspirin không thay thế được kháng đông.
+## Nhịp nhanh kịch phát trên thất
+- Đều, 150–250, khởi phát và kết thúc đột ngột. **Nghiệm pháp Valsalva cải tiến → adenosine 6 mg rồi 12 mg** → verapamil/chẹn beta. Tái phát: triệt đốt.
+- **WPW**: PR ngắn, sóng delta. **Rung nhĩ + WPW: procainamide hoặc sốc điện; CẤM thuốc chặn nút nhĩ thất** (adenosine, verapamil, digoxin, chẹn beta).
+## Nhịp nhanh thất và rung thất
+- VT có mạch ổn định: amiodarone/procainamide. Không ổn: sốc đồng bộ. **VF/VT vô mạch: sốc không đồng bộ + CPR + adrenaline mỗi 3–5 phút + amiodarone**.
+- **Xoắn đỉnh** (QT dài): ngưng thuốc gây QT dài, **magnesium 2 g tĩnh mạch**, tạo nhịp vượt tần số.
+- PEA/vô tâm thu: **không sốc**, CPR + adrenaline, tìm 5H–5T.
+## Nhịp chậm và block
+| Block | ECG | Xử trí |
+| Độ I | PR > 200 ms đều | Theo dõi |
+| Độ II Mobitz I | PR dài dần rồi rớt QRS | Theo dõi, ngưng thuốc |
+| Độ II **Mobitz II** | PR cố định, rớt QRS đột ngột | **Máy tạo nhịp** |
+| Độ III | P và QRS phân ly | **Máy tạo nhịp** |
+- Nhịp chậm có triệu chứng: **atropine 1 mg**, lặp lại tối đa 3 mg → tạo nhịp qua da/dopamine/adrenaline.
+>> Sốc điện: "**Còn mạch: đồng bộ. Mất mạch: không đồng bộ. Phẳng lặng: không sốc.**"
+~~ PNT có bài "Tiếp cận bệnh nhân rối loạn nhịp tim" thiên về hỏi bệnh và chọn thăm dò (Holter, bàn nghiêng, khảo sát điện sinh lý); phần điều trị cụ thể trong bài này bổ sung từ First Aid. ESC 2024 dùng CHA2DS2-VA (bỏ tiêu chuẩn giới).
+## Mới: xoa xoang cảnh cho đúng cách (Y Dược TP.HCM 2023)
+- **Dùng khi**: cắt cơn nhịp nhanh kịch phát trên thất đang ổn định, làm chậm nhịp để đọc rõ ECG, tìm nhạy cảm xoang cảnh ở người > 40 tuổi hay ngất.
+- **Không làm khi**: có **âm thổi cảnh** hoặc hẹp cảnh, đột quỵ/TIA hay nhồi máu cơ tim trong **3 tháng**, từng nhanh thất/rung thất. Vì vậy phải nghe cảnh trước.
+- **Cách làm**: nằm đầu bằng, mắc ECG liên tục, có đường truyền. Ấn ngang bờ trên sụn giáp, **một bên, 5–10 giây**, lực như ấn lõm nhẹ quả bóng tennis. Không ăn thua thì chờ 1 phút rồi làm lại hoặc đổi bên. **Không bao giờ ấn hai bên cùng lúc.**
+- **Bệnh lý khi**: ngưng xoang **> 3 giây** (thể ức chế tim, máy tạo nhịp có ích) hoặc tâm thu giảm **> 50 mmHg** (thể ức chế mạch, máy tạo nhịp không giúp).
+== CORE
+- Không ổn định + có mạch → **sốc đồng bộ**, bất kể loại nhịp nhanh.
+- QRS rộng đều = VT cho đến khi chứng minh khác.
+- Rung nhĩ: kiểm soát tần số + kháng đông theo CHA2DS2-VASc (nam ≥ 2, nữ ≥ 3).
+- > 48 giờ: kháng đông 3 tuần trước, 4 tuần sau chuyển nhịp.
+- Hẹp hai lá, van cơ học: **warfarin**, không DOAC.
+- SVT: Valsalva → adenosine 6 – 12 mg.
+- WPW + rung nhĩ: procainamide/sốc; cấm chặn nút nhĩ thất.
+- Xoắn đỉnh: **magnesium**.
+- Mobitz II và độ III: máy tạo nhịp.
+- Rung nhĩ mới: kiểm tra **TSH**.
+!! Bẫy thi: hen nặng + SVT: tránh adenosine (co thắt phế quản), chọn verapamil/diltiazem.
+== Q
+?P3
+Nữ 72 tuổi, THA, đái tháo đường, hồi hộp nhiều tháng, ECG: rung nhĩ 118 lần/phút, HA 132/78, EF 58%, siêu âm van bình thường. Bà không ngất, không đau ngực, phổi trong. TSH, Hb và creatinine bình thường; nhĩ trái 44 mm; chưa từng xuất huyết hay đột quỵ. Quản lý phù hợp nhất?
++ Bisoprolol và apixaban :: Ổn định: kiểm soát tần số; CHA2DS2-VASc = 4 (tuổi 65–74, THA, đái tháo đường, nữ) nên cần kháng đông.
+- Bisoprolol và aspirin :: Aspirin không ngừa được đột quỵ do rung nhĩ.
+- Sốc điện chuyển nhịp ngay, không cần kháng đông :: Không rõ thời gian khởi phát, nguy cơ thuyên tắc.
+- Chỉ bisoprolol :: Bỏ sót kháng đông.
+! Rung nhĩ có 3 việc: tần số, kháng đông, nguyên nhân.
+?P4
+Nam 21 tuổi, sinh viên, tim đập nhanh đột ngột 30 phút, từng bị nhiều lần. ECG: nhịp đều QRS hẹp 188 lần/phút, không thấy P. HA 124/76, tỉnh. Không đau ngực, không ngất, SpO2 99%, phổi trong, không hen. ECG lúc khỏe không có sóng delta; K và TSH bình thường. Valsalva cải tiến 2 lần thất bại. Bước tiếp theo?
++ Adenosine 6 mg tiêm nhanh :: Nhịp nhanh kịch phát trên thất ổn định; adenosine cắt vòng vào lại ở nút nhĩ thất. Không đáp ứng thì 12 mg.
+- Sốc điện đồng bộ 100 J :: Dành cho không ổn định.
+- Amiodarone truyền 24 giờ :: Không phải đầu tay.
+- Digoxin tĩnh mạch chậm :: Tác dụng chậm.
+! Adenosine: tiêm tĩnh mạch lớn, đẩy nhanh, báo trước cảm giác "như sắp chết" vài giây.
+?P5
+Nam 25 tuổi, từng được nói có "sóng delta". Hồi hộp dữ dội, ECG: nhịp không đều, QRS rộng thay đổi hình dạng, tần số 210–260. HA 104/68, tỉnh, lo lắng. Triệu chứng bắt đầu 20 phút trước sau khi chơi bóng rổ. SpO2 97%, phổi trong, không đau ngực. ECG cũ: PR 100 ms, QRS 126 ms. Thuốc nào có thể gây tử vong nếu dùng?
++ Verapamil tĩnh mạch :: Rung nhĩ trên WPW: chặn nút nhĩ thất đẩy xung qua đường phụ, gây rung thất. Lựa chọn đúng là procainamide hoặc sốc điện.
+- Procainamide :: Làm chậm đường phụ, là thuốc được chọn khi ổn định.
+- Sốc điện đồng bộ :: An toàn, chỉ định khi không ổn định.
+- Ibutilide :: Có thể dùng thay thế.
+! Nhanh + rộng + không đều = WPW có rung nhĩ. Đừng chạm vào nút nhĩ thất.
+?P5
+Nữ 59 tuổi, đang dùng citalopram, thêm levofloxacin và ondansetron 3 ngày vì viêm phổi kèm nôn; K 2,9. Bà ngất, monitor: nhịp nhanh QRS rộng xoắn quanh đường đẳng điện, tự hết sau 10 giây. ECG nền: QTc 590 ms. HA lúc tỉnh 118/70, Mg 1,5 mg/dL, Ca bình thường, siêu âm tim bình thường. Xử trí đúng nhất?
++ Magnesium, bù kali, ngưng cả ba thuốc kéo dài QT :: Xoắn đỉnh do QT dài mắc phải; magnesium là đầu tay dù Mg máu bình thường. Magnesium sulfate 2 g tĩnh mạch, đích kali 4–4,5.
+- Amiodarone 150 mg tĩnh mạch rồi truyền duy trì 24 giờ :: Kéo dài QT thêm.
+- Tiếp tục levofloxacin, chỉ ngưng ondansetron :: Mọi thuốc kéo dài QT phải ngưng.
+- Đặt ICD ngay :: Nguyên nhân hồi phục được.
+! QT dài: đếm thuốc trong toa trước (kháng sinh, chống nôn, tâm thần) và điện giải.
+?P4
+Nam 77 tuổi, ngất 2 lần. ECG: PR cố định 190 ms, thỉnh thoảng P không dẫn không kèm PR kéo dài trước đó, QRS 140 ms. Không dùng thuốc làm chậm nhịp. K, TSH bình thường. Cả hai lần ngất đều đột ngột, không báo trước, tỉnh lại sau vài giây. HA 138/70, mạch 48, EF 60%, không tụt áp tư thế, troponin bình thường. Điều trị triệt để?
++ Đặt máy tạo nhịp vĩnh viễn :: Block nhĩ thất độ II Mobitz II dưới nút, dễ tiến triển thành block hoàn toàn.
+- Theo dõi, vì block độ II lành tính :: Đúng với Mobitz I, không đúng với Mobitz II.
+- Atropine uống dài ngày :: Không hiệu quả với block dưới nút, không dùng lâu dài.
+- Đặt ICD :: Không có nhịp nhanh thất.
+! Mobitz II: "PR không cảnh báo, tim bỏ nhịp bất ngờ" → tạo nhịp.
+?E1.4
+Nam 60 tuổi, rung nhĩ 5 ngày, ổn định, muốn chuyển nhịp. Chưa từng dùng kháng đông. Ông có THA, HA 128/76, mạch 104, EF 56%, nhĩ trái 40 mm, van bình thường. TSH, K và chức năng thận bình thường. Cách nhanh nhất mà an toàn?
++ Siêu âm qua thực quản, kháng đông rồi sốc điện :: Thay thế cho 3 tuần kháng đông trước. Mục đích là loại trừ huyết khối tiểu nhĩ; tiếp tục kháng đông ≥ 4 tuần sau sốc.
+- Sốc điện ngay, sau đó dùng aspirin :: > 48 giờ chưa kháng đông, nguy cơ đột quỵ.
+- Siêu âm qua thành ngực bình thường là đủ để sốc điện :: Không thấy rõ tiểu nhĩ trái.
+- Amiodarone uống tại nhà, không cần kháng đông :: Chuyển nhịp bằng thuốc cũng gây thuyên tắc.
+! Điện hay thuốc đều có thể làm bong cục máu đông.
+?E2.3T
+Rung nhĩ ở bệnh nhân nào BẮT BUỘC dùng warfarin thay vì DOAC?
++ Nữ 50 tuổi, hẹp van hai lá do thấp mức độ khít :: DOAC không được khuyến cáo trong hẹp hai lá vừa–nặng (INVICTUS cho kết quả kém hơn).
+- Nam 70 tuổi, hẹp chủ do thoái hóa mức vừa :: DOAC dùng được.
+- Nữ 80 tuổi, eGFR 45 :: DOAC dùng được với liều phù hợp.
+- Nam 66 tuổi, từng nhồi máu não :: DOAC ưu tiên.
+! Van cơ học và hẹp hai lá: warfarin.
+?E3.4
+Nam 68 tuổi, ngưng tim trong phòng bệnh. Monitor: phức bộ QRS hẹp 58 lần/phút đều, không bắt được mạch. Ông mổ thay khớp háng 4 ngày trước, vừa than khó thở. Đã bóp bóng oxy 100%, có đường truyền tĩnh mạch, đường huyết 132 mg/dL. Đang CPR. Bước kế tiếp?
++ Adrenaline 1 mg, tìm 5H–5T :: Phân ly điện cơ không phải nhịp sốc được.
+- Sốc điện không đồng bộ 200 J :: Vô ích, làm gián đoạn ép tim.
+- Atropine 1 mg :: Đã bỏ khỏi phác đồ PEA/vô tâm thu.
+- Amiodarone 300 mg :: Dành cho VF/VT kháng sốc.
+! PEA: ép tim, adrenaline, và trả lời câu hỏi "tại sao".
+?E4.5
+Nữ 45 tuổi, cường giáp chưa điều trị, rung nhĩ 164 lần/phút, HA 128/70, không suy tim, không ở trong bão giáp. Chị sụt 5 kg, run tay, mắt lồi nhẹ, nhiệt độ 37,3°C, tỉnh táo, phổi trong. TSH < 0,01 mIU/L, FT4 tăng gấp 3; EF 62%, không hen. Anh trai đề nghị sốc điện "cho về nhịp xoang luôn". Lập luận đúng nhất?
++ Propranolol và điều trị cường giáp trước :: Chuyển nhịp khi còn cường giáp thường thất bại và tái phát. Khả năng tự về nhịp xoang cao sau khi bình giáp.
+- Sốc điện ngay vì tần số > 150 :: Chỉ định theo tình trạng ổn định, không theo con số.
+- Amiodarone là lựa chọn tốt nhất để chuyển nhịp :: Chứa iod, có thể làm nặng cường giáp.
+- Bắt đầu warfarin suốt đời :: Kháng đông theo CHA2DS2-VASc, ở đây nguy cơ thấp và nguyên nhân hồi phục được.
+! Rung nhĩ do cường giáp: trị tuyến giáp là trị nhịp.
+?E1.3T
+Bệnh nhân nam 76 tuổi rung nhĩ, THA, từng TIA, suy tim EF 38%. Điểm CHA2DS2-VASc?
++ 6 điểm :: Tuổi ≥ 75 (2) + TIA (2) + THA (1) + suy tim (1) = 6.
+- 4 điểm :: Tính tuổi và TIA mỗi yếu tố chỉ 1 điểm là sai.
+- 5 điểm :: Thiếu một yếu tố.
+- 7 điểm :: Nam không được cộng điểm giới.
+! Hai yếu tố 2 điểm: tuổi ≥ 75 và đột quỵ/TIA.

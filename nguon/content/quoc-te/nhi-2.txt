@@ -1,0 +1,258 @@
+@ qh11 h46 4
+V Bé gái 9 tuổi được đưa vào cấp cứu vì nôn, đau bụng và thở nhanh từ hôm qua. Mẹ kể 3 tuần nay bé uống nước nhiều, đái dầm trở lại và sụt 4 kg. Bé cân nặng 28 kg.
+V Nhiệt độ 37°C, mạch 132 lần/phút, huyết áp 104/68 mmHg, {{nhịp thở 34 lần/phút, sâu}}. Bé mệt nhưng trả lời đúng. Niêm mạc khô, đổ đầy mao mạch 3 giây. Bụng đau lan tỏa, không đề kháng. Bé vừa được truyền {{natri clorua 0,9% 10 mL/kg trong 1 giờ}}.
+E A 9-year-old girl is brought to the emergency department because of vomiting, abdominal pain, and rapid breathing since yesterday. Her mother says that for 3 weeks she has been drinking a lot, has started wetting the bed again, and has lost 4 kg (8.8 lb). She weighs 28 kg (62 lb).
+E Temperature is 37°C (98.6°F), pulse is 132/min, blood pressure is 104/68 mm Hg, and {{respirations are 34/min and deep}}. She is tired but answers appropriately. Mucous membranes are dry, and capillary refill is 3 seconds. The abdomen is diffusely tender without guarding. She has just received {{0.9% saline, 10 mL/kg over 1 hour}}.
+L Glucose ~ Glucose | {{512 mg/dL}} | 70–100
+L pH máu động mạch ~ Arterial pH | {{7.12}} | 7.35–7.45
+L HCO3⁻ ~ HCO3⁻ | 7 mEq/L | 20–28
+L Kali ~ Potassium | {{4.2 mEq/L}} | 3.4–4.7
+L Natri ~ Sodium | 131 mEq/L | 136–146
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Tiêm nhanh insulin tĩnh mạch 0,1 đơn vị/kg ~ Intravenous insulin bolus of 0.1 unit/kg :: Ở trẻ em không tiêm nhanh insulin: đường và áp lực thẩm thấu tụt nhanh, tăng nguy cơ phù não và hạ kali.
+- Truyền natri bicarbonate ~ Sodium bicarbonate infusion :: Bicarbonate liên quan với phù não ở trẻ, chỉ xét khi toan cực nặng kèm suy tim mạch hoặc tăng kali đe dọa tính mạng.
+- Truyền insulin nhưng chưa thêm kali vì kali máu bình thường ~ Insulin infusion without potassium because the level is normal :: Kali máu bình thường là nhờ toan đẩy kali ra ngoài tế bào. Có insulin, kali tụt rất nhanh.
++ Truyền insulin liên tục và thêm kali vào dịch truyền ~ Continuous insulin infusion with potassium added to fluids :: Sau giờ bù dịch đầu tiên, truyền insulin 0,05–0,1 đơn vị/kg/giờ, kèm kali 40 mEq/L khi bé có nước tiểu và kali không cao.
+- Insulin nền tiêm dưới da, cho uống nước tự do ~ Subcutaneous basal insulin with free oral fluids :: Tưới máu da kém và bé đang nôn. Insulin nền thêm vào sau, khi hết toan và ăn lại được.
+T Kali 4,2 trông đẹp. Nó sẽ đi đâu khi có insulin và pH tăng lên?
+X Nhiễm toan ceton: đường > 200 mg/dL, **pH < 7,3 hoặc HCO3⁻ < 18**, có ceton. Khoảng một phần ba trẻ đái tháo đường típ 1 được phát hiện lần đầu trong bệnh cảnh này, hay bị nhầm với đau bụng ngoại khoa hoặc viêm phổi.
+X Trình tự ở trẻ em: **dịch trước, insulin sau 1 giờ, kali đi cùng insulin**. Bù phần dịch thiếu trong 24–48 giờ. Khi đường còn khoảng 250–300 mg/dL mà chưa hết toan thì **thêm glucose vào dịch, giữ nguyên insulin**, vì đích là hết ceton chứ không phải hết đường.
+X Biến chứng gây tử vong nhiều nhất là **phù não**, thường trong 12 giờ đầu: nhức đầu, lơ mơ hơn, mạch chậm, huyết áp tăng. Nghi ngờ thì cho **mannitol hoặc NaCl 3% ngay**, không chờ CT.
+| | Trẻ em | Người lớn |
+| Dịch đầu | 10–20 mL/kg trong 30–60 phút | 1–1,5 L giờ đầu |
+| Tiêm nhanh insulin | Không | Có thể |
+| Sợ nhất | Phù não | Hạ kali, bệnh thúc đẩy |
+O Nhiễm toan ceton ở trẻ: sau bù dịch ban đầu, truyền insulin liên tục kèm kali, không tiêm nhanh insulin.
+R Hướng dẫn ISPAD 2022 về nhiễm toan ceton
+
+@ qh12 h42 2
+V Bé gái {{6 ngày tuổi}}, sinh đủ tháng, được gọi lại vì {{kết quả tầm soát sơ sinh bất thường}}. Mẹ thấy bé bình thường, bú mẹ tốt, chỉ hơi ngủ nhiều.
+V Cân nặng đã về bằng lúc sinh. Bé tỉnh, vàng da nhẹ ở mặt. {{Thóp sau 1 cm}}. Trương lực cơ bình thường, không thoát vị rốn. Phần khám còn lại bình thường.
+E A {{6-day-old}} girl born at term is called back because of {{an abnormal newborn screening result}}. Her mother thinks she is fine; she breastfeeds well and is only a little sleepy.
+E She has regained her birth weight. She is alert with mild facial jaundice. {{The posterior fontanelle measures 1 cm}}. Muscle tone is normal, and there is no umbilical hernia. The remainder of the examination is normal.
+L TSH huyết thanh ~ Serum TSH | {{148 µU/mL}} | 0.7–15
+L T4 tự do ~ Free T4 | {{0.4 ng/dL}} | 0.9–2.3
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Lặp lại xét nghiệm sau 4 tuần ~ Repeat testing in 4 weeks :: TSH cao tạm thời chỉ gặp trong 1–2 ngày đầu. TSH 148 và T4 thấp là suy giáp thật. Mỗi tuần chậm làm mất thêm điểm trí tuệ.
+- Chờ xạ hình tuyến giáp rồi mới điều trị ~ Thyroid scintigraphy before starting treatment :: Xạ hình tìm nguyên nhân (không có tuyến, lạc chỗ) nhưng không đổi quyết định điều trị, nên không được làm chậm thuốc.
+- MRI tuyến yên ~ MRI of the pituitary gland :: TSH rất cao cho biết tuyến yên vẫn làm việc tốt. Bệnh nằm ở tuyến giáp.
+- Bổ sung iod cho mẹ ~ Iodine supplementation for the mother :: Không sửa được việc bé thiếu hormone ngay lúc này. Đa số trường hợp do bất sản hoặc lạc chỗ tuyến giáp.
++ Levothyroxine uống ngay hôm nay ~ Oral levothyroxine today :: Suy giáp bẩm sinh đã được xác nhận bằng máu tĩnh mạch. Bắt đầu 10–15 µg/kg/ngày trước 2 tuần tuổi để bảo vệ não.
+T Bé trông khỏe thì có được chờ không? Hormone giáp cần nhất cho cơ quan nào ở tuổi này?
+X Hầu hết trẻ suy giáp bẩm sinh **trông bình thường lúc sinh** vì còn T4 của mẹ. Lưỡi to, da khô, thoát vị rốn, bón, vàng da kéo dài xuất hiện sau vài tuần, khi não đã bị ảnh hưởng. Vì vậy mới cần **tầm soát máu gót chân**.
+X Điều trị trước 2 tuần tuổi thì trí tuệ phát triển gần như bình thường. Nghiền viên thuốc pha với vài mL sữa mẹ hoặc nước, **không pha chung với sữa đậu nành, sắt, calci**. Kiểm tra TSH, T4 tự do sau 1–2 tuần rồi định kỳ. Đến **3 tuổi** có thể thử ngưng thuốc để xem suy giáp tạm thời hay vĩnh viễn.
+| TSH | T4 tự do | Nghĩ tới |
+| Rất cao | Thấp | Suy giáp tại tuyến |
+| Cao nhẹ | Bình thường | Suy giáp dưới lâm sàng, xét nghiệm lại sớm |
+| Thấp hoặc bình thường | Thấp | Suy giáp trung ương, tìm thiếu hormone khác |
+O Suy giáp bẩm sinh cần levothyroxine ngay khi có kết quả xác nhận, trước 2 tuần tuổi.
+R Hướng dẫn AAP 2023 về suy giáp bẩm sinh
+
+@ qh13 h54 2
+V Bé trai 4 tuổi được đưa đến khám vì xuất hiện nhiều chấm đỏ ở chân và vết bầm từ hôm qua. Hai tuần trước bé bị cảm. {{Bé vẫn chơi, ăn, ngủ bình thường}}, không sốt, không đau xương, không chảy máu mũi hay chân răng.
+V Sinh hiệu bình thường. Chấm xuất huyết rải rác hai chân, vài vết bầm ở ống quyển. {{Niêm mạc miệng sạch}}. {{Không có hạch to, gan lách không to}}.
+E A 4-year-old boy is brought to the physician because of red spots on his legs and bruises since yesterday. He had a cold 2 weeks ago. {{He is playing, eating, and sleeping normally}} and has had no fever, bone pain, nosebleeds, or gum bleeding.
+E Vital signs are normal. Petechiae are scattered over both legs, with several bruises on the shins. {{The oral mucosa is clear}}. {{There is no lymphadenopathy or hepatosplenomegaly}}.
+L Hemoglobin ~ Hemoglobin | 12.4 g/dL | 11–13.5
+L Bạch cầu ~ Leukocytes | 7,800/mm³ | 5,000–15,500
+L Tiểu cầu ~ Platelets | {{11,000/mm³}} | 150,000–400,000
+L Phết máu ~ Peripheral smear | ít tiểu cầu, vài tiểu cầu to, không có tế bào non ~ few platelets, some large; no blasts | –
+Q Bước xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate management?
+- Truyền tiểu cầu ~ Platelet transfusion :: Kháng thể phá hủy luôn tiểu cầu truyền vào. Chỉ dùng khi chảy máu đe dọa tính mạng, kèm IVIG và corticoid.
+- Chọc hút tủy xương ~ Bone marrow aspiration :: Không cần khi bệnh sử, khám và phết máu điển hình. Cần khi sốt, đau xương, hạch to, gan lách to hoặc giảm thêm dòng khác.
++ Theo dõi, hạn chế va chạm, dặn dấu hiệu chảy máu ~ Observation, activity restriction, and bleeding precautions :: Giảm tiểu cầu miễn dịch chỉ có biểu hiện ở da. Quyết định dựa vào mức chảy máu, không dựa vào số tiểu cầu.
+- Cắt lách ~ Splenectomy :: Chỉ xét cho bệnh mạn trên 12 tháng, chảy máu nhiều và không đáp ứng thuốc.
+- Rituximab ~ Rituximab :: Là lựa chọn hàng hai cho bệnh kéo dài. Bé mới bệnh 1 ngày.
+T Bạn đang chữa con số 11.000 hay chữa đứa bé đang chạy chơi?
+X Bệnh cảnh kinh điển: trẻ 2–5 tuổi, **khỏe mạnh**, chấm xuất huyết đột ngột sau nhiễm virus 1–4 tuần, **chỉ giảm một dòng tiểu cầu**. Khoảng 80% tự khỏi trong 6 tháng.
+X Chỉ xuất huyết da: **theo dõi, dù tiểu cầu rất thấp**. Có chảy máu niêm mạc thì cho corticoid ngắn ngày hoặc **IVIG** (nâng tiểu cầu nhanh nhất). Tránh aspirin, ibuprofen, tiêm bắp và thể thao đối kháng. Xuất huyết não hiếm, dưới 1%.
+| Mức chảy máu | Xử trí |
+| Không hoặc chỉ ở da | Theo dõi |
+| Niêm mạc: mũi, nướu | Prednisone ngắn ngày hoặc IVIG |
+| Nặng, đe dọa tính mạng | IVIG + methylprednisolone + truyền tiểu cầu |
+O Trẻ giảm tiểu cầu miễn dịch chỉ xuất huyết da được theo dõi, không điều trị theo số tiểu cầu.
+N Nhiều phác đồ trong nước cho corticoid khi tiểu cầu dưới 10.000–20.000 dù chỉ xuất huyết da, và nhập viện theo dõi. Hướng dẫn Mỹ 2019 khuyên theo dõi ngoại trú.
+R Hướng dẫn ASH 2019 về giảm tiểu cầu miễn dịch
+
+@ qh14 h35 2
+V Bé trai 4 tuổi được đưa đến khám vì {{phù mặt buổi sáng và bụng to dần 1 tuần nay}}. Trước đó bé bị cảm nhẹ. Bé tiểu ít, nước tiểu nhiều bọt, không có màu đỏ. Bé tiêm ngừa đủ, không dùng thuốc gì.
+V Nhiệt độ 36,8°C, mạch 100 lần/phút, {{huyết áp 94/58 mmHg}}. Phù quanh mắt, phù ấn lõm hai cẳng chân, bụng có dịch, không đau. Tim phổi bình thường.
+E A 4-year-old boy is brought to the physician because of {{morning facial swelling and increasing abdominal girth for 1 week}}. He had a mild cold before this began. He urinates less, and his urine is foamy but not red. Immunizations are up to date, and he takes no medications.
+E Temperature is 36.8°C (98.2°F), pulse is 100/min, and {{blood pressure is 94/58 mm Hg}}. There is periorbital edema, pitting edema of both legs, and nontender ascites. Cardiopulmonary examination is normal.
+L Albumin ~ Albumin | {{1.6 g/dL}} | 3.5–5.5
+L Cholesterol ~ Total cholesterol | 412 mg/dL | < 200
+L Creatinine ~ Creatinine | 0.3 mg/dL | 0.3–0.7
+L Đạm niệu ~ Urine protein | {{4+}} | âm tính ~ negative
+L Hồng cầu niệu ~ Urine red blood cells | 1/hpf | 0–3
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
++ Prednisone uống, chưa cần sinh thiết thận ~ Oral prednisone without kidney biopsy :: Hội chứng thận hư ở trẻ 1–10 tuổi, huyết áp và creatinine bình thường, không tiểu máu: phần lớn là sang thương tối thiểu và đáp ứng corticoid.
+- Sinh thiết thận trước khi điều trị ~ Kidney biopsy before treatment :: Cần khi trẻ dưới 1 hoặc trên 10–12 tuổi, tăng huyết áp, tiểu máu đại thể, bổ thể thấp, suy thận hoặc kháng corticoid.
+- Penicillin và hạn chế muối ~ Penicillin and salt restriction :: Dành cho viêm cầu thận cấp sau nhiễm liên cầu: tiểu máu, tăng huyết áp, C3 thấp.
+- Lisinopril đơn thuần ~ Lisinopril alone :: Giảm được đạm niệu trong bệnh kéo dài nhưng không làm lui bệnh lần đầu.
+- Truyền albumin mỗi ngày tới khi hết phù ~ Daily albumin infusion until edema resolves :: Albumin truyền vào sẽ thoát ra nước tiểu trong 1–2 ngày. Chỉ dùng khi phù nặng gây khó thở, sốc giảm thể tích.
+T Tuổi, huyết áp, nước tiểu có máu không, creatinine. Bốn thứ này cho phép bỏ qua sinh thiết.
+X Bốn nét: **đạm niệu nhiều, albumin máu thấp, phù, mỡ máu tăng**. Ở trẻ, sang thương tối thiểu chiếm khoảng 80–85%, và hơn 90% số này đáp ứng corticoid trong 4 tuần, nên **thử thuốc chính là cách chẩn đoán**.
+X Liều đầu: prednisone **60 mg/m²/ngày (2 mg/kg, tối đa 60 mg) 4–6 tuần**, rồi 40 mg/m² cách ngày 4–6 tuần. Hai biến chứng phải nhớ: **viêm phúc mạc tiên phát do phế cầu** và **huyết khối tĩnh mạch**. Đa số trẻ sẽ tái phát ít nhất một lần, nên dạy gia đình thử đạm niệu bằng que tại nhà.
+| | Thận hư | Viêm thận cấp |
+| Nước tiểu | Nhiều đạm, có bọt | Màu nước rửa thịt |
+| Huyết áp | Thường bình thường | Tăng |
+| Phù | Nhiều | Nhẹ |
+| C3 | Bình thường | Thấp (sau nhiễm liên cầu) |
+O Hội chứng thận hư điển hình ở trẻ 1–10 tuổi được điều trị corticoid ngay, không sinh thiết.
+R Hướng dẫn KDIGO 2021 và IPNA 2022 về hội chứng thận hư ở trẻ em
+
+@ qh15 h36 3 C
+V Bé gái 7 tuổi được đưa đến khám vì {{nước tiểu màu nước trà}} 2 ngày nay và mí mắt sưng buổi sáng. Bé hay nhức đầu. {{Ba tuần trước bé có nhiều mụn mủ đóng vảy ở chân}}, được bôi thuốc và đã lành. Gia đình không ai bệnh thận hay điếc.
+V Nhiệt độ 36,9°C, mạch 88 lần/phút, {{huyết áp 138/92 mmHg}}. Phù nhẹ quanh mắt. Cẳng chân còn sẹo thâm. Khớp và bụng bình thường, không ban xuất huyết.
+E A 7-year-old girl is brought to the physician because of {{tea-colored urine}} for 2 days and puffy eyelids in the morning. She has had headaches. {{Three weeks ago she had crusted, pus-filled sores on her legs}} that healed with ointment. There is no family history of kidney disease or deafness.
+E Temperature is 36.9°C (98.4°F), pulse is 88/min, and {{blood pressure is 138/92 mm Hg}}. There is mild periorbital edema. Hyperpigmented scars are present on the shins. The joints and abdomen are normal, and there is no purpura.
+L Creatinine ~ Creatinine | 1.1 mg/dL | 0.3–0.7
+L C3 ~ C3 | {{38 mg/dL}} | 90–180
+L C4 ~ C4 | 24 mg/dL | 10–40
+L Cặn lắng nước tiểu ~ Urine sediment | {{trụ hồng cầu, đạm 2+ ~ red blood cell casts, protein 2+}} | –
+Q Chẩn đoán nào phù hợp nhất?
+QE Which of the following is the most likely diagnosis?
+- Bệnh thận IgA ~ IgA nephropathy :: Tiểu máu xuất hiện cùng lúc hoặc chỉ 1–3 ngày sau viêm họng, C3 bình thường.
++ Viêm cầu thận cấp sau nhiễm liên cầu ~ Poststreptococcal glomerulonephritis :: Nhiễm trùng da 3 tuần trước, tiểu máu có trụ hồng cầu, tăng huyết áp, phù, C3 thấp với C4 bình thường.
+- Hội chứng Alport ~ Alport syndrome :: Bệnh di truyền gây tiểu máu từ nhỏ, kèm điếc và bệnh mắt. C3 bình thường.
+- Viêm thận lupus ~ Lupus nephritis :: Thường giảm cả C3 lẫn C4, kèm ban, đau khớp, giảm tế bào máu, hay gặp ở nữ tuổi dậy thì.
+- Viêm mạch IgA (Henoch-Schönlein) ~ IgA vasculitis (Henoch-Schönlein purpura) :: Có ban xuất huyết sờ được ở chân mông, đau khớp, đau bụng. C3 bình thường.
+T Đếm khoảng cách từ lúc nhiễm trùng tới lúc tiểu máu, rồi nhìn C3.
+X Hội chứng viêm thận gồm **tiểu máu có trụ hồng cầu, tăng huyết áp, phù nhẹ, creatinine tăng**. Khoảng cách: **1–3 tuần sau viêm họng, 3–6 tuần sau nhiễm trùng da**.
+X Sau nhiễm trùng da, **ASO có thể âm tính**, khi đó thử anti-DNase B. Điều trị nâng đỡ: hạn chế muối nước, **furosemide**, thuốc hạ áp. Kháng sinh chỉ diệt vi khuẩn còn sót, không thay đổi diễn tiến ở thận. **C3 phải về bình thường trong 6–8 tuần**; còn thấp thì nghĩ bệnh khác và sinh thiết. Trên 95% trẻ hồi phục hoàn toàn.
+| Bệnh | C3 | Thời gian sau nhiễm trùng |
+| Sau nhiễm liên cầu | Thấp | 1–6 tuần |
+| Bệnh thận IgA | Bình thường | 1–3 ngày |
+| Lupus | Thấp, C4 cũng thấp | Không liên quan |
+| Viêm cầu thận tăng sinh màng | Thấp kéo dài | Không rõ |
+O Viêm thận cấp có C3 thấp vài tuần sau nhiễm trùng da là viêm cầu thận sau nhiễm liên cầu.
+R KDIGO 2021 về bệnh cầu thận
+
+@ qh16 h13 3
+V Bé trai {{1 giờ tuổi}} sinh lúc {{28 tuần}}, nặng 1.050 g, thở rên và rút lõm ngực. Mẹ vào viện khi đã chuyển dạ, {{chưa kịp tiêm corticoid trước sinh}}. Bé được thở áp lực dương liên tục qua mũi (CPAP) từ phòng sinh.
+V Nhịp thở 74 lần/phút, mạch 158 lần/phút. Rút lõm ngực nặng, phế âm giảm đều hai bên. Để giữ SpO2 91%, bé phải dùng {{CPAP 7 cmH2O với FiO2 0,45}}, tăng dần so với lúc mới sinh. X-quang: {{phổi mờ dạng kính lan tỏa, có hình khí phế quản đồ}}, thể tích phổi nhỏ.
+E A {{1-hour-old}} boy born at {{28 weeks' gestation}} weighing 1050 g (2 lb 5 oz) has grunting and retractions. His mother arrived in active labor and {{did not receive antenatal corticosteroids}}. He has been on nasal continuous positive airway pressure (CPAP) since the delivery room.
+E Respirations are 74/min and pulse is 158/min. There are severe retractions with equally decreased breath sounds. To keep oxygen saturation at 91%, he needs {{CPAP of 7 cm H2O with an FiO2 of 0.45}}, which has been rising since birth. Chest x-ray shows {{diffuse ground-glass opacities with air bronchograms}} and low lung volumes.
+Q Bước xử trí tiếp theo nào phù hợp nhất?
+QE Which of the following is the most appropriate next step in management?
+- Dexamethasone tĩnh mạch cho bé ~ Intravenous dexamethasone for the infant :: Corticoid trước sinh cho mẹ giúp trưởng thành phổi. Cho bé trong những ngày đầu làm tăng nguy cơ bại não và thủng ruột.
+- Tăng FiO2 tới 1,0 và chờ thêm 6 giờ ~ Increase FiO2 to 1.0 and wait 6 hours :: Oxy cao gây bệnh võng mạc và loạn sản phế quản phổi, trong khi phế nang vẫn xẹp.
+- Hít nitric oxide ~ Inhaled nitric oxide :: Dành cho tăng áp phổi tồn tại ở trẻ đủ tháng hoặc gần đủ tháng.
+- Furosemide tĩnh mạch ~ Intravenous furosemide :: Vấn đề là thiếu surfactant chứ không phải ứ dịch.
++ Bơm surfactant qua khí quản ~ Endotracheal surfactant administration :: Bệnh màng trong nặng dần dù đã CPAP, FiO2 trên 0,30. Surfactant sớm giảm tử vong và tràn khí màng phổi.
+T Phế nang xẹp vì thiếu chất gì? CPAP đang giữ hộ, nhưng FiO2 cứ phải tăng.
+X Surfactant do phế bào típ II tạo ra, đủ dùng sau khoảng **35 tuần**. Thiếu nó thì sức căng bề mặt cao, phế nang xẹp cuối thì thở ra, máu đi qua phổi mà không lấy được oxy. **Thở rên** là bé tự tạo áp lực dương để giữ phế nang mở.
+X Chiến lược hiện nay: **CPAP ngay từ phòng sinh**, rồi bơm surfactant khi cần **FiO2 > 0,30**, ưu tiên cách ít xâm lấn (ống thông nhỏ khi bé tự thở) hoặc đặt nội khí quản, bơm, rút sớm. Đích SpO2 **90–94%**. Phòng ngừa tốt nhất là **betamethasone cho mẹ** khi dọa sinh trước 34 tuần.
+| | Bệnh màng trong | Thở nhanh thoáng qua | Hít phân su |
+| Ai mắc | Non tháng | Đủ tháng, mổ lấy thai | Già tháng, nước ối có phân su |
+| X-quang | Kính mờ, thể tích nhỏ | Dịch rãnh liên thùy, mạch phổi đậm | Đốm mờ, ứ khí |
+| Diễn tiến | Nặng dần 48–72 giờ | Hết trong 24–72 giờ | Có thể kèm tăng áp phổi |
+O Trẻ non tháng bị bệnh màng trong cần FiO2 trên 0,30 khi đang thở CPAP nên được bơm surfactant.
+R Hướng dẫn châu Âu 2022 về hội chứng suy hô hấp sơ sinh
+
+@ qh17 h4 2
+V Bé gái 6 tuổi được đưa vào cấp cứu {{15 phút sau khi ăn bánh có đậu phộng}}. Bé khó thở, khàn tiếng, nôn 2 lần. Bé có chàm và hen nhẹ. Bé nặng 20 kg. Trên xe cấp cứu bé đã được cho uống diphenhydramine.
+V Mạch 148 lần/phút, huyết áp {{72/38 mmHg}}, nhịp thở 38 lần/phút, SpO2 90%. {{Mề đay khắp người, môi sưng, khò khè hai bên}}. Bé lừ đừ, chi ấm. Bé đang được đặt nằm, thở oxy và lập đường truyền.
+E A 6-year-old girl is brought to the emergency department {{15 minutes after eating a cookie containing peanuts}}. She has trouble breathing, a hoarse voice, and has vomited twice. She has eczema and mild asthma. She weighs 20 kg (44 lb). In the ambulance she was given oral diphenhydramine.
+E Pulse is 148/min, blood pressure is {{72/38 mm Hg}}, respirations are 38/min, and oxygen saturation is 90%. There is {{generalized urticaria, lip swelling, and bilateral wheezing}}. She is drowsy with warm extremities. She is placed supine, oxygen is applied, and intravenous access is being obtained.
+Q Thuốc nào cần cho ngay?
+QE Which of the following should be administered immediately?
+- Methylprednisolone tĩnh mạch ~ Intravenous methylprednisolone :: Tác dụng sau 4–6 giờ. Không cứu được giai đoạn này và chưa chắc ngừa được phản ứng hai pha.
++ Adrenaline tiêm bắp mặt trước ngoài đùi ~ Intramuscular epinephrine in the anterolateral thigh :: Phản vệ độ nặng. Adrenaline 0,01 mg/kg (bé 20 kg: 0,2 mg) co mạch, giảm phù, giãn phế quản cùng lúc.
+- Diphenhydramine tĩnh mạch ~ Intravenous diphenhydramine :: Chỉ giảm ngứa và mề đay, không có tác dụng với tụt huyết áp hay phù thanh quản.
+- Salbutamol khí dung ~ Nebulized albuterol :: Đỡ khò khè nhưng không nâng huyết áp, không giảm phù đường thở trên. Dùng thêm sau adrenaline.
+- Adrenaline 1 mg tiêm tĩnh mạch nhanh ~ Epinephrine 1 mg by rapid intravenous push :: Đó là liều ngưng tim của người lớn. Bé còn mạch, tiêm nhanh liều này gây loạn nhịp chết người.
+T Chỉ có một thuốc xử lý được cả da, đường thở và tuần hoàn. Đường tiêm nào hấp thu nhanh mà an toàn?
+X Phản vệ được chẩn đoán lâm sàng khi khởi phát nhanh ở **da niêm kèm hô hấp hoặc tụt huyết áp**. Không cần đợi xét nghiệm. **Chậm tiêm adrenaline** là yếu tố gắn với tử vong nhiều nhất.
+X Liều tiêm bắp **0,01 mg/kg dung dịch 1 mg/mL, tối đa 0,3 mg ở trẻ (0,5 mg ở người lớn)**, lặp lại mỗi 5–15 phút. Kèm theo: nằm kê cao chân, oxy, **NaCl 0,9% 10–20 mL/kg**. Theo dõi ít nhất 4–6 giờ, ca nặng thì 24 giờ. Ra về phải có bút tiêm adrenaline và kế hoạch xử trí viết ra giấy.
+| Thuốc | Vai trò |
+| Adrenaline tiêm bắp | Cứu mạng, cho đầu tiên |
+| Dịch truyền | Khi tụt huyết áp |
+| Salbutamol khí dung | Khò khè còn lại sau adrenaline |
+| Kháng histamin, corticoid | Hỗ trợ, không thay thế |
+O Phản vệ: adrenaline tiêm bắp vào mặt trước ngoài đùi là thuốc đầu tiên và không trì hoãn.
+N Thông tư 51/2017 của Bộ Y tế cũng tiêm adrenaline bắp từ phản vệ độ II, liều cho trẻ tính sẵn theo ống (khoảng 1/5 ống ở trẻ khoảng 10 kg, 1/4 ống ở trẻ khoảng 20 kg). Bút tiêm tự động ở Việt Nam còn hiếm.
+R Hướng dẫn WAO 2020 về phản vệ; Thông tư 51/2017/TT-BYT
+
+@ qh18 h52 3 C
+V Bé trai {{14 tháng tuổi}} được đưa đến khám vì gối phải sưng to sau khi té lúc tập đi hôm qua. Mẹ kể bé hay có {{vết bầm lớn ở tay chân}} từ khi biết bò, và từng {{chảy máu rỉ rả 2 ngày sau khi cắt bao quy đầu}}. {{Cậu ruột của bé}} mất lúc trẻ vì chảy máu sau nhổ răng.
+V Sinh hiệu bình thường. Gối phải sưng, nóng, căng, bé không cho gập. Có 3 khối bầm sâu ở đùi và cẳng tay. Không có chấm xuất huyết. Gan lách không to.
+E A {{14-month-old}} boy is brought to the physician because of a swollen right knee after a fall while learning to walk yesterday. His mother says he has had {{large bruises on his arms and legs}} since he began crawling and {{oozed blood for 2 days after circumcision}}. {{His maternal uncle}} died young of bleeding after a tooth extraction.
+E Vital signs are normal. The right knee is swollen, warm, and tense, and he resists flexion. There are 3 deep bruises on the thigh and forearm. There are no petechiae. The liver and spleen are not enlarged.
+L Tiểu cầu ~ Platelets | 312,000/mm³ | 150,000–400,000
+L PT ~ Prothrombin time (PT) | 12 s | 11–15
+L aPTT ~ Partial thromboplastin time (aPTT) | {{82 s}} | 25–40
+L aPTT sau trộn huyết tương bình thường ~ aPTT after mixing with normal plasma | {{34 s}} | 25–40
+Q Chẩn đoán nào phù hợp nhất?
+QE Which of the following is the most likely diagnosis?
+- Bệnh von Willebrand típ 1 ~ Type 1 von Willebrand disease :: Chảy máu niêm mạc là chính (mũi, nướu, rong kinh), aPTT bình thường hoặc dài ít. Hiếm khi tràn máu khớp.
+- Thiếu vitamin K ~ Vitamin K deficiency :: PT kéo dài trước và nhiều hơn aPTT, vì yếu tố VII cạn đầu tiên.
+- Giảm tiểu cầu miễn dịch ~ Immune thrombocytopenia :: Gây chấm xuất huyết, tiểu cầu thấp. Tiểu cầu của bé bình thường.
++ Hemophilia A ~ Hemophilia A :: Bé trai, tràn máu khớp và khối máu tụ sâu, di truyền phía mẹ, chỉ aPTT kéo dài và trở về bình thường khi trộn huyết tương.
+- Viêm khớp nhiễm khuẩn ~ Septic arthritis :: Khớp cũng nóng sưng, nhưng bé sẽ sốt cao, và không giải thích được các khối bầm cùng aPTT dài.
+T Chảy máu vào khớp và cơ khác gì với chấm xuất huyết ngoài da? Rồi nhìn ai trong nhà mắc bệnh.
+X Chảy máu do **tiểu cầu** thì ở da niêm, lấm chấm, ngay sau chấn thương. Chảy máu do **yếu tố đông máu** thì ở sâu: **khớp, cơ**, xuất hiện muộn. aPTT dài đơn độc hướng về yếu tố VIII, IX, XI; trộn với huyết tương bình thường mà **sửa được** là thiếu yếu tố, không sửa được là có chất ức chế.
+X Hemophilia A (thiếu VIII) hay gặp gấp khoảng 4–5 lần hemophilia B (thiếu IX), **di truyền lặn liên kết X**. Khẳng định bằng định lượng yếu tố VIII, IX. Khi chảy máu khớp: **bù yếu tố ngay trước khi chụp chiếu**, chườm lạnh, bất động, tránh NSAID và tiêm bắp. Phòng ngừa định kỳ (yếu tố VIII hoặc emicizumab) giúp giữ khớp.
+| | PT | aPTT | Tiểu cầu |
+| Hemophilia A, B | Bình thường | Dài | Bình thường |
+| Von Willebrand | Bình thường | Bình thường hoặc hơi dài | Bình thường |
+| Thiếu vitamin K | Dài | Bình thường hoặc dài | Bình thường |
+| Đông máu nội mạch lan tỏa | Dài | Dài | Giảm |
+O Bé trai tràn máu khớp với aPTT kéo dài đơn độc, sửa được khi trộn huyết tương là hemophilia.
+R Hướng dẫn WFH 2020 về hemophilia
+
+@ qh19 h86 2
+V Bé gái {{12 tháng tuổi}} đến khám để tiêm ngừa định kỳ: sởi – quai bị – rubella, thủy đậu và phế cầu nhắc lại. Mẹ lo vì bé {{sổ mũi trong 3 ngày nay}}, hôm nay còn ho nhẹ. Bé ăn chơi bình thường. {{Lần tiêm trước bé sưng đỏ chỗ chích 3 cm}} và sốt 38,2°C một ngày. Anh họ của bé bị dị ứng trứng.
+V Nhiệt độ {{37,6°C}}, mạch 118 lần/phút, SpO2 99%. Chảy mũi trong, họng hơi đỏ, phổi trong, màng nhĩ bình thường.
+E A {{12-month-old}} girl is brought for routine immunizations: measles-mumps-rubella, varicella, and a pneumococcal booster. Her mother is worried because she has had {{a runny nose for 3 days}} and a mild cough today. She is eating and playing normally. {{After her last vaccines she had 3 cm of redness at the injection site}} and a temperature of 38.2°C (100.8°F) for 1 day. A cousin has an egg allergy.
+E Temperature is {{37.6°C (99.7°F)}}, pulse is 118/min, and oxygen saturation is 99%. There is clear nasal discharge and mild pharyngeal erythema. The lungs are clear, and the tympanic membranes are normal.
+Q Hướng xử trí nào phù hợp nhất?
+QE Which of the following is the most appropriate course of action?
++ Tiêm đủ các mũi trong hôm nay ~ Administer all scheduled vaccines today :: Bệnh nhẹ có hoặc không có sốt không phải chống chỉ định. Phản ứng tại chỗ lần trước và dị ứng trứng của người thân cũng vậy.
+- Hoãn tất cả 2 tuần tới khi hết cảm ~ Delay all vaccines for 2 weeks until the cold resolves :: Bỏ lỡ cơ hội tiêm là lý do hàng đầu khiến trẻ tiêm trễ. Trẻ nhà trẻ cảm liên tục, chờ hết cảm thì khó tới lượt.
+- Chỉ tiêm phế cầu, hoãn vắc-xin sống ~ Give only the pneumococcal vaccine and defer live vaccines :: Vắc-xin sống chỉ hoãn khi suy giảm miễn dịch, có thai hoặc vừa dùng globulin miễn dịch.
+- Thử da với trứng trước khi tiêm sởi – quai bị – rubella ~ Egg skin testing before measles-mumps-rubella vaccine :: Vắc-xin này nuôi trên nguyên bào sợi phôi gà, gần như không có đạm trứng. Ngay cả trẻ dị ứng trứng cũng tiêm được.
+- Cho paracetamol dự phòng rồi tiêm sau 24 giờ ~ Give prophylactic acetaminophen and vaccinate in 24 hours :: Không cần hạ sốt trước. Dùng dự phòng thường quy còn có thể giảm đáp ứng kháng thể với vài vắc-xin.
+T Mẹ đưa ra bốn lý do để hoãn. Có lý do nào là chống chỉ định thật không?
+X Chống chỉ định thật rất ít: **phản vệ với liều trước hoặc với thành phần của vắc-xin**. Riêng vắc-xin sống thêm **suy giảm miễn dịch nặng, thai kỳ**. Ho gà: bệnh não trong 7 ngày sau liều trước. Rotavirus: từng lồng ruột, suy giảm miễn dịch kết hợp nặng.
+X Bệnh cấp mức **vừa tới nặng** thì hoãn tới khi đỡ (thận trọng chứ không phải chống chỉ định). Hai vắc-xin sống tiêm **cùng ngày hoặc cách nhau ít nhất 28 ngày**.
+| Vẫn tiêm được | Phải hoãn hoặc không tiêm |
+| Cảm, tiêu chảy nhẹ, sốt nhẹ | Bệnh cấp vừa tới nặng |
+| Đang uống kháng sinh | Phản vệ với liều trước |
+| Sưng đỏ, sốt sau liều trước | Vắc-xin sống khi suy giảm miễn dịch |
+| Sinh non, bú mẹ | Vắc-xin sống khi có thai |
+O Bệnh nhẹ và phản ứng tại chỗ lần trước không phải lý do hoãn tiêm ngừa.
+N Hướng dẫn khám sàng lọc ở Việt Nam thận trọng hơn: hoãn khi thân nhiệt từ 37,5°C (nách) trở lên. Bé này ở trạm y tế có thể được hẹn lại. Lịch tiêm cũng khác: Việt Nam tiêm sởi lúc 9 tháng và sởi – rubella lúc 18 tháng.
+R CDC/ACIP, hướng dẫn chung về tiêm chủng; Bộ Y tế, hướng dẫn khám sàng lọc trước tiêm chủng
+
+@ qh20 h57 3
+V Bé trai 5 tuổi được đưa vào cấp cứu vì mệt, xanh xao và {{đau chân về đêm 3 tuần nay}}, có hôm không chịu đi. Từ hôm qua bé khó thở khi nằm và mặt sưng.
+V Nhiệt độ 38,3°C, mạch 136 lần/phút, huyết áp 104/64 mmHg, SpO2 94%. Bé nhợt, có chấm xuất huyết. {{Hạch cổ to hai bên, gan 4 cm, lách 5 cm}} dưới bờ sườn. {{Mặt và cổ phù, tĩnh mạch ngực nổi}}. X-quang: {{khối trung thất trước rộng}}.
+E A 5-year-old boy is brought to the emergency department because of fatigue, pallor, and {{leg pain at night for 3 weeks}}; on some days he refuses to walk. Since yesterday he has had trouble breathing when lying flat and swelling of the face.
+E Temperature is 38.3°C (100.9°F), pulse is 136/min, blood pressure is 104/64 mm Hg, and oxygen saturation is 94%. He is pale with petechiae. {{There is bilateral cervical adenopathy; the liver is 4 cm and the spleen 5 cm}} below the costal margins. {{The face and neck are swollen, with prominent chest wall veins}}. Chest x-ray shows {{a large anterior mediastinal mass}}.
+L Hemoglobin ~ Hemoglobin | 6.8 g/dL | 11–13.5
+L Bạch cầu ~ Leukocytes | {{186,000/mm³, 88% tế bào non ~ 186,000/mm³, 88% blasts}} | 5,000–15,500
+L Tiểu cầu ~ Platelets | 24,000/mm³ | 150,000–400,000
+L Acid uric ~ Uric acid | {{11.2 mg/dL}} | 2.0–5.5
+L Kali ~ Potassium | 5.4 mEq/L | 3.4–4.7
+Q Bước nào phù hợp nhất trong giờ đầu, trước khi hóa trị?
+QE Which of the following is the most appropriate step in the first hour, before chemotherapy is started?
+- Sinh thiết hạch dưới gây mê toàn thân ~ Lymph node biopsy under general anesthesia :: Khối trung thất trước đang ép đường thở và tĩnh mạch chủ trên. Gây mê, giãn cơ và nằm ngửa có thể làm tắc đường thở hoàn toàn.
+- Truyền 20 mL/kg hồng cầu lắng thật nhanh ~ Rapid transfusion of 20 mL/kg of packed red blood cells :: Bạch cầu 186.000 làm máu đã đặc. Truyền nhanh hồng cầu tăng độ nhớt, dễ gây ứ trệ bạch cầu ở não và phổi.
++ Truyền dịch không có kali và cho rasburicase ~ Potassium-free hyperhydration and rasburicase :: Nguy cơ rất cao hội chứng ly giải u: bạch cầu rất cao, acid uric và kali đã tăng. Phải bảo vệ thận trước khi hóa trị.
+- Prednisone liều cao uống ngay ~ High-dose oral prednisone immediately :: Tế bào lymphô non chết hàng loạt sau liều corticoid đầu tiên, gây ly giải u ồ ạt và làm mất mẫu chẩn đoán. Phải chuẩn bị trước.
+- Kiềm hóa nước tiểu bằng natri bicarbonate ~ Urinary alkalinization with sodium bicarbonate :: Không còn khuyến cáo: làm calci phosphat lắng ở thận và hạ calci ion hóa.
+T Hàng trăm nghìn tế bào sắp vỡ ra. Bên trong chúng có gì, và cơ quan nào phải dọn?
+X Đau xương về đêm, xanh xao, sốt, xuất huyết, hạch và gan lách to: **bạch cầu cấp**. Khối trung thất trước cùng bạch cầu rất cao gợi ý **dòng lymphô T**. Bé có cùng lúc ba cấp cứu ung thư: **chèn ép trung thất, tăng bạch cầu, nguy cơ ly giải u**.
+X **Hội chứng ly giải u**: tăng **acid uric, kali, phosphat**, giảm **calci**. Dự phòng: truyền dịch 2–3 L/m²/ngày không kali; nguy cơ thấp thì **allopurinol**, nguy cơ cao hoặc acid uric đã tăng thì **rasburicase** (tránh ở người **thiếu G6PD**, vì gây tán huyết). Khi có khối trung thất: cho nằm đầu cao, tránh gây mê, chẩn đoán bằng máu ngoại vi.
+| | Allopurinol | Rasburicase |
+| Cơ chế | Ngăn tạo acid uric | Phá acid uric đã có |
+| Tác dụng | 1–3 ngày | Vài giờ |
+| Tránh khi | Dị ứng thuốc | Thiếu G6PD |
+O Bạch cầu cấp có bạch cầu rất cao cần truyền dịch và rasburicase phòng hội chứng ly giải u trước khi hóa trị.
+N Rasburicase đắt và không phải bệnh viện nào ở Việt Nam cũng có. Khi thiếu thuốc, người ta dùng truyền dịch, allopurinol và theo dõi sát, lọc máu sớm nếu cần. Thiếu G6PD không hiếm ở Việt Nam nên cần nhớ hỏi.
+R Nelson Textbook of Pediatrics, chương Bạch cầu cấp; đồng thuận quốc tế về hội chứng ly giải u

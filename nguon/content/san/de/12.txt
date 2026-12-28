@@ -1,0 +1,30 @@
+#4t
+? Cùng mức viêm phổi do COVID-19, vì sao thai phụ 32 tuần tụt SpO2 nhanh hơn người không mang thai?
+- Hemoglobin của mẹ gắn oxy kém hơn trong suốt thai kỳ
+- Trung tâm hô hấp bị progesteron ức chế
++ Dự trữ oxy trong phổi giảm mà tiêu thụ oxy tăng
+- Thai lấy oxy trực tiếp từ phế nang của mẹ
+= Cơ hoành bị đẩy lên làm giảm dung tích cặn chức năng, còn nhu cầu oxy tăng khoảng 20%. Progesteron thực ra kích thích hô hấp. Vì vậy phải giữ SpO2 ≥ 95%.
+#3t
+? Vì sao thai phụ nhập viện vì COVID-19 cần heparin dự phòng?
++ Tăng đông của thai kỳ cộng với giảm tiêu sợi huyết do virus
+- Heparin ngăn virus gắn vào thụ thể ACE2
+- Heparin làm giảm phản ứng viêm qua IL-6
+- Tiểu cầu giảm do virus nên cần thuốc để bảo vệ thành mạch máu
+= Thai kỳ vốn tăng đông. SARS-CoV-2 làm tăng PAI-1, ức chế tiêu sợi huyết và gây vi huyết khối. Thêm nằm bất động nên nguy cơ huyết khối rất cao. Heparin không qua nhau.
+#3c
+Chị H., 27 tuổi, thai 28 tuần, sốt 38,2°C, ho khan, mất mùi 2 ngày. RT-PCR dương tính. Mạch 92 lần/phút, thở 18 lần/phút, SpO2 98% khí trời, sau đi bộ 97%. Đã tiêm đủ vắc-xin, không bệnh nền. Thai cử động tốt.
+? Xử trí phù hợp?
+- Nhập viện, thở oxy và dexamethason
+- Mổ lấy thai sau khi đủ corticoid
+- Nhập viện, kháng sinh phổ rộng và chụp CT ngực
++ Theo dõi tại nhà, đo SpO2, dặn dấu hiệu nặng
+= Bệnh nhẹ, SpO2 tốt cả khi gắng sức. Bệnh hay trở nặng khoảng 1 tuần sau khởi phát nên phải dặn: SpO2 < 95%, khó thở tăng, thai cử động ít thì vào viện. Corticoid chỉ dùng khi cần oxy.
+#4c
+Chị B., 30 tuổi, PARA 1001, thai 39 tuần, chuyển dạ, cổ tử cung mở 5 cm, ngôi đầu. RT-PCR SARS-CoV-2 dương tính, chỉ đau họng nhẹ. Thở 18 lần/phút, SpO2 97%, 37,4°C. CTG bình thường, ước cân 3.100 g.
+? Kế hoạch sinh và chăm sóc bé nào đúng?
+- Mổ lấy thai để tránh lây; cách ly bé 14 ngày
++ Sinh thường; da kề da và bú mẹ, mẹ mang khẩu trang
+- Sinh thường; không cho bú đến khi mẹ âm tính
+- Mổ lấy thai; bú mẹ ngay sau khi tỉnh mê
+= COVID-19 không phải chỉ định mổ. Mẹ nhẹ, thai tốt thì theo dõi sinh thường. WHO khuyến khích da kề da và bú mẹ, kèm khẩu trang và rửa tay.

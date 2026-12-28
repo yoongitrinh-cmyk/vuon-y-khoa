@@ -1,0 +1,61 @@
+#4t
+? Cùng nhận kết quả NIPT dương tính với trisomy 21, vì sao mẹ 40 tuổi có khả năng thai bệnh thật cao hơn mẹ 20 tuổi?
+- Độ nhạy của NIPT tăng dần theo tuổi của mẹ
++ Tần suất bệnh cao hơn nên PPV cao hơn
+- DNA thai tự do tăng theo tuổi mẹ
+- NPV của xét nghiệm giảm khi mẹ trẻ
+= PPV phụ thuộc tần suất bệnh trong nhóm được thử. Với trisomy 21, PPV khoảng 48% ở mẹ 20 tuổi và 93% ở mẹ 40 tuổi. Độ nhạy của xét nghiệm không đổi theo tuổi.
+#3t
+? Triple test lúc 17 tuần: hCG 0,3 MoM, AFP 0,5 MoM, uE3 0,4 MoM. Kiểu hình sinh hóa này gợi ý điều gì nhất?
+- Trisomy 21
+- Dị tật ống thần kinh hở
++ Trisomy 18
+- Song thai hai nhau
+= Trisomy 18: cả ba chỉ số đều thấp. Trisomy 21 thì hCG cao. Dị tật ống thần kinh hở và song thai làm AFP tăng.
+#4t
+? Thai 20 tuần có thông liên thất và bất thường thận, karyotype từ nước ối bình thường. Vì sao nên làm thêm microarray (CMA)?
+- CMA thấy chuyển đoạn cân bằng tốt hơn karyotype
+- CMA thay được siêu âm hình thái lần sau
+- CMA không cần mẫu tế bào của thai
++ CMA thấy mất, lặp đoạn nhỏ mà karyotype bỏ sót
+= Khi thai có bất thường cấu trúc và karyotype bình thường, CMA phát hiện thêm khoảng 6,5% bất thường. CMA không thấy chuyển đoạn cân bằng vì không có mất hay thêm vật liệu di truyền.
+#3c
+Chị T., 35 tuổi, PARA 1001, con đầu bị Down (47,XX,+21). Thai 10 tuần 3 ngày (CRL 36 mm), một thai. Chị muốn làm ngay hôm nay xét nghiệm không xâm lấn có tỷ lệ phát hiện cao nhất.
+? Chọn xét nghiệm nào?
+- Combined test
++ NIPT
+- Quadruple test
+- Sinh thiết gai nhau
+= CRL 36 mm chưa đủ 45 mm để làm combined test, Quadruple làm từ 15 tuần, sinh thiết gai nhau là xâm lấn. NIPT làm được từ 9–10 tuần, phát hiện 99% trisomy 21. Nếu dương tính vẫn phải xác định bằng thủ thuật.
+#4c
+Chị L., 30 tuổi, thai 13 tuần 2 ngày. Sinh thiết gai nhau vì NT 4,1 mm cho kết quả khảm 46,XX/47,XX,+16 (30% tế bào). Siêu âm quý 1 không thấy dị tật nặng.
+? Tư vấn tiếp theo nào đúng?
+- Chấm dứt thai kỳ vì đã có chẩn đoán xác định
+- Trấn an vì khảm luôn chỉ ở bánh nhau
++ Chọc ối từ 15–16 tuần để xác định lại
+- Sinh thiết gai nhau lại ngay tuần này
+= Khảm ở gai nhau gặp 1–2% và thường chỉ khu trú ở nhau. Chọc ối lấy tế bào của thai để phân biệt khảm nhau với khảm thai thật. Không quyết định bỏ thai khi chưa xác định.
+#3c
+Chị K., 28 tuổi, nhóm máu O Rh âm, kháng thể bất thường âm tính, chồng Rh dương. Vừa chọc ối lúc 17 tuần, không biến chứng, tim thai 150 lần/phút.
+? Cần làm gì về vấn đề Rh?
+- Hẹn tiêm anti-D lúc 28 tuần, hôm nay chưa cần
+- Làm Coombs trực tiếp cho mẹ rồi quyết định
++ Tiêm anti-D 200 µg trong vòng 72 giờ
+- Truyền hồng cầu Rh âm để dự phòng
+= Thủ thuật xâm lấn có thể đưa hồng cầu thai vào máu mẹ. Mẹ Rh âm chưa mẫn cảm phải tiêm anti-D trong 72 giờ, và vẫn tiêm nhắc lúc 28 tuần.
+#4c
+Siêu âm 20 tuần của chị M., 26 tuổi: một nốt sáng ở tâm thất trái, tim bốn buồng và các cơ quan khác bình thường. Lúc 12 tuần chị đã làm NIPT: nguy cơ thấp, tỷ lệ DNA thai 11%.
+? Nhận định nào đúng?
++ Dấu chứng mềm đơn độc, không cần chọc ối
+- Nguy cơ Down tăng cao, cần chọc ối ngay
+- Cần làm thêm Triple test cho chắc chắn
+- Nghi bệnh tim bẩm sinh nặng, hội chẩn tim nhi
+= Nốt sáng ở tim đơn độc chỉ hiệu chỉnh nhẹ nguy cơ. NIPT nguy cơ thấp với đủ DNA thai đã đủ để yên tâm. Nốt sáng không phải dị tật tim. Làm thêm Triple test chỉ tăng dương giả.
+#4c
+Chị H., 24 tuổi, giáo viên mầm non, thai 8 tuần, tiếp xúc trẻ sốt phát ban 2 tuần trước. Nay sốt nhẹ, hồng ban, hạch sau tai. Chưa từng tiêm vắc xin. Rubella IgM dương, IgG dương với ái lực thấp.
+? Tư vấn nào đúng?
+- Tiêm vắc xin Rubella ngay để bảo vệ thai
+- Nhiễm cũ, thai an toàn, khám thai bình thường
+- Nguy cơ thấp vì thai còn nhỏ, virus chưa qua nhau
++ Nhiễm cấp ở quý 1, nguy cơ dị tật rất cao
+= IgM dương, IgG ái lực thấp và lâm sàng điển hình là nhiễm cấp. Nhiễm trong 3 tháng đầu nguy hiểm nhất: đục thủy tinh thể, còn ống động mạch, điếc. Cần tư vấn và hội chẩn. Vắc xin sống không tiêm khi có thai.

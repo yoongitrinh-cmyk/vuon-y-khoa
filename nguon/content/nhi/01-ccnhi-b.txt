@@ -1,0 +1,527 @@
+#ID h7
+#GROUP ccnhi
+#TITLE Ngộ độc cấp ở trẻ em
+#PNT Nhi khoa PNT tập 1, bài 7 (tr. 101–111)
+== OVERVIEW
+## Khi nào nghĩ đến ngộ độc?
+- Trẻ đang khỏe **đột ngột** hôn mê, co giật, tím, suy hô hấp, loạn nhịp, ói tiêu chảy dữ dội; **nhiều người cùng bị**.
+- Trẻ **1–5 tuổi**: uống nhầm. **Vị thành niên**: thường là tự tử, phải hỏi riêng và **khám tâm lý** sau cấp cứu.
+- Hỏi: chất gì, bao nhiêu, lúc nào, đã sơ cứu gì. Dặn người nhà **mang theo vỏ thuốc**.
+## Nhìn dấu hiệu, đoán chất độc
+| Bộ dấu hiệu | Nghĩ đến | Thuốc giải |
+| Đồng tử **co kim**, thở chậm, mê | **Morphin** | **Naloxone** |
+| Đồng tử co, **tăng tiết** nước bọt, ran phổi, mạch chậm, run giật cơ | **Phospho hữu cơ** | **Atropin + pralidoxime** |
+| Đồng tử giãn, da **khô đỏ nóng**, mạch nhanh, bí tiểu | Kháng cholinergic (cà độc dược) | Nâng đỡ, physostigmine chọn lọc |
+| Tím mà PaO₂ bình thường, **máu nâu chocolate** | **Methemoglobin** (nitrit, củ dền) | **Xanh methylen 1–2 mg/kg** |
+| Ăn khoai mì đắng, thở nhanh, toan lactate | **Cyanide** | Hydroxocobalamin, thiosulfate |
+| Ói ngày đầu, vàng da **ngày 2–4** | **Paracetamol** | **N-acetylcysteine** |
+| Xoắn vặn cổ, mắt trợn sau thuốc ói | Metoclopramide | **Diphenhydramine** |
+| Thở nhanh, ù tai, kiềm hô hấp rồi toan | Salicylate | Kiềm hóa nước tiểu |
+| Ói máu, sốc, toan sau uống viên sắt | Sắt | Deferoxamine |
+| Loét miệng, rồi **suy hô hấp vài ngày sau** | **Paraquat** | Đất sét, than hoạt sớm; **hạn chế oxy** |
+## Xử trí
+- **ABC trước tiên**. Hôn mê: thử đường, xét naloxone. Co giật: diazepam 0,2 mg/kg.
+- **Da, mắt**: cởi quần áo, rửa nước sạch ít nhất 15 phút.
+- **Rửa dạ dày**: tốt nhất trong **giờ đầu** (sách trường: đến 6 giờ), NaCl 0,9% 15 mL/kg mỗi lần (tối đa 300 mL).
+- - **Không rửa** khi: uống **acid, kiềm**, **xăng dầu**, đang co giật, hôn mê chưa đặt nội khí quản.
+- **Than hoạt 1 g/kg** (tối đa 50 g). **Vô ích** với: **sắt, lithi, rượu, acid – kiềm, xăng dầu**.
+- Kiềm hóa nước tiểu (pH 7,5–8): salicylate, phenobarbital. Lọc máu: salicylate, theophylline, phenobarbital, methanol nặng.
+## Paracetamol
+- Liều độc: **> 150 mg/kg** một lần. Đo nồng độ **từ giờ thứ 4**, đối chiếu toán đồ.
+- **N-acetylcysteine** tốt nhất trong **8 giờ đầu**: uống 140 mg/kg, rồi 70 mg/kg mỗi 4 giờ × 17 liều; hoặc truyền tĩnh mạch. Uống NAC thì không cho than hoạt cùng lúc.
+>> Phospho hữu cơ: "**ướt** hết" (nước bọt, nước mắt, đàm, tiểu, tiêu). Atropin: "**khô** hết".
+!! Atropin cho phospho hữu cơ: tăng liều đến khi **phổi khô**, không dựa vào đồng tử hay mạch nhanh.
+== CORE
+- Trẻ khỏe đột ngột mê, tím, giật: nghĩ ngộ độc.
+- **ABC, đường huyết** trước, giải độc sau.
+- Không rửa dạ dày: **acid – kiềm, xăng dầu, mê chưa có ống**.
+- Than hoạt 1 g/kg; vô ích với **sắt, lithi, rượu, ăn mòn**.
+- Phospho hữu cơ: atropin đến khi **khô đàm** + pralidoxime.
+- Morphin: đồng tử kim → naloxone.
+- Paracetamol > 150 mg/kg: đo **từ giờ 4**, NAC trước giờ 8.
+- Tím, máu nâu, SpO₂ khoảng 85%: **xanh methylen**.
+- Paraquat: tránh cho oxy liều cao.
+- Trẻ lớn tự tử: khám tâm lý.
+!! Bẫy thi: men gan **bình thường trong 24 giờ đầu** không loại trừ ngộ độc paracetamol.
+== Q
+?P3
+Bé 3 tuổi chơi ngoài ruộng về: ói, chảy nước bọt, đồng tử 1 mm, ran ẩm hai phổi, mạch 64, run giật cơ. Áo ướt mùi tỏi. Thuốc cho đầu tiên sau khi thông đường thở?
++ Atropin tĩnh mạch :: Tăng tiết phế quản do phospho hữu cơ là thứ gây chết nhanh.
+- Naloxone tĩnh mạch :: Co đồng tử nhưng có tăng tiết và giật cơ.
+- Physostigmine :: Ức chế cholinesterase, làm nặng hơn.
+- Furosemide liều cao :: Ran phổi do tăng tiết, không phải phù phổi do tim.
+! Ướt và co: atropin.
+?P4
+Bé 2 tuổi uống nhầm một ngụm dầu lửa 30 phút trước, ho nhẹ, tỉnh, SpO₂ 96%. Bà ngoại đòi "rửa ruột". Xử trí đúng?
++ Không rửa, không gây ói, theo dõi hô hấp :: Dầu lửa hít vào phổi nguy hiểm hơn ở dạ dày.
+- Rửa dạ dày ngay vì còn trong giờ đầu :: Tăng nguy cơ hít sặc hydrocarbon.
+- Uống than hoạt 1 g/kg rồi cho về nhà :: Than hoạt không gắn hydrocarbon, dễ ói.
+- Móc họng cho ói rồi cho uống sữa :: Gây viêm phổi hít.
+! Dầu lửa: để yên dạ dày, canh lá phổi.
+?P5
+Nữ 14 tuổi 45 kg uống 24 viên paracetamol 500 mg cách đây 5 giờ sau khi cãi nhau. Hiện chỉ buồn nôn, AST, ALT bình thường. Việc đúng nhất?
++ Đo nồng độ thuốc, cho NAC, khám tâm lý :: 267 mg/kg là liều độc; trong 8 giờ NAC rất hiệu quả.
+- Cho về vì men gan hoàn toàn bình thường :: Gan hư từ ngày 2–4.
+- Rửa dạ dày rồi chờ men gan tăng mới cho NAC :: Chờ thì mất thời điểm vàng.
+- Theo dõi ở nhà, thử men gan lại sau một tuần :: Bỏ lỡ điều trị và nguy cơ tự hại.
+! Tính mg/kg, đừng tin men gan ngày đầu.
+?P4
+Bé 5 tháng ăn cháo củ dền nấu từ hôm trước, tím toàn thân, vẫn tỉnh, không khó thở. SpO₂ 85% không tăng khi thở oxy, PaO₂ 140 mmHg, máu nâu sẫm. Điều trị đặc hiệu?
++ Xanh methylen tĩnh mạch chậm :: Methemoglobin máu do nitrit.
+- Hydroxocobalamin truyền tĩnh mạch :: Dùng cho cyanide.
+- Prostaglandin E1 :: Tim bẩm sinh tím không có PaO₂ 140.
+- Phẫu thuật tim cấp cứu :: Không có bằng chứng bệnh tim.
+! Tím, máu chocolate, PaO₂ đẹp: xanh methylen.
+?P5
+Bé 6 tuổi ngộ độc thuốc trừ sâu đã được atropin 6 liều. Hiện mạch 150, đồng tử 4 mm, nhưng phổi còn nhiều ran ẩm, hút đàm trong liên tục, SpO₂ 90%. Chỉnh atropin thế nào?
++ Tiếp tục cho đến khi phổi khô, hết tăng tiết :: Đích của atropin là đường thở khô.
+- Ngưng atropin vì mạch đã nhanh và đồng tử giãn :: Hai dấu này không phải đích điều trị.
+- Đổi hẳn sang pralidoxime, bỏ atropin :: Pralidoxime tái hoạt men, không làm khô đàm.
+- Giảm nửa liều vì sắp ngộ độc atropin :: Còn tăng tiết nghĩa là chưa đủ.
+! Nghe phổi, đừng nhìn mắt.
+?E6.3T
+Than hoạt không có tác dụng với chất nào?
++ Viên sắt :: Kim loại không gắn vào than hoạt.
+- Paracetamol :: Gắn tốt, nhất là trong 1–2 giờ đầu.
+- Carbamazepine :: Gắn tốt.
+- Phenobarbital :: Gắn tốt, có thể cho nhiều liều.
+! Sắt, lithi, rượu, ăn mòn: than bó tay.
+?E1.4
+Bé 7 tuổi ói được cho metoclopramide, 6 giờ sau cổ vẹo sang bên, mắt trợn lên, lưỡi thè, tỉnh hoàn toàn. Xử trí?
++ Diphenhydramine tĩnh mạch chậm :: Phản ứng loạn trương lực do thuốc.
+- Diazepam và chọc dò tủy sống ngay :: Trẻ tỉnh, có thuốc gợi ý.
+- Huyết thanh kháng uốn ván tiêm bắp :: Uốn ván gây cứng hàm, co cứng toàn thân.
+- Calci gluconate tĩnh mạch chậm :: Hạ calci gây co cứng bàn tay, không vẹo cổ.
+! Vẹo cổ sau thuốc ói: diphenhydramine.
+?E2.4
+Bé 4 tuổi ăn khoai mì cao sản còn đắng, 1 giờ sau ói, thở nhanh, co giật. pH 7,05, lactate 14, SpO₂ 99%, máu tĩnh mạch đỏ tươi. Thuốc giải?
++ Hydroxocobalamin :: Cyanide chặn tế bào dùng oxy nên máu tĩnh mạch vẫn đỏ.
+- Naloxone :: Không có dấu opioid.
+- N-acetylcysteine :: Dành cho paracetamol.
+- Deferoxamine :: Dành cho ngộ độc sắt.
+! Khoai mì đắng, lactate cao: cyanide.
+?E3.5
+Nữ 15 tuổi uống paraquat một ngụm cách 1 giờ, loét miệng, SpO₂ 95%, tỉnh. Sinh viên định cho thở oxy 10 L/phút "cho chắc". Kế hoạch đúng?
++ Than hoạt hoặc đất sét ngay, chưa cho oxy :: Oxy làm paraquat phá phổi nhanh hơn; chỉ cho khi thật sự thiếu.
+- Oxy liều cao dự phòng xơ phổi về sau :: Làm tăng gốc tự do.
+- Cho về vì SpO₂ bình thường và tỉnh :: Suy hô hấp đến sau vài ngày.
+- Atropin và pralidoxime theo phác đồ thuốc trừ sâu :: Paraquat là thuốc diệt cỏ, khác cơ chế.
+! Paraquat: giải độc sớm, dè sẻn oxy.
+
+#ID h8
+#GROUP ccnhi
+#TITLE Ngạt nước
+#PNT Nhi khoa PNT tập 1, bài 8 (tr. 112–122)
+== OVERVIEW
+## Chuyện gì xảy ra dưới nước?
+- **Ngạt nước**: suy hô hấp do chìm hoặc ngập trong chất lỏng. Không dùng các từ "chết đuối khô", "chết đuối trên cạn".
+- Chuỗi: nín thở → hít nước → **thiếu oxy** → mất ý thức → **ngừng thở → ngừng tim**.
+- Nước trôi mất **surfactant** → xẹp phổi, phù phổi, ARDS. Nước ngọt hay mặn **xử trí như nhau**: phải hít > 11 mL/kg mới đổi thể tích máu, > 22 mL/kg mới đổi điện giải, rất hiếm.
+- Trẻ 1–4 tuổi: **xô, chậu, hồ, giếng** quanh nhà. Trẻ lớn, vị thành niên: sông, ao, biển. Nhớ hỏi **động kinh, QT dài, rượu, chấn thương cổ**.
+## Cấp cứu tại chỗ
+- Đưa lên mặt phẳng an toàn. Không thở: **thổi ngạt trước (2–5 cái), rồi ấn tim**, vì ngừng tim do thiếu oxy.
+- **KHÔNG**: xốc nước, vác chạy, hơ lửa, ấn bụng cho ra nước. Mất thời gian và gây sặc.
+- Bất động cổ chỉ khi có dấu chấn thương (nhảy cắm đầu, tai nạn).
+- **Tất cả** trẻ có triệu chứng, bất tỉnh, chìm trên 1 phút hoặc đã được hồi sức đều phải vào viện.
+## Tại bệnh viện
+| Tình trạng | Xử trí |
+| Tỉnh, không ho, phổi trong, SpO₂ > 95% | Theo dõi **6–8 giờ**, khỏe thì về |
+| Ho, ran, cần oxy | Oxy giữ SpO₂ > 94%, thử khí máu, X-quang |
+| Thất bại oxy | **CPAP** sớm |
+| Ngưng thở, Glasgow thấp, thất bại CPAP | Nội khí quản, thở máy **bảo vệ phổi, PEEP 6–10** |
+- ARDS: thể tích khí lưu thông thấp, SpO₂ 92–97%, chưa khuyến cáo surfactant thường quy.
+- Tuần hoàn: đo tĩnh mạch chủ dưới hoặc CVP để chọn dịch 10–20 mL/kg hay vận mạch.
+- Não: đầu cao 30°, tránh sốt, giữ đường huyết, trị co giật, chống phù não.
+- **Không** kháng sinh dự phòng (trừ nước rất bẩn hoặc có dấu nhiễm trùng), **không** corticoid thường quy.
+- Hạ thân nhiệt: ủ ấm; tiếp tục hồi sức tới khi ấm **≥ 32–34 °C** mới kết luận.
+## Tiên lượng xấu khi
+- Chìm **> 5 phút**, chờ > 10 phút mới được hồi sức, hồi sức > **25–30 phút**, Glasgow < 5, pH < 7,1, còn ngừng tim khi tới viện.
+- Phải gộp nhiều yếu tố và xem lại theo thời gian.
+## Phòng ngừa
+- Rào **4 mặt** hồ bơi, đổ hết nước xô chậu, đậy giếng, **trông trẻ trong tầm tay**, dạy bơi, áo phao.
+>> Đuối nước: "**Thổi** trước, **ấn** sau, đừng **xốc** ngược".
+!! Trẻ ngạt nước tỉnh lại vẫn có thể suy hô hấp sau vài giờ: đừng cho về ngay.
+== CORE
+- Cơ chế chính: **thiếu oxy**, không phải rối loạn điện giải.
+- Hồi sức bắt đầu bằng **thổi ngạt**.
+- **Cấm xốc nước**, vác chạy, hơ lửa.
+- Không triệu chứng: theo dõi **6–8 giờ**.
+- Phổi mất surfactant → **ARDS**: CPAP, PEEP.
+- Không kháng sinh, corticoid dự phòng.
+- Cổ: chỉ bất động khi nghi chấn thương.
+- Tiên lượng xấu: chìm > 5 phút, hồi sức > 25 phút, Glasgow < 5, pH < 7,1.
+- Lạnh: làm ấm trước khi kết luận.
+- Phòng: rào hồ 4 mặt, đổ nước xô chậu.
+!! Bẫy thi: nước ngọt hay nước mặn **không đổi** cách xử trí ban đầu.
+== Q
+?P3
+Bé 3 tuổi vừa được vớt khỏi ao, tím, không thở, còn mạch cánh tay 50 lần/phút. Chú hàng xóm định vác ngược chạy cho ra nước. Hành động đúng?
++ Ngăn lại, thổi ngạt ngay :: Thiếu oxy là vấn đề chính; xốc nước làm mất thời gian.
+- Đồng ý, vì phải tống nước ra trước :: Nước trong phổi ít và không cần tống ra.
+- Ấn mạnh vào bụng để nước trào ra :: Gây ói và sặc vào phổi.
+- Ủ ấm bằng lửa rồi đợi xe cấp cứu :: Bỏ mặc trẻ không thở.
+! Nước để đó, hơi thở trước.
+?P4
+Bé 6 tuổi ngã hồ bơi, chìm khoảng 30 giây, tự ho sặc rồi tỉnh. Tại viện 1 giờ sau: SpO₂ 98% khí trời, phổi trong, không ho. Kế hoạch?
++ Theo dõi 6–8 giờ, vẫn khỏe thì cho về :: Suy hô hấp muộn thường lộ ra trong khoảng này.
+- Cho về ngay vì khám hoàn toàn bình thường :: Mới 1 giờ, còn sớm.
+- Kháng sinh dự phòng bảy ngày và corticoid :: Không có lợi ích.
+- CT ngực và CT sọ não thường quy cho chắc :: Không có chỉ định.
+! Khỏe cũng phải canh một buổi.
+?P5
+Bé 8 tuổi ngạt nước biển, đã thở máy FiO₂ 0,8, SpO₂ 86%, phổi mờ hai bên, PaO₂/FiO₂ 90, HA 95/60. Bước cải thiện oxy đúng nhất?
++ Tăng PEEP, thể tích khí lưu thông thấp :: ARDS: mở phế nang, tránh tổn thương thêm.
+- Truyền thêm 40 mL/kg dịch tinh thể nhanh :: Làm phù phổi nặng hơn.
+- Tăng thể tích khí lưu thông lên 12 mL/kg :: Gây chấn thương phổi.
+- Furosemide liều cao để rút nước biển ra :: Phù phổi do tổn thương màng, không do dư dịch.
+! Phổi mất surfactant: giữ phế nang mở bằng PEEP.
+?P4
+Bé 14 tuổi nhảy cắm đầu xuống sông cạn, nổi lên bất động, được vớt trong 1 phút. Tỉnh, thở được, than tê hai tay, đau cổ. Điều cần làm thêm so với các ca ngạt nước khác?
++ Bất động cột sống cổ :: Nhảy cắm đầu, tê tay, đau cổ: nghi chấn thương cổ.
+- Cho ngồi dậy vỗ lưng cho ra nước :: Có thể làm đứt tủy.
+- Xoay cổ kiểm tra tầm vận động :: Nguy hiểm khi nghi gãy cổ.
+- Rửa dạ dày vì uống nhiều nước sông :: Không có chỉ định.
+! Cắm đầu mà tê tay: giữ cổ.
+?P5
+Bé 5 tuổi rơi xuống hồ nước rất lạnh 12 phút, đang hồi sức tim phổi được 25 phút, thân nhiệt 27 °C, vẫn vô tâm thu. Người nhà hỏi có nên dừng?
++ Chưa dừng, tiếp tục hồi sức và làm ấm tới 32–34 °C :: Lạnh bảo vệ não; phải ấm mới kết luận được.
+- Dừng ngay vì đã hồi sức quá 20 phút theo quy định :: Mốc này không áp dụng khi hạ thân nhiệt nặng.
+- Dừng vì vô tâm thu thì không thể hồi phục được nữa :: Vô tâm thu do lạnh có thể đảo ngược.
+- Tiếp tục nhưng giữ lạnh thêm để bảo vệ não tốt hơn :: Tim không đập lại khi quá lạnh.
+! Chưa ấm thì chưa kết luận.
+?E4.3T
+Cơ chế gây tử vong chính trong ngạt nước là gì?
++ Thiếu oxy máu và não :: Từ đó dẫn tới ngừng tim.
+- Tăng natri máu nặng :: Rất hiếm khi hít đủ nước để xảy ra.
+- Tán huyết do nước ngọt :: Rất hiếm.
+- Nhiễm trùng phổi sớm :: Đến muộn, không phải nguyên nhân chính.
+! Đuối nước là bệnh thiếu oxy.
+?E5.4
+Bé 4 tuổi ngạt nước, đang thở oxy mask 10 L/phút, SpO₂ 89%, thở co lõm 58 lần/phút, tỉnh, khóc được. X-quang mờ hai bên. Bước tiếp theo?
++ Thở CPAP :: Tỉnh, tự thở tốt nhưng thất bại oxy.
+- Đặt nội khí quản ngay :: Để dành khi CPAP thất bại, mê hoặc ngưng thở.
+- Bơm surfactant thường quy :: Chưa được khuyến cáo.
+- Kháng sinh rồi đợi 24 giờ :: Không giải quyết thiếu oxy.
+! Còn tỉnh, còn thở: thử áp lực dương trước.
+?E6.5
+Gia đình có bé 15 tháng, nhà có hồ cá nhỏ, thùng sơn chứa nước trong nhà tắm và ao sau vườn. Lời khuyên giảm nguy cơ nhiều nhất?
++ Đổ hết nước thùng, rào kín hồ và ao, luôn trong tầm tay :: Trẻ biết đi chìm được trong vài cm nước, ngay tại nhà.
+- Cho bé học bơi rồi thì không cần phải trông chừng nữa :: Học bơi không thay được giám sát.
+- Mua áo phao cho bé mặc suốt ngày khi ở trong nhà :: Không thực tế, không bỏ được nguồn nguy hiểm.
+- Dặn bé không lại gần nước vì bé đã hiểu lời người lớn :: Trẻ 15 tháng chưa tự kiểm soát được.
+! Trẻ nhỏ đuối ngay trong nhà.
+
+#ID h9
+#GROUP ccnhi
+#TITLE Rắn cắn ở trẻ em
+#PNT Nhi khoa PNT tập 1, bài 9 (tr. 123–138)
+== OVERVIEW
+## Hai họ rắn độc, hai kiểu bệnh
+| | **Rắn hổ** (Elapidae) | **Rắn lục** (Viperidae) |
+| Loài | **Hổ đất, hổ mèo, hổ chúa**, **cạp nia, cạp nong**, rắn biển | **Lục tre**, **chàm quạp** |
+| Đầu, đồng tử | Đầu tròn, đồng tử tròn | **Đầu tam giác**, đồng tử elip |
+| Nọc | **Thần kinh** (liệt cơ) | **Máu** (rối loạn đông máu) |
+| Dấu chính | **Sụp mi**, nhìn đôi, nói khó, nuốt khó → ngừng thở | Sưng đau, bầm lan, bóng nước, **chảy máu** |
+- **Hổ đất, hổ mèo**: liệt **và** hoại tử tại chỗ. **Cạp nia**: vết cắn gần như bình thường mà vẫn **liệt**. **Rắn biển**: đau cơ, tiểu đỏ do **ly giải cơ**.
+- Chàm quạp hay gặp ở **vườn cao su, điều** miền Đông Nam Bộ.
+## Sơ cứu
+- Trấn an, **bất động chi** thấp hơn tim, tháo nhẫn vòng, chuyển viện nhanh.
+- **Băng ép bất động** cho rắn hổ gây liệt; **không** băng ép chặt khi rắn lục (dễ hoại tử).
+- **KHÔNG**: rạch, nặn, hút nọc, chườm đá, đắp lá, **garô**. Nếu đã garô: vào viện, có đường truyền rồi mới tháo từ từ.
+## Đánh giá
+- **Xét nghiệm đông máu 20 phút tại giường**: máu trong ống thủy tinh không đông sau 20 phút → rối loạn đông máu do rắn lục.
+- Theo dõi: sụp mi, sức cơ, nhịp thở, chu vi chi, nước tiểu, CPK, fibrinogen, tiểu cầu.
+| Mức | Dấu hiệu |
+| Nhẹ | Sưng khu trú, xét nghiệm bình thường |
+| Trung bình | Sưng lan chậm, rối loạn đông máu nhẹ, chưa chảy máu |
+| Nặng | Sưng lan nhanh, **liệt, sốc, suy hô hấp, chảy máu** |
+## Huyết thanh kháng nọc
+- Chỉ định: nhiễm độc **trung bình – nặng** (liệt, đông máu bất thường, chảy máu, sưng lan nhanh). Tốt nhất trong **4 giờ đầu**, vẫn dùng trong 24 giờ.
+- **Liều trẻ em bằng người lớn** (4–6 lọ, nặng 8–10 lọ), vì lượng nọc như nhau.
+- Chọn đúng loại theo hội chứng, **không chờ định danh rắn** khi trẻ đã nặng. Chuẩn bị sẵn adrenalin vì có thể **phản vệ**.
+- Lặp lại khi: còn rối loạn đông máu sau **6 giờ**, hoặc liệt nặng thêm sau **1–2 giờ**.
+## Hỗ trợ
+- **Thở máy** khi liệt cơ hô hấp: là việc cứu mạng với cạp nia.
+- Chế phẩm máu chỉ thật sự hiệu quả **sau** khi đã cho kháng nọc.
+- Phòng uốn ván, kháng sinh khi có nhiễm trùng hoặc hoại tử.
+- Chèn ép khoang: **sửa đông máu trước** rồi mới rạch.
+- Theo dõi tất cả ít nhất **24 giờ**.
+>> "**Hổ** làm **liệt**, **lục** làm **chảy máu**."
+!! Cạp nia cắn khi ngủ: chỉ thấy hai chấm nhỏ, vài giờ sau trẻ sụp mi rồi ngừng thở.
+== CORE
+- Rắn hổ: **liệt** (sụp mi là dấu sớm). Rắn lục: **rối loạn đông máu**.
+- Cạp nia: vết cắn ít thay đổi nhưng liệt nặng.
+- Sơ cứu: **bất động**, không garô, không rạch, không hút.
+- Nghi rắn lục: **đông máu 20 phút** tại giường.
+- Kháng nọc khi trung bình – nặng, sớm trong **4 giờ**.
+- **Liều trẻ em = người lớn**.
+- Đánh giá lại: đông máu 6 giờ, thần kinh 1–2 giờ.
+- Liệt hô hấp: thở máy.
+- Rạch cân mạc chỉ sau khi sửa đông máu.
+- Theo dõi ≥ 24 giờ dù chưa có triệu chứng.
+!! Bẫy thi: "giảm nửa liều kháng nọc cho trẻ nhỏ" là **sai**.
+== Q
+?P3
+Bé 7 tuổi ở vườn cao su bị rắn cắn cổ chân 3 giờ trước, sưng tới gối, bầm lan, chảy máu chân răng. Máu lấy trong ống thủy tinh sau 20 phút vẫn lỏng. Loài rắn nghĩ nhiều nhất?
++ Chàm quạp :: Vườn cao su, sưng bầm, máu không đông.
+- Cạp nia :: Gây liệt, vết cắn ít sưng.
+- Rắn biển :: Gây đau cơ và tiểu đỏ.
+- Hổ chúa :: Gây liệt là chính, không làm máu không đông.
+! Máu không đông: họ rắn lục.
+?P4
+Bé 5 tuổi ngủ dưới đất, 4 giờ sáng kêu đau bụng, đau họng. 7 giờ: sụp mi hai bên, nói khó, nuốt khó. Khuỷu tay có hai chấm nhỏ không sưng. Xử trí quan trọng nhất?
++ Theo dõi sát hô hấp, sẵn sàng đặt nội khí quản :: Cạp nia: liệt lan xuống cơ hô hấp.
+- Rạch rộng vết cắn và nặn cho ra hết máu độc :: Không lấy được nọc, gây nhiễm trùng.
+- Truyền huyết tương tươi vì rối loạn đông máu :: Rắn hổ không gây rối loạn này.
+- Kháng sinh viêm họng, hẹn khám lại ngày mai :: Bỏ sót liệt đang tiến triển.
+! Sụp mi buổi sáng ở trẻ ngủ đất: rắn cạp nia.
+?P5
+Bé 4 tuổi 15 kg, lục tre cắn, INR 4, fibrinogen 0,6 g/L, chảy máu chỗ tiêm. Bác sĩ trực định cho 2 lọ kháng nọc "vì trẻ nhỏ bằng một phần tư người lớn". Ý kiến đúng?
++ Dùng đủ liều như người lớn, xem lại sau 6 giờ :: Lượng nọc vào người không giảm theo cân nặng.
+- Đồng ý, liều kháng nọc phải tính theo cân nặng :: Nọc như nhau thì liều như nhau.
+- Chỉ truyền huyết tương tươi, không cần kháng nọc :: Nọc còn thì yếu tố đông máu bị phá tiếp.
+- Rạch cân mạc trước vì chân đang sưng to :: Chảy máu không cầm được.
+! Nọc không cân trẻ.
+?P4
+Bé 9 tuổi bị rắn lục cắn bàn tay, người nhà garô chặt ở cánh tay 2 giờ. Tới viện: tay tím, tỉnh, HA bình thường. Cách xử trí garô?
++ Lấy đường truyền, chuẩn bị sẵn thuốc rồi nới từ từ :: Tháo đột ngột có thể làm nọc dồn vào máu.
+- Tháo ra ngay khi vừa bước vào cửa cấp cứu :: Có thể sốc, loạn nhịp khi chưa có đường truyền.
+- Giữ garô thêm tới khi truyền hết kháng nọc :: Kéo dài thiếu máu chi, hoại tử.
+- Siết chặt thêm để nọc không lan lên tim :: Mất chi.
+! Garô: tháo chậm, có chuẩn bị.
+?P5
+Bé 10 tuổi rắn chàm quạp cắn cẳng chân 20 giờ. Chân căng cứng, đau dữ khi duỗi ngón, áp lực khoang 45 mmHg. INR > 6, tiểu cầu 30.000. Đã nhận 5 lọ kháng nọc. Trình tự hợp lý?
++ Thêm kháng nọc, bù yếu tố đông máu, rồi rạch cân mạc :: Sửa đông máu trước để không chảy máu không cầm được.
+- Rạch cân mạc ngay tại giường dù INR trên 6 :: Nguy cơ mất máu tử vong.
+- Kê chân cao, chườm đá và đợi thêm 24 giờ :: Hoại tử cơ, chườm đá làm hại thêm.
+- Đoạn chi ngay để ngăn nọc lan rộng thêm :: Không có chỉ định.
+! Đông máu trước, dao sau.
+?E1.3T
+Nọc rắn cạp nia chủ yếu gây tổn thương gì?
++ Liệt cơ do ức chế dẫn truyền thần kinh – cơ :: Sụp mi rồi liệt hô hấp.
+- Tiêu thụ yếu tố đông máu gây chảy máu :: Kiểu rắn lục.
+- Hoại tử lan rộng tại vết cắn :: Kiểu hổ đất, rắn lục.
+- Tán huyết miễn dịch cấp tính :: Không phải cơ chế của cạp nia.
+! Cạp nia: vết nhỏ, liệt lớn.
+?E2.4
+Bé 8 tuổi hổ đất cắn, sụp mi, thở nông. Truyền kháng nọc được 5 phút thì nổi mề đay, khò khè, HA 65/30. Xử trí?
++ Ngưng truyền, adrenalin bắp, ổn rồi truyền lại chậm :: Phản vệ; nhưng vẫn cần kháng nọc.
+- Ngưng hẳn kháng nọc và không dùng lại nữa :: Trẻ đang liệt, bỏ thuốc sẽ chết.
+- Truyền nhanh hơn cho xong rồi trị phản vệ sau :: Làm phản vệ nặng hơn.
+- Tăng gấp đôi liều kháng nọc vì đang nặng thêm :: Dấu nặng thêm là do phản vệ.
+! Trị phản vệ xong, quay lại với kháng nọc.
+?E3.5
+Bé 6 tuổi bị rắn lạ cắn 1 giờ trước, hiện chỉ có hai dấu răng, sưng nhẹ, xét nghiệm bình thường. Người nhà muốn "tiêm kháng nọc phòng ngừa" rồi về. Cách làm đúng?
++ Theo dõi ít nhất 24 giờ, chưa cho kháng nọc :: Chưa có nhiễm độc; thuốc có thể gây phản vệ.
+- Cho 4 lọ dự phòng rồi cho về trong ngày :: Chỉ dùng khi có dấu nhiễm độc.
+- Cho về ngay vì chắc chắn là rắn không độc :: Mới 1 giờ, chưa biết loài.
+- Làm test da và chích ngừa kháng nọc hằng tuần :: Không có khái niệm dự phòng này.
+! Chưa độc thì canh, độc rồi mới giải.
+
+#ID h10
+#GROUP ccnhi
+#TITLE Ong đốt
+#PNT Nhi khoa PNT tập 1, bài 10 (tr. 139–153)
+== OVERVIEW
+## Biết ong nào đốt
+| | **Ong mật** (họ Apidae) | **Ong vò vẽ, ong bắp cày** (Vespidae) |
+| Hình | Lông xù, mập | Thon, eo nhỏ, vằn vàng đen |
+| Ngòi | **Để lại ngòi**, đốt một lần | Không để lại, **đốt nhiều lần** |
+| Vết đốt | Sưng đỏ | **Hoại tử ở giữa** |
+| Nguy hiểm | Chủ yếu dị ứng | Dị ứng **và** độc: tán huyết, **ly giải cơ, suy thận** |
+## Hai cách gây chết
+- **Sớm, trong vài phút**: **phản vệ**. Chỉ **một vết** cũng đủ.
+- **Muộn, ngày 2–5**: **nhiễm độc** do nhiều nọc → tán huyết, tiêu cơ vân, tổn thương gan, **suy thận cấp**, ARDS, đông máu nội mạch.
+- Nguy cơ nặng: ong vò vẽ **> 10 vết**, đặc biệt **> 20 vết**, hoặc **số vết ÷ cân nặng > 1,5**; đốt vùng **đầu mặt cổ**.
+## Lâm sàng
+- Tại chỗ: đau, đỏ, sưng < 24 giờ. **Phản ứng tại chỗ lan rộng**: > 10 cm, nặng nhất ở 48 giờ, hết sau 5–10 ngày, không cần kháng sinh.
+- Toàn thân: mề đay, khò khè, tụt huyết áp.
+- **Tiểu ít, nước tiểu đỏ nâu hoặc đen**: hemoglobin, myoglobin → sắp suy thận.
+## Xử trí
+- **Rút ngòi ngay** (ong mật), cách nào nhanh nhất thì làm. Rửa sạch, chườm lạnh, giảm đau, kháng histamin.
+- **Phản vệ từ độ II: adrenalin tiêm bắp 0,01 mg/kg**, lặp mỗi 3–5 phút.
+- **Nhập viện** khi: phản vệ, > 10 vết ong vò vẽ, tiểu ít, tiểu sậm màu, trẻ có bệnh nền.
+- **Bảo vệ thận**: dịch **1,5 lần nhu cầu** (có pha bicarbonat) đến khi hết tiểu myoglobin (khoảng ngày 3), giữ **pH nước tiểu > 6,5**, đủ nước tiểu. Mannitol chỉ khi chưa quá tải, chưa suy thận.
+- Theo dõi: nước tiểu, creatinine, kali, CPK, Hb, bilirubin, men gan mỗi ngày trong **3–5 ngày**.
+- **Lọc máu** khi: phù phổi, tăng kali không đáp ứng, urê cao, toan nặng.
+- Truyền hồng cầu khi Hct < 30%. Kháng sinh (cephalexin) khi nhiễm trùng hoặc > 10 vết ong vò vẽ.
+- Ngoại trú: ong mật hoặc ong vò vẽ < 10 vết, khỏe; dặn **canh nước tiểu**.
+## Phòng ngừa
+- Không chọc tổ ong, mặc áo sáng màu, tránh nước hoa. Từng phản vệ: mang bút adrenalin, khám dị ứng.
+>> "Một vết lo **dị ứng**, mười vết lo **thận**."
+!! Trẻ bị 30 vết ong vò vẽ hôm nay còn chạy chơi, ba ngày sau có thể vô niệu.
+== CORE
+- Chết sớm: **phản vệ** (1 vết cũng đủ). Chết muộn: **suy thận, đa cơ quan**.
+- Ong mật **để lại ngòi**; ong vò vẽ đốt nhiều lần, hoại tử giữa.
+- Nặng: **> 10 vết** ong vò vẽ, vết/kg > 1,5, vùng đầu cổ.
+- Phản vệ: **adrenalin bắp**.
+- Tiểu đỏ nâu: tán huyết, tiêu cơ vân.
+- Dịch 1,5 lần nhu cầu, kiềm hóa, pH niệu > 6,5.
+- Theo dõi creatinine, CPK, kali **3–5 ngày**.
+- Lọc máu khi quá tải, kali cao trơ thuốc.
+- Sưng lan > 10 cm: không phải nhiễm trùng.
+- Suy thận thường ở ngày 3–5.
+!! Bẫy thi: sưng to 48 giờ sau đốt mà không sốt thường là **phản ứng tại chỗ**, không cần kháng sinh.
+== Q
+?P3
+Bé 5 tuổi 16 kg bị ong vò vẽ đốt 28 vết ở đầu và lưng 2 giờ trước. Hiện đau, tỉnh, HA bình thường, nước tiểu vàng. Nguy cơ đáng lo nhất trong 3–5 ngày tới?
++ Suy thận cấp :: 28 ÷ 16 = 1,75; nọc gây tán huyết và tiêu cơ vân.
+- Viêm màng não :: Không phải biến chứng của nọc ong.
+- Suy tim do thấp :: Không liên quan.
+- Động kinh mạn tính :: Không phải biến chứng thường gặp.
+! Nhiều vết: canh thận.
+?P4
+Bé 9 tuổi bị một con ong đốt vào tay, 5 phút sau khàn tiếng, khò khè, mề đay, HA 70/40. Người nhà nói "có một vết chắc không sao". Xử trí?
++ Adrenalin tiêm bắp đùi ngay :: Phản vệ không phụ thuộc số vết đốt.
+- Rút ngòi, bôi vôi rồi theo dõi tại nhà :: Trẻ đang sốc.
+- Lọc máu cấp cứu để thải nọc :: Đây là dị ứng, không phải quá tải nọc.
+- Kháng histamin uống, chờ 30 phút :: Không cứu được phù thanh quản, tụt huyết áp.
+! Một vết đủ giết nếu dị ứng.
+?P5
+Bé 7 tuổi, ngày 2 sau 40 vết ong vò vẽ: nước tiểu đỏ nâu 0,4 mL/kg/giờ, CPK 28.000, creatinine 1,1 mg/dL, K 5,2, phổi trong, huyết áp bình thường. Kế hoạch đúng?
++ Truyền dịch 1,5 lần nhu cầu, kiềm hóa nước tiểu :: Chưa quá tải: tống myoglobin khỏi ống thận.
+- Hạn chế dịch tối đa vì tiểu đã ít :: Làm myoglobin kết tủa thêm trong ống thận.
+- Truyền kali vì trẻ ăn uống kém :: Kali đang tăng, tiêu cơ vân sẽ tăng thêm.
+- Gentamicin phòng nhiễm trùng vết đốt :: Độc thận.
+! Tiểu nâu, phổi trong: cho nước chảy.
+?P4
+Bé 6 tuổi bị ong mật đốt ở cẳng tay, 36 giờ sau sưng đỏ 12 cm, ngứa, không sốt, không hạch, chơi bình thường. Chẩn đoán và xử trí?
++ Phản ứng tại chỗ lan rộng; chườm lạnh, kháng histamin :: Đỉnh ở 48 giờ, tự hết sau 5–10 ngày.
+- Viêm mô tế bào; nhập viện dùng vancomycin :: Không sốt, ngứa hơn đau, diễn tiến sớm.
+- Phản vệ độ II; tiêm adrenalin bắp ngay :: Chỉ ở một chỗ.
+- Viêm cân mạc hoại tử; mổ cắt lọc gấp :: Toàn trạng tốt, không đau dữ.
+! Ngứa, sưng, không sốt: dị ứng tại chỗ.
+?P5
+Bé 8 tuổi, ngày 4 sau 60 vết ong vò vẽ: vô niệu 14 giờ, khó thở, ran ẩm hai phổi, K 7,0 sau hai lần calci và insulin – glucose, đã furosemide không đáp ứng. Bước tiếp?
++ Lọc máu cấp cứu :: Quá tải và tăng kali không đáp ứng thuốc.
+- Tăng tốc độ dịch truyền gấp đôi :: Phù phổi nặng hơn.
+- Mannitol 20% nhắc lại liều cao :: Chống chỉ định khi vô niệu, quá tải.
+- Adrenalin tiêm bắp mỗi 5 phút :: Không phải phản vệ.
+! Phổi ướt, kali cứng đầu: lọc.
+?E4.3T
+Dấu hiệu tại chỗ gợi ý ong vò vẽ hơn ong mật?
++ Vết đốt hoại tử ở trung tâm :: Do nọc độc mạnh của họ Vespidae.
+- Còn ngòi cắm trong da :: Đặc điểm ong mật.
+- Chỉ có một vết duy nhất :: Ong mật đốt một lần rồi chết.
+- Vết đốt không hề đau :: Cả hai đều đau.
+! Lõm hoại tử ở giữa: vò vẽ.
+?E5.4
+Bé 10 tuổi 30 kg bị ong vò vẽ đốt 6 vết ở chân, khỏe, không triệu chứng toàn thân. Mẹ muốn về. Dặn dò quan trọng nhất?
++ Tái khám ngay khi tiểu ít hoặc nước tiểu sậm màu :: Dấu sớm của tổn thương thận.
+- Uống kháng sinh đủ 14 ngày dù không có gì :: Không cần khi ít vết, không nhiễm trùng.
+- Kiêng uống nước để vết đốt đỡ sưng :: Uống đủ nước mới bảo vệ thận.
+- Không cần theo dõi gì vì dưới 10 vết :: Vẫn cần theo dõi tại nhà.
+! Về nhà thì nhìn nước tiểu.
+?E6.5
+Bé 11 tuổi từng phản vệ nặng do ong, nay cả nhà chuyển về vườn trái cây. Biện pháp phòng tử vong hiệu quả nhất?
++ Luôn mang bút tiêm adrenalin và khám giải mẫn cảm :: Xử trí được ngay, giảm nguy cơ lần sau.
+- Uống kháng histamin mỗi ngày quanh năm :: Không ngăn được phản vệ.
+- Dùng prednisone kéo dài liều thấp :: Tác dụng phụ, không ngăn được.
+- Bôi dầu gió khắp người trước khi ra vườn :: Mùi thơm còn thu hút ong.
+! Từng phản vệ: adrenalin ở trong túi.
+
+#ID h11
+#GROUP ccnhi
+#TITLE Phỏng ở trẻ em
+#PNT Nhi khoa PNT tập 1, bài 11 (tr. 154–163)
+== OVERVIEW
+## Đặc điểm ở trẻ
+- Hay gặp nhất: **nước sôi, canh nóng** (gần 80%), kế đến lửa, điện, hóa chất. Da trẻ mỏng: 60 °C chỉ cần **3 giây** là phỏng sâu.
+- Hai giai đoạn nguy hiểm: **48 giờ đầu** (thoát huyết tương, sốc) và **sau đó** (nhiễm trùng, suy dinh dưỡng).
+- Vết phỏng **bờ thẳng đều kiểu găng, vớ**, chỗ kín, lời kể không khớp: phải nghĩ trẻ **bị ngược đãi**.
+## Độ sâu
+| Độ | Nhìn | Cảm giác |
+| I | Đỏ, khô (như cháy nắng) | Đau |
+| II nông | **Bóng nước**, nền hồng ướt | **Rất đau** |
+| II sâu | Nền trắng hồng loang | Giảm đau |
+| III | Trắng bệch, nâu, cứng như da thuộc | **Không đau** |
+| IV | Lộ cơ, gân, xương | Không đau |
+## Diện tích
+- **Không tính độ I**. Dùng bảng **Lund–Browder** theo tuổi vì đầu trẻ to: nhũ nhi đầu **khoảng 19%**, mỗi chân khoảng 13%. **Bàn tay cả ngón của trẻ = 1%**.
+- **Phỏng nặng**: > 20% độ II, > 10% độ III, > 5% độ IV; **mọi phỏng sơ sinh**; nhũ nhi > 5%; phỏng hô hấp; có biến chứng.
+- Nhập viện thêm khi: phỏng mặt, bàn tay, chân, khớp, sinh dục; phỏng vòng quanh chi, ngực; phỏng điện, hóa chất.
+## Sơ cứu
+- Rời nguồn nhiệt, cởi quần áo, **dội nước mát 15–25 °C chảy trong 20 phút** (có lợi trong 3 giờ đầu), rồi ủ ấm phần còn lại, băng sạch.
+- **Không**: đá lạnh, kem đánh răng, nước mắm, mỡ trăn.
+## Bù dịch
+- Sốc: **Ringer lactate 20 mL/kg/15 phút**, lặp đến khi ra sốc.
+- Sau đó theo **Parkland**: **2–4 mL × kg × % diện tích (độ II trở lên)** + **nhu cầu cơ bản** (trẻ cần thêm **đường**), trừ dịch đã cho.
+- **Một nửa trong 8 giờ đầu tính từ lúc phỏng**, nửa còn lại trong 16 giờ.
+- Chỉnh theo **nước tiểu 1 mL/kg/giờ**, không theo công thức một cách cứng nhắc.
+- Albumin sau 24 giờ khi phù nhiều, albumin < 2 g/dL.
+## Đường thở và phần còn lại
+- **Phỏng hô hấp**: khàn tiếng, thở rít, đàm đen, lông mũi cháy, cháy trong phòng kín. **Đặt nội khí quản sớm**, phù nề tăng nhanh sau 4–6 giờ. Ngộ độc **CO**: oxy 100%, SpO₂ không tin được.
+- Giảm đau **morphin tĩnh mạch**. Phòng **uốn ván**. Thuốc giảm acid khi phỏng nặng. **Không** kháng sinh toàn thân dự phòng.
+- Phỏng vòng quanh làm lạnh chi, khó thở: **rạch hoại tử giải áp**.
+- Nuôi ăn đường ruột **sớm**, giàu đạm. Tập vật lý trị liệu, áo ép ngừa sẹo.
+>> 1% = một bàn tay của **chính trẻ đó**, không phải bàn tay bác sĩ.
+!! Mốc 8 giờ tính từ **lúc bị phỏng**, không phải lúc nhập viện.
+== CORE
+- Nước sôi là nguyên nhân số một.
+- Sơ cứu: **nước mát chảy 20 phút**, không đá, không bôi.
+- Độ II: bóng nước, rất đau. Độ III: trắng cứng, **không đau**.
+- Lund–Browder; bàn tay trẻ = 1%; **bỏ qua độ I**.
+- Sốc: 20 mL/kg/15 phút trước.
+- **Parkland 2–4 mL × kg × %** + nhu cầu cơ bản.
+- Nửa đầu trong **8 giờ từ lúc phỏng**.
+- Đích: tiểu **1 mL/kg/giờ**.
+- Khàn tiếng, đàm đen: đặt ống sớm.
+- Không kháng sinh toàn thân dự phòng.
+!! Bẫy thi: SpO₂ 99% **không loại trừ** ngộ độc CO.
+== Q
+?P3
+Bé 2 tuổi 12 kg phỏng canh nóng 15% độ II, vào viện 2 giờ sau tai nạn, không sốc. Theo Parkland 3 mL, lượng dịch cho phần phỏng trong 24 giờ và cần cho xong nửa đầu trước mốc nào?
++ 540 mL, nửa đầu trước giờ thứ 8 sau phỏng :: 3 × 12 × 15; còn 6 giờ để truyền 270 mL.
+- 540 mL, nửa đầu trong 8 giờ từ lúc nhập viện :: Mốc tính từ lúc phỏng.
+- 1.080 mL, chia đều trong suốt 24 giờ :: Gấp đôi và không chia theo giai đoạn.
+- 180 mL, nửa đầu trong 1 giờ đầu tiên :: Thiếu nhiều.
+! 3 × kg × %, đồng hồ chạy từ lúc phỏng.
+?P4
+Bé 18 tháng vừa bị đổ nước sôi vào tay 10 phút trước. Mẹ gọi điện hỏi, đang định bôi kem đánh răng và chườm đá. Lời khuyên đúng?
++ Dội nước mát dưới vòi 20 phút, băng sạch, đi khám :: Giảm độ sâu và giảm đau.
+- Chườm đá trực tiếp 20 phút rồi bôi kem đánh răng :: Đá làm tổn thương thêm, kem gây nhiễm trùng.
+- Chọc vỡ bóng nước rồi bôi mỡ trăn lên cho mát :: Mất lớp bảo vệ da.
+- Quấn kín bằng khăn len để giữ nhiệt cho bé :: Giữ nhiệt làm phỏng sâu thêm.
+! Nước mát, hai mươi phút, hết.
+?P5
+Bé 6 tuổi được cứu khỏi phòng cháy kín: mặt đỏ, lông mũi cháy, khàn tiếng tăng dần, đàm đen, đau đầu, lơ mơ. SpO₂ 99%. Xử trí đúng?
++ Oxy 100% và đặt nội khí quản sớm :: Phỏng hô hấp đang phù, kèm nghi ngộ độc CO.
+- Chỉ theo dõi thêm vì SpO₂ đang rất tốt :: Máy đo nhầm HbCO là HbO₂.
+- Khí dung corticoid rồi đợi 6 giờ xem sao :: Phù tăng nhanh, lúc đó khó đặt ống.
+- Thở oxy cannula 1 L/phút, cho uống nước :: Không đủ với ngộ độc CO.
+! Khàn tiếng sau cháy: đặt ống khi còn đặt được.
+?P4
+Bé 4 tuổi phỏng lửa vòng quanh cẳng chân, da nâu cứng, không đau. Sau 6 giờ bàn chân lạnh, đổ đầy mao mạch 6 giây, mất mạch mu chân. HA bình thường. Cần làm gì?
++ Rạch hoại tử giải áp :: Vỏ phỏng độ III siết chi khi mô phù lên.
+- Truyền heparin liều điều trị :: Không phải do cục máu đông.
+- Băng ép chặt để chống phù :: Siết thêm.
+- Kê cao chân và đợi 24 giờ :: Mất chi.
+! Vòng da cứng: phải mở ra.
+?P5
+Bé 5 tuổi 18 kg phỏng 30%, giờ thứ 10. Dịch đang chạy đúng công thức Parkland. Mạch 150, chi mát, nước tiểu 0,4 mL/kg/giờ trong 2 giờ. Điều chỉnh?
++ Tăng dịch, đích nước tiểu 1 mL/kg/giờ :: Công thức chỉ là điểm bắt đầu.
+- Giữ nguyên vì đã đúng công thức :: Trẻ đang thiếu dịch.
+- Furosemide để tăng nước tiểu :: Giảm thêm thể tích.
+- Hạn chế dịch vì sợ phù mô :: Làm sốc và suy thận.
+! Nhìn nước tiểu, không nhìn máy tính.
+?E1.3T
+Đặc điểm của phỏng độ III?
++ Da trắng cứng, không đau :: Đầu dây thần kinh đã bị phá hủy.
+- Da đỏ khô và đau rát :: Độ I.
+- Bóng nước, nền hồng ướt, đau :: Độ II nông.
+- Da đỏ, ấn vào mất màu :: Độ I hoặc II nông.
+! Không đau mới là đáng sợ.
+?E2.4
+Bé 3 tuổi phỏng 18% ngày thứ 3, sốt 38,3 °C, vết phỏng hồng sạch, ăn được, tỉnh, bạch cầu 13.000. Bác sĩ trẻ muốn cho carbapenem "phòng ngừa". Ý kiến đúng?
++ Chưa cần kháng sinh, chăm vết phỏng và theo dõi :: Sốt nhẹ do tăng chuyển hóa; dự phòng tạo vi trùng kháng thuốc.
+- Đồng ý, phỏng nào cũng cần kháng sinh tĩnh mạch :: Không ngừa được nhiễm trùng, chọn lọc kháng thuốc.
+- Cho kháng sinh uống bốn tuần đến khi lành da :: Không có chỉ định.
+- Cho corticoid để hạ sốt và giảm viêm vết phỏng :: Tăng nhiễm trùng.
+! Phỏng cần sạch, không cần kháng sinh "cho chắc".
+?E3.5
+Bé 20 tháng phỏng hai bàn chân tới cổ chân, bờ thẳng đều như mang vớ, kèm vết bầm cũ nhiều màu ở lưng. Người giữ trẻ nói "bé tự bước vào thau nước". Bước quan trọng nhất ngoài điều trị phỏng?
++ Nhập viện bảo vệ trẻ và báo cơ quan chức năng :: Phỏng kiểu nhúng, bầm nhiều tuổi, lời kể không khớp.
+- Dặn người giữ trẻ cẩn thận hơn rồi cho về nhà :: Trẻ trở lại nơi nguy hiểm.
+- Xét nghiệm đông máu rồi hẹn tái khám 1 tháng :: Có thể làm thêm, nhưng không được cho về.
+- Ghép da ngay để tránh sẹo xấu về sau :: Chưa phải ưu tiên.
+! Bờ thẳng như vớ: có người nhúng.

@@ -1,0 +1,134 @@
+id: 13
+title: Thiếu máu trong thai kỳ
+part: 2
+src: Giáo trình bài 13 · Slide 04
+lead: Từ một tờ công thức máu, tìm đúng nguyên nhân và chọn sắt uống, sắt truyền hay truyền máu.
+%% learn
+## Định nghĩa
+| Giai đoạn | Hb | Hct |
+| 3 tháng đầu | **< 11 g/dL** | < 33% |
+| 3 tháng giữa | **< 10,5 g/dL** | < 32% |
+| 3 tháng cuối | **< 11 g/dL** | < 33% |
+| Hậu sản | **< 10 g/dL** | < 30% |
+## Vì sao Hb giảm khi có thai?
+Huyết tương tăng **40–50%**, hồng cầu chỉ tăng **15–25%** → pha loãng. Thiếu máu sinh lý là **chẩn đoán loại trừ**.
+**Nhu cầu sắt** một thai kỳ khoảng **800–1.000 mg**; ăn 2.000 kcal/ngày vẫn thiếu.
+## Phân loại theo MCV
+| Hồng cầu nhỏ (< 80 fL) | Bình thường (80–100) | To (> 100) |
+| **Thiếu sắt** | Mất máu cấp | **Thiếu folate** |
+| **Thalassemia** | Thiếu sắt sớm | Thiếu B12 (cắt dạ dày, Crohn, ăn chay trường) |
+| Bệnh mạn, ngộ độc chì | Suy thận, tán huyết tự miễn | Bệnh gan, rượu, suy giáp |
+## Thiếu sắt hay thalassemia?
+| | Thiếu sắt | Thalassemia thể nhẹ |
+| Ferritin | **< 30 ng/mL** | Bình thường/cao |
+| TIBC | Tăng | Bình thường |
+| Độ bão hòa transferrin | **< 20%** | Bình thường |
+| Số lượng hồng cầu | Giảm | Bình thường/cao |
+| Điện di Hb | Bình thường | HbA2 tăng (beta), có thể bình thường (alpha) |
+- **Ferritin < 30 ng/mL là đủ chẩn đoán thiếu sắt.** Ferritin tăng giả khi viêm: thêm TSAT.
+- Hồng cầu nhỏ là dấu **muộn** của thiếu sắt.
+## Hậu quả
+- Mẹ: nhau bong non, sinh non, **băng huyết sau sinh nặng** (OR 15,65 khi thiếu máu nặng), sốc, nhiễm trùng. **Hb < 5: mất bù tim.**
+- Con: nhẹ cân, thiếu sắt sơ sinh, ảnh hưởng nhận thức; Hb mẹ < 8 làm tử vong chu sinh tăng 2–3 lần.
+## Sàng lọc
+CTM ở **lần khám đầu** và **24–28 tuần**. Có thiếu máu: thử ferritin.
+## Điều trị theo mức Hb
+| Hb (g/dL) | Hướng xử trí |
+| Không thiếu máu | Dự phòng **27–30 mg sắt nguyên tố/ngày** + acid folic 0,4 mg |
+| **8–11** | Sắt uống **60–120 mg/ngày** + acid folic, dùng được cách ngày |
+| **6–8** | **Sắt tĩnh mạch** + acid folic |
+| **< 5–6** | Nhập viện, **truyền máu**, xử trí suy tim |
+### Khi nào dùng sắt tĩnh mạch?
+**Sau 3 tháng đầu** và: không dung nạp/không đáp ứng sắt uống, **Hb < 9–10**, kém hấp thu (Crohn, cắt dạ dày), hoặc **thai > 30 tuần** cần bù nhanh.
+### Uống đúng
+Xa bữa, cùng vitamin C; **tránh trà, cà phê, sữa, calci** lúc uống. Viên 325 mg: fumarat 106 mg, sulfat 65 mg sắt nguyên tố.
+### Theo dõi đáp ứng
+Hồng cầu lưới tăng sau 1 tuần; **Hb tăng ≥ 1 g/dL sau 2–3 tuần**. Hb về bình thường: uống tiếp **3 tháng** và ít nhất 6 tuần sau sinh. Không đáp ứng: hỏi tuân thủ, tìm chảy máu, thalassemia.
+## Sàng lọc thalassemia
+MCV < 80 fL và MCH < 27 pg (Từ Dũ; Viện Huyết học: 85/28) → CTM của **chồng** → cả hai nguy cơ: ferritin, điện di Hb, gen → cả hai mang gen: **chọc ối hoặc sinh thiết gai nhau**. Beta-thalassemia: mỗi thai 25% bệnh nặng; alpha0: nguy cơ **phù thai Hb Bart's**.
+## Acid folic
+Thường: 0,4 mg/ngày từ trước thụ thai ≥ 1 tháng. Tiền sử con hoặc bố mẹ dị tật ống thần kinh: **4 mg/ngày** đến hết 3 tháng đầu.
+%% core
+- Ngưỡng Hb: **11 – 10,5 – 11**, hậu sản **10 g/dL**.
+- Nguyên nhân bệnh lý thường nhất: **thiếu sắt**; **ferritin < 30** là đủ chẩn đoán.
+- MCV thấp mà ferritin bình thường: nghĩ **thalassemia**, thử CTM của **chồng**.
+- **Sắt uống** cho 8–11; **sắt TM** cho 6–8, sau 30 tuần, không dung nạp, không hấp thu; **truyền máu** khi < 5–6.
+- Đáp ứng tốt: **Hb +1 g/dL sau 2–3 tuần**; uống tiếp 3 tháng.
+- Dự phòng: **30 mg sắt + 0,4 mg acid folic**; tiền sử dị tật ống thần kinh: **4 mg**.
+%% num
+11 – 10,5 – 11 g/dL :: Ngưỡng Hb 3 quý
+< 30 ng/mL :: Ferritin chẩn đoán thiếu sắt
+< 20% :: TSAT ủng hộ thiếu sắt khi ferritin không rõ
+27–30 mg :: Sắt dự phòng mỗi ngày
+800–1.000 mg :: Tổng nhu cầu sắt một thai kỳ
++1 g/dL trong 2–3 tuần :: Đáp ứng mong đợi
+MCV < 80, MCH < 27 :: Ngưỡng sàng lọc thalassemia (Từ Dũ)
+%% trap
+Hb 10,7 ở thai 24 tuần là thiếu máu. => Ngưỡng quý 2 là 10,5, chưa thiếu máu.
+Hồng cầu nhỏ là do thiếu sắt, cho uống sắt là xong. => Thalassemia rất phổ biến ở Việt Nam; thử ferritin và CTM của chồng.
+Sắt truyền an toàn từ đầu thai kỳ. => Tránh trong 3 tháng đầu.
+Hb bình thường lại thì ngưng sắt. => Cần 3 tháng nữa để đầy dự trữ.
+%% algo
+Thiếu máu ở thai phụ
+- Hb dưới ngưỡng theo quý
+- Xem MCV
+- Nhỏ: ferritin. < 30: thiếu sắt. ≥ 30: điện di Hb, CTM chồng
+- To: folate, B12
+- Bình thường: hồng cầu lưới, tìm mất máu, tán huyết, thận
+- Chọn đường sắt theo Hb và tuổi thai
+- Kiểm tra lại sau 2–3 tuần
+%% ask
+Vì sao Hb giảm sinh lý? :: Huyết tương tăng nhiều hơn khối hồng cầu.
+Vì sao phải thử máu của chồng? :: Chỉ khi cả hai mang gen thì thai mới có nguy cơ thể nặng.
+%% quiz
+#3
+Chị H., 24 tuổi, thai 25 tuần, khỏe. CTM: Hb 10,8 g/dL, Hct 32,5%, MCV 88 fL. Ferritin 48 ng/mL. Đang uống viên bầu có 30 mg sắt.
+? Kết luận và xử trí?
++ Chưa thiếu máu, tiếp tục liều dự phòng
+- Thalassemia, làm điện di Hb ngay
+- Thiếu máu, tăng sắt lên 120 mg/ngày
+- Thiếu máu nặng, truyền sắt
+= Ngưỡng quý 2 là 10,5 g/dL. MCV và ferritin bình thường, phù hợp pha loãng sinh lý. Liều dự phòng 27–30 mg là đủ.
+#4
+Chị L., 27 tuổi, người dân tộc Tày, thai 13 tuần. Hb 9,6 g/dL, hồng cầu 5,1 triệu/mm³, MCV 63 fL, MCH 20 pg, ferritin 82 ng/mL. Bụng không lách to. Lần trước sinh con phù thai, mất lúc 30 tuần.
+? Bước tiếp theo quan trọng nhất?
+- Truyền sắt tĩnh mạch vì Hb dưới 10 g/dL, siêu âm lách mỗi tháng
+- Tủy đồ và tìm máu ẩn trong phân để tìm nguyên nhân hồng cầu nhỏ
++ Điện di Hb cả hai vợ chồng, xét nghiệm gen, tư vấn chẩn đoán trước sinh
+- Sắt uống 200 mg/ngày, acid folic, kiểm tra lại Hb sau 4 tuần
+= Hồng cầu nhỏ, số lượng hồng cầu cao, ferritin bình thường: thalassemia, không phải thiếu sắt. Tiền sử phù thai gợi ý cả hai vợ chồng mang gen alpha0 (Hb Bart's). 13 tuần còn kịp sinh thiết gai nhau hoặc chọc ối. Cho sắt khi không thiếu sắt là vô ích.
+#4
+Chị N., 30 tuổi, PARA 2002, thai 33 tuần. Hb 7,4 g/dL, MCV 68, ferritin 6 ng/mL, mạch 98, không khó thở khi nghỉ. Đã uống sắt sulfat 2 viên/ngày 6 tuần, đều đặn, bị táo bón nhiều, Hb chỉ tăng 0,2.
+? Chọn điều trị phù hợp nhất?
+- Đổi sang sắt gluconat 1 viên/ngày, uống sau ăn cho đỡ táo bón
++ Sắt truyền tĩnh mạch kèm acid folic, kiểm tra lại sau 2–3 tuần
+- Giữ sắt uống, thêm thuốc nhuận tràng, chờ sinh rồi điều trị tiếp
+- Truyền 4 đơn vị hồng cầu lắng trong 2 ngày, không cần thêm sắt
+= Thiếu sắt nặng, không đáp ứng và không dung nạp sắt uống, thai trên 30 tuần: đủ chỉ định sắt tĩnh mạch. Truyền máu dành cho Hb < 5–6 hoặc suy tim, sắp sinh kèm mất máu. Chờ sinh làm tăng mạnh nguy cơ băng huyết nguy hiểm.
+#5
+Chị T., 35 tuổi, PARA 5015, thai 38 tuần, vào chuyển dạ. Hb 4,8 g/dL, mạch 122, thở 28, ran đáy phổi, phù. Huyết áp 100/60. Tim thai 150.
+? Ưu tiên xử trí đúng nhất?
+- Mổ lấy thai ngay để giảm gánh nặng cho tim, truyền máu trong lúc mổ
+- Truyền sắt 1.000 mg trong chuyển dạ, oxy, sinh thường có trợ giúp
+- Truyền nhanh 1 L dịch rồi 4 đơn vị máu toàn phần trong 1 giờ, oxytocin sớm
++ Hồi sức, oxy, hồng cầu lắng chậm từng đơn vị kèm lợi tiểu, phòng băng huyết
+= Hb < 5 kèm suy tim sung huyết. Cần hồng cầu lắng nhưng truyền chậm, có lợi tiểu để tránh quá tải. Sắt cần 2 tuần mới có tác dụng. Mổ làm mất máu nhiều hơn. Đa sản, thiếu máu nặng: chuẩn bị oxytocin và máu sẵn.
+#3
+Chị V., 29 tuổi, thai 20 tuần, đã cắt dạ dày bán phần. Hb 9,2, MCV 116 fL, hồng cầu lưới thấp, ferritin 60. Tê hai bàn chân.
+? Chẩn đoán có khả năng nhất và điều trị?
+- Beta-thalassemia, truyền máu
++ Thiếu vitamin B12, tiêm bắp B12
+- Thiếu sắt, tăng sắt uống
+- Thiếu folate, chỉ acid folic liều cao
+= Hồng cầu rất to, cắt dạ dày (mất yếu tố nội) và tê bì là thiếu B12. Chỉ cho acid folic có thể cải thiện máu nhưng làm tổn thương thần kinh tiến triển. Đường uống khó hấp thu nên cần tiêm.
+#5
+Chị A., 26 tuổi, dự định có thai lần hai sau 2 tháng. Con đầu mất do vô sọ. Ăn chay trường, Hb 10,9, ferritin 12, MCV 81.
+? Kế hoạch trước thai đầy đủ nhất?
++ Acid folic 4 mg/ngày từ bây giờ đến hết 3 tháng đầu, sắt, bổ sung B12
+- Acid folic 0,4 mg/ngày từ khi trễ kinh, sắt từ 12 tuần, không cần B12
+- Sắt liều điều trị ngay, acid folic 5 mg/ngày bắt đầu từ sau 12 tuần
+- Vitamin tổng hợp có vitamin A liều cao kèm sắt, bắt đầu trước 1 tháng
+= Tiền sử con dị tật ống thần kinh cần acid folic 4 mg/ngày, bắt đầu tốt nhất 3 tháng trước thụ thai. Ferritin 12 là thiếu sắt. Ăn chay trường dễ thiếu B12, cần kiểm tra trước khi dùng folic liều cao kéo dài. Vitamin A liều cao gây quái thai.
+%% note
+Slide in sai đơn vị: sắt huyết thanh 40–175 và TIBC 216–400 phải là mcg/dL, không phải mcg/L. Ferritin 30 mcg/L (= ng/mL) là đúng.
+Mức Hb để truyền sắt: slide dùng < 9, giáo trình dùng < 10 g/dL ở quý 2–3.
