@@ -230,7 +230,8 @@ Nữ 50 tuổi, bướu giáp 15 năm, gần đây khó thở khi nằm, nuốt 
 #TITLE Đái tháo đường típ 2
 #PNT Điều trị Nội khoa, bài 19 (tr. 344–391); Triệu chứng & Bệnh học Tập 1, bài 32 (tr. 704–731)
 #FA Step 2 CK 11e, chương Endocrinology, PDF tr. 196–204
-#YDS sách Y Dược TP.HCM: Điều trị bệnh Nội khoa 2023, bài 24 (bệnh thận đái tháo đường, tr. 397–417). ADA/KDIGO 2022 và ADA 2026 (liều metformin theo eGFR)
+#YDS sách Y Dược TP.HCM: Điều trị bệnh Nội khoa 2023, bài 24 (bệnh thận đái tháo đường, tr. 397–417). ADA/KDIGO 2022
+#HD ADA 2026, Standards of Care in Diabetes, chương 9 (doi 10.2337/dc26-s009); Quyết định 4031/QĐ-BYT ngày 22/12/2026
 == OVERVIEW
 ## Chẩn đoán (một trong bốn, cần 2 lần nếu không triệu chứng)
 | Xét nghiệm | Tiền đái tháo đường | Đái tháo đường |
@@ -263,14 +264,14 @@ Nữ 50 tuổi, bướu giáp 15 năm, gần đây khó thở khi nằm, nuốt 
 | Sulfonylurea | **Hạ đường huyết**, tăng cân |
 | DPP-4i | Dung nạp tốt; saxagliptin tránh suy tim |
 | Pioglitazone | **Phù, suy tim**, gãy xương |
-- **Insulin** khi: HbA1c > 10%, đường huyết ≥ 300 kèm triệu chứng, sụt cân/ceton, thai kỳ, bệnh cấp. Bắt đầu **insulin nền 10 đơn vị hoặc 0,1–0,2 đơn vị/kg**, tăng 2 đơn vị mỗi 3 ngày đến khi đường huyết đói đạt.
+- **Insulin** khi: HbA1c > 10%, đường huyết ≥ 300 kèm triệu chứng, sụt cân/ceton, thai kỳ, bệnh cấp. Bắt đầu **insulin nền 0,1–0,2 đơn vị/kg/ngày** (khoảng 10 đơn vị), chỉnh **2–4 đơn vị mỗi lần, 1–2 lần mỗi tuần** đến khi đường huyết đói đạt.
 ## Tầm soát biến chứng (típ 2: ngay khi chẩn đoán rồi hằng năm)
 - **Mắt**: soi đáy mắt giãn đồng tử. Tăng sinh: laser/anti-VEGF.
 - **Thận**: albumin/creatinine niệu + eGFR. ≥ 30 mg/g: A + SGLT2i.
 - **Bàn chân**: monofilament 10 g, mạch, loét. Đau thần kinh: **duloxetine, pregabalin, gabapentin**. Liệt dạ dày: ăn ít nhiều bữa, metoclopramide.
 - Tiêm ngừa cúm, phế cầu, viêm gan B.
 >> "**Tim-thận chọn SGLT2, xơ vữa chọn GLP-1, nghèo chọn sulfa**" rồi mới nhìn HbA1c.
-~~ PNT theo ADA 2022: metformin là lựa chọn đầu tiên. ADA mới (2024–2025) cho phép dùng thẳng SGLT2i/GLP-1 RA khi có bệnh tim thận, không bắt buộc qua metformin.
+~~ PNT theo ADA 2022: metformin là lựa chọn đầu tiên, giống First Aid.
 ## Mới: bảo vệ thận cho người đái tháo đường (Y Dược TP.HCM 2023)
 - **Tầm soát mỗi năm**: ACR nước tiểu + eGFR. Típ 2 làm **ngay lúc chẩn đoán**, típ 1 làm **sau 5 năm**. Có bất thường thì 2 lần/năm.
 | Thuốc | Dùng khi eGFR | Nhớ |
@@ -281,6 +282,23 @@ Nữ 50 tuổi, bướu giáp 15 năm, gần đây khó thở khi nằm, nuốt 
 - **Ngày ốm** (nôn, tiêu chảy, bỏ ăn): tạm ngưng SGLT2i và metformin, uống đủ nước, thử ceton nếu mệt nhiều.
 - HbA1c đích khi có bệnh thận mạn: từ < 6,5% tới < 8%, tùy người. Thiếu máu, dùng EPO, lọc máu làm HbA1c **thấp giả**.
 - Không cho ACEi/ARB để "ngừa" khi huyết áp, ACR và eGFR đều bình thường.
+## Phác đồ mới: chọn thuốc theo tim và thận, không chờ HbA1c (ADA 2026)
+- Có bệnh tim, thận thì **dùng thẳng thuốc bảo vệ tim thận**, không bắt buộc qua metformin và **bất kể HbA1c**:
+| Bệnh kèm | Thuốc nên có |
+| Bệnh tim mạch xơ vữa hoặc nguy cơ cao | **GLP-1 RA** và/hoặc **SGLT2i** |
+| Suy tim | **SGLT2i** |
+| Suy tim EF bảo tồn kèm béo phì | Thêm **semaglutide hoặc tirzepatide** |
+| Bệnh thận mạn: eGFR 20–60 và/hoặc albumin niệu | **SGLT2i** hoặc **GLP-1 RA** |
+| eGFR < 30 | Ưu tiên **GLP-1 RA** để hạ đường huyết |
+| Albumin niệu ≥ 100 mg/g và eGFR 30–90 | Có thể bắt đầu **SGLT2i + finerenone cùng lúc** |
+- **Insulin nền**: 10 đơn vị hoặc 0,1–0,2 đơn vị/kg, tăng **2 đơn vị mỗi 3 ngày** tới khi đường huyết đói đạt. Sách PNT chỉnh 2–4 đơn vị, 1–2 lần/tuần: hai cách cho tốc độ gần nhau.
+- Bắt đầu insulin thì **giữ lại** thuốc bảo vệ tim thận nếu còn dung nạp.
+## Phác đồ mới: đích điều trị và lúc thêm insulin (Bộ Y tế 12/2026)
+- Đích chung: **HbA1c < 7%**, đói 80–130, sau ăn < 180 mg/dL. Trẻ, mới mắc: < 6,5%. Già, nhiều bệnh: 7,5–8%.
+- Huyết áp **< 130/80 mmHg**.
+- HbA1c cao hơn đích **1,5–2%**: phối hợp thuốc ngay từ đầu.
+- Thuốc uống chưa đủ: ưu tiên **GLP-1 RA trước insulin**, trừ khi có triệu chứng tăng đường huyết rõ, sụt cân.
+- Tầm soát từ **35 tuổi**, hoặc sớm hơn khi BMI ≥ 23 kèm yếu tố nguy cơ.
 == CORE
 - Chẩn đoán: đói ≥ 126, 2 giờ ≥ 200, HbA1c ≥ 6,5, bất kỳ ≥ 200 + triệu chứng.
 - Không triệu chứng: cần xét nghiệm thứ hai.

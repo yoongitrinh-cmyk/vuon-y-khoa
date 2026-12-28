@@ -2,6 +2,7 @@
 #GROUP nentang
 #TITLE Nhiễm trùng ngoại khoa và kháng sinh trong phẫu thuật
 #PNT Ngoại khoa điều trị PNT 2023, bài 1 (tr. 14–50)
+#HD Surgical Infection Society 2024, nhiễm trùng ổ bụng (đọc bản gốc)
 == OVERVIEW
 ## Vài khái niệm phải phân biệt
 | Tên | Nghĩa |
@@ -46,6 +47,13 @@
 >> Mẹo nhớ sốt sau mổ: **Gió – Nước – Đi – Vết – Thuốc** (phổi, tiểu, tĩnh mạch, vết mổ, thuốc).
 !! Metronidazole hoặc clindamycin đơn thuần không trị được nhiễm trùng ổ bụng vì bỏ sót vi trùng Gram âm hiếu khí.
 ~~ PNT còn nhắc kiểm soát đường huyết chặt < 110 mg/dL từng được khen, nhưng cũng kết luận nên giữ 140–180. Sách Âu Mỹ hiện khuyên viêm phổi bệnh viện khoảng 7 ngày, ngắn hơn mốc 14–21 ngày của PNT.
+## Phác đồ mới: kháng sinh ngắn ngày trong nhiễm trùng ổ bụng (SIS 2024)
+| Tình huống | Sách PNT | SIS 2024 |
+| Thủng ruột do chấn thương, mổ trong 12 giờ | 12–24 giờ | **≤ 24 giờ** |
+| Ruột thừa, túi mật viêm chưa thủng | Ruột thừa: một liều trước mổ | **≤ 24 giờ** |
+| Đã kiểm soát được ổ nhiễm | 3–5 ngày | **4 ngày** |
+| Viêm phúc mạc nặng, **nguy kịch** | 7–14 ngày | **8 ngày** |
+- Điều kiện chung: ổ nhiễm đã được **dẫn lưu hoặc cắt bỏ tốt**. Ruột chạy lại thì chuyển sang thuốc uống.
 == CORE
 - SSI: trong **30 ngày**, hoặc **1 năm** nếu có mảnh ghép.
 - Sepsis = nhiễm trùng + rối loạn cơ quan. Sốc = thêm **vận mạch và lactate > 2** dù đủ dịch.
@@ -339,7 +347,8 @@ Nữ 27 tuổi, xỏ lỗ tai 1 năm trước, dái tai có khối sẹo chắc,
 - **Vàng da sau mổ**: trước gan (tán huyết), tại gan (thiếu máu gan, thuốc) điều trị nội; **sau gan (tắc mật) mới cần can thiệp**.
 >> Thiểu niệu sau mổ: đi theo dòng nước **trước thận → tại thận → sau thận**. Nhớ kiểm tra ống thông có bị nghẹt trước.
 !! Mạch nhanh không giải thích được ở ngày 3–7 sau nối ruột là xì miệng nối cho đến khi chứng minh ngược lại.
-~~ PNT dạy ngưỡng Hb 10 g/dL trước mổ. Hướng dẫn quốc tế nay truyền hạn chế: ngưỡng 7 g/dL, hoặc 8 g/dL khi có bệnh tim hay mổ chỉnh hình, tim. Thi ở trường thì trả lời theo PNT. PNT cũng còn dạy thụt tháo và nhịn ăn lâu; phác đồ hồi phục sớm (ERAS) cho uống nước trong đến 2 giờ trước mổ.
+~~ Phác đồ mới: truyền máu hạn chế (AABB 2023): người ổn định thì truyền khi Hb **< 7 g/dL**; mổ tim **7,5**; mổ chỉnh hình hoặc có bệnh tim mạch **8**. PNT dạy ngưỡng Hb 10 g/dL trước mổ: thi ở trường thì trả lời theo PNT.
+~~ PNT còn dạy thụt tháo và nhịn ăn lâu; phác đồ hồi phục sớm (ERAS) cho uống nước trong đến 2 giờ trước mổ.
 == CORE
 - ASA III: nặng, hạn chế. ASA IV: **đe dọa tính mạng thường xuyên**. E: cấp cứu.
 - ≥ 4 MET: leo được 1–2 tầng lầu.

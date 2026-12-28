@@ -100,6 +100,7 @@ Bé 9 tuổi bại não, viêm phổi hít 4 lần trong năm, viêm thực qu�
 #GROUP tieuhoanhi
 #TITLE Viêm loét dạ dày – tá tràng ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 77 (tr. 560–580)
+#HD ESPGHAN/NASPGHAN 2024, H. pylori ở trẻ em (J Pediatr Gastroenterol Nutr 2024)
 == OVERVIEW
 ## Nguyên phát hay thứ phát?
 | | **Nguyên phát** | **Thứ phát** |
@@ -126,6 +127,12 @@ Bé 9 tuổi bại não, viêm phổi hít 4 lần trong năm, viêm thực qu�
 - Xuất huyết, **thủng (đau dữ, bụng cứng, hơi tự do)**, hẹp môn vị.
 !! Trẻ sốt được cho ibuprofen nhiều ngày rồi **tiêu phân đen**: loét do NSAID.
 >> "**Đêm – đói – đen**": đau đêm, đau đói, phân đen → nội soi.
+## Phác đồ mới: H. pylori ở trẻ em (ESPGHAN/NASPGHAN 2024)
+| | Sách PNT | Bản 2024 |
+| Không có kháng sinh đồ | PPI + amoxicillin liều cao + metronidazole ± bismuth | Ưu tiên phác đồ **có bismuth**, 10–14 ngày |
+| Kiểm tra sau điều trị | ≥ 4 tuần | **6–8 tuần** |
+- Không dùng quinolone, rifabutin thường quy; không tetracycline cho trẻ < 8 tuổi.
+- Đau bụng cơ năng: vẫn **không** thử H. pylori, giống sách.
 == CORE
 - Nguyên phát: H. pylori, trẻ lớn, tá tràng.
 - Thứ phát: NSAID, stress; xuất huyết.

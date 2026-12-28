@@ -215,6 +215,7 @@ Bé 7 tuổi khỏe, sốt 38,5 °C, co giật toàn thân 4 phút. Đồng nghi
 #GROUP nhiemtk
 #TITLE Động kinh ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 66 (tr. 391–408)
+#HD ILAE 2025, bản cập nhật phân loại cơn động kinh (Epilepsia 2025)
 == OVERVIEW
 ## Khi nào gọi là động kinh (ILAE)?
 - **≥ 2 cơn không yếu tố kích gợi, cách nhau > 24 giờ**; hoặc 1 cơn + nguy cơ tái phát **≥ 60%**; hoặc đã xác định **hội chứng động kinh**. Chẩn đoán chủ yếu bằng **lời kể, video**; điện não bình thường **không loại trừ**.
@@ -241,6 +242,10 @@ Bé 7 tuổi khỏe, sốt 38,5 °C, co giật toàn thân 4 phút. Đồng nghi
 - Ngủ đủ, không bỏ thuốc; **tắm vòi thay bồn, bơi có người kèm**, không leo cao; đi học bình thường.
 >> West "**gập**", vắng "**ngưng**", Rolando "**ngủ**", JME "**sáng rơi chén**".
 !! Nhũ nhi **gập người từng chùm**: điện não trong vài ngày, đừng nhầm với đau bụng hay giật mình.
+## Phác đồ mới: gọi tên cơn động kinh (ILAE 2025)
+- Bốn lớp: **cục bộ, toàn thể, chưa rõ cục bộ hay toàn thể, không phân loại được**. Tổng 21 loại cơn (bản 2017 có 63).
+- Cơn cục bộ chia theo **ý thức còn hay suy giảm**.
+- Thay "vận động / không vận động" bằng **"có / không có biểu hiện quan sát được"**.
 == CORE
 - ≥ 2 cơn không kích gợi, > 24 giờ.
 - West: **hypsarrhythmia, ACTH**; cấp cứu phát triển.

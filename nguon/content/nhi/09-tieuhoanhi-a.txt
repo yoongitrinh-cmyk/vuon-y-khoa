@@ -314,7 +314,8 @@ Bé 9 tuổi được cho metoclopramide vì ói. Sau 3 giờ: cổ vẹo, mắt
 | **≥ 12 tháng** | **30 phút** | **2,5 giờ** |
 - Không truyền được: nhỏ giọt dạ dày Oresol 20 mL/kg/giờ × 6 giờ.
 ## Kẽm – cho ăn – kháng sinh
-- **Kẽm 10–14 ngày**: **< 6 tháng 10 mg; ≥ 6 tháng 20 mg**. WHO 2024 cho phép **5 mg** để bớt ói.
+- **Kẽm 10–14 ngày**: **< 6 tháng 10 mg; ≥ 6 tháng 20 mg**.
+~~ Phác đồ mới: WHO 2024 cho phép kẽm liều thấp hơn, **5 mg/ngày**, vẫn 10–14 ngày, để trẻ bớt ói. Đề của trường: theo liều của sách.
 - **Tiếp tục bú mẹ, ăn bình thường**; tránh nước ngọt, nước trái cây công nghiệp.
 - **Kháng sinh chỉ khi**: **phân máu, tả nặng, nhiễm trùng nặng**. **Không loperamide**. Probiotic (S. boulardii) có thể thêm.
 - **Oresol pha đúng một gói – đúng lượng nước**: đặc gây **tăng natri**, loãng gây hạ natri, co giật.

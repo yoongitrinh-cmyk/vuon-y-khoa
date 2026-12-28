@@ -210,6 +210,7 @@ Bé sơ sinh đủ tháng 12 giờ tuổi khỏe, chấm xuất huyết khắp n
 #GROUP huyethoc
 #TITLE Hội chứng thực bào máu (HLH)
 #PNT Nhi khoa PNT tập 2, bài 55 (tr. 186–197)
+#HD Tiêu chuẩn HLH-2024 (Histiocyte Society, Blood 2024)
 == OVERVIEW
 ## Hệ miễn dịch quên cách dừng
 - Tế bào T và đại thực bào hoạt hóa mất kiểm soát → **bão cytokine** → sốt, gan lách to, giảm tế bào máu, suy đa cơ quan. Không điều trị thì tử vong rất cao.
@@ -233,6 +234,10 @@ Bé sơ sinh đủ tháng 12 giờ tuổi khỏe, chấm xuất huyết khắp n
 - Hỗ trợ: truyền máu, tiểu cầu, fibrinogen; phòng nấm, Pneumocystis.
 >> "Sốt – lách – hai dòng tụt – **mỡ lên, fibrin xuống** – ferritin nghìn."
 !! Trẻ "nhiễm trùng huyết" sốt mãi dù kháng sinh mạnh, tế bào máu tụt dần: **thử ferritin**.
+## Phác đồ mới: tiêu chuẩn HLH-2024 (Histiocyte Society 2024)
+- **Bỏ hoạt tính tế bào NK**, còn 7 tiêu chuẩn; chẩn đoán khi đủ **≥ 5/7**, hoặc có bằng chứng gen, hoặc xét nghiệm độc tế bào bất thường.
+- Bảy tiêu chuẩn: sốt, lách to, giảm ≥ 2 dòng, triglyceride cao và/hoặc fibrinogen thấp, thực bào máu, ferritin ≥ 500, sCD25 ≥ 2.400. Các ngưỡng số không đổi.
+- Đề của trường hỏi HLH-2004 thì vẫn là **≥ 5/8**.
 == CORE
 - Bão cytokine: sốt, **lách to, giảm ≥ 2 dòng**.
 - **Ferritin rất cao**, triglyceride cao, **fibrinogen thấp**.

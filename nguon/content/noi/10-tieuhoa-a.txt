@@ -4,6 +4,7 @@
 #PNT Điều trị Nội khoa, bài 21 (tr. 412–424); Triệu chứng & Bệnh học Tập 2, bài 38 (tr. 42–47)
 #FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 363–366
 #YDS Chẩn đoán bệnh Nội khoa 2023, bài 11 (tr. 213–224)
+#HD Quyết định 1740/QĐ-BYT ngày 16/6/2026 (đọc bản gốc); WHO 2024, hướng dẫn viêm gan B mạn (tóm tắt: PMC11462912); AASLD/IDSA 2025 (doi 10.1097/HEP.0000000000001549)
 == OVERVIEW
 ## Tổng quan 5 virus
 | Virus | Đường lây | Mạn tính | Điểm nhớ |
@@ -45,6 +46,23 @@
 | **Thiếu máu gan** | Sau sốc; men gan > 1.000 rồi **tụt nhanh trong 7–10 ngày** |
 - ALT bình thường thật ra thấp hơn 40: nam khoảng 29–33, nữ 19–25 U/L.
 - Nhiễm HBV từ nhỏ thì phần lớn thành mạn, nhiễm khi trưởng thành thì phần lớn tự khỏi: vì vậy phải tiêm ngừa ngay sau sinh.
+## Phác đồ mới: điều trị viêm gan B sớm và rộng hơn (WHO 2024, AASLD/IDSA 2025)
+- WHO 2024 điều trị khi có **một trong ba**:
+| Ai | Có cần nhìn HBV DNA, ALT không |
+| Xơ hóa đáng kể: **APRI > 0,5** hoặc đo độ cứng gan **> 7 kPa** | Không |
+| **HBV DNA > 2.000 IU/mL + ALT trên giới hạn trên** | Có, và **không phân biệt HBeAg** (sách: HBeAg (+) phải > 20.000) |
+| Đồng nhiễm HIV, HCV, HDV; gia đình có ung thư gan hoặc xơ gan; ức chế miễn dịch; đái tháo đường, gan nhiễm mỡ do chuyển hóa; bệnh ngoài gan | Không |
+- **AASLD/IDSA 2025**: người ở “vùng xám” (HBeAg âm, chưa xơ gan, DNA và ALT không khớp giai đoạn nào) có thể điều trị sau khi bàn với người bệnh, nhất là > 40 tuổi, nam, tiểu cầu thấp.
+- Thai kỳ HBV DNA > 200.000 IU/mL: tenofovir từ **tuần 28**, giống sách.
+## Phác đồ mới: ai cần điều trị viêm gan B ở Việt Nam (Bộ Y tế 6/2026)
+- Từ 12 tuổi trở lên, điều trị khi có **một trong ba**:
+- - **xơ hóa ≥ F2** (APRI > 0,5 hoặc FibroScan > 7 kPa) hoặc xơ gan, bất kể HBV DNA và ALT;
+- - **HBV DNA > 2.000 IU/mL và ALT trên giới hạn trên**;
+- - HBV DNA phát hiện được kèm một yếu tố: đồng nhiễm HIV, HCV, HDV; đái tháo đường; gan nhiễm mỡ; suy giảm miễn dịch; biểu hiện ngoài gan; gia đình có xơ gan, ung thư gan.
+| Thuốc | Liều mỗi ngày |
+| TDF | 300 mg |
+| TAF | 25 mg |
+| Entecavir | 0,5 mg; **1 mg** nếu xơ gan mất bù hoặc từng dùng lamivudine; **không dùng khi có thai** |
 == CORE
 - Anti-HBs (+) đơn độc = tiêm ngừa. Anti-HBs (+) + anti-HBc (+) = từng nhiễm.
 - Chỉ có anti-HBc IgM (+) = giai đoạn cửa sổ.
@@ -135,6 +153,7 @@ Nam 47 tuổi, viêm gan B mạn, tự ngưng tenofovir 3 tháng. Vàng da, ALT 
 #PNT Điều trị Nội khoa, bài 21 (tr. 412–424); Triệu chứng & Bệnh học Tập 2, bài 48 (tr. 184–206)
 #FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 367–378
 #YDS Điều trị bệnh Nội khoa 2023, bài 10 và bài 13 (chọc dò dịch báng, tr. 237–245); Chẩn đoán bệnh Nội khoa 2023, bài 12
+#HD Baveno VII 2022, đồng thuận về tăng áp lực tĩnh mạch cửa (J Hepatol 2022; PMC11090185)
 == OVERVIEW
 ## Chẩn đoán
 - Nguyên nhân: **HBV, HCV, rượu**, gan nhiễm mỡ do chuyển hóa (MASLD), tự miễn, Wilson, nhiễm sắt.
@@ -157,9 +176,9 @@ Nam 47 tuổi, viêm gan B mạn, tự ngưng tenofovir 3 tháng. Vàng da, ALT 
 - Sốt, đau bụng, bệnh não gan, hoặc **không triệu chứng**. ==Bạch cầu đa nhân dịch báng ≥ 250/mm³== → điều trị ngay.
 - **Cefotaxime 2 g × 3 hoặc ceftriaxone 2 g/ngày, 5–7 ngày + albumin** (1,5 g/kg ngày 1, 1 g/kg ngày 3) khi creatinine > 1, BUN > 30 hoặc bilirubin > 4.
 - Nghi thứ phát (thủng): protein > 1 g/dL, glucose < 50, LDH cao hơn máu, nhiều loại vi khuẩn → CT, mổ.
-- Dự phòng: từng bị (norfloxacin), xuất huyết (ceftriaxone 7 ngày), protein báng < 1,5 kèm suy thận/gan nặng.
+- Dự phòng: từng bị (norfloxacin 400 mg/ngày hoặc ciprofloxacin 500 mg/ngày), xuất huyết (ceftriaxone 7 ngày), protein báng < 1,5 kèm suy thận/gan nặng.
 ## Bệnh não gan
-- Tìm yếu tố thúc đẩy: **xuất huyết, nhiễm trùng, táo bón, hạ kali, kiềm, an thần**. **Lactulose** (2–3 lần phân mềm/ngày) ± **rifaximin**. Không hạn chế đạm (1,2–1,5 g/kg).
+- Tìm yếu tố thúc đẩy: **xuất huyết, nhiễm trùng, táo bón, hạ kali, kiềm, an thần**. **Lactulose** (2–3 lần phân mềm/ngày) ± **rifaximin** (sách PNT: 400 mg × 3). Không hạn chế đạm (1,2–1,5 g/kg).
 ## Giãn tĩnh mạch thực quản
 - Chưa chảy, giãn vừa–lớn: **carvedilol/propranolol** hoặc thắt. Đang chảy: xem bài Xuất huyết tiêu hóa. Sau chảy: **thắt + chẹn beta**.
 ## Hội chứng gan thận
@@ -178,7 +197,13 @@ Nam 47 tuổi, viêm gan B mạn, tự ngưng tenofovir 3 tháng. Vàng da, ALT 
 | Độ 2 | Thờ ơ, mất định hướng **thời gian**, **run vẫy** |
 | Độ 3 | Lơ mơ, mất định hướng **không gian**, còn đáp ứng |
 | Độ 4 | Hôn mê |
-- Lactulose 48 giờ không tỉnh: thêm **rifaximin 550 mg × 2**.
+- Lactulose 48 giờ không tỉnh: thêm **rifaximin 550 mg × 2** (sách PNT ghi 400 mg × 3, tổng liều gần như nhau).
+## Phác đồ mới: chẹn beta để ngừa mất bù (Baveno VII 2022)
+- Trước đây chẹn beta chỉ để ngừa vỡ giãn tĩnh mạch. Nay cân nhắc cho người xơ gan còn bù **đã có tăng áp cửa đáng kể**, để **ngừa báng, vàng da, bệnh não gan**.
+- **Carvedilol là chẹn beta ưu tiên** khi xơ gan còn bù.
+- Có báng: giảm liều hoặc ngưng khi **huyết áp tâm thu < 90** hoặc có hội chứng gan thận.
+- Có báng mà tĩnh mạch giãn lớn, có dấu đỏ hoặc Child C: ưu tiên **chẹn beta hơn thắt** để ngừa chảy lần đầu.
+- **TIPS** nên cân nhắc khi phải tháo báng lượng lớn **≥ 3 lần trong 1 năm**.
 == CORE
 - SAAG ≥ 1,1: tăng áp cửa.
 - **PMN ≥ 250** = viêm phúc mạc tự phát → ceftriaxone + albumin.
@@ -269,6 +294,7 @@ Nam 49 tuổi, xơ gan HBV, Child-Pugh C 11 điểm, MELD-Na 27. Vừa hồi ph�
 #PNT Điều trị Nội khoa, bài 22 (tr. 425–446); Triệu chứng & Bệnh học Tập 2, bài 41 (tr. 70–83)
 #FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 313–318
 #YDS Điều trị bệnh Nội khoa 2023, bài 12 (tr. 222–236)
+#HD Baveno VII 2022, đồng thuận về tăng áp lực tĩnh mạch cửa (J Hepatol 2022; PMC11090185)
 == OVERVIEW
 ## Định vị
 | | Trên (trước góc Treitz) | Dưới |
@@ -296,7 +322,7 @@ Nam 49 tuổi, xơ gan HBV, Child-Pugh C 11 điểm, MELD-Na 27. Vừa hồi ph�
 - Chảy lại: soi lần 2 → thất bại: thuyên tắc mạch qua catheter hoặc mổ. Sau ổn: tìm **H. pylori**, ngưng NSAID.
 - Aspirin dự phòng thứ phát: dùng lại trong 1–7 ngày + PPI.
 ## Do giãn tĩnh mạch thực quản
-- **Thuốc co mạch tạng ngay khi nghi ngờ** (terlipressin 2 mg/4 giờ, octreotide 50 µg rồi 50 µg/giờ) 2–5 ngày.
+- **Thuốc co mạch tạng ngay khi nghi ngờ** (terlipressin 2 mg mỗi 4 giờ trong 48 giờ đầu rồi 1 mg mỗi 4 giờ; hoặc octreotide 50 µg rồi 50 µg/giờ), **3–5 ngày**.
 - **Ceftriaxone 1 g/ngày tối đa 7 ngày** (giảm nhiễm khuẩn, giảm tử vong). Truyền máu **hạn chế** (Hb 7–8).
 - **Nội soi thắt tĩnh mạch trong 12 giờ**. Child C 10–13 hoặc B > 7 còn chảy: **TIPS sớm trong 72 giờ**. Kháng trị: bóng Sengstaken ≤ 24 giờ làm cầu nối.
 - Sau đó: thắt lặp lại + chẹn beta không chọn lọc; lactulose ngừa bệnh não gan.
@@ -313,6 +339,13 @@ Nam 49 tuổi, xơ gan HBV, Child-Pugh C 11 điểm, MELD-Na 27. Vừa hồi ph�
 | Propranolol | 10–20 mg × 2 | 320 mg (có báng: 160 mg) | Mạch 55–60, tâm thu ≥ 90 |
 | **Carvedilol** | 6,25 mg/ngày | 12,5 mg/ngày | Tâm thu ≥ 90 |
 - **Mổ khi**: kèm thủng, hoặc chảy lại có sốc mà nội soi và thuyên tắc đều thất bại.
+## Phác đồ mới: vỡ giãn tĩnh mạch thực quản (Baveno VII 2022)
+| | Sách PNT | Baveno VII |
+| Thuốc co mạch tạng | 3–5 ngày | **2–5 ngày** |
+| Truyền hồng cầu | Giữ Hb 7–9 g/dL | Hạn chế, giữ Hb **7–8 g/dL** |
+| Đặt nội khí quản trước soi | Khi có bệnh não gan | Lơ mơ **hoặc đang nôn máu**; **rút ống sớm** ngay sau soi |
+- **TIPS sớm trong 72 giờ** (tốt nhất 24 giờ) khi: Child C dưới 14 điểm, hoặc Child B trên 7 điểm còn chảy lúc soi, hoặc áp lực tĩnh mạch cửa (HVPG) > 20 mmHg.
+- Theo dõi **natri máu** khi dùng terlipressin.
 == CORE
 - Hồi sức trước, nội soi sau.
 - Nôn máu/phân đen + BUN tăng = trên. Tiêu máu đỏ + sốc = vẫn nghĩ trên.
@@ -396,6 +429,7 @@ Nữ 58 tuổi, Hb 9,1 MCV 70, đôi khi có máu dính giấy sau đi cầu, đ
 #PNT Điều trị Nội khoa, bài 23 (tr. 447–454); Triệu chứng & Bệnh học Tập 2, bài 42 (tr. 84–94)
 #FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 382–386
 #YDS Điều trị bệnh Nội khoa 2023, bài 11 (tr. 210–221)
+#HD ACG 2024, hướng dẫn viêm tụy cấp (American College of Gastroenterology); thử nghiệm WATERFALL 2022 (N Engl J Med)
 == OVERVIEW
 ## Nguyên nhân
 - **Sỏi mật** (hay gặp nhất) và **rượu**; **triglyceride > 1.000 mg/dL**; tăng canxi, sau ERCP, thuốc (azathioprine, valproate, GLP-1 RA hiếm), chấn thương, u tụy, tự miễn, di truyền.
@@ -413,10 +447,10 @@ Nữ 58 tuổi, Hb 9,1 MCV 70, đôi khi có máu dính giấy sau đi cầu, đ
 | **Nặng** | **Kéo dài > 48 giờ** | ± |
 - Dự đoán nặng: **BISAP ≥ 3** (BUN > 25, tri giác giảm, SIRS, tuổi > 60, tràn dịch màng phổi); **Hct ≥ 44% không giảm sau 24 giờ**; CRP > 150 mg/L sau 48 giờ; BUN tăng.
 ## Điều trị
-- **Ringer lactate**, bù **vừa phải**. Đánh giá lại bằng mạch, nước tiểu ≥ 0,5 mL/kg/giờ, Hct, BUN. Truyền quá nhiều gây phù phổi, hội chứng khoang bụng. Tăng canxi máu: NaCl 0,9%.
-| Theo | Lúc đầu | Sau đó |
-| **WATERFALL 2022, ACG 2024** | **10 mL/kg** một lần, chỉ khi thiếu dịch | **1,5 mL/kg/giờ** |
-| **Sách Nội PNT** | **5–10 mL/kg** trong giờ đầu | Giảm dần theo đáp ứng, khoảng 2.500–4.000 mL trong 24 giờ đầu |
+- **Ringer lactate**, bù theo đáp ứng. Đánh giá lại bằng mạch, nước tiểu ≥ 0,5 mL/kg/giờ, Hct, BUN. Truyền quá nhiều gây phù phổi, hội chứng khoang bụng. Tăng canxi máu: NaCl 0,9%.
+| Sách Nội PNT | Lúc đầu | Sau đó |
+| Đa số | **5–10 mL/kg** trong giờ đầu | Giảm dần theo đáp ứng, khoảng 2.500–4.000 mL trong 24 giờ đầu |
+| Ca nặng, thiếu dịch nhiều | 20 mL/kg trong 60–90 phút | 250–300 mL/giờ trong 48 giờ; mức này hướng dẫn mới **không còn khuyên** |
 - **Giảm đau** đủ mạnh (opioid an toàn).
 - **Ăn sớm qua miệng trong 24 giờ** nếu dung nạp; không được thì **nuôi qua sonde dạ dày/hỗng tràng**; tránh dinh dưỡng tĩnh mạch.
 - ==Không dùng kháng sinh dự phòng==, kể cả viêm tụy hoại tử vô trùng. Kháng sinh (**carbapenem**) khi hoại tử nhiễm trùng (khí trong ổ hoại tử, sốt sau ngày 7–10).
@@ -429,17 +463,23 @@ Nữ 58 tuổi, Hb 9,1 MCV 70, đôi khi có máu dính giấy sau đi cầu, đ
 ## Biến chứng
 - Sớm: sốc, ARDS, AKI, hạ canxi. Tụ dịch cấp → **nang giả tụy sau ≥ 4 tuần** (có vỏ); can thiệp khi có triệu chứng hoặc nhiễm trùng. Muộn: viêm tụy mạn, đái tháo đường.
 >> "**Đau + Lipase ×3 + Hình ảnh: 2 trong 3.**" Nguyên nhân: "**Sỏi – Rượu – Mỡ – Canxi**".
-~~ PNT theo dõi Hct, BUN, CRP như First Aid. PNT vẫn ghi octreotide và meperidine; các hướng dẫn mới (AGA 2018, WATERFALL 2022) không khuyến cáo octreotide thường quy và ưu tiên bù dịch vừa phải.
+~~ PNT theo dõi Hct, BUN, CRP như First Aid. PNT vẫn ghi octreotide và meperidine.
 ## Mới: đích bù dịch và viêm tụy do mỡ máu (Y Dược TP.HCM 2023)
 - **Đủ dịch khi**: mạch < 120, huyết áp trung bình 65–85, nước tiểu > 0,5 mL/kg/giờ, Hct 35–44%, BUN giảm. Đánh giá lại nhiều lần trong **6 giờ đầu**; bù dịch có ích nhất trong 12–24 giờ đầu.
 - **Triglyceride cao**: insulin truyền **0,1–0,3 đơn vị/kg/giờ**, đường huyết 150–200 thì thêm glucose 5%, coi chừng hạ kali; đo triglyceride mỗi 12 giờ. Lọc huyết tương khi kèm suy tạng, hạ canxi hoặc toan lactic.
 - **Hoại tử**: khoảng 1/3 thành nhiễm trùng, thường **sau 10 ngày**; hoại tử rộng hay hẹp không đoán được có nhiễm hay không.
 - Viêm tụy nặng hay kèm **huyết khối tĩnh mạch lách, tĩnh mạch cửa**: thấy giãn tĩnh mạch phình vị thì nghĩ tới.
+## Phác đồ mới: bù dịch vừa phải (ACG 2024, WATERFALL 2022)
+| | Sách PNT | Phác đồ mới |
+| Lúc đầu | 5–10 mL/kg giờ đầu; ca nặng 20 mL/kg | **10 mL/kg** một lần, **chỉ khi thiếu dịch** |
+| Sau đó | Khoảng 2.500–4.000 mL trong 24 giờ đầu | **1,5 mL/kg/giờ**, xem lại nhiều lần |
+- **Vì sao đổi**: trong WATERFALL, bù dịch ồ ạt làm **quá tải dịch nhiều hơn** mà bệnh không nhẹ đi.
+- **Octreotide không dùng thường quy**, kháng sinh dự phòng cũng không.
 == CORE
 - 2/3: đau, lipase > 3 lần, hình ảnh. Không cần CT nếu đủ hai cái đầu.
 - Siêu âm bụng cho tất cả. ALT > 150: sỏi mật.
 - Nặng: BISAP ≥ 3, suy tạng > 48 giờ, Hct ≥ 44 không giảm.
-- **Ringer lactate vừa phải, giảm đau, ăn sớm**.
+- **Ringer lactate, giảm đau, ăn sớm**. Dịch theo đáp ứng, tránh truyền ồ ạt.
 - Không kháng sinh dự phòng. Nhiễm trùng hoại tử: carbapenem, dẫn lưu trước.
 - ERCP khẩn chỉ khi có viêm đường mật.
 - Sỏi mật nhẹ: cắt túi mật cùng đợt.

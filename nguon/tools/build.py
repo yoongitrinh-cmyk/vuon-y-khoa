@@ -75,6 +75,7 @@ def mon_a(m, expect):
              "overview": blocks_a(buf["OVERVIEW"], w + "/tổng quan"), "core": blocks_a(buf["CORE"], w + "/80-20")}
         if cur.get("yds"): L["moi"] = 1
         if ("## Mới: " in "\n".join(buf["OVERVIEW"])) != bool(cur.get("yds")): errs.append(f"{w}: phần Mới phải đi cùng dòng #YDS")
+        phac_do(L, cur.get("hd"))
         if not L["overview"] or not L["core"]: errs.append(f"{w}: thiếu tổng quan hoặc 80/20")
         lessons.append(L); q, n = None, Counter()
         def endq():
@@ -109,7 +110,7 @@ def mon_a(m, expect):
         cur, sec, buf = None, None, defaultdict(list)
         for ln in rd(f).split("\n"):
             if ln.startswith("#ID "): flush(cur, buf); cur, sec, buf = {"id": ln[4:].strip()}, None, defaultdict(list)
-            elif re.match(r"#(GROUP|TITLE|PNT|FA|YDS) ", ln): k, v = ln[1:].split(" ", 1); cur[k.lower()] = v.strip()
+            elif re.match(r"#(GROUP|TITLE|PNT|FA|YDS|HD) ", ln): k, v = ln[1:].split(" ", 1); cur[k.lower()] = v.strip()
             elif ln.startswith("== ") and ln[3:].strip() in ("OVERVIEW", "CORE", "Q"): sec = ln[3:].strip()
             elif ln.strip():
                 if not sec: errs.append(f"{f}: ngoài mục: {ln[:50]}")
@@ -173,6 +174,14 @@ SAN_SHORT = {1: "Tuổi dậy thì", 2: "Giáo dục giới tính", 3: "Mãn kin
 def cells(l):
     l = l.strip(); l = l[1:] if l.startswith("|") else l; l = l[:-1] if l.endswith("|") else l
     return [c.strip() for c in l.split("|")]
+def phac_do(L, hd):
+    """phác đồ mới hơn sách trường: mục "## Phác đồ mới: chủ đề (nguồn, năm)" đi cùng dòng nguồn (#HD, môn Sản là hd:), hoặc một ý "~~ Phác đồ mới: …". Luôn phải ghi năm."""
+    pd = [b for b in L["overview"] if b["t"] in ("h", "cmp") and b["x"].startswith("Phác đồ mới: ")]
+    if pd: L["hd"] = 1
+    if hd: L["src"].append("Phần “Phác đồ mới” trong bài: " + hd)
+    if any(b["t"] == "h" for b in pd) != bool(hd): errs.append(f"{L['id']}: đề mục Phác đồ mới phải đi cùng dòng nguồn #HD")
+    for b in pd:
+        if not re.search(r"\(.*\b20(1[89]|[2-9]\d)\b.*\)$" if b["t"] == "h" else r"\b20(1[89]|[2-9]\d)\b", b["x"]): errs.append(f"{L['id']}: phác đồ mới thiếu nguồn và năm: {b['x'][:60]}")
 def blocks_b(lines, w):
     out = []; i = 0
     def grab(ok, cut):
@@ -242,6 +251,7 @@ def mon_san():
         if S["trap"]: core.append({"t": "trap", "x": pair("trap", " => ")})
         lessons.append({"id": w, "m": "san", "group": SAN_GROUP[int(d["part"])], "title": d["title"], "short": SAN_SHORT.get(n, d["title"]), "lead": d["lead"], "src": [d["src"]],
                         "overview": blocks_b(S["learn"], w), "ask": pair("ask", "::"), "note": [re.sub(r"^- ", "", x).strip() for x in S["note"] if x.strip()], "core": core})
+        phac_do(lessons[-1], d.get("hd"))
         questions += quiz_b("\n".join(S["quiz"]), w, "#[3-5]", "p")
         de = f"{ROOT}/content/san/de/{n:02d}.txt"
         if os.path.exists(de): questions += quiz_b(rd(de), w, "#[34][tc]", "e", plan.get(str(n), []))

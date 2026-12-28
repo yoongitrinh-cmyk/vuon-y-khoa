@@ -101,6 +101,7 @@ Bé sơ sinh 3 kg cần thay máu một thể tích gấp đôi. Lượng máu c
 #GROUP huyethoc
 #TITLE Hội chứng thiếu máu ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 48 (tr. 82–92)
+#HD WHO 3/2024, ngưỡng hemoglobin chẩn đoán thiếu máu
 == OVERVIEW
 ## Khi nào gọi là thiếu máu?
 | Tuổi | Hb dưới (g/dL) |
@@ -132,6 +133,12 @@ Bé sơ sinh 3 kg cần thay máu một thể tích gấp đôi. Lượng máu c
 - Lấy máu làm xét nghiệm **trước** khi truyền.
 >> "**Nhỏ – sắt; to – B12; vừa – đếm hồng cầu lưới**."
 !! Trẻ xanh từ từ thường trông **khỏe** dù Hb rất thấp: đừng truyền ồ ạt.
+## Phác đồ mới: ngưỡng thiếu máu ở trẻ nhỏ (WHO 2024)
+| Tuổi | Sách PNT | WHO 2024 |
+| **6–23 tháng** | < 11 g/dL | **< 10,5 g/dL** |
+| 24–59 tháng | < 11 | < 11 |
+| 5–11 tuổi | < 11,5 | < 11,5 |
+| 12–14 tuổi | < 12 | < 12 |
 == CORE
 - 6 tháng – 5 tuổi: Hb **< 11**.
 - MCV rồi **hồng cầu lưới**.

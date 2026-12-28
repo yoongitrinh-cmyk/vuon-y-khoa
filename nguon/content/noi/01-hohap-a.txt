@@ -4,6 +4,7 @@
 #PNT Điều trị Nội khoa, bài 1 (tr. 2–31); Triệu chứng & Bệnh học Tập 1, bài 12 (tr. 260–291)
 #FA Step 2 CK 11e, chương Pulmonary, PDF tr. 882–886
 #YDS sách Y Dược TP.HCM: Điều trị bệnh Nội khoa 2023, bài 15, 16 và 20 (dụng cụ hít, tr. 327–341); Chẩn đoán bệnh Nội khoa 2023, bài 8. Báo cáo GOLD 2026 và GOLD 2027
+#HD GOLD 2026 và 2027 (Global Initiative for Chronic Obstructive Lung Disease)
 == OVERVIEW
 ## Bản chất bệnh
 - COPD là tình trạng **tắc nghẽn luồng khí dai dẳng, không hồi phục hoàn toàn**, do viêm mạn đường thở và phá hủy phế nang; nguyên nhân số một là **khói thuốc lá**, kế đến là khói bếp, bụi nghề nghiệp.
@@ -37,7 +38,7 @@
 - **Thở máy không xâm lấn (NIV)** khi pH ≤ 7,35 với PaCO2 ≥ 45 mmHg, khó thở nặng có mệt cơ hô hấp, hoặc giảm oxy dai dẳng. Đặt nội khí quản khi ngưng thở, hôn mê, huyết động không ổn, thất bại NIV.
 >> Nhớ nhóm bằng chữ cái: **A** = Ăn nhẹ (1 thuốc), **B** = Bộ đôi (LABA + LAMA), **E** = Exacerbation (bộ đôi, xét thêm ICS).
 ~~ First Aid (2023) ghi chỉ có **oxy và cai thuốc lá** cải thiện sống còn. PNT theo GOLD 2023 thêm: bộ ba LABA + LAMA + ICS, phục hồi chức năng hô hấp, NIV và phẫu thuật giảm thể tích phổi ở bệnh nhân chọn lọc. Thi ở trường thì theo PNT.
-## Mới: nhóm A – B – E đổi từ GOLD 2026
+## Phác đồ mới: nhóm A – B – E (GOLD 2026–2027)
 | Nhóm | GOLD 2023 (giáo trình trường) | GOLD 2026 và 2027 |
 | A, B | 0–1 đợt cấp trung bình, không nhập viện | **Không có** đợt cấp trung bình hay nặng nào trong 12 tháng |
 | **E** | ≥ 2 đợt trung bình hoặc ≥ 1 đợt nhập viện | **≥ 1 đợt cấp trung bình hoặc nặng** |
@@ -46,7 +47,7 @@
 - **Vì sao đổi**: chỉ 1 đợt cấp cũng đã làm tăng nguy cơ bị đợt tiếp theo.
 - **Đi thi**: đề của trường chấm theo GOLD 2023. Đề ghi rõ GOLD 2026 trở đi thì người có đúng 1 đợt cấp trung bình là nhóm E.
 - Đã dùng đủ bộ ba LABA + LAMA + ICS mà còn đợt cấp, ái toan ≥ 300: xét thuốc sinh học (**dupilumab**, **mepolizumab**).
-## Mới: xếp độ nặng đợt cấp
+## Phác đồ mới: xếp độ nặng đợt cấp (đồng thuận Rome, GOLD 2026)
 - **Cách cũ (GOLD 2023)**: nhìn lại xem đợt đó đã phải dùng gì.
 | Mức | Cần gì |
 | Nhẹ | Chỉ thuốc giãn phế quản tác dụng ngắn |
@@ -156,6 +157,7 @@ Bệnh nhân nữ 72 tuổi, COPD GOLD 4, nhập viện vì đợt cấp, đã d
 #PNT Điều trị Nội khoa, bài 2 (tr. 32–45); Triệu chứng & Bệnh học Tập 1, bài 9 (tr. 212–229)
 #FA Step 2 CK 11e, chương Pulmonary, PDF tr. 878–881
 #YDS Điều trị bệnh Nội khoa 2023, bài 16 và 20; Chẩn đoán bệnh Nội khoa 2023, bài 8
+#HD GINA 2026 (Global Initiative for Asthma), bản đầy đủ
 == OVERVIEW
 ## Bản chất bệnh
 - Viêm mạn đường thở, tăng đáp ứng phế quản gây **tắc nghẽn hồi phục, thay đổi theo thời gian**: khò khè, khó thở, nặng ngực, ho; thường nặng về **đêm và gần sáng**.
@@ -182,12 +184,15 @@ Bệnh nhân nữ 72 tuổi, COPD GOLD 4, nhập viện vì đợt cấp, đã d
 | SpO2 khí trời | 90–95% | < 90% | Rất thấp |
 | PEF | > 50% | ≤ 50% | Không đo được |
 | Phổi | Khò khè | Khò khè lan tỏa | **Phổi câm** |
-- Xử trí: oxy đích **SpO2 93–95%** (thai kỳ, bệnh tim: ≥ 95%); **SABA lặp lại mỗi 20 phút trong giờ đầu**; **corticoid toàn thân sớm trong giờ đầu** (prednisone 40–50 mg/ngày, 5–7 ngày); cơn nặng thêm **ipratropium**.
+- Xử trí: oxy đích **SpO2 93–95%** (thai kỳ, bệnh tim: ≥ 95%); **SABA lặp lại mỗi 20 phút trong giờ đầu**; **corticoid toàn thân sớm trong giờ đầu** (bảng dưới); cơn nặng thêm **ipratropium**.
+| Corticoid theo sách PNT | Liều | Số ngày |
+| Cơn nhẹ – trung bình | Prednisone uống 40–50 mg/ngày | **3–5 ngày** |
+| Cơn nặng | Methylprednisolone 40 mg tĩnh mạch (hoặc hydrocortisone 200 mg) | **5–7 ngày** |
 - **Magnesium sulfate 2 g truyền tĩnh mạch trong 20 phút** khi cơn nặng không đáp ứng.
 - Epinephrine tiêm bắp chỉ khi có phản vệ, phù mạch; kháng sinh chỉ khi có bằng chứng nhiễm khuẩn.
 - Phổi câm, lơ mơ, PaCO2 tăng: đặt nội khí quản, chuyển hồi sức.
 ## Xuất viện
-- Bắt đầu hoặc tăng ICS, prednisone đủ 5–7 ngày, kế hoạch hành động, dạy hít, hẹn tái khám trong vòng 1 tuần.
+- Bắt đầu hoặc tăng ICS, uống corticoid cho đủ ngày (nhẹ – trung bình 3–5 ngày, nặng 5–7 ngày), kế hoạch hành động, dạy hít, hẹn tái khám trong vòng 1 tuần.
 >> Khí máu trong cơn hen: ban đầu **PaCO2 giảm** (kiềm hô hấp). PaCO2 "bình thường" ở người thở 34 lần/phút = **sắp kiệt sức**.
 ~~ PNT và First Aid thống nhất: ICS cho mọi mức độ hen, SABA + ipratropium + magnesium trong cơn nặng. PNT nhắc aminophylline và terbutaline tiêm dưới da như lựa chọn thận trọng; First Aid không dùng thường quy.
 ## Mới: bảng liều ICS và lưu ý theo GINA 2022
@@ -205,6 +210,14 @@ Bệnh nhân nữ 72 tuổi, COPD GOLD 4, nhập viện vì đợt cấp, đã d
 | IV | Ngừng tuần hoàn, ngừng hô hấp |
 - ==Từ độ II trở lên: adrenaline tiêm bắp ngay==, người lớn **0,5–1 mg**, nhắc lại mỗi **3–5 phút** tới khi mạch, huyết áp ổn. Không đợi corticoid hay kháng histamine.
 - Tiêm bắp 2–3 lần vẫn tụt: bù nhanh NaCl 0,9% 1–2 L và chuyển adrenaline tĩnh mạch. Theo dõi ít nhất **24 giờ**.
+## Phác đồ mới: cơn hen và thuốc cắt cơn (GINA 2026)
+| | Sách PNT | GINA 2026 |
+| Oxy trong cơn | Đích 93–95% | Chỉ cho khi SpO2 **< 92%**, không để quá 95% |
+| Corticoid uống trong cơn, người lớn | Nhẹ – trung bình 3–5 ngày, nặng 5–7 ngày | Prednisolone 40–50 mg mỗi sáng, **5–7 ngày**; cơn nhẹ có thể chưa cần |
+| Corticoid uống ở trẻ em | Xem môn Nhi | 1–2 mg/kg/ngày, tối đa 40 mg, **3–5 ngày** |
+- SABA trong cơn: dùng dè dặt, đánh giá lại sau mỗi lần; liều cao lặp lại nhiều dễ gây **toan lactic**, thở nhanh, tưởng nhầm là hen nặng lên.
+- **Không ai với hen được dùng SABA đơn độc**, kể cả người thưa triệu chứng: dễ có đợt cấp và tăng tử vong.
+- Một bình cho cả ngừa và cắt cơn: budesonide-formoterol 160/4,5 µg, bậc 1–2 hít **1 nhát khi cần**, bậc 3 hít 1 nhát × 1–2 lần/ngày cộng thêm khi cần. Tổng cộng **không quá 12 nhát trong một ngày**.
 == CORE
 - Test giãn phế quản dương tính: **FEV1 tăng ≥ 12% VÀ ≥ 200 mL**.
 - Không dùng SABA đơn độc: **mọi hen phải có ICS**. Bậc 1–2: ICS-formoterol khi cần.

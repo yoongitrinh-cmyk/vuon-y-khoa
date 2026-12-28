@@ -4,6 +4,7 @@
 #PNT Điều trị Nội khoa, bài 24–25 (tr. 455–469); Triệu chứng & Bệnh học Tập 2, bài 47 (tr. 170–183)
 #FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 319–323
 #YDS Điều trị bệnh Nội khoa 2023, bài 9 (tr. 172–192); Chẩn đoán bệnh Nội khoa 2023, bài 13
+#HD ACG 2024, hướng dẫn điều trị H. pylori (American College of Gastroenterology; PubMed 39626064)
 == OVERVIEW
 ## Nguyên nhân và phân biệt
 - **H. pylori** và **NSAID/aspirin** chiếm phần lớn. Hiếm: **Zollinger-Ellison** (gastrinoma: loét nhiều, xa tá tràng, tiêu chảy), Crohn, stress (bỏng – Curling, chấn thương sọ – Cushing).
@@ -21,14 +22,15 @@
 - Trước test: **ngưng PPI 2 tuần, kháng sinh và bismuth 4 tuần**.
 ## Diệt H. pylori (14 ngày)
 | Phác đồ | Thành phần |
-| **4 thuốc có bismuth** (ưu tiên ở Việt Nam do kháng clarithromycin cao) | PPI × 2 + bismuth × 4 + tetracycline 500 × 4 + metronidazole 500 × 3 |
+| **4 thuốc có bismuth** (ưu tiên ở Việt Nam do kháng clarithromycin cao) | PPI × 2 + bismuth 120–240 mg × 4 + tetracycline 500 × 4 + metronidazole 500 × 3 |
 | 4 thuốc đồng thời | PPI + amoxicillin + clarithromycin + metronidazole |
-| Thất bại | Phác đồ có levofloxacin hoặc bismuth, chọn theo kháng sinh đồ |
+| Thay thế (sách PNT, theo VNAGE 2022) | PPI + amoxicillin 1.000 × 2 + levofloxacin 500 × 1 + bismuth |
+| Thất bại | 4 thuốc có bismuth ở trên nếu chưa từng dùng; đã dùng rồi thì chọn theo kháng sinh đồ |
 - **Không dùng PPI + clarithromycin + amoxicillin 3 thuốc** nơi kháng clarithromycin > 15%.
 - Xác nhận diệt trừ **≥ 4 tuần** sau kháng sinh, ở mọi bệnh nhân.
 - Chỉ định diệt trừ: loét, MALT lymphoma, sau cắt ung thư dạ dày sớm, người thân ung thư dạ dày, dùng aspirin/NSAID dài ngày, thiếu máu thiếu sắt không rõ nguyên nhân, xuất huyết giảm tiểu cầu miễn dịch, khó tiêu.
 ## Lành loét và phòng ngừa
-- PPI 4–8 tuần tá tràng, 8–12 tuần dạ dày (PNT ghi dạ dày 12 tuần). Ngưng NSAID, thuốc lá.
+- PPI theo sách PNT: **loét tá tràng 8 tuần, loét dạ dày 12 tuần** (tài liệu khác ghi 4–8 và 8–12 tuần). Ngưng NSAID, thuốc lá.
 - Phải tiếp tục NSAID: **celecoxib + PPI** khi nguy cơ tiêu hóa cao. Từng loét mà cần aspirin: diệt HP + PPI.
 ## Biến chứng
 - **Xuất huyết** (hay gặp nhất; loét mặt sau tá tràng ăn động mạch vị tá). **Thủng**: đau dữ đột ngột, bụng cứng như gỗ, **liềm hơi dưới hoành** → mổ. **Hẹp môn vị**: nôn thức ăn cũ, óc ách lúc đói, **kiềm chuyển hóa hạ clo, hạ kali**. Ung thư (dạ dày).
@@ -48,6 +50,10 @@
 | Khó chịu sau ăn | Đầy bụng, mau no ≥ 3 ngày/tuần | **Prokinetic** (domperidone, itopride, mosapride) |
 - Thứ tự: tìm và diệt **H. pylori** → PPI hoặc prokinetic → sau 8 tuần không đỡ: thuốc điều hòa thần kinh (amitriptyline liều thấp) → trị liệu tâm lý.
 - PPI có đáp ứng thì thử ngưng sau mỗi 6–12 tháng. Có dấu báo động thì phải nội soi trước khi gọi là "chức năng".
+## Phác đồ mới: diệt H. pylori (ACG 2024)
+- Chọn đầu, **14 ngày**: **4 thuốc có bismuth** liều đủ, gồm PPI × 2 + bismuth × 4 + **tetracycline 500 mg × 4** + metronidazole 500 mg × 3–4. Giống lựa chọn ưu tiên của sách.
+- Thay thế: 3 thuốc có **rifabutin**, hoặc **vonoprazan + amoxicillin** liều cao.
+- ==Không dùng clarithromycin khi chưa có kháng sinh đồ==. Phác đồ “4 thuốc đồng thời” trong bảng trên có clarithromycin nên nay ít được chọn.
 == CORE
 - Tá tràng: đau khi đói, giảm khi ăn. Dạ dày: ngược lại, **phải sinh thiết**.
 - Dấu báo động hoặc > 35–40 tuổi (VN): nội soi.
@@ -250,6 +256,7 @@ Thai phụ 26 tuổi, thai 20 tuần, ợ nóng tăng sau khi thay đổi lối 
 #TITLE Viêm dạ dày – ruột cấp và tiêu chảy cấp
 #PNT Điều trị Nội khoa, bài 27 (tr. 480–488)
 #FA Step 2 CK 11e, chương Gastrointestinal, PDF tr. 324–332
+#HD IDSA/SHEA 2021, cập nhật điều trị C. difficile (PubMed 34492699)
 == OVERVIEW
 ## Định nghĩa và phân loại
 - Tiêu chảy: ≥ 3 lần phân lỏng/ngày. **Cấp < 14 ngày**, kéo dài 14–30 ngày, mạn > 4 tuần. Đa số do **virus**, tự khỏi.
@@ -278,10 +285,17 @@ Thai phụ 26 tuổi, thai 20 tuần, ợ nóng tăng sau khi thay đổi lối 
 - Kháng sinh kinh nghiệm chỉ khi: sốt cao + lỵ, nặng, suy giảm miễn dịch: **azithromycin** (Campylobacter ở châu Á kháng quinolone), ciprofloxacin.
 - ==EHEC: không kháng sinh, không loperamide== (nguy cơ **hội chứng tán huyết ure máu cao**: thiếu máu tán huyết, giảm tiểu cầu, suy thận).
 - Tả: bù dịch + doxycycline/azithromycin.
-- **C. difficile**: phân GDH + độc tố. **Vancomycin uống 125 mg × 4 hoặc fidaxomicin 10 ngày**; tối cấp: vancomycin uống liều cao + metronidazole tĩnh mạch, hội chẩn ngoại. Ngưng kháng sinh gây bệnh, rửa tay **xà phòng**.
+- **C. difficile**: phân GDH + độc tố. **Vancomycin uống 125 mg × 4, 7–10 ngày** (sách PNT; ca nhẹ có thể metronidazole 400 mg × 3, 7–10 ngày); tối cấp: vancomycin uống liều cao + metronidazole tĩnh mạch, hội chẩn ngoại. Ngưng kháng sinh gây bệnh, rửa tay **xà phòng**.
 - Giardia: tinidazole/metronidazole. Amip: metronidazole rồi **paromomycin** diệt bào nang.
 >> "**Nước thì bù, máu thì tìm, O157 thì đừng.**"
 ~~ PNT tập trung cơ chế xâm lấn/độc tố và dùng bạch cầu trong phân; First Aid và IDSA 2017 ưu tiên xét nghiệm PCR phân, và nhấn mạnh azithromycin thay quinolone ở Đông Nam Á.
+## Phác đồ mới: C. difficile (IDSA/SHEA 2021)
+| Thứ tự | Thuốc | Liều, 10 ngày |
+| **Ưu tiên** | **Fidaxomicin** (ít tái phát hơn) | 200 mg × 2 |
+| Thay thế | Vancomycin **uống** | 125 mg × 4 |
+| Khi không có hai thuốc trên và bệnh **không nặng** | Metronidazole uống | 500 mg × 3, 10–14 ngày |
+- Khác sách: sách cho metronidazole ngang hàng vancomycin; nay **metronidazole chỉ là phương án cuối**.
+- Fidaxomicin còn đắt và khó tìm ở Việt Nam, nên vancomycin uống vẫn là lựa chọn thực tế.
 == CORE
 - Virus là nguyên nhân hàng đầu; bù nước là điều trị chính.
 - Phân máu, sốt, mót rặn: đại tràng, xét nghiệm phân.

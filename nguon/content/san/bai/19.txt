@@ -2,6 +2,7 @@ id: 19
 title: Rối loạn đông máu trong thai kỳ
 part: 2
 src: Giáo trình bài 19 · Slide Rối loạn đông máu trong thai kỳ
+hd: RCOG 9/2026 (Royal College of Obstetricians and Gynaecologists, Anh), dự phòng huyết khối trong thai kỳ và hậu sản
 lead: Đọc được bộ xét nghiệm đông máu, phân biệt bốn kiểu giảm tiểu cầu, nhận ra DIC và dự phòng huyết khối.
 %% learn
 ## Ba bước cầm máu
@@ -76,14 +77,15 @@ Giáo trình ghi liều cao của nhóm 50–130 kg là "80 mg/ngày", không n�
 - **ACOG:** chỉ bị một lần, liên quan estrogen, không có bệnh tăng đông thì **liều chuẩn** là đủ trong thai kỳ.
 - **Thử nghiệm Highlow 2022** (1.110 thai phụ từng bị huyết khối): liều cao không giảm tái phát rõ rệt so với liều chuẩn.
 Đề của trường hỏi thì trả lời theo giáo trình. Tái phát nhiều lần, hội chứng kháng phospholipid hay thiếu antithrombin thì thường cần liều cao hơn và có chuyên khoa huyết học cùng theo dõi.
-Bảng ở trên là của giáo trình, chia mức cân nặng giống bản RCOG 2015. **Tháng 9/2026 RCOG (Anh) đã thay bảng dự phòng:**
+Chống chỉ định: tiền sử **HIT**, dị ứng, đang chảy máu. Thận trọng khi suy thận nặng.
+## Phác đồ mới: enoxaparin dự phòng theo cân nặng (RCOG 9/2026)
+Bảng của giáo trình ở mục trên chia mức cân nặng giống bản RCOG 2015. Tháng 9/2026 RCOG (Anh) đã thay bằng bảng này:
 | Cân nặng | Enoxaparin dự phòng, RCOG 9/2026 |
 | Dưới 100 kg | 40 mg/ngày |
 | 100–129 kg | 60 mg/ngày |
 | 130–169 kg | 80 mg/ngày |
 | Từ 170 kg | 0,6 mg/kg/ngày |
 Từ 100 kg trở lên có thể chia làm 2 lần tiêm. Bản mới không đưa ra mức "liều cao". Đề của trường hỏi thì trả lời theo bảng giáo trình.
-Chống chỉ định: tiền sử **HIT**, dị ứng, đang chảy máu. Thận trọng khi suy thận nặng.
 %% core
 - Quý 3, **fibrinogen bình thường 4–6 g/L**; dưới 2 g/L là báo động.
 - aPTT phản ánh đường **nội sinh**, PT phản ánh đường **ngoại sinh**.

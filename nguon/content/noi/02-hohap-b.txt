@@ -4,6 +4,7 @@
 #PNT Điều trị Nội khoa, bài 3 (tr. 46–68); Triệu chứng & Bệnh học Tập 1, bài 8 (tr. 189–211)
 #FA Step 2 CK 11e, chương Pulmonary, PDF tr. 915–919
 #YDS Điều trị bệnh Nội khoa 2023, bài 15 (tr. 259–268); Chẩn đoán bệnh Nội khoa 2023, bài 9
+#HD ATS 2025 (American Thoracic Society), Am J Respir Crit Care Med 2025, doi 10.1164/rccm.202507-1692ST
 == OVERVIEW
 ## Định nghĩa và tác nhân
 - Nhiễm trùng nhu mô phổi mắc **ngoài bệnh viện** hoặc trong 48 giờ đầu nhập viện.
@@ -31,7 +32,7 @@
 | Nguy cơ Pseudomonas | β-lactam chống Pseudomonas (piperacillin-tazobactam, cefepime, ceftazidime, meropenem) + ciprofloxacin/levofloxacin hoặc aminoglycoside |
 | Nguy cơ MRSA | Thêm vancomycin hoặc linezolid |
 - Nguy cơ MRSA/Pseudomonas mạnh nhất: **đã từng phân lập vi khuẩn đó**; nhập viện kèm kháng sinh tĩnh mạch trong 90 ngày.
-- Thời gian: **tối thiểu 5 ngày** và phải ổn định lâm sàng 48–72 giờ; MRSA, Pseudomonas khoảng 7 ngày trở lên.
+- Thời gian: **tối thiểu 5 ngày** và phải ổn định lâm sàng 48–72 giờ; đỡ nhanh sau 2–3 ngày thì dùng 5–7 ngày. MRSA, Pseudomonas từ 7 ngày; Legionella, Chlamydia 2–3 tuần; suy giảm miễn dịch > 14 ngày.
 ## Không đáp ứng sau 72 giờ
 - Nghĩ: sai chẩn đoán (lao, ung thư, thuyên tắc phổi, suy tim), sai kháng sinh, hoặc **biến chứng (tràn mủ màng phổi, áp-xe phổi)**. Chụp lại X-quang, siêu âm/CT ngực.
 ## Phòng ngừa
@@ -50,6 +51,13 @@
 | Không nặng, không nguy cơ MRSA | 1 thuốc: piperacillin-tazobactam, cefepime, levofloxacin hoặc meropenem |
 | Không nặng, có nguy cơ MRSA | 1 thuốc như trên **+ vancomycin hoặc linezolid** |
 | Thở máy, sốc, hoặc dùng kháng sinh tĩnh mạch 90 ngày qua | **2 thuốc kháng Pseudomonas khác nhóm** + vancomycin hoặc linezolid |
+## Phác đồ mới: dùng kháng sinh ngắn hơn (ATS 2025)
+| | Sách PNT | ATS 2025 |
+| Số ngày kháng sinh, đã ổn định, **không nặng** | 5–7 ngày, không dưới 5 | **Dưới 5 ngày, tối thiểu 3 ngày** |
+| Số ngày kháng sinh, viêm phổi **nặng** | Không dưới 5 ngày | Từ 5 ngày trở lên |
+| Corticoid toàn thân | Không thường quy; ca nặng có thể cân nhắc | **Nặng: nên dùng**, trừ khi do cúm. Không nặng: **không dùng** |
+| Hình ảnh | X-quang ngực | Siêu âm phổi thay được, ở nơi có người làm quen |
+- Rút ngắn chỉ khi người bệnh **đã ổn định lâm sàng**. Không áp dụng cho người suy giảm miễn dịch.
 == CORE
 - Chẩn đoán = triệu chứng + **thâm nhiễm mới trên X-quang**.
 - CURB-65: 0–1 về nhà, 2 nhập viện, ≥ 3 nặng.

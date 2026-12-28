@@ -2,6 +2,7 @@ id: 23
 title: Thai trứng
 part: 3
 src: Giáo trình bài 23 · Slide Thai trứng
+hd: FIGO 2025, bệnh nguyên bào nuôi (Int J Gynecol Obstet 2025)
 lead: Nhận ra thai trứng, phân biệt toàn phần với bán phần, hút nạo an toàn và theo dõi β-hCG đến nơi đến chốn.
 %% learn
 ## Thai trứng là gì?
@@ -55,6 +56,12 @@ Chỉnh thiếu máu, huyết áp, cường giáp, điện giải; dự trữ m�
 - Giáo trình thêm: hCG > 20.000 sau 4 tuần, > 500 sau 8 tuần, hoặc còn > 5 sau 6 tháng.
 ### Hóa dự phòng
 Cân nhắc khi **nguy cơ cao** và khó theo dõi: tuổi > 40, hCG > 100.000, nang hoàng tuyến > 6 cm, tử cung lớn hơn tuổi thai nhiều, tái phát. **Methotrexat** 1 mg/kg TB ngày 1-3-5-7 + acid folinic ngày 2-4-6-8; men gan cao: **actinomycin D**.
+## Phác đồ mới: theo dõi hCG ngắn hơn (FIGO 2025)
+| | FIGO 2025 |
+| Thai trứng **bán phần** | hCG về bình thường, **thử lại 1 lần sau 1 tháng** là đủ |
+| Thai trứng **toàn phần** | hCG về bình thường, thử **mỗi tháng trong 6 tháng** (giống giáo trình) |
+| Tiêu chuẩn "hCG còn cao sau 6 tháng" | Không còn dùng để chẩn đoán tân sinh nguyên bào nuôi |
+Đề của trường hỏi thì trả lời theo lịch theo dõi trong giáo trình ở trên.
 %% core
 - Toàn phần **46,XX từ cha**, không phôi, p57 âm, GTN **15–20%**.
 - Bán phần **69,XXX/XXY**, có phôi, p57 dương, GTN 1–5%.

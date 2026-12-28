@@ -3,6 +3,7 @@
 #TITLE Bệnh màng ngoài tim
 #PNT Điều trị Nội khoa, bài 12 (tr. 216–232); Triệu chứng & Bệnh học Tập 1, bài 25 (tr. 594–615)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 107–112
+#HD ESC 2025, hướng dẫn viêm cơ tim và màng ngoài tim (European Society of Cardiology)
 == OVERVIEW
 ## Viêm màng ngoài tim cấp
 - Đa số **vô căn/siêu vi**. Khác: lao (quan trọng ở Việt Nam), ure máu cao, ung thư, sau nhồi máu, lupus, xạ trị.
@@ -12,7 +13,7 @@
 | Soi gương | Không (trừ aVR) | Có |
 | PR | Chênh xuống | Bình thường |
 | T âm | Sau khi ST về đẳng điện | Cùng lúc ST còn chênh |
-- **Điều trị**: **NSAID (ibuprofen 600–800 mg × 3 hoặc aspirin 750–1.000 mg × 3) 1–2 tuần + colchicine 3 tháng** (giảm tái phát), kèm bảo vệ dạ dày, hạn chế gắng sức.
+- **Điều trị**: **NSAID (ibuprofen 600–800 mg × 3 hoặc aspirin 750–1.000 mg × 3) 1–2 tuần + colchicine 3 tháng** (giảm tái phát; 0,5–0,6 mg/ngày khi < 70 kg, 0,5–0,6 mg × 2 khi ≥ 70 kg), kèm bảo vệ dạ dày, hạn chế gắng sức.
 - Corticoid chỉ khi chống chỉ định/thất bại NSAID, bệnh tự miễn, thai kỳ, suy thận; dùng sớm làm **tăng tái phát**. Phải loại trừ lao và mủ trước.
 - Ure máu cao: **lọc máu**. Sau nhồi máu: **aspirin**, tránh NSAID khác.
 - Nhập viện nếu nguy cơ cao: sốt > 38°C, bán cấp, tràn dịch > 20 mm, chèn ép, thất bại NSAID 7 ngày, dùng kháng đông, tăng troponin.
@@ -26,6 +27,11 @@
 - X-quang/CT: vôi hóa màng tim. Thông tim: áp lực cuối tâm trương 4 buồng bằng nhau, dạng dấu căn bậc hai. Điều trị triệt để: **cắt màng ngoài tim**.
 >> "Đau **nằm** tăng, **ngồi cúi** giảm, ST lên **khắp nơi**": viêm màng ngoài tim.
 ~~ Hai nguồn thống nhất NSAID + colchicine. First Aid nhấn mạnh xạ trị và lupus; ở Việt Nam luôn nghĩ **lao** khi tràn dịch lượng nhiều, bán cấp, có sụt cân, sốt chiều.
+## Phác đồ mới: khi tái phát nhiều lần (ESC 2025)
+- NSAID + colchicine **vẫn là đầu tay**, giống sách.
+- Tái phát hoặc kéo dài dù đã dùng thuốc đầu tay và corticoid (hoặc không dùng được): cân nhắc **thuốc kháng interleukin-1** (anakinra, rilonacept).
+- **Nghỉ gắng sức ít nhất 1 tháng**, rồi tập lại theo mức hồi phục của từng người.
+- Khi viêm cơ tim và viêm màng ngoài tim chồng lên nhau, ESC gọi chung là **hội chứng viêm cơ – màng ngoài tim (IMPS)** cho tới khi chẩn đoán rõ.
 == CORE
 - ≥ 2/4 tiêu chuẩn: đau, cọ, ST lan tỏa, tràn dịch.
 - ST lên **lan tỏa + PR xuống**; không soi gương.
@@ -107,6 +113,7 @@ Nữ 62 tuổi, STEMI 3 ngày trước đã đặt stent, đau ngực nhói tăn
 #TITLE Viêm nội tâm mạc nhiễm trùng
 #PNT Điều trị Nội khoa, bài 13 (tr. 233–258); Triệu chứng & Bệnh học Tập 1, bài 24 (tr. 579–593)
 #FA Step 2 CK 11e, chương Infectious Disease/Cardiovascular, PDF tr. 113–116
+#HD ESC 2023, hướng dẫn viêm nội tâm mạc nhiễm khuẩn (European Society of Cardiology); tiêu chuẩn Duke-ISCVID 2023
 == OVERVIEW
 ## Cơ địa và tác nhân
 | Bối cảnh | Tác nhân thường gặp |
@@ -134,22 +141,29 @@ Nữ 62 tuổi, STEMI 3 ngày trước đã đặt stent, đau ngực nhói tăn
 | Tác nhân | Phác đồ |
 | Kinh nghiệm, van tự nhiên | Oxacillin (hoặc vancomycin) + ampicillin/ceftriaxone ± gentamicin |
 | Viridans nhạy penicillin | Penicillin G hoặc ceftriaxone **4 tuần** |
-| MSSA | Oxacillin/cefazolin **6 tuần** |
-| MRSA | Vancomycin 6 tuần |
+| MSSA, van tự nhiên | Oxacillin 2 g mỗi 4 giờ hoặc cefazolin 2 g mỗi 8 giờ, **4–6 tuần** |
+| MRSA, van tự nhiên | Vancomycin 30 mg/kg/ngày chia 2 lần, **4–6 tuần** |
 | Enterococcus | Ampicillin + gentamicin (hoặc + ceftriaxone) 4–6 tuần |
-| Van nhân tạo | Vancomycin + gentamicin + **rifampicin** ≥ 6 tuần |
+| Van nhân tạo | Vancomycin + **rifampicin** ≥ 6 tuần, kèm gentamicin 2 tuần đầu |
 - **Không khởi kháng đông mới** vì viêm nội tâm mạc; nguy cơ xuất huyết não.
 ## Chỉ định mổ sớm
 - **Suy tim do hở/tắc van**; **áp-xe vòng van**, block mới, không khống chế nhiễm trùng (sốt, cấy máu dương > 5–7 ngày), nấm hoặc vi khuẩn kháng thuốc; **sùi > 10 mm kèm thuyên tắc**.
 ## Dự phòng
 - **Amoxicillin 2 g uống 30–60 phút trước thủ thuật răng có chảy máu**, chỉ cho nguy cơ cao: van nhân tạo, từng viêm nội tâm mạc, tim bẩm sinh tím chưa sửa, bệnh van sau ghép tim. Không dự phòng cho thủ thuật tiêu hóa, tiết niệu.
 >> Dấu ngoại biên: **FROM JANE** – **F**ever, **R**oth, **O**sler, **M**urmur, **J**aneway, **A**nemia, **N**ail hemorrhage, **E**mboli.
-~~ PNT theo ESC 2015 và First Aid giống nhau về Duke, kháng sinh và dự phòng. Duke-ISCVID 2023 (mới) thêm PET/CT và nới danh sách vi khuẩn điển hình.
+~~ PNT theo ESC 2015 và First Aid giống nhau về Duke, kháng sinh và dự phòng.
+## Phác đồ mới: kháng sinh, đường uống và mổ sớm (ESC 2023)
+| | Sách PNT (theo ESC 2015) | ESC 2023 |
+| Tụ cầu trên van tự nhiên | Có thể thêm gentamicin 3–5 ngày | **Không dùng aminoglycoside** |
+| Giai đoạn sau | Tĩnh mạch đủ liệu trình | Người chọn lọc: sau **≥ 10 ngày** tĩnh mạch (sau mổ tim ≥ 7 ngày), ổn định, siêu âm qua thực quản không có biến chứng thì **chuyển thuốc uống hoặc điều trị ngoại trú** |
+| Mổ vì sùi | > 10 mm, còn thuyên tắc **dù đã dùng kháng sinh đúng** | **≥ 10 mm** và đã thuyên tắc ≥ 1 lần, hoặc kèm chỉ định mổ khác |
+- **Thời điểm mổ**: phù phổi kháng trị hoặc sốc tim thì trong **24 giờ**, như sách. Suy tim, áp-xe, sùi lớn có thuyên tắc thì trong **3–5 ngày** (sách ghi “vài ngày”).
+- Duke-ISCVID 2023 thêm **PET/CT, CT tim** và nới danh sách vi khuẩn điển hình.
 == CORE
 - Sốt + âm thổi mới = cấy máu 3 mẫu **trước** kháng sinh + siêu âm tim.
 - Duke: 2 chính; 1 chính + 3 phụ; 5 phụ.
 - S. aureus: hay gặp nhất, tiêm chích, van ba lá. Viridans: bán cấp, sau răng. S. bovis → **nội soi đại tràng**.
-- 4 tuần viridans, 6 tuần tụ cầu và van nhân tạo; van nhân tạo thêm rifampicin.
+- Viridans 4 tuần; tụ cầu van tự nhiên 4–6 tuần; van nhân tạo ≥ 6 tuần và thêm rifampicin.
 - **PR kéo dài mới** = áp-xe vòng van → siêu âm qua thực quản, mổ.
 - Mổ: suy tim, áp-xe, nhiễm trùng không khống chế, sùi > 10 mm có thuyên tắc.
 - Dự phòng răng: amoxicillin 2 g, chỉ nhóm nguy cơ cao.
@@ -226,6 +240,7 @@ Nam 52 tuổi, hở van động mạch chủ do van hai mảnh đã biết từ 
 #PNT Điều trị Nội khoa, bài 14 (tr. 259–270)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 57–68
 #YDS Điều trị bệnh Nội khoa 2023, bài 8 (xoa xoang cảnh, tr. 163–171)
+#HD ESC 2024, hướng dẫn rung nhĩ (European Society of Cardiology); AHA 2025, lưu đồ sốc điện chuyển nhịp (American Heart Association)
 == OVERVIEW
 ## Tiếp cận chung
 - Bệnh nhân có triệu chứng nhịp tim: hồi hộp, ngất, khó thở. Hỏi: khởi phát, thuốc, bệnh tim, tiền sử gia đình đột tử. ECG 12 chuyển đạo, siêu âm tim, Holter, điện giải, TSH.
@@ -256,12 +271,18 @@ Nam 52 tuổi, hở van động mạch chủ do van hai mảnh đã biết từ 
 | Độ III | P và QRS phân ly | **Máy tạo nhịp** |
 - Nhịp chậm có triệu chứng: **atropine 1 mg**, lặp lại tối đa 3 mg → tạo nhịp qua da/dopamine/adrenaline.
 >> Sốc điện: "**Còn mạch: đồng bộ. Mất mạch: không đồng bộ. Phẳng lặng: không sốc.**"
-~~ PNT có bài "Tiếp cận bệnh nhân rối loạn nhịp tim" thiên về hỏi bệnh và chọn thăm dò (Holter, bàn nghiêng, khảo sát điện sinh lý); phần điều trị cụ thể trong bài này bổ sung từ First Aid. ESC 2024 dùng CHA2DS2-VA (bỏ tiêu chuẩn giới).
+~~ PNT có bài "Tiếp cận bệnh nhân rối loạn nhịp tim" thiên về hỏi bệnh và chọn thăm dò (Holter, bàn nghiêng, khảo sát điện sinh lý); phần điều trị cụ thể trong bài này bổ sung từ First Aid.
 ## Mới: xoa xoang cảnh cho đúng cách (Y Dược TP.HCM 2023)
 - **Dùng khi**: cắt cơn nhịp nhanh kịch phát trên thất đang ổn định, làm chậm nhịp để đọc rõ ECG, tìm nhạy cảm xoang cảnh ở người > 40 tuổi hay ngất.
 - **Không làm khi**: có **âm thổi cảnh** hoặc hẹp cảnh, đột quỵ/TIA hay nhồi máu cơ tim trong **3 tháng**, từng nhanh thất/rung thất. Vì vậy phải nghe cảnh trước.
 - **Cách làm**: nằm đầu bằng, mắc ECG liên tục, có đường truyền. Ấn ngang bờ trên sụn giáp, **một bên, 5–10 giây**, lực như ấn lõm nhẹ quả bóng tennis. Không ăn thua thì chờ 1 phút rồi làm lại hoặc đổi bên. **Không bao giờ ấn hai bên cùng lúc.**
 - **Bệnh lý khi**: ngưng xoang **> 3 giây** (thể ức chế tim, máy tạo nhịp có ích) hoặc tâm thu giảm **> 50 mmHg** (thể ức chế mạch, máy tạo nhịp không giúp).
+## Phác đồ mới: rung nhĩ (ESC 2024, AHA 2025)
+| | Đang dạy và thi | Phác đồ mới |
+| Thang điểm đột quỵ | CHA2DS2-VASc: nam ≥ 2, nữ ≥ 3 thì kháng đông | **CHA2DS2-VA**, bỏ điểm giới nữ: **≥ 2** thì kháng đông, **1** thì cân nhắc (ESC 2024) |
+| Mốc phải kháng đông đủ 3 tuần hoặc siêu âm thực quản trước khi chuyển nhịp | Khởi phát > 48 giờ | Khởi phát **> 24 giờ** (ESC 2024) |
+| Sốc điện đồng bộ rung nhĩ | 120–200 J | Bắt đầu **từ 200 J** (AHA 2025) |
+- Phần sốc điện này chỉ nói về **rung nhĩ**, không áp cho các loại nhịp nhanh khác.
 == CORE
 - Không ổn định + có mạch → **sốc đồng bộ**, bất kể loại nhịp nhanh.
 - QRS rộng đều = VT cho đến khi chứng minh khác.

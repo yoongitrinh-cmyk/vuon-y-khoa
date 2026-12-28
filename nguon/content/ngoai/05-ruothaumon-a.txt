@@ -3,6 +3,7 @@
 #TITLE Ung thư dạ dày
 #PNT Ngoại khoa điều trị PNT 2023, bài 16 (tr. 357–375)
 #FA Step 2 CK 11e, chương Gastrointestinal
+#HD FDA (Hoa Kỳ) 25/11/2025, durvalumab kèm FLOT, theo thử nghiệm MATTERHORN (tóm tắt)
 == OVERVIEW
 ## Ai dễ mắc?
 - **_H. pylori_** (tăng nguy cơ 3,6–18 lần), đồ **muối, hun khói**, thuốc lá, viêm teo dạ dày, chuyển sản ruột, thiếu máu ác tính, từng cắt dạ dày, **nhóm máu A**.
@@ -45,6 +46,10 @@
 >> **V**irchow **v**ai trái, **M**ary Joseph ở **m**ắt rốn, **K**rukenberg ở **k**ho trứng.
 !! Tuổi > 50 mà chán thịt, sụt cân, thiếu máu: soi dạ dày, đừng thử thuốc.
 ~~ PNT nối Billroth I hoặc II sau cắt bán phần xa; nhiều trung tâm nay chọn Roux-en-Y để bớt trào ngược dịch mật.
+## Phác đồ mới: thêm miễn dịch vào hóa trị quanh mổ (FDA 11/2025)
+- Ung thư dạ dày, chỗ nối dạ dày – thực quản **còn cắt được**, giai đoạn II–IVA: **durvalumab + FLOT trước và sau mổ**, rồi durvalumab duy trì.
+- Thử nghiệm MATTERHORN, 948 người: giảm khoảng **29%** nguy cơ tái phát, tiến triển hoặc tử vong. Dùng được bất kể PD-L1.
+- Phần mổ không đổi: cắt dạ dày + nạo hạch D2.
 == CORE
 - Nguy cơ chính: **_H. pylori_**, đồ muối, thuốc lá.
 - Kiểu lan tỏa: **tế bào nhẫn, CDH1**.
@@ -192,7 +197,8 @@ Hạch "Virchow" trong ung thư dạ dày nằm ở đâu?
 ## Theo dõi sau mổ
 - Khám + **CEA mỗi 3–6 tháng** trong 2–3 năm, CT mỗi năm, **soi đại tràng sau 1 năm**, rồi 3 năm, 5 năm.
 >> Phải thì **p**hai máu (thiếu máu), trái thì **t**ắc.
-~~ PNT xếp theo Dukes và TNM; đề Mỹ chỉ dùng TNM. Tuổi bắt đầu tầm soát trước đây là 50, nay là 45.
+~~ PNT xếp theo Dukes và TNM; đề Mỹ chỉ dùng TNM.
+~~ Phác đồ mới: tầm soát ung thư đại trực tràng ở Mỹ bắt đầu từ **45 tuổi** thay vì 50 (USPSTF 2021).
 == CORE
 - Chuỗi APC → KRAS → p53, 7–10 năm.
 - Tầm soát từ **45 tuổi**; người thân mắc: 40 tuổi hoặc sớm hơn 10 năm.
@@ -302,6 +308,7 @@ Nam 70 tuổi, chuẩn bị cắt đại tràng trái chương trình. Bác sĩ 
 #GROUP ruothaumon
 #TITLE Ung thư trực tràng
 #PNT Ngoại khoa điều trị PNT 2023, bài 18 (tr. 418–449)
+#HD ESMO 2025, ung thư trực tràng khu trú (Annals of Oncology 2025; tóm tắt)
 == OVERVIEW
 ## Trực tràng khác đại tràng ở đâu?
 - Nằm trong khung chậu hẹp, sát bàng quang, tiền liệt tuyến, âm đạo, thần kinh tự chủ: dễ **tái phát tại chỗ**, dễ mất chức năng.
@@ -339,6 +346,11 @@ Nam 70 tuổi, chuẩn bị cắt đại tràng trái chương trình. Bác sĩ 
 ## Ung thư hậu môn là bệnh khác
 - Tế bào gai, do **HPV**: **hóa xạ triệt căn (Nigro)**, không mổ trước.
 >> Đại tràng: **mổ rồi thuốc**. Trực tràng T3 hay có hạch: **thuốc, tia rồi mổ**.
+## Phác đồ mới: điều trị trước mổ ung thư trực tràng (ESMO 2025)
+| Loại u | Sách PNT | ESMO 2025 |
+| T3–T4 hoặc N+, vi vệ tinh ổn định | Hóa xạ, chờ 6–12 tuần, TME | **Hóa xạ + hóa trị đều trước mổ** (tân hỗ trợ toàn phần), nhất là u thấp, nguy cơ cao |
+| **dMMR / MSI cao** | Chưa tách riêng | **Dostarlimab 6 tháng**; tan hết thì theo dõi, chưa cần mổ |
+- Vì vậy phải thử **MMR/MSI trên mẫu sinh thiết trước khi điều trị**.
 == CORE
 - Máu đỏ, nhầy, mót rặn: **thăm trực tràng + soi**.
 - **MRI chậu** quyết định chiến lược.

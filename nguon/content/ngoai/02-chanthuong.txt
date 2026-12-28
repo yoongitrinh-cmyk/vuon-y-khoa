@@ -37,7 +37,7 @@
 - **Dập tim**: ECG và troponin cho người gãy xương ức.
 >> Tĩnh mạch cổ nổi + sốc: nghe phổi. Mất phế âm = tràn khí áp lực. Phổi tốt = chèn ép tim.
 !! Mất máu nhiều thì tĩnh mạch cổ có thể xẹp dù đang chèn ép tim. Bù dịch rồi mới thấy nổi.
-~~ ATLS mới chọn liên sườn 4–5 trước đường nách giữa để chọc kim ở người lớn; sách cũ dạy liên sườn 2 đường trung đòn. PNT ghi mốc mở ngực > 300 mL/giờ đầu và kéo dài 3 giờ; ATLS ghi > 200 mL/giờ trong 2–4 giờ.
+~~ Phác đồ mới: ATLS bản 10 (2018) chọc kim ở **liên sườn 4–5, trước đường nách giữa** cho người lớn; sách cũ dạy liên sườn 2 đường trung đòn. PNT ghi mốc mở ngực > 300 mL/giờ đầu và kéo dài 3 giờ; ATLS ghi > 200 mL/giờ trong 2–4 giờ.
 == CORE
 - Đa số chấn thương ngực **không cần mổ**: dẫn lưu và giảm đau.
 - Tràn khí áp lực: chẩn đoán lâm sàng, **chọc kim ngay**, không chờ phim.
@@ -332,7 +332,7 @@ Yếu tố nào quyết định bảo tồn hay mổ trong vỡ lách do chấn 
 | Không đáp ứng | Mổ hoặc can thiệp ngay; xem lại sốc tắc nghẽn |
 >> Tam chứng chết: **Lạnh – Toan – Loãng**, kéo nhau thành vòng xoắn.
 !! Hct bình thường lúc mới vào không loại mất máu cấp: máu mất cả hồng cầu lẫn huyết tương.
-~~ PNT cho phép tháo garô định kỳ 45 phút. Hướng dẫn quân y và ATLS hiện nay khuyên **không tháo ngắt quãng** trước khi có người cầm máu dứt điểm; ghi giờ đặt garô và cố đưa đến nơi mổ trong 2 giờ.
+~~ Phác đồ mới: PNT cho phép tháo garô định kỳ 45 phút. Hướng dẫn quân y và ATLS nay khuyên **không nới ngắt quãng**; ghi giờ đặt garô, cố đưa đến nơi mổ trong 2 giờ. Đề xuất mới của nhóm cấp cứu chiến trường TCCC (2026): **xem lại garô trong 2 giờ đầu**, cầm được máu bằng băng ép hoặc gạc cầm máu thì đổi hẳn, đang sốc thì để nguyên.
 == CORE
 - Chấn thương + sốc = mất máu, tìm **5 chỗ**.
 - Dấu sớm: **mạch nhanh**, hiệu áp hẹp. Tụt HA khi mất **> 30%** (độ III).

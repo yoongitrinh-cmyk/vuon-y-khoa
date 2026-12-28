@@ -2,6 +2,7 @@
 #GROUP nhiemtk
 #TITLE Viêm màng não do vi khuẩn ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 59 (tr. 236–247)
+#HD WHO 4/2025, viêm màng não ở người > 1 tháng tuổi (tóm tắt từ nguồn thứ cấp)
 == OVERVIEW
 ## Vi trùng theo tuổi
 | Tuổi | Vi trùng | Kháng sinh ban đầu |
@@ -30,6 +31,12 @@
 - Vắc-xin Hib, phế cầu, não mô cầu. **Người tiếp xúc gần với não mô cầu: rifampicin 10 mg/kg (tối đa 600 mg) × 2 lần/ngày × 2 ngày**, hoặc ceftriaxone một liều, ciprofloxacin.
 >> "**Kháng sinh không chờ CT, không chờ kim**."
 !! Trẻ < 1 tuổi sốt + co giật: đừng gọi "sốt co giật" khi chưa nghĩ viêm màng não.
+## Phác đồ mới: viêm màng não vi khuẩn sau 1 tháng tuổi (WHO 2025)
+- **Ceftriaxone hoặc cefotaxime ngay**, không chờ chọc dò hay CT. Corticoid cho **cùng liều kháng sinh đầu**.
+| Tác nhân | Sách PNT | WHO 2025 |
+| Phế cầu | 10–14 ngày | 10–14 ngày |
+| Não mô cầu | 5–7 ngày | **5 ngày** khi đang có dịch |
+| Không tìm ra vi khuẩn | Không ghi riêng | **7 ngày** nếu đã hồi phục, còn lại 10 ngày |
 == CORE
 - Sơ sinh: **liên cầu B, E. coli, Listeria** → cefotaxime + ampicillin.
 - Sau 3 tháng: **phế cầu, não mô cầu** → ceftriaxone + vancomycin.
@@ -208,6 +215,7 @@ Bé 3 tuổi nghi viêm não HSV, triệu chứng 24 giờ, PCR HSV đầu tiên
 #GROUP nhiemtk
 #TITLE Viêm gan siêu vi ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 61 (tr. 285–316)
+#HD Quyết định 1740/QĐ-BYT ngày 16/6/2026, viêm gan vi rút B (đọc bản gốc)
 == OVERVIEW
 | | **A** | **B** | **C** | **E** |
 | Đường lây | **Phân – miệng** | **Mẹ – con**, máu, tình dục | Mẹ – con (5%), máu | Phân – miệng, nước |
@@ -235,6 +243,16 @@ Bé 3 tuổi nghi viêm não HSV, triệu chứng 24 giờ, PCR HSV đầu tiên
 - Trẻ > 3 tuổi viêm gan không rõ nguyên nhân: tìm **Wilson**, tự miễn, thuốc (paracetamol → N-acetylcysteine).
 >> "**A, E ăn vào; B, C qua máu; chỉ B, C ở lại**."
 !! Viêm gan mà **ngủ gà, INR tăng**: suy gan cấp, chuyển ngay.
+## Phác đồ mới: khi nào điều trị viêm gan B ở trẻ (Bộ Y tế 2026)
+- **Từ 12 tuổi**: theo tiêu chuẩn người lớn.
+- **2–11 tuổi**: chỉ điều trị khi có **một** trong các điều sau:
+- - bùng phát viêm gan dai dẳng (≥ 2 lần trong 6 tháng) kèm HBV DNA > 2.000 IU/mL;
+- - xơ gan hoặc xơ hóa ≥ F2;
+- - bệnh kèm làm gan xấu nhanh, hoặc cần thuốc ức chế miễn dịch, hóa trị.
+| Thuốc | Tuổi | Liều |
+| Entecavir | ≥ 2 tuổi | 0,015 mg/kg/ngày, tối đa 0,5 mg |
+| Tenofovir disoproxil (TDF) | ≥ 2 tuổi | 8 mg/kg/ngày, tối đa 300 mg |
+| Tenofovir alafenamide (TAF) | ≥ 6 tuổi và ≥ 25 kg | 25 mg/ngày |
 == CORE
 - A: phân – miệng, không mạn.
 - B lây lúc sinh: **90% mạn**.
@@ -323,7 +341,7 @@ Thai phụ 26 tuần HBsAg (+), HBV DNA 4 × 10⁷ IU/mL, ALT bình thường. B
 - **Có dấu cảnh báo cần truyền** (nôn nhiều, lừ đừ, không uống được, Hct tăng cao): **Ringer lactate 6–7 mL/kg/giờ × 1–3 giờ → 5 mL/kg/giờ × 2–4 giờ → 3 mL/kg/giờ**, thường ngưng sau 24–48 giờ.
 - **Sốc Dengue** (mạch nhẹ, **hiệu áp ≤ 20**, tay chân lạnh): **Ringer lactate 20 mL/kg/giờ**; cải thiện → 10 → 7 → 5 → 3 mL/kg/giờ.
 - **Sốc nặng** (mạch không bắt được, HA không đo được): **20 mL/kg trong 15 phút** → **cao phân tử** 10–20 mL/kg/giờ.
-~~ Bộ Y tế 2023 (Quyết định 2760) ghi rõ từng bậc cho trẻ sốc Dengue: **20 mL/kg/giờ × 1 giờ → 10 × 1–2 giờ → 7,5 × 1–2 giờ → 5 × 3–4 giờ → 3 × 4–6 giờ**, ngưng sau 24–48 giờ. Khác sách ở bậc giữa: 7,5 thay vì 7. Đã tụt huyết áp thì 20 mL/kg đầu truyền trong 30 phút.
+~~ Phác đồ mới: Bộ Y tế 2023 (Quyết định 2760) ghi rõ từng bậc cho trẻ sốc Dengue: **20 mL/kg/giờ × 1 giờ → 10 × 1–2 giờ → 7,5 × 1–2 giờ → 5 × 3–4 giờ → 3 × 4–6 giờ**, ngưng sau 24–48 giờ. Khác sách ở bậc giữa: 7,5 thay vì 7. Đã tụt huyết áp thì 20 mL/kg đầu truyền trong 30 phút.
 - Không cải thiện: xem **Hct** – **tăng** → **cao phân tử hoặc albumin**; **giảm nhanh ≥ 20% hoặc < 35%** → **xuất huyết, truyền máu**.
 - Sửa: toan, **hạ calci, hạ đường**, xuất huyết (**ABCS**: Acidosis, Bleeding, Calcium, Sugar).
 - **Không truyền tiểu cầu dự phòng**; chỉ khi < 50.000 kèm xuất huyết nặng.
@@ -431,7 +449,7 @@ Bé 11 tuổi Dengue ngày 5, tỉnh, không sốc, AST 4.200, ALT 2.900, INR 2,
 - **Độ 3**: hồi sức, **đặt nội khí quản sớm**, **IVIG**, **milrinone** khi huyết áp cao; **dobutamine** (không dopamine), hạ sốt tích cực, xét lọc máu liên tục.
 - **Độ 4**: thở máy, chống sốc 5 mL/kg/15 phút có theo dõi, dobutamine, adrenaline, lọc máu, ECMO.
 - **Không corticoid thường quy, không kháng sinh** khi không bội nhiễm.
-~~ Bộ Y tế 2024 (Quyết định 292) đổi cách dùng IVIG ở độ 2b nhóm 2: **một liều duy nhất 1 g/kg** truyền 6–12 giờ, chỉ thêm liều thứ hai sau 24 giờ nếu bệnh **nặng hơn**. Milrinone 0,4–0,75 µg/kg/phút khi huyết áp tâm thu > 110 (dưới 12 tháng), > 115 (12 đến dưới 24 tháng), > 120 mmHg (từ 24 tháng). Bản này cho nghỉ học 7–10 ngày, sách ghi 10–14 ngày.
+~~ Phác đồ mới: Bộ Y tế 2024 (Quyết định 292) đổi cách dùng IVIG ở độ 2b nhóm 2: **một liều duy nhất 1 g/kg** truyền 6–12 giờ, chỉ thêm liều thứ hai sau 24 giờ nếu bệnh **nặng hơn**. Milrinone 0,4–0,75 µg/kg/phút khi huyết áp tâm thu > 110 (dưới 12 tháng), > 115 (12 đến dưới 24 tháng), > 120 mmHg (từ 24 tháng). Bản này cho nghỉ học 7–10 ngày, sách ghi 10–14 ngày.
 - Xét nghiệm báo nặng: bạch cầu > 16.000, **đường huyết > 160–180 mg/dL**, troponin, lactate tăng.
 ## Phòng
 - **Rửa tay xà phòng, lau đồ chơi bằng chloramine B**, nghỉ học **10–14 ngày**. Vắc-xin EV71 (tùy nước). **Cồn ít tác dụng** với enterovirus.

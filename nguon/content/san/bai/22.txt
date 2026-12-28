@@ -2,6 +2,7 @@ id: 22
 title: Tăng sinh nội mạc tử cung
 part: 3
 src: Giáo trình bài 22 · Slide Tăng sinh NMTC
+hd: ACOG Clinical Consensus số 5, 9/2023 (đọc bản tóm tắt)
 lead: Có tế bào không điển hình hay không, và người bệnh còn muốn sinh con hay không: hai câu hỏi quyết định điều trị.
 %% learn
 ## Bản chất
@@ -48,6 +49,10 @@ Bỏ nguồn estrogen: giảm cân, chỉnh nội tiết thay thế, xem tamoxif
 | **Muốn giữ khả năng sinh** | Progestin liều cao hoặc LNG-IUS; **sinh thiết mỗi 3 tháng**; còn sau 9 tháng: khả năng thất bại cao. Mô sạch: **có thai sớm**. Đủ con: cắt tử cung |
 | Chống chỉ định mổ | Progestin, theo dõi mô |
 ! **Không cắt đốt nội mạc** khi có tế bào không điển hình: che lấp ung thư, khó theo dõi.
+## Phác đồ mới: tăng sinh không điển hình hay EIN (ACOG 2023)
+- **Cắt tử cung toàn phần** là điều trị triệt để; xem bệnh phẩm vì có thể đã có ung thư kín đáo. **Không** cắt tử cung bán phần, **không** đốt nội mạc.
+- Muốn giữ khả năng sinh con: progestin, thường là **dụng cụ tử cung chứa levonorgestrel**; sinh thiết lại mỗi **3–6 tháng**.
+- Sau **9–12 tháng** chưa hết: bàn lại phẫu thuật.
 %% core
 - Nguyên nhân: **estrogen không đối kháng** (không rụng trứng, béo phì, estrogen đơn độc, tamoxifen).
 - WHO 2014 chia **có/không có tế bào không điển hình**.

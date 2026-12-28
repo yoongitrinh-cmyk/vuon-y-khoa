@@ -2,6 +2,7 @@ id: 7
 title: Rối loạn tăng huyết áp trong thai kỳ
 part: 2
 src: Giáo trình bài 7 · Slide Rối loạn tăng huyết áp thai kỳ
+hd: ACOG 2022 (theo thử nghiệm CHAP); ACOG/SMFM 1/2026 về aspirin (tóm tắt)
 lead: Gọi đúng tên 4 thể tăng huyết áp, nhận ra dấu hiệu nặng, xử trí sản giật và biết ai cần aspirin.
 %% learn
 ## Bốn thể bệnh
@@ -58,6 +59,13 @@ Theo dõi ngoại trú được: HA mỗi 4 giờ, cân, nước tiểu, cử đ
 - **Hai yếu tố trung bình:** con so, BMI > 30, mẹ/chị em bị TSG, > 35 tuổi, khoảng cách thai > 10 năm, tiền sử sinh nhẹ cân.
 - **Aspirin 81–150 mg** uống tối, từ 11–13+6 đến 36 tuần. Calci > 1 g/ngày nếu ăn thiếu calci.
 - Tỷ số **sFlt-1/PlGF ≤ 38**: gần như loại trừ TSG trong 1 tuần (NPV 99,3%).
+## Phác đồ mới: hạ áp sớm hơn và aspirin (ACOG 2022, ACOG/SMFM 2026)
+| | Giáo trình | ACOG |
+| **Tăng huyết áp mạn** trong thai kỳ | Hạ áp khi ≥ 160/110 | Điều trị từ **≥ 140/90**: ít tiền sản giật nặng và sinh non hơn, thai không nhỏ hơn |
+| Tiền sản giật, THA thai kỳ | Hạ áp khi ≥ 160/110 | Vẫn **≥ 160/110** |
+| Aspirin: liều | 81–150 mg/ngày | 81 mg/ngày |
+| Aspirin: thời gian | 11–13+6 đến 36 tuần | Bắt đầu 12–28 tuần, tốt nhất **trước 16 tuần**, dùng đến khi sinh |
+- Aspirin cho người có 1 yếu tố nguy cơ cao, hoặc > 1 yếu tố trung bình; nay tính thêm **thụ tinh ống nghiệm** là yếu tố trung bình.
 %% core
 - **20 tuần** tách THA mạn với THA do thai; **đạm niệu hoặc tổn thương cơ quan** tách THA thai kỳ với TSG.
 - Nặng khi có **một** dấu: HA **≥ 160/110**, nhức đầu/mờ mắt, đau thượng vị, tiểu cầu **< 100.000**, AST tăng, creatinin > 1,2, phù phổi, thiểu niệu.

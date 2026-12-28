@@ -2,6 +2,7 @@ id: 6
 title: Thai chậm tăng trưởng trong tử cung (FGR)
 part: 2
 src: Giáo trình bài 6
+hd: SMFM Consult Series số 52; hướng dẫn quốc gia Ireland (IOG/HSE) 2025 (tóm tắt)
 lead: Phân biệt thai nhỏ khỏe mạnh với thai chậm tăng trưởng bệnh lý, và chọn thời điểm sinh dựa trên Doppler.
 %% learn
 ## Định nghĩa
@@ -51,6 +52,13 @@ Cốt lõi: tế bào nuôi **xâm lấn động mạch xoắn không đủ** �
 - Ngắn hạn: ngạt, hạ thân nhiệt, **hạ đường huyết**, đa hồng cầu, hít phân su, tử vong.
 - Dài hạn: tăng huyết áp, đái tháo đường type 2, bất thường thần kinh.
 - Tiền căn FGR do nhau: cân nhắc aspirin liều thấp ở thai kỳ sau; ngưng thuốc lá.
+## Phác đồ mới: thời điểm sinh theo cân nặng và Doppler (SMFM 2020, Ireland 2025)
+| Tình huống | SMFM |
+| EFW BPV 3–10, Doppler rốn bình thường | 38–39 tuần |
+| **EFW < BPV 3**, hoặc động mạch rốn tăng trở kháng | **37 tuần** |
+| Mất sóng cuối tâm trương | 33–34 tuần |
+| Đảo sóng cuối tâm trương | 30–32 tuần |
+- Ireland 2025: tỷ số não – nhau (CPR) **chưa đủ bằng chứng** để một mình nó quyết định cho sinh sớm.
 %% core
 - FGR: **EFW hoặc AC < BPV 10**. Chắc chắn bệnh lý khi **< BPV 3** hoặc có **Doppler bất thường**.
 - Gốc bệnh: tế bào nuôi **không xâm lấn đủ động mạch xoắn**.

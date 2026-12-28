@@ -115,6 +115,7 @@ Bé 41 tuần hít phân su, đang thở CPAP thì đột ngột tím, HA tụt,
 #GROUP sosinh
 #TITLE Bệnh màng trong ở trẻ sinh non
 #PNT Nhi khoa PNT tập 1, bài 13 (tr. 182–202)
+#HD Đồng thuận châu Âu về bệnh màng trong, bản 2025 (Neonatology 2026; tóm tắt từ nguồn thứ cấp)
 == OVERVIEW
 ## Vì sao phổi "dính"?
 - **Surfactant** do **tế bào phế nang loại II** tiết: 90% mỡ, 10% đạm; đủ dùng từ khoảng **34–35 tuần**. Nó giảm sức căng bề mặt, giữ phế nang không xẹp.
@@ -144,6 +145,10 @@ Bé 41 tuần hít phân su, đang thở CPAP thì đột ngột tím, HA tụt,
 - Muộn: **loạn sản phế quản phổi**, bệnh võng mạc, chậm phát triển.
 >> Tuần thai và surfactant: "**34 tuần, phổi mới trơn**".
 !! Sau bơm surfactant, phổi mềm ra rất nhanh: phải **giảm áp lực và oxy ngay** để tránh tràn khí.
+## Phác đồ mới: oxy ban đầu và surfactant (đồng thuận châu Âu 2025)
+- Trẻ **< 29 tuần** tại phòng sinh: bắt đầu FiO₂ khoảng **0,60** (bản trước 0,30), rồi chỉnh theo SpO₂. Lý do: bớt nhịp tim chậm kéo dài.
+- Ngưỡng bơm surfactant vẫn là **FiO₂ > 0,30**, giống sách. Siêu âm phổi được dùng nhiều hơn để quyết định sớm.
+- Trẻ cực non: có thể bơm surfactant **dự phòng** bằng ống nhỏ khi trẻ còn tự thở (LISA).
 == CORE
 - Thiếu **surfactant** của tế bào phế nang loại II.
 - Nguy cơ: **non tháng**, bé trai, **mẹ tiểu đường**, mổ chưa chuyển dạ.
@@ -323,6 +328,7 @@ Ba trẻ cùng phòng sơ sinh viêm phổi do Klebsiella trong một tuần. Vi
 #GROUP sosinh
 #TITLE Sơ sinh non tháng và già tháng
 #PNT Nhi khoa PNT tập 1, bài 15 (tr. 220–236)
+#HD AHA/AAP 10/2025, hồi sức sơ sinh (tóm tắt chính thức và nguồn thứ cấp)
 == OVERVIEW
 ## Phân loại
 | Theo tuổi thai | Tuần |
@@ -359,6 +365,13 @@ Ba trẻ cùng phòng sơ sinh viêm phổi do Klebsiella trong một tuần. Vi
 - Phòng: theo dõi thai từ 40 tuần, khởi phát chuyển dạ khoảng **41 tuần**.
 >> Trẻ non sợ **lạnh – đói – ngạt – nhiễm**.
 !! Oxy là thuốc: dư oxy ở trẻ non gây **mù** (bệnh võng mạc).
+## Phác đồ mới: phòng sinh (AHA/AAP 2025)
+- Trẻ không cần hồi sức ngay: **kẹp rốn muộn ≥ 60 giây**, cả đủ tháng lẫn non tháng.
+- Trẻ **28 đến 36+6 tuần** mà không kẹp muộn được: có thể vắt dây rốn khi dây còn nguyên. **Dưới 28 tuần không vắt** vì tăng xuất huyết não.
+| Tuổi thai | Oxy ban đầu khi cần giúp thở |
+| ≥ 35 tuần | **21%** |
+| 32 đến 34+6 tuần | 21–30% |
+| < 32 tuần | **30–100%**, chỉnh theo SpO₂ |
 == CORE
 - Non < 37 tuần, cực non < 28, già ≥ 42.
 - Ước tuổi thai: **New Ballard**.
@@ -433,6 +446,7 @@ Bé 25 tuần 700 g vừa sinh tại bệnh viện tuyến cuối. Trong phút v
 #GROUP sosinh
 #TITLE Nhiễm trùng sơ sinh
 #PNT Nhi khoa PNT tập 1, bài 16 (tr. 237–276)
+#HD WHO 12/2024, nhiễm khuẩn nặng ở trẻ 0–59 ngày (tóm tắt từ nguồn thứ cấp)
 == OVERVIEW
 ## Sớm và muộn
 | | **Sớm (EOS)**: ≤ 72 giờ | **Muộn (LOS)**: > 72 giờ |
@@ -463,6 +477,12 @@ Bé 25 tuần 700 g vừa sinh tại bệnh viện tuyến cuối. Trong phút v
 - Tầm soát liên cầu nhóm B lúc **36–37 tuần**, **penicillin khi chuyển dạ**. Rửa tay, sữa mẹ, rút catheter sớm.
 >> Dấu hiệu sớm nhất thường là **bú kém** và người mẹ nói "con em lạ lắm".
 !! Trẻ sơ sinh nhiễm trùng **lạnh** đáng sợ hơn trẻ nóng.
+## Phác đồ mới: số ngày kháng sinh ở trẻ 0–59 ngày (WHO 2024)
+| | Sách PNT | WHO 2024 |
+| Nhiễm khuẩn huyết | 7–14 ngày | Ampicillin + gentamicin **≥ 10 ngày** |
+| Viêm màng não | Liên cầu B 14, Gram âm 21 ngày | **≥ 3 tuần** |
+| Viêm phổi | Không ghi riêng | **≥ 7 ngày** |
+| Nghi tụ cầu | Không ghi riêng | Cloxacillin + gentamicin **≥ 10 ngày** |
 == CORE
 - Sớm ≤ 72 giờ: **liên cầu B, E. coli**. Muộn: tụ cầu, Gram âm.
 - Ba nguy cơ chính: **viêm màng ối, ối vỡ ≥ 18 giờ, mẹ mang liên cầu B**.

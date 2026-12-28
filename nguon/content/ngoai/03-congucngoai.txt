@@ -47,7 +47,7 @@
 | Bão giáp | Sốt, lơ mơ, nhịp rất nhanh | Propranolol, PTU, iod (sau PTU 1 giờ), corticoid |
 >> Loại ung thư và đường lan: **N**hú theo **n**ước (bạch huyết), **N**ang theo **m**áu.
 !! Cổ căng + khó thở sau mổ tuyến giáp: mở chỉ trước, gọi phòng mổ sau.
-~~ PNT chọn ức chế TSH cho nguy cơ cao; hướng dẫn mới cũng giảm dần mức ức chế ở người nguy cơ thấp để tránh rung nhĩ và loãng xương.
+~~ Phác đồ mới: ATA 2025 (Hội Tuyến giáp Hoa Kỳ) chỉnh TSH theo **đáp ứng điều trị**, xem lại nhiều lần. Đáp ứng tốt: giữ TSH **trong khoảng bình thường**. Còn hoặc nghi còn bệnh: giữ dưới bình thường, không cần ép tới mức không đo được, để tránh rung nhĩ và loãng xương. PNT chọn ức chế TSH cho nguy cơ cao.
 == CORE
 - Nhân giáp: **TSH + siêu âm** trước. TSH thấp → xạ hình. Còn lại → FNA theo TIRADS.
 - Bethesda I: làm lại. II: theo dõi. IV: cắt thùy. VI: mổ.
@@ -187,7 +187,7 @@ FNA nhân giáp trả lời Bethesda I (không đủ mẫu). Nên làm gì?
 - Pancoast: hóa xạ trước, rồi mổ. Tràn dịch ác tính tái phát: gây dính màng phổi bằng **talc** hoặc đặt ống dài hạn.
 >> Tế bào **nhỏ**: **nh**anh, **nh**iều cận ung, **nh**ờ hóa trị.
 !! Tràn dịch màng phổi ở người ung thư phổi: phải có tế bào học trước khi quyết định mổ, vì tế bào ác đưa thẳng lên giai đoạn IV.
-~~ PNT dùng bảng TNM cũ (T2 tới 7 cm, tầm soát từ 30 gói-năm). Bản TNM 8 chia nhỏ: > 5–7 cm là T3, > 7 cm là T4; mốc tầm soát của Mỹ hiện là 50–80 tuổi và ≥ 20 gói-năm.
+~~ Phác đồ mới: TNM bản 9 (dùng từ 1/2025) giữ nguyên cỡ u T của bản 8 như trên, nhưng tách **N2a** (một trạm hạch) và **N2b** (nhiều trạm); **M1c1** (di căn nhiều ổ ở một cơ quan) và **M1c2** (nhiều cơ quan). Tầm soát ở Mỹ (USPSTF 2021): 50–80 tuổi và **≥ 20 gói-năm**. PNT dùng bảng cũ: T2 tới 7 cm, tầm soát từ 30 gói-năm.
 == CORE
 - NSCLC sớm: **cắt thùy + nạo hạch**. SCLC: **hóa xạ**.
 - Hay gặp nhất: **tuyến**, ngoại vi.
@@ -325,7 +325,7 @@ Theo TNM, hạch thượng đòn cùng bên có tế bào ung thư phổi đư�
 - Sống 5 năm chung khoảng 15–20%.
 >> **G**ai do **g**ói thuốc và **g**iọt rượu; **t**uyến do **t**rào ngược và **t**hừa cân.
 !! Ho sặc mỗi khi uống nước ở người ung thư thực quản: rò khí – thực quản, đặt **stent có màng phủ**, không uống barium loãng nhiều.
-~~ PNT chưa nhắc nhiều đến thuốc miễn dịch. Từ năm 2021, nivolumab được dùng sau hóa xạ và mổ nếu còn u sót trên giải phẫu bệnh.
+~~ Phác đồ mới: từ năm 2021, **nivolumab** được dùng sau hóa xạ và mổ nếu còn u sót trên giải phẫu bệnh. PNT chưa nhắc nhiều đến thuốc miễn dịch.
 == CORE
 - Việt Nam: **tế bào gai**, thuốc lá + rượu, 1/3 trên – giữa.
 - Tuyến: **Barrett**, 1/3 dưới.

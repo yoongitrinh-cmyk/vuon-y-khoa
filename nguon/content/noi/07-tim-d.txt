@@ -4,6 +4,7 @@
 #PNT Điều trị Nội khoa, bài 15 (tr. 271–312); Triệu chứng & Bệnh học Tập 1, bài 22 và 26 (tr. 495–535, 616–633)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 117–121
 #YDS Điều trị bệnh Nội khoa 2023, bài 5; Chẩn đoán bệnh Nội khoa 2023, bài 1
+#HD ESC/EACTS 2025, hướng dẫn bệnh van tim (European Society of Cardiology)
 == OVERVIEW
 ## Nghe tim: bảng cốt lõi
 | Bệnh | Âm thổi | Dấu đi kèm |
@@ -44,6 +45,13 @@
 - **Hở hai lá nặng** trên siêu âm: vena contracta ≥ 0,7 cm, thể tích hở ≥ 60 mL, diện tích lỗ hở ≥ 0,4 cm².
 - **Hẹp chủ dòng thấp, chênh áp thấp**: diện tích van < 1 cm² nhưng chênh áp trung bình < 40 vì tim bơm yếu (thể tích nhát bóp < 35 mL/m²) → siêu âm dobutamine.
 - **Marfan**: mổ gốc động mạch chủ sớm hơn, từ **≥ 50 mm**, hoặc ≥ 45 mm khi có thêm yếu tố nguy cơ.
+## Phác đồ mới: can thiệp van sớm hơn (ESC/EACTS 2025)
+| | Sách và First Aid | ESC/EACTS 2025 |
+| Hẹp chủ: chọn **TAVI** | ≥ 80 tuổi hoặc nguy cơ mổ cao | **≥ 70 tuổi**, van ba mảnh, giải phẫu phù hợp, bất kể nguy cơ mổ |
+| Hẹp chủ khít, chênh áp cao, **chưa triệu chứng** | Theo dõi nếu EF ≥ 50% | Nên cân nhắc **can thiệp sớm** |
+| Hở hai lá nguyên phát nặng, **chưa triệu chứng** | Mổ khi EF ≤ 60% hoặc đường kính cuối tâm thu ≥ 40 mm | Khuyến cáo mạnh hơn cho **mổ sửa van sớm** ở ca phù hợp |
+| Hở hai lá thứ phát do thất trái | Kẹp van chọn lọc | **Kẹp van (TEER)** mức mạnh nhất, khi EF < 50%, còn triệu chứng và đủ tiêu chuẩn |
+- Người trẻ, nguy cơ thấp hoặc **van hai mảnh**: vẫn nghiêng về phẫu thuật.
 == CORE
 - Hẹp chủ: thổi phụt lan cổ, mạch yếu chậm. Khít: < 1 cm², ≥ 4 m/s, ≥ 40 mmHg.
 - Thay van chủ: **có triệu chứng** hoặc EF < 50%.
@@ -236,6 +244,7 @@ Nam 49 tuổi, da sạm, đái tháo đường, men gan tăng, khó thở. EF 45
 #TITLE Bệnh mạch máu ngoại biên và huyết khối tĩnh mạch
 #PNT Triệu chứng & Bệnh học Tập 1, bài 27 (tr. 634–660)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 122–130
+#HD AHA/ACC 2026, hướng dẫn thuyên tắc phổi cấp ở người lớn (American Heart Association, American College of Cardiology)
 == OVERVIEW
 ## Bệnh động mạch chi dưới mạn tính (PAD)
 - Yếu tố nguy cơ: **hút thuốc** (mạnh nhất), **đái tháo đường**, THA, lipid. PAD là dấu hiệu xơ vữa toàn thân: tử vong chủ yếu do nhồi máu và đột quỵ.
@@ -268,6 +277,16 @@ Nam 49 tuổi, da sạm, đái tháo đường, men gan tăng, khó thở. EF 45
 - Phù chiều, nặng chân, giãn tĩnh mạch, sạm da, **loét mắt cá trong**. Vớ áp lực, kê chân (loại trừ PAD trước khi ép).
 >> "**Động mạch đau khi đi, tĩnh mạch đau khi đứng.**" Loét động mạch ở đầu ngón, đau nhiều; loét tĩnh mạch ở mắt cá trong, ít đau.
 ~~ PNT tập trung PAD, HKTMS, bệnh tĩnh mạch mạn, phù bạch huyết. First Aid thêm thuyên tắc phổi; bài này gộp cả hai vì hay thi cùng nhau.
+## Phác đồ mới: thuyên tắc phổi chia 5 nhóm A–E (AHA/ACC 2026)
+| Nhóm | Là ai | Ở đâu, làm gì |
+| **A** | Không triệu chứng, tình cờ thấy | Có thể về nhà từ cấp cứu |
+| **B** | Có triệu chứng, điểm nặng **thấp** | Xuất viện sớm |
+| **C** | Điểm nặng **cao**, huyết áp ổn | Nhập viện, kháng đông |
+| **D** | Sắp suy tuần hoàn: tụt huyết áp **thoáng qua**, hoặc huyết áp còn mà lactate cao, tiểu ít | Nhập viện, hội chẩn, cân nhắc tái tưới máu |
+| **E** | **Sốc kéo dài hoặc ngừng tim** | Hồi sức, tái tưới máu |
+- **DOAC hơn warfarin**, trừ hội chứng kháng phospholipid, suy thận nặng, thai kỳ. Cần tiêm thì **heparin trọng lượng phân tử thấp hơn heparin thường**.
+- Pha đầu **3–6 tháng**; kéo dài thêm khi không có yếu tố nguy cơ lớn hồi phục được, hoặc yếu tố nguy cơ còn đó.
+- Đề của trường: vẫn chia theo **có sốc hay không**.
 == CORE
 - PAD: ABI ≤ 0,90. ABI > 1,4: đo TBI.
 - Điều trị PAD: bỏ thuốc lá, đi bộ, statin cao, kháng tiểu cầu. Cilostazol cấm khi suy tim.

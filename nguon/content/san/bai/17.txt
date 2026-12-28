@@ -2,6 +2,7 @@ id: 17
 title: HIV và thai kỳ
 part: 2
 src: Giáo trình bài 17 · Slide HIV và thai
+hd: Quyết định 678/QĐ-BYT ngày 26/2/2025 và 1740/QĐ-BYT ngày 16/6/2026 (tóm tắt)
 lead: Điều trị ARV sớm cho mẹ đưa tỷ lệ lây sang con từ khoảng 35% xuống dưới 2%.
 %% learn
 ## HIV trong vài dòng
@@ -47,6 +48,9 @@ Bắt đầu **ngay sau sinh, trước 72 giờ**.
 ## Sau sinh
 - Nuôi con: sữa thay thế hoàn toàn nếu đủ điều kiện an toàn; nếu không: **bú mẹ hoàn toàn 6 tháng đầu** trong khi mẹ dùng ARV tốt, có thể bú đến 24 tháng, đo tải lượng mẹ mỗi 6 tháng. **Không nuôi hỗn hợp.**
 - **Chẩn đoán con: PCR HIV** (sinh và/hoặc 4–6 tuần, nhắc theo lịch). **Kháng thể không dùng trước 18 tháng** vì kháng thể mẹ qua nhau.
+## Phác đồ mới: phòng lây ba bệnh từ mẹ sang con (Bộ Y tế 2025)
+- Xét nghiệm **HIV, viêm gan B và giang mai cùng lúc** ngay lần khám thai đầu, tốt nhất trong 3 tháng đầu.
+- Mẹ HBsAg (+) có tải lượng virus cao mà chưa đủ tiêu chuẩn điều trị: dự phòng bằng tenofovir, **TDF hoặc TAF** (Quyết định 1740 năm 2026).
 %% core
 - Lây nhiều nhất **trong chuyển dạ (50%)**; tải lượng virus là yếu tố quyết định.
 - ARV bắt đầu **ngay, mọi tuổi thai, mọi CD4, suốt đời**.

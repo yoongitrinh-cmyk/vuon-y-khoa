@@ -2,6 +2,7 @@ id: 20
 title: Phương pháp tầm soát ung thư cổ tử cung
 part: 3
 src: Giáo trình bài 20 · Slide Tầm soát ung thư CTC
+hd: ACS 12/2025 (American Cancer Society); ACOG 2026 (American College of Obstetricians and Gynecologists)
 lead: Biết tầm soát ai, bằng gì, bao lâu một lần, và làm gì khi kết quả Pap bất thường.
 %% learn
 ## Vì sao tầm soát hiệu quả?
@@ -18,7 +19,7 @@ lead: Biết tầm soát ai, bằng gì, bao lâu một lần, và làm gì khi 
 | Đã tiêm HPV | **Vẫn tầm soát như chưa tiêm** |
 **Đủ điều kiện ngưng:** 3 Pap âm liên tiếp hoặc 2 co-test âm trong 10 năm, lần gần nhất trong 5 năm.
 Bản 2012 (ACS/USPSTF/ACOG): bắt đầu **21 tuổi**; 21–29: Pap mỗi 3 năm; 30–65: co-test mỗi 5 năm hoặc Pap mỗi 3 năm.
-### Cập nhật 2025–2026
+## Phác đồ mới: lịch tầm soát ung thư cổ tử cung (ACS 12/2025, ACOG 2026)
 | | ACS (12/2025) | ACOG (2026) |
 | Bắt đầu | 25 tuổi | **21 tuổi**, 21–29 dùng Pap mỗi 3 năm |
 | Cách chính | HPV mỗi 5 năm, 25–65 tuổi | HPV mỗi 5 năm, 30–65 tuổi |

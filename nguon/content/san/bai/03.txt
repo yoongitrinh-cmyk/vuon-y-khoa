@@ -2,6 +2,7 @@ id: 3
 title: Tiền mãn kinh – mãn kinh
 part: 1
 src: Giáo trình bài 3 · Slide 19 (QĐ 3977/QĐ-BYT 2024)
+hd: FDA (Hoa Kỳ) 11/2025, đổi nhãn thuốc nội tiết mãn kinh (tóm tắt)
 lead: Chẩn đoán mãn kinh chủ yếu bằng lâm sàng, nhận ra dấu hiệu báo động, và chọn liệu pháp nội tiết đúng người, đúng đường dùng.
 %% learn
 ## Định nghĩa
@@ -48,6 +49,10 @@ Số nang noãn giảm từ 6–7 triệu (thai 20 tuần) → 300.000 (dậy th
 **Chống chỉ định tuyệt đối:** ung thư vú (đang mắc hoặc tiền sử), tiền sử huyết khối/đột quỵ, bệnh mạch vành, bệnh gan tiến triển, ra máu âm đạo chưa rõ nguyên nhân, tăng triglyceride nặng, nguy cơ ung thư nội mạc, đột biến yếu tố V Leiden.
 **Đánh giá trước dùng:** nguy cơ ung thư vú (Gail 5 năm > 1,7% thì thận trọng) và ASCVD 10 năm: < 5% dùng bình thường; **5–10% dùng đường qua da; > 10% chống chỉ định**.
 **Theo dõi:** 1 tháng (dung nạp) → 3 tháng (hiệu quả, chỉnh liều) → 6–12 tháng (nhũ ảnh, lipid, gan, siêu âm).
+## Phác đồ mới: cảnh báo của thuốc nội tiết mãn kinh (FDA 11/2025)
+- FDA **bỏ cảnh báo khung đen** về bệnh tim mạch, ung thư vú và sa sút trí tuệ trên nhãn thuốc nội tiết mãn kinh.
+- **Vẫn giữ** cảnh báo ung thư nội mạc khi dùng **estrogen đơn thuần ở người còn tử cung**.
+- Lợi ích rõ nhất khi bắt đầu **trước 60 tuổi hoặc trong 10 năm sau mãn kinh**. Chống chỉ định trong giáo trình không đổi.
 %% core
 - Mãn kinh = **12 tháng vô kinh**; trên 45 tuổi **không cần xét nghiệm**.
 - Dưới 45 tuổi: **FSH > 40 hai lần cách 4–6 tuần, E2 < 25**; nhớ loại trừ thai, tuyến giáp, prolactin.

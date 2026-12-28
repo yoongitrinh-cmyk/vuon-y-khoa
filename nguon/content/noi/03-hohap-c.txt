@@ -241,6 +241,7 @@ Nữ 52 tuổi, chưa từng hút thuốc, ho khan 2 tháng. CT: u 2,5 cm ngoạ
 #PNT Triệu chứng & Bệnh học Tập 1, bài 13 (tr. 292–310)
 #FA Step 2 CK 11e, chương Pulmonary, PDF tr. 881–882, 935–936
 #YDS Điều trị bệnh Nội khoa 2023, bài 14 (ho ra máu, tr. 246–258); Chẩn đoán bệnh Nội khoa 2023, bài 6
+#HD ERS 2025 (European Respiratory Society), Eur Respir J 2025, doi 10.1183/13993003.01126-2025
 == OVERVIEW
 ## Bản chất bệnh
 - Phế quản **giãn vĩnh viễn, không hồi phục** do vòng xoắn nhiễm trùng – viêm – phá hủy thành phế quản – ứ đọng đàm (vòng xoắn Cole).
@@ -275,6 +276,10 @@ Nữ 52 tuổi, chưa từng hút thuốc, ho khan 2 tháng. CT: u 2,5 cm ngoạ
 - Bệnh thận mạn ure cao (BUN > 35) còn chảy: **desmopressin 0,3 µg/kg**. Tiểu cầu < 50.000: truyền tiểu cầu.
 - **Thuyên tắc động mạch phế quản**: cầm máu 70–99%, nhưng 10–55% chảy lại nên phải hẹn theo dõi. Mổ trong cấp cứu tử vong 25–50%, để dành khi các cách khác thất bại.
 - Yếu tố tiên lượng xấu: ung thư, nấm Aspergillus, nghiện rượu, cần thở máy, tổn thương lan ≥ 2 vùng phổi.
+## Phác đồ mới: điều trị giãn phế quản lâu dài (ERS 2025)
+- **Khuyến cáo mạnh**: làm sạch đường thở cho đa số người bệnh; phục hồi chức năng hô hấp khi giảm khả năng gắng sức; **macrolide dài hạn** khi nguy cơ đợt cấp cao; **kháng sinh hít dài hạn** khi nhiễm Pseudomonas mạn.
+- **Nên tránh**: ICS thường quy (trừ khi kèm hen hoặc COPD); kháng sinh uống dài hạn không phải macrolide.
+- Trước khi dùng macrolide: hỏi bệnh tim, thính lực, gan rồi theo dõi. Vẫn phải **loại trừ NTM** như sách dạy.
 == CORE
 - Ho đàm mủ **mỗi ngày** kéo dài + ran nổ cố định + ngón tay dùi trống = giãn phế quản.
 - Chẩn đoán: **HRCT** (dấu nhẫn, đường ray).

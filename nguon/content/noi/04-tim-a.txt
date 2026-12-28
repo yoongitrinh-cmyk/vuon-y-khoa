@@ -3,7 +3,8 @@
 #TITLE Tăng huyết áp
 #PNT Điều trị Nội khoa, bài 4 (tr. 70–99); Triệu chứng & Bệnh học Tập 1, bài 18 (từ tr. 389)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 99–105
-#YDS sách Y Dược TP.HCM: Điều trị bệnh Nội khoa 2023, bài 1 và bài 7 (đo huyết áp tư thế, tr. 147–161); Chẩn đoán bệnh Nội khoa 2023, bài 2. Hướng dẫn ESC 2024 và AHA/ACC 2025
+#YDS sách Y Dược TP.HCM: Điều trị bệnh Nội khoa 2023, bài 1 và bài 7 (đo huyết áp tư thế, tr. 147–161); Chẩn đoán bệnh Nội khoa 2023, bài 2
+#HD VNHA/VSH 2022; ESC 2024; AHA/ACC 2025
 == OVERVIEW
 ## Định nghĩa và phân độ (huyết áp phòng khám)
 | Phân độ (VNHA/VSH 2022) | Tâm thu | Tâm trương |
@@ -52,7 +53,7 @@
 | Tiền sản giật nặng | < 160/105 | Labetalol/nicardipine + magnesium sulfate |
 >> "**ABCD**": A = ACEi/ARB, B = Beta, C = Canxi, D = Diuretic. Viên đầu tay: **A + C** hoặc **A + D**.
 ~~ First Aid theo ACC/AHA 2017 (bản 2025 thay thế vẫn giữ ngưỡng này): THA bắt đầu từ **130/80** (độ 1 = 130–139/80–89). PNT/VNHA giữ ngưỡng **140/90**. Khi làm đề của trường, dùng 140/90.
-## Mới: ngưỡng và đích theo tuổi (VNHA/VSH 2022)
+## Phác đồ mới: ngưỡng và đích theo tuổi (VNHA/VSH 2022)
 | Tuổi | Dùng thuốc khi tâm thu | Đích tâm thu |
 | 18–69 | ≥ 140; có bệnh đồng mắc ≥ 130 | 120 đến < 140; có bệnh đồng mắc 120 đến < 130 |
 | 70–79 | ≥ 140 | < 140, dung nạp thì xuống 130 |
@@ -60,7 +61,7 @@
 - Tâm trương: dùng thuốc khi ≥ 90, đích **< 80 cho mọi người**.
 - Kiểm soát xong trong **3–6 tháng** với độ 1, **1–3 tháng** với độ 2. Sau đó giữ huyết áp nằm trong khoảng đích càng nhiều ngày càng tốt (gọi là thời gian trong khoảng đích, TTR).
 - **Kháng trị giả** chiếm 30–50% ca "kháng trị": đo lại tại nhà hoặc 24 giờ, hỏi có uống thuốc đều không, có dùng NSAID không, rồi mới thêm thuốc.
-## Mới: Việt Nam, châu Âu và Mỹ khác nhau chỗ nào
+## Phác đồ mới: Việt Nam, châu Âu và Mỹ khác nhau chỗ nào (ESC 2024, AHA/ACC 2025)
 | | Việt Nam (VNHA/VSH 2022) | Châu Âu (ESC 2024) | Mỹ (AHA/ACC 2025) |
 | Gọi là tăng huyết áp từ | 140/90 | 140/90 | **130/80** |
 | Nhóm ngay bên dưới | Bình thường cao 130–139/85–89 | **Huyết áp tăng (elevated) 120–139/70–89** | Huyết áp tăng 120–129/< 80 |
@@ -68,6 +69,7 @@
 | Đích | < 140/90, dung nạp thì < 130/80 | **120–129/70–79** cho đa số | < 130/80 |
 - ESC 2024 **nới đích** khi: ≥ 85 tuổi, suy yếu vừa tới nặng, hạ huyết áp tư thế có triệu chứng, hoặc không dung nạp. Lúc đó hạ tới mức thấp nhất mà người bệnh chịu được.
 - “Huyết áp tăng” của ESC **chưa phải** là tăng huyết áp. Phần lớn người trong nhóm này chỉ cần đổi lối sống.
+- AHA/ACC 2025 còn khuyên: từ **140/90** thì bắt đầu bằng **2 thuốc trong 1 viên**; đo **albumin/creatinine niệu cho mọi người** tăng huyết áp; tính nguy cơ 10 năm bằng thang **PREVENT**.
 - Đề của trường: vẫn dùng **140/90**.
 ## Mới: hạ huyết áp tư thế
 - Gặp ở khoảng 5% người dưới 50 tuổi nhưng **30% người trên 70 tuổi**. Hay choáng váng, ngã khi đứng dậy buổi sáng, sau ăn, sau tắm nóng.
@@ -290,6 +292,7 @@ Nữ 50 tuổi, đau ngực không điển hình, không yếu tố nguy cơ ngo
 #TITLE Rối loạn lipid máu
 #PNT Điều trị Nội khoa, bài 6 (tr. 111–128)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 97–99
+#HD ACC/AHA 2026, công bố 13/3/2026 (American College of Cardiology)
 == OVERVIEW
 ## Khái niệm
 - LDL-C là nguyên nhân trực tiếp của xơ vữa: **giảm càng nhiều, càng sớm càng tốt**. HDL-C thấp là dấu ấn nguy cơ. **Triglyceride ≥ 500 mg/dL** có nguy cơ **viêm tụy cấp**.
@@ -319,6 +322,16 @@ Nữ 50 tuổi, đau ngực không điển hình, không yếu tố nguy cơ ngo
 - Men gan > 3 lần: ngưng hoặc giảm. **Chống chỉ định** thai kỳ, cho con bú, bệnh gan tiến triển.
 >> Bốn nhóm statin: "**Bệnh – 190 – Đường – 7,5**".
 ~~ PNT trình bày theo ACC/AHA 2018 giống First Aid. Lưu ý trong thực hành tim mạch ở Việt Nam hay dùng thêm đích ESC 2019: ASCVD LDL-C **< 55 mg/dL** và giảm ≥ 50%.
+## Phác đồ mới: quay lại đích LDL-C (ACC/AHA 2026)
+- Tính nguy cơ 10 năm bằng thang **PREVENT** (30–79 tuổi, chưa có ASCVD, LDL-C 70–189 mg/dL), thay cho thang cũ vốn đoán nguy cơ cao hơn thực tế.
+| Nguy cơ | PREVENT 10 năm | Đích LDL-C |
+| Thấp | < 3% | Lối sống là chính |
+| Ranh giới, trung bình | 3 đến < 10% | **< 100 mg/dL** |
+| Cao | ≥ 10% | **< 70 mg/dL** |
+| Đã có ASCVD, nguy cơ rất cao | Không cần tính | **< 55 mg/dL** |
+- **Mốc % của PREVENT khác mốc 7,5% và 20% trong sách**: hai thang tính khác nhau, đừng ghép số thang này với mốc thang kia.
+- **Lp(a)** đo ít nhất **một lần** khi trưởng thành: ≥ 125 nmol/L (50 mg/dL) là cao. **ApoB** giúp xem nguy cơ còn sót khi đã điều trị.
+- Có vôi mạch vành (CAC > 0): đích LDL-C < 100 mg/dL, càng nhiều vôi đích càng thấp.
 == CORE
 - 4 nhóm: ASCVD; LDL ≥ 190; đái tháo đường 40–75 tuổi; nguy cơ ≥ 7,5%.
 - Cường độ cao: **atorva 40–80, rosuva 20–40**.

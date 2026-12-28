@@ -403,6 +403,7 @@ Bé gái 6,5 tuổi dậy thì sớm trung ương, tuổi xương 10. Ba mẹ n�
 #GROUP noitietnhi
 #TITLE Đái tháo đường ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 45 (tr. 47–59)
+#HD ISPAD 2024; Quyết định 1760/QĐ-BYT ngày 21/6/2024 về đái tháo đường típ 1 ở trẻ em (đọc bản gốc)
 == OVERVIEW
 ## Tiêu chuẩn chẩn đoán
 - **Triệu chứng (tiểu nhiều, uống nhiều, sụt cân) + đường huyết bất kỳ ≥ 200 mg/dL (11,1 mmol/L)**: đủ, **không cần** nghiệm pháp dung nạp.
@@ -433,6 +434,13 @@ Bé gái 6,5 tuổi dậy thì sớm trung ương, tuổi xương 10. Ba mẹ n�
 - Type 2: tầm soát biến chứng **ngay lúc chẩn đoán**. Thuốc: **metformin**; HbA1c ≥ 8,5% hoặc có ceton: **insulin trước**.
 >> Trẻ **tiểu dầm trở lại + sụt cân**: chích đầu ngón tay ngay hôm nay.
 !! "Trăng mật" không phải khỏi bệnh: giảm liều nhưng **không ngưng**.
+## Phác đồ mới: đích đường huyết và toan ceton (ISPAD 2024, Bộ Y tế 2024)
+| | Sách PNT | Bản mới |
+| Đích HbA1c | < 7% | ISPAD: **≤ 6,5%** nếu có máy đo liên tục hoặc bơm tự động và an toàn; còn lại ≤ 7% |
+| Toan ceton (Bộ Y tế) | Xem bài toan ceton | β-hydroxybutyrate **≥ 3 mmol/L** và pH < 7,3 hoặc HCO₃ < 18 |
+- Mức toan ceton: nhẹ pH < 7,3; vừa **pH < 7,2** hoặc HCO₃ < 10; nặng **pH < 7,1** hoặc HCO₃ < 5.
+- **Hạ đường huyết nặng**: glucagon 1 mg (> 25 kg) hoặc 0,5 mg (< 25 kg) tiêm bắp; tại viện: glucose 10% 2–5 mL/kg tĩnh mạch.
+- HbA1c < 6,5% **chưa loại trừ** đái tháo đường ở trẻ em.
 == CORE
 - Triệu chứng + **≥ 200 mg/dL** là đủ.
 - Type 1: gầy, kháng thể, C-peptide thấp → **insulin suốt đời**.

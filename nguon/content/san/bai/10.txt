@@ -2,6 +2,7 @@ id: 10
 title: Cường giáp và thai kỳ
 part: 2
 src: Giáo trình bài 10
+hd: ATA 2026, bệnh tuyến giáp và thai kỳ (tóm tắt từ nguồn thứ cấp)
 lead: Phân biệt cường giáp thoáng qua do hCG với Basedow, chọn PTU hay MMI theo quý, và xử trí cơn bão giáp.
 %% learn
 ## Tuyến giáp thay đổi thế nào khi có thai?
@@ -41,6 +42,11 @@ Nghĩ khi: **sốt, nhịp rất nhanh, rối loạn tri giác**, nôn, tiêu ch
 4. **Propranolol** uống 20–80 mg mỗi 4–6 giờ hoặc TM chậm.
 5. Hạ sốt, bù dịch, tìm và trị yếu tố khởi phát.
 ! Không vội cho sinh trong bão giáp, trừ khi chỉ định thai vượt nguy cơ của mẹ.
+## Phác đồ mới: thuốc kháng giáp quanh thai kỳ (ATA 2026)
+- **PTU** vẫn là thuốc đầu tay khi chuẩn bị có thai và trong 3 tháng đầu. Người đang dùng MMI nên **đổi trước khi thụ thai**.
+- Bệnh nhẹ, nguy cơ tái phát thấp: có thể **ngưng thuốc** khi biết có thai và theo dõi sát.
+- Sau 16 tuần: **chưa rõ** nên giữ PTU hay đổi sang MMI (giáo trình: PTU hoặc chuyển MMI).
+- Cường giáp dưới lâm sàng: không điều trị. Theo dõi TSH, FT4 mỗi 2–4 tuần trong nửa đầu thai kỳ.
 %% core
 - T4 toàn phần tăng là sinh lý do **TBG**; đánh giá bằng **TSH và FT4**.
 - 3 tháng đầu TSH thấp nhẹ có thể do **hCG**. **TRAb, bướu mạch, lồi mắt** chỉ về Basedow.

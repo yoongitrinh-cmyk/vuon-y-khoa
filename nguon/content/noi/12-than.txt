@@ -4,6 +4,7 @@
 #PNT Triệu chứng & Bệnh học Tập 2, bài 50 (tr. 223–239)
 #FA Step 2 CK 11e, chương Renal/Genitourinary và Infectious Disease, PDF tr. 996–1001
 #YDS Điều trị bệnh Nội khoa 2023, bài 23 và 25; Chẩn đoán bệnh Nội khoa 2023, bài 15
+#HD IDSA 2025, hướng dẫn nhiễm trùng tiểu phức tạp (tóm tắt: American Family Physician 12/2026)
 == OVERVIEW
 ## Phân loại
 | | Viêm bàng quang (dưới) | Viêm đài bể thận (trên) |
@@ -22,12 +23,13 @@
 - **Thai kỳ** (tầm soát tuần 12–16), hoặc **trước thủ thuật niệu có chảy máu**. ==Không điều trị== ở người già, đái tháo đường, đặt thông tiểu.
 ## Điều trị
 | Bệnh cảnh | Kháng sinh |
-| Viêm bàng quang đơn thuần | **Nitrofurantoin 5 ngày, fosfomycin 1 liều 3 g**, TMP-SMX 3 ngày nếu kháng < 20% |
+| Viêm bàng quang đơn thuần | **Nitrofurantoin** 50–100 mg × 4, 5–7 ngày; **fosfomycin 3 g một liều**; TMP-SMX 160/800 mg × 2, 3–7 ngày nếu kháng < 20% |
 | Viêm đài bể thận ngoại trú | Ceftriaxone 1 liều rồi cefpodoxime/ciprofloxacin 7 ngày (levofloxacin 5–7 ngày) theo kháng sinh đồ |
 | Viêm đài bể thận nhập viện | **Ceftriaxone**; nguy cơ ESBL/sốc: **carbapenem** |
 | Thai kỳ | Cephalexin, nitrofurantoin (tránh 3 tháng cuối), fosfomycin; viêm đài bể thận thì nhập viện ceftriaxone. **Tránh quinolone, tetracycline**, TMP-SMX quý 1 và gần sinh |
 | Viêm tiền liệt tuyến cấp | Quinolone hoặc TMP-SMX 2–4 tuần; không xoa bóp tuyến |
 | Tắc nghẽn + nhiễm trùng | **Dẫn lưu khẩn** (JJ hoặc mở thận qua da) + kháng sinh |
+- Nitrofurantoin có **hai dạng**: dạng thường uống 4 lần/ngày (sách PNT); dạng **phóng thích chậm 100 mg × 2, 5 ngày** (First Aid).
 - Nitrofurantoin **không dùng cho viêm đài bể thận** (không đạt nồng độ mô), eGFR < 30.
 - Tái phát ≥ 2 lần/6 tháng hoặc ≥ 3 lần/năm: uống nhiều nước, đi tiểu sau quan hệ, estrogen âm đạo ở mãn kinh, methenamine, kháng sinh dự phòng.
 - Đặt thông: rút hoặc thay ống thông khi điều trị.
@@ -45,10 +47,17 @@
 - **Áp-xe vỏ thận** thường do S. aureus theo đường máu, hợp kháng sinh. **Áp-xe vỏ–tủy** do vi khuẩn ngược dòng, hay cần dẫn lưu. Chẩn đoán bằng CT.
 - **Viêm thận sinh hơi** (đái tháo đường, khí trong thận): chỉ kháng sinh thì tử vong 60–80%, dẫn lưu hoặc cắt thận kéo xuống khoảng 20%.
 - Kháng sinh dự phòng giảm khoảng **95%** tái phát: uống liều thấp hằng ngày, hoặc 1 liều sau quan hệ.
+## Phác đồ mới: đổi cách gọi “phức tạp” (IDSA 2025)
+| | Sách PNT | IDSA 2025 |
+| **Không phức tạp** | Người khỏe, hệ niệu bình thường | Nhiễm trùng **chỉ ở bàng quang**, không sốt, **cả nam lẫn nữ** |
+| **Phức tạp** | Nằm liệt giường, có thủ thuật đường niệu, bất thường giải phẫu hoặc chức năng | Nhiễm trùng **lan khỏi bàng quang**: viêm đài bể thận, có sốt hoặc nhiễm khuẩn huyết, liên quan ống thông |
+| Thời gian, viêm đài bể thận đang đỡ | 7–14–28 ngày tùy mức độ | **7 ngày**; fluoroquinolone 5–7 ngày |
+- Đỡ và uống được thì **chuyển thuốc uống**. Tránh fluoroquinolone nếu đã dùng trong **12 tháng** qua.
+- Viêm tuyến tiền liệt do vi khuẩn **không** nằm trong hướng dẫn này.
 == CORE
 - Dưới: tiểu gắt buốt, không sốt. Trên: sốt, đau hông lưng, trụ bạch cầu.
 - Tác nhân số 1: E. coli. Proteus: sỏi struvite.
-- Bàng quang đơn thuần: nitrofurantoin 5 ngày hoặc fosfomycin 1 liều, không cần cấy.
+- Bàng quang đơn thuần: nitrofurantoin 5–7 ngày hoặc fosfomycin 1 liều, không cần cấy.
 - Viêm đài bể thận: cấy + ceftriaxone, không dùng nitrofurantoin.
 - Vi khuẩn niệu không triệu chứng: chỉ trị thai phụ hoặc trước thủ thuật niệu.
 - Không đỡ sau 48–72 giờ: CT tìm áp-xe, sỏi.
@@ -59,7 +68,7 @@
 == Q
 ?P3
 Nữ 26 tuổi, tiểu gắt, buốt, lắt nhắt 2 ngày. Không sốt, không đau hông lưng, không khí hư, không thai. Que nhúng: leukocyte esterase (+), nitrite (+). HA 114/70, mạch 76, ấn đau nhẹ trên xương mu, vỗ hông lưng không đau. Chị không dị ứng thuốc, 6 tháng nay chưa dùng kháng sinh, eGFR 105. Xử trí?
-+ Nitrofurantoin 100 mg × 2/ngày, 5 ngày :: Viêm bàng quang đơn thuần, chẩn đoán lâm sàng, không cần cấy.
++ Nitrofurantoin phóng thích chậm 100 mg × 2/ngày, 5 ngày :: Viêm bàng quang đơn thuần, chẩn đoán lâm sàng, không cần cấy. Dạng thường theo sách PNT: 50–100 mg × 4/ngày, 5–7 ngày.
 - Ciprofloxacin 14 ngày sau khi có kết quả cấy :: Quá mức, để dành quinolone.
 - Ceftriaxone tĩnh mạch nhập viện :: Không có dấu nhiễm trùng trên.
 - Siêu âm hệ niệu trước điều trị :: Không cần khi đơn thuần.
@@ -262,6 +271,7 @@ Nữ 58 tuổi, hai ngày sau chụp mạch vành: ngón chân tím, mạng tím
 #PNT Điều trị Nội khoa, bài 31 (tr. 536–570); Triệu chứng & Bệnh học Tập 2, bài 54 (tr. 306–322)
 #FA Step 2 CK 11e, chương Renal, PDF tr. 967–970
 #YDS Điều trị bệnh Nội khoa 2023, bài 21 (tr. 342–354); Chẩn đoán bệnh Nội khoa 2023, bài 18
+#HD KDIGO 2024 (bệnh thận mạn) và KDIGO 2026 (thiếu máu trong bệnh thận mạn), kdigo.org
 == OVERVIEW
 ## Định nghĩa và phân giai đoạn (KDIGO)
 - Bất thường cấu trúc hoặc chức năng thận **≥ 3 tháng**: eGFR < 60, **hoặc** dấu tổn thương (albumin niệu ≥ 30 mg/g, cặn lắng, hình ảnh, ghép thận).
@@ -275,7 +285,7 @@ Nữ 58 tuổi, hai ngày sau chụp mạch vành: ngón chân tím, mạng tím
 - Phân biệt mạn với cấp: **thận teo nhỏ hai bên**, thiếu máu, PTH cao, creatinine cao lâu. Ngoại lệ thận to: đái tháo đường, amyloid, đa nang, HIV.
 ## Biến chứng – nhớ theo eGFR giảm
 | Biến chứng | Xử trí |
-| **Thiếu máu** (thiếu EPO) | Bù sắt trước (TSAT ≤ 30%, ferritin ≤ 500), EPO khi Hb < 10, đích **10–11,5**; không > 13 |
+| **Thiếu máu** (thiếu EPO) | Bù sắt trước: ferritin < 100 kèm TSAT < 20%, hoặc trước khi tiêm EPO mà TSAT < 25% kèm ferritin < 200 (chạy thận: < 300). EPO khi Hb < 10, đích **11–12** theo sách PNT; không > 13 |
 | **Rối loạn khoáng xương**: P tăng, Ca giảm, PTH tăng | Hạn chế phospho, **chất gắn phosphate** (sevelamer, canxi), vitamin D, cinacalcet |
 | **Toan chuyển hóa** | Bicarbonate khi HCO3 < 22 |
 | **Tăng K** | Chế độ ăn, lợi tiểu, chất gắn K; xem lại ACEi |
@@ -302,13 +312,23 @@ Nữ 58 tuổi, hai ngày sau chụp mạch vành: ngón chân tím, mạng tím
 - Chuyển bác sĩ thận khi eGFR < 30, đạm niệu A3 kéo dài, giảm nhanh, tăng kali hoặc THA khó trị.
 - **SGLT2i** làm eGFR giảm nhẹ lúc đầu, đó là bình thường, không cần ngưng. Dặn giữ vệ sinh ngừa nấm sinh dục.
 - Ăn nhiều rau quả theo kiểu DASH tốt ở giai đoạn sớm, nhưng **không hợp giai đoạn 4–5** vì dễ tăng kali.
+## Phác đồ mới: làm chậm bệnh và trị thiếu máu (KDIGO 2024, 2026)
+| | Sách PNT | KDIGO mới |
+| Đạm, G3–G5 chưa lọc máu | 0,6–0,75 g/kg/ngày | **0,8 g/kg/ngày**, tránh > 1,3 |
+| Huyết áp | < 130/80 | Tâm thu **< 120** nếu chịu được; nới khi già yếu, hay ngã, hạ huyết áp tư thế |
+| **SGLT2i** khi eGFR ≥ 20 | Bài này của sách chưa nhắc | Đái tháo đường, **hoặc ACR ≥ 200 mg/g, hoặc suy tim**, dù không đái tháo đường |
+| **Bù sắt**, chưa lọc máu | Ferritin < 100 kèm TSAT < 20%; trước EPO: ferritin < 200 kèm TSAT < 25% | Ferritin < 100 kèm TSAT < 40%; hoặc ferritin 100–300 kèm TSAT < 25% |
+| **Bù sắt**, chạy thận | Trước EPO: ferritin < 300 kèm TSAT < 25% | Ferritin **≤ 500** kèm TSAT **≤ 30%** |
+| **EPO**, chưa lọc máu | Khi Hb < 10 | Bắt đầu khi Hb khoảng **8,5–10** |
+- Đang dùng EPO: giữ Hb **dưới 11,5 g/dL**, thường 10–11,5. Sách PNT: đích 11–12.
+- SGLT2i đang dùng thì giữ được cả khi eGFR xuống dưới 20; tạm ngưng khi nhịn ăn lâu, mổ, bệnh nặng.
 == CORE
 - CKD: ≥ 3 tháng, eGFR < 60 hoặc có dấu tổn thương.
 - G3a 45–59, G3b 30–44, G4 15–29, G5 < 15. A1 < 30, A2 30–300, A3 > 300.
 - Nguyên nhân số 1: đái tháo đường, THA.
 - Chậm tiến triển: ACEi/ARB + **SGLT2i** + HA < 130/80.
 - Creatinine tăng ≤ 30% sau ACEi: tiếp tục.
-- Thiếu máu: sắt trước, EPO, đích Hb 10–11,5.
+- Thiếu máu: sắt trước, rồi EPO; đích Hb 11–12 (sách PNT), không vượt 13.
 - PTH tăng, P tăng, Ca giảm → chất gắn phosphate, vitamin D.
 - Chảy máu do ure: desmopressin.
 - Fistula làm trước ≥ 6 tháng; bảo vệ mạch tay.
@@ -392,6 +412,7 @@ Mức eGFR và ACR nào tương ứng CKD giai đoạn G3b A3?
 #PNT Điều trị Nội khoa, bài 32 (tr. 571–606); Triệu chứng & Bệnh học Tập 2, bài 52 (tr. 274–284)
 #FA Step 2 CK 11e, chương Renal, PDF tr. 970–977
 #YDS Chẩn đoán bệnh Nội khoa 2023, bài 14 (mười hội chứng thận học) và bài 16; Điều trị bệnh Nội khoa 2023, bài 25 (lấy nước tiểu, tr. 418–430)
+#HD KDIGO 2025, hướng dẫn bệnh thận IgA và viêm mạch IgA, kdigo.org
 == OVERVIEW
 ## Hai hội chứng
 | | Viêm thận (nephritic) | Thận hư (nephrotic) |
@@ -430,6 +451,13 @@ Mức eGFR và ACR nào tương ứng CKD giai đoạn G3b A3?
 - **Thận đa nang**: di truyền trội, PKD1 khoảng 85%; đau hông, tiểu máu, **THA từ tuổi 20–34**, nang gan 90%, phình mạch não 8%.
 - **Bệnh thận IgA**: chấm điểm **Oxford MEST-C** trên sinh thiết để đoán tiên lượng (gian mạch, nội mao, xơ hóa, teo ống thận, liềm).
 - **Nước tiểu 24 giờ**: bỏ lần tiểu đầu tiên buổi sáng, gom mọi lần sau đó tới hết lần tiểu đầu của sáng hôm sau. Kiểm tra gom đủ bằng creatinine niệu: nam 18–25, nữ 15–20 mg/kg/ngày.
+## Phác đồ mới: bệnh thận IgA (KDIGO 2025)
+- Đích đạm niệu chặt hơn: **< 0,5 g/ngày**, lý tưởng **< 0,3 g/ngày**.
+- Người có nguy cơ mất dần chức năng thận: điều trị **cả hai hướng cùng lúc**.
+| Hướng | Thuốc |
+| Giảm tạo IgA bất thường | **Budesonide phóng thích tại ruột (Nefecon) 9 tháng**; hoặc corticoid toàn thân **liều giảm** kèm thuốc ngừa Pneumocystis |
+| Giảm hại do mất nephron | ACEi/ARB, **SGLT2i**; hoặc **sparsentan** (dùng **thay** ACEi/ARB, không phối hợp) |
+- Sinh thiết sớm hơn khi nghi ngờ. Phụ nữ muốn có thai: ngưng ACEi/ARB, SGLT2i, sparsentan, Nefecon trước.
 == CORE
 - Viêm thận: hồng cầu biến dạng, trụ hồng cầu, THA, đạm < 3,5 g.
 - Thận hư: đạm ≥ 3,5 g, albumin thấp, phù, lipid cao, tăng đông.

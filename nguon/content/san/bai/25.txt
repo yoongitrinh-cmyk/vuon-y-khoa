@@ -2,6 +2,7 @@ id: 25
 title: Lựa chọn biện pháp tránh thai
 part: 4
 src: Giáo trình bài 25 · Slide Lựa chọn phương pháp ngừa thai · Slide Thuốc tránh thai nội tiết (nhóm đặc biệt)
+hd: WHO, tiêu chuẩn chọn biện pháp tránh thai (MEC) bản 6, 2025 (tóm tắt từ nguồn thứ cấp)
 lead: Đi đúng 4 bước tư vấn và dùng phân loại WHO 1–4 để chọn biện pháp an toàn nhất cho từng người.
 %% learn
 ## Bốn tiêu chí của một biện pháp phù hợp
@@ -68,6 +69,11 @@ Không đồng nghĩa với **giá một đơn vị**. Phải tính cả khám �
 | Sau hút thai | Bất kỳ, **bắt đầu ngay** | DCTC khi nhiễm trùng |
 | Dùng rifampicin, phenytoin | DCTC, thuốc tiêm | Viên, que cấy |
 | Quanh mãn kinh | DCTC levonorgestrel | COC khi có nguy cơ tim mạch |
+## Phác đồ mới: thuốc tiêm tránh thai khi cho bú (WHO MEC 2025)
+| Đang cho bú | Giáo trình | WHO 2025 |
+| **< 6 tuần sau sinh, thuốc tiêm progestin** | Loại 3 | **Loại 2**, dùng được |
+| ≥ 6 tuần | Loại 1 | Loại 1 |
+| Que cấy, viên progestin < 6 tuần | Loại 2 | Loại 2 |
 %% core
 - Bốn tiêu chí: **hiệu quả, an toàn, kinh tế, chấp nhận**.
 - **Pearl** = số thai /100 phụ nữ/năm, càng thấp càng tốt.

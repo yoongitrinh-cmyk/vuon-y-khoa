@@ -2,6 +2,7 @@ id: 8
 title: Đái tháo đường thai kỳ
 part: 2
 src: Giáo trình bài 8
+hd: Quyết định 4031/QĐ-BYT ngày 22/12/2026, chương đái tháo đường và thai kỳ (đọc bản gốc)
 lead: Biết tầm soát ai, khi nào, đọc nghiệm pháp 75 g, đặt đích đường huyết và chuẩn bị cuộc sinh an toàn.
 %% learn
 ## Hai khái niệm phải tách riêng
@@ -48,6 +49,15 @@ Béo phì, gia đình ĐTĐ, từng rối loạn dung nạp, từng sinh con to,
 - Sau sổ nhau: nhu cầu insulin **giảm mạnh**, đề phòng mẹ hạ đường huyết.
 - Con: bú sớm, đo đường huyết trong 1–3 giờ đầu và 3 ngày. **< 2,8 mmol/L (50 mg/dL)**: cho ăn; vẫn thấp hoặc nặng: glucose 10% 2 mL/kg TM rồi truyền.
 - Mẹ: làm lại nghiệm pháp **75 g lúc 6–12 tuần sau sinh**, sau đó tầm soát ĐTĐ định kỳ.
+## Phác đồ mới: đái tháo đường thai kỳ (Bộ Y tế 12/2026)
+| | Giáo trình | Quyết định 4031 |
+| Tầm soát sớm | Khi có nguy cơ | Nguy cơ cao: **trước 15 tuần**; mọi người: 24–28 tuần |
+| Tiêu chuẩn 75 g, 24–28 tuần | 5,1 – 10,0 – 8,5 mmol/L | Không đổi |
+| Insulin khởi đầu | Khoảng **0,7 đơn vị/kg/ngày**, 2/3 sáng, 1/3 chiều | **≤ 0,1 đơn vị/kg/ngày**, tăng 1–2 đơn vị mỗi 1–3 ngày |
+| Cách chọn mũi | Nhanh + NPH | Đói cao: insulin nền trước ngủ. Sau ăn cao: insulin nhanh trước bữa đó |
+- Mức 0,7–1,0 đơn vị/kg theo tuổi thai chỉ dành cho **đái tháo đường có từ trước**.
+- Bắt đầu insulin khi **> 20% số lần đo** vượt đích sau 1–2 tuần ăn uống, vận động; dùng ngay nếu đói > 6,9 hoặc bất kỳ > 11 mmol/L.
+- **Metformin không phải đầu tay**, cân nhắc khi không dùng được insulin; tránh khi tăng huyết áp, tiền sản giật, thai chậm tăng trưởng. **Không** dùng sulfonylurea.
 %% core
 - Tầm soát đại trà **24–28 tuần** bằng **75 g/2 giờ**; nguy cơ cao tầm soát ngay lần khám đầu.
 - Chẩn đoán GDM khi **≥ 1 giá trị**: **92 – 180 – 153 mg/dL**.

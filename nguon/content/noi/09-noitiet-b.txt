@@ -3,6 +3,7 @@
 #TITLE Biến chứng cấp của đái tháo đường
 #PNT Điều trị Nội khoa, bài 20 (tr. 392–410)
 #FA Step 2 CK 11e, chương Endocrinology, PDF tr. 200–205
+#HD Đồng thuận ADA/EASD/JBDS/AACE/DTS 2024 về cơn tăng đường huyết ở người lớn (PMC11343900); Quyết định 4031/QĐ-BYT ngày 22/12/2026
 == OVERVIEW
 ## So sánh nhanh
 | | Nhiễm toan ceton (DKA) | Tăng áp lực thẩm thấu (HHS) |
@@ -18,20 +19,20 @@
 - Công thức: **anion gap = Na – (Cl + HCO3)**, bình thường 8–12. **Na hiệu chỉnh = Na + 1,6 × (glucose – 100)/100**. ALTT = 2Na + glucose/18.
 - Natri đo thấp giả do pha loãng; **kali toàn cơ thể thiếu dù K máu bình thường hoặc cao**.
 ## Điều trị DKA – thứ tự ưu tiên
-- **1. Dịch**: NaCl 0,9% 15–20 mL/kg (1–1,5 L) giờ đầu; sau đó 250–500 mL/giờ. Na hiệu chỉnh bình thường/cao: đổi NaCl 0,45%.
+- **1. Dịch**: NaCl 0,9% **1 L trong 30–60 phút đầu**, rồi 1–2 L tiếp (10–15 mL/kg/giờ); sau đó chỉnh theo huyết động, nước tiểu, natri. Na hiệu chỉnh cao: đổi NaCl 0,45% 150–500 mL/giờ.
 - **2. Kali trước insulin**:
 | K máu | Xử trí |
-| **< 3,3** (PNT: rất thấp) | **Bù kali trước, HOÃN insulin** |
-| 3,3–5,2 | Insulin + pha 20–40 mEq KCl mỗi lít dịch, giữ K 4–5 |
-| > 5,2 | Insulin, chưa bù; đo lại mỗi 2 giờ |
+| **< 3,3** | **Bù kali trước 10–20 mEq/giờ, HOÃN insulin** tới khi > 3,3 |
+| 3,3 đến < 5 | Insulin + pha KCl vào mỗi lít dịch, giữ K 4–5: K 3,0–3,9 pha 40 mEq/L, từ 4,0 pha 20 mEq/L |
+| > 5,5 | Insulin, chưa bù; đo lại mỗi 2 giờ |
 - **3. Insulin regular**: 0,1 đơn vị/kg tĩnh mạch rồi 0,1 đơn vị/kg/giờ. Giảm glucose 50–75 mg/dL/giờ.
-- **4. Đường huyết 200–250**: **thêm dextrose 5%**, giảm insulin 0,02–0,05 đơn vị/kg/giờ; **không ngưng insulin khi còn toan**.
-- Bicarbonate chỉ khi **pH < 6,9–7,0**.
-- **Hết DKA**: glucose < 200–250 + ít nhất HCO3 ≥ 18, pH > 7,3, anion gap ≤ 12. Tiêm insulin nền dưới da **1–2 giờ TRƯỚC khi ngưng truyền insulin**.
+- **4. Đường huyết 200–250**: **thêm dextrose 5%**, giảm insulin còn 0,05 đơn vị/kg/giờ hoặc thấp hơn; **không ngưng insulin khi còn toan**.
+- Bicarbonate chỉ khi **pH < 6,9** (sách PNT; vài tài liệu lấy mốc 7,0).
+- **Hết DKA**: glucose < 250, HCO3 > 18, pH > 7,3, anion gap về bình thường. Tiêm insulin nền dưới da **1–2 giờ TRƯỚC khi ngưng truyền insulin**.
 ## Điều trị HHS
-- Dịch là chính, insulin là phụ: bù ≥ 1 L NaCl 0,9% trước rồi insulin 0,05–0,1 đơn vị/kg/giờ. Giảm ALTT ≤ 3–5 mOsm/kg/giờ, giữ glucose 250–300 đến khi tỉnh. Dự phòng huyết khối.
+- Dịch là chính, insulin là phụ: NaCl 0,9% **1 L/giờ trong 2–3 giờ đầu**; Na > 150 thì đổi NaCl 0,45% 200–500 mL/giờ. Bù được ≥ 1 L rồi mới insulin 0,05–0,1 đơn vị/kg/giờ. Giảm ALTT 3–5 mOsm/kg/giờ, giữ glucose 250–300 đến khi tỉnh. Dự phòng huyết khối.
 ## Phù não
-- Trẻ em, hạ glucose/ALTT quá nhanh: đau đầu, lơ mơ, mạch chậm. **Mannitol** hoặc NaCl 3%.
+- Trẻ em, hạ glucose/ALTT quá nhanh: đau đầu, lơ mơ, mạch chậm. **Mannitol** 0,5–1 g/kg trong 20 phút, hoặc NaCl 3% 5–10 mL/kg trong 30 phút.
 ## Hạ đường huyết
 | Độ | Định nghĩa | Xử trí |
 | 1 | 54–69 mg/dL | 15 g đường nhanh, đo lại sau 15 phút (**quy tắc 15–15**) |
@@ -39,14 +40,24 @@
 | 3 | Rối loạn tri giác, cần người giúp | **Glucose 50% 25–50 mL tĩnh mạch** hoặc glucagon 1 mg |
 - Do **sulfonylurea**, nhất là suy thận: theo dõi 24–48 giờ, **octreotide** nếu tái phát. Chẹn beta che triệu chứng trừ **vã mồ hôi**.
 >> DKA "**F-K-I-G**": **F**luid → **K**ali → **I**nsulin → **G**lucose thêm vào khi xuống 250.
-~~ PNT bù kali khi K < 5,0 và liều theo từng mức (20–60 mEq/L); First Aid dùng mốc 3,3 và 5,2. Cả hai đều cấm insulin khi K quá thấp.
+~~ PNT bù kali khi K < 5,0 và liều theo từng mức (20–60 mEq/L); First Aid dùng mốc 3,3 và 5,2, dịch giờ đầu 15–20 mL/kg. Cả hai đều cấm insulin khi K < 3,3.
+## Phác đồ mới: DKA và HHS (ADA/EASD 2024)
+| | Sách PNT | Đồng thuận 2024 |
+| DKA: đường huyết | > 250 mg/dL | **≥ 200 mg/dL**, hoặc đã biết đái tháo đường dù đường huyết thấp hơn |
+| DKA: ceton, toan | Ceton (+), pH < 7,30, HCO3 < 18, anion gap > 12 | **β-hydroxybutyrate ≥ 3,0 mmol/L**; pH < 7,3 và/hoặc HCO3 < 18; anion gap **không còn là tiêu chuẩn chính**, chỉ dùng khi không đo được ceton |
+| HHS: áp lực thẩm thấu | > 320 mOsm/kg | Hiệu dụng (2Na + glucose/18) **> 300**, hoặc toàn phần > 320 |
+| Loại dịch | NaCl 0,9% | NaCl 0,9% **hoặc dịch cân bằng** (như Ringer lactate) |
+| Tốc độ dịch | 1 L trong 30–60 phút đầu, rồi 1–2 L tiếp | **500–1.000 mL/giờ trong 2–4 giờ đầu**; già, suy tim, suy thận: từng đợt 250 mL rồi đánh giá lại |
+| Mốc kali phải hoãn insulin | < 3,3 | **< 3,5 mmol/L** |
+| Khi đường huyết < 250 | Dextrose 5% | Dextrose **5–10%**, insulin **0,05 đơn vị/kg/giờ**, giữ khoảng 200 mg/dL tới khi hết toan |
+- Quyết định 4031 của Bộ Y tế (12/2026) theo cùng hướng: **không tiêm bolus insulin thường quy**, truyền 0,1 đơn vị/kg/giờ; kali < 3,5 thì bù kali trước, chưa cho insulin; bicarbonate chỉ khi pH ≤ 6,9.
 == CORE
 - DKA: pH < 7,3, HCO3 < 18, anion gap cao, ceton. HHS: glucose > 600, ALTT > 320, lơ mơ, không toan.
 - Thứ tự: **dịch → kali → insulin**.
 - **K < 3,3: hoãn insulin**.
 - Glucose 250: thêm dextrose, **không ngưng insulin** đến khi hết toan.
 - Tiêm insulin dưới da 1–2 giờ trước khi ngưng truyền.
-- Bicarbonate chỉ khi pH < 6,9–7,0.
+- Bicarbonate chỉ khi pH < 6,9.
 - Na hiệu chỉnh: +1,6 cho mỗi 100 mg/dL glucose trên 100.
 - Hạ đường huyết tỉnh: 15 g đường. Không tỉnh: glucose 50% tĩnh mạch hoặc glucagon.
 - Hạ đường do sulfonylurea: giữ lại theo dõi, octreotide.
@@ -55,7 +66,7 @@
 == Q
 ?P3
 Nữ 21 tuổi, đái tháo đường típ 1, bỏ insulin 3 ngày vì cảm cúm. Nôn, đau bụng, thở sâu nhanh. HA 98/60, mạch 122. Glucose 468, pH 7,12, HCO3 7, Na 130, Cl 96, K 4,8. Da khô, hơi thở mùi trái cây, bụng đau lan tỏa không đề kháng, phổi trong. Ceton máu 6,1 mmol/L, không có thai. Bước đầu tiên?
-+ Truyền NaCl 0,9% 1–1,5 L trong giờ đầu :: DKA nặng, giảm thể tích; dịch trước, sau đó insulin và kali vì K 3,3–5,2.
++ Truyền NaCl 0,9% 1 L trong 30–60 phút đầu :: DKA nặng, giảm thể tích; dịch trước. K 4,8 nên sau đó cho insulin và pha kali vào dịch.
 - Bicarbonate natri tĩnh mạch :: pH > 7,0, không chỉ định; làm hạ kali, chậm hết ceton.
 - Insulin tĩnh mạch 20 đơn vị một lần :: Sai liều và sai thứ tự.
 - Mổ thăm dò vì đau bụng :: Đau bụng do DKA thường hết khi chỉnh toan.
@@ -235,6 +246,7 @@ Nữ 27 tuổi, BMI 34, tăng 12 kg trong 18 tháng, lo mình bị Cushing sau k
 #TITLE Suy thượng thận
 #PNT Triệu chứng & Bệnh học Tập 1, bài 34 (tr. 750–762)
 #FA Step 2 CK 11e, chương Endocrinology, PDF tr. 227–229
+#HD ESE/Endocrine Society 2024, hướng dẫn suy thượng thận do corticoid (PMC11180513)
 == OVERVIEW
 ## Nguyên phát và thứ phát
 | | Nguyên phát (Addison) | Thứ phát/tam phát |
@@ -266,7 +278,20 @@ Nữ 27 tuổi, BMI 34, tăng 12 kg trong 18 tháng, lo mình bị Cushing sau k
 ## Cai corticoid
 - Giảm 2,5–5 mg prednisone mỗi 3–7 ngày đến liều sinh lý (5–7,5 mg), rồi chuyển hydrocortisone 20 mg sáng, giảm 2,5 mg mỗi vài tuần; đo cortisol sáng trước khi ngưng.
 >> Cơn cấp: **4S** – **S**alt (NaCl), **S**teroid, **S**ugar, **S**earch (tìm nguyên nhân).
+| Liều stress (sách PNT) | Hydrocortisone |
+| Bệnh, mổ nhẹ | 25 mg/ngày |
+| Vừa | 50–75 mg/ngày |
+| Nặng, mổ lớn | 100–150 mg/ngày |
 ~~ PNT dành hẳn bài cho suy thượng thận **do thuốc** vì lạm dụng corticoid phổ biến ở Việt Nam. First Aid tập trung Addison tự miễn. Bài này học cả hai.
+## Phác đồ mới: ngưng corticoid (ESE/Endocrine Society 2024)
+- Dùng corticoid **dưới 3–4 tuần**: ngưng luôn, không cần giảm dần, **bất kể liều**.
+- Dùng lâu hơn: chỉ giảm khi bệnh nền đã yên, xuống tới liều sinh lý (prednisone khoảng 4–6 mg/ngày) rồi **đo cortisol buổi sáng**.
+| Cortisol buổi sáng | Làm gì |
+| **> 300 nmol/L** (10 µg/dL) | Trục đã hồi phục, ngưng an toàn |
+| 150–300 nmol/L (5–10 µg/dL) | Giữ liều sinh lý, đo lại sau vài tuần đến vài tháng |
+| **< 150 nmol/L** (5 µg/dL) | Giữ liều sinh lý, đo lại sau vài tháng |
+- So với sách: mốc “thấp” là 85 nmol/L (3 µg/dL) và làm test ACTH khi ở giữa. Hướng dẫn mới **không làm test ACTH thường quy**.
+- Suy thượng thận do corticoid: **không dùng fludrocortisone**.
 == CORE
 - Nguyên phát: ACTH cao, **sạm da, K cao**; cần cả fludrocortisone.
 - Thứ phát (do thuốc): không sạm da, K bình thường; chỉ cần hydrocortisone.

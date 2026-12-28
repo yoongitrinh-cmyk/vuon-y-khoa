@@ -51,9 +51,12 @@ Khuôn một bài (xem mẫu thật trong `content/noi/`):
 #TITLE Tên bài
 #PNT Nguồn trong giáo trình trường
 #FA Nguồn First Aid  (không bắt buộc)
-#YDS Nguồn Đại học Y Dược TP.HCM hoặc hướng dẫn mới  (không bắt buộc)
+#YDS Nguồn Đại học Y Dược TP.HCM  (không bắt buộc, đi cùng "## Mới: …")
+#HD Nguồn hướng dẫn mới hơn sách  (không bắt buộc, đi cùng "## Phác đồ mới: …")
 == OVERVIEW
 ## Đề mục            (viết "## Mới: …" thì trang gắn nhãn Mới)
+## Phác đồ mới: chủ đề (nguồn, năm)   (khung xanh viền đứt, nhãn "Phác đồ mới")
+~~ Phác đồ mới: …    (một ý ngắn, có ghi năm; không cần #HD)
 - ý chính, **từ khóa**, ==tô vàng==, _nghiêng_
 - - ý con
 | cột | cột |        (dòng đầu là tiêu đề bảng)
@@ -189,5 +192,36 @@ Nguyên tắc: thi ở trường theo giáo trình PNT, phần mới ghi riêng 
 | `s19` | Bảng cân nặng RCOG mới | Đã đọc bản 9/2026, thêm bảng |
 
 Chưa chốt được, đang giữ theo sách: `h41` liều hydrocortisone và fludrocortisone sơ sinh (chưa đọc được hướng dẫn gốc); `h63` mạch ở độ 3 là trên 170 hay trên 150 (chưa có toàn văn Quyết định 292); `h27` số nhát thuốc cắt cơn (các nguồn khác nhau).
+
+### Phác đồ mới và so liều Nội với sách (28/12/2026)
+
+Dòng chính của bài luôn theo **sách PNT**, vì đề của trường chấm theo sách. Hướng dẫn mới hơn nằm riêng trong mục hoặc ô có nhãn **Phác đồ mới**, luôn ghi nguồn và năm, và nói rõ khác sách chỗ nào. Build báo lỗi nếu thiếu năm hoặc thiếu dòng `#HD` (môn Sản: `hd:` ở đầu file). Có ở 78 bài: Nội 27, Ngoại 15, Nhi 23, Sản 13.
+
+Đã so liều môn Nội với *Điều trị bệnh Nội khoa 2023* và *Triệu chứng & Bệnh học* tập 1, 2. Những chỗ trang từng ghi lệch sách, đã sửa:
+
+| Bài | Trước | Sách PNT | Trang |
+|---|---|---|---|
+| `hen` | Prednisone 40–50 mg, 5–7 ngày cho mọi mức | Nhẹ – trung bình 3–5 ngày; nặng methylprednisolone 40 mg TM 5–7 ngày | 36, 39, 40 |
+| `vpcd` | Tối thiểu 5 ngày | Thêm: Legionella, Chlamydia 2–3 tuần; suy giảm miễn dịch > 14 ngày | 59 |
+| `stemi` | Thất phải: NaCl 0,9% 250–500 mL | 0,5–1 L | 168 |
+| `mangtim` | Colchicine không ghi liều | 0,5–0,6 mg × 1 (< 70 kg), × 2 (≥ 70 kg) | 221 |
+| `vntm` | Tụ cầu van tự nhiên 6 tuần | 4–6 tuần, có liều từng thuốc | 249 |
+| `dtd2` | Insulin nền tăng 2 đơn vị mỗi 3 ngày | 2–4 đơn vị, 1–2 lần/tuần | 362 |
+| `dtdcap` | Dịch 15–20 mL/kg giờ đầu; bù kali 20–40 mEq/L | 1 L trong 30–60 phút đầu, rồi 1–2 L; kali theo từng mức; HHS 1 L/giờ × 2–3 giờ | 396–403 |
+| `xogan` | Rifaximin 550 mg × 2 | 400 mg × 3 | 415 |
+| `xhth` | Co mạch 2–5 ngày | 3–5 ngày; terlipressin 2 mg rồi 1 mg mỗi 4 giờ | 416, 439 |
+| `loetdd` | PPI 4–8 và 8–12 tuần | Tá tràng 8 tuần, dạ dày 12 tuần; phác đồ thay thế có levofloxacin + bismuth | 456, 465 |
+| `tieuchay` | C. difficile 10 ngày | Vancomycin 125 mg × 4, 7–10 ngày; hoặc metronidazole 400 mg × 3 | 486 |
+| `vtc` | Chưa ghi ca nặng | 20 mL/kg trong 60–90 phút rồi 250–300 mL/giờ | 451 |
+| `utin` | Nitrofurantoin 5 ngày | 50–100 mg × 4, 5–7 ngày | tập 2, 234 |
+| `ckd` | Bù sắt khi TSAT ≤ 30%, ferritin ≤ 500; đích Hb 10–11,5 | Ferritin < 100 kèm TSAT < 20%; đích Hb 11–12 | 557, 558 |
+| `gout` | Prednisone 5–10 ngày; colchicine trong 24–36 giờ | 5 ngày; tốt nhất trong 24 giờ; dự phòng 1–2 lần/ngày | 609, 611 |
+| `loangxuong` | Canxi 1.000–1.200 mg, vitamin D 800–1.000 IU | 800–1.200 mg, 400–800 IU | 616 |
+
+Chữ quét mờ, nên mở sách giấy xem lại: liều aspirin trong viêm màng ngoài tim (tr. 221, máy đọc ra "75-ỉ00 mg × 3", trang ghi 750–1.000 mg).
+
+Sách PNT không ghi, trang lấy từ nguồn khác: adenosine, atropine, mức J sốc điện, magnesium trong xoắn đỉnh, erythromycin trước nội soi, liều propranolol và carvedilol, desmopressin, ceftriaxone trong viêm khớp do lậu, naproxen trong gút.
+
+Mới có nguồn thứ cấp, chưa đọc toàn văn: ESC 2026 suy tim, ESC 2025 màng ngoài tim, ACC/AHA 2025 hội chứng vành cấp (ticagrelor đơn độc), ATS 2025, ERS 2025, SSC 2026, AASLD/IDSA 2025, IDSA 2025, ACG 2024 H. pylori, EULAR 2025, ATA 2025, AABB 2023, TNM 9, ASCRS 2021.
 
 Kỳ kiểm tra năng lực trong `huong-dan.md` lấy từ văn bản gốc của Hội đồng Y khoa Quốc gia, tra ngày 28/12/2026. Lệ phí, địa chỉ điểm thi và mức điểm đạt lúc đó chưa công bố; nên tra lại từ tháng 1/2027.

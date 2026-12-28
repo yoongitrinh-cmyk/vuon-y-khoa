@@ -319,6 +319,7 @@ Bé 5 tháng nhập viện co giật, Na 116. Mẹ kể hết tiền nên pha 1 
 #GROUP dinhduong
 #TITLE Suy dinh dưỡng ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 84 (tr. 683–695)
+#HD Quyết định 2989/QĐ-BYT ngày 22/9/2026, suy dinh dưỡng cấp ở trẻ 0–59 tháng (đọc bản gốc)
 == OVERVIEW
 ## Ba chỉ số, ba ý nghĩa
 | Chỉ số < −2SD | Tên | Nói lên |
@@ -346,6 +347,15 @@ Bé 5 tháng nhập viện co giật, Na 116. Mẹ kể hết tiền nên pha 1 
 - Tim bẩm sinh, HIV, lao, bệnh ruột, hẹp môn vị, bệnh thận, **bỏ mặc**.
 >> **Phù** là **nặng**, bất kể cân nặng bao nhiêu.
 !! Trẻ suy dinh dưỡng nặng **ít sốt** dù nhiễm trùng nặng: vẫn cho kháng sinh.
+## Phác đồ mới: suy dinh dưỡng cấp nặng (Bộ Y tế 2026)
+- Đổi tên: F-75, F-100, RUTF nay gọi là **thực phẩm dinh dưỡng điều trị đặc biệt công thức 1, 2, 3**.
+| Việc | Cách làm |
+| Hạ đường huyết < 3 mmol/L | Tỉnh: uống 50 mL glucose 10%. Không tỉnh: glucose 10% **5 mL/kg** tĩnh mạch |
+| Mất nước, không sốc | ReSoMal hoặc ORS pha loãng **5 mL/kg mỗi 30 phút trong 2 giờ**, rồi 5–10 mL/kg/giờ. Tả: không dùng ReSoMal |
+| Sốc | **15 mL/kg trong 1 giờ**; khá hơn thì lặp lại 1 lần, không khá thì 4 mL/kg/giờ chờ hồng cầu lắng 10 mL/kg |
+| Kháng sinh | Mọi trẻ nội trú, 7–10 ngày |
+| Sắt | Chỉ từ khoảng **tuần thứ 2**, 3 mg/kg/ngày |
+- **Nuôi ăn lại**: phospho, kali hoặc magie giảm 10–20% là nhẹ, 20–30% vừa, > 30% nặng, trong 5 ngày đầu. Cho vitamin B1 2 mg/kg trước khi nuôi.
 == CORE
 - CC/T: mạn; CN/CC: cấp.
 - Nặng: < −3SD, **MUAC < 115 mm**, hoặc **phù**.
@@ -427,6 +437,7 @@ Bé 20 tháng suy dinh dưỡng nặng, tiêu chảy, lơ mơ, chi lạnh, CRT 5
 #GROUP dinhduong
 #TITLE Thiếu vi chất dinh dưỡng ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 85 (tr. 696–707)
+#HD Quyết định 1019/QĐ-BYT ngày 26/3/2025 về bệnh sởi (đọc bản gốc); Endocrine Society 2024 về vitamin D
 == OVERVIEW
 ## Bảng nhận mặt
 | Thiếu | Dấu ấn | Điều trị |
@@ -454,6 +465,10 @@ Bé 20 tháng suy dinh dưỡng nặng, tiêu chảy, lơ mơ, chi lạnh, CRT 5
 - **Viêm da đầu chi – ruột**: ngưng bú mẹ thì bùng phát viêm da quanh lỗ tự nhiên, tiêu chảy, rụng tóc → **kẽm suốt đời**.
 >> **A – mắt; B1 – tim; C – nướu; D – xương; K – máu; kẽm – da và cái miệng biếng ăn.**
 !! Trẻ **sởi**: cho **vitamin A 2 ngày liền**, giảm mù và tử vong.
+## Phác đồ mới: vitamin A trong sởi, vitamin D dự phòng (Bộ Y tế 2025, Endocrine Society 2024)
+- **Mọi trẻ sởi**: vitamin A **2 liều cách nhau 24 giờ**: < 6 tháng 50.000 IU, 6–11 tháng 100.000 IU, ≥ 12 tháng 200.000 IU.
+- **Liều thứ 3 sau 4–6 tuần**, chỉ khi có dấu thiếu vitamin A hoặc suy dinh dưỡng nặng. Sách ghi ngày 1, ngày 2 và sau 2 tuần.
+- Vitamin D: khuyên bổ sung cho **mọi trẻ 1–18 tuổi** để ngừa còi xương; **không** đo 25-OH-D thường quy ở trẻ khỏe.
 == CORE
 - A: quáng gà, vệt Bitot; sởi phải cho A.
 - Liều A: 50.000 – 100.000 – 200.000 IU.

@@ -2,6 +2,7 @@ id: 5
 title: Chẩn đoán tiền sản
 part: 2
 src: Giáo trình bài 5 · Slide 22
+hd: Quyết định 2818/QĐ-BYT ngày 7/9/2026 về sàng lọc trước sinh và sơ sinh (tóm tắt từ nguồn thứ cấp)
 lead: Phân biệt tầm soát với chẩn đoán, chọn đúng xét nghiệm theo tuổi thai và đọc được kết quả nguy cơ.
 %% learn
 ## Tầm soát khác chẩn đoán
@@ -50,6 +51,11 @@ Phát hiện 80–90% dị tật nặng, 50–60% trung bình, 40–50% nhẹ. C
 | Thai 28–30 tuần | 300 µg (1.500 IU) |
 | Sau sinh **trong 72 giờ** (con Rh dương) | 200–300 µg |
 | Thủ thuật, chảy máu, chấn thương, sảy, thai ngoài tử cung | 200 µg |
+## Phác đồ mới: sàng lọc trước sinh ở Việt Nam (Bộ Y tế 2026)
+- Quyết định 2818 thay Quyết định 1807 năm 2020.
+- **NIPT từ tuần 10**, sau siêu âm xác định tuổi thai; có thể **thay hoặc bổ sung** cho double test.
+- Đến khám trễ, đã qua quý 1: NIPT, hoặc triple/quadruple test, kèm siêu âm hình thái.
+- Nguyên tắc cũ vẫn giữ: NIPT dương tính phải **xác nhận bằng chọc ối hoặc sinh thiết gai nhau**.
 %% core
 - Tầm soát cho **nguy cơ**, chẩn đoán cho **câu trả lời**. NIPT là tầm soát.
 - Combined test **11–13+6 tuần**: NT + PAPP-A + hCG. Triple test **15–20 tuần**. NIPT **từ tuần 9–10**.

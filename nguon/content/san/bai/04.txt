@@ -2,6 +2,7 @@ id: 4
 title: Chăm sóc sức khỏe sinh sản và làm mẹ an toàn
 part: 2
 src: Giáo trình bài 4 · Slide Vệ sinh thai nghén – Làm mẹ an toàn · Slide Sức khỏe sinh sản – KHHGĐ
+hd: WHO, FIGO, ICM 5/10/2025, khuyến cáo băng huyết sau sinh (thông cáo chính thức)
 lead: Hiểu phạm vi sức khỏe sinh sản và biết từng việc phải làm trước, trong, sau sinh để giảm tử vong mẹ và sơ sinh.
 %% learn
 ## Sức khỏe sinh sản là gì?
@@ -56,6 +57,13 @@ Là các hoạt động nâng cao chất lượng chăm sóc bà mẹ và trẻ 
 | **Sắt** | Phải **uống bổ sung**, ăn không đủ | Thịt đỏ, gan, lòng đỏ trứng | Thiếu máu |
 | **Vitamin D, C, K** | Ăn đa dạng, có nắng | Sữa, cá, cam chanh, rau xanh | Kém hấp thu calci, dễ chảy máu |
 > Ý chính: ăn **đủ chất, thêm một bữa**, không kiêng khem vô lý; bỏ rượu, thuốc lá.
+## Phác đồ mới: nhận ra băng huyết sau sinh sớm hơn (WHO, FIGO, ICM 10/2025)
+| | Cách quen dùng | WHO 2025 |
+| Chẩn đoán sau sinh ngả âm đạo | Mất ≥ 500 mL | **≥ 300 mL kèm một dấu bất thường**, hoặc ≥ 500 mL |
+| Dấu bất thường | | Mạch > 100, chỉ số sốc > 1, HA tâm thu < 100 hoặc tâm trương < 60 mmHg |
+| Đo máu mất | Ước lượng bằng mắt | **Túi đo máu** |
+- Đủ tiêu chuẩn thì làm **cùng lúc gói MOTIVE**: xoa tử cung, thuốc co hồi tử cung, **tranexamic acid** (trong 3 giờ), truyền dịch, khám tìm nguyên nhân, chuyển bậc khi chưa cầm.
+- Dự phòng: **oxytocin** trước tiên; carbetocin bền nhiệt khi khó bảo quản lạnh; misoprostol khi không có thuốc tiêm.
 %% core
 - Sức khỏe sinh sản = thoải mái về **thể chất, tinh thần, xã hội**, không chỉ là hết bệnh.
 - Chăm sóc bắt đầu từ **bào thai**.

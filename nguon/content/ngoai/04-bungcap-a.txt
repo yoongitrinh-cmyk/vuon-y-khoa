@@ -181,7 +181,7 @@ Viêm ruột thừa giai đoạn sớm gây đau quanh rốn vì sao?
 - Túi thừa có áp xe > 3–4 cm: dẫn lưu qua da + kháng sinh. Áp xe ruột thừa: tương tự. Không phải viêm phúc mạc nào cũng mở bụng.
 >> Ba chữ **D**: **D**ịch truyền – **D**iệt khuẩn – **D**ọn ổ.
 !! Không đợi huyết áp "đẹp" mới mổ: nguồn nhiễm còn thì sốc không hết.
-~~ PNT ghi đích CVP 8–12 mmHg và ScvO2 (theo EGDT cũ). Hướng dẫn hiện nay không bắt buộc hai đích này, dùng lactate, thời gian làm đầy mao mạch và đánh giá động.
+~~ Phác đồ mới: Surviving Sepsis Campaign 2026: dịch tinh thể **≥ 30 mL/kg trong 3 giờ đầu**; kháng sinh **trong 1 giờ** khi sốc hoặc rất nghi nhiễm trùng, **trong 3 giờ** khi chưa sốc và còn phân vân. Không bắt buộc đích CVP 8–12 mmHg và ScvO2 như PNT ghi (theo EGDT cũ); theo dõi bằng lactate, thời gian làm đầy mao mạch và đánh giá động.
 == CORE
 - Thứ phát = tạng thủng: **nhiều vi trùng, phải mổ**.
 - Nguyên phát = xơ gan: một vi trùng, không mổ.
@@ -285,6 +285,7 @@ Vì sao cefazolin đơn thuần không đủ cho viêm phúc mạc do thủng đ
 #TITLE Viêm ruột thừa cấp
 #PNT Ngoại khoa điều trị PNT 2023, bài 12 (tr. 296–303)
 #FA Step 2 CK 11e, chương Gastrointestinal
+#HD Surgical Infection Society 2024, nhiễm trùng ổ bụng (đọc bản gốc)
 == OVERVIEW
 ## Hai bệnh khác nhau
 | | **Không biến chứng** | **Có biến chứng** |
@@ -322,6 +323,11 @@ Vì sao cefazolin đơn thuần không đủ cho viêm phúc mạc do thủng đ
 - **Trẻ < 5 tuổi, người già**: đến muộn, vỡ nhiều. **Thai phụ**: đau lệch lên cao; mổ nội soi được ở mọi tam cá nguyệt, đừng chờ vì vỡ gây mất thai 20–35%.
 >> Thứ tự kinh điển: **đau → chán ăn → ói → sốt**. Ói trước đau thì nghi lại.
 !! Đói và đòi ăn ở người nghi viêm ruột thừa: xem lại chẩn đoán.
+## Phác đồ mới: kháng sinh sau mổ ruột thừa có biến chứng (SIS 2024)
+| | Sách PNT | SIS 2024 |
+| Chưa thủng | Một liều trước mổ | ≤ 24 giờ |
+| **Có biến chứng, mổ nội soi đã sạch, nguy cơ thấp** | 3–5 ngày | **24–48 giờ**, có thể chuyển sang thuốc uống |
+- Các nghiên cứu phần lớn là ruột thừa **hoại tử**, ít người viêm phúc mạc lan tỏa: nhóm này vẫn dùng khoảng 4 ngày.
 == CORE
 - Đau quanh rốn rồi về **hố chậu phải**, chán ăn, sốt nhẹ.
 - Alvarado: hai dấu 2 điểm là **ấn đau hố chậu phải** và **bạch cầu > 10.000**.
@@ -613,7 +619,7 @@ Vì sao phải nội soi lại sau mổ thủng loét dạ dày (không phải t
 - Không đỡ sau 48–72 giờ hoặc manh tràng ≥ 12 cm: **neostigmine** (theo dõi mạch chậm), nội soi giải áp. Mổ khi thủng.
 >> "Đau quặn – Ói – Chướng – Bí": bốn chữ của tắc ruột. **3–6–9** cho X-quang.
 !! "Mặt trời không được mọc rồi lặn trên một người tắc ruột nghẹt": có dấu nghẹt là mổ, không thử bảo tồn.
-~~ PNT nói xoắn manh tràng nên soi tháo sớm rồi mổ cố định hoặc cắt. Sách Âu Mỹ khuyên mổ cắt ngay vì soi tháo manh tràng thất bại nhiều và dễ thủng.
+~~ Phác đồ mới: xoắn **manh tràng** thì **mổ cắt đoạn**, không nên soi tháo vì hay thất bại và dễ thủng (ASCRS 2021, Hội Phẫu thuật đại trực tràng Hoa Kỳ). PNT nói nên soi tháo sớm rồi mổ cố định hoặc cắt.
 == CORE
 - Ruột non: **dính**; chưa mổ lần nào: **thoát vị**. Đại tràng: **ung thư**.
 - Cơ học đau quặn, nhu động tăng; liệt ruột chướng đều, im.

@@ -4,6 +4,7 @@
 #PNT Điều trị Nội khoa, bài 7 (tr. 129–144); Triệu chứng & Bệnh học Tập 1, bài 19 (tr. 414–427)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 88–90
 #YDS Điều trị bệnh Nội khoa 2023, bài 3; Chẩn đoán bệnh Nội khoa 2023, bài 4
+#HD ACC/AHA 2025, hướng dẫn hội chứng vành cấp (American College of Cardiology)
 == OVERVIEW
 ## Khái niệm
 - Mảng xơ vữa nứt vỡ tạo huyết khối **tắc không hoàn toàn** mạch vành.
@@ -37,6 +38,11 @@
 - Prasugrel ở người < 60 kg: giảm còn 5 mg/ngày.
 - Hết 12 tháng dùng hai thuốc kháng tiểu cầu mà vẫn nguy cơ thiếu máu cao, không chảy máu: có thể kéo dài **ticagrelor 60 mg × 2** cùng aspirin tới 3 năm.
 - Đích LDL-C sau hội chứng vành cấp: **< 55 mg/dL** và giảm ≥ 50%.
+## Phác đồ mới: thuốc sau can thiệp (ACC/AHA 2025)
+- **DAPT ít nhất 12 tháng** vẫn là mặc định khi nguy cơ chảy máu không cao. Đặt stent thì ưu tiên **ticagrelor hoặc prasugrel** hơn clopidogrel.
+- **Bớt aspirin sớm**: dung nạp tốt ticagrelor thì sau **≥ 1 tháng** có thể chuyển sang **ticagrelor đơn độc** để đỡ chảy máu.
+- **Statin cường độ cao cho mọi người**. Đã dùng statin tối đa mà LDL-C còn **≥ 70 mg/dL**: thêm thuốc không phải statin như ezetimibe.
+- Can thiệp qua **động mạch quay** hơn động mạch đùi. Sốc tim do nhồi máu: máy bơm vi trục (Impella) chỉ cho ca chọn lọc.
 == CORE
 - Phân biệt: troponin bình thường = không ổn định; tăng = NSTEMI.
 - ECG trong 10 phút, troponin siêu nhạy 0/1 giờ.
@@ -129,7 +135,7 @@ Nam 54 tuổi, đau ngực tái diễn khi nghỉ tuần qua, hiện không đau
 | Dưới | DII, DIII, aVF | **RCA** (85%) |
 | Thất phải | V3R, V4R | RCA đoạn gần |
 | Sau | V7–V9 (soi gương V1–V3) | RCA/LCx |
-- Nhồi máu **thành dưới**: luôn đo **V4R**. Tam chứng thất phải: **tụt huyết áp + tĩnh mạch cổ nổi + phổi trong** → **truyền dịch, cấm nitrate, morphine, lợi tiểu**.
+- Nhồi máu **thành dưới**: luôn đo **V4R**. Tam chứng thất phải: **tụt huyết áp + tĩnh mạch cổ nổi + phổi trong** → **truyền dịch** (sách PNT: NaCl 0,9% 0,5–1 L để nâng huyết áp), **cấm nitrate, morphine, lợi tiểu**.
 ## Tái tưới máu – thời gian là cơ tim
 - Khởi phát **≤ 12 giờ** (hoặc trễ hơn nếu còn đau, sốc, loạn nhịp).
 - **PCI tiên phát** nếu thực hiện được trong **≤ 120 phút** từ khi chẩn đoán (tại trung tâm có PCI: ≤ 60 phút; chuyển đến: ≤ 90 phút).
@@ -181,7 +187,7 @@ Nam 58 tuổi, đau ngực dữ dội 2 giờ. ECG: ST chênh lên 3–4 mm V1�
 ! Hỏi đồng hồ: PCI có kịp trong 120 phút không?
 ?P4
 Nữ 67 tuổi, đau thượng vị và vã mồ hôi 3 giờ. HA 82/54, mạch 52, tĩnh mạch cổ nổi, phổi trong. ECG: ST chênh lên DII, DIII > DII, aVF, ST chênh lên 1,5 mm V4R. Xử trí ban đầu nào đúng, song song với chuẩn bị PCI?
-+ Truyền NaCl 0,9% 250–500 mL, tránh nitrate :: Nhồi máu thất phải phụ thuộc tiền tải; bolus dịch, nếu không đáp ứng thì dobutamine/norepinephrine.
++ Truyền NaCl 0,9% 500 mL, tránh nitrate :: Nhồi máu thất phải phụ thuộc tiền tải. Sách PNT cho 0,5–1 L để nâng huyết áp: truyền từng đợt, nghe phổi lại sau mỗi đợt. Không đáp ứng thì dobutamine/norepinephrine.
 - Nitroglycerin ngậm dưới lưỡi giảm đau :: Giảm tiền tải làm tụt huyết áp sụp đổ.
 - Furosemide 40 mg vì tĩnh mạch cổ nổi :: Phổi trong; lợi tiểu làm giảm cung lượng thêm.
 - Metoprolol tĩnh mạch :: Đang nhịp chậm và tụt huyết áp.
@@ -249,6 +255,7 @@ Nữ 70 tuổi, STEMI trước ngày thứ 5, đang ổn thì đột ngột ngã
 #PNT Điều trị Nội khoa, bài 9 (tr. 173–185); Triệu chứng & Bệnh học Tập 1, bài 21 (tr. 445–494)
 #FA Step 2 CK 11e, chương Cardiovascular, PDF tr. 68–75
 #YDS Điều trị bệnh Nội khoa 2023, bài 4; Chẩn đoán bệnh Nội khoa 2023, bài 3
+#HD ESC 2026, hướng dẫn suy tim, công bố 28/8/2026 (European Society of Cardiology), doi 10.1093/eurheartj/ehag100
 == OVERVIEW
 ## Định nghĩa và phân loại
 - Hội chứng lâm sàng do bất thường cấu trúc/chức năng tim gây ứ huyết và/hoặc giảm cung lượng.
@@ -295,6 +302,15 @@ Nữ 70 tuổi, STEMI trước ngày thứ 5, đang ổn thì đột ngột ngã
 - **Bằng chứng cho HFpEF** (EF ≥ 50%): nhĩ trái to (> 34 mL/m², rung nhĩ > 40), E/e' > 9, thất trái dày, vận tốc hở ba lá > 2,8 m/s hoặc áp lực phổi tâm thu > 35, NT-proBNP > 125 (rung nhĩ > 365).
 - **SGLT2i cho cả HFpEF** (thử nghiệm EMPEROR-Preserved, DELIVER). Bắt đầu được khi eGFR ≥ 20 (empagliflozin); sách khuyên cẩn thận khi tâm thu < 95.
 - **CRT** còn xét khi block nhánh trái QRS 130–149 ms, QRS ≥ 150 ms không phải block nhánh trái, hoặc cần tạo nhịp thất > 40% thời gian.
+## Phác đồ mới: chỉ còn hai loại theo EF (ESC 2026)
+| | Sách PNT | ESC 2026 |
+| HFrEF | EF ≤ 40% | **EF < 50%** |
+| HFmrEF | EF 41–49% | **Bỏ**, gộp vào HFrEF vì đáp ứng thuốc giống nhau |
+| HFpEF | EF ≥ 50% | EF ≥ 50% |
+| Gọi tên đợt nặng | Suy tim cấp | Suy tim **mất bù** |
+- **Kháng aldosterone (MRA)**: khuyến cáo mức mạnh nhất cho suy tim mạn ở **mọi mức EF**.
+- **Semaglutide hoặc tirzepatide**: nên cân nhắc khi EF bảo tồn **kèm béo phì**.
+- Phần này viết theo thông cáo chính thức của ESC, chưa đối chiếu toàn văn.
 == CORE
 - HFrEF ≤ 40; HFmrEF 41–49; HFpEF ≥ 50.
 - 4 thuốc giảm tử vong: **ARNI/ACEi – chẹn beta – MRA – SGLT2i**. Furosemide chỉ giảm triệu chứng.

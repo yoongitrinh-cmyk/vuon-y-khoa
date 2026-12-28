@@ -18,13 +18,13 @@
 | Bạch cầu dịch | 2.000–50.000 | 2.000–50.000 | > 50.000 |
 - CPPD ở người trẻ: tìm **cường cận giáp, nhiễm sắt**, hạ magie.
 ## Điều trị cơn cấp (càng sớm càng tốt)
-- **NSAID** (naproxen, indomethacin) 5–7 ngày; **colchicine 1 mg rồi 0,5 mg sau 1 giờ** (hiệu quả trong 24–36 giờ đầu); **corticoid** (prednisone 0,5 mg/kg/ngày 5–10 ngày hoặc tiêm khớp).
+- **NSAID** (naproxen, indomethacin) 5–7 ngày; **colchicine 1 mg rồi 0,5 mg sau 1 giờ** (tốt nhất trong 24 giờ đầu); **corticoid** (prednisone 0,5 mg/kg/ngày × 5 ngày, hoặc tiêm khớp).
 - **Suy thận, suy tim, loét, dùng kháng đông: ưu tiên corticoid**. Colchicine: giảm liều khi suy thận, tránh với **clarithromycin, cyclosporine** (ức chế CYP3A4/P-gp).
 ## Hạ acid uric – ai cần
 - **Tophi**; tổn thương xương; **≥ 2 cơn/năm**; hoặc cơn đầu có CKD ≥ G3, acid uric > 9 mg/dL, sỏi niệu. **Không điều trị tăng acid uric không triệu chứng**.
 - **Allopurinol** bắt đầu ≤ 100 mg (suy thận 50 mg), tăng dần, đích **< 6 mg/dL** (< 5 nếu tophi). Có thể bắt đầu trong cơn cấp nếu có kháng viêm kèm; đang dùng thì **không ngưng** trong cơn cấp.
 - **HLA-B*58:01**: tầm soát ở người Đông Nam Á, gốc Hán trước allopurinol → tránh **DRESS/SJS**. Thay: **febuxostat** (thận trọng bệnh tim mạch).
-- **Dự phòng cơn**: colchicine 0,5 mg/ngày hoặc NSAID/prednisone thấp **3–6 tháng** khi bắt đầu.
+- **Dự phòng cơn**: colchicine 0,5 mg, 1–2 lần/ngày, hoặc NSAID/prednisone thấp, **3–6 tháng** khi bắt đầu.
 - Tăng thải: probenecid, benzbromarone – tránh khi eGFR < 50, sỏi. Pegloticase cho gút nặng kháng trị (loại trừ **G6PD**).
 - Đổi thiazide sang **losartan** (thải acid uric).
 >> Gút: "**kim âm chân cái**". CPPD: "**thoi dương gối vôi**".
@@ -50,7 +50,7 @@ Nam 48 tuổi, đau ngón chân cái phải dữ dội từ 3 giờ sáng, sưng
 ! Chẩn đoán gút không dựa vào acid uric trong cơn.
 ?P4
 Nam 66 tuổi, CKD G4 (eGFR 24), suy tim, loét dạ dày cũ, đang warfarin. Gút cấp cổ chân 12 giờ, đã loại trừ nhiễm khuẩn. HA 134/78, EF 35%, INR 2,4, HbA1c 5,8%, nhiệt độ 37,3°C, đau 8/10. Dịch khớp có tinh thể urate, bạch cầu 18.000/mm³, cấy âm tính. Lựa chọn an toàn nhất?
-+ Prednisone 30 mg/ngày 5–7 ngày :: NSAID chống chỉ định cả bốn lý do; colchicine cần giảm liều nhiều.
++ Prednisone 30 mg/ngày × 5 ngày :: Liều sách PNT 0,5 mg/kg/ngày × 5 ngày. NSAID chống chỉ định cả bốn lý do; colchicine cần giảm liều nhiều.
 - Indomethacin 50 mg × 3/ngày :: Suy thận, suy tim, loét, warfarin.
 - Colchicine 1,8 mg trong 1 giờ :: Độc tủy, cơ khi eGFR < 30.
 - Probenecid :: Không điều trị cơn cấp, không hiệu quả khi suy thận.
@@ -117,6 +117,7 @@ Nam 60 tuổi, THA dùng hydrochlorothiazide, 2 cơn gút năm nay. HA 146/88. A
 #TITLE Loãng xương
 #PNT Điều trị Nội khoa, bài 34 (tr. 615–621); Triệu chứng & Bệnh học Tập 2, bài 56 (tr. 332–343)
 #FA Step 2 CK 11e, chương Musculoskeletal/Endocrinology, PDF tr. 212 và 473
+#HD BHOF 2022, Clinician’s Guide (PMC9546973); Hội Loãng xương Thụy Sĩ (SVGO, Swiss Medical Weekly); ACR 2022, loãng xương do corticoid (doi 10.1002/art.42646)
 == OVERVIEW
 ## Chẩn đoán
 - **DXA cột sống thắt lưng và cổ xương đùi, T-score**:
@@ -138,7 +139,7 @@ Nam 60 tuổi, THA dùng hydrochlorothiazide, 2 cơn gút năm nay. HA 146/88. A
 ## Điều trị khi
 - Gãy cổ xương đùi/đốt sống; T-score ≤ –2,5; thiếu xương + **FRAX ≥ 20% (gãy xương chính) hoặc ≥ 3% (cổ xương đùi)**.
 ## Biện pháp nền
-- **Canxi 1.000–1.200 mg/ngày** (ưu tiên từ thức ăn), **vitamin D 800–1.000 IU/ngày**, tập chịu trọng lượng, ngừa té ngã, bỏ thuốc, rượu.
+- **Canxi 800–1.200 mg/ngày** (ưu tiên từ thức ăn), **vitamin D 400–800 IU/ngày** theo sách PNT, tập chịu trọng lượng, ngừa té ngã, bỏ thuốc, rượu.
 ## Thuốc
 | Thuốc | Điểm nhớ |
 | **Bisphosphonate** (alendronate 70 mg/tuần, zoledronic acid 5 mg/năm) | **Đầu tay**. Uống lúc đói, đứng 30 phút; tránh khi eGFR < 30–35, bệnh thực quản. **Nghỉ thuốc sau 5 năm uống/3 năm truyền** nếu nguy cơ thấp |
@@ -149,7 +150,14 @@ Nam 60 tuổi, THA dùng hydrochlorothiazide, 2 cơn gút năm nay. HA 146/88. A
 - Theo dõi DXA sau 1–2 năm.
 - **Do corticoid** (≥ 2,5–5 mg prednisone ≥ 3 tháng): canxi, vitamin D, bisphosphonate theo nguy cơ.
 >> Alendronate: "**uống nước lọc, đứng ba mươi, nhịn ăn, đếm năm năm**".
-~~ PNT dùng ngưỡng FRAX và DXA như First Aid/NOF, bổ sung calcitonin ngắn ngày giảm đau đốt sống. Các hướng dẫn mới (AACE 2020) bắt đầu bằng thuốc tạo xương cho nhóm "nguy cơ rất cao".
+~~ PNT dùng ngưỡng FRAX và DXA như First Aid/NOF, bổ sung calcitonin ngắn ngày giảm đau đốt sống.
+## Phác đồ mới: canxi, vitamin D và nhóm nguy cơ rất cao (BHOF 2022, ACR 2022)
+| Mỗi ngày | Sách PNT | BHOF 2022 |
+| Canxi | 800–1.200 mg | Nam 50–70 tuổi **1.000 mg**; nữ ≥ 51 và nam ≥ 71 tuổi **1.200 mg** (tính cả thức ăn) |
+| Vitamin D | 400–800 IU | **800–1.000 IU** |
+- **Nguy cơ rất cao** (vừa gãy xương, gãy nhiều chỗ, T-score rất thấp): các hướng dẫn gần đây, như của Thụy Sĩ, ưu tiên bắt đầu bằng **thuốc tạo xương** (teriparatide, romosozumab), sau đó nối thuốc chống hủy xương.
+- **Romosozumab**: tối đa 1 năm; tránh ở người nguy cơ tim mạch, đột quỵ cao.
+- **Do corticoid** (ACR 2022): dùng **≥ 2,5 mg/ngày trên 3 tháng** thì đánh giá nguy cơ gãy xương sớm. Nguy cơ vừa trở lên thì dùng thuốc.
 == CORE
 - T-score ≤ –2,5 hoặc gãy cổ xương đùi/đốt sống do lực nhẹ = loãng xương.
 - Đo: nữ ≥ 65, nam ≥ 70, sớm hơn nếu nguy cơ.
@@ -351,6 +359,7 @@ Theo ACR 2019, biện pháp nào KHÔNG được khuyến cáo cho thoái hóa k
 #TITLE Viêm khớp dạng thấp
 #PNT Điều trị Nội khoa, bài 36 (tr. 631–640)
 #FA Step 2 CK 11e, chương Musculoskeletal, PDF tr. 473–476
+#HD EULAR 2025, Ann Rheum Dis 2026 (doi 10.1016/j.ard.2026.01.023)
 == OVERVIEW
 ## Nhận diện
 - Bệnh tự miễn, nữ : nam 3 : 1, 30–60 tuổi. Yếu tố: HLA-DR4, **hút thuốc**.
@@ -371,6 +380,12 @@ Theo ACR 2019, biện pháp nào KHÔNG được khuyến cáo cho thoái hóa k
 - **Thai kỳ**: HCQ, SSZ, prednisone thấp, certolizumab. Cấm MTX, leflunomide.
 >> DIP: thoái hóa. MCP: VKDT. "**M**ềm – **M**CP – **M**ột giờ – **M**TX."
 ~~ PNT theo EULAR và nhắc tầm soát lao, viêm gan trước DMARD sinh học: rất quan trọng ở Việt Nam. First Aid tập trung hình ảnh bàn tay và biến chứng C1–C2.
+## Phác đồ mới: đổi thuốc sớm (EULAR 2025)
+- Bước 1 vẫn là **methotrexate**, kèm corticoid **ngắn hạn**.
+- Sau **3–6 tháng** chưa đạt đích: **thêm thuốc sinh học luôn**. Trước đây phải xét yếu tố tiên lượng xấu rồi mới quyết; nay bỏ bước này, vì thất bại lần đầu đã là tiên lượng xấu.
+- **Ức chế JAK** chỉ sau khi cân nhắc nguy cơ **tim mạch, ung thư, huyết khối**.
+- Thất bại thuốc sinh học đầu: đổi thuốc sinh học khác, **cùng nhóm hay khác nhóm đều được**.
+- Lui bệnh ổn định: giảm thuốc từ từ, **ngưng hẳn thì hay bùng lại**.
 == CORE
 - MCP, PIP, cổ tay đối xứng, cứng sáng > 1 giờ, ≥ 6 tuần, chừa DIP.
 - Anti-CCP đặc hiệu nhất.

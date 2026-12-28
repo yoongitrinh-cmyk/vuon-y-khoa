@@ -2,6 +2,7 @@
 #GROUP ccnhi
 #TITLE Cấp cứu ngừng thở, ngừng tim ở trẻ em
 #PNT Nhi khoa PNT tập 1, bài 1 (tr. 1–17)
+#HD AHA/AAP 10/2025, hồi sức nhi khoa (tóm tắt chính thức của AHA)
 == OVERVIEW
 ## Trẻ em khác người lớn ở đâu?
 - Người lớn hay ngừng tim **do tim**. Trẻ em hay ngừng tim **do thiếu oxy**: viêm phổi, ngạt nước, sặc, sốc.
@@ -40,6 +41,12 @@
 - Tiên lượng não: chờ **sau 72 giờ** và dùng nhiều dấu hiệu, không dựa vào một dấu đơn độc.
 >> Ước cân nặng khi không cân được: dưới 9 tuổi = **tuổi × 2 + 9**; từ 9 tuổi = **tuổi × 3**.
 !! Liều tĩnh mạch và liều qua ống nội khí quản cùng "0,1 mL/kg" nhưng **đậm độ khác nhau 10 lần**.
+## Phác đồ mới: ấn tim và dị vật ở nhũ nhi (AHA/AAP 2025)
+| | Sách PNT | AHA/AAP 2025 |
+| Ấn tim nhũ nhi | 2 ngón cái hoặc 2 ngón tay | **Bỏ cách 2 ngón tay**. Dùng 2 ngón cái ôm ngực; không ôm được thì gót 1 bàn tay |
+| Dị vật, trẻ nhỏ | < 2 tuổi: 5 vỗ lưng + 5 ấn ngực | < 1 tuổi: 5 vỗ lưng + 5 ấn ngực bằng **gót 1 bàn tay** |
+| Dị vật, trẻ lớn | Heimlich | **5 vỗ lưng xen kẽ 5 ấn bụng** |
+| Sau khi tim đập lại | Huyết áp theo tuổi | Giữ huyết áp **trên bách phân vị 10** theo tuổi; tránh > 37,5 °C |
 == CORE
 - Trẻ em ngừng tim chủ yếu do **thiếu oxy**: vừa ấn tim vừa thổi ngạt.
 - Kiểm tra mạch không quá **10 giây**.
@@ -231,6 +238,7 @@ Bé 9 tuổi viêm cơ ức đòn chũm đang tiêm ceftriaxone thì ngứa, n�
 #GROUP ccnhi
 #TITLE Sốc nhiễm khuẩn ở trẻ em
 #PNT Nhi khoa PNT tập 1, bài 3 (tr. 33–54)
+#HD Surviving Sepsis Campaign trẻ em 2026 (tóm tắt từ nguồn thứ cấp, chưa đọc bản gốc)
 == OVERVIEW
 ## Định nghĩa mới: thang Phoenix
 - Trước đây dựa vào **SIRS** (≥ 2/4 tiêu chuẩn, bắt buộc có nhiệt độ hoặc bạch cầu bất thường). SIRS nay chỉ để cảnh giác.
@@ -265,6 +273,11 @@ Bé 9 tuổi viêm cơ ức đòn chũm đang tiêm ceftriaxone thì ngứa, n�
 - Tử vong còn khoảng 30–40% ở nước mình; phát hiện sớm là yếu tố quyết định.
 >> Nhớ ba chữ **D**: **D**ịch, **D**iệt khuẩn, **D**ọn ổ mủ, đều trong giờ đầu.
 !! Tử ban lan nhanh ở trẻ sốt: nghĩ **não mô cầu**, ceftriaxone ngay, đừng chờ xét nghiệm.
+## Phác đồ mới: kháng sinh và dịch trong nhiễm khuẩn huyết (Surviving Sepsis 2026)
+| | Sách PNT | Bản 2026 |
+| Kháng sinh khi có sốc | Trong giờ đầu | Trong **1 giờ** |
+| Kháng sinh khi chưa có sốc | Trong giờ đầu | Đánh giá nhanh, cho trong **3 giờ** |
+| Dịch | 20 mL/kg trong 15 phút | Từng đợt **10–20 mL/kg**, đánh giá lại sau mỗi đợt; tổng tới 40–60 mL/kg giờ đầu **khi có hồi sức nhi** |
 == CORE
 - Sepsis: nghi nhiễm trùng + **Phoenix ≥ 2**.
 - Sốc nhiễm khuẩn: thêm **≥ 1 điểm tim mạch** (MAP thấp, lactate ≥ 5, vận mạch).

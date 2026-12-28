@@ -2,6 +2,7 @@
 #GROUP sosinh
 #TITLE Vàng da ở trẻ sơ sinh
 #PNT Nhi khoa PNT tập 1, bài 18 (tr. 311–347)
+#HD AAP 2022, tăng bilirubin ở trẻ ≥ 35 tuần (đọc bản gốc)
 == OVERVIEW
 ## Sinh lý hay bệnh lý?
 | | **Sinh lý** | **Bệnh lý** (chỉ cần một dấu) |
@@ -30,6 +31,11 @@
 - Mọi trẻ vàng da **trên 2 tuần** phải đo **bilirubin trực tiếp** và nhìn màu phân.
 >> Vàng sớm là do **vỡ** (tán huyết), vàng lâu là do **tắc** (ứ mật) hoặc do **thiếu** (suy giáp).
 !! Trẻ thiếu G6PD: tránh **long não (băng phiến)**, đậu tằm, sulfamide.
+## Phác đồ mới: chiếu đèn và leo thang chăm sóc (AAP 2022)
+- Áp dụng cho trẻ **≥ 35 tuần**. Ngưỡng chiếu đèn nâng nhẹ so với bản 2004, tra theo tuổi thai, giờ tuổi và **yếu tố nguy cơ thần kinh**: albumin < 3 g/dL, tán huyết hoặc thiếu G6PD, nhiễm trùng huyết, không ổn định trong 24 giờ qua. Không còn dùng chủng tộc.
+- **Ngưng chiếu đèn** khi bilirubin giảm **≥ 2 mg/dL dưới ngưỡng lúc bắt đầu chiếu**.
+- **Leo thang chăm sóc** khi bilirubin còn cách ngưỡng thay máu **≤ 2 mg/dL**: chiếu đèn tích cực, truyền dịch, đo bilirubin ít nhất mỗi **2 giờ**, liên hệ nơi thay máu được.
+- IVIG 0,5–1 g/kg trong 2 giờ khi tán huyết miễn dịch, có thể lặp sau 12 giờ: giống sách.
 == CORE
 - Vàng da **trước 24 giờ luôn là bệnh lý**.
 - ABO: mẹ O; Rh: nặng dần ở con sau.
