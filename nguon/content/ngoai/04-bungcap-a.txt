@@ -52,92 +52,177 @@
 - Toan ceton có thể đau bụng dữ dội.
 !! Bẫy thi: bạch cầu bình thường không loại được bụng ngoại khoa.
 == Q
-?P3
-Nữ 23 tuổi, đau hố chậu phải đột ngột 3 giờ, ngất một lần, đau lan vai phải. Mạch 124, HA 84/50, da xanh. Bụng chướng nhẹ, đề kháng vùng dưới. Kinh cuối 7 tuần trước, chị nói "chắc trễ kinh". Hb 8,6 g/dL. Xét nghiệm cần có ngay lập tức?
+?P3 CL 75
+Bệnh nhân nữ, 23 tuổi, nhập khoa Cấp cứu vì đau hố chậu phải đột ngột 3 giờ.
+Bệnh sử: Đau lan vai phải, ngất một lần. Kinh cuối 7 tuần trước, bệnh nhân nói "chắc trễ kinh".
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, da xanh, mạch 124 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 36,6 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Bụng chướng nhẹ, đề kháng vùng dưới.
+Xét nghiệm cận lâm sàng:
+Hb 8,6 g/dL; bạch cầu 11 G/L.
+? Xét nghiệm cần có ngay lập tức phù hợp nhất là gì?
 + Thử thai nhanh :: Ngất, sốc, trễ kinh, đau vai: thai ngoài tử cung vỡ cho đến khi loại trừ.
 - CT bụng có cản quang :: Đang sốc và chưa biết có thai.
 - Amylase và lipase :: Không giải thích mất máu cấp.
 - Nội soi đại tràng :: Không liên quan, trì hoãn.
 ! Nữ tuổi sinh đẻ đau bụng: que thử thai trước máy CT.
-?P4
-Nam 72 tuổi, rung nhĩ không dùng kháng đông, đau bụng quanh rốn dữ dội 4 giờ, ói, đi cầu lỏng 1 lần. Lăn lộn, nhưng bụng mềm, ấn đau rất ít. Mạch 118 không đều, HA 108/70. Bạch cầu 19 G/L, lactate 6,2 mmol/L. X-quang bụng không đặc hiệu. Bước tiếp theo?
+?P4 CL
+Bệnh nhân nam, 72 tuổi, nhập khoa Cấp cứu vì đau bụng quanh rốn dữ dội 4 giờ.
+Bệnh sử: Đau đột ngột, ói, đi cầu lỏng 1 lần, lăn lộn vì đau.
+Tiền sử: Rung nhĩ không dùng kháng đông.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 108/70 mmHg, nhiệt độ 37,2 độ C, nhịp thở 22 lần/phút, SpO2 96% (khí trời), mạch không đều. Bụng mềm, ấn đau rất ít.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 19 G/L; lactate 6,2 mmol/L.
+X quang bụng: không đặc hiệu.
+? Bước tiếp theo phù hợp nhất là gì?
 + CT mạch máu bụng khẩn :: Đau không tương xứng, rung nhĩ, lactate cao: tắc động mạch mạc treo tràng trên.
 - Giảm đau, theo dõi như viêm dạ dày ruột :: Lactate 6,2 không phải viêm ruột thông thường.
 - Nội soi dạ dày :: Không thấy được mạch mạc treo.
 - Chờ đến khi có đề kháng rồi mổ :: Khi có đề kháng thì ruột đã chết.
 ! Đau nhiều, khám ít, tim loạn: mạc treo.
-?P5
-Nam 68 tuổi, tăng huyết áp, hút thuốc, đau hông trái lan bẹn đột ngột 1 giờ. Trước đây chưa từng bị sỏi. Mạch 112, HA 96/58, vã mồ hôi, bụng đầy, có khối đập trên rốn. Nước tiểu 5 hồng cầu/quang trường. Bác sĩ trực định cho CT không cản quang tìm sỏi. Việc đúng nhất?
+?P5 AT
+Bệnh nhân nam, 68 tuổi, nhập khoa Cấp cứu vì đau hông trái lan bẹn đột ngột 1 giờ.
+Bệnh sử: Đau dữ dội, vã mồ hôi. Bác sĩ trực định cho CT không cản quang tìm sỏi.
+Tiền sử: Tăng huyết áp, hút thuốc lá. Chưa từng bị sỏi.
+Khám: Tỉnh, vã mồ hôi, mạch 112 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,5 độ C, nhịp thở 22 lần/phút, SpO2 96% (khí trời). Bụng đầy, có khối đập trên rốn.
+Xét nghiệm cận lâm sàng:
+Nước tiểu: 5 hồng cầu/quang trường.
+Hb 10,9 g/dL.
+? Việc cần làm phù hợp nhất là gì?
 + Siêu âm tại giường tìm phình động mạch chủ :: Gọi phẫu thuật mạch máu song song. Tuổi, tụt áp, khối đập: vỡ phình cho đến khi loại trừ.
 - Chờ CT tìm sỏi như dự định :: Không ổn định, chậm là tử vong.
 - Kháng viêm và cho về uống nhiều nước, tái khám :: Bỏ sót vỡ phình.
 - Đặt JJ niệu quản trái :: Chưa có bằng chứng sỏi.
 ! Cơn đau quặn thận đầu tiên ở người già: đo động mạch chủ.
-?P4
-Nữ 31 tuổi, đái tháo đường type 1, đau khắp bụng và ói nhiều 10 giờ. Thở nhanh sâu, hơi thở mùi trái cây. Bụng ấn đau lan tỏa, đề kháng mơ hồ. Glucose 468 mg/dL, pH 7,08, HCO3 7, ceton (+++), bạch cầu 21 G/L. Thử thai âm. CT chưa làm. Hướng ban đầu?
+?P4 PH 94
+Bệnh nhân nữ, 31 tuổi, nhập khoa Cấp cứu vì đau khắp bụng 10 giờ.
+Bệnh sử: Đau bụng, ói nhiều, tiểu nhiều. Hết insulin 2 ngày nay.
+Tiền sử: Đái tháo đường type 1.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 37 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Thở nhanh sâu, hơi thở mùi trái cây. Bụng ấn đau lan tỏa, đề kháng mơ hồ.
+Xét nghiệm cận lâm sàng:
+Glucose 468 mg/dL; pH 7,08; HCO3 7 mmol/L; ceton (+++).
+Bạch cầu 21 G/L; thử thai âm tính. CT bụng chưa làm.
+? Hướng xử trí ban đầu phù hợp nhất là gì?
 + Trị toan ceton, khám bụng lại sau :: Đau bụng thường giảm khi toan cải thiện; còn đau thì tìm nguyên nhân bụng.
 - Mổ nội soi thám sát ngay :: Bụng giả ngoại khoa do toan; gây mê lúc pH 7,08 rất nguy hiểm.
 - Kháng sinh và chờ cấy phân :: Không giải quyết toan.
 - Thụt tháo vì nghi táo bón :: Không hợp bệnh cảnh.
 ! Toan nặng có thể làm bụng đau như ngoại khoa.
-?P5
-Nữ 77 tuổi, viêm đa cơ dạng thấp, prednisolone 15 mg/ngày. Mệt, chán ăn 2 ngày, "hơi khó chịu ở bụng". Nhiệt độ 37,3 °C, mạch 104, HA 102/60. Bụng chướng nhẹ, ấn không rõ đau, không đề kháng. Bạch cầu 9,8 G/L, creatinine tăng gấp đôi, lactate 3,4 mmol/L. Quyết định hợp lý?
+?P5 CL
+Bệnh nhân nữ, 77 tuổi, nhập viện vì mệt, chán ăn 2 ngày.
+Bệnh sử: "Hơi khó chịu ở bụng", không ói.
+Tiền sử: Viêm khớp dạng thấp, prednisolone 15 mg/ngày.
+Khám: Tỉnh, mệt, mạch 104 lần/phút, huyết áp 102/60 mmHg, nhiệt độ 37,3 độ C, nhịp thở 22 lần/phút, SpO2 95% (khí trời). Bụng chướng nhẹ, ấn không rõ đau, không đề kháng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 9,8 G/L; creatinine tăng gấp đôi mức nền; lactate 3,4 mmol/L.
+? Quyết định phù hợp nhất là gì?
 + CT bụng cản quang sớm sau khi bù dịch :: Corticoid và tuổi già che dấu viêm phúc mạc; lactate, thận, mạch đều báo động.
 - Cho về vì bụng mềm và bạch cầu bình thường :: Dấu bụng không tin được ở người này.
 - Men tiêu hóa và hẹn 1 tuần :: Bỏ sót thủng tạng.
 - Tăng liều corticoid rồi theo dõi tại nhà :: Có thể che thêm, dù cần nhớ liều stress khi nặng.
 ! Bụng im ở người dùng corticoid không phải bụng yên.
-?E1.3T
-Đau bụng kiểu thành có đặc điểm nào?
+?E1.3 BS
+Bệnh nhân nam, 33 tuổi, nhập khoa Cấp cứu vì đau bụng 18 giờ.
+Bệnh sử: Ban đầu đau âm ỉ quanh rốn, khó chỉ chỗ. Từ sáng nay cơn đau đổi kiểu, bác sĩ nghi phúc mạc thành đã bị kích thích.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 38 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Ấn đau hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 15 G/L; CRP 48 mg/L.
+? Kiểu đau nào phù hợp nhất với đau thành (phúc mạc thành bị kích thích)?
 + Đau nhói, chỉ được chỗ đau, nằm im :: Do phúc mạc thành bị kích thích, thần kinh thân thể.
 - Đau âm ỉ ở đường giữa, khó chỉ chỗ :: Kiểu tạng.
 - Đau quặn, lăn lộn tìm tư thế :: Kiểu co thắt tạng rỗng.
 - Đau ở nơi xa tạng bệnh, da vùng đó tăng cảm :: Kiểu quy chiếu.
 ! Chỉ được một ngón: đau thành.
-?E2.4
-Nam 59 tuổi, đái tháo đường, đau thượng vị, buồn nôn, vã mồ hôi 2 giờ. HA 104/68, mạch 52. Bụng mềm, ấn thượng vị không đau thêm. Ông uống thuốc dạ dày không đỡ. X-quang ngực không có liềm hơi. Việc cần làm trong 10 phút đầu?
+?E2.4 CL 33
+Bệnh nhân nam, 59 tuổi, nhập khoa Cấp cứu vì đau thượng vị 2 giờ.
+Bệnh sử: Đau thượng vị, buồn nôn, vã mồ hôi. Uống thuốc dạ dày không đỡ.
+Tiền sử: Đái tháo đường.
+Khám: Tỉnh, vã mồ hôi, mạch 52 lần/phút, huyết áp 104/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Bụng mềm, ấn thượng vị không đau thêm.
+Xét nghiệm cận lâm sàng:
+X quang ngực: không có liềm hơi.
+? Việc cần làm trong 10 phút đầu phù hợp nhất là gì?
 + ECG 12 chuyển đạo (thêm V3R, V4R) :: Nhồi máu cơ tim thành dưới hay giả đau dạ dày, nhất là người đái tháo đường.
 - Nội soi dạ dày cấp cứu :: Nguy hiểm nếu đang nhồi máu.
 - CT bụng cản quang :: Chậm trễ tái tưới máu.
 - Tiêm thuốc ức chế acid rồi theo dõi :: Bỏ sót nhồi máu.
 ! Đau thượng vị sau tuổi 40: điện tim trước đã.
-?E3.4
-Nữ 29 tuổi, thai 26 tuần, đau bụng phải ngang rốn 14 giờ, chán ăn, ói 2 lần. Nhiệt độ 38,1 °C, mạch 106. Ấn đau hông phải cao hơn điểm McBurney. Bạch cầu 17 G/L, nước tiểu bình thường. Siêu âm không thấy ruột thừa, thai bình thường. Bước tiếp theo?
+?E3.4 CL
+Thai phụ 29 tuổi, thai 26 tuần, nhập viện vì đau bụng phải 14 giờ.
+Bệnh sử: Đau ngang rốn bên phải, chán ăn, ói 2 lần.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 106 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 38,1 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Ấn đau hông phải cao hơn điểm McBurney. Tim thai 146 lần/phút, không gò.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 17 G/L; nước tiểu bình thường.
+Siêu âm: không thấy ruột thừa, thai bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + MRI bụng không gadolinium :: Siêu âm không kết luận ở thai phụ thì MRI là bước sau, không có tia xạ.
 - Theo dõi 48 giờ vì bạch cầu tăng là do thai :: Ruột thừa thủng làm tăng mất thai lên 20–35%.
 - Chụp đại tràng cản quang :: Nhiều tia xạ, ít giá trị.
 - Kháng sinh uống và cho về :: Nguy cơ thủng.
 ! Có thai: siêu âm rồi MRI.
-?E4.5
-Nam 46 tuổi, đau thượng vị như dao đâm lúc 2 giờ sáng, nay 6 giờ. Nằm co im, bụng cứng như gỗ. Mạch 116, HA 100/62, nhiệt độ 37,8 °C. X-quang ngực nằm: không thấy khí tự do. Uống thuốc đau khớp nhiều tháng. Amylase tăng 1,5 lần. Hướng xử trí đúng?
+?E4.5 CD
+Bệnh nhân nam, 46 tuổi, nhập khoa Cấp cứu vì đau thượng vị như dao đâm lúc 2 giờ sáng.
+Bệnh sử: Nay là 6 giờ, đau đã lan khắp bụng.
+Tiền sử: Uống thuốc đau khớp nhiều tháng.
+Khám: Nằm co im, mạch 116 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 37,8 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Bụng cứng như gỗ.
+Xét nghiệm cận lâm sàng:
+X quang ngực nằm: không thấy khí tự do.
+Amylase tăng 1,5 lần; bạch cầu 14 G/L.
+? Hướng xử trí phù hợp nhất là gì?
 + Vẫn nghĩ thủng; chụp lại hoặc CT, chuẩn bị mổ :: Chụp phim đứng, hồi sức song song. Phim nằm dễ bỏ sót; liềm hơi chỉ thấy 80–85% ca, amylase tăng nhẹ gặp trong thủng.
 - Viêm tụy cấp; nhịn ăn, truyền dịch và đo lại amylase :: Amylase chỉ tăng 1,5 lần, bụng cứng ngay từ đầu.
 - Đau dạ dày; cho thuốc uống :: Bụng cứng là viêm phúc mạc.
 - Chọc rửa ổ bụng rồi về nhà nếu âm tính :: Không phù hợp với bệnh cảnh này.
 ! Không thấy liềm hơi không có nghĩa là không thủng.
-?E1.4
-Nữ 20 tuổi, đau hố chậu trái dữ dội đột ngột khi chạy bộ, ói nhiều, đau từng đợt. Nhiệt độ 37 °C, mạch 100. Thử thai âm tính. Siêu âm: buồng trứng trái to 8 cm có nang, giảm tưới máu trên Doppler, ít dịch. Xử trí?
+?E1.4 CT 91
+Bệnh nhân nữ, 20 tuổi, nhập khoa Cấp cứu vì đau hố chậu trái đột ngột khi chạy bộ.
+Bệnh sử: Đau dữ dội từng đợt, ói nhiều.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 37 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Ấn đau hố chậu trái, sờ thấy khối căng.
+Xét nghiệm cận lâm sàng:
+Thử thai âm tính.
+Siêu âm: buồng trứng trái to 8 cm có nang, giảm tưới máu trên Doppler, ít dịch.
+? Xử trí phù hợp nhất là gì?
 + Nội soi ổ bụng tháo xoắn, bảo tồn buồng trứng :: Xoắn phần phụ: còn cứu được nếu tháo sớm, cả khi buồng trứng tím.
 - Thuốc tránh thai và siêu âm lại sau 3 tháng :: Dành cho nang cơ năng không biến chứng.
 - Kháng sinh điều trị viêm vùng chậu :: Không sốt, có dấu xoắn.
 - Giảm đau, chờ tự hết :: Buồng trứng hoại tử.
 ! Đau đột ngột + nang to + ói: xoắn.
-?E2.5
-Nam 24 tuổi, đau hố chậu phải 5 giờ, ói. Khám bụng gần như bình thường. Anh ngại, chỉ nói thêm là "đau xuống bìu". Tinh hoàn phải treo cao, nằm ngang, đau dữ dội, mất phản xạ da bìu. Nước tiểu sạch. Quyết định đúng?
+?E2.5 CT 59
+Bệnh nhân nam, 24 tuổi, nhập khoa Cấp cứu vì đau hố chậu phải 5 giờ.
+Bệnh sử: Đau, ói. Bệnh nhân ngại, chỉ nói thêm là "đau xuống bìu".
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bụng gần như bình thường. Tinh hoàn phải treo cao, nằm ngang, đau dữ dội, mất phản xạ da bìu.
+Xét nghiệm cận lâm sàng:
+Tổng phân tích nước tiểu bình thường.
+? Quyết định phù hợp nhất là gì?
 + Mổ thám sát bìu ngay, cố định cả hai bên :: Xoắn tinh hoàn: tỷ lệ cứu giảm nhanh sau 6 giờ; không chờ siêu âm khi rõ.
 - Cắt ruột thừa nội soi :: Bụng bình thường, dấu nằm ở bìu.
 - Kháng sinh điều trị viêm mào tinh, tái khám 2 ngày :: Mất phản xạ da bìu, treo cao: xoắn.
 - Đợi siêu âm Doppler sáng mai :: Tinh hoàn sẽ hoại tử.
 ! Đau bụng dưới ở nam: vén quần khám bìu.
-?E3.4
-Nam 35 tuổi, đau bụng cấp chưa rõ nguyên nhân, đau 9/10. Bác sĩ nội trú sợ cho morphine sẽ làm mất dấu, đợi chuyên khoa ngoại đến sau 3 giờ. HA 128/80, SpO2 98%, tỉnh. Ý kiến đúng?
+?E3.4 TH 108
+Bệnh nhân nam, 35 tuổi, đang chờ khám ngoại khoa vì đau bụng cấp chưa rõ nguyên nhân.
+Bệnh sử: Đau 9/10. Bác sĩ nội trú sợ cho morphine sẽ làm mất dấu, định đợi chuyên khoa ngoại đến sau 3 giờ.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 102 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 37,3 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bụng ấn đau hạ vị và hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13 G/L; CT bụng đang chờ.
+? Ý kiến phù hợp nhất là gì?
 + Cho morphine liều nhỏ, tiếp tục khám lại :: Nghiên cứu cho thấy giảm đau không làm sai chẩn đoán và giúp khám dễ hơn.
 - Không cho gì đến khi có chẩn đoán :: Quan niệm cũ, gây đau đớn không cần thiết.
 - Chỉ cho thuốc chống co thắt uống :: Kém hiệu quả, đang chờ mổ nên nhịn uống.
 - Cho kháng viêm liều cao vì an toàn hơn :: Có thể làm nặng loét, suy thận.
 ! Bớt đau thì khám rõ hơn.
-?E4.3T
-Viêm ruột thừa giai đoạn sớm gây đau quanh rốn vì sao?
+?E4.3 CS
+Bệnh nhân nam, 18 tuổi, đến khám vì đau quanh rốn 5 giờ.
+Bệnh sử: Đau âm ỉ quanh rốn, buồn nôn, chưa đau hố chậu phải.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 37,4 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm, ấn hố chậu phải hơi tức.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 12 G/L.
+Siêu âm: ruột thừa 8 mm, đè không xẹp.
+? Cơ chế phù hợp nhất giải thích vì sao lúc này lại đau quanh rốn là gì?
 + Đau tạng của ruột giữa quy về rốn :: Thần kinh T10; khi viêm lan phúc mạc thành thì đau về hố chậu phải.
 - Mủ chảy lên quanh rốn :: Giai đoạn sớm chưa có mủ.
 - Ruột thừa bình thường luôn nằm sau rốn :: Vị trí thường ở hố chậu phải.
@@ -195,85 +280,165 @@ Viêm ruột thừa giai đoạn sớm gây đau quanh rốn vì sao?
 - Thủng đại tràng bẩn nhất, tử vong cao nhất.
 !! Bẫy thi: lactate cao không chẩn đoán viêm phúc mạc, chỉ cho biết đang nặng.
 == Q
-?P3
-Nam 57 tuổi, đau hố chậu trái 3 ngày, hôm nay đau khắp bụng. Nhiệt độ 39 °C, mạch 128, HA 88/52, bụng co cứng. CT: khí tự do, dịch, thủng đại tràng sigma. Đã truyền 2 L dịch và bắt đầu noradrenaline. Bước nào không được trì hoãn?
+?P3 PH
+Bệnh nhân nam, 57 tuổi, nhập khoa Cấp cứu vì đau khắp bụng.
+Bệnh sử: Đau hố chậu trái 3 ngày, hôm nay đau khắp bụng. Đã truyền 2 L dịch và bắt đầu noradrenaline.
+Tiền sử: Tăng huyết áp.
+Khám: Lừ đừ, mạch 128 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 39 độ C, nhịp thở 28 lần/phút, SpO2 94% (khí trời). Bụng co cứng.
+Xét nghiệm cận lâm sàng:
+CT bụng: khí tự do, dịch, thủng đại tràng sigma.
+Bạch cầu 21 G/L; lactate 4,2 mmol/L.
+? Bước nào không được trì hoãn là phù hợp nhất?
 + Kháng sinh phổ rộng ngay và mổ sớm :: Ví dụ piperacillin-tazobactam. Sốc nhiễm trùng do thủng đại tràng: kháng sinh trong 1 giờ, mổ ngay sau hồi sức ban đầu.
 - Chờ cấy máu có kết quả :: Lấy cấy rồi cho thuốc ngay, không chờ.
 - Hồi sức 24 giờ cho huyết áp bình thường mới mổ :: Nguồn còn thì sốc còn.
 - Dẫn lưu qua da đơn thuần :: Viêm phúc mạc toàn thể có khí tự do, không phải ổ khu trú.
 ! Hồi sức – thuốc – dọn ổ, làm gối nhau.
-?P4
-Nam 63 tuổi, xơ gan, báng bụng, sốt và đau bụng. Dịch báng: đa nhân 8.400/mm³, glucose 28 mg/dL, protein 2,6 g/dL, LDH cao hơn huyết thanh, Gram có trực khuẩn âm, cầu khuẩn dương và vi trùng kỵ khí. Mạch 112, HA 102/60. Bước tiếp theo?
+?P4 CL 53
+Bệnh nhân nam, 63 tuổi, nhập viện vì sốt và đau bụng.
+Bệnh sử: Sốt, đau bụng tăng dần 2 ngày.
+Tiền sử: Xơ gan, báng bụng.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 102/60 mmHg, nhiệt độ 38,7 độ C, nhịp thở 22 lần/phút, SpO2 95% (khí trời). Bụng báng căng, ấn đau khắp.
+Xét nghiệm cận lâm sàng:
+Dịch báng: đa nhân 8.400/mm3; glucose 28 mg/dL; protein 2,6 g/dL; LDH cao hơn huyết thanh; nhuộm Gram có trực khuẩn âm, cầu khuẩn dương và vi khuẩn kỵ khí.
+? Bước tiếp theo phù hợp nhất là gì?
 + CT bụng khẩn tìm thủng tạng rỗng :: Nhiều loại vi trùng, glucose thấp, protein và LDH cao: thứ phát.
 - Ceftriaxone và albumin rồi theo dõi 5 ngày :: Là cách trị viêm phúc mạc nguyên phát, sẽ bỏ sót lỗ thủng.
 - Chọc tháo hết dịch báng :: Không giải quyết nguyên nhân, làm tụt áp.
 - Điều trị lao màng bụng :: Lao tăng lympho, không có vi trùng đa loại.
 ! Dịch báng có nhiều loại vi trùng: ruột thủng.
-?P5
-Nữ 54 tuổi, ngày thứ 7 sau mổ viêm phúc mạc do ruột thừa vỡ. Đã ngưng sốt ngày 3, hôm qua sốt lại 38,9 °C, mót rặn, đi cầu lỏng ít một nhiều lần, tiểu lắt nhắt. Bụng mềm. Thăm trực tràng: thành trước căng, đau, phồng. Bạch cầu 18 G/L. Chẩn đoán và xử trí?
+?P5 CD 2
+Bệnh nhân nữ, 54 tuổi, sốt lại vào ngày thứ 7 sau mổ viêm phúc mạc do ruột thừa vỡ.
+Bệnh sử: Đã hết sốt ngày 3, hôm qua sốt lại, mót rặn, đi cầu lỏng ít một nhiều lần, tiểu lắt nhắt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 38,9 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Bụng mềm. Thăm trực tràng: thành trước căng, đau, phồng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 18 G/L; tổng phân tích nước tiểu bình thường.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 + Áp xe túi cùng Douglas; dẫn lưu ổ mủ :: Qua ngả trực tràng, âm đạo hoặc qua da. Mót rặn, tiểu lắt nhắt, thành trước trực tràng phồng là dấu điển hình.
 - Lỵ trực trùng; kháng sinh uống :: Bối cảnh sau mổ và khám trực tràng chỉ ra ổ mủ.
 - Nhiễm trùng tiểu; kháng sinh 3 ngày :: Không giải thích khối đau thành trước trực tràng.
 - Liệt ruột sau mổ; đặt ống mũi dạ dày, chờ trung tiện :: Vẫn đi cầu, bụng mềm.
 ! Sốt lại + mót rặn sau mổ: thăm trực tràng tìm mủ.
-?P4
-Nam 29 tuổi, mổ nội soi khâu thủng ruột non do nuốt xương, rửa sạch, đến sau 5 giờ. Ngày thứ 4: hết sốt 48 giờ, bạch cầu 8,4 G/L, ăn cháo, bụng mềm. Đang ceftriaxone và metronidazole. Kế hoạch kháng sinh?
+?P4 TH
+Bệnh nhân nam, 29 tuổi, đang nằm viện ngày thứ 4 sau mổ nội soi khâu thủng ruột non do nuốt xương.
+Bệnh sử: Được mổ sau 5 giờ, rửa sạch. Hết sốt 48 giờ, ăn cháo. Đang dùng ceftriaxone và metronidazole.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm, vết mổ khô.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 8,4 G/L; CRP 18 mg/L.
+? Kế hoạch dùng kháng sinh phù hợp nhất là gì?
 + Ngưng kháng sinh :: Nguồn đã kiểm soát, lâm sàng tốt: khoảng 4 ngày là đủ.
 - Dùng đủ 14 ngày tĩnh mạch :: Không thêm lợi ích, tăng kháng thuốc và _C. difficile_.
 - Đổi sang meropenem 7 ngày cho chắc :: Mở rộng phổ vô cớ.
 - Chuyển thuốc uống thêm 3 tuần :: Không có chỉ định.
 ! Sạch nguồn, hết sốt: dừng thuốc.
-?P5
-Nữ 71 tuổi, ICU ngày thứ 9 sau hai lần mổ bục miệng nối đại tràng. Đang meropenem. Sốt 38,6 °C, HA giữ bằng noradrenaline, bạch cầu 22 G/L. CT: không ổ dịch lớn, không xì. Cấy dịch ổ bụng: _Candida albicans_ và _Enterococcus faecium_. Điều chỉnh thuốc hợp lý?
+?P5 TH
+Bệnh nhân nữ, 71 tuổi, còn sốt ngày thứ 9 ở khoa Hồi sức sau hai lần mổ bục miệng nối đại tràng.
+Bệnh sử: Đang dùng meropenem.
+Tiền sử: Đái tháo đường.
+Khám: An thần, thở máy, mạch 112 lần/phút, huyết áp 102/56 mmHg, nhiệt độ 38,6 độ C với noradrenaline. Bụng mềm, dẫn lưu dịch đục.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 22 G/L.
+CT bụng: không ổ dịch lớn, không xì.
+Cấy dịch ổ bụng: Candida albicans và Enterococcus faecium.
+? Điều chỉnh thuốc phù hợp nhất là gì?
 + Thêm echinocandin và vancomycin :: Viêm phúc mạc thứ ba: nấm và cầu ruột nằm ngoài phổ meropenem.
 - Tăng gấp đôi liều meropenem :: Không phủ _Candida_ và _E. faecium_.
 - Ngưng mọi thuốc vì CT sạch :: Đang sốc, cấy dương.
 - Đổi sang metronidazole đơn thuần :: Chỉ phủ kỵ khí.
 ! Mổ nhiều lần, thuốc mạnh rồi vẫn sốt: nghĩ nấm và cầu ruột.
-?E1.3T
-Ba trụ cột điều trị viêm phúc mạc thứ phát là gì?
+?E1.3 PH
+Bệnh nhân nam, 52 tuổi, nhập khoa Cấp cứu vì viêm phúc mạc do thủng ruột non.
+Bệnh sử: Đau bụng 16 giờ, nay đau khắp bụng, tiểu ít.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,8 độ C, nhịp thở 24 lần/phút, SpO2 96% (khí trời). Bụng co cứng.
+Xét nghiệm cận lâm sàng:
+CT bụng: khí và dịch tự do, thủng hồi tràng.
+Bạch cầu 19 G/L; lactate 3,1 mmol/L.
+? Kế hoạch gồm ba việc nào phù hợp nhất?
 + Hồi sức, kháng sinh, kiểm soát ổ nhiễm :: Thiếu trụ nào cũng thất bại.
 - Nhịn ăn, giảm đau, chườm lạnh :: Chỉ là chăm sóc kèm.
 - Lọc máu, corticoid, truyền đạm :: Chỉ dùng chọn lọc.
 - Nội soi đại tràng, thụt tháo, kháng sinh uống :: Có thể làm nặng thêm thủng.
 ! Dịch – thuốc – dọn.
-?E2.4
-Nam 48 tuổi, thủng loét tá tràng 3 giờ. Bụng cứng như gỗ, sốt 37,4 °C, HA 124/80. Học viên thắc mắc sao mổ ra dịch trong, ít mủ dù bụng cứng dữ dội. Giải thích đúng?
+?E2.4 CS
+Bệnh nhân nam, 48 tuổi, được mổ vì thủng loét tá tràng 3 giờ.
+Bệnh sử: Đau thượng vị như dao đâm. Học viên thắc mắc sao mổ ra dịch trong, ít mủ dù bụng cứng dữ dội.
+Tiền sử: Hay dùng thuốc giảm đau kháng viêm.
+Khám: Trước mổ mạch 94 lần/phút, huyết áp 124/80 mmHg, nhiệt độ 37,4 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bụng cứng như gỗ.
+Xét nghiệm cận lâm sàng:
+X quang ngực đứng: liềm hơi dưới hoành.
+Bạch cầu 12 G/L.
+? Lời giải thích phù hợp nhất là gì?
 + Giờ đầu là viêm hóa học do acid :: Vi trùng phát triển sau 12–24 giờ. Vì vậy mổ sớm tiên lượng rất tốt.
 - Người bệnh bị viêm phúc mạc do lao :: Không phù hợp khởi phát đột ngột.
 - Lỗ thủng đã tự lành trước khi mở bụng ra :: Bụng vẫn cứng.
 - Dịch trong nghĩa là máu loãng :: Thủng loét thường ra dịch vị, mật.
 ! Acid gây đau trước, vi trùng gây chết sau.
-?E3.4
-Nữ 66 tuổi, đau hố chậu trái 4 ngày, sốt 38,5 °C, mạch 98, HA 128/76. Bụng đau khu trú bên trái, phần còn lại mềm. CT: túi thừa sigma viêm, áp xe cạnh đại tràng 5 cm có vỏ, không khí tự do. Creatinine bình thường. Xử trí ban đầu tốt nhất?
+?E3.4 CT
+Bệnh nhân nữ, 66 tuổi, nhập viện vì đau hố chậu trái 4 ngày.
+Bệnh sử: Đau hố chậu trái, sốt.
+Tiền sử: Táo bón nhiều năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 38,5 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Bụng đau khu trú bên trái, phần còn lại mềm.
+Xét nghiệm cận lâm sàng:
+CT bụng: túi thừa sigma viêm, áp-xe cạnh đại tràng 5 cm có vỏ, không khí tự do.
+Bạch cầu 16 G/L; creatinine bình thường.
+? Xử trí ban đầu phù hợp nhất là gì?
 + Kháng sinh và dẫn lưu qua da dưới CT :: Ổ khu trú > 3–4 cm, ổn định: tránh được mổ cấp cứu.
 - Mổ Hartmann ngay trong đêm :: Dành cho viêm phúc mạc toàn thể hoặc thất bại dẫn lưu.
 - Kháng sinh uống tại nhà :: Áp xe 5 cm cần nhập viện và dẫn lưu.
 - Nội soi đại tràng ngay để tìm ung thư :: Nguy cơ thủng khi đang viêm; soi sau 6–8 tuần.
 ! Mủ có vỏ, người ổn: kim trước dao.
-?E4.5
-Nam 80 tuổi, nằm viện viêm phổi, đang methylprednisolone. Sáng nay lơ mơ hơn, mạch 120, HA 90/54, bụng chướng, không đề kháng, mất nhu động. X-quang bụng nằm: thấy rõ cả mặt trong và mặt ngoài thành ruột. Lactate 5 mmol/L. Dấu X-quang này nói gì?
+?E4.5 CL
+Bệnh nhân nam, 80 tuổi, lơ mơ hơn từ sáng nay.
+Bệnh sử: Đang nằm viện vì viêm phổi, dùng methylprednisolone ngày thứ 6.
+Tiền sử: COPD.
+Khám: Lơ mơ, mạch 120 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 37,6 độ C, nhịp thở 26 lần/phút, SpO2 92% (khí trời). Bụng chướng, không đề kháng, mất nhu động.
+Xét nghiệm cận lâm sàng:
+X quang bụng nằm: thấy rõ cả mặt trong và mặt ngoài thành ruột.
+Lactate 5 mmol/L.
+? Dấu X quang này phù hợp nhất với điều gì?
 + Khí tự do lượng lớn trong ổ bụng :: Dấu Rigler: hai mặt thành ruột hiện rõ nhờ khí ở cả hai phía.
 - Liệt ruột cơ năng đơn thuần :: Chỉ thấy khí trong lòng ruột.
 - Tắc mật có khí đường mật :: Khí nằm ở vùng gan.
 - Hình ảnh bình thường ở người gầy :: Không bình thường, đang có sốc.
 ! Thấy cả hai mặt thành ruột: có khí ngoài ruột.
-?E1.4
-Nam 39 tuổi, viêm phúc mạc ruột thừa vỡ, 72 kg. Sau 2,5 L dịch: HA trung bình 68 mmHg, mạch 104, lactate từ 4,2 xuống 2,1, nước tiểu 22 mL trong giờ qua. Phổi trong. Chuẩn bị vào phòng mổ. Nhận định về hồi sức?
+?E1.4 TL 112
+Bệnh nhân nam, 39 tuổi, đang được hồi sức, chuẩn bị vào phòng mổ vì viêm phúc mạc ruột thừa vỡ.
+Bệnh sử: Đã truyền 2,5 L dịch.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 94/55 mmHg, nhiệt độ 38,2 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời), huyết áp trung bình 68 mmHg. Cân nặng 72 kg. Nước tiểu 22 mL trong giờ qua. Phổi trong.
+Xét nghiệm cận lâm sàng:
+Lactate từ 4,2 xuống 2,1 mmol/L; creatinine 1,2 mg/dL.
+? Nhận định về hồi sức phù hợp nhất là gì?
 + Chưa đủ, nước tiểu phải ≥ 0,5 mL/kg/giờ :: Tức khoảng 36 mL mỗi giờ. Còn thiếu thể tích, phổi trong nên truyền thêm được, song song với đi mổ.
 - Đã đủ, bắt đầu furosemide để tiểu nhiều hơn :: Lợi tiểu làm thiếu dịch thêm.
 - Phải ngưng mổ đến khi mạch dưới 80 :: Không trì hoãn kiểm soát nguồn.
 - Dịch quá nhiều, cần hạn chế 500 mL/ngày :: Không có dấu quá tải.
 ! 0,5 mL/kg/giờ là lời thận nói.
-?E2.5
-Nữ 45 tuổi, viêm phúc mạc phân 40 giờ. Khi mổ: phù ruột nhiều, HA 80/44 với hai vận mạch, nhiệt độ 34,2 °C, pH 7,14, INR 2,0. Đã cắt đoạn sigma thủng. Lựa chọn kết thúc cuộc mổ an toàn nhất?
+?E2.5 CT
+Bệnh nhân nữ, 45 tuổi, đang được mổ vì viêm phúc mạc phân 40 giờ.
+Bệnh sử: Đã cắt đoạn sigma thủng. Ruột phù nhiều.
+Tiền sử: Khỏe mạnh.
+Khám: Đang gây mê, mạch 134 lần/phút, huyết áp 80/44 mmHg, nhiệt độ 34,2 độ C với hai vận mạch.
+Xét nghiệm cận lâm sàng:
+pH 7,14; INR 2,0; lactate 6,8 mmol/L.
+? Lựa chọn kết thúc cuộc mổ an toàn và phù hợp nhất là gì?
 + Đóng hai đầu ruột, để hở bụng, về ICU :: Hút áp lực âm tạm, mổ lại sau 24–48 giờ. Mổ kiểm soát tổn thương khi có tam chứng chết và ruột phù.
 - Nối đại tràng ngay rồi đóng bụng kín :: Miệng nối dễ bục, đóng căng gây chèn ép khoang.
 - Cắt thêm toàn bộ đại tràng để dự phòng :: Kéo dài cuộc mổ vô ích.
 - Đóng bụng và ngưng điều trị :: Còn cơ hội hồi phục.
 ! Sinh lý kiệt: dừng tay, sưởi ấm, quay lại sau.
-?E3.3T
-Vì sao cefazolin đơn thuần không đủ cho viêm phúc mạc do thủng đại tràng?
+?E3.3 TH
+Bệnh nhân nam, 60 tuổi, nhập khoa Cấp cứu vì viêm phúc mạc do thủng đại tràng.
+Bệnh sử: Đau bụng 12 giờ. Bác sĩ trẻ ghi y lệnh cefazolin đơn thuần, bác sĩ trưởng tua yêu cầu đổi.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, mạch 116 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 38,7 độ C, nhịp thở 24 lần/phút, SpO2 96% (khí trời). Bụng co cứng.
+Xét nghiệm cận lâm sàng:
+CT bụng: khí tự do, dịch quanh đại tràng sigma.
+Bạch cầu 20 G/L; creatinine 1,0 mg/dL.
+? Lý do phù hợp nhất để đổi thuốc là gì?
 + Không phủ tốt vi trùng kỵ khí :: Đại tràng chứa kỵ khí nhiều gấp 1.000 lần hiếu khí; phải thêm metronidazole hoặc dùng thuốc phổ rộng.
 - Thuốc không vào được dịch ổ bụng :: Cefazolin vẫn vào dịch ổ bụng.
 - Thuốc chỉ có dạng uống :: Cefazolin là thuốc tiêm.
@@ -341,92 +506,178 @@ Vì sao cefazolin đơn thuần không đủ cho viêm phúc mạc do thủng đ
 - Chữa bằng kháng sinh: 1/3 sẽ mổ lại sau này; sỏi phân thì nên mổ.
 !! Bẫy thi: khối đau hố chậu phải ngày thứ 7, bụng mềm, còn ổn: kháng sinh và dẫn lưu.
 == Q
-?P3
-Nam 19 tuổi, đau quanh rốn 16 giờ, giờ đau hố chậu phải, chán ăn, nôn 1 lần. Nhiệt độ 37,9 °C, ấn đau và phản ứng dội ở McBurney. Bạch cầu 14,2 G/L, đa nhân 86%. Điểm Alvarado và hướng xử trí?
+?P3 CD
+Bệnh nhân nam, 19 tuổi, nhập khoa Cấp cứu vì đau bụng 16 giờ.
+Bệnh sử: Đau quanh rốn rồi chuyển xuống hố chậu phải, chán ăn, nôn 1 lần.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 37,9 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Ấn đau và phản ứng dội ở điểm McBurney.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 14,2 G/L, đa nhân 86%.
+? Điểm Alvarado và hướng xử trí phù hợp nhất là gì?
 + 10 điểm; hội chẩn ngoại, chuẩn bị mổ :: Đủ cả tám mục; ≥ 7 điểm là khả năng cao.
 - 5 điểm; cho về, tái khám 24 giờ :: Tính thiếu; đủ các dấu chính.
 - 4 điểm; tìm bệnh khác :: Không đúng với bệnh cảnh điển hình.
 - 7 điểm; dùng kháng sinh uống tại nhà :: Có viêm phúc mạc khu trú, cần nhập viện.
 ! Hai mục đáng 2 điểm: ấn đau và bạch cầu.
-?P4
-Nữ 52 tuổi, đau hố chậu phải 8 ngày, sốt, nay bớt đau. Sờ khối 6 cm chắc, đau ở hố chậu phải, phần bụng còn lại mềm. Mạch 88, HA 126/80, 37,9 °C. CT: ruột thừa vỡ, áp xe 4,5 cm có vỏ. Kế hoạch?
+?P4 PH
+Bệnh nhân nữ, 52 tuổi, nhập viện vì đau hố chậu phải 8 ngày.
+Bệnh sử: Đau, sốt, nay bớt đau.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 126/80 mmHg, nhiệt độ 37,9 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Khối 6 cm chắc, đau ở hố chậu phải, phần bụng còn lại mềm.
+Xét nghiệm cận lâm sàng:
+CT bụng: ruột thừa vỡ, áp-xe 4,5 cm có vỏ.
+Bạch cầu 15 G/L.
+? Kế hoạch điều trị phù hợp nhất là gì?
 + Kháng sinh, dẫn lưu qua da, soi đại tràng sau :: Soi sau 6–8 tuần. Ổ khu trú, ổn định; mổ lúc này dễ chảy máu, tổn thương ruột. Trên 40 tuổi cần loại ung thư manh tràng.
 - Mổ cắt ruột thừa cấp cứu ngay :: Mô viêm dính, tăng tai biến, có khi phải cắt đại tràng phải.
 - Kháng sinh rồi thôi, không cần theo dõi gì thêm :: Bỏ sót ung thư manh tràng.
 - Cắt đại tràng phải ngay hôm nay :: Chưa có bằng chứng ung thư, đang viêm.
 ! Đã thành khối: hạ nhiệt trước, soi sau.
-?P5
-Nữ 30 tuổi, thai 31 tuần, đau hông phải ngang rốn 20 giờ, ói, sốt 38,3 °C. Bạch cầu 18 G/L. Siêu âm không thấy ruột thừa, MRI: ruột thừa 11 mm, thâm nhiễm mỡ, không áp xe. Tim thai tốt, không gò. Chị sợ mổ ảnh hưởng con. Tư vấn tốt nhất?
+?P5 CT
+Thai phụ 30 tuổi, thai 31 tuần, nhập viện vì đau hông phải 20 giờ.
+Bệnh sử: Đau ngang rốn bên phải, ói. Lo mổ ảnh hưởng con.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 38,3 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Ấn đau hông phải ngang rốn. Tim thai 148 lần/phút, không gò.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 18 G/L.
+Siêu âm: không thấy ruột thừa. MRI bụng: ruột thừa 11 mm, thâm nhiễm mỡ, không áp-xe.
+? Tư vấn phù hợp nhất là gì?
 + Mổ cắt ruột thừa sớm :: Vỡ làm mất thai 20–35%; mổ sớm nguy cơ thấp hơn nhiều.
 - Kháng sinh đến khi sinh rồi mổ :: Nguy cơ vỡ, nhiễm trùng, sinh non.
 - Mổ lấy thai trước rồi cắt ruột thừa :: Thai 31 tuần, không có chỉ định sản khoa.
 - Theo dõi 48 giờ vì bạch cầu tăng khi có thai :: MRI đã xác định chẩn đoán.
 ! Thai không sợ mổ sớm, thai sợ vỡ.
-?P4
-Nam 27 tuổi, viêm ruột thừa 9 mm trên CT, không thủng, không áp xe, có sỏi phân 8 mm. Anh đọc báo và xin "uống kháng sinh thay mổ". Khỏe mạnh, không dị ứng. Tư vấn đúng?
+?P4 GT
+Bệnh nhân nam, 27 tuổi, nhập viện vì viêm ruột thừa, xin "uống kháng sinh thay mổ".
+Bệnh sử: Đau hố chậu phải 14 giờ. Đọc báo thấy có thể không cần mổ.
+Tiền sử: Khỏe mạnh, không dị ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 37,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ấn đau hố chậu phải, không đề kháng.
+Xét nghiệm cận lâm sàng:
+CT bụng: ruột thừa 9 mm, không thủng, không áp-xe, có sỏi phân 8 mm.
+Bạch cầu 13 G/L.
+? Tư vấn phù hợp nhất là gì?
 + Nên mổ, vì có sỏi phân thì thuốc hay thất bại :: Sỏi phân là yếu tố dự báo thất bại.
 - Kháng sinh luôn tốt hơn mổ ở mọi trường hợp :: 30–40% phải mổ trong 5 năm.
 - Không ai được dùng kháng sinh đơn thuần bao giờ :: Là lựa chọn hợp lệ cho người không sỏi phân, hiểu rõ nguy cơ.
 - Uống kháng sinh tại nhà không cần tái khám :: Thiếu an toàn.
 ! Sỏi phân: đừng đánh cược với thuốc.
-?P5
-Nam 34 tuổi, đau bụng 3 ngày, tối qua đau đột ngột giảm, sáng nay đau khắp bụng. 39,6 °C, mạch 134, HA 84/46, bụng co cứng. Lactate 5,2 mmol/L, creatinine 2,0 mg/dL. Siêu âm: dịch tự do, ruột thừa không rõ. Trình tự đúng nhất?
+?P5 PH 112
+Bệnh nhân nam, 34 tuổi, nhập khoa Cấp cứu vì đau khắp bụng.
+Bệnh sử: Đau bụng 3 ngày, tối qua đau đột ngột giảm, sáng nay đau khắp bụng.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 134 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 39,6 độ C, nhịp thở 28 lần/phút, SpO2 94% (khí trời). Bụng co cứng.
+Xét nghiệm cận lâm sàng:
+Lactate 5,2 mmol/L; creatinine 2,0 mg/dL; bạch cầu 23 G/L.
+Siêu âm: dịch tự do, ruột thừa không rõ.
+? Trình tự xử trí phù hợp nhất là gì?
 + Dịch, kháng sinh phổ rộng, rồi mổ trong vài giờ :: Thêm vận mạch nếu cần. Ruột thừa vỡ, sốc nhiễm trùng: hồi sức ngắn và mổ gối nhau.
 - Mổ lập tức không cần hồi sức :: Khởi mê trên người đang sốc chưa bù dễ ngưng tim.
 - Kháng sinh 5 ngày, hẹn mổ nguội :: Viêm phúc mạc toàn thể không trị bảo tồn.
 - Chụp CT, MRI đầy đủ rồi quyết định sau 24 giờ :: Chẩn đoán viêm phúc mạc đã rõ.
 ! Đau bớt rồi đau khắp: vỡ.
-?E1.3T
-Dấu hiệu psoas dương tính gợi ý ruột thừa nằm ở đâu?
+?E1.3 BS
+Bệnh nhân nam, 28 tuổi, nhập viện vì đau hông phải 1 ngày.
+Bệnh sử: Đau hông lưng phải, đi hơi khom, sốt nhẹ. Ít đau khi ấn phía trước bụng.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 37,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Đau tăng khi duỗi háng phải ra sau (dấu cơ thắt lưng chậu dương tính).
+Xét nghiệm cận lâm sàng:
+Bạch cầu 14 G/L; tổng phân tích nước tiểu bình thường.
+? Vị trí ruột thừa phù hợp nhất với dấu khám này là ở đâu?
 + Sau manh tràng :: Ruột thừa viêm nằm sát cơ thắt lưng chậu.
 - Trong chậu, cạnh cơ bịt :: Gợi ý bởi dấu bịt.
 - Dưới gan :: Dễ nhầm viêm túi mật.
 - Trong túi thoát vị bẹn :: Đó là thoát vị Amyand.
 ! Duỗi đùi mà đau: ruột thừa trốn phía sau.
-?E2.4
-Nữ 21 tuổi, đau hố chậu phải 1 ngày. Alvarado 5 điểm. Thử thai âm, kinh giữa chu kỳ. Bụng ấn đau nhẹ, không phản ứng. Bạch cầu 10,8 G/L. Bước tiếp theo phù hợp nhất?
+?E2.4 CL
+Bệnh nhân nữ, 21 tuổi, nhập khoa Cấp cứu vì đau hố chậu phải 1 ngày.
+Bệnh sử: Đau âm ỉ, không ói. Đang giữa chu kỳ kinh.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 37,3 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ấn đau nhẹ hố chậu phải, không phản ứng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 10,8 G/L; thử thai âm tính.
+Điểm Alvarado: 5.
+? Bước tiếp theo phù hợp nhất là gì?
 + Siêu âm bụng chậu, chưa rõ thì CT :: Điểm trung gian: cần hình ảnh; siêu âm xem được cả buồng trứng.
 - Mổ cắt ruột thừa ngay :: Tỷ lệ cắt nhầm cao ở nữ trẻ.
 - Cho về, không cần dặn dò gì thêm :: Chưa loại được viêm ruột thừa.
 - Nội soi đại tràng :: Không phải bước cho đau bụng cấp.
 ! 5–6 điểm: để hình ảnh trả lời.
-?E3.4
-Nam 24 tuổi mổ nội soi ruột thừa viêm chưa vỡ, một liều cefoxitin trước mổ. Sau mổ 12 giờ: 37,2 °C, uống được, đau ít. Điều dưỡng hỏi có dùng tiếp kháng sinh không. Trả lời?
+?E3.4 TH
+Bệnh nhân nam, 24 tuổi, đang hồi phục 12 giờ sau mổ nội soi ruột thừa viêm chưa vỡ.
+Bệnh sử: Uống được, đau ít. Đã dùng một liều cefoxitin trước mổ. Điều dưỡng hỏi có dùng tiếp kháng sinh không.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 37,2 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm, vết mổ khô.
+Xét nghiệm cận lâm sàng:
+Giải phẫu đại thể trong mổ: ruột thừa sung huyết, không hoại tử, không mủ.
+? Câu trả lời phù hợp nhất là gì?
 + Không cần dùng tiếp :: Không biến chứng, đã cắt nguồn: liều dự phòng là đủ.
 - Tiêm tiếp 5 ngày :: Dành cho ruột thừa vỡ.
 - Đổi sang thuốc uống 10 ngày :: Không giảm thêm nhiễm trùng.
 - Dùng đến khi cắt chỉ :: Không có cơ sở.
 ! Chưa vỡ: một liều là xong.
-?E4.5
-Nam 47 tuổi, giải phẫu bệnh sau cắt ruột thừa: u thần kinh nội tiết 2,6 cm ở gốc, xâm lấn mạc treo ruột thừa, bờ cắt sát u. Không triệu chứng, siêu âm gan bình thường. Bước tiếp theo?
+?E4.5 CT 54
+Bệnh nhân nam, 47 tuổi, tái khám nhận kết quả giải phẫu bệnh sau cắt ruột thừa.
+Bệnh sử: Không triệu chứng, không đỏ bừng mặt, không tiêu chảy.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm, vết mổ lành.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: u thần kinh nội tiết 2,6 cm ở gốc ruột thừa, xâm lấn mạc treo, bờ cắt sát u.
+Siêu âm gan bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Cắt đại tràng phải kèm nạo hạch :: U > 2 cm, ở gốc, xâm lấn mạc treo: nguy cơ di căn hạch.
 - Cắt ruột thừa là đủ, khỏi theo dõi :: Đúng với u < 1 cm ở mỏm.
 - Hóa trị ngay :: U biệt hóa tốt ít đáp ứng, chưa di căn.
 - Kháng sinh 2 tuần :: Không liên quan.
 ! U ruột thừa: dưới 1 thì thôi, trên 2 thì cắt tiếp.
-?E1.4
-Bé 4 tuổi, sốt 39 °C, ói, đau bụng 2 ngày, được chữa viêm dạ dày ruột. Bé nằm co chân phải, đi khập khiễng, bụng đề kháng bên phải. Bạch cầu 21 G/L, CRP 160 mg/L. Hình ảnh đầu tay và lý do cảnh giác?
+?E1.4 CL
+Trẻ nam, 4 tuổi, nhập viện vì sốt và đau bụng 2 ngày.
+Bệnh sử: Sốt, ói, đau bụng, được chữa viêm dạ dày ruột nhưng không đỡ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mệt, mạch 138 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Nằm co chân phải, đi khập khiễng, bụng đề kháng bên phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 21 G/L; CRP 160 mg/L.
+? Hình ảnh đầu tay và lý do cảnh giác phù hợp nhất là gì?
 + Siêu âm bụng; trẻ nhỏ thường đến khi đã vỡ :: Trẻ < 5 tuổi diễn tả kém, mạc nối ngắn không bọc được ổ viêm.
 - X-quang khớp háng; trẻ hay viêm khớp háng thoáng qua :: Đề kháng bụng và CRP cao hướng về bụng.
 - CT có cản quang ngay cho mọi trẻ :: Siêu âm trước để tránh tia xạ.
 - Soi phân; trẻ hay bị lỵ :: Không giải thích đề kháng.
 ! Trẻ đi khập khiễng kèm đau bụng: nghĩ ruột thừa.
-?E2.5
-Nữ 25 tuổi mổ nội soi vì nghi viêm ruột thừa, ruột thừa hồng, mềm, bình thường. Hồi tràng đoạn cuối đỏ, dày, mỡ mạc treo bò lên thành ruột; manh tràng và gốc ruột thừa bình thường. Chị từng tiêu chảy tái đi tái lại 1 năm. Xử trí trong mổ hợp lý?
+?E2.5 CT
+Bệnh nhân nữ, 25 tuổi, đang được mổ nội soi vì nghi viêm ruột thừa.
+Bệnh sử: Đau hố chậu phải 3 ngày. Từng tiêu chảy tái đi tái lại 1 năm.
+Tiền sử: Không bệnh nền.
+Khám: Trước mổ mạch 88 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 37,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Trong mổ: ruột thừa hồng, mềm, bình thường; hồi tràng đoạn cuối đỏ, dày, mỡ mạc treo bò lên thành ruột; manh tràng và gốc ruột thừa bình thường.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 12 G/L; Hb 10,9 g/dL.
+? Xử trí trong mổ phù hợp nhất là gì?
 + Cắt ruột thừa, để yên hồi tràng, tìm bệnh Crohn :: Tránh nhầm lẫn về sau; ruột viêm không biến chứng thì trị nội.
 - Cắt hồi tràng và đại tràng phải ngay :: Chưa có tắc, thủng; Crohn cần bảo tồn ruột.
 - Đóng bụng, không cắt gì và không cần theo dõi thêm :: Bỏ sót bệnh viêm ruột.
 - Sinh thiết xuyên thành ruột viêm :: Dễ rò.
 ! Ruột thừa vô tội: nhìn 60 cm hồi tràng cuối.
-?E3.4
-Nam 70 tuổi, đau hố chậu phải âm ỉ 5 ngày, chán ăn, sụt 6 kg trong 3 tháng. Hb 8,4 g/dL, MCV 71. CT: ruột thừa căng 12 mm, manh tràng dày không đều quanh gốc ruột thừa. Không viêm phúc mạc. Điều phải nghĩ tới?
+?E3.4 CD 7
+Bệnh nhân nam, 70 tuổi, nhập viện vì đau hố chậu phải âm ỉ 5 ngày.
+Bệnh sử: Chán ăn, sụt 6 kg trong 3 tháng.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 134/78 mmHg, nhiệt độ 37,4 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Niêm nhạt, ấn đau hố chậu phải, không đề kháng.
+Xét nghiệm cận lâm sàng:
+Hb 8,4 g/dL; MCV 71 fL.
+CT bụng: ruột thừa căng 12 mm, manh tràng dày không đều quanh gốc ruột thừa.
+? Chẩn đoán phải nghĩ tới phù hợp nhất là gì?
 + Ung thư manh tràng gây tắc ruột thừa :: Thiếu máu nhược sắc, sụt cân, manh tràng dày ở người già.
 - Viêm ruột thừa đơn thuần, mổ là xong :: Bỏ sót ung thư, phải cắt đại tràng phải.
 - Viêm túi thừa sigma :: Ở bên trái, không làm dày manh tràng.
 - Lồng ruột do virus :: Bệnh của trẻ nhỏ.
 ! Ruột thừa viêm ở tuổi 70 + thiếu máu: nhìn kỹ manh tràng.
-?E4.3T
-Triệu chứng nào thường xuất hiện SAU khi đau trong viêm ruột thừa điển hình?
+?E4.3 BS
+Bệnh nhân nam, 20 tuổi, nhập khoa Cấp cứu vì đau bụng, bác sĩ hỏi lại thứ tự xuất hiện của từng triệu chứng.
+Bệnh sử: 12 giờ trước đau quanh rốn, sau đó thêm các triệu chứng khác, nay đau hố chậu phải.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 37,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ấn đau và phản ứng dội hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13,8 G/L.
+Siêu âm: ruột thừa 9 mm, đè không xẹp.
+? Triệu chứng nào xuất hiện sau cơn đau là phù hợp nhất với bệnh cảnh điển hình này?
 + Nôn :: Thứ tự kinh điển: đau, chán ăn, nôn, rồi sốt.
 - Sốt cao rét run nhiều ngày trước đau :: Gợi ý bệnh khác như viêm đài bể thận, thương hàn.
 - Tiêu chảy nhiều nước mở đầu bệnh :: Gợi ý viêm dạ dày ruột.
@@ -488,85 +739,162 @@ Triệu chứng nào thường xuất hiện SAU khi đau trong viêm ruột th�
 - Không nội soi khi nghi thủng.
 !! Bẫy thi: giai đoạn tạm lắng làm người bệnh xin về.
 == Q
-?P3
-Nam 44 tuổi, uống diclofenac 2 tháng vì đau lưng. Hai giờ trước đau thượng vị như dao đâm, lan khắp bụng. Nằm im, bụng cứng, mất vùng đục trước gan. HA 122/78, mạch 98. Hình ảnh đầu tay để xác nhận?
+?P3 CL
+Bệnh nhân nam, 44 tuổi, nhập khoa Cấp cứu vì đau thượng vị như dao đâm 2 giờ.
+Bệnh sử: Đau đột ngột, lan khắp bụng, nằm im vì cử động là đau.
+Tiền sử: Uống diclofenac 2 tháng vì đau lưng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 37,2 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bụng cứng, mất vùng đục trước gan.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 12 G/L; amylase bình thường.
+? Hình ảnh đầu tay phù hợp nhất để xác nhận là gì?
 + X-quang ngực tư thế đứng :: Nhanh, thấy liềm hơi dưới hoành ở 80–85%.
 - Nội soi dạ dày tìm ổ loét :: Bơm hơi làm lỗ thủng rộng và đẩy dịch ra thêm.
 - Siêu âm ổ bụng tìm sỏi mật :: Không giải thích mất vùng đục gan.
 - Chụp dạ dày với barium :: Barium vào phúc mạc gây viêm nặng.
 ! Nghi thủng: chụp đứng, đừng soi.
-?P4
-Nam 38 tuổi, thủng hành tá tràng mặt trước 0,6 cm, 5 giờ. Huyết động ổn, không bệnh nền, chưa từng điều trị loét. Mổ nội soi: dịch trong, không chảy máu. Phương pháp phù hợp nhất?
+?P4 CT
+Bệnh nhân nam, 38 tuổi, đang được mổ nội soi vì thủng ổ loét 5 giờ.
+Bệnh sử: Chưa từng điều trị loét.
+Tiền sử: Không bệnh nền.
+Khám: Trước mổ mạch 94 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 37,3 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Trong mổ: thủng mặt trước hành tá tràng 0,6 cm, dịch trong, không chảy máu.
+Xét nghiệm cận lâm sàng:
+Hb 14,2 g/dL; creatinine 0,9 mg/dL.
+? Phương pháp phù hợp nhất là gì?
 + Khâu lỗ thủng và đắp mạc nối :: Đủ cho lỗ nhỏ; phần bệnh loét chữa bằng thuốc và diệt _H. pylori_.
 - Cắt 2/3 dạ dày kèm cắt dây X :: Không còn làm thường quy, nhiều di chứng.
 - Chỉ dẫn lưu, không khâu :: Dịch tiếp tục chảy vào bụng.
 - Cắt khối tá tụy :: Quá mức cho loét lành.
 ! Lỗ nhỏ tá tràng: khâu, vá, chữa vi trùng.
-?P5
-Nữ 69 tuổi, thủng bờ cong nhỏ dạ dày 1,5 cm, 7 giờ. HA 118/72, albumin 3,9 g/dL, không bệnh nền. Mổ: ổ loét 3 cm bờ cứng gồ, vài hạch 1 cm dọc bờ cong nhỏ. Đáp ứng đúng nhất trong mổ?
+?P5 CT
+Bệnh nhân nữ, 69 tuổi, đang được mổ vì thủng dạ dày 7 giờ.
+Bệnh sử: Đau thượng vị 3 tháng trước đó, ăn kém.
+Tiền sử: Không bệnh nền.
+Khám: Trước mổ mạch 96 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 37,4 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Trong mổ: thủng bờ cong nhỏ dạ dày 1,5 cm trên ổ loét 3 cm bờ cứng gồ, vài hạch 1 cm dọc bờ cong nhỏ.
+Xét nghiệm cận lâm sàng:
+Albumin 3,9 g/dL; Hb 11,2 g/dL.
+? Cách xử trí trong mổ phù hợp nhất là gì?
 + Sinh thiết, ổn định thì cắt phần xa dạ dày :: Xem như ung thư cho đến khi có mô học. Loét dạ dày bờ gồ, hạch: 10% thủng dạ dày là ung thư.
 - Khâu lỗ thủng như loét tá tràng, không cần mẫu mô :: Bỏ sót ung thư.
 - Cắt dây X toàn bộ :: Không xử lý được tổn thương nghi ác.
 - Dẫn lưu rồi đóng bụng, mổ lại sau 1 năm :: Vẫn rò, bỏ sót ung thư.
 ! Thủng dạ dày luôn phải có mẩu mô đi kèm.
-?P4
-Nam 41 tuổi, 6 tuần sau khâu thủng tá tràng. Hết đau, đang uống omeprazole. Anh hỏi "vá rồi thì thôi thuốc được chưa". Xét nghiệm hơi thở chưa làm. Hút thuốc 10 điếu/ngày, thỉnh thoảng uống ibuprofen. Việc quan trọng nhất để khỏi tái phát?
+?P4 PB
+Bệnh nhân nam, 41 tuổi, tái khám 6 tuần sau khâu thủng tá tràng.
+Bệnh sử: Hết đau, đang uống omeprazole. Hỏi "vá rồi thì thôi thuốc được chưa".
+Tiền sử: Hút thuốc lá 10 điếu/ngày, thỉnh thoảng uống ibuprofen.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm, sẹo mổ lành.
+Xét nghiệm cận lâm sàng:
+Hb 13,8 g/dL. Xét nghiệm hơi thở tìm H. pylori chưa làm.
+? Việc quan trọng và phù hợp nhất để khỏi tái phát là gì?
 + Diệt _H. pylori_, bỏ kháng viêm và thuốc lá :: Khoảng 80% loét tá tràng thủng có vi trùng; không diệt thì đa số loét lại.
 - Uống omeprazole suốt đời, khỏi xét nghiệm gì thêm :: Không giải quyết nguyên nhân.
 - Mổ cắt dạ dày dự phòng :: Không có chỉ định.
 - Ăn cháo suốt đời :: Không ngừa được tái phát.
 ! Vá lỗ chưa xong, phải đuổi con vi trùng.
-?P5
-Nam 76 tuổi, suy tim, thủng tá tràng 30 giờ, vào viện HA 80/46, mạch 132, creatinine 2,6 mg/dL. Người nhà hỏi về nguy cơ. Theo thang Boey, có bao nhiêu yếu tố xấu và bước đúng trước khi mổ?
+?P5 TL
+Bệnh nhân nam, 76 tuổi, nhập khoa Cấp cứu vì thủng tá tràng 30 giờ.
+Bệnh sử: Đau khắp bụng, tiểu ít. Người nhà hỏi về nguy cơ.
+Tiền sử: Suy tim.
+Khám: Lừ đừ, mạch 132 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 38,2 độ C, nhịp thở 28 lần/phút, SpO2 92% (khí trời). Bụng co cứng.
+Xét nghiệm cận lâm sàng:
+Creatinine 2,6 mg/dL; bạch cầu 19 G/L.
+X quang: liềm hơi dưới hoành.
+? Số yếu tố xấu theo thang Boey và bước xử trí phù hợp nhất là gì?
 + Ba yếu tố; hồi sức vài giờ rồi mổ đơn giản :: Sốc, bệnh nền nặng, > 24 giờ: tử vong rất cao, mổ nhanh, khâu và rửa.
 - Một yếu tố; mổ cắt dạ dày triệt để :: Đếm thiếu, mổ lớn trên người kiệt.
 - Không yếu tố nào; cho mổ chương trình tuần sau :: Đang sốc nhiễm trùng.
 - Ba yếu tố; không điều trị gì thêm :: Vẫn có cơ hội sống nếu kiểm soát nguồn.
 ! Boey: sốc – bệnh nền – trên 24 giờ.
-?E1.3T
-Ổ loét ở vị trí nào dễ thủng vào ổ bụng tự do nhất?
+?E1.3 CS
+Bệnh nhân nam, 35 tuổi, nhập khoa Cấp cứu vì đau thượng vị như dao đâm rồi đau khắp bụng.
+Bệnh sử: Đau lúc đói nhiều tháng nay, 3 giờ trước đau đột ngột dữ dội.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 37,4 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Bụng cứng như gỗ.
+Xét nghiệm cận lâm sàng:
+X quang ngực đứng: liềm hơi dưới hoành phải.
+? Vị trí ổ loét phù hợp nhất với kiểu thủng tự do này là ở đâu?
 + Mặt trước hành tá tràng :: Phía trước không có tạng che, thủng thẳng vào phúc mạc.
 - Mặt sau hành tá tràng :: Hay ăn vào động mạch vị tá, gây chảy máu.
 - D3 tá tràng :: Hiếm loét; nếu có nghĩ Zollinger-Ellison.
 - Tâm vị, mặt sau :: Dễ dính vào tụy, ít thủng tự do.
 ! Trước thủng, sau chảy.
-?E2.4
-Nam 50 tuổi, thủng loét lúc 1 giờ sáng, đến 9 giờ thấy "đỡ nhiều" và muốn về. Bụng còn đề kháng nhẹ khắp, chướng hơn, nhu động giảm. Mạch 108, nhiệt độ 37,9 °C. Nhận định đúng?
+?E2.4 CD
+Bệnh nhân nam, 50 tuổi, nhập khoa Cấp cứu lúc 9 giờ sáng, thấy "đỡ nhiều" và muốn về.
+Bệnh sử: Đau thượng vị như dao đâm từ 1 giờ sáng, nay bớt đau.
+Tiền sử: Loét tá tràng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 37,9 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Bụng còn đề kháng nhẹ khắp, chướng hơn, nhu động giảm.
+Xét nghiệm cận lâm sàng:
+X quang: liềm hơi dưới hoành.
+Bạch cầu 15 G/L.
+? Nhận định phù hợp nhất là gì?
 + Giai đoạn tạm lắng, vẫn phải mổ :: Dịch bụng pha loãng acid làm bớt đau, viêm phúc mạc nhiễm trùng đang tới.
 - Lỗ thủng đã lành, cho về :: Bụng còn đề kháng, mạch nhanh.
 - Chẩn đoán sai, là đau dạ dày :: Khởi phát và khám điển hình.
 - Theo dõi tại nhà với thuốc uống :: Nguy cơ sốc nhiễm trùng.
 ! Êm giữa hai cơn bão.
-?E3.4
-Nam 32 tuổi, đau thượng vị đột ngột rồi đau hố chậu phải, sốt 37,8 °C, bạch cầu 15 G/L. Mổ nghi ruột thừa: ruột thừa hơi đỏ bên ngoài, dịch màu mật ở hố chậu phải. Phẫu thuật viên cần làm gì tiếp?
+?E3.4 CT
+Bệnh nhân nam, 32 tuổi, đang được mổ vì nghi viêm ruột thừa.
+Bệnh sử: Đau thượng vị đột ngột rồi đau hố chậu phải.
+Tiền sử: Khỏe mạnh.
+Khám: Trước mổ mạch 98 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 37,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Trong mổ: ruột thừa hơi đỏ bên ngoài, dịch màu mật ở hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 15 G/L.
+? Việc phẫu thuật viên cần làm tiếp phù hợp nhất là gì?
 + Kiểm tra dạ dày và tá tràng tìm lỗ thủng :: Dịch chảy theo rãnh đại tràng phải giả viêm ruột thừa (hội chứng Valentino).
 - Cắt ruột thừa rồi đóng bụng :: Dịch mật không do ruột thừa.
 - Rửa bụng, chẩn đoán viêm phúc mạc nguyên phát :: Dịch mật nghĩa là thủng đường tiêu hóa trên.
 - Cắt đại tràng phải :: Không có tổn thương ở đó.
 ! Hố chậu có mật: đi ngược lên trên.
-?E4.5
-Nam 48 tuổi, thủng tá tràng 9 giờ, từ chối mổ. HA 128/80, mạch 84, bụng chỉ đau thượng vị nhẹ. Chụp cản quang tan trong nước: không thoát thuốc. Đã hút dạ dày, PPI, kháng sinh. Điều kiện để tiếp tục không mổ?
+?E4.5 AT
+Bệnh nhân nam, 48 tuổi, nhập viện vì thủng tá tràng 9 giờ, từ chối mổ.
+Bệnh sử: Đau thượng vị đã giảm. Đã hút dạ dày, dùng ức chế bơm proton, kháng sinh.
+Tiền sử: Loét tá tràng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 37,2 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng chỉ đau thượng vị nhẹ.
+Xét nghiệm cận lâm sàng:
+Chụp cản quang tan trong nước: không thoát thuốc.
+Bạch cầu 11 G/L.
+? Điều kiện phù hợp nhất để tiếp tục không mổ là gì?
 + Khám lại nhiều lần, không khá thì mổ :: Mốc là 12–24 giờ. Thủng bít có thể theo dõi, nhưng phải sẵn sàng đổi hướng.
 - Cho ăn lại ngay vì không thoát thuốc :: Dễ mở lại lỗ thủng.
 - Cho về với PPI uống :: Cần theo dõi trong viện.
 - Nội soi dạ dày bơm hơi kiểm tra hằng ngày :: Có thể làm bung chỗ bít.
 ! Không mổ nghĩa là canh sát hơn, không phải canh ít hơn.
-?E1.4
-Nữ 58 tuổi, 5 ngày sau khâu thủng tá tràng. Sốt 38,8 °C, đau hạ sườn phải, dẫn lưu dưới gan ra dịch vàng xanh 400 mL/ngày. Bụng còn lại mềm, HA 120/74. CT: không ổ dịch tồn, thuốc cản quang uống ra theo ống dẫn lưu. Xử trí hợp lý?
+?E1.4 PH
+Bệnh nhân nữ, 58 tuổi, sốt 5 ngày sau khâu thủng tá tràng.
+Bệnh sử: Sốt, đau hạ sườn phải. Dẫn lưu dưới gan ra dịch vàng xanh 400 mL/ngày.
+Tiền sử: Dùng NSAID kéo dài.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 38,8 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Bụng mềm, chỉ đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+CT bụng: không ổ dịch tồn, thuốc cản quang uống ra theo ống dẫn lưu.
+Bạch cầu 14 G/L; albumin 3,0 g/dL.
+? Xử trí phù hợp nhất là gì?
 + Giữ dẫn lưu, nuôi dưỡng, kháng sinh :: Nuôi qua ruột sau chỗ rò hoặc tĩnh mạch. Rò tá tràng có kiểm soát, ổn định: nhiều ca tự liền.
 - Rút dẫn lưu để đường rò tự khép :: Dịch sẽ đọng thành áp xe.
 - Mổ cắt khối tá tụy cấp cứu :: Quá mức, tử vong cao.
 - Cho ăn bình thường để có sức :: Tăng dịch qua lỗ rò.
 ! Rò đã có đường ra: nuôi dưỡng và chờ.
-?E2.5
-Nam 36 tuổi, thủng tá tràng lần thứ ba dù đã diệt _H. pylori_, không dùng kháng viêm, tiêu chảy mỡ kéo dài. Nội soi còn nhiều ổ loét ở D2, D3. Gastrin lúc đói 1.400 pg/mL, pH dạ dày 1,2. Chẩn đoán cần theo đuổi?
+?E2.5 CD
+Bệnh nhân nam, 36 tuổi, nhập viện vì thủng tá tràng lần thứ ba.
+Bệnh sử: Tiêu chảy mỡ kéo dài. Đã diệt H. pylori thành công, không dùng kháng viêm.
+Tiền sử: Hai lần khâu thủng tá tràng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 37,1 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Bụng mềm sau mổ, gầy.
+Xét nghiệm cận lâm sàng:
+Nội soi: còn nhiều ổ loét ở D2, D3.
+Gastrin lúc đói 1.400 pg/mL; pH dạ dày 1,2.
+? Chẩn đoán cần theo đuổi phù hợp nhất là gì?
 + U tiết gastrin :: Loét nhiều, vị trí lạ, tái phát, tiêu chảy, gastrin > 1.000 với pH < 2.
 - Kháng thuốc _H. pylori_ :: Đã xác nhận diệt, không gây gastrin 1.400.
 - Bệnh Crohn dạ dày tá tràng :: Không làm gastrin tăng như vậy.
 - Loét do stress :: Không có bệnh nặng, tái phát nhiều lần.
 ! Loét chỗ lạ, tái hoài: đo gastrin.
-?E3.3T
-Vì sao phải nội soi lại sau mổ thủng loét dạ dày (không phải tá tràng)?
+?E3.3 CL
+Bệnh nhân nam, 61 tuổi, tái khám 6 tuần sau khâu thủng ổ loét dạ dày ở góc bờ cong nhỏ.
+Bệnh sử: Hết đau, ăn được. Hỏi vì sao phải nội soi lại trong khi người cùng phòng khâu thủng tá tràng thì không cần.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 12,4 g/dL. Mẫu sinh thiết trong mổ: viêm mạn, mẫu nhỏ.
+? Lý do phù hợp nhất để nội soi lại là gì?
 + Để loại ung thư và xem loét đã lành chưa :: Loét dạ dày có thể là ung thư; loét hành tá tràng hầu như không.
 - Để cắt chỉ khâu trong dạ dày :: Chỉ tiêu tự tan.
 - Để đặt stent dự phòng :: Không có chỉ định.
@@ -633,92 +961,177 @@ Vì sao phải nội soi lại sau mổ thủng loét dạ dày (không phải t
 - Bù dịch và kali trước.
 !! Bẫy thi: thoát vị đùi nhỏ ở bà cụ là nguyên nhân tắc ruột dễ bị bỏ sót.
 == Q
-?P3
-Nữ 47 tuổi, từng mổ cắt tử cung, đau quặn bụng từng cơn 1 ngày, ói dịch xanh, chưa trung tiện 10 giờ. 37 °C, mạch 92, HA 118/74. Bụng chướng vừa, mềm, âm ruột cao. Bạch cầu 9 G/L, lactate 1,1. CT: ruột non giãn 3,8 cm, điểm chuyển tiếp ở chậu, thành ruột bắt thuốc tốt. Xử trí ban đầu?
+?P3 PH
+Bệnh nhân nữ, 47 tuổi, nhập viện vì đau quặn bụng từng cơn 1 ngày.
+Bệnh sử: Ói dịch xanh, chưa trung tiện 10 giờ.
+Tiền sử: Từng mổ cắt tử cung.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Bụng chướng vừa, mềm, âm ruột cao.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 9 G/L; lactate 1,1 mmol/L.
+CT bụng: ruột non giãn 3,8 cm, điểm chuyển tiếp ở chậu, thành ruột bắt thuốc tốt.
+? Xử trí ban đầu phù hợp nhất là gì?
 + Hút dạ dày, bù dịch, gastrografin, theo dõi :: Tắc do dính, không dấu nghẹt: đa số khỏi mổ.
 - Mổ gỡ dính cấp cứu ngay trong vài giờ tới :: Chưa có dấu nghẹt; mổ sinh thêm dính.
 - Thuốc nhuận trường uống :: Tăng căng ruột, ói nhiều hơn.
 - Neostigmine tĩnh mạch :: Chống chỉ định khi tắc cơ học.
 ! Dính mà không nghẹt: hút, bù, chờ có theo dõi.
-?P4
-Nữ 82 tuổi, gầy, chưa từng mổ bụng, đau quặn và ói 2 ngày. Bụng chướng. Bẹn phải dưới dây chằng bẹn có cục 2 cm chắc, đau, không đẩy lên được. Da hơi đỏ. Mạch 108, bạch cầu 15 G/L. X-quang: mức nước hơi ruột non. Chẩn đoán và xử trí?
+?P4 CD 59
+Bệnh nhân nữ, 82 tuổi, nhập khoa Cấp cứu vì đau quặn bụng và ói 2 ngày.
+Bệnh sử: Bụng chướng, bí trung tiện.
+Tiền sử: Chưa từng mổ bụng.
+Khám: Tỉnh, gầy, mạch 108 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 37,7 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Bụng chướng. Bẹn phải dưới dây chằng bẹn có cục 2 cm chắc, đau, không đẩy lên được, da hơi đỏ.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 15 G/L.
+X quang bụng: mức nước hơi ruột non.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 + Thoát vị đùi nghẹt; mổ cấp cứu :: Nữ già, dưới dây chằng bẹn, không đẩy lên được, dấu nhiễm trùng.
 - Hạch viêm; kháng sinh 1 tuần :: Không giải thích tắc ruột.
 - Tắc ruột do dính; bảo tồn 5 ngày :: Chưa từng mổ, có khối nghẹt.
 - Đẩy mạnh khối vào bụng rồi cho về :: Có thể đẩy ruột hoại tử vào bụng.
-! Bà cụ tắc ruột: xem hai bên bẹn.
-?P5
-Nam 60 tuổi, từng cắt dạ dày. Tắc ruột 14 giờ: đau dữ dội liên tục, 38,2 °C, mạch 120, HA 104/60, bụng đề kháng. Bạch cầu 19 G/L, lactate 4,6. CT: quai ruột chữ C giãn, mạc treo xoắn, thành giảm bắt thuốc, dịch tự do. Bác sĩ trẻ đề nghị thử gastrografin 24 giờ. Ý kiến đúng?
+! Người lớn tuổi tắc ruột: xem hai bên bẹn.
+?P5 CT
+Bệnh nhân nam, 60 tuổi, nhập khoa Cấp cứu vì tắc ruột 14 giờ.
+Bệnh sử: Đau dữ dội liên tục. Bác sĩ trẻ đề nghị thử gastrografin 24 giờ.
+Tiền sử: Từng cắt dạ dày.
+Khám: Tỉnh, vã mồ hôi, mạch 120 lần/phút, huyết áp 104/60 mmHg, nhiệt độ 38,2 độ C, nhịp thở 24 lần/phút, SpO2 96% (khí trời). Bụng đề kháng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 19 G/L; lactate 4,6 mmol/L.
+CT bụng: quai ruột chữ C giãn, mạc treo xoắn, thành giảm bắt thuốc, dịch tự do.
+? Ý kiến phù hợp nhất là gì?
 + Mổ khẩn, không thử bảo tồn :: Quai kín, thiếu máu ruột: chậm là hoại tử, thủng.
 - Đồng ý, vì 70% tắc do dính tự khỏi :: Số liệu đó cho người không có dấu nghẹt.
 - Đồng ý, thêm kháng sinh phổ rộng :: Kháng sinh không gỡ được xoắn.
 - Nội soi đại tràng tháo xoắn :: Xoắn ở ruột non.
 ! Dấu nghẹt là vé mổ.
-?P4
-Nam 78 tuổi, sa sút trí tuệ, táo bón mạn, bụng chướng to 2 ngày, bí trung đại tiện. Bụng căng, ấn ít đau, không đề kháng. 37,1 °C, HA 126/74. X-quang: quai ruột khổng lồ hình hạt cà phê chĩa lên hạ sườn phải. Bạch cầu bình thường. Bước xử trí đầu tiên?
+?P4 CT
+Bệnh nhân nam, 78 tuổi, nhập viện vì bụng chướng to 2 ngày.
+Bệnh sử: Bí trung đại tiện.
+Tiền sử: Sa sút trí tuệ, táo bón mạn.
+Khám: Tỉnh, mạch 84 lần/phút, huyết áp 126/74 mmHg, nhiệt độ 37,1 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Bụng căng, ấn ít đau, không đề kháng.
+Xét nghiệm cận lâm sàng:
+X quang bụng: quai ruột khổng lồ hình hạt cà phê chĩa lên hạ sườn phải.
+Bạch cầu bình thường; lactate 1,2 mmol/L.
+? Bước xử trí đầu tiên phù hợp nhất là gì?
 + Nội soi tháo xoắn, đặt ống trực tràng :: Xoắn sigma chưa hoại tử: tháo thành công 60–90%.
 - Mổ cắt toàn bộ đại tràng ngay :: Chưa có dấu hoại tử.
 - Thụt tháo mạnh nhiều lần :: Có thể gây thủng.
 - Theo dõi, cho thêm thuốc nhuận trường uống :: Quai xoắn sẽ hoại tử.
 ! Hạt cà phê: soi tháo, rồi cắt sớm kẻo xoắn lại.
-?P5
-Nam 71 tuổi, ngày thứ 4 sau thay khớp háng, dùng nhiều morphine. Bụng chướng căng, ít đau, còn trung tiện ít. K 2,9, Mg 1,4 mg/dL. CT: đại tràng phải và ngang giãn, manh tràng 11 cm, không khối u, không điểm tắc. Sau 48 giờ sửa điện giải, ngưng opioid, đặt ống trực tràng: manh tràng 12,5 cm, bụng vẫn mềm. Mạch 82, không hen, thận bình thường. Bước tiếp theo?
+?P5 TH 55
+Bệnh nhân nam, 71 tuổi, chướng bụng từ ngày thứ 4 sau thay khớp háng.
+Bệnh sử: Dùng nhiều morphine sau mổ. Còn trung tiện ít, ít đau.
+Tiền sử: Không hen, chức năng thận bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Bụng chướng căng nhưng mềm.
+Diễn tiến: Sau 48 giờ sửa điện giải (lúc đầu K 2,9 mmol/L, Mg 1,4 mg/dL), ngưng opioid, đặt ống trực tràng: bụng vẫn chướng, manh tràng tăng từ 11 lên 12,5 cm.
+Xét nghiệm cận lâm sàng:
+CT bụng: đại tràng phải và ngang giãn, không khối u, không điểm tắc.
+? Bước tiếp theo phù hợp nhất là gì?
 + Neostigmine tĩnh mạch, theo dõi tim :: Để sẵn atropine. Ogilvie không đáp ứng bảo tồn; hiệu quả ~80–90%.
 - Mổ cắt đại tràng ngay :: Chỉ khi thủng, hoại tử hoặc thất bại mọi cách.
 - Tiếp tục chờ thêm một tuần nữa :: > 12 cm nguy cơ thủng tăng nhanh.
 - Uống lactulose liều cao :: Sinh hơi, căng thêm.
 ! Giả tắc: sửa điện giải, rồi neostigmine.
-?E1.3T
-Nguyên nhân hay gặp nhất của tắc ruột non ở người đã từng mổ bụng?
+?E1.3 CD
+Bệnh nhân nữ, 58 tuổi, nhập viện vì đau quặn bụng, ói và bí trung tiện 1 ngày.
+Bệnh sử: Đau từng cơn, ói dịch xanh. Không sụt cân, không vàng da.
+Tiền sử: Mổ cắt túi mật mở 12 năm trước và mổ lấy thai 2 lần.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Sẹo mổ cũ, bụng chướng vừa, mềm, lỗ bẹn hai bên không có khối.
+Xét nghiệm cận lâm sàng:
+X quang bụng: ruột non giãn, nhiều mức nước hơi, đại tràng xẹp.
+? Nguyên nhân tắc ruột phù hợp nhất là gì?
 + Dính ruột :: Chiếm 60–75% tắc ruột non.
 - Ung thư ruột non :: Hiếm.
 - Sỏi mật :: Hiếm, ở người già.
 - Xoắn sigma :: Là tắc đại tràng.
 ! Có sẹo cũ: nghĩ dính.
-?E2.4
-Nữ 76 tuổi, đau quặn, ói, bụng chướng 3 ngày, lúc tăng lúc giảm. Tiền sử đau hạ sườn phải nhiều lần. X-quang: ruột non giãn, có hơi trong đường mật, một hình cản quang ở hố chậu phải. Chẩn đoán và thương tổn gốc?
+?E2.4 CD
+Bệnh nhân nữ, 76 tuổi, nhập viện vì đau quặn bụng và ói 3 ngày.
+Bệnh sử: Triệu chứng lúc tăng lúc giảm.
+Tiền sử: Đau hạ sườn phải nhiều lần, chưa từng mổ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 37,2 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Bụng chướng, mềm.
+Xét nghiệm cận lâm sàng:
+X quang bụng: ruột non giãn, có hơi trong đường mật, một hình cản quang ở hố chậu phải.
+? Chẩn đoán và thương tổn gốc phù hợp nhất là gì?
 + Tắc ruột do sỏi mật, qua lỗ rò mật – ruột :: Tam chứng Rigler: tắc ruột, hơi đường mật, sỏi lạc chỗ (hay kẹt ở hồi tràng cuối).
 - Viêm đường mật sinh hơi, do _Clostridium_ :: Không gây tắc ruột cơ học với sỏi ở hố chậu.
 - Tắc ruột do dính, sau mổ :: Không giải thích hơi đường mật.
 - Xoắn manh tràng, do mạc treo dài :: Hình ảnh là manh tràng giãn lệch chỗ.
 ! Hơi trong mật + tắc ruột: viên sỏi đi lạc.
-?E3.4
-Nam 66 tuổi, bí trung đại tiện 3 ngày, phân nhỏ dẹt mấy tháng, sụt cân. Bụng chướng to, gõ vang, ấn đau hố chậu phải. CT: khối u sigma gây tắc, đại tràng trên giãn, manh tràng 13 cm, van hồi manh tràng kín, không khí tự do. Điều đáng lo nhất lúc này?
+?E3.4 TL
+Bệnh nhân nam, 66 tuổi, nhập viện vì bí trung đại tiện 3 ngày.
+Bệnh sử: Phân nhỏ dẹt mấy tháng, sụt cân.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 37,2 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Bụng chướng to, gõ vang, ấn đau hố chậu phải.
+Xét nghiệm cận lâm sàng:
+CT bụng: khối u sigma gây tắc, đại tràng trên giãn, manh tràng 13 cm, van hồi manh tràng kín, không khí tự do.
+? Điều đáng lo và phù hợp nhất cần ngăn lúc này là gì?
 + Thủng manh tràng do quai kín :: Manh tràng > 12 cm, đau hố chậu phải: phải giải áp khẩn (mổ hoặc stent).
 - Di căn gan :: Quan trọng về lâu dài, không phải nguy cơ tức thì.
 - Thiếu máu mạn :: Không đe dọa ngay.
 - Táo bón do ăn ít chất xơ :: Có khối u gây tắc.
 ! U bên trái, thủng bên phải.
-?E4.5
-Nam 58 tuổi, u sigma gây tắc hoàn toàn 2 ngày, HA 128/80, bụng mềm, manh tràng 9 cm, không di căn, còn mổ triệt căn. Bệnh viện có đội nội soi can thiệp. Ông rất sợ hậu môn tạm. Lựa chọn hợp lý để tăng khả năng nối một thì?
+?E4.5 CT
+Bệnh nhân nam, 58 tuổi, nhập viện vì tắc ruột 2 ngày, rất sợ mang hậu môn tạm.
+Bệnh sử: Bí trung đại tiện hoàn toàn. Bệnh viện có đội nội soi can thiệp.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Bụng chướng, mềm.
+Xét nghiệm cận lâm sàng:
+CT bụng: u sigma gây tắc hoàn toàn, manh tràng 9 cm, không di căn, còn mổ triệt căn được.
+? Lựa chọn phù hợp nhất để tăng khả năng nối một thì là gì?
 + Đặt stent giải áp rồi cắt nối sau 1–2 tuần :: Cầu nối đến mổ chương trình, giảm tỷ lệ hậu môn tạm; phải nói rõ nguy cơ thủng.
 - Hartmann là lựa chọn duy nhất :: Vẫn có cắt nối một thì và stent khi ổn định.
 - Bảo tồn 5 ngày với ống mũi dạ dày, chờ tự thông :: Tắc hoàn toàn do u không tự hết.
 - Hóa trị trước khi giải áp :: Ruột sẽ thủng.
 ! Tắc bên trái, còn ổn: có quyền chọn cầu nối.
-?E1.4
-Nam 33 tuổi, đau quặn, ói nhiều dịch mật rất sớm, bụng gần như không chướng, sáng nay còn đi cầu ít. pH 7,52, HCO3 36, Cl 84, K 2,8 mmol/L. X-quang: vài quai giãn vùng trên trái. Vị trí tắc và dịch truyền phù hợp?
+?E1.4 CL 73
+Bệnh nhân nam, 33 tuổi, nhập viện vì đau quặn bụng và ói nhiều dịch mật.
+Bệnh sử: Ói rất sớm và nhiều, sáng nay còn đi cầu ít.
+Tiền sử: Từng mổ thủng dạ dày.
+Khám: Tỉnh, môi khô, mạch 112 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,9 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng gần như không chướng.
+Xét nghiệm cận lâm sàng:
+pH 7,52; HCO3 36; Cl 84; K 2,8 mmol/L.
+X quang bụng: vài quai giãn vùng trên trái.
+? Vị trí tắc và dịch truyền phù hợp nhất là gì?
 + Ruột non cao; muối đẳng trương và kali :: Ói sớm, ít chướng, kiềm chuyển hóa giảm clo.
 - Đại tràng sigma; dịch nhược trương :: Tắc đại tràng ói muộn, chướng nhiều.
 - Hồi tràng cuối; bicarbonate :: Đang kiềm, bicarbonate làm nặng.
 - Trực tràng; hạn chế dịch :: Không hợp lâm sàng.
 ! Ói sớm, bụng xẹp: tắc cao.
-?E2.5
-Nữ 40 tuổi, ngày thứ 4 bảo tồn tắc ruột do dính. Uống gastrografin 28 giờ trước, X-quang nay thuốc vẫn nằm trong ruột non. Ống mũi dạ dày ra 1.400 mL/ngày. Chưa trung tiện. Bụng chướng, không đề kháng, lactate 1,4. K đã 3,9. Quyết định?
+?E2.5 CT
+Bệnh nhân nữ, 40 tuổi, đang được điều trị bảo tồn tắc ruột do dính ngày thứ 4.
+Bệnh sử: Uống gastrografin 28 giờ trước, chưa trung tiện. Ống mũi dạ dày ra 1.400 mL/ngày.
+Tiền sử: Mổ ruột thừa vỡ 5 năm trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Bụng chướng, không đề kháng.
+Xét nghiệm cận lâm sàng:
+X quang bụng: thuốc vẫn nằm trong ruột non.
+Lactate 1,4 mmol/L; K đã lên 3,9 mmol/L.
+? Quyết định phù hợp nhất là gì?
 + Mổ gỡ dính :: Thuốc không tới đại tràng sau 24 giờ và không cải thiện sau 3–5 ngày: bảo tồn thất bại.
 - Tiếp tục chờ thêm 7 ngày :: Tăng nguy cơ nghẹt, suy dinh dưỡng.
 - Lặp gastrografin mỗi ngày :: Không thêm lợi ích.
 - Rút ống và cho ăn thử :: Còn tắc, dễ hít sặc.
 ! Thuốc không qua sau 24 giờ: ruột nói "không".
-?E3.4
-Nam 26 tuổi, đang mổ tắc ruột do dây dính. Đoạn hồi tràng 15 cm tím sẫm. Sau cắt dây dính, đắp gạc ấm 10 phút, thở oxy cao: ruột hồng lại, có nhu động khi búng, mạch mạc treo đập. Xử trí đoạn ruột?
+?E3.4 CT
+Bệnh nhân nam, 26 tuổi, đang được mổ vì tắc ruột do dây dính.
+Bệnh sử: Đoạn hồi tràng 15 cm tím sẫm khi mở bụng.
+Tiền sử: Mổ ruột thừa lúc nhỏ.
+Khám: Đang gây mê, mạch 92 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 36,6 độ C. Sau cắt dây dính, đắp gạc ấm 10 phút, thở oxy cao: ruột hồng lại, có nhu động khi búng, mạch mạc treo đập.
+Xét nghiệm cận lâm sàng:
+Lactate 1,8 mmol/L.
+? Cách xử trí đoạn ruột phù hợp nhất là gì?
 + Giữ lại, không cắt :: Màu, nhu động, mạch đều hồi phục: ruột sống.
 - Cắt đoạn 15 cm rồi nối ngay :: Cắt ruột sống không cần thiết.
 - Cắt và đưa hai đầu ra da :: Không có hoại tử, không sốc.
 - Đóng bụng kèm kháng đông liều cao :: Không phải tắc mạch.
 ! Hồng – đập – động: còn sống.
-?E4.3T
-Quy tắc 3–6–9 trên X-quang bụng nói về điều gì?
+?E4.3 CL
+Bệnh nhân nam, 63 tuổi, được chụp X quang bụng vì chướng bụng và ói 1 ngày.
+Bệnh sử: Bác sĩ đo lần lượt từng đoạn ruột trên phim: 4,5 cm; 5 cm; 7 cm và cần biết đoạn nào là giãn bất thường.
+Tiền sử: Từng mổ bụng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Bụng chướng, gõ vang.
+Xét nghiệm cận lâm sàng:
+Phim đứng: nhiều mức nước hơi ở giữa bụng.
+? Để đọc phim này theo quy tắc 3–6–9, cách hiểu phù hợp nhất là gì?
 + Đường kính tối đa của ruột non, đại tràng, manh tràng :: Vượt quá là giãn bệnh lý.
 - Số giờ, ngày, tuần theo dõi tắc ruột :: Không đúng.
 - Số mức nước hơi ở ruột non, đại tràng, trực tràng :: Không có quy tắc này.

@@ -61,85 +61,168 @@
 - I-131 cấm khi mang thai.
 !! Bẫy thi: nhân "nóng" hầu như không cần FNA.
 == Q
-?P3
-Nữ 36 tuổi, sờ thấy nhân thùy phải tuyến giáp 2 cm, không đau. Không khàn, không khó nuốt. Mạch 76. Siêu âm: nhân đặc, giảm âm, vi vôi hóa, cao hơn rộng, không hạch. TSH 1,8 mIU/L. Gia đình không ai bệnh giáp. Bước tiếp theo?
+?P3 CL
+Bệnh nhân nữ, 36 tuổi, đến khám vì sờ thấy khối ở cổ.
+Bệnh sử: Tự sờ thấy khối ở cổ bên phải 1 tháng, không đau, không khàn, không khó nuốt.
+Tiền sử: Gia đình không ai bệnh tuyến giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Nhân thùy phải tuyến giáp 2 cm, chắc, di động theo nhịp nuốt, không hạch cổ.
+Xét nghiệm cận lâm sàng:
+TSH 1,8 mIU/L.
+Siêu âm: nhân đặc, giảm âm, vi vôi hóa, cao hơn rộng, không hạch.
+? Bước tiếp theo phù hợp nhất là gì?
 + Chọc hút bằng kim nhỏ dưới siêu âm :: TSH bình thường, siêu âm nghi ác cao: FNA là bước quyết định.
 - Xạ hình tuyến giáp với I-123 :: Chỉ khi TSH thấp.
 - Uống levothyroxine để nhân nhỏ lại :: Không còn khuyến cáo, bỏ sót ung thư.
 - Cắt trọn tuyến giáp ngay :: Cần tế bào học trước để chọn mức mổ.
 ! TSH bình thường thì kim, TSH thấp thì xạ.
-?P4
-Nữ 47 tuổi, nhân giáp trái 3 cm. FNA: Bethesda IV, nghi tân sinh dạng nang. TSH bình thường, siêu âm không hạch, không xâm lấn. Nơi khám không có xét nghiệm phân tử. Chị hỏi vì sao phải mổ khi chưa chắc ung thư. Giải thích và hướng xử trí đúng?
+?P4 CT
+Bệnh nhân nữ, 47 tuổi, tái khám nhận kết quả chọc hút nhân giáp trái.
+Bệnh sử: Hỏi vì sao phải mổ khi chưa chắc là ung thư. Nơi khám không có xét nghiệm phân tử.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Nhân giáp trái 3 cm, di động, không hạch.
+Xét nghiệm cận lâm sàng:
+FNA: Bethesda IV, nghi tân sinh dạng nang.
+TSH bình thường.
+Siêu âm: không hạch, không xâm lấn.
+? Giải thích và hướng xử trí phù hợp nhất là gì?
 + Cắt thùy trái để xem vỏ bao và mạch máu :: Tế bào rời không phân biệt được u nang lành và ung thư. Tế bào học không thấy được xâm lấn vỏ bao, mạch máu; nguy cơ ác 25–40%.
 - Làm lại FNA nhiều lần đến khi chắc chắn :: Lặp lại không giải quyết giới hạn của tế bào học.
 - Cắt trọn tuyến giáp và uống I-131 :: Quá mức khi chưa xác định ung thư.
 - Theo dõi 5 năm vì không có hạch :: Ung thư dạng nang lan theo máu, ít có hạch.
 ! Muốn biết u nang lành hay ác: phải nhìn vỏ bao.
-?P5
-Nữ 41 tuổi, 5 giờ sau cắt trọn tuyến giáp vì Graves. Bứt rứt, thở rít, cổ căng phồng hẳn lên, băng khô, SpO2 88%, mạch 124, HA 150/90. Giọng yếu dần. Bác sĩ gây mê đang trên đường tới. Việc phải làm ngay tại giường?
+?P5 CT 43
+Bệnh nhân nữ, 41 tuổi, khó thở 5 giờ sau cắt trọn tuyến giáp vì bệnh Graves.
+Bệnh sử: Bứt rứt, giọng yếu dần. Bác sĩ gây mê đang trên đường tới.
+Tiền sử: Bệnh Graves.
+Khám: Bứt rứt, thở rít, mạch 124 lần/phút, huyết áp 150/90 mmHg, nhiệt độ 36,9 độ C, nhịp thở 32 lần/phút, SpO2 88% (khí trời). Cổ căng phồng hẳn lên, băng khô.
+? Việc phải làm ngay tại giường phù hợp nhất là gì?
 + Mở chỉ vết mổ, lấy máu tụ :: Máu tụ chèn ép gây phù thanh quản; giải áp là cứu mạng, đặt ống sau đó dễ hơn.
 - Siêu âm cổ xác nhận máu tụ :: Lâm sàng đã đủ, chậm là ngưng thở.
 - Calci gluconate tĩnh mạch chậm :: Hạ calci không làm cổ căng phồng, thường sau 24 giờ.
 - Khí dung adrenaline rồi đợi 30 phút :: Không giải áp được khối máu.
 ! Cổ căng: cắt chỉ.
-?P5
-Nam 33 tuổi, nhân giáp 2,5 cm, FNA gợi ý ung thư dạng tủy, calcitonin 1.900 pg/mL. Vài tháng nay có cơn đau đầu, vã mồ hôi, HA có lúc 200/110. Cha mất vì ung thư tuyến giáp. Đã xếp lịch cắt trọn tuyến giáp ngày kia. Việc bắt buộc phải làm trước?
+?P5 CL
+Bệnh nhân nam, 33 tuổi, được khám trước mổ cắt trọn tuyến giáp dự kiến ngày kia.
+Bệnh sử: Vài tháng nay có cơn đau đầu, vã mồ hôi.
+Tiền sử: Cha mất vì ung thư tuyến giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 156/94 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời); trong cơn có lúc 200/110 mmHg. Nhân giáp 2,5 cm, cứng.
+Xét nghiệm cận lâm sàng:
+FNA: gợi ý ung thư dạng tủy.
+Calcitonin 1.900 pg/mL; TSH bình thường.
+? Việc bắt buộc phải làm trước mổ phù hợp nhất là gì?
 + Đo metanephrine tìm u tủy thượng thận :: Có u thì mổ u đó trước. MEN 2: gây mê khi còn u tủy thượng thận có thể gây cơn tăng huyết áp chết người.
 - Xạ hình I-131 toàn thân :: Tế bào C không bắt iod.
 - Uống Lugol 10 ngày :: Dành cho bướu Graves.
 - Bắt đầu metoprolol để hạ huyết áp rồi mổ :: Chẹn beta trước chẹn alpha làm huyết áp tăng vọt.
 ! Dạng tủy: hỏi tuyến thượng thận trước khi rạch cổ.
-?P4
-Nữ 29 tuổi, 30 giờ sau cắt trọn tuyến giáp. Tê quanh miệng và đầu ngón, chuột rút. Khi đo huyết áp, bàn tay co quắp. Mạch 88, SpO2 99%, cổ mềm, giọng bình thường. ECG: QTc 490 ms. Calci toàn phần 6,8 mg/dL, albumin 4,0 g/dL. Xử trí?
+?P4 TH 73
+Bệnh nhân nữ, 29 tuổi, tê tay 30 giờ sau cắt trọn tuyến giáp.
+Bệnh sử: Tê quanh miệng và đầu ngón, chuột rút. Khi đo huyết áp, bàn tay co quắp.
+Tiền sử: Ung thư tuyến giáp dạng nhú.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cổ mềm, giọng bình thường.
+Xét nghiệm cận lâm sàng:
+Canxi toàn phần 6,8 mg/dL; albumin 4,0 g/dL.
+ECG: QTc 490 ms.
+? Xử trí phù hợp nhất là gì?
 + Calci tĩnh mạch, sau đó calci và calcitriol :: Hạ calci có triệu chứng do suy cận giáp sau mổ, QT kéo dài.
 - Hít thở vào túi giấy vì đang tăng thông khí :: Calci thật sự thấp.
 - Mở vết mổ lấy máu tụ :: Cổ mềm, thở tốt.
 - Diazepam và theo dõi :: Che triệu chứng, còn nguy cơ loạn nhịp.
 ! Tê miệng, tay co: calci.
-?E1.3T
-Ung thư tuyến giáp dạng nhú thường lan theo đường nào trước?
+?E1.3 CL
+Bệnh nhân nữ, 39 tuổi, chuẩn bị mổ ung thư tuyến giáp dạng nhú.
+Bệnh sử: Không khàn, không khó nuốt. Bác sĩ cần chọn nơi phải khảo sát kỹ nhất trước mổ vì khối u hay lan tới đó trước.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Nhân thùy trái 1,8 cm, cứng.
+Xét nghiệm cận lâm sàng:
+FNA: Bethesda VI, ung thư dạng nhú.
+TSH bình thường.
+? Đường lan phù hợp nhất cần khảo sát trước là gì?
 + Bạch huyết tới hạch cổ :: Hạch cổ hay gặp nhưng tiên lượng vẫn tốt.
 - Máu tới xương và phổi :: Đặc trưng của dạng nang.
 - Trực tiếp vào khí quản trong vài tuần :: Kiểu của dạng không biệt hóa.
 - Dịch não tủy :: Không phải đường lan của ung thư giáp.
 ! Nhú theo nước, nang theo máu.
-?E2.4
-Nữ 58 tuổi, hồi hộp, sụt 4 kg. Tuyến giáp có một nhân phải 3 cm. TSH < 0,01, FT4 tăng nhẹ. Xạ hình: nhân phải bắt xạ mạnh, phần còn lại không bắt. Không có thai, không khó thở. Bà hỏi có cần chọc kim không. Tư vấn đúng?
+?E2.4 CL
+Bệnh nhân nữ, 58 tuổi, đến khám vì hồi hộp và sụt 4 kg, hỏi có cần chọc kim vào nhân giáp không.
+Bệnh sử: Hồi hộp, nóng nảy 3 tháng nay. Không khó thở.
+Tiền sử: Mãn kinh 6 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 138/70 mmHg, nhiệt độ 36,9 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tuyến giáp có một nhân phải 3 cm, mắt không lồi.
+Xét nghiệm cận lâm sàng:
+TSH < 0,01 mIU/L; FT4 tăng nhẹ.
+Xạ hình: nhân phải bắt xạ mạnh, phần còn lại không bắt.
+? Tư vấn phù hợp nhất là gì?
 + Không cần FNA; trị bằng I-131 hoặc cắt thùy phải :: U độc: nhân nóng hiếm khi ác, thuốc kháng giáp không trị dứt.
 - Cần FNA ngay vì mọi nhân > 1 cm đều phải chọc :: Nhân nóng là ngoại lệ.
 - Methimazole 18 tháng là khỏi hẳn :: U độc không tự lui bệnh khi ngưng thuốc.
 - Cắt trọn tuyến giáp và nạo hạch :: Quá mức cho bệnh lành.
 ! Nhân nóng thì đừng chọc.
-?E3.4
-Nữ 27 tuổi, Graves, thai 9 tuần. Dùng PTU 3 tuần thì bilirubin 6 mg/dL, ALT 900; đổi methimazole thì mất bạch cầu hạt. Hiện FT4 gấp 3 lần, mạch 122, bướu độ III. Kế hoạch điều trị dứt điểm phù hợp nhất?
+?E3.4 PH 95
+Bệnh nhân nữ, 27 tuổi, nhập viện vì cường giáp nặng khi mang thai 9 tuần.
+Bệnh sử: Dùng PTU 3 tuần thì vàng da; đổi sang methimazole thì sốt, mất bạch cầu hạt. Nay hết sốt.
+Tiền sử: Bệnh Graves.
+Khám: Tỉnh, mạch 122 lần/phút, huyết áp 134/62 mmHg, nhiệt độ 37,2 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bướu giáp độ III, run tay, lồi mắt nhẹ.
+Xét nghiệm cận lâm sàng:
+FT4 gấp 3 lần bình thường.
+Lúc dùng PTU: bilirubin 6 mg/dL, ALT 900 U/L.
+Siêu âm: một thai sống trong tử cung.
+? Kế hoạch điều trị dứt điểm phù hợp nhất là gì?
 + Cắt tuyến giáp ở 3 tháng giữa :: Chuẩn bị bằng chẹn beta và iod ngắn ngày. Không dùng được cả hai thuốc; I-131 cấm; 3 tháng giữa an toàn nhất cho mổ.
 - Uống I-131 liều thấp ngay tuần này :: Phá tuyến giáp thai, chống chỉ định tuyệt đối.
 - Quay lại PTU nửa liều :: Đã tổn thương gan nặng.
 - Chỉ chẹn beta đến khi sinh :: Không kiểm soát hormone, nguy cơ sẩy thai, suy tim, bão giáp.
 ! Có thai, thuốc nào cũng hại: mổ ở 3 tháng giữa.
-?E4.4
-Nữ 44 tuổi vừa rút nội khí quản sau cắt trọn tuyến giáp. Ngay lập tức thở rít thì hít vào, co kéo, SpO2 82%, cổ xẹp, không sưng, dẫn lưu ít. Soi thanh quản thấy hai dây thanh nằm sát đường giữa, không mở. Nguyên nhân và xử trí?
+?E4.4 CD 43
+Bệnh nhân nữ, 44 tuổi, thở rít ngay sau khi rút nội khí quản, cuối cuộc mổ cắt trọn tuyến giáp.
+Bệnh sử: Thở rít thì hít vào, co kéo ngay khi rút ống.
+Tiền sử: Bướu giáp đa nhân.
+Khám: Hốt hoảng, mạch 126 lần/phút, huyết áp 154/92 mmHg, nhiệt độ 36,6 độ C, nhịp thở 34 lần/phút, SpO2 82% (khí trời). Cổ xẹp, không sưng, dẫn lưu ít.
+Xét nghiệm cận lâm sàng:
+Soi thanh quản: hai dây thanh nằm sát đường giữa, không mở.
+? Nguyên nhân và xử trí phù hợp nhất là gì?
 + Liệt hai dây quặt ngược; đặt lại nội khí quản :: Có thể phải mở khí quản. Hai dây thanh khép làm tắc thanh môn.
 - Máu tụ cổ; mở vết mổ :: Cổ xẹp, soi thấy rõ dây thanh liệt.
 - Hạ calci; tiêm calci :: Xảy ra muộn hơn, dây thanh co thắt chứ không liệt.
 - Liệt một dây quặt ngược; tập giọng và theo dõi :: Liệt một bên chỉ khàn, không khó thở nặng.
 ! Một bên thì khàn, hai bên thì ngạt.
-?E1.5
-Nam 72 tuổi, bướu giáp lâu năm, 6 tuần nay cổ to gấp đôi, khàn, khó nuốt, thở rít nhẹ. Khối 8 cm cứng như đá, dính. CT: bao quanh khí quản, nhiều nốt phổi. FNA nghi không biệt hóa. Ưu tiên lúc này?
+?E1.5 PH
+Bệnh nhân nam, 72 tuổi, đến khám vì cổ to nhanh.
+Bệnh sử: 6 tuần nay cổ to gấp đôi, khàn, khó nuốt, thở rít nhẹ.
+Tiền sử: Bướu giáp lâu năm.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 142/80 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 94% (khí trời). Khối 8 cm ở cổ, cứng như đá, dính.
+Xét nghiệm cận lâm sàng:
+CT cổ ngực: u bao quanh khí quản, nhiều nốt phổi.
+FNA: nghi ung thư không biệt hóa.
+? Ưu tiên lúc này phù hợp nhất là gì?
 + Bảo vệ đường thở, sinh thiết, giảm nhẹ kèm xạ :: Có thể thêm thuốc đích nếu hợp. Giai đoạn IV lúc chẩn đoán, cắt trọn không khả thi; nguy cơ ngạt.
 - Cắt trọn tuyến giáp và I-131 :: Không bắt iod, dính bao quanh khí quản.
 - Levothyroxine ức chế TSH rồi hẹn 6 tháng :: Tiến triển trong vài tuần.
 - Theo dõi vì bướu đã có từ lâu :: Lớn nhanh ở người già là báo động đỏ.
 ! Bướu già lớn nhanh: nghĩ loại dữ nhất.
-?E2.5
-Nữ 38 tuổi, 2 năm sau cắt trọn tuyến giáp và I-131 vì ung thư dạng nhú T3N1b. TSH đang bị ức chế, thyroglobulin tăng từ < 0,2 lên 6,8 ng/mL, kháng thể kháng thyroglobulin âm tính. Không triệu chứng. Bước tiếp theo hợp lý?
+?E2.5 CL
+Bệnh nhân nữ, 38 tuổi, tái khám 2 năm sau điều trị ung thư tuyến giáp dạng nhú.
+Bệnh sử: Không triệu chứng. Uống levothyroxine đều.
+Tiền sử: Đã cắt trọn tuyến giáp và uống I-131, giai đoạn T3N1b.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Sẹo mổ mềm, không sờ thấy khối.
+Xét nghiệm cận lâm sàng:
+TSH đang bị ức chế.
+Thyroglobulin tăng từ < 0,2 lên 6,8 ng/mL; kháng thể kháng thyroglobulin âm tính.
+? Bước tiếp theo phù hợp nhất là gì?
 + Siêu âm cổ và FNA hạch nghi ngờ :: Thyroglobulin tăng khi không còn tuyến giáp là dấu tái phát; vị trí hay gặp nhất là hạch cổ.
 - Giảm levothyroxine rồi đo lại sau 1 năm :: Bỏ lỡ tái phát.
 - Đo calcitonin :: Dành cho dạng tủy.
 - Hóa trị toàn thân ngay :: Chưa định vị tổn thương.
 ! Hết tuyến giáp mà thyroglobulin tăng: tìm trong cổ.
-?E3.3T
-FNA nhân giáp trả lời Bethesda I (không đủ mẫu). Nên làm gì?
+?E3.3 CL
+Bệnh nhân nữ, 50 tuổi, tái khám nhận kết quả chọc hút nhân giáp phải.
+Bệnh sử: Không đau, không khàn. Lo lắng không biết có phải ung thư không.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời). Nhân giáp phải 2 cm, di động.
+Xét nghiệm cận lâm sàng:
+FNA: Bethesda I, không đủ tế bào để đọc.
+TSH 2,1 mIU/L.
+Siêu âm: nhân đặc, giảm âm nhẹ, không hạch.
+? Việc nên làm tiếp theo phù hợp nhất là gì?
 + Chọc lại dưới siêu âm sau 4–6 tuần :: Không đủ mẫu không có nghĩa là lành.
 - Kết luận lành tính, ngưng theo dõi hẳn :: Vẫn có nguy cơ ung thư 5–10%.
 - Cắt trọn tuyến giáp ngay :: Chưa có bằng chứng.
@@ -201,85 +284,172 @@ FNA nhân giáp trả lời Bethesda I (không đủ mẫu). Nên làm gì?
 - Chức năng: FEV1, DLCO sau mổ dự đoán > 40%.
 !! Bẫy thi: hạch trung thất to trên CT hoặc sáng trên PET vẫn phải lấy mẫu trước khi từ chối mổ.
 == Q
-?P3
-Nam 58 tuổi, hút 35 gói-năm, bỏ thuốc 4 năm, không triệu chứng. Khám sức khỏe bình thường, X-quang ngực năm ngoái bình thường. Ông muốn tầm soát ung thư phổi. Cách phù hợp?
+?P3 PB 107
+Bệnh nhân nam, 58 tuổi, đến khám sức khỏe, muốn tầm soát ung thư phổi.
+Bệnh sử: Không ho, không sụt cân.
+Tiền sử: Hút thuốc lá 35 gói-năm, bỏ thuốc 4 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Phổi trong.
+Xét nghiệm cận lâm sàng:
+X quang ngực năm ngoái bình thường.
+? Cách tầm soát phù hợp nhất là gì?
 + CT ngực liều thấp mỗi năm :: Trong tuổi 50–80, ≥ 20 gói-năm, bỏ < 15 năm: giảm tử vong do ung thư phổi.
 - X-quang ngực mỗi 6 tháng :: Không làm giảm tử vong.
 - Tế bào học đàm mỗi năm :: Không đủ nhạy để tầm soát.
 - PET/CT mỗi năm :: Không dùng để tầm soát, nhiều dương giả.
 ! Tầm soát phổi: CT liều thấp, không phải X-quang.
-?P4
-Nữ 52 tuổi, X-quang trước mổ thấy nốt 1,2 cm thùy trên phải, bờ tròn. Bà không hút thuốc, không triệu chứng. Có một phim ngực chụp 3 năm trước ở bệnh viện khác. CT mới: nốt đặc, vôi hóa dạng bắp rang. Việc làm hợp lý nhất?
+?P4 CL
+Bệnh nhân nữ, 52 tuổi, được phát hiện một nốt phổi trên X quang trước mổ sỏi túi mật.
+Bệnh sử: Không triệu chứng hô hấp. Có một phim ngực chụp 3 năm trước ở bệnh viện khác.
+Tiền sử: Không hút thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phổi trong, không hạch.
+Xét nghiệm cận lâm sàng:
+X quang ngực: nốt 1,2 cm thùy trên phải, bờ tròn.
+CT ngực: nốt đặc, vôi hóa dạng bắp rang.
+? Việc làm phù hợp nhất là gì?
 + So phim cũ, không đổi thì thôi :: Bắp rang là hamartoma; không đổi ≥ 2 năm củng cố lành tính.
 - Cắt thùy trên phải ngay :: Vôi hóa bắp rang gợi ý lành, chưa so phim cũ.
 - Hóa trị thử :: Không có chẩn đoán ung thư.
 - Sinh thiết xuyên thành ngực tuần này :: Xâm lấn, có thể gây tràn khí, không cần thiết.
 ! Trước khi chọc kim, mở lại phim cũ.
-?P5
-Nam 61 tuổi, hút 45 gói-năm, u thùy trên trái 3,4 cm, sinh thiết ung thư tuyến. PET/CT: hạch trung thất cùng bên 1,6 cm bắt xạ, không ổ xa. MRI não bình thường. FEV1 2,6 L. Phẫu thuật viên định cắt thùy tuần sau. Bước phải làm trước?
+?P5 CL
+Bệnh nhân nam, 61 tuổi, được hội chẩn trước mổ cắt thùy phổi dự kiến tuần sau.
+Bệnh sử: Ho 2 tháng.
+Tiền sử: Hút thuốc lá 45 gói-năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Không hạch thượng đòn.
+Xét nghiệm cận lâm sàng:
+CT ngực: u thùy trên trái 3,4 cm; sinh thiết: ung thư tuyến.
+PET/CT: hạch trung thất cùng bên 1,6 cm bắt xạ, không ổ xa; MRI não bình thường.
+FEV1 2,6 L.
+? Bước phải làm trước mổ phù hợp nhất là gì?
 + EBUS sinh thiết hạch trung thất :: PET dương có thể do viêm, lao; có N2 thật thì kế hoạch chuyển sang đa mô thức.
 - Mổ ngay vì chức năng phổi tốt :: Chưa rõ N thì có thể mổ không đúng chỉ định.
 - Từ chối mổ vì PET đã chứng minh N2 :: PET không thay được mô học.
 - Thử thuốc kháng lao 2 tháng :: Trì hoãn ung thư đã xác định.
 ! Hạch sáng trên PET phải có mẫu mô.
-?P5
-Nam 66 tuổi, hút thuốc nhiều, 3 tuần nay phù mặt, tĩnh mạch ngực nổi, khó thở khi cúi. Na 118 mmol/L, áp suất niệu 560 mOsm/kg, không phù chân. CT: khối trung tâm lớn ôm tĩnh mạch chủ trên, hạch trung thất nhiều. Sinh thiết: tế bào nhỏ, chromogranin (+). HA 128/76, tỉnh. Điều trị chủ lực?
+?P5 PH
+Bệnh nhân nam, 66 tuổi, nhập viện vì phù mặt 3 tuần.
+Bệnh sử: Phù mặt, khó thở khi cúi.
+Tiền sử: Hút thuốc lá nhiều.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 95% (khí trời). Phù mặt, tĩnh mạch ngực nổi, không phù chân.
+Xét nghiệm cận lâm sàng:
+Na 118 mmol/L; áp lực thẩm thấu niệu 560 mOsm/kg.
+CT ngực: khối trung tâm lớn ôm tĩnh mạch chủ trên, nhiều hạch trung thất.
+Sinh thiết: ung thư tế bào nhỏ, chromogranin (+).
+? Điều trị chủ lực phù hợp nhất là gì?
 + Hóa trị có platinum, kèm xạ theo giai đoạn :: Tế bào nhỏ rất nhạy hóa trị; giúp cả chèn ép tĩnh mạch chủ trên và SIADH.
 - Cắt phổi phải kèm nạo hạch :: SCLC lan trung thất không mổ.
 - Thuốc ức chế EGFR :: Dành cho NSCLC có đột biến.
 - Truyền dịch muối đẳng trương nhiều lít :: SIADH có thể làm natri tụt thêm.
 ! Tế bào nhỏ: thuốc và tia, không dao.
-?P4
-Nam 70 tuổi, COPD, ung thư gai thùy dưới trái 2,8 cm N0M0. FEV1 0,9 L (34%), DLCO 31%, VO2 max 9 mL/kg/phút. Ông còn tự sinh hoạt. SpO2 91%. MRI não bình thường. Lựa chọn triệt căn hợp lý nhất?
+?P4 CT
+Bệnh nhân nam, 70 tuổi, được hội chẩn điều trị ung thư phổi giai đoạn sớm.
+Bệnh sử: Khó thở khi leo một tầng lầu, còn tự sinh hoạt.
+Tiền sử: COPD.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 134/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 91% (khí trời). Lồng ngực hình thùng, phế âm giảm.
+Xét nghiệm cận lâm sàng:
+Ung thư gai thùy dưới trái 2,8 cm, N0M0; MRI não bình thường.
+FEV1 0,9 L (34%); DLCO 31%; VO2 max 9 mL/kg/phút.
+? Lựa chọn triệt căn phù hợp nhất là gì?
 + Xạ trị lập thể thân (SBRT) :: Giai đoạn I nhưng không mổ được; kiểm soát tại chỗ rất tốt.
 - Cắt thùy dưới trái mổ mở :: VO2 max < 10 là nguy cơ quá cao.
 - Cắt phổi trái :: Còn mất nhiều phổi hơn.
 - Chỉ chăm sóc giảm nhẹ :: Vẫn còn cơ hội trị triệt căn bằng xạ.
 ! Không mổ được không có nghĩa là không chữa được.
-?E1.3T
-Hội chứng cận ung nào gắn với ung thư phổi tế bào gai?
+?E1.3 CS
+Bệnh nhân nam, 64 tuổi, nhập viện vì lú lẫn, táo bón và tiểu nhiều.
+Bệnh sử: 2 tuần nay khát, tiểu nhiều, táo bón, lú lẫn nhẹ. Ho ra ít máu 2 tháng.
+Tiền sử: Hút thuốc lá 50 gói-năm.
+Khám: Lơ mơ nhẹ, niêm khô, mạch 96 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 95% (khí trời). Ngón tay dùi trống.
+Xét nghiệm cận lâm sàng:
+CT ngực: khối trung tâm phổi phải có hang; sinh thiết: ung thư tế bào gai.
+Natri 141 mmol/L; PTH thấp; xạ hình xương không có ổ di căn.
+? Hội chứng cận ung phù hợp nhất giải thích triệu chứng là gì?
 + Tăng calci máu do PTHrP :: Protein giống hormone cận giáp do u tiết ra.
 - SIADH :: Gắn với tế bào nhỏ.
 - Lambert-Eaton :: Gắn với tế bào nhỏ.
 - Hội chứng carcinoid :: Gắn với u thần kinh nội tiết.
 ! Gai làm calci cao.
-?E2.4
-Nữ 48 tuổi, không hút thuốc, ho 2 tháng, đau cột sống. CT: u thùy trên phải 4 cm, nhiều nốt hai phổi, hủy đốt L2. Sinh thiết: ung thư tuyến. PD-L1 5%. Xét nghiệm nào quyết định thuốc đầu tay?
+?E2.4 CL
+Bệnh nhân nữ, 48 tuổi, đến khám vì ho 2 tháng và đau cột sống.
+Bệnh sử: Ho khan, đau lưng tăng về đêm.
+Tiền sử: Không hút thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Ấn đau L2, không yếu chân.
+Xét nghiệm cận lâm sàng:
+CT: u thùy trên phải 4 cm, nhiều nốt hai phổi, hủy đốt L2.
+Sinh thiết: ung thư tuyến. PD-L1 5%.
+? Xét nghiệm quyết định thuốc đầu tay phù hợp nhất là gì?
 + Đột biến EGFR, ALK, ROS1 :: Ung thư tuyến giai đoạn IV, nhất là nữ châu Á không hút: tỷ lệ EGFR cao, dùng thuốc đích trước.
 - CEA huyết thanh :: Không giúp chọn thuốc.
 - Đo chức năng hô hấp :: Dùng trước mổ, giai đoạn IV không mổ triệt căn.
 - Nuôi cấy đàm tìm vi trùng lao :: Mô học đã rõ.
 ! Tuyến, giai đoạn IV: hỏi gen trước, hỏi thuốc sau.
-?E3.4
-Nam 55 tuổi, hút thuốc, đau vai phải lan mặt trong cánh tay 4 tháng, đã chữa "viêm khớp vai" không đỡ. Mi phải sụp nhẹ, đồng tử phải nhỏ, nửa mặt phải khô. Cơ bàn tay phải teo. Khớp vai cử động bình thường. Thăm dò nào cho câu trả lời?
+?E3.4 CL 31
+Bệnh nhân nam, 55 tuổi, đến khám vì đau vai phải 4 tháng.
+Bệnh sử: Đau vai phải lan mặt trong cánh tay, đã chữa "viêm khớp vai" không đỡ.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 130/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Mi phải sụp nhẹ, đồng tử phải nhỏ, nửa mặt phải khô. Cơ bàn tay phải teo. Khớp vai cử động bình thường.
+Xét nghiệm cận lâm sàng:
+X quang khớp vai phải bình thường.
+? Thăm dò phù hợp nhất để tìm ra nguyên nhân là gì?
 + CT hoặc MRI đỉnh phổi phải :: Hội chứng Pancoast và Horner: u đỉnh phổi xâm lấn đám rối cánh tay.
 - MRI khớp vai :: Khớp vai cử động bình thường.
 - Điện cơ hội chứng ống cổ tay :: Không giải thích Horner.
 - Siêu âm Doppler động mạch cảnh :: Có thể gây Horner nhưng không gây teo cơ bàn tay.
 ! Đau vai + sụp mi: nhìn lên đỉnh phổi.
-?E4.5
-Nam 63 tuổi, ung thư tuyến thùy dưới phải 4 cm, tràn dịch màng phổi phải lượng vừa. PET không thấy ổ xa. Chọc dịch lần đầu: dịch tiết, chưa thấy tế bào ác. Chức năng hô hấp tốt. Trước khi hứa mổ triệt căn, bước hợp lý?
+?E4.5 CL 46
+Bệnh nhân nam, 63 tuổi, được hội chẩn trước mổ ung thư phổi.
+Bệnh sử: Ho, khó thở nhẹ 1 tháng.
+Tiền sử: Hút thuốc lá 30 gói-năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Đáy phổi phải gõ đục, giảm phế âm.
+Xét nghiệm cận lâm sàng:
+CT ngực: ung thư tuyến thùy dưới phải 4 cm, tràn dịch màng phổi phải lượng vừa.
+PET: không thấy ổ xa.
+Dịch màng phổi lần đầu: dịch tiết, chưa thấy tế bào ác.
+Chức năng hô hấp tốt.
+? Trước khi quyết định mổ triệt căn, bước phù hợp nhất là gì?
 + Chọc dịch lần hai hoặc nội soi màng phổi sinh thiết :: Tế bào học một lần chỉ nhạy khoảng 60%; có tế bào ác thì là M1a.
 - Mổ cắt thùy ngay vì dịch âm tính :: Một lần âm chưa loại được di căn màng phổi.
 - Chẩn đoán giai đoạn IV luôn, ngừng mọi thăm dò :: Dịch có thể do xẹp phổi, viêm.
 - Dẫn lưu và bơm talc :: Chỉ khi đã xác định tràn dịch ác tái phát.
 ! Dịch màng phổi: hai lần hỏi mới tin.
-?E1.4
-Nam 60 tuổi chuẩn bị cắt thùy trên phải. FEV1 2,1 L (68%), DLCO 62%, leo 3 tầng lầu không nghỉ. Dự đoán sau mổ FEV1 còn 54%, DLCO 50%. Mạch vành ổn định. Nhận định về khả năng chịu mổ?
+?E1.4 TL 110
+Bệnh nhân nam, 60 tuổi, được khám trước mổ cắt thùy trên phải vì ung thư phổi.
+Bệnh sử: Leo 3 tầng lầu không nghỉ, không đau ngực.
+Tiền sử: Bệnh mạch vành ổn định, đã bỏ thuốc lá 6 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Phổi trong.
+Xét nghiệm cận lâm sàng:
+FEV1 2,1 L (68%); DLCO 62%.
+Dự đoán sau mổ: FEV1 còn 54%, DLCO 50%.
+? Nhận định về khả năng chịu mổ phù hợp nhất là gì?
 + Đủ điều kiện cắt thùy :: FEV1 > 1,5 L, FEV1 và DLCO dự đoán đều > 40%.
 - Chống chỉ định vì FEV1 dưới 80% :: Không có ngưỡng này cho cắt thùy.
 - Chỉ được sinh thiết rồi hóa trị :: Bỏ lỡ cơ hội triệt căn.
 - Bắt buộc ghép phổi :: Không liên quan.
 ! 1,5 L cho một thùy, 2 L cho một bên.
-?E2.5
-Nữ 69 tuổi, ung thư phổi di căn, tràn dịch màng phổi trái ác tính, đã chọc 3 lần trong 5 tuần, mỗi lần dễ thở hẳn, phổi nở hoàn toàn sau chọc. Dự kiến sống vài tháng. Bà muốn ít phải vào viện. Lựa chọn nào hợp mong muốn nhất?
+?E2.5 CT 46
+Bệnh nhân nữ, 69 tuổi, đến khám vì khó thở tái phát do tràn dịch màng phổi trái.
+Bệnh sử: Đã chọc dịch 3 lần trong 5 tuần, mỗi lần dễ thở hẳn. Muốn ít phải vào viện.
+Tiền sử: Ung thư phổi di căn, dự kiến sống vài tháng.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 93% (khí trời). Phổi trái gõ đục 2/3 dưới.
+Xét nghiệm cận lâm sàng:
+Dịch màng phổi: có tế bào ác.
+X quang sau lần chọc gần nhất: phổi nở hoàn toàn.
+? Lựa chọn phù hợp nhất với mong muốn của bệnh nhân là gì?
 + Ống dẫn lưu dài hạn hoặc bơm talc gây dính :: Dịch tái lập nhanh, có đáp ứng khi chọc, phổi nở được: cả hai đều hiệu quả.
 - Tiếp tục chọc mỗi tuần suốt thời gian còn lại :: Vào viện nhiều, dễ nhiễm trùng, tràn khí.
 - Mổ cắt phổi trái :: Bệnh giai đoạn IV.
 - Lợi tiểu liều cao :: Dịch ác tính không đáp ứng lợi tiểu.
 ! Chọc đỡ + phổi nở + tái lập nhanh: gây dính hoặc đặt ống.
-?E4.3T
-Theo TNM, hạch thượng đòn cùng bên có tế bào ung thư phổi được xếp là gì?
+?E4.3 TL
+Bệnh nhân nam, 67 tuổi, được xếp giai đoạn ung thư phổi phải.
+Bệnh sử: Ho 3 tháng, sụt 4 kg.
+Tiền sử: Hút thuốc lá 40 gói-năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 134/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Hạch thượng đòn phải 1,5 cm, cứng.
+Xét nghiệm cận lâm sàng:
+CT ngực: u thùy trên phải 3 cm.
+Chọc hạch thượng đòn phải: có tế bào ung thư phổi.
+PET/CT, MRI não: không có ổ xa.
+? Hạch này được xếp loại theo TNM phù hợp nhất là gì?
 + N3 :: Hạch thượng đòn và hạch trung thất đối bên đều là N3.
 - N1 :: Hạch rốn phổi cùng bên.
 - N2 :: Hạch trung thất cùng bên, dưới carina.
@@ -339,85 +509,167 @@ Theo TNM, hạch thượng đòn cùng bên có tế bào ung thư phổi đư�
 - Sặc khi uống: rò khí – thực quản → stent phủ.
 !! Bẫy thi: khàn tiếng mới ở người khó nuốt là dấu lan rộng, không phải viêm họng.
 == Q
-?P3
-Nam 62 tuổi, uống rượu và hút thuốc 35 năm. Bốn tháng nay nuốt cơm nghẹn, tuần này cháo cũng khó, sụt 9 kg. Không đau ngực. Khám gầy, không hạch cổ. Hb 10,8 g/dL. Thăm dò đầu tiên?
+?P3 CL
+Bệnh nhân nam, 62 tuổi, đến khám vì nuốt nghẹn tăng dần.
+Bệnh sử: 4 tháng nay nuốt cơm nghẹn, tuần này cháo cũng khó, sụt 9 kg. Không đau ngực.
+Tiền sử: Uống rượu và hút thuốc lá 35 năm.
+Khám: Tỉnh, gầy, mạch 84 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Không hạch cổ, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 10,8 g/dL; albumin 3,3 g/dL.
+? Thăm dò đầu tiên phù hợp nhất là gì?
 + Nội soi thực quản và sinh thiết :: Khó nuốt tăng dần từ đặc đến lỏng, sụt cân: nghi ung thư, cần mô học.
 - Đo áp lực thực quản :: Cho rối loạn vận động, làm sau khi nội soi loại u.
 - Dùng ức chế bơm proton 8 tuần rồi đánh giá :: Trì hoãn chẩn đoán khi có dấu báo động.
 - CT ngực trước khi soi :: Dùng để xếp giai đoạn sau khi có mô học.
 ! Nghẹn tăng dần: soi, đừng thử thuốc.
-?P4
-Nam 55 tuổi, ung thư gai thực quản 1/3 giữa, dài 5 cm. CT, PET: không di căn xa. Cân nặng giảm 7%. FEV1 tốt. EUS: T3N1. Trước khi chốt kế hoạch hóa xạ rồi mổ, thăm dò nào cần thêm vì vị trí u?
+?P4 CL
+Bệnh nhân nam, 55 tuổi, được hội chẩn trước khi chốt kế hoạch hóa xạ rồi mổ ung thư thực quản.
+Bệnh sử: Nuốt nghẹn 3 tháng, cân nặng giảm 7%. Không ho sặc.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Không hạch cổ.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: ung thư gai thực quản 1/3 giữa, dài 5 cm.
+EUS: T3N1; CT, PET: không di căn xa.
+FEV1 tốt.
+? Vì vị trí u, thăm dò cần thêm phù hợp nhất là gì?
 + Nội soi phế quản :: U 1/3 giữa nằm sát khí quản và phế quản gốc trái; xâm lấn là T4b, không cắt được.
 - Nội soi đại tràng :: Không giúp xếp giai đoạn T.
 - Xạ hình tuyến giáp :: Không liên quan.
 - Đo pH thực quản 24 giờ :: Dành cho trào ngược.
 ! U trên carina: soi luôn khí quản.
-?P5
-Nam 58 tuổi, tuyến thực quản 1/3 dưới, EUS T3N1, PET M0. ECOG 1, albumin 3,4 g/dL, nuốt được cháo. Chức năng tim phổi tốt. Gia đình muốn mổ ngay "cho hết bệnh". Kế hoạch có lợi sống còn tốt nhất?
+?P5 PH
+Bệnh nhân nam, 58 tuổi, được hội chẩn điều trị ung thư thực quản, gia đình muốn mổ ngay "cho hết bệnh".
+Bệnh sử: Nuốt nghẹn 2 tháng, còn nuốt được cháo, tự sinh hoạt bình thường (ECOG 1).
+Tiền sử: Trào ngược lâu năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Không hạch thượng đòn.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: ung thư tuyến thực quản 1/3 dưới; EUS T3N1; PET M0.
+Albumin 3,4 g/dL; chức năng tim phổi tốt.
+? Kế hoạch phù hợp nhất để có lợi sống còn tốt nhất là gì?
 + Hóa xạ trước, mổ cắt thực quản sau 4–8 tuần :: Tuyến thực quản cũng có thể hóa trị quanh mổ. Bệnh tiến triển tại chỗ: đa mô thức tăng tỷ lệ cắt sạch và sống còn.
 - Mổ ngay rồi theo dõi :: Tái phát cao hơn khi mổ đơn thuần ở T3N1.
 - Đặt stent thực quản rồi chăm sóc giảm nhẹ đến cuối :: Còn khả năng chữa khỏi.
 - Cắt niêm mạc qua nội soi :: Chỉ cho T1a.
 ! T3 hoặc có hạch: thuốc và tia đi trước dao.
-?P4
-Nam 50 tuổi, Barrett dài 6 cm, sinh thiết: loạn sản nặng, có một nốt gồ 1 cm. EUS không thấy xâm lấn quá niêm mạc, không hạch. Anh khỏe mạnh. Bước tiếp theo?
+?P4 CT 52
+Bệnh nhân nam, 50 tuổi, tái khám Barrett thực quản.
+Bệnh sử: Ợ nóng đã giảm nhờ thuốc. Không nuốt nghẹn.
+Tiền sử: Trào ngược 15 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời).
+Xét nghiệm cận lâm sàng:
+Nội soi: Barrett dài 6 cm, một nốt gồ 1 cm; sinh thiết: loạn sản nặng.
+EUS: không thấy xâm lấn quá niêm mạc, không hạch.
+? Bước tiếp theo phù hợp nhất là gì?
 + Cắt nốt gồ qua nội soi, rồi đốt Barrett :: Vừa xác định độ sâu vừa điều trị; T1a gần như không có hạch.
 - Cắt thực quản ngay :: Quá nặng khi còn cách nội soi.
 - Hóa xạ triệt căn :: Không dùng cho tổn thương nông.
 - Soi lại sau 3 năm, dùng thuốc trào ngược :: Loạn sản nặng có thể tiến triển trong 1 năm.
 ! Nông thì cắt bằng ống soi.
-?P5
-Nam 67 tuổi, ung thư gai thực quản 1/3 giữa đang hóa xạ. Hai ngày nay ho sặc sụa mỗi khi uống nước, sốt 38,7 °C, ran ẩm đáy phổi phải. Chụp với thuốc cản quang: thuốc vào phế quản gốc trái. SpO2 91%. Còn sống được nhiều tháng theo dự đoán. Xử trí tốt nhất?
+?P5 PH
+Bệnh nhân nam, 67 tuổi, nhập viện vì ho sặc sụa mỗi khi uống nước 2 ngày nay.
+Bệnh sử: Đang hóa xạ ung thư thực quản. Dự đoán còn sống được nhiều tháng.
+Tiền sử: Ung thư gai thực quản 1/3 giữa.
+Khám: Tỉnh, mạch 106 lần/phút, huyết áp 114/68 mmHg, nhiệt độ 38,7 độ C, nhịp thở 26 lần/phút, SpO2 91% (khí trời). Ran ẩm đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+Chụp thực quản cản quang: thuốc vào phế quản gốc trái.
+Bạch cầu 15 G/L.
+? Xử trí phù hợp nhất là gì?
 + Nhịn uống, kháng sinh, stent có màng phủ :: Rò khí – thực quản do u: stent phủ bịt lỗ rò, cho ăn lại sớm.
 - Mổ cắt thực quản cấp cứu :: U đã xâm lấn đường thở, đang nhiễm trùng: không triệt căn được.
 - Tiếp tục xạ tăng liều để u nhỏ lại :: Làm lỗ rò rộng thêm.
 - Cho uống nước đặc và theo dõi :: Vẫn hít sặc, viêm phổi nặng dần.
 ! Uống là sặc: bịt lỗ bằng stent phủ.
-?E1.3T
-Yếu tố nguy cơ chính của ung thư thực quản dạng tuyến là gì?
+?E1.3 PB
+Bệnh nhân nam, 56 tuổi, được chẩn đoán ung thư tuyến 1/3 dưới thực quản, con trai 30 tuổi hỏi cách phòng cho mình.
+Bệnh sử: Nuốt nghẹn 2 tháng. Ợ nóng, ợ chua hầu như mỗi ngày trong 20 năm mà không khám.
+Tiền sử: Không uống rượu, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 132/80 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 31 kg/m2.
+Xét nghiệm cận lâm sàng:
+Nội soi: u ở 1/3 dưới, xung quanh là niêm mạc màu hồng kiểu dạ dày; sinh thiết: ung thư tuyến.
+? Yếu tố nguy cơ chính phù hợp nhất cần giải thích cho gia đình là gì?
 + Thực quản Barrett do trào ngược lâu năm :: Chuyển sản ruột → loạn sản → ung thư tuyến.
 - Uống rượu và hút thuốc lá nhiều năm liền :: Chủ yếu cho tế bào gai (thuốc lá cũng góp phần cho tuyến).
 - Co thắt tâm vị :: Tăng tế bào gai.
 - Nhiễm _Helicobacter pylori_ :: Còn liên quan giảm nguy cơ tuyến thực quản.
 ! Tuyến đi theo trào ngược.
-?E2.4
-Nữ 34 tuổi, 3 năm nay nuốt nghẹn cả nước lẫn cơm, nặng lên khi căng thẳng, đêm trào thức ăn cũ, sụt 3 kg. Nội soi: thực quản giãn, ứ thức ăn, qua tâm vị hơi khó, sinh thiết lành. Không hút thuốc. Chẩn đoán khả dĩ nhất và cách xác nhận?
+?E2.4 CD
+Bệnh nhân nữ, 34 tuổi, đến khám vì nuốt nghẹn 3 năm.
+Bệnh sử: Nuốt nghẹn cả nước lẫn cơm, nặng lên khi căng thẳng, đêm trào thức ăn cũ, sụt 3 kg.
+Tiền sử: Không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Phổi trong.
+Xét nghiệm cận lâm sàng:
+Nội soi: thực quản giãn, ứ thức ăn, qua tâm vị hơi khó; sinh thiết lành.
+? Chẩn đoán và cách xác nhận phù hợp nhất là gì?
 + Co thắt tâm vị; đo áp lực thực quản :: Khó nuốt cả đặc lẫn lỏng từ đầu, kéo dài nhiều năm, nội soi không có u.
 - Ung thư gai thực quản; PET/CT :: Diễn tiến 3 năm, sinh thiết lành, tuổi trẻ.
 - Viêm thực quản trào ngược; đo pH :: Trào ngược không gây giãn và ứ thức ăn.
 - Hẹp do nuốt hóa chất; chụp thực quản :: Không có tiền sử.
 ! Nước cũng nghẹn từ đầu: rối loạn vận động.
-?E3.4
-Nam 60 tuổi, ngày thứ 6 sau mổ Ivor-Lewis. Sốt 39 °C, mạch 128, HA 92/54, đau ngực phải, dẫn lưu ngực ra dịch đục có mùi hôi. CT có uống cản quang: thuốc thoát vào trung thất, tràn dịch màng phổi phải. Xử trí ưu tiên?
+?E3.4 PH
+Bệnh nhân nam, 60 tuổi, sốt vào ngày thứ 6 sau mổ cắt thực quản Ivor-Lewis.
+Bệnh sử: Sốt, đau ngực phải. Dẫn lưu ngực ra dịch đục có mùi hôi.
+Tiền sử: Ung thư thực quản.
+Khám: Lừ đừ, mạch 128 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 39 độ C, nhịp thở 28 lần/phút, SpO2 91% (khí trời). Đáy phổi phải giảm phế âm.
+Xét nghiệm cận lâm sàng:
+CT ngực có uống cản quang: thuốc thoát vào trung thất, tràn dịch màng phổi phải.
+Bạch cầu 21 G/L.
+? Xử trí ưu tiên phù hợp nhất là gì?
 + Hồi sức, kháng sinh, dẫn lưu trung thất :: Xì miệng nối trong ngực gây viêm trung thất, tử vong cao; có thể mổ lại hoặc stent.
 - Cho ăn lỏng sớm để miệng nối mau lành :: Thức ăn đổ vào trung thất.
 - Rút dẫn lưu vì gây nhiễm trùng :: Mất đường thoát mủ.
 - Điều trị viêm phổi, chụp lại sau 3 ngày :: Đã thấy thuốc thoát ra.
 ! Nối trong ngực mà xì: trung thất đang gọi.
-?E4.5
-Nam 64 tuổi, ngày thứ 5 sau cắt thực quản ba đường, vừa ăn sữa qua ống hỗng tràng. Dẫn lưu ngực trái tăng từ 200 lên 1.900 mL/ngày, màu trắng đục, không mùi, triglyceride 320 mg/dL. Không sốt. HA 104/66. Chẩn đoán và bước đầu?
+?E4.5 CD 46
+Bệnh nhân nam, 64 tuổi, đang nằm viện ngày thứ 5 sau cắt thực quản ba đường.
+Bệnh sử: Vừa ăn sữa qua ống hỗng tràng. Dẫn lưu ngực trái tăng từ 200 lên 1.900 mL/ngày, màu trắng đục, không mùi.
+Tiền sử: Ung thư thực quản.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 37 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Vết mổ cổ khô.
+Xét nghiệm cận lâm sàng:
+Dịch dẫn lưu: triglyceride 320 mg/dL.
+Bạch cầu 9 G/L.
+? Chẩn đoán và bước đầu phù hợp nhất là gì?
 + Rò dưỡng trấp; ngưng mỡ đường ruột :: Nuôi tĩnh mạch; > 1 L/ngày kéo dài thì buộc ống ngực. Triglyceride > 110 mg/dL; mất dịch, đạm, lympho nhanh.
 - Mủ màng phổi; mở ngực bóc vỏ :: Không sốt, không mùi, triglyceride cao.
 - Xì miệng nối cổ; đặt stent :: Dịch không có nước bọt, amylase cao hay mùi hôi.
 - Tràn dịch do suy tim; tăng liều lợi tiểu :: Dịch thấm không trắng đục.
 ! Dẫn lưu như sữa: ống ngực.
-?E1.4
-Nam 59 tuổi, ung thư gai thực quản đoạn cổ, dưới cơ nhẫn hầu 1 cm, T2N0M0. Giọng bình thường. Thể trạng tốt. Phẫu thuật nếu làm phải cắt cả hạ họng và thanh quản. Lựa chọn đầu tay?
+?E1.4 PH
+Bệnh nhân nam, 59 tuổi, được hội chẩn điều trị ung thư thực quản đoạn cổ.
+Bệnh sử: Nuốt nghẹn 6 tuần. Muốn giữ giọng nói.
+Tiền sử: Hút thuốc lá, uống rượu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Giọng bình thường, không hạch cổ.
+Xét nghiệm cận lâm sàng:
+Nội soi: u dưới cơ nhẫn hầu 1 cm; sinh thiết: ung thư gai, T2N0M0.
+Nếu mổ phải cắt cả hạ họng và thanh quản.
+? Lựa chọn đầu tay phù hợp nhất là gì?
 + Hóa xạ đồng thời triệt căn :: Kết quả tương đương mà giữ được thanh quản.
 - Cắt thực quản kèm thanh quản ngay :: Để dành khi hóa xạ thất bại.
 - Stent thực quản :: Chỉ giảm nhẹ, stent sát họng rất khó chịu.
 - Đốt sóng cao tần qua nội soi :: Không đủ cho T2.
 ! Đoạn cổ: giữ giọng bằng hóa xạ.
-?E2.5
-Nam 70 tuổi, ung thư thực quản di căn gan, chỉ nuốt được nước. ECOG 3, dự kiến sống khoảng 2 tháng. Ông mong được ăn lại bằng miệng sớm. Không rò, không chảy máu. U ở 1/3 dưới. Cách làm nhanh đạt mong muốn nhất?
+?E2.5 CT
+Bệnh nhân nam, 70 tuổi, nhập viện vì chỉ còn nuốt được nước.
+Bệnh sử: Mong được ăn lại bằng miệng sớm. Dự kiến sống khoảng 2 tháng.
+Tiền sử: Ung thư thực quản di căn gan.
+Khám: Tỉnh, gầy, nằm nhiều (ECOG 3), mạch 92 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời).
+Xét nghiệm cận lâm sàng:
+Nội soi: u 1/3 dưới, hẹp, không rò, không chảy máu.
+Albumin 2,6 g/dL.
+? Cách làm phù hợp nhất để đạt mong muốn nhanh nhất là gì?
 + Đặt stent kim loại qua nội soi :: Nuốt cải thiện trong 1–2 ngày, hợp với thời gian sống ngắn.
 - Hóa xạ triệt căn 6 tuần :: Nặng nề, lâu, đã di căn.
 - Cắt thực quản giảm nhẹ :: Nguy cơ cao, không lợi.
 - Nuôi tĩnh mạch toàn phần tại viện :: Không cho ăn bằng miệng, dễ nhiễm trùng.
 ! Còn ít thời gian: chọn cách nhanh.
-?E3.3T
-Vì sao ung thư thực quản thường lan ra trung thất và hạch sớm?
+?E3.3 CS
+Bệnh nhân nam, 63 tuổi, nhận kết quả xếp giai đoạn, hỏi vì sao mới nghẹn 6 tuần mà bệnh đã lan ra ngoài.
+Bệnh sử: Nuốt nghẹn cơm 6 tuần, sụt 3 kg.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Không hạch cổ.
+Xét nghiệm cận lâm sàng:
+Nội soi: u 1/3 giữa thực quản, chỉ dài 2,5 cm.
+CT ngực: hạch trung thất to, mỡ quanh thực quản thâm nhiễm.
+? Đặc điểm giải phẫu phù hợp nhất giải thích việc lan sớm là gì?
 + Không có thanh mạc, mạng bạch huyết phong phú :: Không có hàng rào ngoài, u còn có tổn thương nhảy cách.
 - Thực quản tiết men tiêu mô :: Không có cơ chế này.
 - Nhu động thực quản đẩy tế bào ra ngoài :: Không phải cơ chế lan.

@@ -51,92 +51,172 @@
 - Sườn 9–12 gãy: nhớ gan, lách.
 !! Bẫy thi: kẹp ống dẫn lưu khi còn xì khí sẽ gây tràn khí áp lực.
 == Q
-?P3
-Nam 24 tuổi, xe máy tông, vào cấp cứu vật vã, tím. Thở 38, mạch 142, HA 70/40, SpO2 80%. Tĩnh mạch cổ nổi, khí quản lệch trái, ngực phải gõ vang và không nghe phế âm. Bụng mềm, không có vết thương hở. Việc cần làm ngay?
+?P3 CT
+Bệnh nhân nam, 24 tuổi, được đưa vào khoa Cấp cứu sau tai nạn xe máy.
+Bệnh sử: Đau ngực phải, khó thở tăng nhanh trên đường tới bệnh viện.
+Tiền sử: Khỏe mạnh.
+Khám: Vật vã, tím, mạch 142 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 36,4 độ C, nhịp thở 38 lần/phút, SpO2 80% (khí trời). Tĩnh mạch cổ nổi, khí quản lệch trái, ngực phải gõ vang và không nghe phế âm. Bụng mềm, không có vết thương hở.
+? Việc cần làm ngay phù hợp nhất là gì?
 + Chọc kim giải áp ngực phải :: Tràn khí áp lực là chẩn đoán lâm sàng, giải áp là cứu mạng.
 - Chụp X-quang ngực tại giường trước :: Vài phút chờ phim có thể ngưng tim.
 - Truyền nhanh 2 L dịch rồi đánh giá lại :: Không sửa được cản trở máu về tim.
 - Chọc dịch màng ngoài tim :: Chèn ép tim không làm mất phế âm một bên và lệch khí quản.
 ! Vang + lệch + sốc: chọc trước, chụp sau.
-?P4
-Nam 41 tuổi bị đâm ngực trái cạnh ức. Mạch 128, HA 82/64, thở 26, SpO2 95%. Tĩnh mạch cổ nổi, tiếng tim xa xăm, phế âm hai bên rõ, khí quản giữa. Đã truyền 1 L dịch, HA lên thoáng qua. FAST: dịch quanh tim, thất phải xẹp thì tâm trương. Hướng xử trí?
+?P4 CT
+Bệnh nhân nam, 41 tuổi, nhập khoa Cấp cứu vì bị đâm vào ngực trái.
+Bệnh sử: Bị dao đâm cạnh ức trái 30 phút trước. Đã truyền 1 L dịch, huyết áp lên thoáng qua.
+Tiền sử: Khỏe mạnh.
+Khám: Bứt rứt, mạch 128 lần/phút, huyết áp 82/64 mmHg, nhiệt độ 36,5 độ C, nhịp thở 26 lần/phút, SpO2 95% (khí trời). Tĩnh mạch cổ nổi, tiếng tim xa xăm, phế âm hai bên rõ, khí quản giữa.
+Xét nghiệm cận lâm sàng:
+FAST: dịch quanh tim, thất phải xẹp thì tâm trương.
+? Hướng xử trí phù hợp nhất là gì?
 + Ra phòng mổ, mở ngực khâu tim :: Chèn ép tim do vết thương thấu; chọc dịch chỉ là cầu nối nếu chưa mổ được ngay.
 - Dẫn lưu màng phổi trái rồi theo dõi :: Phế âm rõ, không có tràn khí hay tràn máu lớn.
 - Lợi tiểu để giảm tĩnh mạch cổ nổi :: Giảm tiền tải làm ngưng tim nhanh hơn.
 - CT ngực để định vị vết thương :: Huyết động không ổn, FAST đã đủ.
 ! Vết thương cạnh ức + dịch quanh tim: phòng mổ.
-?P5
-Nam 52 tuổi té giàn giáo, đau ngực phải. Vào viện: thở 28, mạch 118, HA 98/60, ngực phải gõ đục, phế âm giảm. Dẫn lưu màng phổi ra ngay 700 mL máu; giờ thứ nhất 320 mL, giờ thứ hai 310 mL, giờ thứ ba 330 mL. Đã truyền 4 đơn vị hồng cầu, HA vẫn 94/58. FAST bụng âm tính. Bước tiếp theo?
+?P5 CT
+Bệnh nhân nam, 52 tuổi, nhập khoa Cấp cứu vì té giàn giáo.
+Bệnh sử: Đau ngực phải, khó thở. Dẫn lưu màng phổi ra ngay 700 mL máu; giờ thứ nhất 320 mL, giờ thứ hai 310 mL, giờ thứ ba 330 mL. Đã truyền 4 đơn vị hồng cầu.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 36,4 độ C, nhịp thở 28 lần/phút, SpO2 94% (khí trời); lúc vào huyết áp 98/60 mmHg, ngực phải gõ đục, phế âm giảm.
+Xét nghiệm cận lâm sàng:
+FAST ổ bụng âm tính.
+Hb 8,4 g/dL; INR 1,2.
+? Bước tiếp theo phù hợp nhất là gì?
 + Mở ngực cầm máu :: Chảy > 200–300 mL/giờ liên tục 3 giờ và cần truyền máu tiếp.
 - Đặt thêm một ống dẫn lưu thứ hai rồi chờ :: Ống đang ra máu tốt, vấn đề là nguồn chảy.
 - Kẹp ống để máu tự ép cầm :: Máu tích lại, xẹp phổi, sốc nặng hơn.
 - Nội soi lồng ngực sau 7 ngày :: Dành cho máu đông tồn lưu khi đã ổn định.
 ! Đếm từng giờ: 3 giờ liền trên 200–300 mL là mổ.
-?P5
-Nữ 29 tuổi, tai nạn ô tô, tràn khí màng phổi phải. Sau đặt dẫn lưu đúng vị trí, bình dẫn lưu sủi khí ồ ạt cả hai thì thở, phổi vẫn xẹp trên phim, SpO2 88%. Tràn khí dưới da lan lên cổ, tràn khí trung thất. Đặt ống thứ hai cũng không đỡ. HA 112/70. Thăm dò quyết định?
+?P5 CL
+Bệnh nhân nữ, 29 tuổi, nhập khoa Cấp cứu vì tai nạn ô tô.
+Bệnh sử: Tràn khí màng phổi phải. Sau khi đặt dẫn lưu đúng vị trí, bình dẫn lưu sủi khí ồ ạt cả hai thì thở; đặt ống thứ hai cũng không đỡ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 116 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 30 lần/phút, SpO2 88% (khí trời). Tràn khí dưới da lan lên cổ, phế âm phải giảm.
+Xét nghiệm cận lâm sàng:
+X quang ngực: phổi phải vẫn xẹp, tràn khí trung thất.
+? Thăm dò quyết định phù hợp nhất là gì?
 + Nội soi phế quản :: Xì khí lớn kéo dài, phổi không nở: vỡ phế quản gốc.
 - Chụp thực quản cản quang :: Thủng thực quản không gây xì khí ồ ạt cỡ này.
 - Tăng áp lực hút lên −60 cm nước :: Chỉ hút mất thể tích thở, không đóng được chỗ vỡ.
 - Rút bớt một ống và theo dõi thêm :: Sẽ gây tràn khí áp lực.
 ! Hai ống mà phổi không nở: nhìn vào phế quản.
-?P4
-Nam 71 tuổi, COPD, té cầu thang, gãy sườn 5–8 bên trái, mỗi sườn một chỗ. Đau 9/10 khi ho, thở nông 26 lần, SpO2 91%, không tràn khí hay tràn máu trên phim. FAST âm tính. Người nhà muốn đưa về nằm nghỉ. Kế hoạch tốt nhất?
+?P4 PH
+Bệnh nhân nam, 71 tuổi, nhập khoa Cấp cứu vì té cầu thang.
+Bệnh sử: Đau ngực trái 9/10 khi ho. Người nhà muốn đưa về nằm nghỉ.
+Tiền sử: COPD.
+Khám: Tỉnh, thở nông, mạch 96 lần/phút, huyết áp 138/80 mmHg, nhiệt độ 36,8 độ C, nhịp thở 26 lần/phút, SpO2 91% (khí trời). Ấn đau sườn 5–8 bên trái, lồng ngực di động đều.
+Xét nghiệm cận lâm sàng:
+X quang ngực: gãy sườn 5–8 bên trái, mỗi sườn một chỗ, không tràn khí hay tràn máu.
+FAST âm tính.
+? Kế hoạch điều trị phù hợp nhất là gì?
 + Nhập viện, giảm đau vùng, tập thở :: Phong bế liên sườn hoặc ngoài màng cứng. Người già, nhiều sườn gãy, dễ xẹp phổi và viêm phổi; giảm đau tốt để ho được.
 - Cho về với băng thun quấn chặt ngực :: Băng ép làm giảm nở phổi, tăng viêm phổi.
 - Mổ kết hợp xương sườn cấp cứu :: Không có mảng sườn hay biến dạng lớn.
 - Dẫn lưu màng phổi trái dự phòng :: Không có khí hay máu để dẫn lưu.
 ! Gãy sườn người già: trị cơn đau là trị phổi.
-?E1.3T
-Mảng sườn di động gây thiếu oxy chủ yếu vì điều gì?
+?E1.3 CS
+Bệnh nhân nam, 46 tuổi, nhập khoa Cấp cứu vì tai nạn xe tải.
+Bệnh sử: Đau ngực phải dữ dội, khó thở.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 114 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 87% (khí trời). Một mảng ngực phải thụt vào khi hít và phồng ra khi thở. Phế âm hai bên còn nghe, khí quản giữa.
+Xét nghiệm cận lâm sàng:
+X quang ngực: gãy sườn 4–8 phải, mỗi sườn hai chỗ; nhu mô phổi bên dưới mờ, không tràn khí, không tràn máu.
+? Cơ chế phù hợp nhất gây thiếu oxy ở bệnh nhân này là gì?
 + Dập phổi bên dưới cùng với đau làm giảm thông khí :: Nhu mô phổi phù và chảy máu, tăng shunt.
 - Khí đi qua lại giữa hai phổi (hiện tượng khí lắc lư) :: Quan niệm cũ, không phải cơ chế chính.
 - Trung thất bị đẩy hẳn sang một bên :: Đó là tràn khí áp lực.
 - Liệt cơ hoành cùng bên :: Không phải đặc trưng của mảng sườn.
 ! Nhìn xương nhưng lo cho phổi.
-?E2.4
-Nam 33 tuổi bị đâm ngực phải, lỗ 3 cm phì phò theo nhịp thở, bọt máu. Thở 32, SpO2 86%, HA 116/74, khí quản giữa. Đang ở trạm y tế, chưa có bộ dẫn lưu. Cách sơ cứu đúng?
+?E2.4 CT
+Bệnh nhân nam, 33 tuổi, được đưa vào trạm y tế vì bị đâm ngực phải.
+Bệnh sử: Bị đâm 15 phút trước, khó thở. Trạm chưa có bộ dẫn lưu màng phổi.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 116/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 86% (khí trời). Ngực phải có lỗ 3 cm phì phò theo nhịp thở, bọt máu. Khí quản giữa.
+? Cách sơ cứu phù hợp nhất là gì?
 + Dán gạc không thấm khí kín 3 cạnh :: Khí thoát ra lúc thở ra nhưng không vào được lúc hít vào.
 - Dán kín cả 4 cạnh và chờ :: Dễ biến thành tràn khí áp lực.
 - Nhét gạc sâu vào vết thương để bịt :: Có thể lọt gạc vào màng phổi và gây chảy máu.
 - Khâu kín da rồi chuyển viện :: Khâu kín khi chưa dẫn lưu cũng gây tràn khí áp lực.
 ! Ba cạnh dán, một cạnh thở.
-?E3.4
-Nam 38 tuổi, dây an toàn ô tô siết mạnh, đau ngực trái lan vai, khó thở. X-quang: vòm hoành trái không rõ, bóng hơi trên đáy phổi trái; sau khi đặt ống mũi dạ dày, đầu ống cuộn nằm trong lồng ngực. HA 108/70, mạch 104. Bụng ấn đau nhẹ. Xử trí phù hợp?
+?E3.4 CT
+Bệnh nhân nam, 38 tuổi, nhập khoa Cấp cứu vì tai nạn ô tô.
+Bệnh sử: Bị dây an toàn siết mạnh, đau ngực trái lan vai, khó thở.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 108/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 26 lần/phút, SpO2 94% (khí trời). Phế âm đáy trái giảm. Bụng ấn đau nhẹ, không đề kháng.
+Xét nghiệm cận lâm sàng:
+X quang ngực: vòm hoành trái không rõ, bóng hơi trên đáy phổi trái; sau khi đặt ống mũi dạ dày, đầu ống cuộn nằm trong lồng ngực.
+? Xử trí phù hợp nhất là gì?
 + Mổ khâu cơ hoành, đi đường bụng :: Vỡ hoành trái cấp; đường bụng cho phép kiểm tra tạng kèm theo.
 - Chọc hút bóng hơi ở đáy phổi :: Đó là dạ dày, chọc vào sẽ thủng.
 - Theo dõi, chờ lỗ thủng tự liền :: Cơ hoành không tự liền do chênh áp; tạng sẽ nghẹt.
 - Dẫn lưu màng phổi trái ngay bằng trocar nhọn :: Dễ đâm vào dạ dày hay ruột.
 ! Ống dạ dày nằm trên ngực là lời khai của cơ hoành.
-?E4.5
-Nam 45 tuổi, ô tô tông trực diện tốc độ cao, HA 100/60, mạch 110, GCS 15, đau giữa hai vai. X-quang nằm: trung thất rộng 10 cm, mất nút quai động mạch chủ, khí quản lệch phải, gãy sườn 1 trái. FAST âm tính. Sau 1 L dịch HA 124/80. Bước kế tiếp?
+?E4.5 CL
+Bệnh nhân nam, 45 tuổi, nhập khoa Cấp cứu vì ô tô tông trực diện tốc độ cao.
+Bệnh sử: Đau giữa hai vai. Đã truyền 1 L dịch.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, GCS 15 điểm, mạch 110 lần/phút, huyết áp 124/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 96% (khí trời); trước truyền dịch huyết áp 100/60 mmHg. Mạch quay hai bên đều.
+Xét nghiệm cận lâm sàng:
+X quang ngực nằm: trung thất rộng 10 cm, mất nút quai động mạch chủ, khí quản lệch phải, gãy sườn 1 trái.
+FAST âm tính.
+? Bước tiếp theo phù hợp nhất là gì?
 + CT mạch máu ngực, kiểm soát mạch và huyết áp :: Nghi vỡ quai động mạch chủ; huyết động ổn nên chụp được, đồng thời dùng chẹn beta.
 - Cho nằm theo dõi, chụp lại phim sáng mai :: Khối máu tụ có thể vỡ bất kỳ lúc nào.
 - Truyền dịch đưa HA lên 150 để giữ tưới máu :: Tăng lực xé, dễ vỡ hoàn toàn.
 - Mở ngực trái thám sát ngay không cần hình ảnh :: Người bệnh ổn; cần biết vị trí để chọn stent nội mạch.
 ! Trung thất rộng + lực mạnh: nghĩ động mạch chủ.
-?E1.4
-Nam 30 tuổi, ngày thứ 6 sau dẫn lưu tràn máu màng phổi trái do té. Ống không còn ra dịch từ ngày 3, vẫn khó thở nhẹ. Nhiệt độ 37,6 °C, bạch cầu 9 G/L. X-quang còn mờ 1/3 dưới, CT: khối tỷ trọng máu đông 500 mL ép phổi, không vỏ dày. Lựa chọn tốt nhất?
+?E1.4 CT 46
+Bệnh nhân nam, 30 tuổi, còn khó thở nhẹ vào ngày thứ 6 sau dẫn lưu tràn máu màng phổi trái.
+Bệnh sử: Té từ mái nhà. Ống dẫn lưu không còn ra dịch từ ngày 3.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 37,6 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Đáy phổi trái gõ đục, giảm phế âm.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 9 G/L.
+X quang ngực: còn mờ 1/3 dưới phổi trái.
+CT ngực: khối tỷ trọng máu đông 500 mL ép phổi, không vỏ dày.
+? Lựa chọn phù hợp nhất là gì?
 + Nội soi lồng ngực lấy máu đông sớm :: Trước 7–10 ngày máu còn mềm, lấy dễ, tránh mủ và dày dính.
 - Đặt thêm một ống nhỏ 14 Fr :: Ống nhỏ không hút được máu đông.
 - Chờ 6 tuần cho ổn rồi mổ bóc vỏ phổi :: Để thành vỏ xơ mới mổ thì nặng hơn nhiều.
 - Kháng sinh dài ngày và tập thở :: Không làm tan 500 mL máu đông.
 ! Máu đông: soi sớm khỏi bóc muộn.
-?E2.5
-Nam 59 tuổi, sau nhậu ói nhiều lần rồi đau ngực dữ dội lan lưng, khó thở. Sốt 38,4 °C, mạch 126, HA 96/60, lép bép dưới da cổ. X-quang: khí trung thất, tràn dịch màng phổi trái. ECG và troponin bình thường. Chẩn đoán và thăm dò đầu tay?
+?E2.5 CD 33
+Bệnh nhân nam, 59 tuổi, nhập khoa Cấp cứu vì đau ngực dữ dội.
+Bệnh sử: Sau khi uống rượu, ói nhiều lần rồi đau ngực dữ dội lan lưng, khó thở.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, vã mồ hôi, mạch 126 lần/phút, huyết áp 96/60 mmHg, nhiệt độ 38,4 độ C, nhịp thở 28 lần/phút, SpO2 92% (khí trời). Lép bép dưới da cổ, phế âm đáy trái giảm.
+Xét nghiệm cận lâm sàng:
+X quang ngực: khí trung thất, tràn dịch màng phổi trái.
+ECG và troponin bình thường.
+? Chẩn đoán và thăm dò đầu tay phù hợp nhất là gì?
 + Vỡ thực quản, chụp thực quản cản quang tan trong nước :: Hội chứng Boerhaave; có thể dùng CT. Ói, đau ngực, tràn khí dưới da; thuốc tan trong nước ít gây viêm trung thất.
 - Nhồi máu cơ tim, chụp mạch vành :: ECG và troponin bình thường, có khí trung thất.
 - Rách tâm vị Mallory-Weiss, nội soi dạ dày rồi cho về :: Không gây khí trung thất và sốc.
 - Tràn khí màng phổi tự phát, chọc hút đơn thuần :: Không giải thích sốt, dịch và khí trung thất.
 ! Ói rồi mới đau ngực: thực quản.
-?E3.5
-Nam 27 tuổi, mảng sườn di động phải, dập phổi, gãy xương đùi. Đang thở mask túi dự trữ: thở 40, lơ mơ, pH 7,24, PaCO2 58, PaO2 52 mmHg. HA 110/70. Đã dẫn lưu màng phổi, phổi nở. Đã phong bế liên sườn. Quyết định đúng nhất?
+?E3.5 PH
+Bệnh nhân nam, 27 tuổi, đang ở phòng hồi sức vì tai nạn xe máy.
+Bệnh sử: Mảng sườn di động bên phải, dập phổi, gãy xương đùi. Đã dẫn lưu màng phổi, phổi nở. Đã phong bế liên sườn.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 122 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút với mặt nạ có túi dự trữ. Thở nông, co kéo cơ hô hấp phụ.
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch: pH 7,24; PaCO2 58 mmHg; PaO2 52 mmHg.
+? Quyết định phù hợp nhất là gì?
 + Đặt nội khí quản, thở máy với PEEP :: Suy hô hấp cả oxy lẫn CO2, tri giác giảm dù đã giảm đau và dẫn lưu.
 - Tăng liều morphine để bớt thở nhanh :: Ức chế hô hấp khi PaCO2 đã 58.
 - Truyền thêm 3 L dịch tinh thể :: Làm phổi dập phù thêm.
 - Mổ nẹp sườn ngay trước khi hỗ trợ hô hấp :: Phải ổn định hô hấp trước.
 ! Chỉ định thở máy là khí máu, không phải hình ảnh sườn.
-?E4.3T
-Khi nào có thể rút ống dẫn lưu màng phổi đặt vì tràn máu do chấn thương?
+?E4.3 CT
+Bệnh nhân nam, 36 tuổi, đang được dẫn lưu màng phổi phải ngày thứ 4 vì tràn máu do té xe.
+Bệnh sử: Đỡ đau, đi lại được, hỏi khi nào rút ống.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Chân ống khô, phế âm hai bên gần đều.
+Xét nghiệm cận lâm sàng:
+X quang ngực được chụp lại và lượng dịch dẫn lưu 24 giờ được ghi trước khi quyết định.
+? Điều kiện nào phù hợp nhất để rút ống dẫn lưu?
 + Phổi nở, hết xì khí, dịch ra ít :: PNT: dịch < 75 mL/8 giờ. Đủ ba điều kiện thì rút được, ống lưu lâu tăng nhiễm trùng.
 - Đủ 7 ngày dù dịch còn nhiều :: Số ngày không phải tiêu chuẩn.
 - Khi dịch đổi từ đỏ sang hồng dù còn sủi khí :: Còn xì khí mà rút sẽ tràn khí lại.
@@ -197,92 +277,181 @@ Khi nào có thể rút ống dẫn lưu màng phổi đặt vì tràn máu do c
 - Cắt lách: vắc-xin phế cầu, não mô cầu, Hib.
 !! Bẫy thi: Hb bình thường trong giờ đầu không loại chảy máu.
 == Q
-?P3
-Nam 21 tuổi, xe máy tông, đau hạ sườn trái lan vai trái. Mạch 140, HA 74/42 sau 1 L dịch và 2 đơn vị máu O. Bụng chướng, đề kháng. FAST: dịch khoang Morison và quanh lách. X-quang ngực, chậu bình thường. Bước tiếp theo?
+?P3 CT
+Bệnh nhân nam, 21 tuổi, nhập khoa Cấp cứu vì tai nạn xe máy.
+Bệnh sử: Đau hạ sườn trái lan vai trái. Đã truyền 1 L dịch và 2 đơn vị máu nhóm O.
+Tiền sử: Khỏe mạnh.
+Khám: Vật vã, da xanh, mạch 140 lần/phút, huyết áp 74/42 mmHg, nhiệt độ 36,1 độ C, nhịp thở 30 lần/phút, SpO2 95% (khí trời). Bụng chướng, đề kháng khắp bụng.
+Xét nghiệm cận lâm sàng:
+FAST: dịch khoang Morison và quanh lách.
+X quang ngực, khung chậu bình thường.
+Hb 7,8 g/dL.
+? Bước tiếp theo phù hợp nhất là gì?
 + Mở bụng cấp cứu :: Sốc không đáp ứng và FAST dương: nguồn chảy ở bụng.
 - CT bụng có cản quang để phân độ lách :: Không ổn định thì không rời hồi sức để chụp.
 - Nút động mạch lách sau khi chụp CT :: Dành cho người ổn định.
 - Truyền thêm 2 L tinh thể rồi đánh giá lại :: Loãng máu, trễ cầm máu.
 ! Sốc + FAST dương: đi thẳng phòng mổ.
-?P4
-Nam 19 tuổi té xe đạp, đau hạ sườn trái. Mạch 92, HA 118/72, Hb 12,6 g/dL ổn định 3 lần. Bụng mềm, ấn đau hạ sườn trái, không phản ứng. CT: rách lách sâu 4 cm (độ III), không thoát thuốc, dịch lượng ít. GCS 15. Kế hoạch đúng?
+?P4 PH
+Bệnh nhân nam, 19 tuổi, nhập viện vì đau hạ sườn trái sau té xe đạp.
+Bệnh sử: Tay lái đập vào hông trái 3 giờ trước.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, GCS 15 điểm, mạch 92 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Bụng mềm, ấn đau hạ sườn trái, không phản ứng.
+Xét nghiệm cận lâm sàng:
+Hb 12,6 g/dL, ổn định 3 lần.
+CT bụng: rách lách sâu 4 cm (độ III), không thoát thuốc, dịch lượng ít.
+? Kế hoạch phù hợp nhất là gì?
 + Theo dõi không mổ, thử Hb nhiều lần :: Huyết động ổn, không thoát thuốc, khám được: thành công trên 90%.
 - Cắt lách cấp cứu vì độ III :: Độ tổn thương không quyết định, huyết động mới quyết định.
 - Cho về, hẹn siêu âm sau 1 tuần :: Có nguy cơ vỡ lách thì hai, cần theo dõi nội viện.
 - Chọc dẫn lưu máu tụ quanh lách :: Mất tác dụng ép cầm máu, đưa vi trùng vào.
 ! Bảo tồn lách: nhìn huyết áp, không nhìn con số độ.
-?P5
-Nam 44 tuổi, ô tô, vô lăng đập thượng vị. Ngày đầu chỉ đau nhẹ, amylase bình thường, FAST âm. Hai mươi giờ sau: đau tăng, lan lưng, sốt 38,1 °C, mạch 112, ói. Bụng ấn đau thượng vị sâu. CT: khí và dịch quanh thận phải, sau phúc mạc, thành tá tràng D2 dày. Chẩn đoán khả dĩ nhất?
+?P5 CD
+Bệnh nhân nam, 44 tuổi, đau bụng tăng 20 giờ sau tai nạn ô tô.
+Bệnh sử: Bị vô lăng đập thượng vị. Ngày đầu chỉ đau nhẹ. Nay đau tăng, lan lưng, ói.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 38,1 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Ấn đau thượng vị sâu, bụng dưới mềm.
+Xét nghiệm cận lâm sàng:
+Ngày đầu: amylase bình thường, FAST âm tính.
+CT bụng hiện tại: khí và dịch quanh thận phải, sau phúc mạc; thành tá tràng D2 dày.
+Bạch cầu 16 G/L.
+? Chẩn đoán phù hợp nhất là gì?
 + Vỡ tá tràng sau phúc mạc :: Cơ chế tay lái, triệu chứng muộn, khí quanh thận phải.
 - Vỡ lách thì hai :: Đau bên trái, tụt huyết áp, không có khí sau phúc mạc.
 - Dập thận phải đơn thuần :: Không giải thích khí và thành tá tràng dày.
 - Viêm tụy do rượu :: Không có tiền sử, có khí tự do sau phúc mạc.
 ! Tay lái + thượng vị + khí sau phúc mạc: tá tràng.
-?P4
-Nam 35 tuổi bị đâm hông trái đường nách trước, liên sườn 8. Tỉnh, mạch 86, HA 126/78, SpO2 98%. Bụng mềm. X-quang ngực bình thường, FAST âm tính, CT không thấy khí tự do hay chảy máu. Nguy cơ nào vẫn chưa loại được và cách tìm?
+?P4 CL
+Bệnh nhân nam, 35 tuổi, nhập khoa Cấp cứu vì bị đâm hông trái.
+Bệnh sử: Vết đâm ở liên sườn 8 đường nách trước trái, 1 giờ trước. Không khó thở.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Bụng mềm, phế âm hai bên rõ.
+Xét nghiệm cận lâm sàng:
+X quang ngực bình thường; FAST âm tính.
+CT ngực bụng: không thấy khí tự do hay chảy máu.
+? Nguy cơ vẫn chưa loại được và cách tìm phù hợp nhất là gì?
 + Thủng cơ hoành trái; nội soi ổ bụng :: Vết đâm ngực–bụng trái; lỗ nhỏ không thấy trên CT, sau này thoát vị nghẹt.
 - Vỡ thận trái; chụp bàng quang ngược dòng :: CT đã bình thường và thăm dò không đúng.
 - Vết thương tim; chọc màng ngoài tim :: FAST âm tính, vị trí xa vùng tim.
 - Thủng đại tràng; nội soi đại tràng :: Bơm hơi vào đại tràng nghi thủng là nguy hiểm.
 ! Giữa ngực và bụng trái có cơ hoành.
-?P5
-Nam 50 tuổi, đa thương, đang mổ bụng vỡ gan độ V. Đã truyền 14 đơn vị hồng cầu. Thân nhiệt 33,8 °C, pH 7,12, INR 2,4, máu rỉ khắp nơi không đông. Còn hai chỗ thủng ruột non. HA 82/50 với noradrenaline. Chiến lược tốt nhất?
+?P5 CT 121
+Bệnh nhân nam, 50 tuổi, đang được mổ bụng vì vỡ gan độ V.
+Bệnh sử: Đa thương do tai nạn ô tô. Đã truyền 14 đơn vị hồng cầu. Còn hai chỗ thủng ruột non chưa khâu.
+Tiền sử: Không rõ.
+Khám: Đang gây mê, mạch 138 lần/phút, huyết áp 82/50 mmHg, nhiệt độ 33,8 độ C với noradrenaline. Máu rỉ khắp nơi không đông.
+Xét nghiệm cận lâm sàng:
+pH 7,12; INR 2,4; tiểu cầu 58 G/L; lactate 9 mmol/L.
+? Chiến lược phù hợp nhất là gì?
 + Chèn gạc gan, kẹp tạm ruột, để hở bụng, về ICU :: Tam chứng chết: mổ ngắn, sưởi ấm, sửa đông máu rồi mổ lại sau 24–72 giờ.
 - Cắt gan phải theo giải phẫu rồi nối ruột ngay :: Mổ dài làm tam chứng chết nặng thêm.
 - Đóng bụng kín để giữ ấm rồi theo dõi :: Dễ chèn ép khoang bụng, không mổ lại được sớm.
 - Ghép gan cấp cứu trong đêm :: Không khả thi khi đang rối loạn toàn thân nặng.
 ! Lạnh – toan – loãng: mổ ngắn thôi.
-?E1.3T
-FAST khảo sát những vùng nào?
+?E1.3 CL
+Bệnh nhân nữ, 33 tuổi, nhập khoa Cấp cứu vì tai nạn xe máy, được siêu âm FAST tại giường.
+Bệnh sử: Đau bụng lan tỏa. Bác sĩ trẻ cầm đầu dò hỏi phải đặt ở những đâu để tìm dịch tự do.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 116 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 36,6 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Bụng ấn đau nhẹ khắp, không có vết thương hở.
+Xét nghiệm cận lâm sàng:
+Hb 11,2 g/dL; thử thai âm tính.
+? Các vùng cần khảo sát phù hợp nhất là gì?
 + Quanh tim, khoang gan–thận, khoang lách–thận, vùng chậu :: Bốn cửa sổ tìm dịch tự do; eFAST thêm hai màng phổi.
 - Tụy, tá tràng, đại tràng, thận :: Siêu âm nhanh không đánh giá tốt các tạng này.
 - Động mạch chủ, tĩnh mạch chủ, thận hai bên, bàng quang :: Không phải mục tiêu của FAST.
 - Túi mật, đường mật, tụy, lách :: Đây là siêu âm bụng thường quy.
 ! FAST tìm nước, không tìm tạng.
-?E2.4
-Nữ 26 tuổi bị đâm bụng, một đoạn mạc nối lớn lòi qua vết thương dưới rốn. Mạch 96, HA 112/70, bụng đau quanh vết thương. Chị tỉnh, vừa ăn 1 giờ trước. FAST không thấy dịch. Hướng xử trí?
+?E2.4 CT
+Bệnh nhân nữ, 26 tuổi, nhập khoa Cấp cứu vì bị đâm bụng.
+Bệnh sử: Một đoạn mạc nối lớn lòi qua vết thương dưới rốn. Vừa ăn 1 giờ trước.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bụng đau quanh vết thương, mạc nối lòi còn hồng.
+Xét nghiệm cận lâm sàng:
+FAST: không thấy dịch.
+Hb 12,4 g/dL.
+? Hướng xử trí phù hợp nhất là gì?
 + Phủ gạc ẩm, chuyển phòng mổ thám sát :: Lòi tạng nghĩa là đã thủng phúc mạc, tỷ lệ tổn thương tạng cao.
 - Cắt cụt mạc nối, khâu da rồi cho về :: Bỏ sót thủng ruột bên trong.
 - Đẩy mạc nối vào, theo dõi 6 giờ :: Đưa bẩn vào bụng mà chưa kiểm tra.
 - Chỉ dựa FAST âm để kết luận an toàn :: FAST không loại được thủng ruột.
 ! Lòi tạng là vé vào phòng mổ.
-?E3.4
-Nam 17 tuổi, đeo dây an toàn ngang bụng khi xe tông. Vết hằn tím ngang rốn. Giờ thứ 3 bụng còn mềm, CT: ít dịch tự do, gan lách nguyên vẹn, mạc treo mờ. Giờ thứ 12: đau tăng, đề kháng khắp bụng, sốt 38,3 °C, mạch 118, bạch cầu 18 G/L. Bước đúng?
+?E3.4 CT
+Bệnh nhân nam, 17 tuổi, được theo dõi trong bệnh viện giờ thứ 12 sau tai nạn ô tô.
+Bệnh sử: Đeo dây an toàn ngang bụng. Giờ thứ 3 bụng còn mềm; nay đau tăng.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 38,3 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Vết hằn tím ngang rốn, đề kháng khắp bụng.
+Xét nghiệm cận lâm sàng:
+CT lúc giờ thứ 3: ít dịch tự do, gan lách nguyên vẹn, mạc treo mờ.
+Bạch cầu 18 G/L.
+? Bước tiếp theo phù hợp nhất là gì?
 + Mở bụng hoặc nội soi thám sát :: Dịch tự do không có vỡ tạng đặc cùng viêm phúc mạc: thủng ruột hoặc rách mạc treo.
 - Lặp lại CT sau 24 giờ :: Viêm phúc mạc đã rõ, chờ là nhiễm trùng huyết.
 - Kháng sinh và nhịn ăn theo dõi :: Không bịt được lỗ thủng.
 - Chụp cộng hưởng từ mật tụy :: Không trả lời câu hỏi chính.
 ! Có dịch mà gan lách nguyên: nghĩ ruột.
-?E4.5
-Nam 62 tuổi, 2 ngày sau mổ vỡ gan chèn gạc, đã đóng da bụng. Bụng căng cứng, nước tiểu 8 mL/giờ, áp lực đường thở tăng từ 24 lên 42 cmH2O, HA 88/52, áp lực bàng quang 29 mmHg. Dẫn lưu không ra máu, Hb ổn. Xử trí quyết định?
+?E4.5 CT 55
+Bệnh nhân nam, 62 tuổi, bụng căng cứng 2 ngày sau mổ vỡ gan chèn gạc.
+Bệnh sử: Đã đóng da bụng. Nước tiểu còn 8 mL/giờ.
+Tiền sử: Tăng huyết áp.
+Khám: Đang thở máy, mạch 122 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 37,2 độ C. Bụng căng cứng. Áp lực đường thở tăng từ 24 lên 42 cmH2O. Dẫn lưu không ra máu.
+Xét nghiệm cận lâm sàng:
+Hb ổn định 9,4 g/dL; creatinine 2,4 mg/dL.
+Áp lực bàng quang 29 mmHg.
+? Xử trí quyết định phù hợp nhất là gì?
 + Mở bụng giải áp, để hở tạm :: Áp lực > 20 mmHg kèm suy thận, suy hô hấp mới: chèn ép khoang bụng.
 - Furosemide liều cao :: Thiểu niệu do ép mạch thận, lợi tiểu không giúp.
 - Truyền thêm 3 L dịch tinh thể :: Tăng phù ruột, tăng áp lực bụng.
 - Tăng PEEP để chống lại áp lực bụng :: Giảm máu về tim, không giải quyết nguyên nhân.
 ! Bụng căng + thận im + máy thở báo động: đo áp lực bàng quang.
-?E1.4
-Nam 28 tuổi đã cắt lách cấp cứu do tai nạn 10 ngày trước, sắp xuất viện, nhà ở xa và khó tái khám. Khỏe, không sốt. Vết mổ lành. Việc nào quan trọng nhất trước khi về?
+?E1.4 PB 1
+Bệnh nhân nam, 28 tuổi, sắp xuất viện 10 ngày sau cắt lách cấp cứu.
+Bệnh sử: Không sốt, ăn uống tốt. Nhà ở xa và khó tái khám.
+Tiền sử: Khỏe mạnh trước tai nạn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Vết mổ lành.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 620 G/L; Hb 12 g/dL.
+? Việc quan trọng và phù hợp nhất trước khi về là gì?
 + Tiêm phế cầu, não mô cầu, Hib; sốt là đi khám ngay :: Phòng nhiễm trùng tối cấp sau cắt lách; không chắc quay lại thì tiêm trước khi về.
 - Hẹn tiêm sau 1 năm cho hệ miễn dịch hồi phục :: Để trống giai đoạn nguy cơ cao.
 - Dùng warfarin suốt đời vì tiểu cầu tăng :: Tiểu cầu tăng phản ứng thường chỉ cần theo dõi.
 - Kiêng hoàn toàn mọi loại vắc-xin :: Người không lách càng cần vắc-xin.
 ! Mất lách: ba mũi vắc-xin, một lời dặn.
-?E2.5
-Nữ 40 tuổi, té cao, HA 84/50, mạch 130. FAST 2 lần âm tính. X-quang ngực bình thường. Khung chậu bập bềnh, chân phải ngắn, bầm bẹn. X-quang chậu: toác khớp mu 5 cm. Đang truyền máu. Ưu tiên tiếp theo?
+?E2.5 CT 121
+Bệnh nhân nữ, 40 tuổi, nhập khoa Cấp cứu vì té từ tầng 3.
+Bệnh sử: Đau vùng chậu dữ dội. Đang truyền máu.
+Tiền sử: Khỏe mạnh.
+Khám: Bứt rứt, mạch 130 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 36 độ C, nhịp thở 28 lần/phút, SpO2 95% (khí trời). Khung chậu bập bềnh, chân phải ngắn, bầm bẹn. Bụng không chướng.
+Xét nghiệm cận lâm sàng:
+FAST 2 lần âm tính; X quang ngực bình thường.
+X quang khung chậu: toác khớp mu 5 cm.
+? Ưu tiên tiếp theo phù hợp nhất là gì?
 + Băng ép khung chậu, rồi chèn gạc hoặc nút mạch :: Có thể thêm cố định ngoài. Chảy máu sau phúc mạc từ gãy chậu hở; FAST không thấy vùng này.
 - Mở bụng thám sát vì đang sốc :: FAST âm 2 lần; mở bụng làm mất tác dụng ép của khối máu sau phúc mạc.
 - Kéo tạ chân phải và chờ hội chẩn chỉnh hình sáng mai :: Không cầm được máu, đang sốc.
 - CT toàn thân trước khi làm gì khác :: Phải ép chậu và hồi sức trước.
 ! Sốc, bụng sạch, ngực sạch: siết khung chậu.
-?E3.5
-Nam 31 tuổi bị đâm hố chậu trái, đến sau 40 phút, HA 122/74. Mổ: vết thủng đại tràng sigma 1 cm, bờ gọn, ít phân, không tổn thương khác, chưa truyền máu. Cách xử trí thương tổn đại tràng hợp lý nhất?
+?E3.5 CT
+Bệnh nhân nam, 31 tuổi, đang được mổ bụng vì bị đâm hố chậu trái.
+Bệnh sử: Đến bệnh viện sau 40 phút. Chưa truyền máu.
+Tiền sử: Khỏe mạnh.
+Khám: Trước mổ mạch 92 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Trong mổ: vết thủng đại tràng sigma 1 cm, bờ gọn, ít phân, không tổn thương khác.
+Xét nghiệm cận lâm sàng:
+Hb 13,6 g/dL; lactate 1,6 mmol/L.
+? Cách xử trí thương tổn đại tràng phù hợp nhất là gì?
 + Khâu thì đầu :: Vết nhỏ (< 50% chu vi), đến sớm, ít bẩn, không sốc.
 - Hậu môn tạm bắt buộc cho mọi vết thương đại tràng :: Quan niệm cũ; chỉ khi sốc, bẩn nhiều, đến muộn, mất đoạn.
 - Dẫn lưu cạnh chỗ thủng, không khâu :: Phân tiếp tục rò vào bụng.
 - Cắt toàn bộ đại tràng :: Quá mức cho một lỗ 1 cm.
 ! Sạch, sớm, nhỏ, ổn: khâu.
-?E4.3T
-Yếu tố nào quyết định bảo tồn hay mổ trong vỡ lách do chấn thương kín ở người lớn?
+?E4.3 TL
+Bệnh nhân nam, 30 tuổi, nhập khoa Cấp cứu vì té xe máy, đau hạ sườn trái.
+Bệnh sử: Đau 6/10. Ê-kíp trực bàn nên theo dõi hay mổ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Ấn đau hạ sườn trái, không phản ứng.
+Xét nghiệm cận lâm sàng:
+CT bụng: vỡ lách độ III, dịch ổ bụng lượng vừa, không thoát thuốc.
+Hb 12,8 g/dL.
+? Yếu tố nào quyết định theo dõi hay mổ phù hợp nhất ở bệnh nhân này?
 + Tình trạng huyết động :: Ổn định thì bảo tồn được cả độ cao, có thể kèm nút mạch.
 - Độ tổn thương trên CT từ III trở lên :: Chỉ báo nguy cơ, không tự nó là chỉ định mổ.
 - Lượng dịch ổ bụng trên FAST :: Có dịch vẫn bảo tồn được nếu ổn.
@@ -346,85 +515,164 @@ Yếu tố nào quyết định bảo tồn hay mổ trong vỡ lách do chấn 
 - Sọ não đơn thuần không gây sốc ở người lớn.
 !! Bẫy thi: người dùng chẹn beta mất nhiều máu mà mạch vẫn 80.
 == Q
-?P3
-Nam 25 tuổi, 70 kg, tai nạn giao thông. Mạch 132, HA 82/50, thở 34, lẫn, da lạnh, nước tiểu 10 mL trong giờ đầu. Bụng chướng dần, FAST có dịch Morison. Ước lượng độ mất máu theo ATLS?
+?P3 TL
+Bệnh nhân nam, 25 tuổi, nhập khoa Cấp cứu vì tai nạn giao thông.
+Bệnh sử: Đau bụng, bụng chướng dần.
+Tiền sử: Khỏe mạnh.
+Khám: Lẫn, da lạnh, mạch 132 lần/phút, huyết áp 82/50 mmHg, nhiệt độ 36,2 độ C, nhịp thở 34 lần/phút, SpO2 95% (khí trời). Cân nặng 70 kg. Nước tiểu 10 mL trong giờ đầu.
+Xét nghiệm cận lâm sàng:
+FAST: có dịch khoang Morison.
+Hb 10,2 g/dL; lactate 5,4 mmol/L.
+? Phân độ mất máu theo ATLS phù hợp nhất là gì?
 + Độ III :: Mạch 120–140, tụt huyết áp, lẫn, tiểu 5–15 mL/giờ: mất 30–40%.
 - Độ I :: Sinh hiệu gần như bình thường.
 - Độ II :: Huyết áp còn bình thường, chỉ hẹp hiệu áp.
 - Độ IV :: Mạch > 140, lơ mơ, gần như vô niệu.
 ! Huyết áp vừa tụt là đã độ III.
-?P4
-Nam 40 tuổi té cao, tỉnh, hai chân liệt, mất cảm giác từ ngang vú. HA 78/44, mạch 54, da chân ấm và khô. FAST âm tính, X-quang ngực và chậu bình thường, không có vết thương ngoài. Hb 13,8 g/dL ổn định. Đã truyền 1 L dịch, HA 82/46. Loại sốc và bước tiếp?
+?P4 CD
+Bệnh nhân nam, 40 tuổi, nhập khoa Cấp cứu vì té cao.
+Bệnh sử: Hai chân không cử động được ngay sau té. Đã truyền 1 L dịch.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 54 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 35,9 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời); trước truyền dịch huyết áp 78/44 mmHg. Hai chân liệt, mất cảm giác từ ngang vú, da chân ấm và khô. Không có vết thương ngoài.
+Xét nghiệm cận lâm sàng:
+FAST âm tính; X quang ngực và khung chậu bình thường.
+Hb 13,8 g/dL, ổn định.
+? Loại sốc và bước tiếp theo phù hợp nhất là gì?
 + Sốc thần kinh; thêm noradrenaline :: Mất trương lực giao cảm: mạch chậm, da ấm, không có nguồn chảy máu.
 - Sốc mất máu; mở bụng thám sát :: Mạch 54, da ấm, FAST âm tính.
 - Sốc tim; dùng dobutamine đơn thuần :: Không có dập tim, dobutamine còn giãn mạch.
 - Sốc phản vệ; adrenaline tiêm bắp :: Không ban, không khò khè, không dị nguyên.
 ! Tụt áp mà mạch chậm, chân ấm: nhìn tủy sống.
-?P5
-Nữ 74 tuổi, tăng huyết áp, uống bisoprolol 10 mg/ngày, té xe. HA 112/88, mạch 78, thở 26, hơi lẫn, tay lạnh. HA thường ngày 165/90. Đau hông và bụng trái. Hb 12,1 g/dL, lactate 5,8 mmol/L, kiềm thiếu −9. Nhận định đúng nhất?
+?P5 CD
+Bệnh nhân nữ, 74 tuổi, nhập khoa Cấp cứu vì té xe.
+Bệnh sử: Đau hông và bụng trái, hơi lẫn.
+Tiền sử: Tăng huyết áp, uống bisoprolol 10 mg/ngày. Huyết áp thường ngày 165/90 mmHg.
+Khám: Hơi lẫn, tay lạnh, mạch 78 lần/phút, huyết áp 112/88 mmHg, nhiệt độ 36,3 độ C, nhịp thở 26 lần/phút, SpO2 95% (khí trời). Ấn đau hông trái và hạ sườn trái.
+Xét nghiệm cận lâm sàng:
+Hb 12,1 g/dL; lactate 5,8 mmol/L; kiềm thiếu –9.
+? Nhận định phù hợp nhất là gì?
 + Đang sốc bị che, cần hồi sức và FAST ngay :: HA 112 là tụt so với nền, hiệu áp hẹp, lactate cao; chẹn beta giữ mạch chậm.
 - Huyết động ổn, cho nằm chờ khám chuyên khoa chỉnh hình :: Con số "bình thường" đánh lừa ở người già.
 - Lú lẫn do sa sút trí tuệ, không liên quan :: Lẫn mới xuất hiện là dấu giảm tưới máu.
 - Lactate cao do bisoprolol :: Chẹn beta không gây lactate 5,8.
 ! Người già: so với huyết áp của chính họ.
-?P4
-Nam 30 tuổi bị máy cắt đứt cụt cẳng chân dở dang, máu phun thành tia, đã ép trực tiếp 5 phút vẫn chảy. HA 86/50, mạch 130. Bệnh viện cách 25 phút. Biện pháp phù hợp nhất tại hiện trường?
+?P4 CT 119
+Bệnh nhân nam, 30 tuổi, bị máy cắt đứt cụt cẳng chân dở dang tại xưởng.
+Bệnh sử: Máu phun thành tia, đã ép trực tiếp 5 phút vẫn chảy. Bệnh viện cách 25 phút.
+Tiền sử: Khỏe mạnh.
+Khám: Bứt rứt, da xanh, mạch 130 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,4 độ C, nhịp thở 26 lần/phút, SpO2 96% (khí trời). Vết thương 1/3 trên cẳng chân trái, máu đỏ tươi phun thành tia.
+? Biện pháp phù hợp nhất tại hiện trường là gì?
 + Đặt garô phía trên vết thương, ghi giờ :: Ép không cầm được chảy máu đe dọa tính mạng thì garô cứu mạng.
 - Kẹp mù trong vết thương tìm động mạch :: Dễ kẹp trúng thần kinh, mất thời gian.
 - Treo cao chân, truyền 3 L dịch :: Không cầm được máu động mạch, làm loãng máu.
 - Rắc thuốc cầm máu rồi băng nhẹ :: Không đủ với chảy phun thành tia.
 ! Máu phun, ép không cầm: garô và ghi giờ.
-?P5
-Nam 33 tuổi, đạn bắn bụng cách đây 50 phút. HA 76/40, mạch 138, FAST dương tính. Đã truyền 1 L Ringer, HA lên 92 rồi tụt lại 78. Thân nhiệt 34,9 °C, INR 1,7. Không chấn thương đầu. Phòng mổ sẵn sàng sau 10 phút. Gói hồi sức tốt nhất trong lúc chờ?
+?P5 PH
+Bệnh nhân nam, 33 tuổi, nhập khoa Cấp cứu vì đạn bắn vào bụng cách đây 50 phút.
+Bệnh sử: Đã truyền 1 L Ringer, huyết áp tâm thu lên 92 rồi tụt lại 78 mmHg. Phòng mổ sẵn sàng sau 10 phút.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, da lạnh, mạch 138 lần/phút, huyết áp 76/40 mmHg, nhiệt độ 34,9 độ C, nhịp thở 28 lần/phút, SpO2 95% (khí trời). Lỗ vào ở quanh rốn, bụng chướng. Không chấn thương đầu.
+Xét nghiệm cận lâm sàng:
+FAST dương tính.
+INR 1,7; Hb 8,8 g/dL; lactate 6,2 mmol/L.
+? Gói hồi sức phù hợp nhất trong lúc chờ mổ là gì?
 + Truyền máu 1:1:1, tranexamic acid, sưởi ấm :: Giữ HA tâm thu khoảng 80–90 đến khi cầm được máu. Chống loãng và lạnh, chưa đẩy HA cao khi chưa cầm máu.
 - Thêm 3 L tinh thể để đưa HA trên 120 :: Loãng đông máu, đẩy cục máu đông ra.
 - Noradrenaline liều tăng dần thay cho máu :: Co mạch trên lòng mạch rỗng, thiếu tưới máu thêm.
 - Chờ kết quả đông máu đầy đủ rồi mới truyền máu :: Vết thương thấu, FAST (+), HA ≤ 90, mạch ≥ 120: gọi máu ngay.
 ! Máu thay máu, đừng thay bằng nước.
-?E1.3T
-Dấu hiệu nào xuất hiện SỚM NHẤT khi mất máu cấp?
+?E1.3 CS
+Bệnh nhân nam, 22 tuổi, được theo dõi tại khoa Cấp cứu vì vết thương đùi vừa cầm máu.
+Bệnh sử: Bị kính cắt vào đùi 40 phút trước, mất khoảng 900 mL máu trên đường đến viện. Điều dưỡng hỏi nên canh dấu hiệu nào để biết sớm nếu chảy lại.
+Tiền sử: Khỏe mạnh, không dùng thuốc.
+Khám: Tỉnh, hơi lo lắng, da đầu chi mát, nước tiểu 45 mL/giờ. Vết thương đã băng ép, khô.
+Xét nghiệm cận lâm sàng:
+Hb 13,4 g/dL; Hct 40%.
+? Dấu hiệu nào sẽ xuất hiện sớm nhất và phù hợp nhất để theo dõi?
 + Mạch nhanh :: Bù trừ giao cảm từ khi mất khoảng 15%.
 - Tụt huyết áp tâm thu :: Chỉ khi mất trên 30%.
 - Hct giảm :: Cần nhiều giờ để dịch kẽ vào pha loãng.
 - Hôn mê :: Dấu của mất trên 40%.
 ! Mạch báo trước, huyết áp báo sau.
-?E2.4
-Nam 20 tuổi, chấn thương đầu, GCS 7, đồng tử phải giãn. HA 80/46, mạch 134. Da đầu rách nhỏ đã cầm. X-quang ngực bình thường. Người nhà nghĩ tụt áp do "máu bầm trong đầu". Cách nghĩ và làm đúng?
+?E2.4 PH 117
+Bệnh nhân nam, 20 tuổi, nhập khoa Cấp cứu vì chấn thương đầu do tai nạn xe máy.
+Bệnh sử: Hôn mê từ lúc tai nạn. Người nhà nghĩ tụt huyết áp do "máu bầm trong đầu".
+Tiền sử: Khỏe mạnh.
+Khám: GCS 7 điểm, mạch 134 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,3 độ C, nhịp thở 24 lần/phút, SpO2 95% (khí trời). Đồng tử phải giãn. Da đầu rách nhỏ đã cầm máu. Bụng hơi chướng.
+Xét nghiệm cận lâm sàng:
+X quang ngực bình thường.
+Hb 9,6 g/dL.
+? Cách nghĩ và xử trí phù hợp nhất là gì?
 + Tìm và cầm nguồn chảy, giữ HA tâm thu ≥ 110 :: Nguồn chảy ở bụng, chậu, chi. Sọ não đơn thuần không gây sốc ở người lớn; tụt áp làm tổn thương não thứ phát.
 - Chấp nhận HA 80 vì đang áp dụng hạ áp cho phép :: Không áp dụng khi có chấn thương sọ não.
 - Mannitol liều cao trước mọi việc khác :: Lợi tiểu thẩm thấu làm tụt áp thêm.
 - CT sọ ngay, sốc tính sau :: Phải ổn định tuần hoàn trước khi rời hồi sức.
 ! Não bị thương càng sợ huyết áp thấp.
-?E3.4
-Nữ 31 tuổi, tai nạn xe máy, gãy kín thân xương đùi hai bên. HA 94/60, mạch 122, FAST âm, ngực và chậu bình thường. Hai đùi căng to. Chị không có vết thương hở. Lượng máu mất ở đâu và làm gì trước?
+?E3.4 PH 28
+Bệnh nhân nữ, 31 tuổi, nhập khoa Cấp cứu vì tai nạn xe máy.
+Bệnh sử: Đau dữ dội hai đùi, không đi được.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, da xanh, mạch 122 lần/phút, huyết áp 94/60 mmHg, nhiệt độ 36,5 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Hai đùi căng to, biến dạng, không có vết thương hở. Mạch mu chân hai bên bắt được.
+Xét nghiệm cận lâm sàng:
+FAST âm tính; X quang ngực và khung chậu bình thường.
+X quang đùi: gãy kín thân xương đùi hai bên.
+Hb 8,9 g/dL.
+? Nơi mất máu và việc cần làm trước phù hợp nhất là gì?
 + Vào hai đùi; nẹp kéo và truyền máu :: Mỗi bên có thể mất 1–1,5 L. Mỗi xương đùi mất 1–1,5 L; bất động giảm chảy và giảm đau.
 - Vào ổ bụng dù FAST âm; mở bụng ngay :: Có nguồn rõ ở đùi, bụng chưa có bằng chứng.
 - Không mất máu vì gãy kín; giảm đau và chờ :: Gãy kín vẫn mất nhiều máu vào mô mềm.
 - Vào khớp gối; chọc hút máu khớp :: Khớp không chứa được lượng máu này.
 ! Hai đùi gãy có thể giấu hết nửa lượng máu.
-?E4.5
-Nam 48 tuổi, tai nạn ô tô, đã truyền 10 đơn vị hồng cầu và 8 huyết tương trong 2 giờ. Đã mổ cầm máu. Hiện tê quanh miệng, co cứng bàn tay, HA 86/50 dù CVP 11, QT kéo dài. K 4,4 mmol/L, Hb 9,2 g/dL, pH 7,30. Rối loạn cần sửa ngay?
+?E4.5 TH 73
+Bệnh nhân nam, 48 tuổi, còn tụt huyết áp sau mổ cầm máu do tai nạn ô tô.
+Bệnh sử: Đã truyền 10 đơn vị hồng cầu và 8 huyết tương trong 2 giờ. Tê quanh miệng, co cứng bàn tay.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,2 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Áp lực tĩnh mạch trung tâm 11 mmHg. Dẫn lưu ra ít dịch hồng.
+Xét nghiệm cận lâm sàng:
+K 4,4 mmol/L; Hb 9,2 g/dL; pH 7,30.
+ECG: QT kéo dài.
+? Rối loạn cần sửa ngay phù hợp nhất là gì?
 + Hạ calci máu do citrate; tiêm calci :: Truyền máu nhiều đưa citrate gắn calci: tê, co cứng, QT dài, tim bóp kém.
 - Thiếu hồng cầu; truyền thêm 4 đơn vị :: Hb 9,2 và đã cầm máu.
 - Tăng kali; insulin và glucose :: K bình thường.
 - Toan nặng; bicarbonate liều cao :: pH 7,30 không cần, bicarbonate còn hạ calci ion thêm.
 ! Máu nhiều, citrate nhiều, nhớ calci.
-?E1.5
-Nam 36 tuổi, 5 giờ sau tai nạn, vỡ lách đã cắt, huyết động ổn. Tuyến trước hỏi có nên bắt đầu tranexamic acid bây giờ không vì "thuốc cầm máu dùng lúc nào cũng tốt". Không còn dấu chảy máu. INR 1,1. Trả lời đúng?
+?E1.5 TH
+Bệnh nhân nam, 36 tuổi, đã được cắt lách, nay là giờ thứ 5 sau tai nạn.
+Bệnh sử: Tuyến trước hỏi có nên bắt đầu tranexamic acid bây giờ không vì "thuốc cầm máu dùng lúc nào cũng tốt".
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Dẫn lưu ít dịch hồng, không còn dấu chảy máu.
+Xét nghiệm cận lâm sàng:
+INR 1,1; Hb 10,8 g/dL ổn định 2 lần.
+? Câu trả lời phù hợp nhất là gì?
 + Không, quá 3 giờ thì không lợi mà còn có thể hại :: Lợi ích chỉ thấy khi cho trong 3 giờ đầu; cho muộn liên quan tăng tử vong do chảy máu.
 - Có, cho 1 g rồi 1 g như bình thường :: Quá cửa sổ thời gian và không còn chảy máu.
 - Có, nhưng tăng gấp đôi liều vì cho trễ :: Tăng liều không bù được thời gian, tăng nguy cơ huyết khối.
 - Không, vì thuốc bị cấm trong mọi chấn thương :: Thuốc có lợi khi cho sớm ở người chảy máu nhiều.
 ! TXA: trong 3 giờ, càng sớm càng tốt.
-?E2.4
-Nam 58 tuổi, 26 giờ sau gãy xương đùi và chậu, chưa mổ. Đột ngột lơ mơ, thở 34, SpO2 84%, mạch 126, HA 104/66. Chấm xuất huyết ở nách và kết mạc. X-quang ngực mờ lan tỏa hai bên. Tiểu cầu 96 G/L, Hb giảm nhẹ. CT sọ bình thường. Chẩn đoán khả dĩ nhất?
+?E2.4 CD 115
+Bệnh nhân nam, 58 tuổi, đột ngột lơ mơ và khó thở 26 giờ sau gãy xương đùi và khung chậu.
+Bệnh sử: Chưa được mổ kết hợp xương, chỉ nẹp tạm.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 126 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 38,1 độ C, nhịp thở 34 lần/phút, SpO2 84% (khí trời). Chấm xuất huyết ở nách và kết mạc. Không dấu yếu liệt.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ lan tỏa hai bên.
+Tiểu cầu 96 G/L; Hb giảm nhẹ.
+CT sọ não bình thường.
+? Chẩn đoán phù hợp nhất là gì?
 + Thuyên tắc mỡ :: Gãy xương dài, 12–72 giờ, tam chứng: hô hấp, thần kinh, chấm xuất huyết.
 - Sốc mất máu muộn :: HA chưa tụt, không giải thích ban và phổi mờ.
 - Máu tụ dưới màng cứng :: CT sọ bình thường.
 - Sốt xuất huyết :: Không sốt cao, bệnh cảnh gắn với gãy xương.
 ! Gãy xương dài + phổi + não + chấm đỏ ở nách.
-?E3.3T
-Trong tỷ lệ truyền máu 1:1:1, ba thành phần là gì?
+?E3.3 TH
+Bệnh nhân nữ, 45 tuổi, đang được hồi sức vì vỡ gan do tai nạn ô tô.
+Bệnh sử: Bác sĩ kích hoạt quy trình truyền máu khối lượng lớn, báo ngân hàng máu chuẩn bị theo tỷ lệ 1:1:1.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 136 lần/phút, huyết áp 74/40 mmHg, nhiệt độ 35,6 độ C, nhịp thở 30 lần/phút, SpO2 94% (khí trời). Bụng chướng căng.
+Xét nghiệm cận lâm sàng:
+Hb 6,9 g/dL; INR 1,8; tiểu cầu 92 G/L; lactate 7 mmol/L.
+? Ba thành phần cần lấy phù hợp nhất là gì?
 + Hồng cầu lắng, huyết tương, tiểu cầu :: Gần giống máu toàn phần, tránh loãng yếu tố đông máu.
 - Hồng cầu lắng, albumin, dung dịch muối :: Không có yếu tố đông máu và tiểu cầu.
 - Huyết tương, kết tủa lạnh, dextran :: Không chở được oxy, dextran còn gây chảy máu.
@@ -490,85 +738,165 @@ Trong tỷ lệ truyền máu 1:1:1, ba thành phần là gì?
 - ABI < 0,9 là bất thường.
 !! Bẫy thi: bắt được mạch mu chân vẫn có thể đang chèn ép khoang.
 == Q
-?P3
-Nữ 70 tuổi, rung nhĩ, tự bỏ thuốc kháng đông 1 tháng. Hai giờ trước đột ngột đau dữ dội chân trái. Chân trái nhợt, lạnh từ giữa đùi, mất mạch khoeo và mu chân, tê nhẹ ngón, còn cử động. Chân phải mạch tốt. Chẩn đoán khả dĩ nhất?
+?P3 CD
+Bệnh nhân nữ, 70 tuổi, nhập khoa Cấp cứu vì đau chân trái dữ dội đột ngột 2 giờ.
+Bệnh sử: Đang đi chợ thì chân trái đau dữ dội, lạnh dần. Trước đây đi bộ không đau.
+Tiền sử: Rung nhĩ, tự bỏ thuốc kháng đông 1 tháng.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 146/84 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời), mạch không đều. Chân trái nhợt, lạnh từ giữa đùi, mất mạch khoeo và mu chân, tê nhẹ ngón, còn cử động. Chân phải mạch tốt.
+Xét nghiệm cận lâm sàng:
+ECG: rung nhĩ.
+CK 210 U/L; creatinine 0,9 mg/dL.
+? Chẩn đoán phù hợp nhất là gì?
 + Tắc động mạch cấp do thuyên tắc từ tim :: Khởi phát đột ngột, rung nhĩ bỏ thuốc, chân kia bình thường.
 - Huyết khối tĩnh mạch sâu :: Chân sưng, ấm, còn mạch.
 - Huyết khối trên nền xơ vữa lâu năm :: Thường có đau cách hồi và chân kia cũng yếu mạch.
 - Đau thần kinh tọa cấp :: Không gây lạnh, nhợt, mất mạch.
 ! Đột ngột + rung nhĩ + chân kia tốt: cục máu từ tim.
-?P4
-Nam 26 tuổi trật khớp gối phải khi đá bóng, đã được nắn tại chỗ. Vào viện: bàn chân hơi lạnh, mạch mu chân yếu hơn bên trái, ABI phải 0,72, trái 1,05. Không có khối máu tụ to dần, còn cử động ngón. HA 124/76. Bước tiếp theo?
+?P4 CL
+Bệnh nhân nam, 26 tuổi, nhập khoa Cấp cứu vì trật khớp gối phải khi đá bóng.
+Bệnh sử: Đã được nắn tại chỗ 1 giờ trước.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bàn chân phải hơi lạnh, mạch mu chân yếu hơn bên trái, còn cử động ngón. Không có khối máu tụ to dần.
+Xét nghiệm cận lâm sàng:
+ABI phải 0,72; trái 1,05.
+X quang gối phải: khớp đã vào vị trí, không gãy xương.
+? Bước tiếp theo phù hợp nhất là gì?
 + CT mạch máu chi dưới ngay :: Trật gối có nguy cơ rách động mạch khoeo; ABI < 0,9 là phải chụp.
 - Nẹp bột, hẹn tái khám 1 tuần :: Bỏ sót tắc khoeo, có thể mất chân.
 - MRI khớp gối tìm rách dây chằng trước :: Dây chằng chờ được, động mạch không chờ được.
 - Aspirin và theo dõi mạch mỗi ngày :: ABI đã bất thường, cần hình ảnh ngay.
 ! Gối trật: đo ABI, ABI thấp thì chụp.
-?P5
-Nam 66 tuổi, tắc động mạch chậu trái 11 giờ. Chân trái tím bầm không mất khi ấn, mất hoàn toàn cảm giác đến gối, liệt, bắp chân cứng như gỗ. Doppler không nghe cả động mạch lẫn tĩnh mạch. K 6,1 mmol/L, CK 48.000 U/L, nước tiểu nâu. Quyết định đúng nhất?
+?P5 CT 37
+Bệnh nhân nam, 66 tuổi, nhập khoa Cấp cứu vì chân trái tím và liệt.
+Bệnh sử: Đau chân trái dữ dội 11 giờ trước, nay không còn cảm giác.
+Tiền sử: Hút thuốc lá 40 năm, đau cách hồi.
+Khám: Lừ đừ, mạch 116 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 37,6 độ C, nhịp thở 24 lần/phút, SpO2 95% (khí trời). Chân trái tím bầm không mất khi ấn, mất hoàn toàn cảm giác đến gối, liệt, bắp chân cứng như gỗ. Doppler không nghe cả động mạch lẫn tĩnh mạch.
+Xét nghiệm cận lâm sàng:
+K 6,1 mmol/L; CK 48.000 U/L; nước tiểu nâu.
+CT mạch máu: tắc động mạch chậu trái.
+? Quyết định phù hợp nhất là gì?
 + Đoạn chi sau hồi sức :: Rutherford III: cứng cơ, mất Doppler tĩnh mạch; tái thông chỉ đưa kali và myoglobin về tim, thận.
 - Lấy huyết khối Fogarty ngay để cứu chân :: Cơ đã chết, tái tưới máu có thể gây ngưng tim.
 - Tiêu sợi huyết 24 giờ qua ống thông :: Quá muộn và quá chậm.
 - Rạch cân bốn khoang rồi theo dõi :: Cơ hoại tử toàn bộ, không còn gì để giải ép.
 ! Cứng + tím không mất + Doppler tĩnh mạch im: cứu người trước chân.
-?P4
-Nam 32 tuổi, 5 giờ sau mổ nối động mạch khoeo (thiếu máu 7 giờ, chưa rạch cân). Đau bắp chân tăng dù morphine, căng cứng, đau dữ dội khi gập mu ngón cái thụ động, tê kẽ ngón 1–2. Mạch mu chân vẫn bắt được. Áp lực khoang trước 44 mmHg, HA 118/68. Xử trí?
+?P4 CT
+Bệnh nhân nam, 32 tuổi, đau bắp chân tăng 5 giờ sau mổ nối động mạch khoeo.
+Bệnh sử: Thiếu máu 7 giờ trước mổ, chưa rạch cân. Đau tăng dù đã tiêm morphine.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 102 lần/phút, huyết áp 118/68 mmHg, nhiệt độ 37,1 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Cẳng chân căng cứng, đau dữ dội khi gập mu ngón cái thụ động, tê kẽ ngón 1–2. Mạch mu chân vẫn bắt được.
+Xét nghiệm cận lâm sàng:
+Áp lực khoang trước cẳng chân 44 mmHg.
+CK 3.800 U/L.
+? Xử trí phù hợp nhất là gì?
 + Rạch cân bốn khoang cẳng chân ngay :: Chèn ép khoang sau tái tưới máu; áp lực > 30 mmHg.
 - Tăng morphine, treo cao chân :: Che triệu chứng, giảm tưới máu khoang.
 - Theo dõi tiếp vì còn bắt được mạch :: Mạch mất rất muộn, cơ chết trước đó.
 - Heparin liều cao vì nghi tắc lại :: Còn mạch, vấn đề là áp lực khoang.
 ! Mạch còn mà cơ vẫn chết: rạch cân.
-?P5
-Nam 63 tuổi, vừa lấy huyết khối động mạch đùi sau 8 giờ thiếu máu. Mười phút sau mở kẹp: ECG sóng T cao nhọn, QRS 0,14 giây, HA 84/50. pH 7,14, K 7,3 mmol/L. Nước tiểu nâu đỏ, không có hồng cầu khi soi. Thuốc cho đầu tiên?
+?P5 TH 73
+Bệnh nhân nam, 63 tuổi, tụt huyết áp 10 phút sau khi mở kẹp động mạch đùi.
+Bệnh sử: Vừa lấy huyết khối động mạch đùi sau 8 giờ thiếu máu.
+Tiền sử: Rung nhĩ.
+Khám: Đang gây mê, mạch 58 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 36,4 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời). Nước tiểu nâu đỏ.
+Xét nghiệm cận lâm sàng:
+ECG: sóng T cao nhọn, QRS 0,14 giây.
+pH 7,14; K 7,3 mmol/L.
+Nước tiểu: không có hồng cầu khi soi.
+? Thuốc cho đầu tiên phù hợp nhất là gì?
 + Calci tĩnh mạch :: Bảo vệ màng cơ tim ngay khi tăng kali có QRS rộng; sau đó insulin–glucose, kiềm, lọc máu.
 - Furosemide 40 mg :: Hạ kali chậm, đang tụt huyết áp.
 - Tăng liều heparin :: Không xử lý được tăng kali.
 - Mannitol đơn thuần :: Hỗ trợ thận nhưng không cứu tim lúc này.
 ! Tái tưới máu + QRS rộng: calci trước.
-?E1.3T
-Nguồn gây thuyên tắc động mạch chi hay gặp nhất?
+?E1.3 CD 37
+Bệnh nhân nữ, 64 tuổi, nhập viện vì cánh tay phải lạnh đột ngột 3 giờ, đã mổ lấy huyết khối thành công.
+Bệnh sử: Trước đó khỏe, đi bộ không đau chân. Bác sĩ cần tìm nơi cục máu đông xuất phát.
+Tiền sử: Không hút thuốc, chưa từng khám tim.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tay phải ấm lại, mạch quay rõ. Mạch hai chân tốt.
+Xét nghiệm cận lâm sàng:
+CT mạch máu trước mổ: tắc gọn động mạch cánh tay phải, các động mạch khác không xơ vữa.
+? Nguồn gây thuyên tắc nào nên tìm trước là phù hợp nhất?
 + Tim, chủ yếu do rung nhĩ :: Chiếm 70–95%, cục máu từ tiểu nhĩ trái.
 - Tĩnh mạch sâu chi dưới :: Đi lên phổi, trừ khi có lỗ thông trong tim.
 - Mảng xơ vữa động mạch cảnh :: Gây đột quỵ, không xuống chân.
 - Van tĩnh mạch hiển suy :: Gây giãn tĩnh mạch, không gây thuyên tắc động mạch.
 ! Chân đau, nghe tim.
-?E2.4
-Nam 29 tuổi bị đâm mặt trong đùi, khối máu tụ to dần và đập, chân lạnh, mất mạch khoeo. HA 98/60 sau ép. Phòng mổ trống. Bác sĩ trẻ đề nghị CT mạch trước cho chắc. Ý kiến đúng?
+?E2.4 CT
+Bệnh nhân nam, 29 tuổi, nhập khoa Cấp cứu vì bị đâm mặt trong đùi.
+Bệnh sử: Khối máu tụ to dần. Phòng mổ trống. Bác sĩ trẻ đề nghị CT mạch máu trước cho chắc.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, da xanh, mạch 118 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,4 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời) sau khi ép. Khối máu tụ ở đùi đập theo mạch, chân lạnh, mất mạch khoeo.
+Xét nghiệm cận lâm sàng:
+Hb 9,8 g/dL.
+? Ý kiến phù hợp nhất là gì?
 + Vào phòng mổ ngay, không cần CT :: Có ít nhất ba dấu cứng; chụp chỉ làm chậm.
 - Đồng ý chụp CT mạch rồi quyết định :: CT dành cho dấu mềm hoặc nhiều vị trí nghi ngờ.
 - Siêu âm Doppler rồi theo dõi 12 giờ :: Khối máu tụ đang lan, chi đang thiếu máu.
 - Băng ép chặt và truyền máu, chờ tự cầm :: Tổn thương động mạch đùi không tự cầm an toàn.
 ! Dấu cứng thì khỏi chụp.
-?E3.4
-Nam 68 tuổi, hút thuốc, đau cách hồi 200 m hai năm nay. Ba ngày nay đau chân phải tăng, tê ngón, còn cử động tốt. Mạch đùi phải có, khoeo mất; chân trái mạch mu chân cũng không bắt được. ECG nhịp xoang. Doppler động mạch mất, tĩnh mạch còn. Tiếp cận hợp lý?
+?E3.4 PH 37
+Bệnh nhân nam, 68 tuổi, nhập viện vì đau chân phải tăng 3 ngày.
+Bệnh sử: Đau cách hồi 200 m hai năm nay. Ba ngày nay đau chân phải tăng, tê ngón.
+Tiền sử: Hút thuốc lá, tăng huyết áp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 148/84 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Chân phải mát, còn cử động tốt; mạch đùi có, mạch khoeo mất. Chân trái cũng không bắt được mạch mu chân. Doppler chân phải: động mạch mất, tĩnh mạch còn.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp xoang.
+CK 180 U/L; creatinine 1,1 mg/dL.
+? Cách tiếp cận phù hợp nhất là gì?
 + Heparin, chụp mạch rồi chọn cách tái thông :: Tiêu sợi huyết hoặc bắc cầu. Huyết khối trên nền xơ vữa, độ IIa: còn thời gian để vẽ bản đồ mạch.
 - Fogarty mù tại chỗ không cần hình ảnh :: Mảng xơ vữa hẹp dễ bị rách, tắc lại.
 - Đoạn chi ngay trong ngày :: Chi còn sống, còn vận động.
 - Cilostazol và tập đi bộ :: Chỉ cho đau cách hồi mạn ổn định.
 ! Có tiền sử đau cách hồi: vẽ bản đồ trước khi đào.
-?E4.5
-Nam 34 tuổi bị đâm đùi trái 3 tháng trước, tự lành. Nay chân trái sưng, giãn tĩnh mạch, khó thở khi gắng sức. Mạch 104, HA 138/52. Sẹo đùi có rung miu, âm thổi liên tục; ép vào đó mạch giảm còn 84. Siêu âm tim: thất trái giãn, cung lượng cao. Chẩn đoán?
+?E4.5 CD
+Bệnh nhân nam, 34 tuổi, đến khám vì khó thở khi gắng sức và sưng chân trái.
+Bệnh sử: 2 tháng nay chân trái sưng, nổi tĩnh mạch, khó thở khi gắng sức.
+Tiền sử: Bị đâm đùi trái 3 tháng trước, tự lành.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 138/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Sẹo đùi trái có rung miu, âm thổi liên tục; ép vào đó mạch giảm còn 84 lần/phút.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: thất trái giãn, cung lượng cao.
+? Chẩn đoán phù hợp nhất là gì?
 + Dò động tĩnh mạch gây suy tim cung lượng cao :: Rung miu, thổi liên tục, hiệu áp rộng; ép vào mạch chậm lại (dấu Branham).
 - Giả phình động mạch đùi đơn thuần, chưa vỡ :: Khối đập, âm thổi tâm thu, không suy tim cung lượng cao.
 - Huyết khối tĩnh mạch sâu mạn :: Không gây âm thổi liên tục.
 - Suy van tĩnh mạch nguyên phát :: Không liên quan sẹo và không có rung miu.
 ! Thổi liên tục + tim mệt: có lối tắt.
-?E1.4
-Nữ 58 tuổi, tắc động mạch chân phải cấp 3 giờ, độ IIa. Một tháng trước bị xuất huyết não. Siêu âm tim có huyết khối nhĩ trái. Bác sĩ cân nhắc cách tái thông. Lựa chọn nào phải tránh?
+?E1.4 AT 37
+Bệnh nhân nữ, 58 tuổi, nhập khoa Cấp cứu vì đau chân phải cấp 3 giờ.
+Bệnh sử: Chân phải đau, lạnh, tê nhẹ ngón. Bác sĩ đang cân nhắc cách tái thông.
+Tiền sử: Xuất huyết não 1 tháng trước. Rung nhĩ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 138/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời), mạch không đều. Chân phải nhợt, mất mạch khoeo, còn vận động (độ IIa).
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: huyết khối nhĩ trái.
+CT mạch máu: tắc động mạch đùi nông phải.
+? Lựa chọn nào cần phải tránh là phù hợp nhất?
 + Tiêu sợi huyết qua ống thông :: Xuất huyết não trong 3 tháng là chống chỉ định tuyệt đối.
 - Lấy huyết khối bằng ống Fogarty :: Phù hợp với thuyên tắc, gây tê tại chỗ được.
 - Giữ chân ấm vừa, tránh tì đè gót :: Chăm sóc chi thiếu máu đúng cách.
 - Hội chẩn về liều kháng đông thấp có kiểm soát :: Hợp lý, cần cân nhắc từng người.
 ! Não vừa chảy máu: cấm thuốc tan cục máu.
-?E2.5
-Trẻ 7 tuổi té chống tay, gãy trên lồi cầu cánh tay di lệch. Bàn tay nhợt, lạnh, mất mạch quay, đau khi duỗi ngón thụ động. Chờ phòng mổ khoảng 1 giờ. Mẹ hỏi có nên băng bột chặt để khỏi lệch không. Việc nên làm trước?
+?E2.5 CT 28
+Trẻ nam, 7 tuổi, nhập khoa Cấp cứu vì té chống tay.
+Bệnh sử: Đau khuỷu tay trái 2 giờ. Còn khoảng 1 giờ mới có phòng mổ. Mẹ hỏi có nên băng bột chặt để khỏi lệch không.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, đau, mạch 112 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Khuỷu trái biến dạng, bàn tay nhợt, lạnh, mất mạch quay, đau khi duỗi ngón thụ động.
+Xét nghiệm cận lâm sàng:
+X quang khuỷu: gãy trên lồi cầu xương cánh tay di lệch.
+? Việc nên làm trước phù hợp nhất là gì?
 + Nắn thẳng nhẹ, bất động, xem lại mạch :: Động mạch cánh tay thường bị gập hoặc kẹt; nắn trả lại mạch cho nhiều trẻ. Vẫn mất mạch thì mổ thám sát.
 - Bó bột tròn kín, gập khuỷu tay 120° :: Gập nhiều và bột chặt ép mạch, gây co rút Volkmann.
 - CT mạch máu rồi mới nắn :: Trì hoãn, thường không cần ở trẻ.
 - Heparin tĩnh mạch rồi chờ :: Nguyên nhân cơ học, chưa phải huyết khối.
 ! Nắn xương là cách mở mạch đầu tiên.
-?E3.3T
-Trong tắc động mạch chi cấp, dấu nào cho thấy tổn thương đã rất muộn?
+?E3.3 TL 37
+Bốn bệnh nhân tắc động mạch chi dưới cấp được chuyển đến cùng lúc, bác sĩ xếp mức độ nặng.
+Bệnh sử: Cả bốn đều có đau chân đột ngột trong vòng 12 giờ.
+Tiền sử: Cả bốn có rung nhĩ.
+Khám: Huyết động ổn định. Mỗi người có một dấu nổi bật ở chân, ghi trong các lựa chọn dưới đây.
+Xét nghiệm cận lâm sàng:
+CT mạch máu đều thấy tắc động mạch đùi.
+? Dấu hiệu nào phù hợp nhất cho thấy tổn thương đã rất muộn, chân khó cứu?
 + Liệt và cứng cơ :: Cơ và thần kinh đã hoại tử, khó giữ chi.
 - Đau đột ngột :: Dấu sớm nhất.
 - Da nhợt :: Xuất hiện sớm.

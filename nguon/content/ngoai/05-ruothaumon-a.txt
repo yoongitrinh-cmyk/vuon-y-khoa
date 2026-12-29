@@ -63,85 +63,166 @@
 - GIST: **CD117**, imatinib, không nạo hạch. MALT: diệt _H. pylori_.
 !! Bẫy thi: "ung thư dạ dày sớm" tính theo độ sâu (T1), không theo thời gian hay hạch.
 == Q
-?P3
-Nam 63 tuổi, đầy bụng, chán thịt, sụt 7 kg trong 3 tháng. Tự mua thuốc dạ dày uống, đỡ ít. Hb 9,4 g/dL, MCV 74. Khám: hạch thượng đòn trái 1,5 cm cứng. Bước đầu tiên để chẩn đoán xác định?
+?P3 CL
+Bệnh nhân nam, 63 tuổi, đến khám vì đầy bụng, chán thịt.
+Bệnh sử: Sụt 7 kg trong 3 tháng. Tự mua thuốc dạ dày uống, đỡ ít.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Niêm nhạt, hạch thượng đòn trái 1,5 cm, cứng.
+Xét nghiệm cận lâm sàng:
+Hb 9,4 g/dL; MCV 74 fL.
+? Bước đầu tiên phù hợp nhất để chẩn đoán xác định là gì?
 + Nội soi dạ dày với nhiều mẫu sinh thiết :: Dấu báo động rõ; mô học là bắt buộc.
 - Test hơi thở _H. pylori_ và điều trị diệt :: Trì hoãn chẩn đoán.
 - Tăng liều ức chế bơm proton 8 tuần :: Có thể làm ổ loét ác "lành" tạm thời.
 - Đo CEA, CA 72-4 rồi quyết định :: Dấu ấn không dùng để chẩn đoán.
 ! Chán thịt, sụt cân, thiếu máu: soi.
-?P4
-Nam 57 tuổi, ung thư tuyến hang vị, EUS T3N1, CT không di căn. Khỏe, ECOG 0. Trước khi bắt đầu hóa trị quanh mổ, phẫu thuật viên đề nghị nội soi ổ bụng có rửa phúc mạc. Mục đích?
+?P4 CL
+Bệnh nhân nam, 57 tuổi, chuẩn bị hóa trị quanh mổ ung thư dạ dày.
+Bệnh sử: Đau thượng vị 2 tháng, sinh hoạt bình thường (ECOG 0). Phẫu thuật viên đề nghị nội soi ổ bụng có rửa phúc mạc trước.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm, không báng.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: ung thư tuyến hang vị; EUS T3N1; CT: không di căn.
+? Mục đích phù hợp nhất của bước này là gì?
 + Tìm gieo rắc phúc mạc mà CT bỏ sót :: 20–30% ca T3–T4 có di căn phúc mạc nhỏ; nếu có là giai đoạn IV, tránh mổ vô ích.
 - Đo chính xác độ sâu của u trong thành :: Đó là việc của EUS.
 - Cắt trước mạc nối để giảm đau :: Không phải mục đích.
 - Tìm _H. pylori_ ngoài dạ dày :: Không có ý nghĩa.
 ! CT mù với hạt nhỏ phúc mạc.
-?P5
-Nữ 34 tuổi, mẹ mất vì ung thư dạ dày lan tỏa lúc 41 tuổi, cậu lúc 38 tuổi. Chị không triệu chứng, nội soi 30 mẫu sinh thiết bình thường. Xét nghiệm gen: đột biến CDH1. Đã có đủ con. Tư vấn phù hợp nhất?
+?P5 PB
+Bệnh nhân nữ, 34 tuổi, đến tư vấn di truyền.
+Bệnh sử: Không triệu chứng. Đã có đủ con.
+Tiền sử: Mẹ mất vì ung thư dạ dày lan tỏa lúc 41 tuổi, cậu lúc 38 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Nội soi: 30 mẫu sinh thiết bình thường.
+Xét nghiệm gen: đột biến CDH1.
+? Tư vấn phù hợp nhất là gì?
 + Cắt toàn bộ dạ dày dự phòng :: Kèm tầm soát ung thư vú tiểu thùy. Nguy cơ 60–90%, nội soi dễ bỏ sót tế bào nhẫn dưới niêm.
 - Yên tâm vì nội soi bình thường :: Âm tính giả rất cao ở dạng lan tỏa.
 - Diệt _H. pylori_ là đủ :: Không xóa được nguy cơ di truyền.
 - Nội soi dạ dày mỗi 5 năm :: Quá thưa, và bỏ sót.
 ! CDH1: kính soi không đủ tin.
-?P4
-Nam 60 tuổi, 3 tháng sau cắt bán phần dạ dày. Khoảng 20 phút sau khi ăn chè hoặc uống nước ngọt: quặn bụng, tiêu chảy, đỏ mặt, hồi hộp, phải nằm. Đường huyết lúc đó 142 mg/dL. Ăn thịt cá thì ít bị. Chẩn đoán và lời khuyên?
+?P4 CD 60
+Bệnh nhân nam, 60 tuổi, tái khám 3 tháng sau cắt bán phần dạ dày.
+Bệnh sử: Khoảng 20 phút sau khi ăn chè hoặc uống nước ngọt: quặn bụng, tiêu chảy, đỏ mặt, hồi hộp, phải nằm. Ăn thịt cá thì ít bị.
+Tiền sử: Ung thư dạ dày đã mổ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Đường huyết lúc có cơn: 142 mg/dL.
+Hb 11,8 g/dL.
+? Chẩn đoán và lời khuyên phù hợp nhất là gì?
 + Dumping sớm; chia nhỏ bữa, bớt đường :: Uống nước tách bữa. Dịch ưu trương xuống ruột nhanh, kéo nước vào lòng ruột.
 - Dumping muộn; uống nước đường ngay :: Muộn thì 1–3 giờ và đường huyết thấp.
 - Hội chứng quai đến; mổ lại ngay :: Quai đến gây ói dịch mật rồi hết đau.
 - Loét miệng nối; nội soi cấp cứu :: Không đau kiểu loét, không chảy máu.
 ! 20 phút là sớm, 2 giờ là muộn.
-?P5
-Nam 54 tuổi, chảy máu tiêu hóa. Soi: khối dưới niêm 6 cm ở thân vị, loét giữa. Sinh thiết: tế bào hình thoi, CD117 (+), DOG1 (+), 12 phân bào/50 quang trường. CT: không di căn, không hạch. Kế hoạch tốt nhất?
+?P5 PH 56
+Bệnh nhân nam, 54 tuổi, nhập viện vì đi cầu phân đen.
+Bệnh sử: Phân đen 2 ngày, chóng mặt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Niêm nhạt, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Nội soi: khối dưới niêm 6 cm ở thân vị, loét giữa.
+Sinh thiết: tế bào hình thoi, CD117 (+), DOG1 (+), 12 phân bào/50 quang trường.
+CT: không di căn, không hạch.
+? Kế hoạch điều trị phù hợp nhất là gì?
 + Cắt hình chêm bờ sạch, thêm imatinib 3 năm :: Không cần nạo hạch. GIST nguy cơ cao (> 5 cm, phân bào > 5).
 - Cắt toàn bộ dạ dày, nạo hạch D2 và hóa trị :: GIST hiếm di căn hạch.
 - Hóa trị FLOT quanh mổ :: Dành cho ung thư tuyến.
 - Diệt _H. pylori_ và soi lại :: Dành cho lymphoma MALT.
 ! CD117: cắt gọn, thêm imatinib.
-?E1.3T
-"Ung thư dạ dày sớm" được định nghĩa thế nào?
+?E1.3 TL
+Bốn bệnh nhân ung thư dạ dày vừa có kết quả nội soi và mô học, bác sĩ cần chọn người thuộc nhóm "ung thư dạ dày sớm" để giải thích tiên lượng.
+Bệnh sử: Cả bốn đau thượng vị nhẹ, chưa từng điều trị ung thư.
+Tiền sử: Không ai có bệnh nền nặng.
+Khám: Cả bốn có sinh hiệu bình thường, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Mô học đều là ung thư tuyến; đặc điểm riêng của từng người ghi trong các lựa chọn dưới đây.
+? Người nào phù hợp nhất với định nghĩa ung thư dạ dày sớm?
 + U chưa vượt quá lớp dưới niêm mạc :: Dù có hạch hay không. Dựa vào độ sâu T1, sống 5 năm ~90%.
 - U phát hiện dưới 6 tháng kể từ triệu chứng :: Không dựa thời gian.
 - U dưới 5 cm và không có hạch :: Không dựa kích thước, hạch.
 - U chưa gây thiếu máu :: Không dựa triệu chứng.
 ! Sớm là nông, không phải mới.
-?E2.4
-Nam 66 tuổi, ung thư hang vị hẹp môn vị. Ói thức ăn cũ 2 tuần, má hóp, óc ách lúc đói. HA 98/60. Na 131, K 2,7, Cl 82, HCO3 38 mmol/L, albumin 2,8 g/dL. Còn khả năng cắt. Chuẩn bị trước mổ đúng?
+?E2.4 PH 73
+Bệnh nhân nam, 66 tuổi, nhập viện vì ói thức ăn cũ 2 tuần.
+Bệnh sử: Ói, ăn không được, sụt cân.
+Tiền sử: Ung thư hang vị hẹp môn vị, còn khả năng cắt.
+Khám: Tỉnh, má hóp, mạch 108 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Óc ách lúc đói.
+Xét nghiệm cận lâm sàng:
+Na 131; K 2,7; Cl 82; HCO3 38 mmol/L.
+Albumin 2,8 g/dL.
+? Chuẩn bị trước mổ phù hợp nhất là gì?
 + Hút dạ dày, bù muối và kali, nuôi dưỡng :: Rồi mới mổ. Kiềm giảm clo giảm kali và suy dinh dưỡng cần sửa trước.
 - Mổ ngay trong đêm vì tắc môn vị :: Hẹp môn vị không phải cấp cứu tối khẩn; gây mê lúc K 2,7 nguy hiểm.
 - Truyền bicarbonate :: Đang kiềm.
 - Truyền glucose 5% đơn thuần 3 L mỗi ngày :: Làm natri, kali thấp hơn.
 ! Môn vị hẹp: sửa muối trước khi mài dao.
-?E3.4
-Nam 50 tuổi tầm soát, nội soi thấy tổn thương phẳng 1,2 cm ở thân vị, không loét. Sinh thiết: ung thư tuyến biệt hóa tốt. EUS: khu trú niêm mạc, không hạch. Lựa chọn hợp lý nhất?
+?E3.4 CT
+Bệnh nhân nam, 50 tuổi, tái khám nhận kết quả nội soi tầm soát.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Nội soi: tổn thương phẳng 1,2 cm ở thân vị, không loét; sinh thiết: ung thư tuyến biệt hóa tốt.
+EUS: khu trú niêm mạc, không hạch.
+? Lựa chọn phù hợp nhất là gì?
 + Cắt dưới niêm qua nội soi :: T1a, < 2 cm, biệt hóa tốt, không loét: nguy cơ hạch gần như bằng 0.
 - Cắt bán phần dạ dày nạo hạch D2 :: Quá mức cần thiết.
 - Hóa xạ triệt căn :: Không phải điều trị chuẩn.
 - Soi lại sau 1 năm :: Đã là ung thư.
 ! Nông, nhỏ, hiền: gọt qua ống soi.
-?E4.5
-Nữ 45 tuổi, 5 tháng nay no sau vài muỗng cơm, sụt 9 kg. Nội soi: niêm mạc phù nề, dạ dày bơm hơi không nở, sinh thiết thường 6 mẫu lần đầu viêm mạn. CT: thành dạ dày dày lan tỏa. Hướng tiếp theo?
+?E4.5 CL
+Bệnh nhân nữ, 45 tuổi, đến khám vì no sau vài muỗng cơm 5 tháng nay.
+Bệnh sử: Sụt 9 kg, không ói.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Gầy, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Nội soi: niêm mạc phù nề, dạ dày bơm hơi không nở; sinh thiết thường 6 mẫu: viêm mạn.
+CT bụng: thành dạ dày dày lan tỏa.
+? Hướng tiếp theo phù hợp nhất là gì?
 + Sinh thiết sâu lại tìm tế bào nhẫn :: Chồng mẫu hoặc qua siêu âm nội soi. Linitis plastica nằm dưới niêm, sinh thiết nông hay âm tính.
 - Kết luận viêm dạ dày, hẹn 1 năm :: Bỏ sót ung thư ác tính cao.
 - Điều trị rối loạn tiêu hóa chức năng :: Có dấu báo động.
 - Mở thông dạ dày nuôi ăn :: Chưa có chẩn đoán.
 ! Dạ dày không chịu nở: sinh thiết sâu.
-?E1.4
-Nam 70 tuổi, 4 năm trước cắt toàn bộ dạ dày. Nay tê hai chân, đi loạng choạng, lưỡi trơn đỏ. Hb 8,8 g/dL, MCV 118. Ông chỉ uống viên sắt. Nguyên nhân và cách phòng đúng?
+?E1.4 TH 7
+Bệnh nhân nam, 70 tuổi, đến khám vì tê hai chân và đi loạng choạng.
+Bệnh sử: Tê tăng dần 6 tháng nay. Chỉ uống viên sắt.
+Tiền sử: Cắt toàn bộ dạ dày 4 năm trước vì ung thư.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Niêm nhạt, lưỡi trơn đỏ, giảm cảm giác rung hai bàn chân.
+Xét nghiệm cận lâm sàng:
+Hb 8,8 g/dL; MCV 118 fL.
+? Nguyên nhân và cách phòng phù hợp nhất là gì?
 + Thiếu B12; tiêm B12 định kỳ suốt đời :: Kho B12 cạn sau 3–5 năm.
 - Thiếu folate; uống acid folic đơn thuần :: Bớt thiếu máu nhưng tổn thương thần kinh nặng thêm.
 - Thiếu sắt; tăng liều sắt :: MCV cao.
 - Tái phát ung thư ở tủy sống; xạ trị :: Bệnh cảnh thoái hóa tủy bán cấp kèm hồng cầu to.
 ! Hết dạ dày: hẹn tiêm B12.
-?E2.5
-Nam 61 tuổi, ung thư dạ dày di căn gan nhiều ổ, không tắc, không chảy máu. ECOG 1. HER2 3+. Ông hỏi mổ cắt dạ dày có giúp sống lâu hơn không. Trả lời và hướng điều trị đúng?
+?E2.5 TH
+Bệnh nhân nam, 61 tuổi, đến khám, hỏi mổ cắt dạ dày có giúp sống lâu hơn không.
+Bệnh sử: Ăn được, không ói, không đi cầu phân đen. Còn tự sinh hoạt (ECOG 1).
+Tiền sử: Ung thư dạ dày mới phát hiện.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Gan dưới sườn 2 cm.
+Xét nghiệm cận lâm sàng:
+CT bụng: di căn gan nhiều ổ, không tắc.
+Sinh thiết: ung thư tuyến, HER2 3+.
+Siêu âm tim: EF 62%.
+? Câu trả lời và hướng điều trị phù hợp nhất là gì?
 + Không, dùng hóa trị kèm trastuzumab :: Giai đoạn IV, HER2 dương: thêm thuốc đích có lợi.
 - Có, nên cắt toàn bộ dạ dày trước :: Cắt u nguyên phát khi di căn không triệu chứng không tăng sống còn.
 - Không còn cách nào, chỉ giảm đau :: ECOG 1 còn điều trị toàn thân được.
 - Diệt _H. pylori_ sẽ làm u lui :: Đúng với lymphoma MALT.
 ! Di căn: thuốc theo HER2, không dao.
-?E3.3T
-Hạch "Virchow" trong ung thư dạ dày nằm ở đâu?
+?E3.3 BS
+Bệnh nhân nam, 65 tuổi, đến khám vì chán ăn, sụt cân.
+Bệnh sử: Đầy bụng, chán thịt 3 tháng, sụt 6 kg.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 124/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Niêm nhạt, bụng mềm. Bác sĩ khám hạch tìm dấu di căn xa của ung thư dạ dày.
+Xét nghiệm cận lâm sàng:
+Hb 9,8 g/dL; nội soi: khối loét hang vị 4 cm, chờ mô học.
+? Hạch Virchow được tìm ở vị trí nào là phù hợp nhất?
 + Hố thượng đòn trái :: Nơi ống ngực đổ vào hệ tĩnh mạch.
 - Quanh rốn :: Đó là nốt Sister Mary Joseph.
 - Nách phải :: Không có tên này; nách trái là Irish.
@@ -212,92 +293,174 @@ Hạch "Virchow" trong ung thư dạ dày nằm ở đâu?
 - Xì miệng nối: ngày 5–7.
 !! Bẫy thi: CEA bình thường không loại được ung thư đại tràng.
 == Q
-?P3
-Nữ 66 tuổi, mệt, khó thở khi leo cầu thang 3 tháng. Không thấy máu trong phân. Hb 7,8 g/dL, MCV 68, ferritin 6 ng/mL. Nội soi dạ dày bình thường. Đang uống viên sắt. Việc quan trọng nhất?
+?P3 CL 7
+Bệnh nhân nữ, 66 tuổi, đến khám vì mệt và khó thở khi leo cầu thang 3 tháng.
+Bệnh sử: Không thấy máu trong phân. Đang uống viên sắt.
+Tiền sử: Mãn kinh 14 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 124/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Niêm nhạt, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 7,8 g/dL; MCV 68 fL; ferritin 6 ng/mL.
+Nội soi dạ dày bình thường.
+? Việc quan trọng và phù hợp nhất tiếp theo là gì?
 + Nội soi toàn bộ đại tràng :: Thiếu máu thiếu sắt sau mãn kinh: ung thư đại tràng phải phải được loại trừ.
 - Tăng liều sắt và hẹn 6 tháng :: Bỏ sót nguồn chảy máu.
 - Chọc tủy xương :: Ferritin thấp đã chẩn đoán thiếu sắt.
 - Đo CEA, bình thường thì thôi :: CEA không đủ nhạy.
 ! Thiếu sắt mà không rõ mất máu ở đâu: soi đại tràng.
-?P4
-Nam 55 tuổi, sau cắt đại tràng phải: ung thư tuyến T3, 4/22 hạch dương, M0, bờ cắt sạch. Hồi phục tốt sau 4 tuần. CEA về bình thường. Bước tiếp theo?
+?P4 TH
+Bệnh nhân nam, 55 tuổi, tái khám 4 tuần sau cắt đại tràng phải vì ung thư.
+Bệnh sử: Hồi phục tốt, ăn uống được.
+Tiền sử: Không bệnh nền, không tê tay chân.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vết mổ lành.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: ung thư tuyến T3, 4/22 hạch dương, M0, bờ cắt sạch.
+CEA về bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Hóa trị bổ trợ có oxaliplatin :: Giai đoạn III (có hạch): hóa trị giảm tái phát và tử vong rõ.
 - Chỉ theo dõi CEA :: Mất cơ hội giảm ~30% nguy cơ tử vong.
 - Xạ trị toàn bụng :: Không dùng cho ung thư đại tràng.
 - Mổ lại cắt toàn bộ đại tràng :: Không có chỉ định.
 ! Hạch dương: thuốc theo sau dao.
-?P5
-Nam 49 tuổi, đang hóa trị ung thư sigma di căn gan không cắt được. Bác sĩ muốn thêm cetuximab. Xét nghiệm: KRAS G12D đột biến, BRAF bình thường, MSS. Nhận định đúng?
+?P5 TH
+Bệnh nhân nam, 49 tuổi, đang hóa trị ung thư sigma di căn gan không cắt được, bác sĩ muốn thêm cetuximab.
+Bệnh sử: Ăn được, sinh hoạt bình thường.
+Tiền sử: Không tăng huyết áp, chưa từng huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Gan dưới sườn 3 cm.
+Xét nghiệm cận lâm sàng:
+Xét nghiệm gen u: KRAS G12D đột biến, BRAF bình thường, MSS.
+? Nhận định phù hợp nhất là gì?
 + Bỏ cetuximab, dùng bevacizumab :: Đột biến KRAS làm đường truyền dưới EGFR luôn bật, chặn EGFR vô ích.
 - Dùng cetuximab liều gấp đôi :: Tăng liều không vượt được đột biến.
 - Dùng pembrolizumab đơn thuần :: Chỉ hiệu quả rõ khi MSI cao.
 - Dùng imatinib :: Dành cho GIST.
 ! KRAS đột biến: khóa EGFR không ăn thua.
-?P4
-Nam 38 tuổi, khỏe, hỏi về tầm soát. Cha mắc ung thư đại tràng lúc 46 tuổi, bà nội ung thư nội mạc tử cung lúc 52 tuổi, chú ung thư đại tràng lúc 44 tuổi. Anh chưa soi lần nào. Tư vấn phù hợp nhất?
+?P4 PB 64
+Bệnh nhân nam, 38 tuổi, đến khám, hỏi về tầm soát ung thư đại tràng.
+Bệnh sử: Không triệu chứng, chưa soi đại tràng lần nào.
+Tiền sử: Cha ung thư đại tràng lúc 46 tuổi, bà nội ung thư nội mạc tử cung lúc 52 tuổi, chú ung thư đại tràng lúc 44 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 14,6 g/dL.
+? Tư vấn phù hợp nhất là gì?
 + Nội soi ngay và xét nghiệm gen Lynch :: Có đột biến thì soi mỗi 1–2 năm. Đủ 3–2–1 với ung thư liên quan Lynch.
 - Đợi đến 45 tuổi như người bình thường :: Quá muộn với nguy cơ di truyền.
 - Chỉ xét nghiệm máu ẩn trong phân :: Không đủ cho nguy cơ cao.
 - Cắt đại tràng dự phòng ngay :: Dành cho FAP; Lynch theo dõi bằng nội soi.
 ! 3 người – 2 đời – 1 người trẻ.
-?P5
-Nam 60 tuổi, ngày thứ 6 sau cắt đại tràng sigma nối ngay. Hôm qua ăn được, hôm nay sốt 38,8 °C, mạch 118, HA 106/64, đau bụng dưới, bụng chướng, đề kháng khu trú. Bạch cầu 19 G/L, CRP 240 mg/L. Bước tiếp theo?
+?P5 CL 51
+Bệnh nhân nam, 60 tuổi, sốt vào ngày thứ 6 sau cắt đại tràng sigma nối ngay.
+Bệnh sử: Hôm qua ăn được, hôm nay sốt, đau bụng dưới.
+Tiền sử: Ung thư đại tràng sigma.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 106/64 mmHg, nhiệt độ 38,8 độ C, nhịp thở 22 lần/phút, SpO2 96% (khí trời). Bụng chướng, đề kháng khu trú vùng dưới.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 19 G/L; CRP 240 mg/L.
+? Bước tiếp theo phù hợp nhất là gì?
 + CT bụng chậu có cản quang ngay :: Nghi xì miệng nối: đúng khoảng ngày 5–7, còn đủ ổn định để chụp.
 - Hạ sốt, theo dõi thêm 48 giờ :: Xì miệng nối nặng rất nhanh.
 - Nội soi đại tràng bơm hơi kiểm tra :: Có thể làm bục rộng hơn.
 - Cho ăn nhiều hơn để có sức lành vết mổ :: Tăng phân qua chỗ xì.
 ! Ngày 5–7 mạch nhanh: nghĩ miệng nối trước.
-?E1.3T
-Ung thư đại tràng phải thường biểu hiện đầu tiên bằng gì?
+?E1.3 CS 7
+Bệnh nhân nam, 68 tuổi, được chẩn đoán ung thư manh tràng khi tầm soát, bác sĩ hỏi lại các dấu hiệu sớm đã bỏ qua.
+Bệnh sử: Đi cầu phân khuôn đều, không đau quặn. Vài tháng nay hay mệt, leo cầu thang thở dốc.
+Tiền sử: Không bệnh tim phổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 128/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Khối mờ ở hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Nội soi: khối sùi 5 cm ở manh tràng, rỉ máu nhẹ.
+? Biểu hiện đầu tiên phù hợp nhất với ung thư ở vị trí này là gì?
 + Thiếu máu thiếu sắt :: Lòng rộng, phân lỏng nên ít tắc, chảy máu rỉ rả.
 - Tắc ruột cấp :: Hay gặp ở bên trái.
 - Phân dẹt, nhỏ như bút chì :: Tổn thương thấp, bên trái.
 - Vàng da :: Muộn, do di căn gan.
 ! Phải thì phai.
-?E2.4
-Nam 52 tuổi, nội soi cắt một polyp có cuống 1,8 cm ở sigma, lấy trọn. Mô học: ung thư tuyến xâm lấn dưới niêm trong đầu polyp (Haggitt 1), biệt hóa tốt, bờ cắt sạch 3 mm, không xâm lấn mạch. Bước tiếp theo?
+?E2.4 CT 64
+Bệnh nhân nam, 52 tuổi, tái khám nhận kết quả giải phẫu bệnh một polyp đại tràng.
+Bệnh sử: Không triệu chứng. Đã cắt trọn một polyp có cuống 1,8 cm ở sigma qua nội soi.
+Tiền sử: Gia đình không ai ung thư.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Mô học: ung thư tuyến xâm lấn dưới niêm trong đầu polyp (Haggitt 1), biệt hóa tốt, bờ cắt sạch 3 mm, không xâm lấn mạch.
+? Bước tiếp theo phù hợp nhất là gì?
 + Theo dõi bằng nội soi :: Đủ tiêu chuẩn nguy cơ thấp: di căn hạch < 1%.
 - Cắt đại tràng sigma ngay :: Dành cho bờ dương, kém biệt hóa, xâm lấn mạch hoặc sâu.
 - Hóa trị FOLFOX :: Giai đoạn I không cần.
 - Xạ trị vùng sigma :: Không chỉ định.
 ! Cuống dài, bờ sạch, mô hiền: soi lại là đủ.
-?E3.4
-Nam 17 tuổi, cha mất vì ung thư đại tràng lúc 36 tuổi. Nội soi: hàng trăm polyp khắp đại tràng, mô học u tuyến, chưa có ung thư. Có u xương hàm và nang biểu bì. Xử trí lâu dài?
+?E3.4 CT
+Bệnh nhân nam, 17 tuổi, đến khám vì cha mất do ung thư đại tràng lúc 36 tuổi.
+Bệnh sử: Đi cầu ra ít máu vài lần.
+Tiền sử: Có u xương hàm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Nhiều nang biểu bì ở da đầu, lưng.
+Xét nghiệm cận lâm sàng:
+Nội soi: hàng trăm polyp khắp đại tràng; mô học: u tuyến, chưa có ung thư.
+? Xử trí lâu dài phù hợp nhất là gì?
 + Cắt đại tràng, soi tá tràng định kỳ :: Kèm hoặc không kèm cắt trực tràng. FAP (Gardner): ung thư gần 100% lúc 40 tuổi, còn nguy cơ u bóng Vater.
 - Nội soi cắt từng polyp mỗi năm một lần :: Hàng trăm polyp, không cắt hết.
 - Soi lại lúc 45 tuổi :: Sẽ thành ung thư trước đó.
 - Uống aspirin thay mổ :: Không đủ bảo vệ.
 ! APC: đại tràng đi trước khi ung thư tới.
-?E4.5
-Nữ 58 tuổi, 14 tháng sau mổ ung thư đại tràng trái giai đoạn III. CEA tăng 2,1 → 9 → 24 ng/mL. CT: một ổ 3 cm hạ phân thùy VI gan, nơi khác sạch. Chức năng gan tốt, ECOG 0. Chiến lược có cơ hội sống lâu nhất?
+?E4.5 PH
+Bệnh nhân nữ, 58 tuổi, tái khám 14 tháng sau mổ ung thư đại tràng trái giai đoạn III.
+Bệnh sử: Không triệu chứng, sinh hoạt bình thường (ECOG 0).
+Tiền sử: Đã hóa trị bổ trợ đủ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+CEA tăng lần lượt 2,1 rồi 9 rồi 24 ng/mL.
+CT: một ổ 3 cm hạ phân thùy VI gan, nơi khác sạch.
+Chức năng gan tốt.
+? Chiến lược phù hợp nhất, có cơ hội sống lâu nhất là gì?
 + Cắt phần gan di căn, kèm hóa trị :: Di căn gan đơn độc cắt được: sống 5 năm 30–50%.
 - Chỉ chăm sóc giảm nhẹ :: Bỏ lỡ cơ hội chữa.
 - Đo lại CEA sau 1 năm rồi mới quyết định :: Đã có tổn thương rõ.
 - Ghép gan :: Không phải chỉ định thường quy.
 ! Gan có một ổ: vẫn còn cửa mổ.
-?E1.4
-Nữ 47 tuổi, không triệu chứng, không ai trong nhà mắc ung thư. Nội soi tầm soát: hai u tuyến ống 5 mm và 7 mm, loạn sản nhẹ, cắt hết, ruột sạch. Chị hỏi khi nào soi lại. Trả lời hợp lý?
+?E1.4 PB 64
+Bệnh nhân nữ, 47 tuổi, tái khám sau nội soi đại tràng tầm soát, hỏi khi nào soi lại.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Gia đình không ai mắc ung thư.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Nội soi: hai u tuyến ống 5 mm và 7 mm, loạn sản nhẹ, đã cắt hết, ruột sạch.
+? Câu trả lời phù hợp nhất là gì?
 + Sau 7–10 năm :: 1–2 u tuyến ống < 10 mm, loạn sản nhẹ: nguy cơ thấp.
 - Sau 6 tháng :: Dành cho cắt từng mảnh polyp lớn.
 - Mỗi năm suốt đời :: Quá dày, không cần.
 - Không cần soi nữa :: Vẫn cần tầm soát tiếp.
 ! Nhỏ, ít, hiền: hẹn gần 10 năm.
-?E2.5
-Nam 64 tuổi, ung thư đại tràng lên T3, mổ cắt đại tràng phải, kết quả 0/7 hạch dương, bờ sạch, MSS. Bác sĩ kết luận "giai đoạn II nguy cơ thấp, thôi hóa trị". Điểm cần xem lại?
+?E2.5 TL
+Bệnh nhân nam, 64 tuổi, tái khám sau mổ ung thư đại tràng lên, được kết luận "giai đoạn II nguy cơ thấp, thôi hóa trị".
+Bệnh sử: Hồi phục tốt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vết mổ lành.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: T3, 0/7 hạch dương, bờ sạch, MSS.
+? Điểm cần xem lại phù hợp nhất là gì?
 + Chưa đủ 12 hạch nên có thể sót hạch dương :: Đây là yếu tố nguy cơ cao. Cần tìm thêm hạch trong mẫu và bàn hóa trị.
 - Không cần xem lại vì hạch âm :: Số hạch ít làm giai đoạn không tin được.
 - Phải xạ trị vì T3 :: Đại tràng không xạ thường quy.
 - Phải mổ thêm để cắt luôn đại tràng trái :: Không có tổn thương.
 ! Chưa đủ 12 hạch: chưa tin N0.
-?E3.4
-Nam 70 tuổi, chuẩn bị cắt đại tràng trái chương trình. Bác sĩ trẻ định: nhịn ăn 24 giờ trước mổ, giữ ống mũi dạ dày 4 ngày, nằm yên, morphine liều cao, ăn khi trung tiện. Điều chỉnh đúng theo ERAS?
+?E3.4 PH 110
+Bệnh nhân nam, 70 tuổi, chuẩn bị cắt đại tràng trái chương trình.
+Bệnh sử: Bác sĩ trẻ định: nhịn ăn 24 giờ trước mổ, giữ ống mũi dạ dày 4 ngày, nằm yên, morphine liều cao, chỉ ăn khi đã trung tiện.
+Tiền sử: Tăng huyết áp ổn định.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 12,6 g/dL; albumin 3,8 g/dL; ECG bình thường.
+? Điều chỉnh theo chương trình hồi phục sớm (ERAS) phù hợp nhất là gì?
 + Uống nước trong tới 2 giờ trước mổ, ăn sớm :: Ăn trong 24 giờ, dậy sớm, không đặt ống mũi dạ dày thường quy. Rút ngắn nằm viện, giảm biến chứng gần một nửa.
 - Giữ nguyên kế hoạch cho an toàn :: Cách cũ làm chậm phục hồi.
 - Truyền dịch thật nhiều để ngừa tụt huyết áp :: Quá tải dịch làm phù miệng nối, liệt ruột.
 - Dùng kháng sinh 7 ngày sau mổ :: Dự phòng ngưng trong 24 giờ.
 ! ERAS: ăn sớm, dậy sớm, bớt ống.
-?E4.3T
-Để xếp giai đoạn ung thư đại tràng tin cậy, mẫu mổ cần có ít nhất bao nhiêu hạch?
+?E4.3 TL
+Bệnh nhân nam, 59 tuổi, nhận kết quả giải phẫu bệnh sau cắt đại tràng trái vì ung thư, bác sĩ kiểm tra xem số hạch lấy được có đủ tin cậy không.
+Bệnh sử: Hồi phục tốt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vết mổ lành.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: ung thư tuyến T3, bờ cắt sạch, các hạch lấy được đều âm tính.
+? Số hạch tối thiểu phù hợp nhất để tin vào kết luận N0 là bao nhiêu?
 + 12 :: Ít hơn thì nguy cơ xếp nhầm giai đoạn II thay vì III.
 - 3 :: Quá ít.
 - 30 :: Không yêu cầu.
@@ -364,85 +527,166 @@ Nam 70 tuổi, chuẩn bị cắt đại tràng trái chương trình. Bác sĩ 
 - Ung thư ống hậu môn tế bào gai: **hóa xạ Nigro**.
 !! Bẫy thi: xạ trị là của trực tràng, không phải của đại tràng.
 == Q
-?P3
-Nữ 59 tuổi, đi cầu ra máu đỏ và nhầy 4 tháng, mót rặn, nghĩ là trĩ nên bôi thuốc. Khám ngoài hậu môn có da thừa nhỏ. Bước khám bắt buộc ngay tại phòng khám?
+?P3 BS 57
+Bệnh nhân nữ, 59 tuổi, đến khám vì đi cầu ra máu đỏ và nhầy 4 tháng.
+Bệnh sử: Mót rặn. Nghĩ là trĩ nên tự bôi thuốc.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm. Nhìn ngoài hậu môn có da thừa nhỏ.
+Xét nghiệm cận lâm sàng:
+Hb 11,4 g/dL.
+? Bước khám bắt buộc ngay tại phòng khám phù hợp nhất là gì?
 + Thăm trực tràng bằng ngón tay :: Sờ được phần lớn u trực tràng thấp; không cần máy móc.
 - Kê thuốc bền thành mạch, hẹn 3 tháng :: Bỏ sót ung thư.
 - Xét nghiệm CEA rồi quyết định có khám hay không :: CEA không thay cho khám.
 - Siêu âm bụng :: Không thấy trực tràng thấp.
 ! Một ngón tay có thể cứu một mạng.
-?P4
-Nam 56 tuổi, ung thư tuyến trực tràng cách rìa hậu môn 7 cm. MRI chậu: T3, 3 hạch nghi ngờ trong mạc treo, CRM 1 mm. CT không di căn. Kế hoạch tốt nhất?
+?P4 PH
+Bệnh nhân nam, 56 tuổi, được hội chẩn điều trị ung thư trực tràng.
+Bệnh sử: Đi cầu ra máu 3 tháng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Thăm trực tràng: đầu ngón tay chạm bờ dưới khối u, di động ít.
+Xét nghiệm cận lâm sàng:
+Nội soi: u cách rìa hậu môn 7 cm; sinh thiết: ung thư tuyến.
+MRI chậu: T3, 3 hạch nghi ngờ trong mạc treo, CRM 1 mm.
+CT: không di căn.
+? Kế hoạch điều trị phù hợp nhất là gì?
 + Hóa xạ trước, rồi mổ TME :: T3N+, bờ vòng quanh bị đe dọa: giảm tái phát tại chỗ.
 - Mổ ngay rồi xạ sau :: Xạ sau mổ độc hơn và kém hiệu quả.
 - Mổ ngay rồi thôi :: Tái phát tại chỗ cao.
 - Cắt u qua ngả hậu môn :: Chỉ cho T1 thuận lợi.
 ! T3 hoặc N+: tia trước, dao sau.
-?P5
-Nam 64 tuổi, u trực tràng cách rìa hậu môn 2 cm, sau hóa xạ còn u xâm lấn cơ thắt ngoài và cơ nâng hậu môn trên MRI. Són phân từ trước. Ông mong không mang hậu môn nhân tạo. Tư vấn đúng nhất?
+?P5 CT
+Bệnh nhân nam, 64 tuổi, tái khám sau hóa xạ ung thư trực tràng thấp, mong không mang hậu môn nhân tạo.
+Bệnh sử: Són phân từ trước khi điều trị.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Thăm trực tràng: u cách rìa hậu môn 2 cm, trương lực cơ thắt giảm.
+Xét nghiệm cận lâm sàng:
+MRI chậu sau hóa xạ: còn u xâm lấn cơ thắt ngoài và cơ nâng hậu môn.
+CT: không di căn.
+? Tư vấn phù hợp nhất là gì?
 + Cắt bụng – tầng sinh môn, hậu môn vĩnh viễn :: Cần chuẩn bị tâm lý và có người hướng dẫn chăm sóc túi. U ở cơ thắt, chức năng đã kém: giữ lại vừa không sạch u vừa són phân.
 - Cắt trước thấp và nối bằng máy :: Bờ dưới không sạch.
 - Hồi tràng ra da tạm rồi theo dõi khối u lâu dài :: Không điều trị ung thư.
 - Hóa trị suốt đời thay mổ :: Còn khả năng chữa khỏi bằng mổ.
 ! Cơ thắt đã bị u chiếm: giữ là mất cả hai.
-?P4
-Nam 60 tuổi, ngày thứ 12 sau cắt trước thấp có hồi tràng ra da. Mệt, chuột rút, HA 88/56 khi đứng. Túi phân ra 2,6 L/ngày, lỏng như nước. Na 124, creatinine 2,4 mg/dL (trước mổ 0,9). Xử trí?
+?P4 PH 70
+Bệnh nhân nam, 60 tuổi, mệt và chuột rút vào ngày thứ 12 sau cắt trước thấp có hồi tràng ra da.
+Bệnh sử: Túi phân ra 2,6 L/ngày, lỏng như nước.
+Tiền sử: Ung thư trực tràng.
+Khám: Tỉnh, niêm khô, mạch 108 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời); huyết áp khi đứng 88/56 mmHg.
+Xét nghiệm cận lâm sàng:
+Na 124 mmol/L; creatinine 2,4 mg/dL (trước mổ 0,9); Mg 1,4 mg/dL.
+? Xử trí phù hợp nhất là gì?
 + Bù dịch có natri, loperamide :: Uống dung dịch bù muối, hạn chế nước lọc. Hồi tràng ra da ra nhiều gây mất muối nước và suy thận trước thận.
 - Uống thật nhiều nước lọc :: Làm natri thấp hơn và ra nhiều hơn.
 - Lợi tiểu để thận hoạt động :: Đang thiếu dịch.
 - Đóng hồi tràng ra da ngay hôm nay :: Miệng nối còn sớm, chưa kiểm tra.
 ! Túi ra nhiều: thiếu muối chứ không chỉ thiếu nước.
-?P5
-Nữ 53 tuổi, HIV, đau và chảy máu hậu môn 3 tháng. Khối loét 3 cm trong ống hậu môn, dưới đường lược, hạch bẹn trái 2 cm, FNA hạch: ung thư tế bào gai, p16 (+). Không di căn xa. Điều trị đầu tay?
+?P5 PH 58
+Bệnh nhân nữ, 53 tuổi, đến khám vì đau và chảy máu hậu môn 3 tháng.
+Bệnh sử: Đau khi ngồi, đi cầu ra máu.
+Tiền sử: HIV đang điều trị.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Khối loét 3 cm trong ống hậu môn, dưới đường lược; hạch bẹn trái 2 cm.
+Xét nghiệm cận lâm sàng:
+FNA hạch: ung thư tế bào gai, p16 (+).
+CT: không di căn xa.
+CD4 420 tế bào/mm3.
+? Điều trị đầu tay phù hợp nhất là gì?
 + Hóa xạ với 5-FU và mitomycin :: Phác đồ Nigro chữa khỏi phần lớn mà giữ được cơ thắt.
 - Cắt bụng – tầng sinh môn ngay :: Để dành khi hóa xạ thất bại.
 - Cắt trĩ và đốt sùi :: Đã xác định ung thư.
 - Cắt trước thấp với TME :: Dành cho ung thư tuyến trực tràng.
 ! Tế bào gai hậu môn: Nigro trước.
-?E1.3T
-Xét nghiệm hình ảnh nào quan trọng nhất để xếp T, N và bờ cắt vòng quanh của ung thư trực tràng?
+?E1.3 CL
+Bệnh nhân nam, 62 tuổi, vừa được chẩn đoán ung thư trực tràng, cần xếp giai đoạn tại chỗ để chọn mổ ngay hay hóa xạ trước.
+Bệnh sử: Đi cầu ra máu 2 tháng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Thăm trực tràng: khối u cách rìa hậu môn 7 cm.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: ung thư tuyến.
+CT ngực bụng: không di căn xa.
+? Hình ảnh cần làm tiếp phù hợp nhất để đánh giá độ xâm lấn, hạch và bờ cắt vòng quanh là gì?
 + MRI chậu :: Cho thấy mạc bao mạc treo, hạch, xâm lấn mạch ngoài thành.
 - X-quang đại tràng cản quang :: Chỉ thấy lòng ruột.
 - PET/CT :: Dùng chọn lọc tìm di căn, không đo CRM.
 - Siêu âm bụng thường :: Không đủ chi tiết.
 ! Trực tràng: nhìn bằng MRI.
-?E2.4
-Nam 71 tuổi, ung thư trực tràng thấp (3 cm). CT: một nốt phổi phải 1,8 cm, gan hoàn toàn sạch. Học viên thắc mắc sao phổi có mà gan không. Giải thích đúng?
+?E2.4 CS 47
+Bệnh nhân nam, 71 tuổi, được xếp giai đoạn ung thư trực tràng thấp, học viên thắc mắc sao phổi có tổn thương mà gan không.
+Bệnh sử: Đi cầu ra máu 4 tháng.
+Tiền sử: Không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 130/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). U cách rìa hậu môn 3 cm.
+Xét nghiệm cận lâm sàng:
+CT: một nốt phổi phải 1,8 cm, gan hoàn toàn sạch.
+Sinh thiết nốt phổi: ung thư tuyến nguồn gốc ruột.
+? Lời giải thích phù hợp nhất là gì?
 + Tĩnh mạch trực tràng dưới đổ về chủ dưới :: Nên bỏ qua gan. Nên u thấp có thể đi thẳng tới phổi.
 - Nốt phổi chắc chắn là lao :: Cần chứng minh, không kết luận ngay.
 - Gan không bao giờ bị di căn từ trực tràng :: Gan vẫn hay gặp nhất chung.
 - U đã đi qua ống ngực vào gan rồi biến mất :: Không đúng cơ chế.
 ! Thấp thì về chủ dưới.
-?E3.4
-Nữ 48 tuổi, polyp trực tràng cách rìa hậu môn 6 cm, cắt trọn qua nội soi. Mô học: ung thư tuyến T1, xâm lấn dưới niêm sâu (Sm3), kém biệt hóa, có xâm lấn bạch huyết. MRI không thấy hạch. Bước tiếp theo?
+?E3.4 CT
+Bệnh nhân nữ, 48 tuổi, tái khám nhận kết quả một polyp trực tràng đã cắt trọn qua nội soi.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Thăm trực tràng: chạm sẹo cắt cách rìa hậu môn 6 cm, mềm.
+Xét nghiệm cận lâm sàng:
+Mô học: ung thư tuyến T1, xâm lấn dưới niêm sâu (Sm3), kém biệt hóa, có xâm lấn bạch huyết.
+MRI chậu: không thấy hạch.
+? Bước tiếp theo phù hợp nhất là gì?
 + Mổ cắt trực tràng với TME :: Nguy cơ hạch ~15–25%, cắt tại chỗ không đủ.
 - Theo dõi nội soi mỗi 5 năm :: Quá nhiều yếu tố xấu.
 - Không làm gì vì đã cắt trọn :: Hạch có thể đã dương.
 - Hóa trị đơn thuần :: Không thay được mổ.
 ! T1 xấu nết: vẫn phải mổ.
-?E4.4
-Nam 58 tuổi, 5 ngày sau cắt trước thấp. Rút ống tiểu: không tiểu được, tồn lưu 700 mL, không đau. Trước mổ tiểu bình thường. Không sốt, bụng mềm. Giải thích và xử trí?
+?E4.4 CD 65
+Bệnh nhân nam, 58 tuổi, không tiểu được sau rút ống tiểu, ngày thứ 5 sau cắt trước thấp.
+Bệnh sử: Không đau, không mót tiểu. Trước mổ tiểu bình thường.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm, cầu bàng quang.
+Xét nghiệm cận lâm sàng:
+Lượng nước tiểu tồn lưu 700 mL; creatinine 0,9 mg/dL.
+? Giải thích và xử trí phù hợp nhất là gì?
 + Tổn thương thần kinh chậu; đặt lại ống tiểu :: Thử lại sau 1–2 tuần, tập đặt ngắt quãng. Biến chứng hay gặp của mổ trực tràng, đa số hồi phục.
 - Phì đại tiền liệt tuyến; cắt đốt nội soi ngay :: Trước mổ tiểu bình thường.
 - Suy thận cấp; lọc máu :: Nước tiểu ứ trong bàng quang.
 - Xì miệng nối; mổ lại :: Không có dấu nhiễm trùng.
 ! Mổ chậu: dây thần kinh tiểu nằm sát bên.
-?E1.5
-Nam 74 tuổi, ung thư trực tràng cao gây thủng, viêm phúc mạc phân 18 giờ, HA 84/50 với noradrenaline, albumin 2,2 g/dL. Trong mổ cắt được khối u. Cách kết thúc phù hợp?
+?E1.5 CT
+Bệnh nhân nam, 74 tuổi, đang được mổ cấp cứu vì ung thư trực tràng cao gây thủng.
+Bệnh sử: Đau bụng 18 giờ, viêm phúc mạc phân. Trong mổ cắt được khối u.
+Tiền sử: Tăng huyết áp.
+Khám: Đang gây mê, mạch 126 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 38,4 độ C với noradrenaline.
+Xét nghiệm cận lâm sàng:
+Albumin 2,2 g/dL; lactate 5 mmol/L.
+? Cách kết thúc cuộc mổ phù hợp nhất là gì?
 + Đóng đầu dưới, đưa đầu trên ra da (Hartmann) :: Sốc, bụng bẩn, suy dinh dưỡng: nối là bục.
 - Nối ngay một thì, không cần hồi tràng ra da :: Nguy cơ xì rất cao.
 - Cắt bụng – tầng sinh môn :: U cao, không cần bỏ cơ thắt.
 - Khâu chỗ thủng, để u lại :: Vẫn rò, còn ung thư.
 ! Bẩn, sốc, đói: đừng nối.
-?E2.5
-Nữ 62 tuổi, u trực tràng 5 cm T3N1, sau hóa xạ và hóa trị đủ: khám không còn sờ thấy, nội soi chỉ còn sẹo trắng, MRI không thấy u. Bà rất sợ mổ. Lựa chọn nào hợp lý nếu có trung tâm chuyên sâu?
+?E2.5 PH
+Bệnh nhân nữ, 62 tuổi, tái khám ung thư trực tràng sau hóa xạ và hóa trị đủ, rất sợ mổ.
+Bệnh sử: Hết đi cầu ra máu. Đang được theo dõi ở trung tâm chuyên sâu, tái khám đều.
+Tiền sử: U trực tràng cách rìa hậu môn 5 cm, T3N1 trước điều trị.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Thăm trực tràng không còn sờ thấy u.
+Xét nghiệm cận lâm sàng:
+Nội soi: chỉ còn sẹo trắng.
+MRI chậu: không thấy u.
+? Lựa chọn phù hợp nhất là gì?
 + Theo dõi sát, u mọc lại thì mổ :: Khám, nội soi, MRI mỗi 3 tháng. "Theo dõi và chờ": mọc lại ~25–30%, đa số vẫn cứu được bằng mổ.
 - Ngưng khám hẳn vì đã khỏi hoàn toàn :: Nguy cơ mọc lại đáng kể, nhất là 2 năm đầu.
 - Bắt buộc mổ Miles ngay :: Không phải lựa chọn duy nhất khi đáp ứng hoàn toàn.
 - Xạ thêm liều gấp đôi :: Độc tính cao, không có cơ sở.
 ! Tan hết thì có thể chờ, nhưng chờ phải nhìn.
-?E3.3T
-TME trong mổ ung thư trực tràng nghĩa là gì?
+?E3.3 CT
+Bệnh nhân nam, 60 tuổi, được giải thích trước mổ ung thư trực tràng giữa, người nhà hỏi "TME" ghi trong hồ sơ là gì.
+Bệnh sử: Đã xong hóa xạ 7 tuần trước.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). U cách rìa hậu môn 8 cm, di động.
+Xét nghiệm cận lâm sàng:
+MRI chậu: u còn trong mạc treo trực tràng, bờ cắt vòng quanh sạch.
+? Cách mổ TME được mô tả phù hợp nhất là gì?
 + Cắt trọn trực tràng cùng mạc treo :: Giảm tái phát tại chỗ từ ~30% còn < 10%.
 - Cắt toàn bộ đại tràng :: Là phẫu thuật khác.
 - Nạo hạch chậu bên hai phía cho mọi người :: Không thuộc định nghĩa TME.
@@ -501,85 +745,159 @@ TME trong mổ ung thư trực tràng nghĩa là gì?
 - Da tím, lạo xạo, sốc: **Fournier**.
 !! Bẫy thi: sờ chưa thấy phập phều vẫn rạch; chờ là lan.
 == Q
-?P3
-Nam 35 tuổi, đau hậu môn liên tục 3 ngày, ngồi không được. Sát rìa hậu môn vị trí 7 giờ có khối 3 cm đỏ, nóng, căng, rất đau, chưa phập phều rõ. 37,8 °C, không bệnh nền. Xử trí đúng?
+?P3 CT
+Bệnh nhân nam, 35 tuổi, đến khám vì đau hậu môn liên tục 3 ngày.
+Bệnh sử: Đau tăng dần, ngồi không được.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 37,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Sát rìa hậu môn vị trí 7 giờ có khối 3 cm đỏ, nóng, căng, rất đau, chưa phập phều rõ.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13 G/L; đường huyết bình thường.
+? Xử trí phù hợp nhất là gì?
 + Rạch dẫn lưu ngay gần rìa hậu môn :: Áp xe quanh hậu môn; dẫn lưu là điều trị, không chờ chín.
 - Kháng sinh uống 7 ngày rồi khám lại :: Mủ kín không tan bằng thuốc, dễ lan.
 - Chườm nóng đến khi vỡ :: Có thể lan hố ngồi trực tràng.
 - Thắt búi trĩ bằng vòng cao su :: Nhầm bệnh.
 ! Có mủ: rạch.
-?P4
-Nam 41 tuổi, đau hậu môn dữ dội 4 ngày, đau tăng khi ho, 38,4 °C. Nhìn ngoài hoàn toàn bình thường. Thăm trực tràng: vùng căng 2 cm, đau chói ở thành sau, trong ống hậu môn. Bạch cầu 16 G/L. Chẩn đoán và nơi xử trí?
+?P4 CD
+Bệnh nhân nam, 41 tuổi, nhập khoa Cấp cứu vì đau hậu môn dữ dội 4 ngày.
+Bệnh sử: Đau tăng khi ho, sốt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 38,4 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Nhìn ngoài hậu môn hoàn toàn bình thường. Thăm trực tràng: vùng căng 2 cm, đau chói ở thành sau, trong ống hậu môn.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 16 G/L.
+? Chẩn đoán và nơi xử trí phù hợp nhất là gì?
 + Áp xe gian cơ thắt; phòng mổ :: Đau nhiều mà da bình thường là dấu điển hình.
 - Nứt hậu môn; bôi nitroglycerin tại nhà :: Nứt không sốt, không có khối căng.
 - Trĩ nội độ I; thuốc bền thành mạch :: Trĩ nội không đau.
 - Đau cơ nâng chức năng; vật lý trị liệu :: Có sốt, bạch cầu cao.
 ! Đau – sốt – da lành lặn: mủ nằm giữa hai cơ.
-?P5
-Nam 58 tuổi, đái tháo đường, HbA1c 12%. Hai ngày đau tầng sinh môn, nay da bìu tím, có bóng nước, ấn lạo xạo, mùi hôi. 39,4 °C, mạch 136, HA 82/48, glucose 512 mg/dL. Điều quyết định sống còn?
+?P5 CT 27
+Bệnh nhân nam, 58 tuổi, nhập khoa Cấp cứu vì đau tầng sinh môn.
+Bệnh sử: Đau 2 ngày, lan nhanh, nay da bìu đổi màu.
+Tiền sử: Đái tháo đường, HbA1c 12%.
+Khám: Lơ mơ, mạch 136 lần/phút, huyết áp 82/48 mmHg, nhiệt độ 39,4 độ C, nhịp thở 28 lần/phút, SpO2 94% (khí trời). Da bìu tím, có bóng nước, ấn lạo xạo, mùi hôi.
+Xét nghiệm cận lâm sàng:
+Glucose 512 mg/dL; bạch cầu 27 G/L; lactate 6 mmol/L.
+? Điều quyết định sống còn phù hợp nhất là gì?
 + Cắt lọc rộng khẩn cấp, hồi sức :: Kháng sinh phổ rộng có clindamycin cùng lúc. Hoại tử Fournier: chậm mỗi giờ tử vong tăng.
 - Kháng sinh 24 giờ rồi đánh giá lại :: Mô chết không có máu mang thuốc tới.
 - CT, MRI đầy đủ rồi hội chẩn sáng mai :: Chẩn đoán lâm sàng đã rõ.
 - Rạch một đường nhỏ dẫn lưu tại giường :: Không đủ, hoại tử lan theo cân mạc.
 ! Tím – bóng nước – lạo xạo: ra phòng mổ.
-?P4
-Nam 44 tuổi, chảy dịch hôi cạnh hậu môn 6 tháng, từng rạch áp xe. Lỗ ngoài ở 5 giờ (tư thế sản khoa), cách rìa 2 cm. Theo quy tắc Goodsall, lỗ trong nhiều khả năng ở đâu?
+?P4 BS
+Bệnh nhân nam, 44 tuổi, đến khám vì chảy dịch hôi cạnh hậu môn 6 tháng.
+Bệnh sử: Dịch rỉ từng đợt, thỉnh thoảng sưng đau.
+Tiền sử: Từng rạch áp-xe quanh hậu môn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Lỗ ngoài ở vị trí 5 giờ (tư thế sản khoa), cách rìa hậu môn 2 cm, ấn ra ít mủ.
+Xét nghiệm cận lâm sàng:
+Công thức máu bình thường.
+? Theo quy tắc Goodsall, vị trí lỗ trong phù hợp nhất là ở đâu?
 + 6 giờ, đường đi cong :: Lỗ ngoài nằm phía sau đường ngang.
 - 5 giờ, đường đi thẳng vào :: Kiểu của lỗ phía trước.
 - 12 giờ :: Đối diện, không theo quy tắc.
 - Đoạn sigma :: Chỉ gặp ở rò ngoài cơ thắt.
 ! Sau thì vòng về 6 giờ.
-?P5
-Nữ 29 tuổi, sinh con lần 2 có rách tầng sinh môn độ 3 cách 1 năm, đôi khi són hơi. Rò xuyên cơ thắt phía trước, qua khoảng 50% cơ thắt ngoài trên MRI. Cách xử trí hợp lý nhất?
+?P5 CT
+Bệnh nhân nữ, 29 tuổi, đến khám vì rò hậu môn, đôi khi són hơi.
+Bệnh sử: Rỉ dịch trước hậu môn 5 tháng.
+Tiền sử: Sinh con lần 2 cách 1 năm, có rách tầng sinh môn độ 3.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Lỗ ngoài phía trước hậu môn, trương lực cơ thắt hơi giảm.
+Xét nghiệm cận lâm sàng:
+MRI chậu: đường rò xuyên cơ thắt phía trước, qua khoảng 50% cơ thắt ngoài.
+? Cách xử trí phù hợp nhất là gì?
 + Đặt seton lỏng, sau đó vạt hoặc LIFT :: Nữ, rò trước, cơ thắt đã yếu: phải giữ cơ.
 - Mở toàn bộ đường rò một thì :: Cắt nửa cơ thắt trước gây són phân.
 - Kháng sinh uống kéo dài đến khi đường rò khô :: Không đóng được đường rò.
 - Hậu môn nhân tạo vĩnh viễn :: Quá mức.
 ! Rò trước ở phụ nữ: thương cơ thắt trước.
-?E1.3T
-Nguồn gốc của đa số áp xe và rò hậu môn là gì?
+?E1.3 CS
+Bệnh nhân nam, 33 tuổi, đến khám vì áp-xe quanh hậu môn tái phát lần thứ hai cùng một chỗ, hỏi vì sao cứ bị lại.
+Bệnh sử: Sưng đau cạnh hậu môn 2 ngày. Lần trước đã rạch, lành rồi thỉnh thoảng rỉ dịch.
+Tiền sử: Không đái tháo đường, không tiêu chảy.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 37,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Khối 2 cm đỏ, đau, cạnh sẹo rạch cũ ở vị trí 7 giờ.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 12 G/L; đường huyết bình thường.
+? Nguồn gốc phù hợp nhất của tình trạng này là gì?
 + Nhiễm trùng tuyến hậu môn :: Thuyết tuyến – khe, khoảng 90%.
 - Búi trĩ bị huyết khối :: Gây đau nhưng không tạo rò.
 - Nứt hậu môn mạn :: Có thể gây áp xe nhỏ, không phải nguồn chính.
 - Nhiễm nấm da quanh hậu môn :: Chỉ ở nông.
 ! Tuyến tắc, mủ tìm đường ra.
-?E2.4
-Nam 62 tuổi, đau vùng chậu và sốt 5 ngày, da quanh hậu môn bình thường. Thăm trực tràng: khối căng rất cao. CT: áp xe trên cơ nâng nối với túi thừa sigma viêm. Bước xử trí hợp lý?
+?E2.4 CT
+Bệnh nhân nam, 62 tuổi, nhập viện vì đau vùng chậu và sốt 5 ngày.
+Bệnh sử: Đau sâu trong chậu, mót rặn.
+Tiền sử: Viêm túi thừa đại tràng.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 122/72 mmHg, nhiệt độ 38,9 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Da quanh hậu môn bình thường. Thăm trực tràng: khối căng ở rất cao.
+Xét nghiệm cận lâm sàng:
+CT chậu: áp-xe trên cơ nâng nối với túi thừa sigma viêm.
+Bạch cầu 19 G/L.
+? Bước xử trí phù hợp nhất là gì?
 + Điều trị nguồn trong bụng, dẫn lưu theo đường lan :: Áp xe trên cơ nâng có thể từ bụng xuống; dẫn lưu sai ngả tạo rò ngoài cơ thắt.
 - Rạch qua hố ngồi trực tràng là đủ, không cần CT :: Có thể tạo rò phức tạp.
 - Kháng sinh uống tại nhà :: Ổ sâu, có nguồn trong bụng.
 - Cắt trĩ :: Không liên quan.
 ! Mủ ở cao: hỏi bụng trước.
-?E3.4
-Nữ 24 tuổi, rò hậu môn ba lỗ ngoài, đã mổ hai lần vẫn tái phát. Có da thừa to tím, tiêu chảy 8 tháng, sụt 6 kg, Hb 9,8 g/dL. Trước khi mổ lần nữa, cần làm gì?
+?E3.4 CL
+Bệnh nhân nữ, 24 tuổi, đến khám để mổ lại rò hậu môn.
+Bệnh sử: Đã mổ hai lần vẫn tái phát. Tiêu chảy 8 tháng, sụt 6 kg.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 37,2 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ba lỗ rò ngoài, da thừa to tím quanh hậu môn.
+Xét nghiệm cận lâm sàng:
+Hb 9,8 g/dL; CRP 42 mg/L.
+? Trước khi mổ lần nữa, việc cần làm phù hợp nhất là gì?
 + Nội soi đại tràng, MRI chậu tìm Crohn :: Nhiều lỗ, tái phát, tiêu chảy, thiếu máu, da thừa tím.
 - Mở hết các đường rò ngay :: Crohn dễ không lành và són phân.
 - Thêm một đợt kháng sinh rồi mổ như cũ :: Không giải quyết bệnh nền.
 - Xét nghiệm đàm tìm lao rồi mổ :: Lao có thể xét, nhưng bệnh cảnh gợi Crohn rõ hơn.
 ! Rò nhiều lỗ + tiêu chảy: tìm Crohn.
-?E4.4
-Nam 50 tuổi, van tim cơ học, áp xe quanh hậu môn 2 cm vừa được rạch dẫn lưu tốt. 37,2 °C, không viêm mô tế bào. Kháng sinh có cần không và vì sao?
+?E4.4 TH
+Bệnh nhân nam, 50 tuổi, vừa được rạch dẫn lưu áp-xe quanh hậu môn 2 cm, người học việc hỏi có cần kháng sinh không.
+Bệnh sử: Đỡ đau hẳn sau rạch, mủ đã ra hết.
+Tiền sử: Van tim cơ học. Đang dùng warfarin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 37,2 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vết rạch sạch, da xung quanh không viêm mô tế bào.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 11 G/L; INR 2,6; đường huyết bình thường.
+? Câu trả lời phù hợp nhất là gì?
 + Có, vì van tim cơ học là nguy cơ viêm nội tâm mạc :: Nhóm được khuyên dùng dù ổ nhỏ, đã dẫn lưu.
 - Không, vì đã rạch là không bao giờ cần :: Đúng cho người khỏe mạnh, không đúng ở đây.
 - Có, vì mọi áp xe hậu môn đều cần 14 ngày :: Không khuyến cáo thường quy.
 - Không, vì kháng sinh làm chậm lành :: Không có cơ sở.
 ! Van tim, đái tháo đường, suy miễn dịch: thêm kháng sinh.
-?E1.5
-Nam 39 tuổi, rò gian cơ thắt thấp, qua dưới 10% cơ thắt trong, lỗ trong thấy rõ ở 6 giờ, cơ thắt bình thường, chưa mổ lần nào. Anh muốn khỏi dứt điểm trong một lần. Lựa chọn tốt nhất?
+?E1.5 CT
+Bệnh nhân nam, 39 tuổi, đến khám vì rò hậu môn, muốn khỏi dứt điểm trong một lần.
+Bệnh sử: Rỉ dịch 4 tháng. Giữ phân tốt.
+Tiền sử: Chưa mổ hậu môn lần nào.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cơ thắt co tốt, lỗ trong thấy rõ ở 6 giờ.
+Xét nghiệm cận lâm sàng:
+MRI chậu: rò gian cơ thắt thấp, qua dưới 10% cơ thắt trong.
+? Lựa chọn phù hợp nhất là gì?
 + Mở và nạo đường rò :: Rò đơn giản: lành > 90%, nguy cơ són thấp.
 - Seton cắt trong 6 tháng :: Đau kéo dài, không cần cho rò thấp.
 - Keo fibrin :: Tỷ lệ thất bại cao hơn nhiều.
 - Cắt trực tràng :: Không có chỉ định.
 ! Rò thấp: mở ra là lành.
-?E2.5
-Nam 46 tuổi, đái tháo đường, áp xe hố ngồi trực tràng hai bên, sưng cả hai mông, 39 °C. Thăm trực tràng: khoang sau hậu môn căng đầy. Cách dẫn lưu đúng?
+?E2.5 CT
+Bệnh nhân nam, 46 tuổi, nhập viện vì sưng đau cả hai mông.
+Bệnh sử: Đau, sốt 4 ngày.
+Tiền sử: Đái tháo đường.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 39 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Hai mông sưng, nóng, đau. Thăm trực tràng: khoang sau hậu môn căng đầy.
+Xét nghiệm cận lâm sàng:
+CT chậu: áp-xe hố ngồi trực tràng hai bên.
+Bạch cầu 21 G/L; glucose 284 mg/dL.
+? Cách dẫn lưu phù hợp nhất là gì?
 + Mở khoang sau hậu môn, rạch thêm hai bên :: Áp xe móng ngựa: ổ gốc ở phía sau, hai bên là nhánh.
 - Rạch một lỗ nhỏ bên phải :: Bỏ sót ổ gốc và bên trái.
 - Chọc hút bằng kim hai bên rồi dùng kháng sinh :: Tái phát cao.
 - Kháng sinh tĩnh mạch đơn thuần :: Ổ lớn ở người đái tháo đường, dễ hoại tử.
 ! Hai bên cùng sưng: gốc ở phía sau.
-?E3.3T
-Loại rò hậu môn hay gặp nhất theo phân loại Parks?
+?E3.3 CD
+Bệnh nhân nam, 37 tuổi, đến khám vì rỉ dịch cạnh hậu môn 3 tháng, chưa có MRI.
+Bệnh sử: Trước đó có một đợt áp-xe sát rìa hậu môn tự vỡ. Giữ phân tốt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Lỗ ngoài cách rìa hậu môn 1 cm, sờ được đường xơ nông chạy thẳng vào ống hậu môn, không chạm vùng cơ thắt ngoài.
+Xét nghiệm cận lâm sàng:
+Công thức máu bình thường.
+? Loại rò theo Parks phù hợp nhất là gì?
 + Gian cơ thắt :: Khoảng 70%, hậu quả của áp xe quanh hậu môn.
 - Xuyên cơ thắt :: Khoảng 23%.
 - Trên cơ thắt :: Khoảng 5%.
@@ -635,85 +953,157 @@ Loại rò hậu môn hay gặp nhất theo phân loại Parks?
 - Xơ gan: coi chừng giãn tĩnh mạch trực tràng.
 !! Bẫy thi: "trĩ nội đau dữ dội" thường là nghẹt, hoặc chẩn đoán sai.
 == Q
-?P3
-Nữ 33 tuổi, đi cầu ra máu đỏ tươi nhỏ giọt cuối bãi 2 tháng, không đau. Táo bón. Khi rặn có khối sa ra, sau đó tự thụt vào. Không sụt cân, Hb 13 g/dL, gia đình không ai ung thư. Phân độ?
+?P3 CD 57
+Bệnh nhân nữ, 33 tuổi, đến khám vì đi cầu ra máu đỏ tươi 2 tháng.
+Bệnh sử: Máu nhỏ giọt cuối bãi, không đau. Táo bón. Khi rặn có khối sa ra, sau đó tự thụt vào. Không sụt cân.
+Tiền sử: Gia đình không ai ung thư.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Thăm trực tràng: không khối u. Khi rặn thấy búi hồng sa ra ở 3 giờ, tự tụt vào.
+Xét nghiệm cận lâm sàng:
+Hb 13 g/dL.
+? Phân độ phù hợp nhất là gì?
 + Trĩ nội độ II :: Sa khi rặn và tự lên.
 - Trĩ nội độ I :: Độ I không sa.
 - Trĩ nội độ III :: Độ III phải dùng tay đẩy.
 - Trĩ ngoại huyết khối :: Có cục tím, đau.
 ! Tự lên là II, tay đẩy là III.
-?P4
-Nam 40 tuổi, trĩ nội độ II, đã ăn nhiều chất xơ 2 tháng vẫn chảy máu mỗi tuần. Không dùng kháng đông, nội soi đại tràng bình thường. Muốn cách hiệu quả, ít nghỉ làm. Lựa chọn?
+?P4 CT 57
+Bệnh nhân nam, 40 tuổi, tái khám trĩ nội độ II, muốn cách điều trị hiệu quả, ít nghỉ làm.
+Bệnh sử: Đã ăn nhiều chất xơ 2 tháng vẫn chảy máu mỗi tuần.
+Tiền sử: Không dùng kháng đông.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Trĩ nội độ II ba búi, không viêm.
+Xét nghiệm cận lâm sàng:
+Hb 13,6 g/dL; nội soi đại tràng bình thường.
+? Lựa chọn phù hợp nhất là gì?
 + Thắt vòng cao su :: Hiệu quả nhất trong các thủ thuật tại phòng khám cho độ I–III.
 - Cắt trĩ Milligan–Morgan ngay :: Đau nhiều, để dành độ III–IV hoặc thất bại.
 - Bôi corticoid suốt 6 tháng :: Mỏng da, nhiễm nấm.
 - Nong hậu môn bằng tay :: Đã bỏ vì gây són.
 ! Độ II không đỡ: vòng cao su.
-?P5
-Nam 45 tuổi, 3 ngày sau thắt 3 búi trĩ. Đau vùng chậu tăng dần, sốt 39,2 °C, không tiểu được từ sáng, mạch 122, HA 96/58. Tầng sinh môn phù nề. Nhận định và xử trí?
+?P5 PH 58
+Bệnh nhân nam, 45 tuổi, nhập khoa Cấp cứu 3 ngày sau thắt vòng cao su 3 búi trĩ.
+Bệnh sử: Đau vùng chậu tăng dần, không tiểu được từ sáng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, vẻ mệt, mạch 122 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39,2 độ C, nhịp thở 24 lần/phút, SpO2 96% (khí trời). Tầng sinh môn phù nề, ấn đau, cầu bàng quang.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 22 G/L; lactate 3,2 mmol/L.
+? Nhận định và xử trí phù hợp nhất là gì?
 + Nhiễm trùng chậu; kháng sinh, CT, thám sát :: Nhập viện, cắt lọc khi cần. Tam chứng đau – sốt – bí tiểu sau thắt vòng, có thể tử vong.
 - Đau thông thường sau thắt; giảm đau và cho về :: Đang có dấu nhiễm trùng huyết.
 - Bí tiểu do lo lắng; đặt ống tiểu rồi về :: Bỏ sót nguyên nhân.
 - Trĩ tái phát; thắt thêm búi :: Làm nặng thêm.
 ! Sau thắt mà bí tiểu và sốt: báo động đỏ.
-?P4
-Nam 28 tuổi, sau nâng tạ hôm qua thấy cục cạnh hậu môn, đau dữ, ngồi không được. Khám: cục tím 1,5 cm dưới đường lược, căng, không sốt. Đã 20 giờ. Xử trí giúp hết đau nhanh nhất?
+?P4 CT
+Bệnh nhân nam, 28 tuổi, đến khám vì đau hậu môn dữ dội.
+Bệnh sử: Sau nâng tạ hôm qua thấy cục cạnh hậu môn, ngồi không được. Đã 20 giờ.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cục tím 1,5 cm dưới đường lược, căng, ấn rất đau, da không loét.
+Xét nghiệm cận lâm sàng:
+Công thức máu bình thường.
+? Xử trí phù hợp nhất để hết đau nhanh là gì?
 + Gây tê, cắt lấy trọn cục máu đông :: Trong 48–72 giờ và đau nhiều: có lợi rõ.
 - Thắt vòng cao su cục tím :: Vùng da có thần kinh, đau dữ dội.
 - Đẩy cục tím vào trong lòng hậu môn :: Trĩ ngoại không đẩy vào được.
 - Kháng sinh 10 ngày :: Không phải áp xe.
 ! Cục tím mới: lấy ra. Cục tím cũ: ngâm ấm.
-?P5
-Nam 54 tuổi, xơ gan Child B, đi cầu ra máu đỏ lượng nhiều. Trực tràng có các tĩnh mạch xanh ngoằn ngoèo chạy từ ống hậu môn lên trên đường lược, ấn xẹp. INR 1,7, tiểu cầu 62 G/L. Đồng nghiệp định cắt trĩ. Ý kiến đúng?
+?P5 AT 57
+Bệnh nhân nam, 54 tuổi, nhập viện vì đi cầu ra máu đỏ lượng nhiều, đồng nghiệp định cắt trĩ.
+Bệnh sử: Đi cầu ra máu 3 lần từ sáng, không đau.
+Tiền sử: Xơ gan Child B.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Vàng mắt nhẹ, báng bụng. Soi hậu môn: tĩnh mạch xanh ngoằn ngoèo chạy từ ống hậu môn lên trên đường lược, ấn xẹp.
+Xét nghiệm cận lâm sàng:
+Hb 8,9 g/dL; INR 1,7; tiểu cầu 62 G/L.
+? Ý kiến phù hợp nhất là gì?
 + Là giãn tĩnh mạch trực tràng, đừng cắt :: Hồi sức, thuốc giảm áp cửa, thắt tại chỗ hoặc can thiệp cửa chủ. Cắt trĩ ở đây có thể chảy máu chết người.
 - Đồng ý cắt trĩ ngay tối nay :: Nhầm bệnh, rối loạn đông máu.
 - Chích xơ mù vào tất cả mạch máu nhìn thấy :: Nguy cơ cao, cần thấy điểm chảy.
 - Cho về, bôi thuốc :: Đang chảy máu nhiều.
 ! Xơ gan chảy máu hậu môn: nghĩ giãn tĩnh mạch.
-?E1.3T
-Vì sao trĩ nội thường không đau?
+?E1.3 CS 57
+Bệnh nhân nam, 42 tuổi, đến khám vì đi cầu ra máu đỏ tươi, lo lắng vì "chảy máu mà không đau chút nào".
+Bệnh sử: Máu nhỏ giọt cuối bãi 1 tháng. Táo bón.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Thăm trực tràng: không khối u. Soi hậu môn: búi trĩ nội 7 giờ, sung huyết, nằm trên đường lược.
+Xét nghiệm cận lâm sàng:
+Hb 14 g/dL; nội soi đại tràng bình thường.
+? Lý do phù hợp nhất giải thích vì sao không đau là gì?
 + Trên đường lược không có thần kinh thân thể :: Dưới đường lược là da, rất nhạy đau.
 - Vì không có mạch máu :: Trĩ chính là đệm mạch.
 - Vì cơ thắt che phủ hoàn toàn :: Không phải lý do.
 - Vì trong búi trĩ luôn có huyết khối làm tê :: Huyết khối gây đau.
 ! Đường lược là ranh giới của đau.
-?E2.4
-Nữ 27 tuổi, thai 34 tuần, trĩ sa đẩy lên được, chảy ít máu, ngứa. Táo bón vì viên sắt. Hb 11,2 g/dL. Thai bình thường. Hướng xử trí?
+?E2.4 PH
+Thai phụ 27 tuổi, thai 34 tuần, đến khám vì trĩ sa.
+Bệnh sử: Búi trĩ sa đẩy lên được, chảy ít máu, ngứa. Táo bón từ khi uống viên sắt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Trĩ nội độ III, không tắc mạch. Tim thai 144 lần/phút, không gò.
+Xét nghiệm cận lâm sàng:
+Hb 11,2 g/dL.
+? Hướng xử trí phù hợp nhất là gì?
 + Chất xơ, ngâm ấm, chờ sau sinh :: Nằm nghiêng trái, uống đủ nước. Đa số giảm sau sinh; tránh thủ thuật khi không cần.
 - Cắt trĩ trước khi sinh :: Chỉ khi nghẹt, hoại tử.
 - Mổ lấy thai vì trĩ :: Trĩ không phải chỉ định.
 - Ngưng viên sắt hoàn toàn đến khi sinh :: Có thể đổi dạng, cách ngày, không bỏ hẳn.
 ! Bầu bí: mềm phân và chờ.
-?E3.4
-Nam 36 tuổi, đau như dao cắt mỗi lần đi cầu, kéo dài 2 giờ sau đó, vệt máu đỏ trên giấy. Khám: vết rách dọc ở 6 giờ, mẩu da thừa bên ngoài, cơ thắt co chặt. Chẩn đoán và điều trị đầu tay?
+?E3.4 CD
+Bệnh nhân nam, 36 tuổi, đến khám vì đau khi đi cầu.
+Bệnh sử: Đau như dao cắt mỗi lần đi cầu, kéo dài 2 giờ sau đó, vệt máu đỏ trên giấy. Táo bón.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Vết rách dọc ở 6 giờ, mẩu da thừa bên ngoài, cơ thắt co chặt.
+Xét nghiệm cận lâm sàng:
+Công thức máu bình thường.
+? Chẩn đoán và điều trị đầu tay phù hợp nhất là gì?
 + Nứt hậu môn; chất xơ và bôi diltiazem :: Có thể bôi nitroglycerin, ngâm ấm. Đau khi và sau khi đi cầu, đường giữa sau.
 - Trĩ nội độ I; thắt vòng cao su :: Trĩ nội không đau kiểu này.
 - Áp xe quanh hậu môn; rạch dẫn lưu dưới gây tê :: Không có khối, không sốt.
 - Rò hậu môn; đặt seton :: Không có lỗ chảy dịch.
 ! Đau như xé khi đi cầu: vết nứt.
-?E4.4
-Nam 38 tuổi, trĩ nội độ II nhiều năm. Gần đây mệt, Hb 8,0 g/dL, ferritin 5 ng/mL. Máu đỏ tươi khoảng một lần mỗi tuần, vài giọt. Bác sĩ định thắt trĩ và cho sắt. Việc còn thiếu?
+?E4.4 CL 7
+Bệnh nhân nam, 38 tuổi, đến khám vì mệt, bác sĩ định thắt trĩ và cho sắt.
+Bệnh sử: Đi cầu ra máu đỏ tươi khoảng một lần mỗi tuần, vài giọt.
+Tiền sử: Trĩ nội độ II nhiều năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Niêm nhạt, bụng mềm. Trĩ nội độ II, không đang chảy máu.
+Xét nghiệm cận lâm sàng:
+Hb 8,0 g/dL; MCV 69 fL; ferritin 5 ng/mL.
+? Việc còn thiếu phù hợp nhất là gì?
 + Nội soi toàn bộ đại tràng :: Vài giọt máu trĩ không giải thích được thiếu máu nặng; trĩ hiếm khi gây thiếu máu.
 - Không thiếu gì, trĩ đủ giải thích :: Dễ bỏ sót ung thư, bệnh viêm ruột.
 - Chọc tủy xương :: Thiếu sắt đã rõ.
 - Chờ 6 tháng dùng sắt rồi tính :: Chậm chẩn đoán.
 ! Trĩ ít khi hút cạn máu.
-?E1.5
-Nam 50 tuổi, ngày thứ 8 sau cắt trĩ, đột ngột đi cầu ra nhiều máu đỏ và cục, choáng. HA 96/60, mạch 116, Hb 9,6 g/dL (trước mổ 14). Không dùng kháng đông. Diễn giải và hướng xử trí?
+?E1.5 PH 57
+Bệnh nhân nam, 50 tuổi, nhập khoa Cấp cứu ngày thứ 8 sau cắt trĩ.
+Bệnh sử: Đột ngột đi cầu ra nhiều máu đỏ và cục, choáng.
+Tiền sử: Không dùng kháng đông.
+Khám: Tỉnh, da xanh, mạch 116 lần/phút, huyết áp 96/60 mmHg, nhiệt độ 36,5 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Hậu môn đang rỉ máu đỏ, có cục máu trong trực tràng.
+Xét nghiệm cận lâm sàng:
+Hb 9,6 g/dL (trước mổ 14); tiểu cầu và INR bình thường.
+? Diễn giải và hướng xử trí phù hợp nhất là gì?
 + Bong vảy sau mổ; hồi sức và khâu cầm máu :: Hay gặp ngày 7–10.
 - Chảy máu bình thường; dặn ăn nhiều rau :: Đã ảnh hưởng huyết động.
 - Ung thư bỏ sót; hẹn soi tháng sau :: Cần cầm máu ngay.
 - Rối loạn đông máu bẩm sinh; truyền yếu tố VIII :: Không có tiền sử; vị trí mổ là nguồn.
 ! Tuần thứ hai sau cắt trĩ: vảy bong, máu ra.
-?E2.5
-Nam 61 tuổi, trĩ hỗn hợp độ IV ba búi, đẩy không lên, rỉ dịch ngày nào cũng phải lót. Đã thắt vòng hai lần thất bại. Đang uống apixaban vì rung nhĩ. Nội soi đại tràng bình thường. Phương án hợp lý?
+?E2.5 PH
+Bệnh nhân nam, 61 tuổi, đến khám vì trĩ sa thường xuyên.
+Bệnh sử: Búi trĩ đẩy không lên, rỉ dịch ngày nào cũng phải lót. Đã thắt vòng hai lần thất bại.
+Tiền sử: Rung nhĩ, đang uống apixaban.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời), mạch không đều. Trĩ hỗn hợp độ IV ba búi, không hoại tử.
+Xét nghiệm cận lâm sàng:
+Hb 12,8 g/dL; eGFR 74; nội soi đại tràng bình thường.
+? Phương án phù hợp nhất là gì?
 + Cắt trĩ, tạm ngưng apixaban trước mổ :: Độ IV, hỗn hợp, thất bại thủ thuật.
 - Thắt vòng lần ba trong khi vẫn uống apixaban :: Dễ chảy máu muộn, không hợp độ IV.
 - Chỉ bôi thuốc suốt đời :: Triệu chứng nặng, có cách trị dứt.
 - Quang đông hồng ngoại :: Dành cho độ I–II.
 ! Độ IV: dao, và sắp lịch thuốc chống đông.
-?E3.3T
-Vị trí ba búi trĩ chính theo tư thế sản khoa?
+?E3.3 BS
+Bệnh nhân nam, 47 tuổi, được soi hậu môn ở tư thế sản khoa vì đi cầu ra máu và sa búi trĩ.
+Bệnh sử: Bác sĩ hướng dẫn học viên ghi vị trí các búi theo mặt đồng hồ, trước khi quyết định thắt vòng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời). Ba búi trĩ nội ở đúng vị trí giải phẫu thường gặp, không khối u.
+Xét nghiệm cận lâm sàng:
+Nội soi đại tràng bình thường.
+? Cách ghi vị trí ba búi phù hợp nhất là gì?
 + 3 giờ, 7 giờ, 11 giờ :: Trái bên, phải sau, phải trước.
 - 12 giờ, 4 giờ, 8 giờ :: Không đúng giải phẫu.
 - 6 giờ, 9 giờ, 12 giờ :: 6 giờ là chỗ hay nứt.

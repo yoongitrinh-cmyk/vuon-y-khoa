@@ -52,92 +52,178 @@
 - Hay để lại **áp xe gan**.
 !! Bẫy thi: người đang sốc thì đặt stent giải áp thôi, đừng cố lấy hết sỏi.
 == Q
-?P3
-Nữ 64 tuổi, đau hạ sườn phải, sốt 38,8 °C lạnh run, vàng da 2 ngày. HA 124/76, mạch 98, tỉnh. Bạch cầu 13 G/L, bilirubin 4,1 (trực tiếp 3,2) mg/dL, ALP 380 U/L, creatinine 0,8, tiểu cầu 220 G/L. Siêu âm: ống mật chủ 12 mm, có sỏi. Chẩn đoán và cách xử trí ban đầu?
+?P3 CD
+Bệnh nhân nữ, 64 tuổi, nhập viện vì đau hạ sườn phải, vàng da 2 ngày.
+Bệnh sử: Đau hạ sườn phải, sốt lạnh run, tiểu sậm.
+Tiền sử: Sỏi túi mật.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 38,8 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Vàng mắt, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13 G/L; bilirubin 4,1 mg/dL (trực tiếp 3,2); ALP 380 U/L; creatinine 0,8 mg/dL; tiểu cầu 220 G/L.
+Siêu âm: ống mật chủ 12 mm, có sỏi.
+? Chẩn đoán và cách xử trí ban đầu phù hợp nhất là gì?
 + Viêm đường mật cấp do sỏi; kháng sinh và ERCP :: Bù dịch, ERCP trong đợt nằm viện. Đủ A + B + C Tokyo; chưa suy cơ quan.
 - Viêm túi mật cấp; cắt túi mật cấp cứu trong đêm :: Có ứ mật và sỏi ống mật chủ.
 - Viêm gan virus cấp; nghỉ ngơi :: Đường mật giãn, ALP cao.
 - Viêm tụy cấp; nhịn ăn :: Không có lipase cao hay đau lan lưng.
 ! Đau – run – vàng: đường mật.
-?P4
-Nam 72 tuổi, viêm đường mật do sỏi. Lơ mơ, HA 78/42, đang noradrenaline sau 2 L dịch, creatinine 2,8 mg/dL, tiểu cầu 74 G/L. Đã cho meropenem 1 giờ trước. ERCP có sẵn. Bước tiếp theo?
+?P4 CT 112
+Bệnh nhân nam, 72 tuổi, nhập khoa Hồi sức vì viêm đường mật do sỏi.
+Bệnh sử: Đau hạ sườn phải, sốt, vàng da 3 ngày. Đã truyền 2 L dịch, dùng noradrenaline, meropenem 1 giờ trước. Bệnh viện làm được ERCP.
+Tiền sử: Tăng huyết áp.
+Khám: Lơ mơ, mạch 124 lần/phút, huyết áp 78/42 mmHg, nhiệt độ 39,4 độ C, nhịp thở 28 lần/phút, SpO2 93% (khí trời). Vàng da đậm, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Creatinine 2,8 mg/dL; tiểu cầu 74 G/L; bilirubin 8,2 mg/dL.
+Siêu âm: ống mật chủ 14 mm có sỏi.
+? Bước tiếp theo phù hợp nhất là gì?
 + ERCP đặt stent giải áp khẩn :: Độ III: dẫn lưu là cứu mạng; thủ thuật càng ngắn càng tốt.
 - Đợi 48–72 giờ xem kháng sinh có hiệu quả :: Chỉ dành cho độ I.
 - Mổ mở lấy hết sỏi và cắt túi mật ngay :: Tử vong cao hơn nhiều so với ERCP.
 - MRCP để đánh giá kỹ sỏi :: Đã rõ chẩn đoán, chậm trễ.
 ! Sốc mật: mở van trước, dọn sỏi sau.
-?P5
-Nữ 58 tuổi, 3 năm trước cắt dạ dày toàn bộ nối Roux-en-Y vì ung thư. Nay sốt lạnh run, vàng da, HA 88/54, đường mật trong gan giãn. ERCP thường quy thử 40 phút không tới được nhú tá. Phương án giải áp phù hợp nhất?
+?P5 CT
+Bệnh nhân nữ, 58 tuổi, nhập viện vì sốt lạnh run và vàng da.
+Bệnh sử: Sốt 2 ngày. ERCP thường quy thử 40 phút không tới được nhú tá.
+Tiền sử: Cắt dạ dày toàn bộ nối Roux-en-Y 3 năm trước vì ung thư.
+Khám: Lừ đừ, mạch 118 lần/phút, huyết áp 88/54 mmHg, nhiệt độ 39,2 độ C, nhịp thở 24 lần/phút, SpO2 95% (khí trời). Vàng da.
+Xét nghiệm cận lâm sàng:
+Bilirubin 7,4 mg/dL; bạch cầu 20 G/L.
+Siêu âm: đường mật trong gan giãn.
+? Phương án giải áp phù hợp nhất là gì?
 + Dẫn lưu mật xuyên gan qua da :: Giải phẫu thay đổi, ERCP thất bại, đang sốc.
 - Thử lại ERCP với ê-kíp khác vào ngày mai :: Đang độ III, không chờ được.
 - Chỉ đổi kháng sinh mạnh hơn :: Mật vẫn tắc.
 - Dẫn lưu túi mật rồi về :: Tắc có thể nằm trên ống túi mật, đường mật trong gan giãn là đích.
 ! ERCP không tới: đi xuyên gan.
-?P4
-Nam 49 tuổi, viêm đường mật độ I do sỏi, dùng ceftriaxone và metronidazole 26 giờ. Vẫn sốt 39 °C, đau tăng, bilirubin từ 3,4 lên 5,6 mg/dL. HA 112/70, tỉnh. Bước tiếp theo?
+?P4 CT
+Bệnh nhân nam, 49 tuổi, còn sốt sau 26 giờ điều trị viêm đường mật độ I do sỏi.
+Bệnh sử: Đau tăng dù dùng ceftriaxone và metronidazole.
+Tiền sử: Sỏi túi mật.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 39 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Vàng mắt rõ hơn, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bilirubin từ 3,4 lên 5,6 mg/dL; bạch cầu 17 G/L.
+? Bước tiếp theo phù hợp nhất là gì?
 + Dẫn lưu đường mật qua ERCP sớm :: Độ I không đáp ứng sau 24 giờ: chuyển sang dẫn lưu.
 - Tiếp tục y như cũ thêm 5 ngày :: Bilirubin và sốt tăng nghĩa là đang xấu đi.
 - Ngưng kháng sinh, cấy lại :: Bỏ điều trị khi đang nhiễm trùng.
 - Chọc hút túi mật chẩn đoán :: Không giải quyết tắc ống mật chủ.
 ! Một ngày không đỡ: khai thông.
-?P5
-Nữ 45 tuổi, sau ERCP lấy sạch sỏi ống mật chủ vì viêm đường mật độ II. Ngày thứ 3 hết sốt, bilirubin giảm, ăn được. Siêu âm còn nhiều sỏi túi mật 5–8 mm. Chị muốn về và "khi nào đau hãy mổ". ASA I. Tư vấn tốt nhất?
+?P5 PB
+Bệnh nhân nữ, 45 tuổi, muốn xuất viện ngày thứ 3 sau ERCP lấy sạch sỏi ống mật chủ, "khi nào đau hãy mổ".
+Bệnh sử: Đã hết sốt, ăn được.
+Tiền sử: Viêm đường mật độ II đợt này. Không bệnh nền (ASA I).
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Hết vàng mắt, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Bilirubin giảm còn 1,4 mg/dL.
+Siêu âm: còn nhiều sỏi túi mật 5–8 mm.
+? Tư vấn phù hợp nhất là gì?
 + Cắt túi mật ngay trong đợt này :: Để lại túi mật có sỏi: tái phát viêm đường mật, viêm tụy, viêm túi mật cao.
 - Uống ursodeoxycholic acid suốt đời :: Không tan được sỏi nhiều, sỏi sắc tố.
 - Về, mổ khi có triệu chứng :: Nguy cơ biến chứng 20–40% trong 1–2 năm.
 - Lặp ERCP mỗi 3 tháng :: Không giải quyết nguồn sỏi.
 ! Lấy sỏi ống rồi, còn cái kho.
-?E1.3T
-Ngũ chứng Reynolds gồm tam chứng Charcot và gì nữa?
+?E1.3 CD
+Bệnh nhân nữ, 69 tuổi, nhập khoa Cấp cứu vì đau hạ sườn phải, sốt lạnh run và vàng da.
+Bệnh sử: Triệu chứng 2 ngày. Bác sĩ trực muốn biết bệnh nhân đã đủ ngũ chứng Reynolds chưa để báo động giải áp khẩn.
+Tiền sử: Sỏi ống mật chủ.
+Khám: Đang được đo lại sinh hiệu và đánh giá tri giác. Nhiệt độ 39,3 độ C, vàng da đậm, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bilirubin 7,8 mg/dL; bạch cầu 21 G/L.
+? Cần có thêm hai dấu nào thì phù hợp nhất với ngũ chứng Reynolds?
 + Tụt huyết áp và lơ mơ :: Dấu viêm đường mật mủ nặng.
 - Ngứa và phân bạc màu :: Dấu ứ mật đơn thuần.
 - Túi mật to và sụt cân :: Gợi ý u đầu tụy (Courvoisier).
 - Ói máu và đau thượng vị :: Gợi chảy máu đường mật.
 ! Charcot thêm hai chữ T.
-?E2.4
-Nam 55 tuổi, sốt lạnh run và vàng da. Bilirubin 5,4 mg/dL. Siêu âm: ống mật chủ 11 mm, không thấy sỏi, túi mật có sỏi. HA 120/74, tỉnh, đã bắt đầu kháng sinh và đỡ sốt. Cần xác định nguyên nhân tắc trước khi can thiệp. Lựa chọn?
+?E2.4 CL
+Bệnh nhân nam, 55 tuổi, nhập viện vì sốt lạnh run và vàng da.
+Bệnh sử: Đã bắt đầu kháng sinh và đỡ sốt. Bác sĩ cần xác định nguyên nhân tắc trước khi can thiệp.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 37,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng mắt, ấn tức hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bilirubin 5,4 mg/dL.
+Siêu âm: ống mật chủ 11 mm, không thấy sỏi; túi mật có sỏi.
+? Lựa chọn phù hợp nhất là gì?
 + MRCP hoặc siêu âm nội soi :: Siêu âm thường bỏ sót khoảng một nửa sỏi ống mật chủ; không xâm lấn, không gây viêm tụy.
 - Chụp đường mật bằng thuốc uống :: Lỗi thời, không dùng khi có vàng da.
 - X-quang bụng đứng :: Đa số sỏi mật không cản quang.
 - Kết luận viêm gan vì không thấy sỏi :: Đường mật giãn là tắc cơ học.
 ! Siêu âm không thấy, chưa chắc không có.
-?E3.4
-Nữ 38 tuổi, quê ăn gỏi cá sống, đau hạ sườn phải, sốt, vàng da nhiều đợt trong 5 năm. Bạch cầu ái toan 14%. CT: đường mật trong gan giãn, nhiều sỏi trong gan hai bên, hẹp ống gan trái. Bệnh cảnh này hay gặp ở Đông Nam Á là gì?
+?E3.4 CD
+Bệnh nhân nữ, 38 tuổi, nhập viện vì đau hạ sườn phải, sốt, vàng da tái phát.
+Bệnh sử: Nhiều đợt tương tự trong 5 năm. Quê ăn gỏi cá sống.
+Tiền sử: Chưa từng mổ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 38,6 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Vàng mắt, gan to đau.
+Xét nghiệm cận lâm sàng:
+Bạch cầu ái toan 14%; bilirubin 4,8 mg/dL.
+CT bụng: đường mật trong gan giãn, nhiều sỏi trong gan hai bên, hẹp ống gan trái.
+? Chẩn đoán phù hợp nhất là gì?
 + Viêm đường mật tái phát do sỏi trong gan :: Liên quan sán lá gan. Sỏi sắc tố nâu, hẹp, ứ mật, nhiễm trùng thành vòng luẩn quẩn; tăng nguy cơ ung thư đường mật.
 - Viêm đường mật nguyên phát mạn (PBC) :: Nữ trung niên, AMA dương, không sỏi trong gan.
 - Hội chứng Mirizzi :: Sỏi cổ túi mật ép ống gan chung.
 - Nang ống mật chủ loại I :: Giãn hình thoi ống mật chủ, thường từ nhỏ.
 ! Sỏi mọc trong gan: chuyện của vùng mình.
-?E4.5
-Nam 66 tuổi, viêm đường mật do sỏi: 39,4 °C, bạch cầu 19 G/L, bilirubin 6,8 mg/dL, HA 118/72, tỉnh, creatinine 1,1, tiểu cầu 180 G/L, INR 1,1. Xếp độ và thời điểm dẫn lưu?
+?E4.5 TL
+Bệnh nhân nam, 66 tuổi, nhập viện vì viêm đường mật do sỏi.
+Bệnh sử: Đau hạ sườn phải, sốt lạnh run 1 ngày.
+Tiền sử: Sỏi ống mật chủ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 39,4 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Vàng da, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 19 G/L; bilirubin 6,8 mg/dL; creatinine 1,1 mg/dL; tiểu cầu 180 G/L; INR 1,1.
+? Xếp độ nặng và thời điểm dẫn lưu phù hợp nhất là gì?
 + Độ II; dẫn lưu trong 24–48 giờ :: Ba tiêu chuẩn vừa: sốt ≥ 39, bạch cầu > 12, bilirubin ≥ 5; chưa suy cơ quan.
 - Độ I; chỉ cần kháng sinh uống 14 ngày :: Có ≥ 2 yếu tố vừa.
 - Độ III; mổ mở ngay :: Không có suy cơ quan.
 - Độ II; hẹn ERCP sau 4 tuần :: Nguy cơ diễn tiến nặng.
 ! Chưa suy tạng nhưng nóng, trắng, vàng nhiều: độ II.
-?E1.4
-Nam 60 tuổi, ngày 14 sau mổ mở ống mật chủ đặt ống Kehr. Mật qua ống giảm dần, hết sốt, phân vàng. Trước khi rút ống cần làm gì?
+?E1.4 CL
+Bệnh nhân nam, 60 tuổi, tái khám ngày 14 sau mổ mở ống mật chủ đặt ống Kehr, muốn rút ống.
+Bệnh sử: Mật qua ống giảm dần, hết sốt, phân vàng.
+Tiền sử: Sỏi ống mật chủ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Hết vàng mắt, chân ống khô.
+Xét nghiệm cận lâm sàng:
+Bilirubin 1,1 mg/dL; bạch cầu 7,8 G/L.
+? Trước khi rút ống, việc cần làm phù hợp nhất là gì?
 + Chụp đường mật qua ống Kehr :: Còn sỏi thì giữ ống để lấy qua đường hầm.
 - Rút ngay vì đã hết sốt :: Có thể còn sỏi, gây rò mật, viêm đường mật.
 - Nội soi dạ dày kiểm tra :: Không đánh giá ống mật chủ.
 - Bơm hơi vào ống xem có đau không :: Nguy hiểm, không có giá trị.
 ! Chụp xong mới rút.
-?E2.5
-Nữ 70 tuổi, đặt stent mật kim loại vì ung thư đường mật 4 tháng trước. Nay sốt 39 °C, lạnh run, bilirubin từ 1,2 lên 9 mg/dL, HA 94/58. CT: stent đầy, đường mật trên stent giãn. Nguyên nhân và hướng xử trí?
+?E2.5 CD
+Bệnh nhân nữ, 70 tuổi, nhập viện vì sốt lạnh run.
+Bệnh sử: Sốt 1 ngày, vàng da trở lại.
+Tiền sử: Đặt stent mật kim loại 4 tháng trước vì ung thư đường mật.
+Khám: Lừ đừ, mạch 114 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 39 độ C, nhịp thở 24 lần/phút, SpO2 95% (khí trời). Vàng da đậm.
+Xét nghiệm cận lâm sàng:
+Bilirubin từ 1,2 lên 9 mg/dL; bạch cầu 19 G/L.
+CT bụng: stent đầy, đường mật trên stent giãn.
+? Nguyên nhân và hướng xử trí phù hợp nhất là gì?
 + Stent tắc gây viêm đường mật; khai thông khẩn :: Kèm kháng sinh và hồi sức. U mọc hoặc bùn mật làm tắc stent.
 - Ung thư đã tiến triển thêm; chỉ chăm sóc giảm nhẹ :: Nhiễm trùng do tắc còn chữa được.
 - Viêm gan do hóa trị; ngưng thuốc :: Đường mật giãn, sốt lạnh run.
 - Tán huyết; truyền máu :: Bệnh cảnh tắc và nhiễm trùng.
 ! Có stent mà sốt vàng: stent nghẹt.
-?E3.3
-Nữ 52 tuổi, viêm đường mật do sỏi, chọn kháng sinh kinh nghiệm. Không dị ứng, không nằm viện gần đây. Độ II. Phác đồ nào phủ đúng vi trùng thường gặp?
+?E3.3 TH
+Bệnh nhân nữ, 52 tuổi, nhập viện vì viêm đường mật do sỏi độ II.
+Bệnh sử: Đau hạ sườn phải, sốt lạnh run 1 ngày. Không nằm viện gần đây.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, mạch 106 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 39,2 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Vàng mắt, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 20 G/L; bilirubin 5,6 mg/dL; creatinine 0,9 mg/dL. Đã lấy cấy máu.
+? Kháng sinh kinh nghiệm phù hợp nhất là gì?
 + Piperacillin-tazobactam :: Phủ _E. coli_, _Klebsiella_, _Enterococcus_ và kỵ khí.
 - Vancomycin đơn thuần :: Không phủ Gram âm.
 - Azithromycin đơn thuần :: Không phù hợp vi trùng đường mật.
 - Oxacillin đơn thuần :: Chủ yếu tụ cầu.
 ! Đường mật: Gram âm ruột và bạn kỵ khí.
-?E4.4
-Nam 40 tuổi, viêm đường mật được ERCP lấy sỏi. Bốn giờ sau: đau thượng vị lan lưng dữ dội, ói, lipase 2.400 U/L. Không sốt, bụng mềm, X-quang không có khí tự do. Biến chứng gì và xử trí?
+?E4.4 CD 51
+Bệnh nhân nam, 40 tuổi, đau bụng 4 giờ sau ERCP lấy sỏi vì viêm đường mật.
+Bệnh sử: Đau thượng vị lan lưng dữ dội, ói.
+Tiền sử: Sỏi ống mật chủ.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 37,1 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Bụng mềm, ấn đau thượng vị.
+Xét nghiệm cận lâm sàng:
+Lipase 2.400 U/L; Hb không đổi.
+X quang bụng: không có khí tự do.
+? Biến chứng và xử trí phù hợp nhất là gì?
 + Viêm tụy cấp; Ringer lactate, giảm đau :: Biến chứng hay gặp nhất của ERCP (3–10%).
 - Thủng tá tràng; mổ ngay :: Không khí tự do, bụng mềm; vẫn cần CT nếu nặng lên.
 - Chảy máu sau cắt cơ vòng; truyền máu :: Không có dấu mất máu.
@@ -196,85 +282,168 @@ Nam 40 tuổi, viêm đường mật được ERCP lấy sỏi. Bốn giờ sau:
 - Sỏi không triệu chứng: không mổ thường quy.
 !! Bẫy thi: "chờ 6 tuần cho nguội rồi mổ" là cách cũ, tái phát nhiều.
 == Q
-?P3
-Nữ 44 tuổi, đau hạ sườn phải lan vai phải 14 giờ sau bữa tiệc, ói. 38,2 °C, mạch 96. Đang hít vào thì ngưng vì đau khi ấn dưới sườn phải. Bạch cầu 14 G/L, bilirubin 1,1 mg/dL. Hình ảnh đầu tay?
+?P3 CL
+Bệnh nhân nữ, 44 tuổi, nhập khoa Cấp cứu vì đau hạ sườn phải 14 giờ.
+Bệnh sử: Đau lan vai phải sau bữa tiệc, ói.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 38,2 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Đang hít vào thì ngưng vì đau khi ấn dưới sườn phải. Không vàng mắt.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 14 G/L; bilirubin 1,1 mg/dL.
+? Hình ảnh đầu tay phù hợp nhất là gì?
 + Siêu âm bụng :: Nhạy với sỏi, thấy thành dày, dịch quanh túi mật, làm nhanh.
 - HIDA ngay từ đầu :: Dùng khi siêu âm không kết luận.
 - ERCP :: Dùng để điều trị sỏi ống mật chủ, không có vàng da.
 - X-quang bụng :: Chỉ 10–15% sỏi mật cản quang.
 ! Túi mật: siêu âm đi trước.
-?P4
-Nam 39 tuổi, viêm túi mật cấp do sỏi độ I, đau 30 giờ. Khỏe mạnh, đã nhịn ăn, bù dịch, ceftriaxone và metronidazole, đau giảm. Thời điểm mổ tốt nhất?
+?P4 CT
+Bệnh nhân nam, 39 tuổi, đang nằm viện vì viêm túi mật cấp do sỏi độ I, đau 30 giờ.
+Bệnh sử: Đã nhịn ăn, bù dịch, ceftriaxone và metronidazole, đau giảm.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 37,5 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ấn đau hạ sườn phải, không đề kháng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13 G/L; bilirubin 0,9 mg/dL.
+Siêu âm: sỏi túi mật, thành 5 mm, ống mật chủ 4 mm.
+? Thời điểm mổ phù hợp nhất là khi nào?
 + Cắt túi mật nội soi trong 72 giờ :: Ít biến chứng, ngắn ngày nằm viện, không tăng tổn thương đường mật.
 - Hẹn mổ sau 6–8 tuần :: 20% tái phát trong thời gian chờ.
 - Chỉ kháng sinh, không cần mổ :: Tái phát cao.
 - Mổ mở ngay lập tức không cần hồi sức :: Nội soi là chuẩn, có thời gian chuẩn bị.
 ! Còn phù nề thì dễ bóc.
-?P5
-Nam 81 tuổi, suy tim EF 20%, vừa nhồi máu 3 tuần, viêm túi mật cấp. HA 86/50 với noradrenaline, creatinine 2,4 mg/dL. Siêu âm: túi mật căng 11 cm, thành 7 mm. Đã kháng sinh, bù dịch 12 giờ không khá. Bước kế tiếp?
+?P5 CT
+Bệnh nhân nam, 81 tuổi, đang nằm viện vì viêm túi mật cấp.
+Bệnh sử: Đau hạ sườn phải, sốt 2 ngày. Đã kháng sinh, bù dịch 12 giờ không khá.
+Tiền sử: Suy tim, nhồi máu cơ tim 3 tuần trước.
+Khám: Lừ đừ, mạch 112 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 38,8 độ C, nhịp thở 26 lần/phút, SpO2 93% (khí trời) với noradrenaline. Ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Creatinine 2,4 mg/dL; bạch cầu 22 G/L.
+Siêu âm: túi mật căng 11 cm, thành 7 mm. Siêu âm tim: EF 20%.
+? Bước tiếp theo phù hợp nhất là gì?
 + Dẫn lưu túi mật qua da :: Độ III, không chịu nổi gây mê; giải áp nhanh dưới gây tê.
 - Cắt túi mật nội soi cấp cứu :: Nguy cơ tử vong quá cao lúc này.
 - Tiếp tục kháng sinh thêm 5 ngày :: Đang xấu, cần kiểm soát nguồn.
 - ERCP cắt cơ vòng :: Tắc ở ống túi mật, không ở ống mật chủ.
 ! Yếu quá không mổ được: chọc cho xẹp.
-?P4
-Nữ 50 tuổi, ngày thứ 4 sau cắt túi mật nội soi. Đau hạ sườn phải tăng, sốt 38,3 °C, bilirubin 2,4 mg/dL. CT: tụ dịch dưới gan 8 cm. Chọc ra dịch mật. HIDA: thuốc thoát ở mỏm ống túi mật, vẫn xuống ruột. Xử trí?
+?P4 CT
+Bệnh nhân nữ, 50 tuổi, đau bụng ngày thứ 4 sau cắt túi mật nội soi.
+Bệnh sử: Đau hạ sườn phải tăng, sốt.
+Tiền sử: Sỏi túi mật.
+Khám: Tỉnh, tiếp xúc tốt, mạch 102 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 38,3 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Ấn đau hạ sườn phải, vàng mắt nhẹ.
+Xét nghiệm cận lâm sàng:
+Bilirubin 2,4 mg/dL.
+CT bụng: tụ dịch dưới gan 8 cm, chọc ra dịch mật.
+Xạ hình HIDA: thuốc thoát ở mỏm ống túi mật, vẫn xuống ruột.
+? Xử trí phù hợp nhất là gì?
 + Dẫn lưu ổ dịch và ERCP đặt stent :: Cắt cơ vòng giúp giảm áp. Rò mỏm ống túi mật: giảm áp giúp tự lành.
 - Mổ mở nối ống mật với hỗng tràng ngay :: Để dành cho đứt ống mật chủ.
 - Kháng sinh đơn thuần :: Mật vẫn rỉ.
 - Rút hết dẫn lưu và cho về :: Gây viêm phúc mạc mật.
 ! Rò mỏm: hạ áp bằng stent.
-?P5
-Nam 62 tuổi, nằm ICU ngày 11 vì đa chấn thương, nuôi tĩnh mạch. Sốt 39,1 °C, bạch cầu 22 G/L, men gan tăng nhẹ. Đang thở máy nên không khai đau. Cấy máu, X-quang phổi, catheter đều không gợi ý. Siêu âm: túi mật căng, thành 6 mm, dịch quanh, không sỏi. Nhận định và xử trí?
+?P5 CD 2
+Bệnh nhân nam, 62 tuổi, sốt vào ngày thứ 11 ở khoa Hồi sức vì đa chấn thương.
+Bệnh sử: Đang thở máy nên không khai đau được. Nuôi tĩnh mạch từ đầu.
+Tiền sử: Không bệnh nền.
+Khám: An thần, thở máy, mạch 112 lần/phút, huyết áp 108/62 mmHg, nhiệt độ 39,1 độ C. Bụng hơi chướng, hạ sườn phải căng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 22 G/L; men gan tăng nhẹ.
+Cấy máu, X quang phổi, catheter: không gợi ý nguồn nhiễm.
+Siêu âm: túi mật căng, thành 6 mm, dịch quanh, không sỏi.
+? Nhận định và xử trí phù hợp nhất là gì?
 + Viêm túi mật không do sỏi; dẫn lưu túi mật :: Kháng sinh cùng lúc; cắt túi mật nếu chịu được mổ. ICU, nhịn ăn, tụt áp trước đó; dễ hoại tử, thủng.
 - Không có sỏi nên loại viêm túi mật; tìm nguồn khác :: 5–10% không có sỏi.
 - Viêm gan do nuôi tĩnh mạch; ngưng nuôi :: Không giải thích sốt và thành dày.
 - Theo dõi, siêu âm lại sau 1 tuần :: Tử vong tới 30%.
 ! ICU sốt không rõ: siêu âm túi mật.
-?E1.3T
-Dấu Murphy dương tính khi nào?
+?E1.3 BS
+Bệnh nhân nữ, 41 tuổi, nhập khoa Cấp cứu vì đau hạ sườn phải 10 giờ, bác sĩ khám tìm dấu Murphy.
+Bệnh sử: Đau liên tục sau bữa ăn nhiều mỡ, lan vai phải, buồn nôn.
+Tiền sử: Sỏi túi mật phát hiện 2 năm trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 38 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Không vàng mắt. Bụng mềm, chưa ghi nhận khối.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13,5 G/L; bilirubin 0,8 mg/dL.
+? Phản ứng nào khi khám là phù hợp nhất với dấu Murphy dương tính?
 + Đang hít vào thì ngưng vì đau dưới sườn phải :: Khi tay ấn vào vị trí túi mật. Túi mật viêm chạm ngón tay.
 - Đau hố chậu phải khi tay ấn sâu ở hố chậu trái :: Dấu Rovsing.
 - Đau khi gõ nhẹ góc sườn sống :: Bệnh thận.
 - Đau khi duỗi đùi phải :: Dấu psoas.
 ! Hít vào là khựng.
-?E2.4
-Nữ 35 tuổi, đau hạ sườn phải sau ăn mỡ, kéo dài 2 giờ rồi hết hẳn, 3 lần trong tháng. Không sốt, Murphy âm, bạch cầu 7 G/L, bilirubin và lipase bình thường. Siêu âm: nhiều sỏi túi mật, thành 2 mm. Chẩn đoán và hướng xử trí?
+?E2.4 CD
+Bệnh nhân nữ, 35 tuổi, đến khám vì đau hạ sườn phải tái phát.
+Bệnh sử: Đau sau ăn mỡ, kéo dài 2 giờ rồi hết hẳn, 3 lần trong tháng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm, Murphy âm tính.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 7 G/L; bilirubin và lipase bình thường.
+Siêu âm: nhiều sỏi túi mật, thành 2 mm.
+? Chẩn đoán và hướng xử trí phù hợp nhất là gì?
 + Cơn đau quặn mật; mổ chương trình :: Sỏi có triệu chứng thì nên mổ dù chưa viêm.
 - Viêm túi mật cấp; kháng sinh tĩnh mạch :: Không sốt, đau < 6 giờ, thành mỏng.
 - Sỏi không triệu chứng; không cần làm gì :: Đã có triệu chứng điển hình.
 - Loét tá tràng; soi dạ dày trước :: Bệnh cảnh rõ là quặn mật.
 ! Đau rồi hết hẳn: cơn quặn.
-?E3.4
-Nữ 48 tuổi, đau hạ sườn phải 10 giờ, sốt nhẹ. Siêu âm: thành túi mật 3,5 mm, có một viên sỏi nhỏ, Murphy siêu âm không rõ. Bạch cầu 12 G/L. Bác sĩ chưa dám kết luận. Xét nghiệm nào giúp xác định tắc ống túi mật?
+?E3.4 CL
+Bệnh nhân nữ, 48 tuổi, nhập khoa Cấp cứu vì đau hạ sườn phải 10 giờ, bác sĩ chưa dám kết luận.
+Bệnh sử: Đau liên tục, buồn nôn.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 37,8 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Ấn đau hạ sườn phải, không đề kháng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 12 G/L; bilirubin 0,9 mg/dL.
+Siêu âm: thành túi mật 3,5 mm, một viên sỏi nhỏ, Murphy siêu âm không rõ.
+? Xét nghiệm phù hợp nhất để xác định tắc ống túi mật là gì?
 + Xạ hình HIDA :: Túi mật không hiện sau 4 giờ (hoặc 30 phút sau morphine) là tắc ống túi mật.
 - Nội soi dạ dày :: Không đánh giá túi mật.
 - Đo amylase :: Chỉ gợi viêm tụy.
 - Chụp đại tràng cản quang :: Không liên quan.
 ! Siêu âm lưng chừng: HIDA.
-?E4.5
-Nam 59 tuổi, đái tháo đường, đau hạ sườn phải, 39,3 °C, HA 100/60. CT: khí trong thành và lòng túi mật, dịch quanh. Bạch cầu 24 G/L. Điểm khác so với viêm túi mật thông thường?
+?E4.5 CD
+Bệnh nhân nam, 59 tuổi, nhập khoa Cấp cứu vì đau hạ sườn phải và sốt.
+Bệnh sử: Đau 2 ngày, tăng nhanh từ sáng nay. Chưa làm thủ thuật nội soi nào.
+Tiền sử: Đái tháo đường.
+Khám: Lừ đừ, mạch 118 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 39,3 độ C, nhịp thở 24 lần/phút, SpO2 95% (khí trời). Hạ sườn phải đề kháng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 24 G/L; glucose 342 mg/dL.
+CT bụng: khí trong thành và lòng túi mật, dịch quanh.
+? Nhận định và xử trí phù hợp nhất là gì?
 + Viêm túi mật khí thũng; mổ khẩn :: Kháng sinh phủ kỵ khí như _Clostridium_. Dễ hoại tử, thủng; tử vong cao.
 - Có thể chờ mổ sau 6 tuần :: Nguy cơ thủng rất cao.
 - Khí do vừa nội soi; có thể bỏ qua :: Không có thủ thuật trước đó.
 - Hít oxy và theo dõi :: Không kiểm soát nguồn.
 ! Khí trong thành túi mật: không chờ.
-?E1.4
-Nữ 66 tuổi, đau hạ sườn phải và vàng da. Bilirubin 6,2 mg/dL. MRCP: sỏi 2 cm kẹt ở cổ túi mật ép vào ống gan chung, đường mật phía trên giãn, ống mật chủ dưới bình thường. Tên và điều phải dè chừng khi mổ?
+?E1.4 CD 62
+Bệnh nhân nữ, 66 tuổi, nhập viện vì đau hạ sườn phải và vàng da.
+Bệnh sử: Vàng da 5 ngày, tiểu sậm.
+Tiền sử: Sỏi túi mật nhiều năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 37,4 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng da, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bilirubin 6,2 mg/dL.
+MRCP: sỏi 2 cm kẹt ở cổ túi mật ép vào ống gan chung, đường mật phía trên giãn, ống mật chủ dưới bình thường.
+? Tên bệnh và điều phải dè chừng khi mổ phù hợp nhất là gì?
 + Mirizzi; dễ cắt nhầm ống mật chủ :: Viêm dính làm mất ranh giới; có thể đã rò túi mật – ống mật.
 - Sỏi ống mật chủ; không có gì đặc biệt :: Sỏi nằm trong túi mật, ép từ ngoài.
 - U Klatskin; phải ghép gan :: Có sỏi rõ.
 - Viêm đường mật xơ hóa; dùng corticoid :: Không phù hợp hình ảnh.
 ! Sỏi trong túi mà vàng da: Mirizzi.
-?E2.5
-Nam 52 tuổi đang mổ nội soi viêm túi mật ngày thứ 6. Tam giác gan mật dính cứng, không nhận ra ống túi mật, chảy máu rỉ. Bác sĩ mổ chính chưa đạt được góc nhìn an toàn. Lựa chọn đúng nhất?
+?E2.5 AT
+Bệnh nhân nam, 52 tuổi, đang được mổ nội soi viêm túi mật ngày thứ 6.
+Bệnh sử: Đau hạ sườn phải 6 ngày trước mổ.
+Tiền sử: Không bệnh nền.
+Khám: Đang gây mê, mạch 84 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 37,2 độ C. Tam giác gan mật dính cứng, không nhận ra ống túi mật, chảy máu rỉ. Bác sĩ mổ chính chưa đạt được góc nhìn an toàn.
+Xét nghiệm cận lâm sàng:
+Bilirubin 1,0 mg/dL trước mổ.
+? Lựa chọn phù hợp nhất là gì?
 + Dừng lại, cắt túi mật bán phần hoặc mổ mở :: Gọi người có kinh nghiệm hỗ trợ. Tránh cắt nhầm ống mật chủ, biến chứng để lại suốt đời.
 - Kẹp cắt cấu trúc giống ống túi mật nhất :: Nguyên nhân kinh điển của tổn thương đường mật.
 - Đốt điện mạnh cả vùng :: Gây bỏng đường mật.
 - Rút dụng cụ, cho về khi tỉnh :: Còn nguồn nhiễm, cần dẫn lưu tối thiểu.
 ! Chưa thấy rõ thì chưa cắt.
-?E3.3T
-Người không triệu chứng, siêu âm tình cờ thấy sỏi túi mật 8 mm. Thái độ đúng?
+?E3.3 PB 107
+Bệnh nhân nữ, 43 tuổi, đi khám sức khỏe tình cờ phát hiện sỏi túi mật, hỏi có phải mổ không.
+Bệnh sử: Chưa từng đau bụng.
+Tiền sử: Không đái tháo đường, không bệnh tán huyết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Siêu âm: một viên sỏi túi mật 8 mm, thành 2 mm, ống mật chủ bình thường.
+Men gan, bilirubin bình thường.
+? Hướng xử trí phù hợp nhất là gì?
 + Theo dõi, không cần mổ :: Chỉ khoảng 1–2% mỗi năm có triệu chứng.
 - Cắt túi mật ngay cho mọi người :: Quá mức.
 - Uống thuốc tan sỏi suốt đời :: Không có chỉ định.
@@ -336,85 +505,163 @@ Người không triệu chứng, siêu âm tình cờ thấy sỏi túi mật 8 
 - Đau: phong bế đám rối thân tạng.
 !! Bẫy thi: huyết khối ở nhiều chỗ lạ, tái đi tái lại: Trousseau.
 == Q
-?P3
-Nam 68 tuổi, vàng da tăng dần 4 tuần, ngứa, phân bạc màu, sụt 6 kg, không đau. Sờ được túi mật to, không đau. Bilirubin 14 mg/dL, ALP 620. Siêu âm: đường mật trong và ngoài gan giãn, không sỏi. Bước tiếp theo?
+?P3 CL
+Bệnh nhân nam, 68 tuổi, đến khám vì vàng da tăng dần 4 tuần.
+Bệnh sử: Ngứa, phân bạc màu, sụt 6 kg, không đau.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng da đậm, sờ được túi mật to, không đau.
+Xét nghiệm cận lâm sàng:
+Bilirubin 14 mg/dL; ALP 620 U/L.
+Siêu âm: đường mật trong và ngoài gan giãn, không sỏi.
+? Bước tiếp theo phù hợp nhất là gì?
 + CT bụng cản quang theo protocol tụy :: Courvoisier dương: tìm u quanh bóng Vater và xem mạch máu.
 - Xét nghiệm viêm gan rồi chờ kết quả :: Đường mật giãn là tắc cơ học.
 - ERCP chẩn đoán trước mọi thứ :: Làm viêm, che hình ảnh CT; dành để giải áp.
 - Cắt túi mật nội soi :: Không có sỏi; túi mật to vì tắc bên dưới.
 ! Túi mật to, êm, da vàng: chụp tụy.
-?P4
-Nữ 63 tuổi, u đầu tụy 2,4 cm trên CT, không chạm động mạch, tĩnh mạch mạc treo tràng trên thông, không di căn. CA 19-9 88 U/mL, bilirubin 7 mg/dL, không sốt, ECOG 0. EUS sinh thiết: "không đủ mẫu". Kế hoạch?
+?P4 CT
+Bệnh nhân nữ, 63 tuổi, được hội chẩn vì u đầu tụy, EUS sinh thiết "không đủ mẫu".
+Bệnh sử: Vàng da 3 tuần, không sốt, sinh hoạt bình thường (ECOG 0).
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng da, bụng mềm.
+Xét nghiệm cận lâm sàng:
+CT: u đầu tụy 2,4 cm, không chạm động mạch, tĩnh mạch mạc treo tràng trên thông, không di căn.
+CA 19-9 88 U/mL; bilirubin 7 mg/dL.
+? Kế hoạch phù hợp nhất là gì?
 + Mổ Whipple, không cần sinh thiết lại :: Cũng không cần stent thường quy. Hình ảnh rõ, cắt được; sinh thiết âm không loại trừ.
 - Theo dõi 3 tháng vì sinh thiết chưa thấy ác :: Mất cơ hội chữa khỏi.
 - Đặt stent mật cho mọi người rồi mới mổ :: Tăng nhiễm trùng; chỉ khi có chỉ định.
 - Hóa trị ngay không cần mô học :: Hóa trị thì phải có mô học.
 ! Cắt được thì cắt, thuốc thì cần giấy.
-?P5
-Nam 59 tuổi, u đầu tụy 3,5 cm chạm 120° động mạch mạc treo tràng trên, tĩnh mạch hẹp một đoạn ngắn còn nối lại được. Không di căn. Bilirubin 12 mg/dL. ECOG 1. Chiến lược hợp lý nhất?
+?P5 PH
+Bệnh nhân nam, 59 tuổi, được hội chẩn vì u đầu tụy.
+Bệnh sử: Vàng da 4 tuần, sụt 4 kg, còn tự sinh hoạt (ECOG 1).
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng da, túi mật to.
+Xét nghiệm cận lâm sàng:
+CT: u 3,5 cm chạm 120 độ động mạch mạc treo tràng trên, tĩnh mạch hẹp một đoạn ngắn còn nối lại được, không di căn.
+Bilirubin 12 mg/dL.
+? Chiến lược phù hợp nhất là gì?
 + Lấy mô, hóa trị trước, đánh giá lại để mổ :: Có stent mật trong lúc chờ. Giáp ranh: hóa trị trước tăng tỷ lệ cắt sạch và chọn người hợp mổ.
 - Whipple ngay tuần này :: Dễ còn u ở bờ động mạch.
 - Kết luận không cắt được, chuyển giảm nhẹ :: ≤ 180° còn cơ hội.
 - Xạ trị đơn thuần :: Không đủ, không thay hóa trị.
 ! 180 độ là ranh giới.
-?P4
-Nam 71 tuổi, ngày thứ 4 sau Whipple. Dẫn lưu cạnh miệng nối tụy 180 mL/ngày, màu nâu xám. Amylase dịch 8.400 U/L, máu 70 U/L. 37,6 °C, HA 126/78, bụng mềm, ăn lỏng được. Đánh giá và xử trí?
+?P4 PH
+Bệnh nhân nam, 71 tuổi, đang nằm viện ngày thứ 4 sau mổ Whipple.
+Bệnh sử: Ăn lỏng được, ít đau. Dẫn lưu cạnh miệng nối tụy ra 180 mL/ngày, màu nâu xám.
+Tiền sử: Ung thư đầu tụy.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 37,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Amylase dịch dẫn lưu 8.400 U/L; amylase máu 70 U/L.
+Bạch cầu 10,8 G/L.
+? Đánh giá và xử trí phù hợp nhất là gì?
 + Rò tụy; giữ dẫn lưu, nuôi dưỡng :: Amylase > 3 lần máu từ ngày 3; ổn định thì đa số tự lành.
 - Mổ lại cắt toàn bộ tụy ngay :: Chỉ khi viêm phúc mạc, chảy máu, sốc.
 - Rút dẫn lưu ngay :: Dịch tụy đọng gây áp xe, chảy máu.
 - Bình thường, không cần gì :: Cần theo dõi giả phình động mạch.
 ! Dịch nhiều amylase: rò tụy, giữ ống.
-?P5
-Nam 66 tuổi, ngày thứ 12 sau Whipple có rò tụy. Sáng nay dẫn lưu ra 40 mL máu đỏ rồi ngưng, HA 122/74, Hb không đổi. Điều dưỡng ghi "chảy máu ít, theo dõi". Bước đúng?
+?P5 AT 6
+Bệnh nhân nam, 66 tuổi, có máu trong ống dẫn lưu ngày thứ 12 sau mổ Whipple, điều dưỡng ghi "chảy máu ít, theo dõi".
+Bệnh sử: Sáng nay dẫn lưu ra 40 mL máu đỏ rồi ngưng.
+Tiền sử: Rò tụy sau mổ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 37,3 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb không đổi, 10,4 g/dL; INR 1,1; tiểu cầu 240 G/L.
+? Bước xử trí phù hợp nhất là gì?
 + CT mạch máu ngay :: "Chảy máu lính canh" báo giả phình động mạch vị tá sắp vỡ.
 - Theo dõi thêm 24 giờ vì đã ngưng :: Lần sau có thể tử vong.
 - Rút dẫn lưu vì cọ gây chảy máu :: Mất đường báo động, còn rò.
 - Truyền tiểu cầu dự phòng :: Không giải quyết tổn thương mạch.
 ! Máu ít mà báo trước: đi chụp mạch.
-?E1.3T
-Trong các ung thư quanh bóng Vater, loại nào có tiên lượng sau mổ tốt nhất?
+?E1.3 TL 62
+Bốn bệnh nhân ung thư quanh bóng Vater đều được mổ Whipple cùng tháng, người nhà hỏi ai có khả năng sống lâu nhất.
+Bệnh sử: Cả bốn vàng da tắc mật trước mổ, hồi phục tốt.
+Tiền sử: Tuổi 58–64, không bệnh nền nặng.
+Khám: Cả bốn có sinh hiệu ổn định, vết mổ lành.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: bờ cắt sạch, chưa di căn hạch. Nơi xuất phát của u ghi trong các lựa chọn dưới đây.
+? Nơi xuất phát nào có tiên lượng sau mổ tốt nhất là phù hợp nhất?
 + Ung thư bóng Vater :: Vàng da sớm nên phát hiện sớm, tỷ lệ cắt được cao.
 - Ung thư đầu tụy :: Xấu nhất.
 - Ung thư đoạn cuối ống mật chủ :: Trung bình.
 - Tất cả như nhau :: Khác nhau rõ.
 ! Bóng báo sớm nên sống lâu.
-?E2.4
-Nữ 57 tuổi, vàng da lúc tăng lúc giảm 2 tháng, thiếu máu thiếu sắt, phân đôi khi như màu bạc. Không đau. CT: ống mật chủ và ống tụy giãn, không thấy khối ở đầu tụy. Bước tiếp theo?
+?E2.4 CL
+Bệnh nhân nữ, 57 tuổi, đến khám vì vàng da lúc tăng lúc giảm 2 tháng.
+Bệnh sử: Phân đôi khi như màu bạc. Không đau.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng mắt, niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Hb 9,2 g/dL; MCV 72 fL; ferritin thấp.
+CT bụng: ống mật chủ và ống tụy giãn, không thấy khối ở đầu tụy.
+? Bước tiếp theo phù hợp nhất là gì?
 + Nội soi và sinh thiết bóng Vater :: Dùng ống soi nhìn nghiêng, kèm siêu âm nội soi. Vàng da dao động, rỉ máu, dấu hai ống: u bóng Vater.
 - Chờ CT thấy khối rồi mới tính tiếp :: U bóng nhỏ khó thấy trên CT.
 - Cắt túi mật :: Không giải thích ống tụy giãn.
 - Điều trị viêm gan :: Có tắc cơ học.
 ! Vàng lên xuống + rỉ máu: soi bóng Vater.
-?E3.4
-Nam 62 tuổi, hút thuốc, 3 tháng nay ba lần viêm tĩnh mạch nông: cẳng chân phải, cánh tay trái, ngực. Sụt 8 kg, đau thượng vị lan lưng, đỡ khi cúi ra trước. HbA1c mới tăng 8,2%. Không vàng da. Nghĩ tới gì?
+?E3.4 CD 52
+Bệnh nhân nam, 62 tuổi, đến khám vì đau thượng vị và viêm tĩnh mạch nông tái phát.
+Bệnh sử: 3 tháng nay ba lần viêm tĩnh mạch nông: cẳng chân phải, cánh tay trái, ngực. Sụt 8 kg, đau thượng vị lan lưng, đỡ khi cúi ra trước.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Không vàng da. Dây cứng đỏ, đau ở cánh tay trái.
+Xét nghiệm cận lâm sàng:
+HbA1c 8,2% (năm ngoái bình thường).
+? Chẩn đoán phù hợp nhất cần nghĩ tới là gì?
 + Ung thư thân hoặc đuôi tụy :: Trousseau, đái tháo đường mới, sụt cân, đau lan lưng; không vàng da vì xa đường mật.
 - Giãn tĩnh mạch chân đơn thuần :: Tái phát ở nhiều chỗ lạ.
 - Bệnh Buerger :: Thiếu máu đầu chi ở người trẻ hút thuốc.
 - Loét dạ dày :: Không giải thích huyết khối, đái tháo đường.
 ! Cục máu đông chạy lung tung: tìm ung thư tụy.
-?E4.5
-Nữ 74 tuổi, ung thư tụy di căn gan, ECOG 3, bilirubin 18 mg/dL, ngứa không ngủ được, đau lan lưng phải dùng morphine liều cao, táo bón nặng, lơ mơ. Kế hoạch giảm nhẹ tốt nhất?
+?E4.5 PH 108
+Bệnh nhân nữ, 74 tuổi, nhập viện vì ngứa không ngủ được và đau lan lưng.
+Bệnh sử: Dùng morphine liều cao, táo bón nặng, lơ mơ. Nằm nhiều (ECOG 3).
+Tiền sử: Ung thư tụy di căn gan.
+Khám: Lơ mơ, mạch 92 lần/phút, huyết áp 108/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 12 lần/phút, SpO2 95% (khí trời). Vàng da đậm, vết gãi khắp người.
+Xét nghiệm cận lâm sàng:
+Bilirubin 18 mg/dL; INR 1,4.
+? Kế hoạch giảm nhẹ phù hợp nhất là gì?
 + Stent mật và phong bế đám rối thân tạng :: Hết ngứa, giảm vàng da; bớt liều opioid và tác dụng phụ.
 - Whipple để hết vàng da :: Đã di căn.
 - Tăng gấp đôi morphine :: Đang lơ mơ vì thuốc.
 - Nối mật ruột bằng mổ mở để hết vàng da :: Nặng nề so với thời gian sống.
 ! Không chữa được vẫn còn rất nhiều việc giúp được.
-?E1.4
-Nam 64 tuổi, 2 tháng sau Whipple. Ăn được nhưng sụt cân, phân bóng mỡ, nổi, hôi, 4 lần/ngày. Không sốt. CT không tái phát. Elastase phân 60 µg/g. Xử trí?
+?E1.4 TH 99
+Bệnh nhân nam, 64 tuổi, tái khám 2 tháng sau mổ Whipple vì sụt cân.
+Bệnh sử: Ăn được nhưng sụt cân, phân bóng mỡ, nổi, hôi, 4 lần/ngày.
+Tiền sử: Ung thư đầu tụy đã mổ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm, gầy.
+Xét nghiệm cận lâm sàng:
+Elastase phân 60 µg/g.
+CT bụng: không tái phát.
+? Xử trí phù hợp nhất là gì?
 + Men tụy uống cùng bữa ăn :: Suy tụy ngoại tiết sau cắt tụy; elastase < 200.
 - Loperamide liều cao :: Không giúp hấp thu mỡ.
 - Kháng sinh 14 ngày :: Chưa có bằng chứng loạn khuẩn.
 - Nhịn ăn, nuôi tĩnh mạch :: Không cần thiết.
 ! Phân mỡ sau Whipple: bù men.
-?E2.5
-Nam 55 tuổi, u đầu tụy cắt được, bilirubin 9 mg/dL. Hôm nay sốt 39 °C lạnh run, HA 98/60, bạch cầu 20 G/L. Lịch Whipple là 2 ngày nữa. Điều chỉnh kế hoạch?
+?E2.5 PH
+Bệnh nhân nam, 55 tuổi, sốt lạnh run 2 ngày trước lịch mổ Whipple.
+Bệnh sử: Vàng da 3 tuần, hôm nay sốt.
+Tiền sử: U đầu tụy cắt được.
+Khám: Lừ đừ, mạch 116 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 39 độ C, nhịp thở 24 lần/phút, SpO2 96% (khí trời). Vàng da, ấn đau hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Bilirubin 9 mg/dL; bạch cầu 20 G/L.
+? Điều chỉnh kế hoạch phù hợp nhất là gì?
 + Hoãn mổ, kháng sinh, stent mật trước :: Viêm đường mật là chỉ định rõ của giải áp trước mổ.
 - Mổ như lịch vì u cắt được :: Mổ lớn trong lúc nhiễm trùng huyết.
 - Hủy hẳn mổ, chuyển giảm nhẹ :: Vẫn còn cơ hội chữa.
 - Chỉ dùng kháng sinh, không cần giải áp :: Mật còn tắc.
 ! Mật nhiễm trùng thì khai thông trước, cắt sau.
-?E3.3T
-CA 19-9 có vai trò gì trong ung thư tụy?
+?E3.3 CL
+Bệnh nhân nam, 67 tuổi, tái khám 1 tháng sau mổ ung thư tụy, bác sĩ cho đo lại CA 19-9 và người nhà hỏi để làm gì.
+Bệnh sử: Ăn được, không vàng da.
+Tiền sử: Ung thư đầu tụy, CA 19-9 trước mổ 420 U/mL.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vết mổ lành.
+Xét nghiệm cận lâm sàng:
+CA 19-9 hiện 28 U/mL; bilirubin 0,8 mg/dL.
+? Vai trò phù hợp nhất của xét nghiệm này là gì?
 + Theo dõi đáp ứng và tái phát :: Tăng giả khi tắc mật, âm tính ở người nhóm máu Lewis âm.
 - Tầm soát cộng đồng hằng năm :: Không đủ đặc hiệu.
 - Thay thế CT trong xếp giai đoạn :: Không cho biết mạch máu.
@@ -476,85 +723,172 @@ CA 19-9 có vai trò gì trong ung thư tụy?
 - Luôn trị virus B.
 !! Bẫy thi: đừng sinh thiết một nốt điển hình ở người xơ gan sắp được ghép.
 == Q
-?P3
-Nam 45 tuổi, viêm gan B mạn, chưa xơ gan, HBV DNA thấp, men gan bình thường. Anh trai mất vì ung thư gan. Anh hỏi có cần theo dõi ung thư gan không. Tư vấn?
+?P3 PB 107
+Bệnh nhân nam, 45 tuổi, đến khám, hỏi có cần theo dõi ung thư gan không.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Viêm gan B mạn, chưa xơ gan. Anh trai mất vì ung thư gan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Gan lách không to.
+Xét nghiệm cận lâm sàng:
+HBV DNA thấp; men gan bình thường.
+Đo độ cứng gan bình thường.
+? Tư vấn phù hợp nhất là gì?
 + Siêu âm bụng ± AFP mỗi 6 tháng :: Nam châu Á > 40 tuổi có viêm gan B, thêm tiền sử gia đình.
 - Không cần vì chưa xơ gan :: Viêm gan B gây ung thư cả khi chưa xơ.
 - CT bụng cản quang mỗi tháng một lần :: Quá mức, nhiều tia xạ.
 - Chỉ khám khi đau bụng :: Khi đau thì đã muộn.
 ! B mạn: hai lần siêu âm mỗi năm.
-?P4
-Nữ 60 tuổi, xơ gan do viêm gan C đã hết virus. Siêu âm: nốt 2,2 cm hạ phân thùy VI. MRI: bắt thuốc mạnh thì động mạch, thải thuốc thì tĩnh mạch, có vỏ. AFP 9 ng/mL. Kết luận?
+?P4 CD
+Bệnh nhân nữ, 60 tuổi, tái khám vì siêu âm tầm soát thấy nốt gan.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Xơ gan do viêm gan C đã hết virus.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Sao mạch ở ngực, lách mấp mé.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nốt 2,2 cm hạ phân thùy VI.
+MRI gan: bắt thuốc mạnh thì động mạch, thải thuốc thì tĩnh mạch, có vỏ.
+AFP 9 ng/mL.
+? Kết luận phù hợp nhất là gì?
 + Đủ để chẩn đoán ung thư gan :: Hình ảnh điển hình ở người xơ gan; AFP bình thường không loại trừ.
 - Lành tính vì AFP bình thường :: 1/3 ung thư gan có AFP bình thường.
 - Bắt buộc sinh thiết trước khi điều trị :: Có nguy cơ gieo u, chảy máu.
 - U máu; theo dõi 1 năm :: U máu bắt thuốc từ rìa và giữ thuốc.
 ! Sáng rồi tối: đủ rồi.
-?P5
-Nam 57 tuổi, xơ gan do virus B, 2 u gan 2,8 cm và 2,1 cm hai thùy. Child B, bilirubin 2,6 mg/dL, tiểu cầu 52 G/L, giãn tĩnh mạch thực quản. Không xâm lấn mạch, không di căn. ECOG 0. Điều trị cho cơ hội sống lâu nhất?
+?P5 PH
+Bệnh nhân nam, 57 tuổi, được hội chẩn điều trị ung thư gan.
+Bệnh sử: Mệt, còn sinh hoạt bình thường (ECOG 0).
+Tiền sử: Xơ gan do virus B, Child B, giãn tĩnh mạch thực quản.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng mắt nhẹ, lách to.
+Xét nghiệm cận lâm sàng:
+MRI gan: 2 u 2,8 cm và 2,1 cm ở hai thùy, không xâm lấn mạch, không di căn.
+Bilirubin 2,6 mg/dL; tiểu cầu 52 G/L.
+? Điều trị phù hợp nhất, cho cơ hội sống lâu nhất là gì?
 + Ghép gan, TACE trong lúc chờ :: Trong Milan; Child B và tăng áp cửa nên cắt gan nguy hiểm.
 - Cắt gan phải mở rộng ngay :: Suy gan sau mổ.
 - Sorafenib :: Dành cho giai đoạn C.
 - Chăm sóc giảm nhẹ :: Còn chữa khỏi được.
 ! Gan yếu, u nhỏ: thay lá gan.
-?P4
-Nam 52 tuổi, viêm gan B, một u 4,5 cm hạ phân thùy V–VI. Child A, bilirubin 0,8, tiểu cầu 190 G/L, không giãn tĩnh mạch, ICG-R15 8%. Thể tích gan còn lại dự kiến 55%. Lựa chọn hợp lý nhất?
+?P4 CT
+Bệnh nhân nam, 52 tuổi, được hội chẩn điều trị ung thư gan.
+Bệnh sử: Tức hạ sườn phải nhẹ.
+Tiền sử: Viêm gan B.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Không vàng mắt, không báng.
+Xét nghiệm cận lâm sàng:
+CT gan: một u 4,5 cm hạ phân thùy V–VI; thể tích gan còn lại dự kiến 55%.
+Child A; bilirubin 0,8 mg/dL; tiểu cầu 190 G/L; ICG-R15 8%.
+Nội soi: không giãn tĩnh mạch.
+? Lựa chọn phù hợp nhất là gì?
 + Cắt gan và kháng virus lâu dài :: Chức năng gan tốt, không tăng áp cửa, một u.
 - TACE lặp lại :: Dành cho giai đoạn vừa hoặc không mổ được.
 - Chỉ theo dõi AFP :: Ung thư đang ở mức chữa khỏi.
 - Hóa trị doxorubicin toàn thân :: Đáp ứng < 10%.
 ! Gan khỏe, u đơn: cắt.
-?P5
-Nam 49 tuổi, xơ gan chưa từng khám, đột ngột đau bụng dữ dội, HA 74/40, mạch 138, bụng chướng. FAST: dịch nhiều. CT nhanh sau hồi sức: u gan 9 cm vỡ, thoát thuốc thì động mạch. Hb 6,2 g/dL, INR 1,6. Sau truyền máu HA 98/60. Bước cầm máu tốt nhất?
+?P5 CT 112
+Bệnh nhân nam, 49 tuổi, nhập khoa Cấp cứu vì đột ngột đau bụng dữ dội.
+Bệnh sử: Đau hạ sườn phải rồi khắp bụng, choáng. Sau truyền máu huyết áp lên 98/60 mmHg.
+Tiền sử: Xơ gan chưa từng khám.
+Khám: Lơ mơ, da xanh, mạch 138 lần/phút, huyết áp 74/40 mmHg, nhiệt độ 36,2 độ C, nhịp thở 28 lần/phút, SpO2 95% (khí trời) lúc mới vào. Bụng chướng.
+Xét nghiệm cận lâm sàng:
+FAST: dịch nhiều.
+CT sau hồi sức: u gan 9 cm vỡ, thoát thuốc thì động mạch.
+Hb 6,2 g/dL; INR 1,6.
+? Bước cầm máu phù hợp nhất là gì?
 + Nút động mạch gan :: Cầm máu 70–90%, ít xâm lấn, giữ gan; cắt gan tính sau.
 - Cắt gan phải ngay :: Tử vong cao khi đang rối loạn đông máu.
 - Chọc dẫn lưu ổ bụng :: Làm mất tác dụng ép, không cầm máu.
 - Ghép gan cấp cứu :: Không khả thi, u ngoài tiêu chuẩn.
 ! U gan vỡ: bít mạch trước.
-?E1.3T
-Tiêu chuẩn Milan để ghép gan do ung thư gan là gì?
+?E1.3 TL
+Bốn bệnh nhân xơ gan có ung thư tế bào gan được trình hội đồng ghép gan theo tiêu chuẩn Milan.
+Bệnh sử: Cả bốn còn tự sinh hoạt, chưa từng điều trị u.
+Tiền sử: Xơ gan Child B do virus B hoặc C.
+Khám: Cả bốn có huyết động ổn định, báng bụng ít.
+Xét nghiệm cận lâm sàng:
+MRI gan và CT ngực: không di căn xa. Số u, kích thước và mạch máu của từng người ghi trong các lựa chọn dưới đây.
+? Người nào đạt tiêu chuẩn Milan phù hợp nhất?
 + Một u ≤ 5 cm, hoặc tối đa 3 u mỗi u ≤ 3 cm :: Không xâm lấn mạch, không di căn. Sống 4–5 năm ~70–75%.
 - Một u ≤ 10 cm, có thể kèm xâm lấn tĩnh mạch cửa :: Tái phát rất cao.
 - Bất kỳ số u nào nếu AFP < 400 :: Không đúng.
 - Chỉ dành cho người không xơ gan :: Ghép chủ yếu cho người xơ gan.
 ! Một năm, ba ba.
-?E2.4
-Nam 63 tuổi, xơ gan Child A, ung thư gan 6 cm kèm huyết khối thân chính tĩnh mạch cửa do u. ECOG 1. Nội soi thực quản không giãn nguy cơ cao. Điều trị phù hợp nhất?
+?E2.4 TH
+Bệnh nhân nam, 63 tuổi, được hội chẩn điều trị ung thư gan.
+Bệnh sử: Mệt nhẹ, còn tự sinh hoạt (ECOG 1).
+Tiền sử: Xơ gan Child A.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Không báng.
+Xét nghiệm cận lâm sàng:
+CT gan: u 6 cm kèm huyết khối thân chính tĩnh mạch cửa do u.
+Nội soi thực quản: không giãn tĩnh mạch nguy cơ cao.
+Bilirubin 1,1 mg/dL; đạm niệu âm tính.
+? Điều trị phù hợp nhất là gì?
 + Atezolizumab và bevacizumab :: BCLC C do xâm lấn mạch lớn.
 - TACE lặp lại mỗi 6 tuần :: Huyết khối thân cửa: dễ hoại tử gan, suy gan.
 - Ghép gan :: Xâm lấn mạch là chống chỉ định.
 - Đốt sóng cao tần :: U 6 cm, xâm lấn mạch.
 ! Tĩnh mạch cửa bị chiếm: chuyển sang thuốc toàn thân.
-?E3.4
-Nữ 31 tuổi, uống thuốc tránh thai 9 năm. Tình cờ thấy khối gan 6,5 cm, bắt thuốc thì động mạch, có vùng chảy máu trong u. Không viêm gan, không xơ, AFP bình thường. Xử trí?
+?E3.4 CT
+Bệnh nhân nữ, 31 tuổi, được phát hiện tình cờ một khối gan.
+Bệnh sử: Không đau. Muốn có thai năm sau.
+Tiền sử: Uống thuốc tránh thai 9 năm. Không viêm gan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+MRI gan: khối 6,5 cm, bắt thuốc thì động mạch, có vùng chảy máu trong u, gan không xơ.
+AFP bình thường.
+? Xử trí phù hợp nhất là gì?
 + Ngưng thuốc tránh thai và cắt u :: U tuyến gan > 5 cm, đã có chảy máu: nguy cơ vỡ, ác hóa.
 - Tiếp tục thuốc, siêu âm mỗi năm :: Estrogen làm u lớn, dễ vỡ.
 - Ghép gan :: U lành, gan bình thường.
 - Diệt virus viêm gan B :: Không nhiễm.
 ! Thuốc tránh thai + khối gan: u tuyến.
-?E4.5
-Nam 58 tuổi, xơ gan rượu Child B ổn định 2 năm. Ba tuần nay báng tăng nhanh, kháng lợi tiểu, bilirubin từ 1,8 lên 4,2 mg/dL. Không uống rượu lại, không nhiễm trùng, không chảy máu. Bước chẩn đoán quan trọng?
+?E4.5 CL 53
+Bệnh nhân nam, 58 tuổi, nhập viện vì báng bụng tăng nhanh 3 tuần.
+Bệnh sử: Báng kháng lợi tiểu. Không uống rượu lại, không chảy máu.
+Tiền sử: Xơ gan rượu Child B, ổn định 2 năm.
+Khám: Tỉnh, mạch 86 lần/phút, huyết áp 108/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Vàng mắt, báng căng, không run vẫy.
+Xét nghiệm cận lâm sàng:
+Bilirubin từ 1,8 lên 4,2 mg/dL.
+Dịch báng: 90 bạch cầu đa nhân/mm3.
+? Bước chẩn đoán phù hợp nhất là gì?
 + CT hoặc MRI gan nhiều thì :: Xơ gan mất bù đột ngột không rõ nguyên nhân: tìm ung thư gan, huyết khối cửa.
 - Tăng lợi tiểu và hẹn 3 tháng :: Bỏ sót u.
 - Soi đại tràng :: Không giải thích diễn tiến.
 - Định lượng vitamin K :: Không tìm được nguyên nhân.
 ! Gan đang yên bỗng sụp: tìm u.
-?E1.4
-Nam 55 tuổi, xơ gan, siêu âm tầm soát thấy nốt 0,7 cm mới xuất hiện. AFP 6 ng/mL. Anh rất lo và xin sinh thiết. Xử trí đúng?
+?E1.4 PB
+Bệnh nhân nam, 55 tuổi, rất lo và xin sinh thiết nốt gan mới phát hiện.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Xơ gan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời). Không vàng mắt.
+Xét nghiệm cận lâm sàng:
+Siêu âm tầm soát: nốt 0,7 cm mới xuất hiện.
+AFP 6 ng/mL.
+? Xử trí phù hợp nhất là gì?
 + Siêu âm lại sau 3 tháng :: < 1 cm thường không phải ung thư và không đọc được trên CT, MRI.
 - Sinh thiết ngay :: Nốt quá nhỏ, dễ âm giả.
 - Cắt gan dự phòng :: Không có chỉ định.
 - Hẹn siêu âm lại sau 2 năm :: Quá thưa ở người nguy cơ cao.
 ! Dưới 1 cm: ba tháng gặp lại.
-?E2.5
-Nam 61 tuổi, viêm gan B chưa điều trị, đã cắt gan 1 u 3 cm, bờ sạch. HBV DNA 2 × 10⁶ IU/mL. ALT 62. Cách giảm nguy cơ tái phát có bằng chứng nhất?
+?E2.5 PB
+Bệnh nhân nam, 61 tuổi, tái khám sau cắt gan vì ung thư gan.
+Bệnh sử: Hồi phục tốt.
+Tiền sử: Viêm gan B chưa điều trị.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời). Vết mổ lành.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: 1 u 3 cm, bờ sạch.
+HBV DNA 2 × 10⁶ IU/mL; ALT 62 U/L; eGFR 88.
+? Cách phù hợp nhất để giảm nguy cơ tái phát là gì?
 + Entecavir hoặc tenofovir lâu dài :: Kèm hình ảnh mỗi 3–6 tháng. Virus còn nhân lên là nguồn của u mới.
 - Không cần thuốc vì u đã cắt :: Tái phát 5 năm tới 70%.
 - Doxorubicin 6 tháng :: Không có lợi ích.
 - Uống lá thuốc bổ gan thay thuốc :: Có thể độc gan, bỏ lỡ điều trị.
 ! Cắt u xong, phải khóa virus.
-?E3.3T
-Hình ảnh điển hình của ung thư tế bào gan trên CT nhiều thì?
+?E3.3 CL
+Bệnh nhân nam, 59 tuổi, được chụp CT gan nhiều thì vì siêu âm thấy khối 3 cm.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Xơ gan do virus B.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Sao mạch ở ngực.
+Xét nghiệm cận lâm sàng:
+AFP 310 ng/mL.
+CT gan nhiều thì: bác sĩ đang so độ đậm của khối với gan xung quanh ở từng thì.
+? Kiểu bắt thuốc nào phù hợp nhất với ung thư tế bào gan?
 + Sáng thì động mạch, tối thì tĩnh mạch :: Vì u được nuôi chủ yếu bằng động mạch gan.
 - Bắt thuốc từ rìa vào và giữ thuốc lâu :: U máu.
 - Không bắt thuốc ở mọi thì :: Nang gan.
@@ -614,85 +948,168 @@ Hình ảnh điển hình của ung thư tế bào gan trên CT nhiều thì?
 - Nang sán: không chọc bừa.
 !! Bẫy thi: phân không có amip không loại được áp xe gan amip.
 == Q
-?P3
-Nam 32 tuổi, sốt 10 ngày, đau hạ sườn phải, ấn kẽ sườn đau. Không vàng da. Hai tháng trước có tiêu nhầy máu. Bạch cầu 15 G/L, ALP tăng nhẹ. Siêu âm: một ổ 6 cm thùy phải sát bao gan. Huyết thanh amip dương. Điều trị đầu tay?
+?P3 TH 2
+Bệnh nhân nam, 32 tuổi, nhập viện vì sốt 10 ngày và đau hạ sườn phải.
+Bệnh sử: 2 tháng trước có tiêu nhầy máu.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 38,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Không vàng da. Gan to, ấn kẽ sườn đau.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 15 G/L; ALP tăng nhẹ.
+Siêu âm: một ổ 6 cm thùy phải sát bao gan.
+Huyết thanh amip dương tính.
+? Điều trị đầu tay phù hợp nhất là gì?
 + Metronidazole rồi paromomycin :: Metronidazole 7–10 ngày. Áp xe amip chưa biến chứng: thuốc là đủ.
 - Mổ dẫn lưu ngay :: Đa số không cần.
 - Vancomycin tĩnh mạch 6 tuần :: Không diệt amip.
 - Cắt gan phải :: Quá mức.
 ! Một ổ, thùy phải, nam trẻ: metronidazole.
-?P4
-Nữ 64 tuổi, đái tháo đường, sốt 39,5 °C 5 ngày, HA 104/62, bạch cầu 23 G/L. CT: ổ 7 cm thùy phải, vách bên trong ít, viền bắt thuốc. Đã cấy máu và cho ceftriaxone, metronidazole. Bước tiếp theo?
+?P4 CT 2
+Bệnh nhân nữ, 64 tuổi, nhập viện vì sốt 5 ngày.
+Bệnh sử: Sốt lạnh run, đau hạ sườn phải. Đã cấy máu và dùng ceftriaxone, metronidazole.
+Tiền sử: Đái tháo đường.
+Khám: Lừ đừ, mạch 112 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 39,5 độ C, nhịp thở 22 lần/phút, SpO2 96% (khí trời). Gan to, đau.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 23 G/L.
+CT bụng: ổ 7 cm thùy phải, ít vách bên trong, viền bắt thuốc.
+? Bước tiếp theo phù hợp nhất là gì?
 + Đặt ống dẫn lưu qua da :: Áp xe vi trùng lớn: cần thoát mủ; ống tốt hơn chọc một lần.
 - Chỉ kháng sinh uống tại nhà :: Ổ 7 cm, đang nhiễm trùng nặng.
 - Đợi 2 tuần xem thuốc có tan mủ :: Nguy cơ vỡ, sốc.
 - Cắt gan phải khẩn :: Chỉ khi thất bại hoặc vỡ.
 ! Mủ nhiều thì phải có ống.
-?P5
-Nam 58 tuổi, đái tháo đường, áp xe gan do _Klebsiella pneumoniae_, đang ceftriaxone, đã dẫn lưu, đỡ sốt. Sáng nay than mắt trái mờ và đau, đỏ. Thị lực còn thấy bóng tay. Ưu tiên lúc này?
+?P5 AT 22
+Bệnh nhân nam, 58 tuổi, than mắt trái mờ và đau từ sáng nay khi đang điều trị áp-xe gan.
+Bệnh sử: Áp-xe gan do Klebsiella pneumoniae, đang dùng ceftriaxone, đã dẫn lưu, đỡ sốt.
+Tiền sử: Đái tháo đường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 37,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mắt trái đỏ, thị lực còn thấy bóng tay.
+Xét nghiệm cận lâm sàng:
+Glucose 212 mg/dL; bạch cầu 13 G/L.
+? Ưu tiên lúc này phù hợp nhất là gì?
 + Khám mắt cấp cứu tìm viêm nội nhãn :: _Klebsiella_ siêu độc lực gieo vào mắt; chậm vài giờ là mù.
 - Nhỏ thuốc viêm kết mạc, hẹn khám lại tuần sau :: Mất thị lực nhanh.
 - Đổi kính vì đường huyết dao động :: Có đau, đỏ, mờ nặng.
 - Rút ống dẫn lưu gan :: Không liên quan.
 ! _Klebsiella_ gan mà mờ mắt: gọi mắt ngay.
-?P4
-Nam 29 tuổi, áp xe gan amip thùy trái 8 cm, đang metronidazole ngày 2. Đột nhiên đau ngực, khó thở, HA 84/60, tĩnh mạch cổ nổi, tiếng tim mờ. Điều gì xảy ra và làm gì?
+?P4 CD 112
+Bệnh nhân nữ, 29 tuổi, đột nhiên đau ngực, khó thở khi đang điều trị áp-xe gan amip.
+Bệnh sử: Dùng metronidazole ngày 2.
+Tiền sử: Áp-xe gan amip thùy trái 8 cm.
+Khám: Bứt rứt, mạch 126 lần/phút, huyết áp 84/60 mmHg, nhiệt độ 38 độ C, nhịp thở 30 lần/phút, SpO2 93% (khí trời). Tĩnh mạch cổ nổi, tiếng tim mờ, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp nhanh xoang, điện thế thấp.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 + Chèn ép tim; chọc màng tim ngay :: Ổ áp xe vỡ vào màng tim. Áp xe thùy trái nằm sát cơ hoành và màng tim.
 - Nhồi máu cơ tim; tiêu sợi huyết :: Người trẻ, có áp xe thùy trái, dấu chèn ép.
 - Dị ứng metronidazole; adrenaline :: Không mề đay, tiếng tim mờ.
 - Thuyên tắc phổi; heparin :: Làm nặng nếu có máu, dịch màng tim.
 ! Thùy trái nằm cạnh trái tim.
-?P5
-Nữ 70 tuổi, áp xe gan nhiều ổ nhỏ hai thùy, sốt lạnh run, vàng da. Bilirubin 7 mg/dL, ALP 900. CT: ống mật chủ 14 mm có sỏi đoạn cuối. HA 100/60. Chỉ đặt một ống dẫn lưu vào ổ lớn nhất 3 cm thì vẫn sốt. Phần điều trị còn thiếu?
+?P5 CT 62
+Bệnh nhân nữ, 70 tuổi, còn sốt sau khi dẫn lưu áp-xe gan.
+Bệnh sử: Sốt lạnh run, vàng da. Đã đặt một ống dẫn lưu vào ổ lớn nhất 3 cm.
+Tiền sử: Sỏi túi mật.
+Khám: Lừ đừ, mạch 108 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 39 độ C, nhịp thở 22 lần/phút, SpO2 96% (khí trời). Vàng da, gan to đau.
+Xét nghiệm cận lâm sàng:
+Bilirubin 7 mg/dL; ALP 900 U/L.
+CT bụng: áp-xe gan nhiều ổ nhỏ hai thùy, ống mật chủ 14 mm có sỏi đoạn cuối.
+? Phần điều trị còn thiếu phù hợp nhất là gì?
 + ERCP giải áp và lấy sỏi mật :: Áp xe đường mật: không thông mật thì ổ mới tiếp tục mọc.
 - Thêm paromomycin :: Dành cho amip.
 - Đặt thêm ống vào mọi ổ nhỏ :: Không khả thi và không chữa gốc.
 - Cắt gan hai bên :: Không thể.
 ! Nhiều ổ + vàng da: gốc ở đường mật.
-?E1.3T
-Đường nhiễm trùng thường gặp nhất hiện nay của áp xe gan vi trùng là gì?
+?E1.3 CS 2
+Bệnh nhân nam, 66 tuổi, nhập viện vì áp-xe gan vi khuẩn, bác sĩ cần tìm đường vào thường gặp nhất trước.
+Bệnh sử: Sốt lạnh run, đau hạ sườn phải 6 ngày.
+Tiền sử: Không đái tháo đường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 39 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Gan to, đau, da bụng bình thường.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 20 G/L; ALP 340 U/L.
+CT bụng: ổ 5 cm thùy phải, viền bắt thuốc.
+? Đường nhiễm khuẩn cần khảo sát trước phù hợp nhất là gì?
 + Đường mật :: Sỏi, hẹp, u, sau can thiệp: 35–40%.
 - Tĩnh mạch cửa do viêm ruột thừa :: Hay gặp trước đây, nay chỉ còn khoảng 2%.
 - Vết thương gan :: Ít gặp.
 - Da quanh rốn :: Hiếm, chủ yếu ở sơ sinh.
 ! Xưa ruột thừa, nay đường mật.
-?E2.4
-Nam 35 tuổi, 3 tháng sau điều trị áp xe gan amip. Hết sốt, lên cân, làm việc bình thường. Siêu âm vẫn thấy ổ 3 cm (ban đầu 7 cm). Bạch cầu bình thường. Anh lo thuốc không hiệu quả. Trả lời?
+?E2.4 GT
+Bệnh nhân nam, 35 tuổi, tái khám, lo thuốc không hiệu quả.
+Bệnh sử: 3 tháng sau điều trị áp-xe gan amip. Hết sốt, lên cân, làm việc bình thường.
+Tiền sử: Đã uống đủ metronidazole và thuốc diệt amip trong lòng ruột.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Gan không to, không đau.
+Xét nghiệm cận lâm sàng:
+Siêu âm: còn ổ 3 cm (ban đầu 7 cm).
+Bạch cầu bình thường.
+? Câu trả lời phù hợp nhất là gì?
 + Đang lành bình thường, chỉ cần theo dõi :: Đánh giá bằng lâm sàng, không bằng kích thước.
 - Phải dùng lại metronidazole 3 tuần :: Không còn dấu hoạt động.
 - Phải mổ nạo ổ còn sót :: Không có chỉ định.
 - Sinh thiết ngay vì nghi ung thư :: Ổ đang nhỏ dần, lâm sàng tốt.
 ! Người khỏe trước, phim sạch sau.
-?E3.4
-Nam 40 tuổi, áp xe gan amip 9 cm thùy phải, metronidazole đủ liều 5 ngày vẫn sốt 39 °C, đau tăng, bạch cầu 21 G/L, vỏ áp xe còn cách bao gan 4 mm. Bước tiếp theo?
+?E3.4 CT
+Bệnh nhân nam, 40 tuổi, còn sốt sau 5 ngày dùng metronidazole đủ liều vì áp-xe gan amip.
+Bệnh sử: Sốt, đau tăng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 39 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Gan to, ấn kẽ sườn rất đau.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 21 G/L.
+Siêu âm: ổ 9 cm thùy phải, vỏ còn cách bao gan 4 mm.
+? Bước tiếp theo phù hợp nhất là gì?
 + Chọc hút qua da, gửi cấy mủ :: Không đỡ sau 3–5 ngày và dọa vỡ.
 - Tăng gấp ba liều metronidazole :: Không hợp lý, thêm độc.
 - Đổi sang albendazole :: Thuốc giun sán, không diệt amip mô.
 - Tiếp tục chờ thêm 2 tuần :: Nguy cơ vỡ.
 ! Năm ngày thuốc không ăn thua: cho kim vào.
-?E4.5
-Nữ 46 tuổi, từng sống ở vùng chăn cừu, tình cờ thấy nang gan 8 cm, trong có nhiều nang con và vách. Không sốt, bạch cầu ái toan 9%. Bác sĩ trẻ chuẩn bị kim chọc hút như áp xe. Điều phải làm trước?
+?E4.5 AT 54
+Bệnh nhân nữ, 46 tuổi, được phát hiện tình cờ nang gan, bác sĩ trẻ chuẩn bị kim chọc hút như áp-xe.
+Bệnh sử: Không sốt, không đau.
+Tiền sử: Từng sống ở vùng chăn cừu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Gan dưới sườn 2 cm, không đau.
+Xét nghiệm cận lâm sàng:
+CT bụng: nang gan 8 cm, trong có nhiều nang con và vách.
+Bạch cầu ái toan 9%.
+? Điều phải làm trước phù hợp nhất là gì?
 + Xét nghiệm _Echinococcus_, uống albendazole trước :: Rò dịch nang gây sốc phản vệ và gieo rắc.
 - Chọc ngay cho kịp lấy cấy :: Nguy hiểm.
 - Dùng metronidazole thử :: Không có tác dụng.
 - Cho về vì chỉ là một nang gan đơn giản :: Nang con, vách không phải nang đơn giản.
 ! Nang trong nang: đừng đâm.
-?E1.4
-Nam 66 tuổi, áp xe gan _Klebsiella_ đã ổn sau 4 tuần. Không sỏi mật, không can thiệp trước đó, đường huyết bình thường. Trước khi kết thúc điều trị, nên làm gì để tìm nguồn?
+?E1.4 CL
+Bệnh nhân nam, 66 tuổi, tái khám sau 4 tuần điều trị áp-xe gan Klebsiella.
+Bệnh sử: Hết sốt, ăn uống tốt. Bác sĩ muốn tìm nguồn trước khi kết thúc điều trị.
+Tiền sử: Không sỏi mật, không can thiệp đường mật trước đó.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Đường huyết bình thường.
+Siêu âm: ổ áp-xe còn 1,5 cm, đường mật bình thường.
+? Việc nên làm phù hợp nhất là gì?
 + Nội soi đại tràng :: Áp xe không rõ nguyên nhân, nhất là _Klebsiella_, liên quan ung thư đại tràng ẩn.
 - Sinh thiết gan phần lành :: Không giúp tìm nguồn.
 - Không cần tìm thêm :: Bỏ sót cơ hội phát hiện ung thư.
 - MRI não thường quy :: Chỉ khi có triệu chứng thần kinh.
 ! Áp xe gan không rõ nguồn: soi ruột già.
-?E2.5
-Nam 60 tuổi, áp xe gan vi trùng 9 cm nhiều vách dày, đã đặt hai ống 5 ngày chỉ ra 20 mL mủ đặc, vẫn sốt, HA 108/64, CT không đổi, một phần áp xe đã vỡ khu trú dưới hoành. Quyết định?
+?E2.5 CT
+Bệnh nhân nam, 60 tuổi, còn sốt sau 5 ngày dẫn lưu áp-xe gan vi khuẩn.
+Bệnh sử: Đã đặt hai ống dẫn lưu, chỉ ra 20 mL mủ đặc.
+Tiền sử: Đái tháo đường.
+Khám: Lừ đừ, mạch 112 lần/phút, huyết áp 108/64 mmHg, nhiệt độ 39 độ C, nhịp thở 22 lần/phút, SpO2 95% (khí trời). Hạ sườn phải đề kháng khu trú.
+Xét nghiệm cận lâm sàng:
+CT bụng: ổ 9 cm nhiều vách dày, không đổi, một phần đã vỡ khu trú dưới hoành.
+Bạch cầu 22 G/L.
+? Quyết định phù hợp nhất là gì?
 + Mổ dẫn lưu, phá vách (nội soi hoặc mở) :: Dẫn lưu qua da thất bại, nhiều vách, vỡ.
 - Rút ống, chỉ uống kháng sinh :: Còn ổ mủ lớn.
 - Thêm metronidazole vì chắc là amip :: Mủ vi trùng, nhiều vách, đã dùng phổ rộng.
 - Đợi đủ 6 tuần rồi đánh giá lại :: Đang thất bại rõ.
 ! Ống không ra mủ: phá vách.
-?E3.3T
-Xét nghiệm nào giúp chẩn đoán áp xe gan amip tốt nhất?
+?E3.3 CL
+Bệnh nhân nam, 30 tuổi, nhập viện vì sốt và đau hạ sườn phải 8 ngày, bác sĩ nghi áp-xe gan amip.
+Bệnh sử: Không tiêu chảy hiện tại.
+Tiền sử: Sống ở vùng dùng nước giếng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 38,6 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Gan to, ấn kẽ sườn đau.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 14 G/L, không tăng ái toan.
+Siêu âm: một ổ 5 cm thùy phải.
+? Xét nghiệm phù hợp nhất để chẩn đoán là gì?
 + Kháng thể trong huyết thanh :: Dương ~95% sau 1–2 tuần.
 - Soi phân tươi tìm amip ba lần :: Phần lớn âm tính lúc đã có áp xe.
 - Cấy máu :: Tìm vi trùng.
@@ -758,92 +1175,181 @@ Xét nghiệm nào giúp chẩn đoán áp xe gan amip tốt nhất?
 - Viêm tụy mạn: men tụy, bỏ rượu thuốc; ống giãn → Puestow.
 !! Bẫy thi: người đang hoại tử vô trùng ngày thứ 5 mà ổn thì không mổ, không kháng sinh.
 == Q
-?P3
-Nữ 48 tuổi, đau thượng vị lan lưng 8 giờ, ói. Lipase 2.100 U/L, ALT 260 U/L, triglyceride 140 mg/dL. Không uống rượu. HA 122/78, mạch 96. Xét nghiệm hình ảnh cần làm ngay hôm nay?
+?P3 CL
+Bệnh nhân nữ, 48 tuổi, nhập viện vì đau thượng vị lan lưng 8 giờ.
+Bệnh sử: Đau dữ dội, ói. Không uống rượu.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 37,3 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Ấn đau thượng vị.
+Xét nghiệm cận lâm sàng:
+Lipase 2.100 U/L; ALT 260 U/L; triglyceride 140 mg/dL.
+? Xét nghiệm hình ảnh cần làm ngay hôm nay phù hợp nhất là gì?
 + Siêu âm bụng tìm sỏi mật :: Đã đủ chẩn đoán; ALT > 150 gợi ý sỏi mật.
 - CT cản quang ngay để tìm hoại tử :: Quá sớm, chỉ khi nghi ngờ hoặc không khá sau 48–72 giờ.
 - ERCP :: Chỉ khi viêm đường mật.
 - MRI não :: Không liên quan.
 ! Viêm tụy vào viện: siêu âm túi mật.
-?P4
-Nam 41 tuổi, viêm tụy cấp do rượu ngày 2. Đau giảm với opioid, không ói, đói bụng. Mạch 88, HA 126/80, SpO2 97%. Lipase vẫn 1.900 U/L. Học viên muốn nhịn ăn đến khi lipase bình thường. Hướng đúng?
+?P4 PH
+Bệnh nhân nam, 41 tuổi, đang nằm viện ngày 2 vì viêm tụy cấp do rượu, học viên muốn nhịn ăn đến khi lipase bình thường.
+Bệnh sử: Đau giảm với opioid, không ói, đói bụng.
+Tiền sử: Uống rượu 10 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 126/80 mmHg, nhiệt độ 37,1 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Bụng mềm, đau nhẹ thượng vị.
+Xét nghiệm cận lâm sàng:
+Lipase vẫn 1.900 U/L; BUN giảm so với hôm qua.
+? Hướng xử trí phù hợp nhất là gì?
 + Cho ăn nhẹ ít béo ngay hôm nay :: Ăn sớm rút ngắn nằm viện, giữ hàng rào ruột; không theo lipase.
 - Nhịn ăn tới khi lipase bình thường :: Quan niệm cũ, tăng nhiễm trùng.
 - Nuôi tĩnh mạch toàn phần :: Nhiều nhiễm trùng hơn.
 - Đặt ống mũi dạ dày hút liên tục :: Chỉ khi ói nhiều, liệt ruột.
 ! Đói thì cho ăn, đừng nhìn lipase.
-?P5
-Nam 55 tuổi, viêm tụy hoại tử ngày 16. Mấy ngày trước khá, nay sốt 39,2 °C, mạch 122, HA 92/56, bạch cầu 24 G/L. CT: vùng hoại tử 12 cm có bóng khí, vách chưa rõ. Kế hoạch đúng nhất?
+?P5 PH
+Bệnh nhân nam, 55 tuổi, sốt lại vào ngày 16 của viêm tụy hoại tử.
+Bệnh sử: Mấy ngày trước khá, nay sốt, mệt.
+Tiền sử: Uống rượu nhiều.
+Khám: Lừ đừ, mạch 122 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 39,2 độ C, nhịp thở 26 lần/phút, SpO2 94% (khí trời). Bụng chướng, ấn đau thượng vị.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 24 G/L.
+CT bụng: vùng hoại tử 12 cm có bóng khí, vách chưa rõ.
+? Kế hoạch phù hợp nhất là gì?
 + Meropenem, dẫn lưu trước, cắt lọc sau :: Hoại tử nhiễm trùng: từng bước giảm tử vong và biến chứng so với mổ mở sớm.
 - Mổ mở cắt lọc toàn bộ mô hoại tử ngay :: Mô chưa phân ranh, chảy máu nhiều.
 - Chờ đủ 4 tuần, không làm gì :: Đang nhiễm trùng huyết.
 - Kháng nấm đơn thuần :: Không phủ vi trùng ruột.
 ! Khí trong hoại tử: thuốc mạnh, ống trước, dao sau.
-?P4
-Nữ 52 tuổi, viêm tụy cấp do sỏi, thể nhẹ. Ngày 4 hết đau, ăn được, bilirubin 0,9 mg/dL. Siêu âm: sỏi túi mật, ống mật chủ 5 mm. Chị muốn về. Bước cần làm trước khi ra viện?
+?P4 PB
+Bệnh nhân nữ, 52 tuổi, muốn xuất viện ngày 4 của viêm tụy cấp do sỏi, thể nhẹ.
+Bệnh sử: Hết đau, ăn được.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bụng mềm, không vàng mắt.
+Xét nghiệm cận lâm sàng:
+Bilirubin 0,9 mg/dL.
+Siêu âm: sỏi túi mật, ống mật chủ 5 mm.
+? Bước cần làm trước khi ra viện phù hợp nhất là gì?
 + Cắt túi mật nội soi :: Chờ sau thì ~20–30% tái phát trong vài tuần đến vài tháng.
 - Hẹn mổ sau 3 tháng :: Tái phát nhiều trong lúc chờ.
 - ERCP cắt cơ vòng thường quy :: Không có viêm đường mật, không tắc.
 - Chỉ dặn ăn nhạt mỡ :: Không ngăn được sỏi rơi.
 ! Nhẹ thì cắt túi mật rồi hãy về.
-?P5
-Nam 38 tuổi, viêm tụy cấp nặng, 80 kg, đã truyền 9 L trong 24 giờ. Nay bụng căng cứng, thở máy áp lực cao dần, nước tiểu 10 mL/giờ, áp lực bàng quang 27 mmHg. Nhận định và xử trí?
+?P5 CT 55
+Bệnh nhân nam, 38 tuổi, bụng căng cứng sau 24 giờ điều trị viêm tụy cấp nặng.
+Bệnh sử: Đã truyền 9 L trong 24 giờ. Nước tiểu còn 10 mL/giờ.
+Tiền sử: Uống rượu.
+Khám: An thần, thở máy áp lực cao dần, mạch 124 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 37,8 độ C. Cân nặng 80 kg. Bụng căng cứng.
+Xét nghiệm cận lâm sàng:
+Áp lực bàng quang 27 mmHg.
+Creatinine 2,6 mg/dL; lactate 3,8 mmol/L.
+? Nhận định và xử trí phù hợp nhất là gì?
 + Chèn ép khoang bụng; giảm áp lực bụng khẩn :: Hút dạ dày, an thần giãn cơ, bớt dịch, dẫn lưu; không đỡ thì mở bụng. > 20 mmHg kèm suy cơ quan mới.
 - Thiếu dịch nặng; truyền nhanh thêm 5 L tinh thể :: Làm áp lực bụng cao hơn.
 - Suy thận do thuốc; đợi lọc máu là đủ :: Nguyên nhân là áp lực bụng.
 - Liệt ruột thông thường; cho uống thuốc xổ :: Bỏ qua cấp cứu.
 ! Bụng căng, thận im, máy thở báo: đo bàng quang.
-?E1.3T
-Để chẩn đoán viêm tụy cấp cần tối thiểu điều gì?
+?E1.3 CD
+Bệnh nhân nam, 45 tuổi, nhập khoa Cấp cứu vì đau thượng vị dữ dội lan lưng 6 giờ, bác sĩ hỏi có cần chờ CT mới được chẩn đoán viêm tụy cấp không.
+Bệnh sử: Đau liên tục, ói, đỡ khi cúi ra trước.
+Tiền sử: Uống rượu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 37,4 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Ấn đau thượng vị, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Lipase gấp 6 lần bình thường.
+Siêu âm: tụy bị hơi che.
+? Tiêu chuẩn chẩn đoán phù hợp nhất để áp dụng là gì?
 + Hai trong ba: đau, men tụy ≥ 3 lần, hình ảnh :: Đủ hai tiêu chuẩn đầu thì chưa cần CT.
 - Bắt buộc có CT hoại tử :: Đa số là thể phù nề.
 - Chỉ cần lipase máu tăng ở bất kỳ mức nào cũng đủ :: Nhiều bệnh khác tăng nhẹ.
 - Cả ba tiêu chuẩn :: Chỉ cần hai.
 ! 2/3 là đủ.
-?E2.4
-Nam 35 tuổi, béo phì, đái tháo đường, đau thượng vị. Huyết thanh đục như sữa. Lipase 900, triglyceride 3.400 mg/dL, glucose 420 mg/dL, Ca 7,4 mg/dL. HA 116/70. Điều trị đặc hiệu cho nguyên nhân?
+?E2.4 TH 98
+Bệnh nhân nam, 35 tuổi, nhập viện vì đau thượng vị.
+Bệnh sử: Đau lan lưng, ói 10 giờ.
+Tiền sử: Béo phì, đái tháo đường, bỏ thuốc.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 37,5 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Ấn đau thượng vị. Huyết thanh đục như sữa.
+Xét nghiệm cận lâm sàng:
+Lipase 900 U/L; triglyceride 3.400 mg/dL; glucose 420 mg/dL; canxi 7,4 mg/dL.
+? Điều trị đặc hiệu cho nguyên nhân phù hợp nhất là gì?
 + Truyền insulin kèm glucose :: Insulin tăng phân hủy triglyceride; đích < 500.
 - Truyền nhũ tương lipid nuôi dưỡng :: Thêm mỡ vào máu.
 - Cắt túi mật ngay :: Không có bằng chứng sỏi.
 - Statin liều cao là đủ :: Tác dụng chậm, yếu trên triglyceride.
 ! Huyết thanh như sữa: insulin.
-?E3.4
-Nữ 70 tuổi, viêm tụy cấp do sỏi 20 giờ, nay sốt 39 °C lạnh run, bilirubin 6,5 mg/dL, HA 94/58. Ống mật chủ 13 mm. Vai trò ERCP lúc này?
+?E3.4 CT
+Bệnh nhân nữ, 70 tuổi, sốt lạnh run 20 giờ sau khi khởi phát viêm tụy cấp do sỏi.
+Bệnh sử: Đau thượng vị lan lưng, vàng da.
+Tiền sử: Sỏi túi mật.
+Khám: Lừ đừ, mạch 118 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 39 độ C, nhịp thở 24 lần/phút, SpO2 95% (khí trời). Vàng mắt, ấn đau hạ sườn phải và thượng vị.
+Xét nghiệm cận lâm sàng:
+Bilirubin 6,5 mg/dL; lipase 1.800 U/L; bạch cầu 21 G/L.
+Siêu âm: ống mật chủ 13 mm.
+? Vai trò của ERCP lúc này phù hợp nhất là gì?
 + Cần làm sớm vì có viêm đường mật :: Đây là chỉ định rõ của ERCP sớm.
 - Chống chỉ định vì ERCP gây viêm tụy :: Lợi ích giải áp lớn hơn nhiều.
 - Để sau 6 tuần :: Đang nhiễm trùng huyết.
 - Chỉ cần kháng sinh :: Mật vẫn tắc.
 ! Tụy viêm + mật nhiễm trùng: ERCP.
-?E4.5
-Nam 50 tuổi, 9 tuần sau viêm tụy cấp. Siêu âm thấy nang giả 7 cm vỏ rõ cạnh dạ dày. Anh ăn uống bình thường, không đau, không sốt, tăng cân lại. Xử trí hợp lý?
+?E4.5 PH 54
+Bệnh nhân nam, 50 tuổi, tái khám 9 tuần sau viêm tụy cấp.
+Bệnh sử: Ăn uống bình thường, không đau, không sốt, tăng cân lại.
+Tiền sử: Đã bỏ rượu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Thượng vị đầy nhẹ, không đau.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nang giả 7 cm vỏ rõ cạnh dạ dày.
+Bạch cầu bình thường.
+? Xử trí phù hợp nhất là gì?
 + Theo dõi bằng hình ảnh :: Quyết định theo triệu chứng, không theo kích thước.
 - Dẫn lưu ngay vì > 6 cm :: Tiêu chuẩn cũ theo kích thước.
 - Cắt đuôi tụy và lách :: Quá mức.
 - Kháng sinh 4 tuần :: Không nhiễm trùng.
 ! Nang to mà êm: để yên.
-?E1.4
-Nam 47 tuổi, uống rượu 20 năm, đau thượng vị lan lưng mỗi tuần, đi cầu phân mỡ, sụt 7 kg. CT: tụy teo, vôi hóa, ống tụy giãn 9 mm có sỏi. Đã bỏ rượu, uống men tụy và giảm đau 6 tháng vẫn đau nhiều. Nội soi lấy sỏi thất bại. Lựa chọn?
+?E1.4 CT 52
+Bệnh nhân nam, 47 tuổi, đến khám vì đau thượng vị lan lưng mỗi tuần.
+Bệnh sử: Đi cầu phân mỡ, sụt 7 kg. Đã bỏ rượu, uống men tụy và giảm đau 6 tháng vẫn đau nhiều. Nội soi lấy sỏi thất bại.
+Tiền sử: Uống rượu 20 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Gầy, ấn đau nhẹ thượng vị.
+Xét nghiệm cận lâm sàng:
+CT bụng: tụy teo, vôi hóa, ống tụy giãn 9 mm có sỏi, không khối u.
+? Lựa chọn phù hợp nhất là gì?
 + Nối ống tụy với hỗng tràng :: Ống giãn > 6 mm, đau không kiểm soát: dẫn lưu giảm đau tốt.
 - Cắt toàn bộ tụy ngay :: Để dành cuối cùng, gây đái tháo đường nặng.
 - Tăng opioid không giới hạn :: Dễ nghiện, không giải quyết tắc.
 - Prednisolone 40 mg/ngày :: Dành cho viêm tụy tự miễn.
 ! Ống tụy to và đau: khai thông.
-?E2.5
-Nam 66 tuổi, vàng da không đau, sụt 4 kg. CT: tụy to lan tỏa như xúc xích, viền giảm đậm độ, ống tụy mảnh, không khối rõ. IgG4 gấp 3 lần. EUS sinh thiết: thâm nhiễm tương bào IgG4, không tế bào ác. Điều trị?
+?E2.5 TH 62
+Bệnh nhân nam, 66 tuổi, đến khám vì vàng da không đau.
+Bệnh sử: Vàng da 3 tuần, sụt 4 kg.
+Tiền sử: Từng viêm tuyến nước bọt hai bên.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vàng da, bụng mềm.
+Xét nghiệm cận lâm sàng:
+CT bụng: tụy to lan tỏa như xúc xích, viền giảm đậm độ, ống tụy mảnh, không khối rõ.
+IgG4 gấp 3 lần.
+EUS sinh thiết: thâm nhiễm tương bào IgG4, không tế bào ác.
+? Điều trị phù hợp nhất là gì?
 + Prednisolone rồi giảm dần :: Viêm tụy tự miễn đáp ứng ngoạn mục trong 2–4 tuần.
 - Whipple ngay :: Tránh mổ khi đã rõ IgG4 và không có tế bào ác.
 - Gemcitabine :: Không phải ung thư.
 - Men tụy đơn thuần :: Không trị viêm.
 ! Tụy xúc xích, IgG4 cao: corticoid.
-?E3.4
-Nam 44 tuổi, viêm tụy mạn, ói máu lượng nhiều. Nội soi: giãn tĩnh mạch phình vị, thực quản bình thường. Gan bình thường, không xơ. Doppler: huyết khối tĩnh mạch lách, tĩnh mạch cửa thông. Điều trị dứt điểm?
+?E3.4 CT 56
+Bệnh nhân nam, 44 tuổi, nhập viện vì ói máu lượng nhiều.
+Bệnh sử: Ói máu đỏ 2 lần. Đã cầm máu tạm bằng nội soi.
+Tiền sử: Viêm tụy mạn.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Lách to, không vàng mắt, không báng.
+Xét nghiệm cận lâm sàng:
+Nội soi: giãn tĩnh mạch phình vị, thực quản bình thường.
+Doppler: huyết khối tĩnh mạch lách, tĩnh mạch cửa thông.
+Gan bình thường, không xơ.
+? Điều trị dứt điểm phù hợp nhất là gì?
 + Cắt lách :: Tăng áp cửa khu trú bên trái do tắc tĩnh mạch lách.
 - TIPS :: Áp lực tĩnh mạch cửa bình thường, không hiệu quả.
 - Ghép gan :: Gan bình thường.
 - Propranolol suốt đời :: Không giải quyết chỗ tắc.
 ! Phình vị giãn đơn độc: tĩnh mạch lách tắc.
-?E4.3T
-Kháng sinh dự phòng trong viêm tụy cấp hoại tử vô trùng nên dùng thế nào?
+?E4.3 TH
+Bệnh nhân nam, 53 tuổi, đang nằm viện ngày 5 vì viêm tụy cấp hoại tử, người nhà xin thêm kháng sinh "cho chắc".
+Bệnh sử: Đau giảm, ăn được ít.
+Tiền sử: Uống rượu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 37,4 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Bụng mềm, đau nhẹ thượng vị.
+Xét nghiệm cận lâm sàng:
+CT bụng: hoại tử 30% tụy, không bóng khí.
+Bạch cầu 11 G/L; procalcitonin 0,2 ng/mL.
+? Cách dùng kháng sinh phù hợp nhất là gì?
 + Không dùng thường quy :: Không giảm nhiễm trùng hoại tử hay tử vong, tăng kháng thuốc và nấm.
 - Dùng cho mọi người trong 14 ngày :: Không còn khuyến cáo.
 - Dùng cho người có lipase trên 1.000 :: Lipase không nói độ nặng.
