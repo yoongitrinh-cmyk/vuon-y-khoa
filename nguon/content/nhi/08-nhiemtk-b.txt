@@ -7,13 +7,13 @@
 - Cơn kéo dài **≥ 5 phút** hoặc nhiều cơn liên tiếp không tỉnh giữa cơn: xử trí như **trạng thái động kinh**.
 | Phút | Việc |
 | 0–5 | Nằm nghiêng, hút đàm, **oxy**, **thử đường huyết**, đường truyền |
-| **5–20 (bước 1)** | **Benzodiazepine**: diazepam 0,2–0,3 mg/kg tĩnh mạch; **chưa có đường truyền**: diazepam hậu môn 0,5 mg/kg, **midazolam** mũi 0,2–0,3 / má 0,3–0,5 mg/kg (tối đa 10 mg). Lặp lại **một lần** |
+| **5–20 (bước 1)** | **Benzodiazepine**: diazepam 0,2–0,3 mg/kg tĩnh mạch (tối đa 5 mg dưới 5 tuổi, 10 mg trên 5 tuổi); **chưa có đường truyền**: diazepam hậu môn 0,5 mg/kg (tối đa 20 mg), **midazolam** mũi 0,2 mg/kg (tối đa 5 mg) / má 0,5 mg/kg (tối đa 10 mg). Lặp lại **một lần** |
 | **20–40 (bước 2)** | **Levetiracetam** 40–60 mg/kg, **fosphenytoin/phenytoin 20 mg/kg**, **valproate** 20–40 mg/kg, hoặc **phenobarbital 15–20 mg/kg** (ưu tiên **sơ sinh**) |
 | **> 40–60 (bước 3)** | **Midazolam truyền**, propofol, thiopental, ketamine – **đặt nội khí quản**, điện não |
 ## Tìm nguyên nhân **sửa được ngay**
-- **Hạ đường huyết** (< 60 mg/dL): dextrose 10% **2–5 mL/kg** (sơ sinh 2 mL/kg).
-- **Hạ natri** (< 120–125 có triệu chứng): **NaCl 3% 3–5 mL/kg**. **Hạ calci**: calci gluconate 10% **0,5–1 mL/kg** (tối đa 20 mL), tiêm chậm 5–10 phút, theo dõi nhịp tim. Hạ magie.
-~~ Hai bài của cùng bộ sách ghi khác nhau. Bài co giật ghi NaCl 3% **3–5 mL/kg** và calci gluconate **1–2 mL/kg**. Bài rối loạn điện giải ghi **2–3 mL/kg** và **0,5 mL/kg**. Nhiều bệnh viện nhi quốc tế bắt đầu bằng mức thấp rồi **lặp lại**: ngưng khi hết giật hoặc natri đã tăng khoảng 5 mmol/L. Đề hỏi bài nào thì theo số của bài đó.
+- **Hạ đường huyết** (< 60 mg/dL): trẻ lớn dextrose 30% **2 mL/kg**, sơ sinh dextrose 10% **2 mL/kg**. Nhiều nơi dùng dextrose 10% 2–5 mL/kg cho mọi tuổi.
+- **Hạ natri** (< 120–125 có triệu chứng): **NaCl 3% 3–4 mL/kg trong 30 phút**. **Hạ calci**: calci gluconate 10% **0,5 mL/kg** (tối đa 20 mL), tiêm chậm 5–10 phút, theo dõi nhịp tim. Hạ magie.
+~~ Các bài của cùng bộ sách ghi khác nhau. NaCl 3%: bài co giật **3–4 mL/kg**, bài rối loạn điện giải **2–3 mL/kg**. Calci gluconate 10%: bài rối loạn điện giải **0,5 mL/kg** khi hạ calci và 0,5–1 mL/kg khi tăng kali, bài ngạt sơ sinh **1–2 mL/kg**. Nhiều bệnh viện nhi quốc tế bắt đầu bằng mức thấp rồi **lặp lại**: ngưng khi hết giật hoặc natri đã tăng khoảng 5 mmol/L. Đề hỏi bài nào thì theo số của bài đó.
 - **< 18 tháng, không rõ nguyên nhân, kháng thuốc**: **pyridoxine (B6) 50–100 mg** tĩnh mạch.
 | Tuổi | Nguyên nhân hay gặp |
 | Sơ sinh | Ngạt, xuất huyết não, hạ đường, hạ calci, nhiễm trùng, chuyển hóa |
@@ -75,7 +75,7 @@ Khám: Đang giật, mạch 142 lần/phút, huyết áp 82/46 mmHg, nhiệt đ�
 Xét nghiệm cận lâm sàng:
 Na 114 mmol/L; đường huyết 90 mg/dL.
 ? Thuốc cắt cơn đúng nguyên nhân, phù hợp nhất là gì?
-+ NaCl 3% 3–5 mL/kg :: Hạ natri do ngộ độc nước. Nhiều nơi bắt đầu 2–3 mL/kg rồi lặp lại.
++ NaCl 3% 3–4 mL/kg :: Hạ natri do ngộ độc nước. Nhiều nơi bắt đầu 2–3 mL/kg rồi lặp lại.
 - Phenobarbital 20 mg/kg :: Không sửa nguyên nhân.
 - Glucose 5% 20 mL/kg :: Hạ natri nặng thêm.
 - Calci gluconate 2 mL/kg :: Calci không được nêu thấp.
@@ -337,7 +337,7 @@ Khám: Tỉnh, mạch 116 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,
 | Levetiracetam | Cáu gắt |
 | Topiramate | Sỏi thận, giảm mồ hôi |
 | Vigabatrin | Thu hẹp thị trường |
-- **Một thuốc, liều thấp tăng dần**. Ngưng sau **≥ 2 năm** hết cơn, giảm từ từ.
+- **Một thuốc, liều thấp tăng dần**. Ngưng khi hết cơn và điện não bình thường **3–5 năm**, giảm từ từ. Nhiều nơi trên thế giới cân nhắc ngưng sớm hơn, sau ít nhất 2 năm hết cơn.
 - **Kháng trị**: thất bại **2 thuốc** đúng, đủ → đánh giá **phẫu thuật, chế độ ăn sinh ceton**.
 ## Sống cùng động kinh
 - Ngủ đủ, không bỏ thuốc; **tắm vòi thay bồn, bơi có người kèm**, không leo cao; đi học bình thường.
@@ -357,7 +357,7 @@ Khám: Tỉnh, mạch 116 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,
 - Trước carbamazepine: thử **HLA-B*15:02**.
 - Valproate tránh < 2 tuổi và bé gái tuổi sinh đẻ.
 - Kháng 2 thuốc: phẫu thuật, ăn sinh ceton.
-- Ngưng sau ≥ 2 năm hết cơn.
+- Ngưng sau 3–5 năm hết cơn, điện não bình thường.
 !! Bẫy thi: "**học kém, hay mơ màng**" nhiều lần/ngày, thở nhanh thì xuất hiện: **cơn vắng**.
 == Q
 ?P3 TH

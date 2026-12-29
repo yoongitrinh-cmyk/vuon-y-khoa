@@ -316,7 +316,7 @@ X quang: có liềm hơi dưới hoành.
 | **Nặng** | Suy tạng **> 48 giờ** hoặc ≥ 2 tạng |
 - Dấu nặng: BUN, Hct tăng, **CRP > 150 lúc 48 giờ**, lactate > 2, **calci giảm**, đường huyết tăng, tràn dịch màng phổi. Cullen, Grey-Turner: xuất huyết.
 ## Điều trị
-- **Dịch**: **Ringer lactate** 10–20 mL/kg khi thiếu, rồi **1,5–2 lần nhu cầu** trong 24–48 giờ đầu; đích **tiểu > 0,5–1 mL/kg/giờ**, tránh quá tải.
+- **Dịch**: **Ringer lactate** 10–20 mL/kg khi thiếu, rồi **1,5–2 lần nhu cầu** trong 24–48 giờ đầu; đích **tiểu > 1 mL/kg/giờ**, tránh quá tải.
 - **Giảm đau**: paracetamol, NSAID (thận tốt), **opioid (morphine, fentanyl) khi cần – được dùng**.
 - **Cho ăn sớm trong 24–48 giờ**, ít béo, bằng miệng hoặc ống; **không cần nhịn kéo dài**. Tĩnh mạch chỉ khi ruột không dùng được.
 - **Không kháng sinh dự phòng**; chỉ khi **hoại tử nhiễm trùng** (thường sau 7–10 ngày: sốt lại, khí trong ổ) → carbapenem.
@@ -465,7 +465,7 @@ Siêu âm: ống mật chủ giãn 28 mm hình thoi.
 - Trẻ nhỏ: sốt không rõ nguyên nhân, biếng ăn. **CRP cao, bạch cầu tăng**, men gan tăng nhẹ.
 - **Siêu âm** là bước đầu; **CT** khi chưa rõ, nhiều ổ, tính dẫn lưu. **Cấy máu trước kháng sinh**.
 ## Điều trị vi khuẩn
-- **Kháng sinh phối hợp**: **ceftriaxone + metronidazole ± vancomycin/oxacillin** (phủ tụ cầu); tổng **4–6 tuần** (tĩnh mạch 2–3 tuần rồi uống).
+- **Kháng sinh phối hợp**: **ceftriaxone + metronidazole ± vancomycin/oxacillin** (phủ tụ cầu); tổng **2–6 tuần** tùy đáp ứng (tĩnh mạch trước, rồi uống).
 - **Chọc hút, dẫn lưu dưới siêu âm**: ổ **> 5 cm**, không đỡ sau **48–72 giờ**, **nguy cơ vỡ** (thùy trái, sát bao gan), cần tìm vi trùng.
 - **Mổ**: vỡ vào phúc mạc, dẫn lưu thất bại, bệnh ngoại khoa kèm.
 - Amip: metronidazole 35–50 mg/kg/ngày × 7–10 ngày + **paromomycin**; chọc khi lớn, thùy trái, không đáp ứng.
@@ -480,7 +480,7 @@ Siêu âm: ống mật chủ giãn 28 mm hình thoi.
 - Trẻ em: **tụ cầu**, Klebsiella, E. coli.
 - Amip: một ổ, mủ sô-cô-la, **metronidazole**.
 - Siêu âm trước, CT sau.
-- Ceftriaxone + metronidazole ± vancomycin, **4–6 tuần**.
+- Ceftriaxone + metronidazole ± vancomycin, **2–6 tuần**.
 - Dẫn lưu: > 5 cm, không đỡ 48–72 giờ.
 - Ái toan cao: **sán lá gan**, triclabendazole.
 - Tái phát, tụ cầu: tìm **CGD**.

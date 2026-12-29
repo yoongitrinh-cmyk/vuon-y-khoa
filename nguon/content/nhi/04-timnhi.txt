@@ -178,14 +178,14 @@ Hb 10,5 g/dL; MCV 66 fL.
 - **Múa vờn**: muộn 1–8 tháng, bé gái, chữ viết xấu đi, dễ khóc cười.
 ## Điều trị
 - **Diệt liên cầu**: **benzathine penicillin G** tiêm bắp một liều – **< 27 kg: 600.000 đơn vị; ≥ 27 kg: 1,2 triệu** (hoặc penicillin V 10 ngày). Dị ứng: macrolide.
-- **Viêm khớp, viêm tim nhẹ**: **aspirin** (hoặc naproxen).
-- **Viêm tim nặng, suy tim**: **prednisone 2 mg/kg/ngày** 2–6 tuần, giảm liều chồng aspirin; điều trị suy tim.
+- **Viêm khớp**: **aspirin 100 mg/kg/ngày** chia 4 lần, 1–2 tuần, rồi giảm dần 2–3 tuần. **Viêm tim nhẹ – vừa**: cùng liều, 2–8 tuần, rồi giảm dần 4–6 tuần.
+- **Viêm tim nặng, suy tim**: **prednisone 2 mg/kg/ngày** (tối đa 30 mg × 4 lần) 2–6 tuần, giảm dần 2–4 tuần, chồng aspirin 75 mg/kg/ngày; điều trị suy tim.
 - Đừng cho aspirin quá sớm khi chưa rõ chẩn đoán: mất dấu khớp di chuyển.
-## Phòng tái phát (thứ phát): tiêm benzathine mỗi **4 tuần** (nguy cơ cao: **3 tuần**)
-| Tình trạng | Thời gian (chọn cái dài hơn) |
+## Phòng tái phát (thứ phát): tiêm benzathine mỗi **4 tuần** (**3 tuần** khi trên 40 kg, hỏng nhiều van, tái phát nhiều lần)
+| Tình trạng | Thời gian |
 | **Không viêm tim** | 5 năm hoặc đến 21 tuổi |
-| **Viêm tim, không di chứng** | 10 năm hoặc đến khoảng 21–25 tuổi |
-| **Di chứng van** | 10 năm hoặc đến **40 tuổi**, có khi suốt đời |
+| **Viêm tim, không di chứng** | Đến **25 tuổi** |
+| **Di chứng van** | Đến **40 tuổi**, có khi suốt đời |
 - **Phòng nguyên phát**: điều trị đúng viêm họng liên cầu trong 9 ngày.
 >> "Thấp **liếm** khớp, **cắn** tim."
 !! Phòng tái phát **quan trọng hơn** chữa một đợt: mỗi đợt tái phát làm van hỏng thêm.
@@ -343,8 +343,8 @@ Siêu âm tim không thay đổi so với trước.
 ## Điều trị
 - **Tìm và chữa nguyên nhân** là quan trọng nhất: đóng lỗ thông, cắt cơn nhịp nhanh, chữa thấp tim.
 | Mục đích | Thuốc |
-| Giảm ứ dịch | **Furosemide** 1–2 mg/kg/lần |
-| Giảm hậu tải, tái cấu trúc | **Ức chế men chuyển** (captopril, enalapril) |
+| Giảm ứ dịch | **Furosemide** tĩnh mạch 0,5–1 mg/kg/lần, 2–3 lần/ngày; uống 2–3 mg/kg/ngày |
+| Giảm hậu tải, tái cấu trúc | **Ức chế men chuyển** (captopril 1–2 mg/kg/ngày, enalapril 0,05–0,5 mg/kg/ngày) |
 | Chống tái cấu trúc | **Spironolactone**; carvedilol khi đã ổn |
 | Tăng co bóp uống | **Digoxin** |
 | Sốc tim | **Dobutamine, milrinone**, dopamine; adrenaline khi thất bại |

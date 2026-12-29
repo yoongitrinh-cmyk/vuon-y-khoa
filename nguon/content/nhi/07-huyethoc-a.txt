@@ -341,9 +341,9 @@ Hb 3,8 g/dL; MCV 54 fL; ferritin 3 µg/L.
 ## Điều trị
 - **Sắt nguyên tố 3–6 mg/kg/ngày**, uống xa bữa ăn, kèm vitamin C; **không uống cùng sữa, trà, calci**. Dặn: **phân đen**, đánh răng tránh xỉn.
 - **Đáp ứng**: hồng cầu lưới tăng từ **72 giờ, đỉnh 7–10 ngày**; Hb tăng **≥ 1 g/dL sau 2–4 tuần**.
-- Dùng tiếp **2–3 tháng sau khi Hb bình thường** để đầy kho.
+- Dùng thêm **1 tháng sau khi công thức máu về bình thường** (hoặc ferritin > 20) để đầy kho; **tổng ít nhất 3 tháng**.
 - Không đáp ứng: **không uống đủ**, sai chẩn đoán (**thalassemia**), còn mất máu, kém hấp thu (celiac, H. pylori), nhiễm trùng.
-- **Sắt tĩnh mạch**: không dung nạp, kém hấp thu, IRIDA. **Truyền máu**: rất nặng, có suy tim.
+- **Sắt tĩnh mạch**: không dung nạp, kém hấp thu, IRIDA. **Truyền máu**: rất nặng (Hb < 5 g/dL), có suy tim; mỗi lần 4–5 mL/kg, chậm dưới 2 mL/kg/giờ.
 ## Phòng ngừa
 - Kẹp rốn muộn. **Đủ tháng bú mẹ: 1 mg/kg/ngày từ 4–6 tháng**. **Sinh non: 2–4 mg/kg/ngày từ 2 tuần – 1 tháng đến 1 tuổi**.
 - Thịt đỏ khi ăn dặm, sữa bò < 500 mL sau 1 tuổi, tẩy giun.
@@ -355,7 +355,7 @@ Hb 3,8 g/dL; MCV 54 fL; ferritin 3 µg/L.
 - MCV nhỏ, RDW cao, TIBC tăng.
 - **3–6 mg/kg/ngày** sắt nguyên tố.
 - Lưới tăng sau **3–10 ngày**; Hb +1 sau 2–4 tuần.
-- Thêm **2–3 tháng** sau khi đủ Hb.
+- Thêm **1 tháng** sau khi đủ Hb, tổng ít nhất 3 tháng.
 - Không uống cùng sữa.
 - Không đáp ứng: hỏi tuân thủ, tìm thalassemia.
 - Phòng: đủ tháng 1 mg/kg từ 4 tháng; non 2–4 mg/kg.
@@ -648,14 +648,14 @@ Hb 5 g/dL, 2 tuần sau khi ngưng thuốc.
 | **Nặng (lệ thuộc truyền máu)** | **Mỗi 3–4 tuần** | **6–24 tháng** xanh, gan lách to, mặt đặc trưng |
 - Điện di: nặng → **HbF rất cao, HbA ít hoặc không**. HbE/β-thalassemia: có HbE và HbF. HbH: có **HbH**, thể vùi.
 ## Điều trị thể nặng
-- **Truyền hồng cầu lắng 10–15 mL/kg mỗi 3–4 tuần**, giữ **Hb trước truyền 9–10,5 g/dL** → lớn được, xương không biến dạng.
+- **Truyền hồng cầu lắng 10–15 mL/kg mỗi 2–5 tuần**, giữ **Hb trước truyền 9,5–10,5 g/dL** (có bệnh tim: 11–12) → lớn được, xương không biến dạng.
 - **Thải sắt** khi truyền **10–20 đơn vị** hoặc **ferritin > 1.000**:
 | Thuốc | Đường | Điểm cần nhớ |
 | **Deferoxamine** | Tiêm dưới da 8–12 giờ | Tai, mắt; **ngưng khi sốt** (Yersinia, Klebsiella) |
 | **Deferiprone** | Uống 3 lần/ngày | **Tốt cho tim**; **giảm bạch cầu hạt** – thử máu hằng tuần |
 | **Deferasirox** | Uống 1 lần/ngày | Thận, gan, tiêu hóa |
 - Không lệ thuộc truyền máu: thải sắt khi ferritin > 800.
-- **Cắt lách**: nhu cầu truyền > 200–220 mL/kg/năm, giảm tế bào do lách; **> 5 tuổi**, tiêm **phế cầu, não mô cầu, Hib** trước, penicillin sau.
+- **Cắt lách**: nhu cầu truyền > 200–250 mL/kg/năm, giảm tế bào do lách; **> 5 tuổi**, tiêm **phế cầu, não mô cầu, Hib** trước, penicillin sau.
 - **Ghép tế bào gốc**: chữa khỏi. **Luspatercept, gen trị liệu**: mới.
 - Acid folic, vitamin D, kẽm theo nhu cầu; **không uống sắt**.
 ## Quá tải sắt
@@ -669,7 +669,7 @@ Hb 5 g/dL, 2 tuần sau khi ngưng thuốc.
 - **HbA2 > 3,5%**: mang gen β.
 - β nặng: 6–24 tháng, **HbF rất cao**.
 - Hb Bart's: **phù thai**.
-- Truyền giữ Hb **9–10,5**.
+- Truyền giữ Hb **9,5–10,5**.
 - Ferritin **> 1.000**: thải sắt.
 - Tử vong do **tim** quá tải sắt.
 - Deferiprone: coi chừng **mất bạch cầu hạt**.
@@ -779,7 +779,7 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 116 lần/phút, huyết áp 92/54 mmHg
 Xét nghiệm cận lâm sàng:
 Hb trước truyền luôn khoảng 6 g/dL; ferritin 1.400 µg/L.
 ? Cách điều chỉnh phù hợp nhất là gì?
-+ Truyền dày hơn để Hb trước truyền từ 9 g/dL :: Tắt tạo máu dư thừa, giúp lớn.
++ Truyền dày hơn để Hb trước truyền từ 9,5 g/dL :: Tắt tạo máu dư thừa, giúp lớn.
 - Giữ nguyên vì truyền nhiều sẽ quá tải sắt thêm :: Đã có thải sắt để xử lý.
 - Thưa hơn, chỉ truyền khi Hb xuống dưới 5 g/dL :: Biến dạng nặng hơn.
 - Thay truyền máu bằng acid folic và vitamin B12 :: Không đủ.
@@ -816,7 +816,7 @@ MRI cột sống: khối cạnh cột sống ngực chèn tủy, bắt thuốc �
 ## Điều trị chảy máu: "**bù trước, tìm hiểu sau**"
 - Bù **càng sớm càng tốt, trong 2 giờ**.
 - **Yếu tố VIII**: 1 đơn vị/kg tăng **2%** → liều = cân × % cần × **0,5**; nhắc mỗi 8–12 giờ.
-- **Yếu tố IX**: 1 đơn vị/kg tăng **1%** → liều = cân × % cần × **1**; nhắc mỗi 12–24 giờ.
+- **Yếu tố IX**: 1 đơn vị/kg tăng **1%** → liều = cân × % cần × **1**; nhắc mỗi 24 giờ.
 | Chảy máu | Mức cần đạt |
 | Khớp, cơ nông | **40–60%** |
 | **Đầu, ngực, bụng, cổ, tiêu hóa** | **80–100%** |

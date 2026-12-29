@@ -458,9 +458,9 @@ Na từ 116 lên 137 mmol/L.
 | Gan | Không to | **To, thoái hóa mỡ** |
 | Albumin | Gần bình thường | **Thấp** |
 ## 10 bước WHO – hai giai đoạn
-- **Ổn định (ngày 1–7)**: phòng trị **hạ đường huyết**, **hạ thân nhiệt**, **mất nước (ReSoMal, chậm)**, điện giải (**thêm kali, magie; hạn chế natri**), **kháng sinh cho mọi trẻ nội trú**, vi chất **(trừ sắt)**, **F-75** cữ nhỏ mỗi 2–3 giờ (100 kcal/kg/ngày, 130 mL/kg).
+- **Ổn định (ngày 1–7)**: phòng trị **hạ đường huyết**, **hạ thân nhiệt**, **mất nước (ReSoMal, chậm)**, điện giải (**thêm kali, magie; hạn chế natri**), **kháng sinh cho mọi trẻ nội trú**, vi chất **(trừ sắt)**, **F-75** cữ nhỏ mỗi 2–3 giờ (130 mL/kg/ngày; phù nặng: 100 mL/kg/ngày).
 - **Phục hồi (tuần 2–6)**: **F-100 hoặc RUTF** (150–220 kcal/kg/ngày), **thêm sắt**, chơi kích thích tâm vận, chuẩn bị về nhà.
-- Đạt: thèm ăn, bớt phù → chuyển giai đoạn. Tăng cân tốt: **> 10 g/kg/ngày**.
+- Đạt: thèm ăn, bớt phù → chuyển giai đoạn. Tăng cân tốt: **≥ 8 g/kg/ngày**.
 - **Ngoại trú**: 6–59 tháng, **thèm ăn**, không biến chứng → **RUTF** tại nhà.
 ## Hội chứng nuôi ăn lại
 - Cho ăn **quá nhanh** → insulin tăng → **hạ phospho, kali, magie**, thiếu B1 → suy tim, loạn nhịp, tử vong. Phòng: **tăng từ từ**, bù phospho, thiamine.
@@ -487,7 +487,7 @@ Na từ 116 lên 137 mmol/L.
 - ReSoMal chậm; không truyền dịch trừ sốc.
 - Nuôi ăn lại: **hạ phospho**.
 - Ngoại trú nếu thèm ăn, không biến chứng: RUTF.
-- Tăng > 10 g/kg/ngày là tốt.
+- Tăng ≥ 8 g/kg/ngày là tốt.
 !! Bẫy thi: trẻ Kwashiorkor **cân nặng có thể gần bình thường** vì phù.
 == Q
 ?P3 CD
@@ -607,7 +607,7 @@ Xét nghiệm cận lâm sàng:
 ## Bảng nhận mặt
 | Thiếu | Dấu ấn | Điều trị |
 | **Vitamin A** | **Quáng gà → khô kết mạc → vệt Bitot → khô, loét giác mạc → mù**; dễ nhiễm trùng, sởi nặng | Liều cao ngày 1, 2, sau 2 tuần |
-| **Vitamin D** | **Còi xương**: mềm sọ, chuỗi hạt sườn, vòng cổ tay, chân cong, chậm đi | 2.000 IU/ngày × ≥ 3 tháng + calci |
+| **Vitamin D** | **Còi xương**: mềm sọ, chuỗi hạt sườn, vòng cổ tay, chân cong, chậm đi | Theo tuổi, xem bảng dưới |
 | **B1** | **Beriberi**: suy tim cấp ở nhũ nhi, mất tiếng, viêm dây thần kinh | Thiamine |
 | **B12** | Hồng cầu to, tê, thoái lui; mẹ ăn chay | B12 |
 | **B9** | Hồng cầu to, **dị tật ống thần kinh** | 400 µg trước mang thai |
@@ -623,8 +623,13 @@ Xét nghiệm cận lâm sàng:
 - Xét nghiệm: **calci thấp hoặc bình thường, phospho thấp, phosphatase kiềm tăng, PTH tăng**, 25-OH-D **< 20 ng/mL** (50 nmol/L).
 - X-quang cổ tay: **đầu xương loe, lõm hình chén, bờ nham nhở**.
 - Dấu sớm: vã mồ hôi trộm, rụng tóc vành khăn, quấy (không đặc hiệu). Biến chứng: **co giật do hạ calci** → calci trước.
-- **Phòng**: **400 IU/ngày** từ tuần đầu cho trẻ bú mẹ (non tháng 400–1.000); 600 IU sau 1 tuổi; ra nắng.
-~~ Liều **điều trị** trong sách là 2.000 IU/ngày. Đồng thuận quốc tế 2016 coi đó là mức **tối thiểu** và là liều của trẻ dưới 1 tuổi; trẻ **1–12 tuổi 3.000–6.000 IU/ngày**, uống ít nhất 3 tháng, kèm calci khoảng 500 mg/ngày.
+| Vitamin D (sách tr. 702) | Liều | Thời gian |
+| Còi xương sớm, **dưới 6 tháng** | **1.500–2.000 IU/ngày + calci** | 3–4 tuần, rồi 400 IU/ngày |
+| Còi xương cổ điển, **trên 6 tháng** | **5.000 IU/ngày** | 2–3 tuần, chụp lại X-quang, rồi 400 IU/ngày |
+| **Phòng bệnh** mọi trẻ | **400 IU/ngày** | Từ ngày 7 đến khi biết đi |
+| Sinh non, sinh đôi | 1.000 IU/ngày | Tháng đầu, rồi 400 IU/ngày |
+- Thể cổ điển ăn đủ đạm thì không cần thêm calci. Calci máu < 7 mg/dL: bù calci.
+~~ Đồng thuận quốc tế 2016 dùng liều thấp hơn nhưng **dài hơn**: dưới 1 tuổi 2.000 IU/ngày, 1–12 tuổi 3.000–6.000 IU/ngày, ít nhất **3 tháng**, luôn kèm calci khoảng 500 mg/ngày. Thi ở trường: theo bảng của sách.
 - **Không đáp ứng vitamin D**: **còi xương hạ phospho liên kết X** (calci và PTH bình thường, phospho rất thấp) → phospho + calcitriol, burosumab.
 ## Kẽm bẩm sinh
 - **Viêm da đầu chi – ruột**: ngưng bú mẹ thì bùng phát viêm da quanh lỗ tự nhiên, tiêu chảy, rụng tóc → **kẽm suốt đời**.
@@ -655,11 +660,11 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/52 mmHg
 Xét nghiệm cận lâm sàng:
 Calci 8,8 mg/dL; phospho 2,6 mg/dL; phosphatase kiềm 1.450 U/L; 25-OH-D 7 ng/mL.
 ? Điều trị phù hợp nhất là gì?
-+ Vitamin D 2.000 IU/ngày ≥ 3 tháng kèm calci :: Còi xương do thiếu vitamin D.
++ Vitamin D 5.000 IU/ngày 2–3 tuần, rồi 400 IU/ngày :: Còi xương cổ điển, trên 6 tháng tuổi.
 - Vitamin D 400 IU/ngày trong hai tuần đầu :: Liều phòng ngừa.
 - Phospho uống và burosumab tiêm mỗi tháng :: Dành cho thể liên kết X.
 - Bó bột nắn chân cong trong vòng sáu tháng :: Chưa cần, sẽ tự thẳng dần.
-! Xương loe, D thấp: 2.000 trong 3 tháng.
+! Xương loe, D thấp, trên 6 tháng: 5.000 rồi về 400.
 ?P4 TH
 Trẻ gái, 2 tuổi, nằm viện vì sởi.
 Bệnh sử: Loét miệng, sợ ánh sáng, ăn kém.

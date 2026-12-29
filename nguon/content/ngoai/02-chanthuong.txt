@@ -26,7 +26,7 @@
 | | Khi nào dẫn lưu |
 | Tràn khí | > 2 cm, có triệu chứng, hai bên, sắp thở máy, tăng thêm trên phim sau 6–24 giờ |
 | Tràn máu | Thấy được trên phim đứng (≥ 200 mL). Ống lớn 28–36 Fr, liên sườn 4–6 đường nách giữa hoặc trước |
-- **Mở ngực khi**: ra ngay **≥ 1.500 mL**; hoặc **> 200–300 mL/giờ trong 3 giờ liền**; hoặc còn sốc không giải thích được.
+- **Mở ngực khi**: máu ra **trên 1.500 mL**; hoặc **250–300 mL/giờ trong 3 giờ liền**; hoặc còn sốc không giải thích được.
 - **Máu đông màng phổi** không hút ra: **nội soi lồng ngực trong 7–10 ngày**, để lâu thành dày dính hoặc mủ.
 - Rút ống: phổi nở, hết xì khí, dịch < 75 mL/8 giờ (khoảng 200 mL/ngày).
 ## Thương tổn hay bỏ sót
@@ -37,14 +37,14 @@
 - **Dập tim**: ECG và troponin cho người gãy xương ức.
 >> Tĩnh mạch cổ nổi + sốc: nghe phổi. Mất phế âm = tràn khí áp lực. Phổi tốt = chèn ép tim.
 !! Mất máu nhiều thì tĩnh mạch cổ có thể xẹp dù đang chèn ép tim. Bù dịch rồi mới thấy nổi.
-~~ Phác đồ mới: ATLS bản 10 (2018) chọc kim ở **liên sườn 4–5, trước đường nách giữa** cho người lớn; sách cũ dạy liên sườn 2 đường trung đòn. PNT ghi mốc mở ngực > 300 mL/giờ đầu và kéo dài 3 giờ; ATLS ghi > 200 mL/giờ trong 2–4 giờ.
+~~ Phác đồ mới: ATLS bản 10 (2018) chọc kim ở **liên sườn 4–5, trước đường nách giữa** cho người lớn; sách cũ dạy liên sườn 2 đường trung đòn. Mốc mở ngực: PNT (tr. 100–101) tính trên 1.500 mL **trong 24 giờ**, hoặc 250 mL/giờ × 3 giờ, hoặc trên 300 mL giờ đầu rồi chảy tiếp 3 giờ; ATLS tính 1.500 mL **ra ngay**, hoặc trên 200 mL/giờ trong 2–4 giờ.
 == CORE
 - Đa số chấn thương ngực **không cần mổ**: dẫn lưu và giảm đau.
 - Tràn khí áp lực: chẩn đoán lâm sàng, **chọc kim ngay**, không chờ phim.
 - Beck: tĩnh mạch cổ nổi, tiếng tim mờ, tụt huyết áp.
 - Vết thương ngực hở: băng 3 cạnh.
 - Mảng sườn: thiếu oxy do **dập phổi**; điều trị là giảm đau, oxy, thở máy khi cần.
-- Mở ngực: **≥ 1.500 mL ngay** hoặc > 200–300 mL/giờ × 3 giờ.
+- Mở ngực: **trên 1.500 mL** hoặc 250–300 mL/giờ × 3 giờ.
 - Máu đông màng phổi: nội soi trong 7–10 ngày.
 - Xì khí mãi, phổi không nở: vỡ phế quản.
 - Ống dạ dày nằm trên ngực: vỡ hoành trái.
@@ -84,7 +84,7 @@ Xét nghiệm cận lâm sàng:
 FAST ổ bụng âm tính.
 Hb 8,4 g/dL; INR 1,2.
 ? Bước tiếp theo phù hợp nhất là gì?
-+ Mở ngực cầm máu :: Chảy > 200–300 mL/giờ liên tục 3 giờ và cần truyền máu tiếp.
++ Mở ngực cầm máu :: Chảy trên 250 mL/giờ liên tục 3 giờ và cần truyền máu tiếp.
 - Đặt thêm một ống dẫn lưu thứ hai rồi chờ :: Ống đang ra máu tốt, vấn đề là nguồn chảy.
 - Kẹp ống để máu tự ép cầm :: Máu tích lại, xẹp phổi, sốc nặng hơn.
 - Nội soi lồng ngực sau 7 ngày :: Dành cho máu đông tồn lưu khi đã ổn định.

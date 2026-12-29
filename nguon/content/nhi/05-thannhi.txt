@@ -15,8 +15,8 @@
 ## Điều trị đợt đầu
 | Giai đoạn | Prednisone |
 | **Tấn công** 4 tuần | **60 mg/m²/ngày** (≈ 2 mg/kg), tối đa 60 mg |
-| Củng cố | 60 mg/m² **cách ngày** 4–8 tuần |
-| Giảm dần | Theo phác đồ, ngưng sau vài tuần – tháng |
+| Củng cố | 60 mg/m² **cách ngày** **8 tuần** |
+| Giảm dần | 6 tuần: mỗi 2 tuần bớt 15 mg/m² |
 ~~ Phác đồ mới: KDIGO 2025 giảm liều ngay khi chuyển sang cách ngày: **40 mg/m²** (1,5 mg/kg, **tối đa 40 mg**). Tổng thời gian 4 tuần mỗi ngày + 4 tuần cách ngày, hoặc 6 + 6 tuần. Đề của trường: theo bảng của sách ở trên.
 - **Lui bệnh**: que thử đạm âm hoặc vết **3 ngày liên tiếp**. **Tái phát**: đạm ≥ 2+ trong 3 ngày.
 - **Lệ thuộc**: tái phát khi đang giảm liều hoặc trong 2 tuần sau ngưng. **Kháng**: còn tiểu đạm sau 4 tuần tấn công (± 3 liều methylprednisolone).
@@ -360,8 +360,9 @@ C3 thấp, C4 rất thấp; ASO tăng nhẹ.
 | Tình huống | Thuốc |
 | **< 3 tháng**, nhiễm độc, ói, dị tật | Tĩnh mạch: **ceftriaxone/cefotaxime** (< 1 tháng: + ampicillin) ± gentamicin |
 | ≥ 3 tháng, uống được | **Cefixime** hoặc amoxicillin-clavulanate uống |
-| Viêm bàng quang trẻ lớn | Uống 3–5 ngày |
-- Viêm đài bể thận: tổng **7–14 ngày** (thường 10). Chuyển uống khi hết sốt 24–48 giờ.
+| Viêm bàng quang trẻ lớn | Uống 7–10 ngày |
+- Viêm đài bể thận: tổng **14 ngày**. Đáp ứng tốt thì chuyển uống sau 4 ngày. Giãn nặng hệ niệu: tĩnh mạch ít nhất 10 ngày.
+~~ Sách (tr. 700–701) ghi 14 ngày. Nhiều nơi trên thế giới điều trị 7–10 ngày khi trẻ đáp ứng tốt và đường niệu bình thường. Thi ở trường: theo sách.
 ## Tìm dị tật
 - **Siêu âm hệ niệu**: mọi trẻ nhỏ nhiễm trùng tiểu có sốt lần đầu.
 - **Chụp bàng quang lúc đi tiểu (VCUG)**: khi siêu âm bất thường, tái phát, vi trùng lạ, dòng tiểu yếu.
@@ -379,7 +380,7 @@ C3 thấp, C4 rất thấp; ASO tăng nhẹ.
 - Thông tiểu ≥ **50.000** + mủ niệu.
 - Nitrit: đặc hiệu; esterase: nhạy.
 - < 3 tháng: **nhập viện, tĩnh mạch**.
-- ≥ 3 tháng ổn: **cefixime uống**, 7–14 ngày.
+- ≥ 3 tháng ổn: **cefixime uống**, đủ 14 ngày.
 - **Siêu âm** cho mọi trẻ nhỏ sốt lần đầu.
 - VCUG khi siêu âm bất thường hoặc tái phát.
 - Chữa **táo bón** để bớt tái phát.
@@ -527,7 +528,7 @@ DMSA: thêm sẹo mới ở thận trái, thận trái đóng góp 40%.
 ## HUS: bộ ba
 - **Thiếu máu tán huyết vi mạch (mảnh vỡ hồng cầu) + giảm tiểu cầu + suy thận**, sau **tiêu máu do E. coli O157:H7 tiết Shiga**. Hỗ trợ là chính; **không kháng sinh, không thuốc cầm tiêu chảy**, hạn chế truyền tiểu cầu. Thể không điển hình (bổ thể): **eculizumab**.
 ## Xử trí
-- **Bù dịch** nếu thiếu: 10–20 mL/kg; đủ dịch rồi thì **hạn chế** = mất không nhận biết (300–400 mL/m²) + nước tiểu.
+- **Bù dịch** nếu thiếu: 10–20 mL/kg; đủ dịch rồi thì **hạn chế** = mất không nhận biết (**30–40 mL/kg/ngày**) + nước tiểu.
 - Ngưng thuốc hại thận; chỉnh liều; năng lượng đủ.
 - **Tăng kali**: ECG đổi → **calci gluconate** → insulin + glucose, salbutamol, bicarbonate khi toan → nhựa, **lọc**.
 - Lợi tiểu **không cứu thận**, chỉ giúp quá tải.
@@ -653,7 +654,7 @@ Khám: Tỉnh, mạch 98 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,
 Xét nghiệm cận lâm sàng:
 Creatinine 4,1 mg/dL; K 5,1 mmol/L.
 ? Lượng dịch mỗi ngày phù hợp nhất là bao nhiêu?
-+ Khoảng 300 mL cộng lượng nước tiểu :: Chỉ bù mất không nhận biết 300–400 mL/m².
++ Khoảng 700 mL cộng lượng nước tiểu :: Chỉ bù mất không nhận biết 30–40 mL/kg/ngày: 600–800 mL.
 - Khoảng 1.500 mL như trẻ khỏe mạnh :: Sẽ quá tải.
 - Khoảng 3.000 mL để rửa ống thận :: Phù phổi.
 - Không cho giọt dịch nào trong ngày :: Thiếu dịch và năng lượng.
@@ -835,8 +836,8 @@ eGFR 9 mL/phút/1,73 m².
 - **Nhóm IV** hay gặp và nặng nhất.
 ## Điều trị
 - **Hydroxychloroquine** cho **mọi** bệnh nhân (≤ 5 mg/kg/ngày), **khám mắt** hằng năm.
-- **Tấn công nhóm III/IV**: **methylprednisolone** 3–5 ngày + **mycophenolate (MMF)** hoặc **cyclophosphamide**; giảm nhanh prednisone. Có thể thêm **belimumab** hoặc ức chế calcineurin.
-- **Duy trì**: MMF hoặc azathioprine **≥ 3 năm**.
+- **Tấn công nhóm III/IV**: **methylprednisolone** 1 g/1,73 m²/ngày × 3–6 ngày, rồi prednisone 1–1,5 mg/kg/ngày (tối đa 80 mg) + **mycophenolate (MMF)** hoặc **cyclophosphamide**; giảm nhanh prednisone. Có thể thêm **belimumab** hoặc ức chế calcineurin.
+- **Duy trì**: MMF (hoặc azathioprine) **ít nhất 4 năm**.
 - Ức chế men chuyển khi tiểu đạm; tránh nắng; vắc-xin bất hoạt; calci, vitamin D.
 - **MMF và cyclophosphamide gây quái thai**: tư vấn **ngừa thai** cho thiếu niên.
 ## Theo dõi
@@ -844,6 +845,7 @@ eGFR 9 mL/phút/1,73 m².
 >> Bổ thể **xuống**, dsDNA **lên**: lupus đang nổi giận.
 !! Sốt ở trẻ lupus đang ức chế miễn dịch: tìm **nhiễm trùng** trước, CRP cao hẳn nghiêng về nhiễm trùng.
 ## Phác đồ mới: tấn công nhóm III/IV bằng bộ ba thuốc (KDIGO 2024)
+- Sách (tr. 751–752) cũng đã nhắc belimumab, ức chế calcineurin và cyclophosphamide liều thấp. Khác nhiều nhất là **liều corticoid** ở dưới.
 - Nền: hydroxychloroquine cho mọi người. Corticoid cộng **một** trong các lựa chọn:
 | Lựa chọn | Hợp khi |
 | Mycophenolate | Lựa chọn quen thuộc |
@@ -858,7 +860,7 @@ eGFR 9 mL/phút/1,73 m².
 - Sinh thiết khi đạm niệu **≥ 0,5 g/ngày**.
 - **Nhóm III/IV**: MMF hoặc cyclophosphamide + corticoid.
 - **Hydroxychloroquine cho tất cả**, khám mắt.
-- Duy trì ≥ 3 năm.
+- Duy trì ít nhất **4 năm**.
 - MMF: ngừa thai.
 - Sốt: tìm nhiễm trùng.
 - Trẻ em nặng hơn người lớn.
@@ -966,7 +968,7 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 108/66 mmHg
 Xét nghiệm cận lâm sàng:
 Đạm niệu âm tính; C3 bình thường.
 ? Kế hoạch phù hợp nhất là gì?
-+ Duy trì MMF ít nhất 3 năm, giữ hydroxychloroquine :: Ngưng sớm dễ bùng phát, mất thận.
++ Duy trì MMF ít nhất 4 năm, giữ hydroxychloroquine :: Ngưng sớm dễ bùng phát, mất thận.
 - Ngưng tất cả thuốc cùng lúc và tái khám khi có phù :: Tái phát âm thầm, khó hồi phục.
 - Ngưng hydroxychloroquine, tăng prednisone lên gấp đôi :: Làm ngược khuyến cáo.
 - Sinh thiết lại mỗi tháng để quyết định ngưng thuốc sớm :: Không cần thiết.

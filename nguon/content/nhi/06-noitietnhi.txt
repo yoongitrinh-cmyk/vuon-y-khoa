@@ -21,8 +21,9 @@
 - **Natri giảm, kali tăng, đường giảm, toan**; **17-OHP** cao; renin tăng.
 - Test ACTH khi nghi ngờ: 17-OHP > 15 ng/mL xác định. Bé cơ quan sinh dục không rõ: làm **nhiễm sắc thể đồ**, siêu âm tử cung.
 ## Điều trị
-- **Cơn suy thượng thận**: **NaCl 0,9% 20 mL/kg** (không kali) + **hydrocortisone 50–100 mg/m²** (sơ sinh 25 mg) tĩnh mạch + **dextrose** + xử trí tăng kali. **Không chờ kết quả xét nghiệm**.
-- **Lâu dài**: **hydrocortisone** 10–15 mg/m²/ngày (sơ sinh 20–25) chia 3; **fludrocortisone** 0,05–0,3 mg/ngày; **muối** 1–3 g/ngày cho nhũ nhi.
+- **Cơn suy thượng thận**: **NaCl 0,9% 20 mL/kg** (không kali) + **hydrocortisone 100 mg/m²** (sơ sinh 25 mg) tĩnh mạch, lặp lại mỗi 6–8 giờ + **dextrose** + xử trí tăng kali. **Không chờ kết quả xét nghiệm**.
+- **Lâu dài**: **hydrocortisone** 20–25 mg/m²/ngày chia 3 (thể nhẹ có triệu chứng: 10–15); **fludrocortisone** 0,05–0,3 mg/ngày; **muối** 1–3 g/ngày cho nhũ nhi.
+~~ Sách (tr. 6) ghi hydrocortisone 20–25 mg/m²/ngày. Nhiều tài liệu quốc tế dùng mức thấp hơn, khoảng 10–15, cho trẻ đang lớn để khỏi kìm chiều cao. Thi ở trường: theo sách. Đi lâm sàng: hỏi thầy cô.
 - **Khi stress** (sốt, ói, mổ): **tăng liều gấp 2–3**; ói không uống được thì **tiêm**.
 - Theo dõi: chiều cao, tuổi xương, huyết áp, 17-OHP, renin. Quá liều → lùn, Cushing; thiếu liều → nam hóa, xương đóng sớm.
 - **Sàng lọc gót chân** 48 giờ sau sinh.
@@ -167,7 +168,7 @@ X quang bàn tay: tuổi xương 7.
 ## Điều trị
 - **Levothyroxine 10–15 µg/kg/ngày**, bắt đầu **trước 2 tuần tuổi**, uống 1 lần, nghiền với ít nước hoặc sữa mẹ. **Không uống cùng sắt, calci, sữa đậu nành**.
 - Đích: FT4 ở **nửa trên** bình thường trong 2 tuần, **TSH bình thường trong 4 tuần**.
-- Theo dõi: 1–2 tuần sau khi bắt đầu, rồi mỗi 1–3 tháng trong năm đầu, 3–4 tháng đến 3 tuổi.
+- Theo dõi: mỗi **1–2 tuần** đến khi TSH bình thường, rồi mỗi **4 tuần** trong 6 tháng đầu, mỗi **2 tháng** trong 6 tháng kế, mỗi **3–4 tháng** từ 1 đến 3 tuổi, sau đó 6–12 tháng.
 - **Thử ngưng thuốc lúc 3 tuổi** nếu nghi thoáng qua (tuyến giáp bình thường, liều thấp).
 - Quá liều: kích thích, tim nhanh, **liền khớp sọ sớm**.
 >> "**2 tuần – 2 giọt máu gót chân – 2 bán cầu não**": thuốc trước 2 tuần thì não phát triển bình thường.
@@ -474,8 +475,8 @@ X quang sọ: ổ khuyết xương.
 - **Tuổi xương** (X-quang bàn tay trái), LH, FSH, estradiol/testosterone, test GnRH, siêu âm tử cung – buồng trứng (tử cung > 34 mm), TSH, 17-OHP.
 - **MRI não**: **mọi bé trai**, bé gái **< 6 tuổi** hoặc có dấu thần kinh.
 ## Điều trị
-- **Trung ương**: **đồng vận GnRH** (triptorelin 3,75 mg mỗi 28 ngày, leuprolide) – dùng liên tục làm **tắt** trục. Lợi nhất khi bắt đầu **< 6–7 tuổi**. Có thể ra ít máu âm đạo sau mũi đầu.
-- Theo dõi mỗi 3–6 tháng: chiều cao, Tanner, tuổi xương. Ngưng khi khoảng 11–12 tuổi (tuổi xương 12–12,5).
+- **Trung ương**: **đồng vận GnRH** (triptorelin mỗi 4 tuần: **< 20 kg 1,875 mg; 20–30 kg 2,5 mg; > 30 kg 3,75 mg**) – dùng liên tục làm **tắt** trục. Lợi nhất khi bắt đầu **< 6–7 tuổi**. Có thể ra ít máu âm đạo sau mũi đầu.
+- Theo dõi mỗi 3–6 tháng: chiều cao, Tanner, tuổi xương. Ngưng khi tuổi xương **12–12,5** (nữ), **13–13,5** (nam).
 - **Ngoại biên**: chữa nguyên nhân (hydrocortisone, mổ u, letrozole).
 >> **Trai dậy thì sớm = tìm bệnh. Gái dậy thì sớm = thường vô căn.**
 !! Bé trai: **đo tinh hoàn** trước mọi xét nghiệm đắt tiền.
@@ -623,33 +624,33 @@ X quang bàn tay: tuổi xương 10.
 | Regular | 30–60 phút | 5–8 giờ |
 | NPH | 2–4 giờ | 12–24 giờ |
 | Kéo dài (glargine, degludec) | 2–4 giờ, không đỉnh | ≥ 24 giờ |
-- Tổng liều: **0,5–1 đơn vị/kg/ngày**; dậy thì 1,2–2; **"trăng mật"** < 0,5.
+- Tổng liều: **0,7–1 đơn vị/kg/ngày**; dậy thì 1,2–2; **"trăng mật"** < 0,5.
 - **Phác đồ nền – bữa ăn**: khoảng **40–50% nền**, phần còn lại chia trước mỗi bữa. Bơm insulin và cảm biến liên tục nếu có.
-- Đích: HbA1c **< 7%** (cá thể hóa), đường huyết 70–180 mg/dL trên 70% thời gian.
+- Đích: HbA1c **≤ 7%** (theo ISPAD, tùy từng trẻ; sách không ghi con số), đường huyết 70–180 mg/dL trên 70% thời gian.
 ## Hạ đường huyết (< 70 mg/dL)
-- Tỉnh: **15 g đường** (0,3 g/kg), thử lại sau 15 phút. **Mê, co giật**: **glucagon** 0,5 mg (< 25 kg hoặc < 6–8 tuổi) / 1 mg, hoặc dextrose 10% tĩnh mạch.
+- Tỉnh: **10–15 g đường**, thử lại sau 10–15 phút. **Mê, co giật**: **glucagon** 0,5 mg (dưới 12 tuổi) / 1 mg (trên 12 tuổi), hoặc tại viện glucose 10% 2–3 mL/kg tĩnh mạch.
 ## Ngày bệnh
 - **Không bao giờ ngưng insulin nền**; đo đường và **ceton** mỗi 2–4 giờ; uống nhiều nước.
 ## Tầm soát
-- Type 1: **bệnh giáp, celiac**; sau 5 năm hoặc từ 11 tuổi: **mắt, thận (albumin niệu)**, lipid, huyết áp.
+- Type 1: **bệnh giáp, celiac**; từ **trên 10 tuổi**, mỗi năm: **mắt, thận (albumin niệu)**, lipid, huyết áp.
 - Type 2: tầm soát biến chứng **ngay lúc chẩn đoán**. Thuốc: **metformin**; HbA1c ≥ 8,5% hoặc có ceton: **insulin trước**.
 >> Trẻ **tiểu dầm trở lại + sụt cân**: chích đầu ngón tay ngay hôm nay.
 !! "Trăng mật" không phải khỏi bệnh: giảm liều nhưng **không ngưng**.
 ## Phác đồ mới: đích đường huyết và toan ceton (ISPAD 2024, Bộ Y tế 2024)
 | | Sách PNT | Bản mới |
-| Đích HbA1c | < 7% | ISPAD: **≤ 6,5%** nếu có máy đo liên tục hoặc bơm tự động và an toàn; còn lại ≤ 7% |
+| Đích HbA1c | Không ghi con số | ISPAD: **≤ 6,5%** nếu có máy đo liên tục hoặc bơm tự động và an toàn; còn lại ≤ 7% |
 | Toan ceton (Bộ Y tế) | Xem bài toan ceton | β-hydroxybutyrate **≥ 3 mmol/L** và pH < 7,3 hoặc HCO₃ < 18 |
 - Mức toan ceton: nhẹ pH < 7,3; vừa **pH < 7,2** hoặc HCO₃ < 10; nặng **pH < 7,1** hoặc HCO₃ < 5.
-- **Hạ đường huyết nặng**: glucagon 1 mg (> 25 kg) hoặc 0,5 mg (< 25 kg) tiêm bắp; tại viện: glucose 10% 2–5 mL/kg tĩnh mạch.
+- **Hạ đường huyết nặng**: chia liều glucagon theo **cân nặng** thay vì tuổi: 1 mg (> 25 kg) hoặc 0,5 mg (< 25 kg) tiêm bắp; tại viện: glucose 10% 2–5 mL/kg tĩnh mạch.
 - HbA1c < 6,5% **chưa loại trừ** đái tháo đường ở trẻ em.
 == CORE
 - Triệu chứng + **≥ 200 mg/dL** là đủ.
 - Type 1: gầy, kháng thể, C-peptide thấp → **insulin suốt đời**.
 - Type 2: béo, **gai đen** → lối sống, metformin.
-- 0,5–1 đơn vị/kg/ngày; nền – bữa ăn.
+- 0,7–1 đơn vị/kg/ngày; nền – bữa ăn.
 - Hạ đường: 15 g – 15 phút; mê: **glucagon**.
 - Bệnh: không ngưng insulin.
-- HbA1c < 7%.
+- HbA1c ≤ 7%.
 - Tầm soát giáp, celiac.
 - < 6 tháng: đơn gen.
 - Type 2: soi mắt, thử thận ngay từ đầu.
@@ -787,16 +788,16 @@ Na 130 mmol/L; K 5,8 mmol/L.
 - Dấu hiệu: **đau bụng, ói** (dễ nhầm viêm ruột thừa), **thở sâu nhanh (Kussmaul), hơi thở mùi trái cây**, mất nước 5–10%, lơ mơ.
 - **Natri hiệu chỉnh** = Na + 1,6–2 × (đường − 100)/100. **Kali cơ thể luôn thiếu** dù máu bình thường hay cao.
 ## Phác đồ từng bước
-- **1. Dịch trước**: sốc → NaCl 0,9% **20 mL/kg**; không sốc → **10 mL/kg trong giờ đầu**. Bù phần thiếu trong **24–48 giờ**, không quá 1,5–2 lần nhu cầu.
-- **2. Insulin sau 1 giờ bù dịch**: **0,05–0,1 đơn vị/kg/giờ** truyền tĩnh mạch. **Không bolus** ở trẻ em.
-- **3. Kali**: thêm **40 mmol/L** khi đã tiểu và kali < 5,5. **Kali < 3,5 (nhất là < 3): bù kali trước, hoãn insulin**.
+- **1. Dịch trước**: sốc → NaCl 0,9% **20 mL/kg trong 30 phút**; không sốc → **10 mL/kg/giờ × 2 giờ** (dưới 5 tuổi: 8 mL/kg/giờ). Bù phần thiếu trong **24–48 giờ**, không quá 1,5–2 lần nhu cầu.
+- **2. Insulin sau 1 giờ bù dịch**: **0,1 đơn vị/kg/giờ** truyền tĩnh mạch; **giảm một nửa** khi toan nhẹ, dưới 5 tuổi, hoặc đã tiêm insulin trong 8 giờ trước. **Không bolus** ở trẻ em.
+- **3. Kali**: thêm **20–40 mmol/L** từ giờ thứ hai, khi đã tiểu và kali không quá 5. **Kali < 3,5 (nhất là < 3): bù kali trước, hoãn insulin**.
 - **4. Khi đường 250–300 mg/dL**: **thêm dextrose 5–12,5%**, **không giảm insulin sớm**. Đường giảm 50–100 mg/dL/giờ là đẹp.
 - **5. Bicarbonate**: **không dùng** thường quy; chỉ khi tăng kali đe dọa hoặc pH < 6,9 kèm tim suy.
-- **6. Chuyển tiêm dưới da** khi pH > 7,3, HCO₃⁻ > 15–18, khoảng trống anion bình thường, ăn được; **tiêm trước, ngưng truyền sau** (15–30 phút với insulin nhanh, 1–2 giờ với nền).
+- **6. Chuyển tiêm dưới da** khi pH > 7,3, HCO₃⁻ > 15–18, khoảng trống anion bình thường, ăn được; **tiêm trước, ngưng truyền sau** (10–15 phút với lispro, 30–60 phút với insulin regular).
 ## Phù não: 0,5–1%, tử vong cao
 - Thường **4–12 giờ sau bắt đầu điều trị**. Nguy cơ: **< 5 tuổi, mới mắc, pH rất thấp, urê cao, PaCO₂ rất thấp, dùng bicarbonate**, natri không tăng khi đường giảm.
 - Dấu hiệu: **nhức đầu, lơ mơ lại, mạch chậm, huyết áp tăng**, ói lại, đồng tử bất thường.
-- Xử trí **ngay, không chờ CT**: đầu cao 30°, **mannitol 0,5–1 g/kg** hoặc **NaCl 3% 2,5–5 mL/kg**, giảm dịch.
+- Xử trí **ngay, không chờ CT**: đầu cao 30°, **mannitol 0,25–1 g/kg** hoặc **NaCl 3% 2,5–5 mL/kg**, giảm dịch.
 ## Tăng áp lực thẩm thấu (HHS)
 - Đường > 600, áp lực > 320, ceton ít, thiếu nước rất nặng, hay ở thiếu niên béo type 2: **bù dịch nhiều hơn, insulin trễ hơn**.
 >> Thứ tự: "**Nước – (đợi 1 giờ) – Insulin – Kali – Đường**".
@@ -805,7 +806,7 @@ Na 130 mmol/L; K 5,8 mmol/L.
 - Đường > 200, pH < 7,3, ceton.
 - Đau bụng + thở sâu: thử đường huyết.
 - **Dịch trước, insulin sau 1 giờ, không bolus**.
-- Insulin 0,05–0,1 đơn vị/kg/giờ.
+- Insulin 0,1 đơn vị/kg/giờ (trẻ dưới 5 tuổi, toan nhẹ: một nửa).
 - **Kali < 3,5: bù trước**.
 - Đường 250–300: **thêm dextrose**, giữ insulin.
 - **Không bicarbonate** thường quy.

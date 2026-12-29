@@ -446,7 +446,7 @@ Khám: Tỉnh, trả lời được, mạch 108 lần/phút, huyết áp 106/66 
 - Không truyền được: nhỏ giọt dạ dày Oresol 20 mL/kg/giờ × 6 giờ.
 ## Kẽm – cho ăn – kháng sinh
 - **Kẽm 10–14 ngày**: **< 6 tháng 10 mg; ≥ 6 tháng 20 mg**.
-~~ Phác đồ mới: WHO 2024 cho phép kẽm liều thấp hơn, **5 mg/ngày**, tối đa 14 ngày, để trẻ bớt ói. Đề của trường: theo liều của sách.
+~~ Phác đồ mới: WHO 2024 (sách có nhắc ở tr. 510) cho phép kẽm liều thấp hơn, **5 mg/ngày**, tối đa 14 ngày, để trẻ bớt ói. Đề của trường: theo liều của sách.
 - **Tiếp tục bú mẹ, ăn bình thường**; tránh nước ngọt, nước trái cây công nghiệp.
 - **Kháng sinh chỉ khi**: **phân máu, tả nặng, nhiễm trùng nặng**. **Không loperamide**. Probiotic (S. boulardii) có thể thêm.
 - **Oresol pha đúng một gói – đúng lượng nước**: đặc gây **tăng natri**, loãng gây hạ natri, co giật.
@@ -736,7 +736,7 @@ Nội soi: có giả mạc ở đại tràng.
 - **Mọi trẻ tiêu máu có sốt: kháng sinh** (khác với tiêu chảy nước).
 | Tình huống | Kháng sinh |
 | Hàng đầu (Bộ Y tế, PNT) | **Ciprofloxacin 15 mg/kg/lần × 2 lần/ngày × 3 ngày** |
-| **Nặng, không uống được, thất bại** | **Ceftriaxone 50–100 mg/kg/ngày × 2–5 ngày** |
+| **Nặng, không uống được, thất bại** | **Ceftriaxone 50–100 mg/kg/ngày × 3–5 ngày** |
 | Thay thế | Azithromycin 12 mg/kg ngày 1, rồi 6 mg/kg × 4 ngày |
 - **Đánh giá lại sau 48 giờ**: bớt sốt, bớt máu, bớt tiêu, ăn hơn. Không đỡ → **đổi kháng sinh**, tìm amip.
 - Bù nước, ăn tiếp, **kẽm 10–14 ngày**. **Không loperamide**.

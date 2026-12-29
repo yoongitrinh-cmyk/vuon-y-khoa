@@ -1135,7 +1135,7 @@ Siêu âm: một ổ 5 cm thùy phải.
 - **CT cản quang**: khi chẩn đoán chưa chắc hoặc **không khá sau 48–72 giờ**; chụp sớm quá thấy thiếu hoại tử.
 ## 72 giờ đầu
 | Việc | Cách làm |
-| **Dịch** | **Ringer lactate**, bù **vừa phải**: 10 mL/kg nếu thiếu dịch rồi ~1,5 mL/kg/giờ, xem lại mỗi 6 giờ |
+| **Dịch** | **Ringer lactate** sớm trong 24 giờ đầu, sách ghi **5–10 mL/kg/giờ**. Đích: mạch < 120, HA trung bình 65–85, tiểu > 0,5 mL/kg/giờ, Hct 35–44%. Đủ đích thì giảm |
 | **Giảm đau** | Opioid tĩnh mạch được phép |
 | **Ăn** | **Ăn sớm trong 24 giờ** nếu chịu được; không thì **nuôi qua ống**; tránh nuôi tĩnh mạch |
 | **Kháng sinh** | **Không dự phòng**, chỉ khi có nhiễm trùng |

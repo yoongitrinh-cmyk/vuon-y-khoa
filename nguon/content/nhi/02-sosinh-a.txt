@@ -28,7 +28,7 @@
 ## Xử trí
 - Thông đường thở, **giữ ấm**, đường huyết, kháng sinh khi chưa loại trừ nhiễm trùng.
 - **Oxy vừa đủ**: đích SpO₂ **90–95%** ở trẻ non; dư oxy hại mắt và phổi.
-- **CPAP**: áp lực bắt đầu 4–6 cmH₂O, FiO₂ 40–60%.
+- **CPAP**: áp lực bắt đầu **4–5 cmH₂O**, FiO₂ 40–60% (đang tím: 80–100%); tối đa 6–7,5 cmH₂O.
 - **Nội khí quản** khi ngưng thở, PaO₂ < 50 với FiO₂ cao, PaCO₂ > 60 kèm pH < 7,2.
 - Nghi tim bẩm sinh lệ thuộc ống: **prostaglandin E1** ngay, không chờ siêu âm.
 - Hít phân su: trẻ **không khỏe** thì thông khí áp lực dương, **không** hút khí quản thường quy.
@@ -469,12 +469,13 @@ Bối cảnh: Quan sát trong một ca trực, nhân viên bỏ qua việc rửa
 ## Phân loại
 | Theo tuổi thai | Tuần |
 | Non tháng | **< 37** |
-| Non muộn | 34 đến < 37 |
+| Non muộn (gần đủ tháng) | 34 đến < 37 (sách tr. 220 ghi 35–37) |
+| Non vừa | 32 đến < 34 (sách tr. 220 ghi 32–35) |
 | Rất non | 28 đến < 32 |
 | Cực non | **< 28** |
 | Già tháng | **≥ 42** |
 - Theo cân: nhẹ cân < 2.500 g, **rất nhẹ < 1.500 g**, **cực nhẹ < 1.000 g**.
-- Ước tuổi thai sau sinh: thang **New Ballard** (6 dấu thể chất + 6 dấu thần kinh cơ), tốt nhất trong **12–24 giờ**.
+- Ước tuổi thai sau sinh: thang **New Ballard** (6 dấu thể chất + 6 dấu thần kinh cơ), tốt nhất **< 12 giờ** sau sinh, chậm nhất trong 4 ngày đầu; sai số khoảng 2 tuần.
 - Nhìn trẻ non: da mỏng đỏ, nhiều lông tơ, ít nếp gan bàn chân, tai mềm, tinh hoàn chưa xuống hoặc môi lớn chưa che môi bé, **tay chân duỗi**.
 ## Trẻ non dễ gặp gì?
 | Cơ quan | Vấn đề |
@@ -642,20 +643,21 @@ Khám: Cân nặng 700 g, nhịp tim 120 lần/phút, co lõm ngực.
 ## Kháng sinh
 | Tình huống | Thuốc |
 | Sớm | **Ampicillin + gentamicin** |
-| Nghi viêm màng não | Ampicillin + **cefotaxime** (± gentamicin) |
-| Muộn, trong bệnh viện | **Vancomycin** + thuốc phủ Gram âm (theo khoa) |
+| Nặng hoặc nghi viêm màng não | Ampicillin + gentamicin + **cefotaxime** |
+| Muộn, từ cộng đồng | **Cefotaxime + gentamicin**; nghĩ tụ cầu thì thêm oxacillin |
+| Muộn, trong bệnh viện | Theo khoa: cefepime, piperacillin-tazobactam, meropenem, vancomycin. **Sốc: meropenem + vancomycin** |
 | HSV (mụn nước, co giật, men gan cao) | Thêm **acyclovir** |
 - Cấy âm và trẻ khỏe: **ngưng sau 36–48 giờ**.
-- Thời gian: nhiễm khuẩn huyết 7–14 ngày; viêm màng não liên cầu B **14 ngày**, Gram âm **21 ngày**.
+- Thời gian: khu trú 5–7 ngày; viêm phổi 7–10 ngày; nhiễm khuẩn huyết **10–14 ngày**; viêm màng não **21–28 ngày**. Gentamicin, amikacin không quá 5–7 ngày.
 ## Phòng ngừa
 - Tầm soát liên cầu nhóm B lúc **36–37 tuần**, **penicillin khi chuyển dạ**. Rửa tay, sữa mẹ, rút catheter sớm.
 >> Dấu hiệu sớm nhất thường là **bú kém** và người mẹ nói "con em lạ lắm".
 !! Trẻ sơ sinh nhiễm trùng **lạnh** đáng sợ hơn trẻ nóng.
 ## Phác đồ mới: số ngày kháng sinh ở trẻ 0–59 ngày (WHO 2024)
 | | Sách PNT | WHO 2024 |
-| Nhiễm khuẩn huyết | 7–14 ngày | Ampicillin + gentamicin **≥ 10 ngày** |
-| Viêm màng não | Liên cầu B 14, Gram âm 21 ngày | **≥ 3 tuần** |
-| Viêm phổi | Không ghi riêng | Ampicillin + gentamicin **≥ 7 ngày** |
+| Nhiễm khuẩn huyết | 10–14 ngày; gentamicin không quá 5–7 ngày | Ampicillin + gentamicin **≥ 10 ngày** |
+| Viêm màng não | 21–28 ngày | **≥ 3 tuần** |
+| Viêm phổi | 7–10 ngày | Ampicillin + gentamicin **≥ 7 ngày** |
 | Nghi tụ cầu | Không ghi riêng | Cloxacillin + gentamicin **≥ 10 ngày** |
 == CORE
 - Sớm ≤ 72 giờ: **liên cầu B, E. coli**. Muộn: tụ cầu, Gram âm.
@@ -664,7 +666,7 @@ Khám: Cân nặng 700 g, nhịp tim 120 lần/phút, co lõm ngực.
 - Sốt ở trẻ ≤ 28 ngày: **nhập viện, cấy đủ, chọc dò, kháng sinh**.
 - Bạch cầu **thấp** đáng lo hơn cao.
 - Sớm: ampicillin + gentamicin.
-- Viêm màng não: thêm cefotaxime.
+- Viêm màng não: thêm cefotaxime, **21–28 ngày**.
 - Mụn nước, co giật: **acyclovir**.
 - Cấy âm, trẻ khỏe: ngưng sau 36–48 giờ.
 - Không dùng ceftriaxone khi vàng da.
@@ -755,11 +757,11 @@ Khám: Tỉnh, mạch 142 lần/phút, huyết áp 70/42 mmHg, nhiệt độ 36,
 Xét nghiệm cận lâm sàng:
 Dịch não tủy: cấy ra E. coli nhạy cefotaxime, chọc lại sau 48 giờ đã vô trùng.
 ? Thời gian kháng sinh tối thiểu phù hợp nhất là bao lâu?
-+ 21 ngày :: Vi trùng Gram âm cần lâu nhất.
++ 21 ngày :: Viêm màng não sơ sinh điều trị 21–28 ngày.
 - 7 ngày :: Thời gian cho não mô cầu.
 - 10 ngày :: Thời gian cho phế cầu ở trẻ lớn.
-- 14 ngày :: Thời gian cho liên cầu nhóm B không biến chứng.
-! Gram âm: ba tuần.
+- 14 ngày :: Mới đủ cho nhiễm khuẩn huyết không viêm màng não.
+! Màng não sơ sinh: ba tuần trở lên.
 ?E5.4 CT
 Trẻ nam, 30 giờ tuổi, bú kém, thở rên, bác sĩ muốn chọc dò tủy sống trước khi cho kháng sinh.
 Bệnh sử: Xấu đi nhanh trong 3 giờ.

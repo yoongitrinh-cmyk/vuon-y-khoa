@@ -246,7 +246,7 @@ Siêu âm: nhân đặc, giảm âm nhẹ, không hạch.
 - **Chèn ép tĩnh mạch chủ trên**: phù mặt, tĩnh mạch ngực nổi. Khàn: liệt thần kinh quặt ngược trái.
 - Di căn: **não, xương, gan, thượng thận**.
 ## Tầm soát
-- **CT ngực liều thấp mỗi năm**: 50–80 tuổi, hút **≥ 20 gói-năm**, còn hút hoặc bỏ < 15 năm. X-quang và đàm không dùng để tầm soát.
+- **CT ngực liều thấp mỗi năm**: 50–80 tuổi, hút **từ 30 gói-năm** (sách PNT; Mỹ từ 2021: từ 20 gói-năm), còn hút hoặc bỏ < 15 năm. X-quang và đàm không dùng để tầm soát.
 ## Nốt phổi đơn độc (≤ 3 cm)
 - Việc đầu tiên: **so với phim cũ**. Không đổi ≥ 2 năm (nốt đặc) thì lành.
 | Gợi ý lành | Gợi ý ác |
@@ -292,7 +292,7 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 128/78 mmHg
 Xét nghiệm cận lâm sàng:
 X quang ngực năm ngoái bình thường.
 ? Cách tầm soát phù hợp nhất là gì?
-+ CT ngực liều thấp mỗi năm :: Trong tuổi 50–80, ≥ 20 gói-năm, bỏ < 15 năm: giảm tử vong do ung thư phổi.
++ CT ngực liều thấp mỗi năm :: Trong tuổi 50–80, trên 30 gói-năm, bỏ < 15 năm: giảm tử vong do ung thư phổi.
 - X-quang ngực mỗi 6 tháng :: Không làm giảm tử vong.
 - Tế bào học đàm mỗi năm :: Không đủ nhạy để tầm soát.
 - PET/CT mỗi năm :: Không dùng để tầm soát, nhiều dương giả.

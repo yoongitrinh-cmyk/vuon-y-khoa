@@ -196,7 +196,7 @@ Nguyên tắc: thi ở trường theo giáo trình PNT, phần mới ghi riêng 
 
 ### Rà liều Ngoại, Nhi ngày 28/12/2026
 
-Đối chiếu với văn bản của Bộ Y tế và hướng dẫn quốc tế. **Chưa so với từng trang sách gốc**, vì sách không nằm trong kho.
+Đối chiếu với văn bản của Bộ Y tế và hướng dẫn quốc tế. Đợt này chưa có sách; đợt so với từng trang sách là ngày 29/12/2026, bảng ở phần sau.
 
 | Chỗ | Vấn đề | Đã làm |
 |---|---|---|
@@ -214,11 +214,11 @@ Nguyên tắc: thi ở trường theo giáo trình PNT, phần mới ghi riêng 
 | `g1` | Cefazolin 1 g, 2 g khi trên 80 kg | Giữ theo sách, ghi thêm liều Mỹ: 2 g, và 3 g từ 120 kg |
 | `s19` | Bảng cân nặng RCOG mới | Đã đọc bản 9/2026, thêm bảng |
 
-Chưa chốt được, đang giữ theo sách: `h41` liều hydrocortisone và fludrocortisone sơ sinh (chưa đọc được hướng dẫn gốc); `h63` mạch ở độ 3 là trên 170 hay trên 150 (chưa có toàn văn Quyết định 292); `h27` số nhát thuốc cắt cơn (các nguồn khác nhau).
+Các chỗ từng để ngỏ (`h41`, `h63`, `h27`) đã chốt theo sách, xem bảng so liều Nhi, Ngoại ở dưới.
 
 ### Phác đồ mới và so liều Nội với sách (28/12/2026)
 
-Dòng chính của bài luôn theo **sách PNT**, vì đề của trường chấm theo sách. Hướng dẫn mới hơn nằm riêng trong mục hoặc ô có nhãn **Phác đồ mới**, luôn ghi nguồn và năm, và nói rõ khác sách chỗ nào. Build báo lỗi nếu thiếu năm hoặc thiếu dòng `#HD` (môn Sản: `hd:` ở đầu file). Có ở 78 bài: Nội 27, Ngoại 15, Nhi 23, Sản 13.
+Dòng chính của bài luôn theo **sách PNT**, vì đề của trường chấm theo sách. Hướng dẫn mới hơn nằm riêng trong mục hoặc ô có nhãn **Phác đồ mới**, luôn ghi nguồn và năm, và nói rõ khác sách chỗ nào. Build báo lỗi nếu thiếu năm hoặc thiếu dòng `#HD` (môn Sản: `hd:` ở đầu file). Có ở 75 bài: Nội 27, Ngoại 15, Nhi 20, Sản 13.
 
 Đã so liều môn Nội với *Điều trị bệnh Nội khoa 2023* và *Triệu chứng & Bệnh học* tập 1, 2. Những chỗ trang từng ghi lệch sách, đã sửa:
 
@@ -240,6 +240,50 @@ Dòng chính của bài luôn theo **sách PNT**, vì đề của trường ch�
 | `ckd` | Bù sắt khi TSAT ≤ 30%, ferritin ≤ 500; đích Hb 10–11,5 | Ferritin < 100 kèm TSAT < 20%; đích Hb 11–12 | 557, 558 |
 | `gout` | Prednisone 5–10 ngày; colchicine trong 24–36 giờ | 5 ngày; tốt nhất trong 24 giờ; dự phòng 1–2 lần/ngày | 609, 611 |
 | `loangxuong` | Canxi 1.000–1.200 mg, vitamin D 800–1.000 IU | 800–1.200 mg, 400–800 IU | 616 |
+
+Ngày 29/12/2026 đã so liều cả 86 bài Nhi và 27 bài Ngoại với *Bài giảng Nhi khoa* tập 1, 2 (PNT 2026) và *Ngoại khoa điều trị* (PNT 2023), đọc từ bản quét. 39 bài phải sửa (Nhi 36, Ngoại 3). Những chỗ trang từng ghi lệch sách:
+
+| Bài | Trước | Sách PNT | Trang |
+|---|---|---|---|
+| `h12` | CPAP bắt đầu 4–6 cmH₂O | 4–5, tối đa 6–7,5 | T1, 179 |
+| `h16` | Nhiễm khuẩn huyết 7–14 ngày, viêm màng não 14–21 | 10–14 ngày; 21–28 ngày; viêm phổi 7–10 | T1, 259 |
+| `h22` | Đạm bắt đầu 2–3, mỡ 1–2 g/kg | Đạm 1–2, mỡ 1, tăng tới 4 g/kg | T1, 440–442 |
+| `h25` | Rút lõm ngực kèm thở nhanh: nặng | WHO: viêm phổi; sách vẫn cho nhập viện | T1, 507–510 |
+| `h27` | Salbutamol 4–10 nhát mỗi 20 phút | 4–6 nhát mỗi 20–30 phút, tối đa 3 lần | T1, 558 |
+| `h28` | Mủ màng phổi 2–4 tuần | 4–6 tuần, tĩnh mạch ít nhất 2 tuần | T1, 575 |
+| `h32` | Không di chứng van: đến 21–25 tuổi | Đến 25 tuổi; thêm liều aspirin 100 mg/kg/ngày | T1, 636–637 |
+| `h33` | Furosemide 1–2 mg/kg/lần | Tĩnh mạch 0,5–1; uống 2–3 mg/kg/ngày | T1, 649 |
+| `h35` | Củng cố 4–8 tuần | 8 tuần, rồi giảm dần 6 tuần | T1, 669 |
+| `h37` | Đài bể thận 7–14 ngày, bàng quang 3–5 | 14 ngày; 7–10 ngày | T1, 700–701 |
+| `h38` | Mất không nhận biết 300–400 mL/m² | 30–40 mL/kg/ngày (đổi đáp án câu 20 kg) | T1, 715 |
+| `h40` | Duy trì từ 3 năm | MMF ít nhất 4 năm | T1, 752 |
+| `h41` | Hydrocortisone cấp cứu 50–100, lâu dài 10–15 mg/m² | 100 mỗi 6–8 giờ; 20–25 chia 3 | T2, 5–6 |
+| `h42` | Theo dõi mỗi 1–3 tháng | 1–2 tuần, 4 tuần, 2 tháng, 3–4 tháng theo tuổi | T2, 18 |
+| `h44` | Triptorelin 3,75 mg mọi cân nặng | 1,875 / 2,5 / 3,75 mg theo mốc 20, 30 kg | T2, 43 |
+| `h45` | Glucagon theo mốc 25 kg | 0,5 mg dưới 12 tuổi, 1 mg trên 12 tuổi | T2, 55 |
+| `h46` | Insulin 0,05–0,1; dịch 10 mL/kg giờ đầu; kali 40 | 0,1 (giảm nửa khi dưới 5 tuổi, toan nhẹ); 8–10 mL/kg/giờ × 2 giờ; kali 20–40 | T2, 65–67 |
+| `h49` | Uống sắt thêm 2–3 tháng | Thêm 1 tháng, tổng ít nhất 3 tháng | T2, 102 |
+| `h51` | Hb trước truyền 9–10,5 | 9,5–10,5 | T2, 134 |
+| `h52` | Yếu tố IX mỗi 12–24 giờ | Mỗi 24 giờ | T2, 151 |
+| `h59` | Trên 1–3 tháng: ceftriaxone + vancomycin | Dưới 3 tháng: cefotaxime + ampicillin + gentamicin; trên 3 tháng: ceftriaxone, thêm vancomycin khi nghi phế cầu kháng | T2, 242–245 |
+| `h60` | Acyclovir 10–15 mg/kg | 20 mg/kg mỗi 8 giờ mọi tuổi (có ghi chú mức quốc tế) | T2, 275 |
+| `h63` | Ghi "sách: IVIG 2 ngày", nghỉ học 10–14 ngày | Sách đã theo bản 2024: một liều; nghỉ 7–10 ngày | T2, 363–369 |
+| `h64` | NaCl 3% 3–5 mL/kg | 3–4 mL/kg trong 30 phút | T2, 379 |
+| `h66` | Ngưng thuốc sau 2 năm hết cơn | 3–5 năm, điện não bình thường | T2, 400 |
+| `h75` | Ceftriaxone 2–5 ngày | 3–5 ngày | T2, 538 |
+| `h78` | Tiểu > 0,5–1 mL/kg/giờ | > 1 mL/kg/giờ | T2, 591 |
+| `h79` | Áp-xe gan 4–6 tuần | 2–6 tuần | T2, 609 |
+| `h84` | Tăng cân tốt > 10 g/kg/ngày | ≥ 8 g/kg/ngày | T2, 690–691 |
+| `h85` | Còi xương 2.000 IU × 3 tháng | Dưới 6 tháng 1.500–2.000 IU × 3–4 tuần; trên 6 tháng 5.000 IU × 2–3 tuần (đổi đáp án câu 14 tháng tuổi) | T2, 702 |
+| `g4` | Mở ngực khi ra ngay 1.500 mL | Trên 1.500 mL trong 24 giờ, hoặc 250 mL/giờ × 3 giờ | 100–101 |
+| `g9` | Tầm soát từ 20 gói-năm | Từ 30 gói-năm | 234 |
+| `g27` | Bảng để mức dịch mới ở dòng chính | 5–10 mL/kg/giờ; mức mới để ở ô Phác đồ mới | 597 |
+
+Ngoài bảng còn sửa nhỏ ở `h15`, `h18`, `h23`, `h26`, `h62`, `h73`. `h18`, `h62`, `h63` bỏ nhãn "Phác đồ mới" vì sách bản 2026 đã ghi giống vậy.
+
+Hai điều cần biết khi dò sách Nhi: số trang in lệch số trang của file quét. Tập 1: trừ 6 (tới trang 613 của file), trừ 8 (616–744), trừ 10 (từ 746). Tập 2: trừ 8 (tới 154), trừ 6 (từ 155). Sách Ngoại bản quét thiếu trang 74, 607, 608.
+
+Sách ghi khác hướng dẫn quốc tế, trang theo sách và có ghi chú: `h37`, `h41`, `h60`, `h66`, `h85`. Riêng `h41` chưa mở được bản gốc hướng dẫn quốc tế.
 
 Chữ quét mờ, nên mở sách giấy xem lại: liều aspirin trong viêm màng ngoài tim (tr. 221, máy đọc ra "75-ỉ00 mg × 3", trang ghi 750–1.000 mg).
 

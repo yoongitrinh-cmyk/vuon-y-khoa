@@ -6,8 +6,9 @@
 == OVERVIEW
 ## Vi trùng theo tuổi
 | Tuổi | Vi trùng | Kháng sinh ban đầu |
-| **< 1 (–3) tháng** | **Liên cầu nhóm B, E. coli, Listeria** | **Cefotaxime + ampicillin** ± gentamicin |
-| **> 1–3 tháng** | **Phế cầu, não mô cầu**, Hib | **Ceftriaxone 100 mg/kg/ngày + vancomycin 60 mg/kg/ngày** |
+| **< 3 tháng** | **Liên cầu nhóm B, E. coli, Listeria** | **Cefotaxime + ampicillin + gentamicin** |
+| **> 3 tháng** | **Phế cầu, não mô cầu**, Hib | **Ceftriaxone 100 mg/kg/ngày**; nghi phế cầu kháng thuốc: **thêm vancomycin 60 mg/kg/ngày** |
+| Rất nặng, đe dọa tính mạng | Chưa rõ | Meropenem + vancomycin |
 | Sau mổ, dẫn lưu, chấn thương sọ | Tụ cầu, Gram âm | Vancomycin + ceftazidime hoặc meropenem |
 ## Dấu hiệu theo tuổi
 - **Nhũ nhi**: sốt hoặc **hạ thân nhiệt**, bú kém, **thóp phồng**, khóc thét, ói, co giật. **Cổ gượng thường không có dưới 12–18 tháng**.
@@ -22,8 +23,8 @@
 - **Đã uống kháng sinh**: cấy âm nhưng tế bào, đạm, đường vẫn gợi ý; làm **PCR**.
 - **Hoãn chọc dò** khi: tăng áp lực nội sọ, dấu thần kinh khu trú, hôn mê, **sốc, rối loạn đông máu**. → **Cấy máu, cho kháng sinh ngay, rồi CT**. **Không bao giờ hoãn kháng sinh**.
 ## Điều trị
-- **Dexamethasone 0,15 mg/kg mỗi 6 giờ × 2–4 ngày**, cho **trước hoặc cùng** liều kháng sinh đầu: giảm **điếc** (rõ với **Hib**). Không cho trẻ sơ sinh.
-- Thời gian: **não mô cầu 5–7 ngày; Hib 7–10; phế cầu 10–14; liên cầu B 14–21; Gram âm 21**.
+- **Dexamethasone 0,15 mg/kg mỗi 6 giờ × 3–4 ngày**, cho **trước hoặc cùng** liều kháng sinh đầu: giảm **điếc** (rõ với **Hib**). Không cho trẻ sơ sinh.
+- Thời gian: **não mô cầu 5–7 ngày; Hib 7–10; phế cầu 10–14; liên cầu B 14–21; Gram âm 21**. Trẻ dưới 3 tháng hoặc do tụ cầu: 14–21 ngày.
 - Hỗ trợ: dịch đủ, chống co giật, theo dõi natri (**SIADH** hay mất muối não).
 ## Biến chứng
 - **Điếc** (hay gặp nhất, nhất là phế cầu) → **đo thính lực trước khi về hoặc trong 4 tuần**. **Tụ dịch dưới màng cứng**: sốt kéo dài, vòng đầu to, thóp phồng. Não úng thủy, áp-xe, động kinh.
@@ -36,11 +37,11 @@
 | Tác nhân | Sách PNT | WHO 2025 |
 | Phế cầu | 10–14 ngày | 10–14 ngày |
 | Não mô cầu | 5–7 ngày | 5–7 ngày; đang có dịch: ceftriaxone **5 ngày** |
-| Không tìm ra vi khuẩn | Không ghi riêng | Xét ngưng sau **7 ngày** nếu hết sốt, tỉnh táo, sinh hiệu ổn **ít nhất 48 giờ**; chưa được vậy thì kéo dài và chọc dò lại |
+| Không tìm ra vi khuẩn | Cân nhắc ngưng sau 7 ngày nếu diễn tiến tốt | Xét ngưng sau **7 ngày** nếu hết sốt, tỉnh táo, sinh hiệu ổn **ít nhất 48 giờ**; chưa được vậy thì kéo dài và chọc dò lại |
 - Dịch não tủy không giống viêm màng não vi khuẩn thì ngưng corticoid. Đang có **dịch não mô cầu**: không dùng corticoid thường quy.
 == CORE
-- Sơ sinh: **liên cầu B, E. coli, Listeria** → cefotaxime + ampicillin.
-- Sau 3 tháng: **phế cầu, não mô cầu** → ceftriaxone + vancomycin.
+- Sơ sinh: **liên cầu B, E. coli, Listeria** → cefotaxime + ampicillin + gentamicin.
+- Sau 3 tháng: **phế cầu, não mô cầu** → ceftriaxone; nghi phế cầu kháng: thêm vancomycin.
 - Nhũ nhi: **thóp phồng**, không có cổ gượng.
 - Dịch: đục, neutrophil, **đường thấp, đạm cao, lactate cao**.
 - Có dấu tăng áp lực sọ: kháng sinh trước.
@@ -59,7 +60,7 @@ Khám: Lừ đừ, mạch 174 lần/phút, huyết áp 70/40 mmHg, nhiệt độ
 Xét nghiệm cận lâm sàng:
 Dịch não tủy: đục, 2.400 bạch cầu, 85% neutrophil, đường 18 mg/dL.
 ? Kháng sinh ban đầu phù hợp nhất là gì?
-+ Cefotaxime và ampicillin :: Phủ liên cầu B, E. coli và Listeria.
++ Cefotaxime, ampicillin và gentamicin :: Phủ liên cầu B, E. coli và Listeria.
 - Ceftriaxone đơn thuần :: Không phủ Listeria, tránh ở sơ sinh vàng da.
 - Vancomycin đơn thuần :: Không phủ Gram âm.
 - Azithromycin uống :: Không vào dịch não tủy.
@@ -177,7 +178,8 @@ Dịch não tủy: 1.800 bạch cầu, 88% neutrophil, đang chờ cấy.
 | **ADEM, MOG** | 1–3 tuần sau nhiễm trùng, đa ổ chất trắng | Methylprednisolone |
 ## Cấp cứu trước
 - ABC, chống co giật, chống phù não (đầu cao 30°, mannitol hoặc NaCl 3%), đường huyết, natri.
-- **Acyclovir tĩnh mạch ngay khi nghi viêm não**, không chờ PCR: 10–15 mg/kg mỗi 8 giờ (**sơ sinh 20 mg/kg**), **14–21 ngày**. Truyền chậm, đủ nước (**tinh thể thận**).
+- **Acyclovir tĩnh mạch ngay khi nghi viêm não**, không chờ PCR: **20 mg/kg mỗi 8 giờ**, **14–21 ngày** (sơ sinh 21 ngày). Truyền chậm, đủ nước (**tinh thể thận**).
+~~ Sách (tr. 275) ghi 20 mg/kg cho mọi tuổi. Nhiều hướng dẫn quốc tế chỉ dùng 20 mg/kg ở trẻ dưới 3 tháng, trẻ lớn hơn dùng **10–15 mg/kg** mỗi 8 giờ để bớt hại thận. Thi ở trường: theo sách. Đi lâm sàng: hỏi thầy cô và theo phác đồ bệnh viện.
 - **PCR HSV âm trong 72 giờ đầu** chưa loại trừ: **chọc lại sau 3–7 ngày** nếu còn nghi.
 - Kháng sinh phủ viêm màng não mủ cho đến khi loại trừ.
 ## Xét nghiệm
@@ -489,7 +491,7 @@ HBV DNA 4 × 10⁷ IU/mL; ALT bình thường.
 - **Có dấu cảnh báo cần truyền** (nôn nhiều, lừ đừ, không uống được, Hct tăng cao): **Ringer lactate 6–7 mL/kg/giờ × 1–3 giờ → 5 mL/kg/giờ × 2–4 giờ → 3 mL/kg/giờ**, thường ngưng sau 24–48 giờ.
 - **Sốc Dengue** (mạch nhẹ, **hiệu áp ≤ 20**, tay chân lạnh): **Ringer lactate 20 mL/kg/giờ**; cải thiện → 10 → 7 → 5 → 3 mL/kg/giờ.
 - **Sốc nặng** (mạch không bắt được, HA không đo được): **20 mL/kg trong 15 phút** → **cao phân tử** 10–20 mL/kg/giờ.
-~~ Phác đồ mới: Bộ Y tế 2023 (Quyết định 2760) ghi rõ từng bậc cho trẻ sốc Dengue: **20 mL/kg/giờ × 1 giờ → 10 × 1–2 giờ → 7,5 × 1–2 giờ → 5 × 3–4 giờ → 3 × 4–6 giờ**, ngưng sau 24–48 giờ. Khác sách ở bậc giữa: 7,5 thay vì 7. Đã tụt huyết áp thì 20 mL/kg đầu truyền trong 30 phút.
+~~ Sách theo Bộ Y tế 2023 (Quyết định 2760). Các bậc dịch cho trẻ sốc Dengue: **20 mL/kg/giờ × 1 giờ → 10 × 1–2 giờ → 7,5 × 1–2 giờ → 5 × 3–4 giờ → 3 × 4–6 giờ**, ngưng sau 24–48 giờ. Lưu đồ của sách (tr. 330) ghi 7,5, phần chữ (tr. 331) ghi 7: cùng một bậc. Đã tụt huyết áp thì 20 mL/kg đầu truyền trong 30 phút.
 - Không cải thiện: xem **Hct** – **tăng** → **cao phân tử hoặc albumin**; **giảm nhanh ≥ 20% hoặc < 35%** → **xuất huyết, truyền máu**.
 - Sửa: toan, **hạ calci, hạ đường**, xuất huyết (**ABCS**: Acidosis, Bleeding, Calcium, Sugar).
 - **Không truyền tiểu cầu dự phòng**; chỉ khi < 50.000 kèm xuất huyết nặng.
@@ -648,14 +650,14 @@ AST 4.200 U/L; ALT 2.900 U/L; INR 2,1; đường huyết 52 mg/dL.
 ## Điều trị theo độ
 - **Độ 1**: ngoại trú, paracetamol, ăn lỏng mát, dặn dấu nặng, tái khám **mỗi 1–2 ngày**.
 - **Độ 2a**: **nhập viện theo dõi**, **phenobarbital uống** 5–7 mg/kg/ngày.
-- **2b nhóm 1**: phenobarbital tĩnh mạch; xét IVIG nếu sau 6 giờ không cải thiện. **2b nhóm 2: IVIG 1 g/kg/ngày** (sách: 2 ngày), đầu cao 30°, oxy.
+- **2b nhóm 1**: phenobarbital tĩnh mạch; xét IVIG nếu sau 6 giờ không cải thiện. **2b nhóm 2: IVIG 1 g/kg một liều** truyền 6–12 giờ, chỉ thêm liều thứ hai sau 24 giờ khi bệnh **nặng hơn**; đầu cao 30°, oxy.
 - **Độ 3**: hồi sức, **đặt nội khí quản sớm**, **IVIG**, **milrinone** khi huyết áp cao; **dobutamine** (không dopamine), hạ sốt tích cực, xét lọc máu liên tục.
 - **Độ 4**: thở máy, chống sốc 5 mL/kg/15 phút có theo dõi, dobutamine, adrenaline, lọc máu, ECMO.
 - **Không corticoid thường quy, không kháng sinh** khi không bội nhiễm.
-~~ Phác đồ mới: Bộ Y tế 2024 (Quyết định 292) đổi cách dùng IVIG ở độ 2b nhóm 2: **một liều duy nhất 1 g/kg** truyền 6–12 giờ, chỉ thêm liều thứ hai sau 24 giờ nếu bệnh **nặng hơn**. Milrinone 0,4–0,75 µg/kg/phút khi huyết áp tâm thu > 110 (dưới 12 tháng), > 115 (12 đến dưới 24 tháng), > 120 mmHg (từ 24 tháng). Bản này cho nghỉ học 7–10 ngày, sách ghi 10–14 ngày.
+~~ Sách bản 2026 đã theo Bộ Y tế 2024 (Quyết định 292). Tài liệu cũ dạy truyền IVIG 2 ngày liền, nay không còn dùng. Milrinone 0,4–0,75 µg/kg/phút khi huyết áp tâm thu > 110 (dưới 12 tháng), > 115 (12 đến dưới 24 tháng), > 120 mmHg (từ 24 tháng).
 - Xét nghiệm báo nặng: bạch cầu > 16.000, **đường huyết > 160–180 mg/dL**, troponin, lactate tăng.
 ## Phòng
-- **Rửa tay xà phòng, lau đồ chơi bằng chloramine B**, nghỉ học **10–14 ngày**. Vắc-xin EV71 (tùy nước). **Cồn ít tác dụng** với enterovirus.
+- **Rửa tay xà phòng, lau đồ chơi bằng chloramine B**, nghỉ học **7–10 ngày**. Vắc-xin EV71 (tùy nước). **Cồn ít tác dụng** với enterovirus.
 >> "**Giật mình** là chuông thứ nhất, **mạch – mồ hôi – huyết áp** là chuông cuối."
 !! Sốt cao **khó hạ**, ói nhiều, **giật mình chới với lúc thiu thiu ngủ**: vào viện ngay.
 == CORE
@@ -668,7 +670,7 @@ AST 4.200 U/L; ALT 2.900 U/L; INR 2,1; đường huyết 52 mg/dL.
 - Phù phổi do **thần kinh**, tim không to.
 - Không corticoid thường quy.
 - Rửa tay **xà phòng**, không chỉ cồn.
-- Nghỉ học 10–14 ngày.
+- Nghỉ học 7–10 ngày.
 !! Bẫy thi: trẻ độ 3 có **huyết áp cao**, không phải thấp; tụt huyết áp là độ 4.
 == Q
 ?P3 PH
@@ -690,7 +692,7 @@ Khám: Quấy, mạch 156 lần/phút, huyết áp 98/56 mmHg, nhiệt độ 39,
 Xét nghiệm cận lâm sàng:
 Đường huyết 118 mg/dL; bạch cầu 14.200/mm3.
 ? Điều trị đặc hiệu phù hợp nhất là gì?
-+ IVIG 1 g/kg truyền tĩnh mạch :: Độ 2b nhóm 2: thất điều, mạch > 150. Sách ghi 2 ngày; Bộ Y tế 2024 chỉ 1 liều, thêm liều 2 khi nặng hơn.
++ IVIG 1 g/kg truyền tĩnh mạch :: Độ 2b nhóm 2: thất điều, mạch > 150. Một liều; thêm liều thứ hai khi nặng hơn.
 - Acyclovir tĩnh mạch 10 mg/kg :: Không tác dụng trên enterovirus.
 - Methylprednisolone 30 mg/kg :: Không dùng thường quy.
 - Ceftriaxone 100 mg/kg/ngày :: Không bội nhiễm.
