@@ -758,57 +758,102 @@ Nội soi: có giả mạc ở đại tràng.
 - Rửa tay xà phòng.
 !! Bẫy thi: thấy **nang amip** trong phân **chưa đủ** gọi lỵ amip.
 == Q
-?P3
-Bé 3 tuổi sốt 39,5 °C, đau quặn, mót rặn, đi phân nhầy máu 12 lần từ hôm qua, uống được, không mất nước nặng. Kháng sinh ban đầu theo Bộ Y tế?
+?P3 TH
+Trẻ nam, 3 tuổi, đến khám vì sốt và tiêu phân nhầy máu.
+Bệnh sử: Đau quặn, mót rặn, đi 12 lần từ hôm qua, uống được.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 134 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 39,5 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Bụng mềm, ấn đau hố chậu trái, không mất nước nặng.
+Xét nghiệm cận lâm sàng:
+Soi phân: nhiều hồng cầu, bạch cầu.
+? Kháng sinh ban đầu theo hướng dẫn của Bộ Y tế phù hợp nhất là gì?
 + Ciprofloxacin uống 3 ngày :: Lựa chọn đầu cho lỵ trực trùng.
 - Amoxicillin uống 10 ngày :: Shigella đã kháng cao.
 - Metronidazole uống 5 ngày :: Dành cho amip.
 - Không cần dùng kháng sinh :: Tiêu máu có sốt là có chỉ định.
 ! Sốt, rặn, máu: cipro 3 ngày.
-?P4
-Bé 4 tuổi lỵ đã uống ciprofloxacin đúng liều 2 ngày, vẫn sốt 39 °C, còn 14 lần phân máu, ăn kém. Bước đúng?
+?P4 TH
+Trẻ gái, 4 tuổi, tái khám vì lỵ chưa đỡ.
+Bệnh sử: Đã uống ciprofloxacin đúng liều 2 ngày, vẫn sốt, còn 14 lần phân máu, ăn kém.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 132 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Bụng mềm, ấn đau hố chậu trái, môi hơi khô.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 18.600/mm3; CRP 84 mg/L.
+? Bước xử trí phù hợp nhất là gì?
 + Đổi kháng sinh sang ceftriaxone, cấy và soi phân lại :: Đánh giá sau 48 giờ thất bại.
 - Dùng tiếp ciprofloxacin cho đến đủ hai tuần rồi tính :: Kháng thuốc nhiều khả năng.
 - Thêm loperamide để giảm số lần đi tiêu trong ngày :: Nguy cơ phình đại tràng.
 - Ngưng hết thuốc vì bệnh sẽ tự khỏi trong vài ngày :: Có biến chứng.
 ! 48 giờ là hạn chót cho thuốc đầu.
-?P5
-Bé 5 tuổi ăn thịt bò tái 4 ngày trước, đau bụng dữ, tiêu máu đỏ nhiều, 37,3 °C. Hb 11, tiểu cầu 160.000, creatinine bình thường. Kế hoạch an toàn?
+?P5 AT
+Trẻ nam, 5 tuổi, nhập viện vì đau bụng dữ và tiêu máu đỏ nhiều.
+Bệnh sử: Ăn thịt bò tái 4 ngày trước. Không ói.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 116 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37,3 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Bụng mềm, ấn đau lan tỏa, còn tiểu tốt.
+Xét nghiệm cận lâm sàng:
+Hb 11 g/dL; tiểu cầu 160.000/mm3; creatinine bình thường.
+? Kế hoạch an toàn phù hợp nhất là gì?
 + Bù dịch, theo dõi Hb, tiểu cầu, creatinine; khoan kháng sinh :: Nghi E. coli O157:H7, nguy cơ HUS.
 - Ciprofloxacin ba ngày và cho về, không cần thử máu lại :: Có thể tăng phóng thích độc tố.
 - Loperamide liều cao để cầm tiêu máu, tái khám sau 1 tuần :: Tăng nguy cơ HUS.
 - Mổ thăm dò vì tiêu máu đỏ lượng nhiều là lồng ruột :: Tuổi, bệnh sử không hợp.
 ! Máu mà không sốt: coi chừng thận.
-?P4
-Bé 2 tuổi sốt 40 °C, co giật toàn thân 5 phút, 6 giờ sau mới tiêu phân nhầy máu. Đường huyết 42, natri 126. Nhận định?
+?P4 CD
+Trẻ gái, 2 tuổi, nhập khoa Cấp cứu vì sốt cao và co giật toàn thân 5 phút.
+Bệnh sử: 6 giờ sau cơn giật mới tiêu phân nhầy máu.
+Tiền sử: Khỏe mạnh, tiêm chủng đủ.
+Khám: Lừ đừ, mạch 156 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 40 độ C, nhịp thở 34 lần/phút, SpO2 97% (khí trời). Cổ mềm, không yếu liệt, bụng ấn đau.
+Xét nghiệm cận lâm sàng:
+Đường huyết 42 mg/dL; Na 126 mmol/L.
+? Nhận định phù hợp nhất là gì?
 + Lỵ do Shigella có biến chứng chuyển hóa :: Co giật có thể đi trước tiêu máu.
 - Sốt co giật đơn giản, không cần xét nghiệm gì :: Có hạ đường, hạ natri.
 - Động kinh mới, bắt đầu thuốc chống co giật :: Có nguyên nhân cấp.
 - Viêm não do Shigella, cần acyclovir 21 ngày :: Acyclovir không liên quan.
 ! Giật rồi mới ra máu: Shigella.
-?P5
-Bé 8 tuổi 3 tuần nay đi phân nhầy ít máu, không sốt, vẫn đi học. Đã uống ciprofloxacin không đỡ. Soi phân tươi: dưỡng bào chứa hồng cầu. Điều trị đủ?
+?P5 TH
+Trẻ nam, 8 tuổi, đến khám vì đi phân nhầy ít máu 3 tuần nay.
+Bệnh sử: Không sốt, vẫn đi học. Đã uống ciprofloxacin không đỡ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Bụng mềm, ấn đau nhẹ hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Soi phân tươi: dưỡng bào chứa hồng cầu.
+? Điều trị đầy đủ và phù hợp nhất là gì?
 + Metronidazole rồi thuốc diệt nang trong lòng ruột :: Paromomycin hoặc diloxanide để ngừa tái phát.
 - Ceftriaxone trong bảy ngày rồi soi phân kiểm tra :: Không diệt amip.
 - Albendazole liều duy nhất cho cả gia đình uống :: Trị giun.
 - Metronidazole đơn thuần, không cần thêm gì nữa :: Còn nang, tái phát.
 ! Diệt con xâm lấn, rồi diệt nang.
-?E6.3T
-Tác nhân thường gặp nhất của hội chứng lỵ có sốt ở trẻ em?
+?E6.3 CS
+Khoa Tiêu hóa cấy phân cho 40 trẻ bị lỵ có sốt trong mùa mưa, bác sĩ chọn trước môi trường cấy cho tác nhân hay gặp nhất.
+Bệnh sử: Phần lớn trẻ 1–5 tuổi, sốt trên 38,5 độ C, đau quặn, mót rặn, phân nhầy máu lượng ít nhiều lần.
+Tiền sử: Khỏe mạnh trước đó, một số có anh chị cùng bệnh.
+Khám: Không trẻ nào mất nước nặng.
+Xét nghiệm cận lâm sàng:
+Soi phân: nhiều bạch cầu đa nhân và hồng cầu, không thấy dưỡng bào.
+? Tác nhân phù hợp nhất cần tìm là gì?
 + Shigella :: Hàng đầu theo WHO.
 - Vibrio cholerae :: Tiêu nước ồ ạt, không máu.
 - Rotavirus :: Tiêu nước, không máu.
 - Giardia lamblia :: Phân mỡ, không máu.
 ! Shigella.
-?E1.4
-Biện pháp nào hiệu quả nhất để cắt chuỗi lây Shigella ở nhà trẻ?
+?E1.4 PB
+Một nhà trẻ có 7 trẻ bị lỵ do Shigella trong 10 ngày.
+Bệnh sử: Các ca nối tiếp nhau trong cùng một lớp. Hai cô giáo vừa thay tã vừa chia thức ăn.
+Bối cảnh: Lớp có một bồn rửa, xà phòng hết từ tuần trước. Nước uống được đun sôi. Trẻ bệnh đã được cho nghỉ học.
+? Biện pháp phù hợp nhất để cắt chuỗi lây là gì?
 + Rửa tay xà phòng đúng lúc :: Liều nhiễm chỉ 10–100 vi khuẩn.
 - Đeo khẩu trang suốt ngày :: Không lây chính qua hô hấp.
 - Uống kháng sinh cả lớp :: Tạo kháng thuốc.
 - Ngủ mùng cả ban ngày :: Không lây qua muỗi.
 ! Tay sạch là vắc-xin của lỵ.
-?E2.5
-Bé 18 tháng lỵ nặng ngày 5, bụng chướng căng, đau, sốt 40 °C, mạch 180, lơ mơ. X-quang đại tràng ngang giãn 6 cm. Biến chứng và xử trí?
+?E2.5 CT
+Trẻ nam, 18 tháng tuổi, nằm viện ngày 5 vì lỵ nặng, nay lơ mơ.
+Bệnh sử: Bụng chướng căng, đau, giảm số lần tiêu.
+Tiền sử: Có uống loperamide 2 ngày trước khi nhập viện.
+Khám: Lơ mơ, mạch 180 lần/phút, huyết áp 78/42 mmHg, nhiệt độ 40 độ C, nhịp thở 44 lần/phút, SpO2 95% (khí trời). Bụng căng, mất nhu động ruột.
+Xét nghiệm cận lâm sàng:
+X quang bụng: đại tràng ngang giãn 6 cm.
+? Biến chứng và xử trí phù hợp nhất là gì?
 + Phình đại tràng nhiễm độc; hồi sức, hội chẩn ngoại :: Kháng sinh tĩnh mạch, giải áp.
 - Lồng ruột; tháo lồng bằng hơi áp lực cao :: Nguy cơ thủng.
 - Táo bón; thụt tháo bằng nước muối ấm :: Thủng đại tràng.

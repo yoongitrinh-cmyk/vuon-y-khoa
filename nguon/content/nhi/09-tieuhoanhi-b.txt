@@ -39,57 +39,95 @@
 - Vướng thức ăn: tăng bạch cầu ái toan.
 !! Bẫy thi: cho **nằm sấp** ngủ để bớt trớ là sai vì tăng đột tử.
 == Q
-?P3
-Bé 4 tháng trớ sữa 5–6 lần/ngày, không gắng sức, cười đùa, tăng 700 g/tháng, khám bình thường. Mẹ xin thuốc dạ dày. Cách làm?
+?P3 GT
+Trẻ nam, 4 tháng tuổi, đến khám vì trớ sữa 5–6 lần mỗi ngày, mẹ xin thuốc dạ dày.
+Bệnh sử: Trớ không gắng sức, cười đùa, bú tốt.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 136 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,7 độ C, nhịp thở 38 lần/phút, SpO2 99% (khí trời). Tăng 700 g/tháng, khám bình thường.
+? Cách xử trí phù hợp nhất là gì?
 + Trấn an, chia nhỏ cữ bú, bế đứng sau bú :: Trào ngược sinh lý.
 - Omeprazole mỗi sáng trong tám tuần :: Không giúp, có hại.
 - Siêu âm và nội soi thực quản sớm :: Không cần.
 - Cho nằm sấp khi ngủ cho bớt trớ :: Tăng nguy cơ đột tử.
 ! Trớ mà cười: để yên.
-?P4
-Bé 5 tháng trớ nhiều, quấy, chàm má, tiêu phân nhầy vài sợi máu, tăng cân chậm, bú sữa công thức. Đã chia nhỏ cữ và làm đặc sữa 2 tuần không đỡ. Bước tiếp?
+?P4 TH
+Trẻ gái, 5 tháng tuổi, tái khám vì trớ nhiều và quấy.
+Bệnh sử: Tiêu phân nhầy vài sợi máu. Đã chia nhỏ cữ và làm đặc sữa 2 tuần không đỡ. Bú sữa công thức.
+Tiền sử: Cha bị viêm mũi dị ứng.
+Khám: Tỉnh, mạch 138 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 38 lần/phút, SpO2 99% (khí trời). Chàm ở má, tăng cân chậm, bụng mềm.
+? Bước tiếp theo phù hợp nhất là gì?
 + Thử sữa đạm thủy phân hoàn toàn 2–4 tuần :: Dị ứng đạm bò giống trào ngược.
 - Tăng liều domperidone lên gấp đôi mỗi ngày :: Loạn nhịp, không hiệu quả.
 - Phẫu thuật Nissen để ngừa viêm phổi hít :: Quá sớm.
 - Đổi sang sữa bò tươi nguyên kem tiệt trùng :: Làm nặng.
 ! Trớ, chàm, phân nhầy máu: đạm bò.
-?P5
-Bé 8 tháng được gửi vì "co giật": sau bú ưỡn lưng, vẹo cổ, mắt vẫn nhìn, kéo dài vài phút, không tím. Điện não bình thường 2 lần. Đã uống phenobarbital không đỡ. Hướng đúng?
+?P5 CD
+Trẻ nam, 8 tháng tuổi, được chuyển đến vì "co giật", đã uống phenobarbital không đỡ.
+Bệnh sử: Sau bú ưỡn lưng, vẹo cổ, mắt vẫn nhìn, kéo dài vài phút, không tím.
+Tiền sử: Trớ nhiều từ 2 tháng.
+Khám: Tỉnh, mạch 130 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 99% (khí trời). Trương lực cơ và phản xạ bình thường.
+Xét nghiệm cận lâm sàng:
+Điện não bình thường 2 lần.
+? Hướng xử trí phù hợp nhất là gì?
 + Ngưng thuốc động kinh, điều trị trào ngược :: Hội chứng Sandifer.
 - Thêm levetiracetam vì đây là động kinh kháng trị :: Không phải động kinh.
 - Mổ cắt cơ ức đòn chũm vì vẹo cổ bẩm sinh :: Chỉ vẹo sau bú.
 - ACTH vì đây là co thắt nhũ nhi điển hình :: Không từng chùm, điện não bình thường.
 ! Ưỡn sau bú, vẫn tỉnh: Sandifer.
-?P4
-Bé trai 12 tuổi hen, chàm, 6 tháng nay nuốt vướng cơm, phải uống nước đẩy xuống, một lần kẹt miếng thịt. PPI 8 tuần không đỡ. Bước tiếp?
+?P4 CL
+Trẻ nam, 12 tuổi, đến khám vì nuốt vướng cơm 6 tháng nay.
+Bệnh sử: Phải uống nước đẩy xuống, một lần kẹt miếng thịt. Đã dùng PPI 8 tuần không đỡ.
+Tiền sử: Hen, chàm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bụng mềm, không sụt cân.
+Xét nghiệm cận lâm sàng:
+Bạch cầu ái toan 9%.
+? Bước tiếp theo phù hợp nhất là gì?
 + Nội soi sinh thiết nhiều chỗ thực quản :: Tìm viêm thực quản tăng bạch cầu ái toan.
 - PPI liều gấp đôi thêm sáu tháng nữa :: Chưa có chẩn đoán.
 - Test hơi thở tìm H. pylori rồi điều trị :: Không gây nuốt vướng.
 - Trấn an và dặn nhai kỹ khi ăn cơm :: Bỏ sót.
 ! Dị ứng và kẹt thức ăn: ái toan.
-?P5
-Bé 7 tháng trước đây không trớ, 2 tuần nay ói tăng dần, nhất là sáng, vòng đầu từ bách phân vị 50 lên 95. Phòng khám ghi "trào ngược". Điểm sai và việc cần làm?
+?P5 AT 21
+Trẻ gái, 7 tháng tuổi, đến khám vì ói tăng dần 2 tuần, phòng khám trước ghi "trào ngược".
+Bệnh sử: Ói nhiều nhất buổi sáng. Trước đây không trớ.
+Tiền sử: Sinh đủ tháng.
+Khám: Quấy, mạch 112 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Thóp căng, vòng đầu từ bách phân vị 50 lên 95.
+? Điểm sai và việc cần làm phù hợp nhất là gì?
 + Khởi phát trễ, vòng đầu tăng: chụp hình não :: Tăng áp lực nội sọ.
 - Không sai; tăng cường làm đặc sữa cho bé :: Có dấu đỏ.
 - Sai vì chưa đo pH thực quản trong 24 giờ :: Không phải hướng chính.
 - Sai vì chưa thử PPI liều cao bốn tuần liền :: Trì hoãn.
 ! Trào ngược không bắt đầu lúc 7 tháng.
-?E3.3T
-Trào ngược sinh lý thường tự hết vào khoảng tuổi nào?
+?E3.3 TL
+Trẻ gái, 5 tháng tuổi, tái khám vì trào ngược sinh lý, mẹ hỏi bao giờ con hết trớ để sắp xếp đi làm lại.
+Bệnh sử: Trớ 4–5 lần mỗi ngày, vui vẻ, bú tốt.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 134 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,7 độ C, nhịp thở 36 lần/phút, SpO2 99% (khí trời). Tăng cân đều, bụng mềm.
+? Khoảng tuổi phù hợp nhất để trả lời là gì?
 + 12–18 tháng :: Khi ngồi, đi và ăn đặc.
 - 1–2 tháng :: Lúc này mới bắt đầu.
 - 5–6 tuổi :: Quá trễ, phải tìm bệnh.
 - Sau dậy thì :: Không đúng.
 ! Biết đi thì hết trớ.
-?E4.4
-Tư thế ngủ đúng cho bé 3 tháng bị trào ngược?
+?E4.4 PB
+Trẻ nam, 3 tháng tuổi, đến khám vì trào ngược, mẹ hỏi nên cho con ngủ tư thế nào vì sợ sặc.
+Bệnh sử: Trớ sau bú, không tím, không ngưng thở. Nhà đang dùng nệm mềm và gối chèn.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 140 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Tăng cân tốt, phổi trong.
+? Tư thế ngủ phù hợp nhất là gì?
 + Nằm ngửa trên mặt phẳng cứng :: Giảm đột tử, không tăng sặc.
 - Nằm sấp, mặt quay sang bên :: Tăng đột tử.
 - Nằm nghiêng, chèn gối hai bên :: Dễ lật sấp, ngạt.
 - Ngồi trong ghế xe suốt đêm :: Tăng trào ngược, nguy cơ ngạt.
 ! Ngửa – phẳng – trống.
-?E5.5
-Bé 9 tuổi bại não, viêm phổi hít 4 lần trong năm, viêm thực quản độ C, đã PPI đủ 6 tháng, nuôi ăn qua ống, vẫn trào ngược nặng. Lựa chọn hợp lý?
+?E5.5 CT
+Trẻ nam, 9 tuổi, tái khám vì trào ngược nặng dai dẳng.
+Bệnh sử: Viêm phổi hít 4 lần trong năm. Nuôi ăn qua ống.
+Tiền sử: Bại não. Đã dùng PPI đủ 6 tháng.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 95% (khí trời). Cân nặng thấp, ran ẩm đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+Nội soi: viêm thực quản độ C.
+? Lựa chọn phù hợp nhất là gì?
 + Hội chẩn phẫu thuật chống trào ngược :: Biến chứng đe dọa, thất bại nội khoa.
 - Tiếp tục PPI suốt đời, không cần thêm gì :: PPI không ngăn được sặc.
 - Ngưng nuôi ăn qua ống, tập ăn cơm thường :: Tăng hít sặc.
@@ -146,64 +184,115 @@ Bé 9 tuổi bại não, viêm phổi hít 4 lần trong năm, viêm thực qu�
 - Ngưng PPI 2 tuần trước khi thử.
 !! Bẫy thi: cả nhà bị H. pylori **không** phải lý do điều trị cho trẻ không triệu chứng.
 == Q
-?P3
-Bé 11 tuổi đau thượng vị 3 tháng, đau lúc đói và 2 giờ sáng, bố loét tá tràng, Hb 9,8. Bước chẩn đoán đúng?
+?P3 CL
+Trẻ nam, 11 tuổi, đến khám vì đau thượng vị 3 tháng.
+Bệnh sử: Đau lúc đói và 2 giờ sáng.
+Tiền sử: Cha bị loét tá tràng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Niêm hơi nhạt, ấn đau thượng vị.
+Xét nghiệm cận lâm sàng:
+Hb 9,8 g/dL.
+? Bước chẩn đoán phù hợp nhất là gì?
 + Nội soi, sinh thiết làm mô học, urease và cấy :: Có dấu đỏ, cần kháng sinh đồ.
 - Test hơi thở, dương tính thì cho thuốc luôn :: Không dùng chẩn đoán lần đầu.
 - Kháng thể H. pylori trong huyết thanh :: Không có giá trị.
 - Phác đồ 3 thuốc thử rồi xem có đỡ không :: Tạo kháng thuốc.
 ! Đau đêm, thiếu máu: soi.
-?P4
-Bé 8 tuổi đau quanh rốn vài lần mỗi tuần, ăn ngủ tốt, tăng trưởng bình thường. Mẹ tự cho thử test hơi thở: dương tính, xin thuốc "diệt HP". Tư vấn?
+?P4 GT
+Trẻ gái, 8 tuổi, đến khám vì mẹ tự cho thử test hơi thở, dương tính, xin thuốc "diệt HP".
+Bệnh sử: Đau quanh rốn vài lần mỗi tuần, ăn ngủ tốt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Bụng mềm, tăng trưởng bình thường.
+Xét nghiệm cận lâm sàng:
+Hb 12,6 g/dL.
+? Tư vấn phù hợp nhất là gì?
 + Không tiệt trừ; xử trí đau bụng cơ năng :: Không dấu đỏ, không có loét.
 - Phác đồ bốn thuốc trong 14 ngày cho cả nhà :: Không có chỉ định.
 - PPI liều cao kéo dài trong sáu tháng liền :: Không cần.
 - Nội soi khẩn trong ngày để tìm ung thư :: Không có dấu báo động.
 ! Có vi khuẩn chưa phải có bệnh.
-?P5
-Bé 12 tuổi loét tá tràng, cấy H. pylori kháng clarithromycin, nhạy metronidazole và amoxicillin. Phác đồ?
+?P5 TH
+Trẻ nam, 12 tuổi, tái khám để nhận kết quả cấy vi khuẩn.
+Bệnh sử: Còn đau thượng vị lúc đói.
+Tiền sử: Loét tá tràng qua nội soi tuần trước. Không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Ấn đau nhẹ thượng vị.
+Xét nghiệm cận lâm sàng:
+Cấy H. pylori: kháng clarithromycin, nhạy metronidazole và amoxicillin.
+? Phác đồ phù hợp nhất là gì?
 + PPI, amoxicillin liều cao, metronidazole 14 ngày :: Bỏ thuốc đã kháng.
 - PPI, amoxicillin, clarithromycin trong 7 ngày :: Kháng, thời gian quá ngắn.
 - PPI đơn thuần sáu tuần vì đã có vết loét rồi :: Loét tái phát khi còn H. pylori.
 - Clarithromycin liều gấp đôi trong 14 ngày :: Không vượt được kháng thuốc.
 ! Kháng "clari" thì đổi "metro".
-?P4
-Bé 3 tuổi sốt được cho ibuprofen 6 ngày lúc bụng đói, nay ói máu nâu, tiêu phân đen, trước đó chưa từng đau bụng. Loại loét?
+?P4 CD
+Trẻ gái, 3 tuổi, nhập khoa Cấp cứu vì ói máu nâu và tiêu phân đen.
+Bệnh sử: Trước đó chưa từng đau bụng.
+Tiền sử: Sốt được cho ibuprofen 6 ngày lúc bụng đói.
+Khám: Tỉnh, mạch 128 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 37 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Ấn đau nhẹ thượng vị, gan lách không to.
+Xét nghiệm cận lâm sàng:
+Hb 9,9 g/dL; tiểu cầu 280.000/mm3.
+? Loại tổn thương phù hợp nhất là gì?
 + Loét thứ phát do NSAID :: Trẻ nhỏ, xuất huyết là dấu đầu tiên.
 - Loét nguyên phát do H. pylori :: Thường trẻ lớn, đau mạn.
 - Vỡ giãn tĩnh mạch thực quản :: Không có bệnh gan, lách to.
 - Túi thừa Meckel chảy máu :: Tiêu máu đỏ sậm, không ói máu.
 ! Ibuprofen lúc đói: đen phân.
-?P5
-Bé 10 tuổi đã uống đủ phác đồ tiệt trừ 14 ngày, hết đau. Mẹ hỏi cần làm gì để biết đã sạch vi khuẩn. Cách đúng?
+?P5 CL
+Trẻ nam, 10 tuổi, tái khám sau khi uống đủ phác đồ tiệt trừ 14 ngày, mẹ hỏi cần làm gì để biết đã sạch vi khuẩn.
+Bệnh sử: Hết đau bụng.
+Tiền sử: Loét tá tràng do H. pylori.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Bụng mềm, không đau.
+? Cách kiểm tra phù hợp nhất là gì?
 + Test hơi thở sau ≥ 4 tuần ngưng thuốc, đã nghỉ PPI 2 tuần :: Đánh giá tiệt trừ không xâm lấn.
 - Test hơi thở ngay ngày uống viên thuốc cuối cùng :: Âm giả.
 - Kháng thể trong máu, âm tính là đã sạch vi khuẩn :: Còn dương nhiều tháng, năm.
 - Không cần, vì hết đau nghĩa là vi khuẩn đã hết :: Triệu chứng không phản ánh.
 ! Đợi 4 tuần rồi thổi.
-?E6.3T
-Đau của loét tá tràng ở trẻ lớn thường có đặc điểm?
+?E6.3 BS
+Trẻ gái, 13 tuổi, đến khám vì đau thượng vị 2 tháng, bác sĩ hỏi kỹ giờ đau để xem có hợp với loét tá tràng không.
+Bệnh sử: Ợ hơi, có đêm thức giấc.
+Tiền sử: Ông nội từng mổ dạ dày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Ấn đau nhẹ thượng vị, không khối.
+Xét nghiệm cận lâm sàng:
+Hb 11,4 g/dL.
+? Đặc điểm đau phù hợp nhất với loét tá tràng là gì?
 + Đau lúc đói, ăn vào thì bớt :: Thường thức giấc ban đêm.
 - Đau ngay sau khi ăn, ăn càng đau :: Loét dạ dày.
 - Đau quanh rốn, hết khi được nghỉ học :: Cơ năng.
 - Đau hố chậu phải, tăng khi cử động :: Viêm ruột thừa.
 ! Đói là đau.
-?E1.4
-Trường hợp nào nên tiệt trừ H. pylori ở trẻ em?
+?E1.4 TH
+Phòng khám Tiêu hóa Nhi rà lại bốn trẻ đang được xin thuốc tiệt trừ H. pylori trong tuần.
+Bệnh sử: Cả bốn đều có ít nhất một xét nghiệm H. pylori dương tính.
+Tiền sử: Chưa trẻ nào từng dùng phác đồ tiệt trừ.
+Khám: Cả bốn có sinh hiệu bình thường, không thiếu máu.
+Bối cảnh: Bác sĩ chỉ cho thuốc khi lợi ích rõ, để tránh làm vi khuẩn kháng thuốc.
+? Trường hợp phù hợp nhất để tiệt trừ là gì?
 + Loét tá tràng trên nội soi, cấy H. pylori dương :: Chỉ định mạnh.
 - Đau bụng cơ năng, kháng nguyên phân dương :: Không có chỉ định.
 - Trẻ khỏe sống cùng ông bị ung thư dạ dày :: Cân nhắc, không thường quy.
 - Biếng ăn ở bé 2 tuổi, kháng thể máu dương :: Xét nghiệm không có giá trị.
 ! Có loét, có vi khuẩn: diệt.
-?E2.4
-Bé hẹn nội soi tìm H. pylori tuần sau, đang uống omeprazole. Dặn dò đúng?
+?E2.4 CL
+Trẻ nam, 12 tuổi, hẹn nội soi tìm H. pylori tuần sau, đang uống omeprazole mỗi sáng.
+Bệnh sử: Đau thượng vị 2 tháng, đã bớt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bụng mềm, không thiếu máu.
+Xét nghiệm cận lâm sàng:
+Hb 12,8 g/dL.
+? Lời dặn phù hợp nhất là gì?
 + Ngưng omeprazole đủ 2 tuần, dời lịch nếu còn ổn :: PPI gây âm giả.
 - Tiếp tục omeprazole đến sáng ngày soi cho đỡ đau :: Âm giả.
 - Đổi sang amoxicillin để chuẩn bị trước nội soi :: Kháng sinh phải nghỉ 4 tuần.
 - Uống gấp đôi omeprazole để vết loét kịp liền hẳn :: Che dấu.
 ! PPI làm vi khuẩn trốn.
-?E3.5
-Bé 13 tuổi đau thượng vị nhiều tháng, đột ngột đau dữ, bụng cứng như gỗ, mạch 128, X-quang có liềm hơi dưới hoành. Xử trí?
+?E3.5 CT
+Trẻ nam, 13 tuổi, nhập khoa Cấp cứu vì đột ngột đau bụng dữ.
+Bệnh sử: Đau thượng vị nhiều tháng, chưa điều trị.
+Tiền sử: Khỏe mạnh.
+Khám: Đau nhiều, mạch 128 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 37,8 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Bụng cứng như gỗ.
+Xét nghiệm cận lâm sàng:
+X quang: có liềm hơi dưới hoành.
+? Xử trí phù hợp nhất là gì?
 + Hồi sức, kháng sinh, PPI, mổ khâu lỗ thủng :: Thủng ổ loét.
 - Nội soi dạ dày bơm hơi để tìm vị trí thủng :: Tràn hơi thêm.
 - Antacid uống và theo dõi tại phòng khám :: Viêm phúc mạc.
@@ -250,57 +339,107 @@ Bé 13 tuổi đau thượng vị nhiều tháng, đột ngột đau dữ, bụn
 - Tái phát: MRCP, gen.
 !! Bẫy thi: độ cao của amylase **không** nói lên độ nặng.
 == Q
-?P3
-Bé 9 tuổi động kinh đang uống valproate, đau thượng vị lan lưng, ói 2 ngày. Lipase 1.240 U/L (bình thường < 60), siêu âm không sỏi. Xử trí nguyên nhân?
+?P3 TH
+Trẻ gái, 9 tuổi, nhập viện vì đau thượng vị lan lưng và ói 2 ngày.
+Bệnh sử: Đau liên tục, tăng khi ăn.
+Tiền sử: Động kinh, đang uống valproate.
+Khám: Mệt, mạch 112 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 37,6 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Ấn đau thượng vị, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Lipase 1.240 U/L (bình thường < 60).
+Siêu âm: không sỏi, đường mật không giãn.
+? Xử trí nguyên nhân phù hợp nhất là gì?
 + Ngưng valproate, đổi thuốc động kinh khác :: Thuốc gây viêm tụy hàng đầu ở trẻ.
 - Tăng valproate vì đau có thể là cơn động kinh :: Nặng thêm.
 - Cắt túi mật nội soi ngay trong tuần đầu này :: Không có sỏi.
 - Kháng sinh carbapenem dự phòng hai tuần :: Không có hoại tử nhiễm trùng.
 ! Đau bụng khi uống valproate: thử lipase.
-?P4
-Bé 10 tuổi viêm tụy cấp nhẹ giờ thứ 30: đã bớt đau, hết ói, đói, bụng mềm, lipase vẫn 900. Kế hoạch ăn uống?
+?P4 PH
+Trẻ nam, 10 tuổi, nằm viện giờ thứ 30 vì viêm tụy cấp nhẹ.
+Bệnh sử: Đã bớt đau, hết ói, đói.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 37 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Bụng mềm, ấn đau nhẹ thượng vị.
+Xét nghiệm cận lâm sàng:
+Lipase vẫn 900 U/L.
+? Kế hoạch ăn uống phù hợp nhất là gì?
 + Cho ăn lại ít béo ngay hôm nay :: Không cần chờ men về bình thường.
 - Nhịn cho đến khi lipase bình thường :: Kéo dài nằm viện, hại ruột.
 - Nuôi tĩnh mạch hoàn toàn trong 10 ngày :: Tăng nhiễm trùng.
 - Chỉ uống nước đường suốt một tuần :: Thiếu dinh dưỡng.
 ! Đói là ăn, không nhìn men.
-?P5
-Bé 12 tuổi viêm tụy cấp nặng, ngày 12 sốt lại 39,6 °C, bạch cầu 24.000. CT: hoại tử 40% có bóng khí. Bước đúng?
+?P5 TH
+Trẻ nam, 12 tuổi, nằm khoa Hồi sức ngày 12 vì viêm tụy cấp nặng, nay sốt lại.
+Bệnh sử: Đau tăng, ăn qua ống kém dung nạp.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 126 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 39,6 độ C, nhịp thở 28 lần/phút, SpO2 95% (khí trời). Bụng chướng, ấn đau thượng vị.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 24.000/mm3.
+CT bụng: hoại tử tụy 40% có bóng khí.
+? Bước xử trí phù hợp nhất là gì?
 + Meropenem, hội chẩn dẫn lưu theo từng bước :: Hoại tử nhiễm trùng.
 - Mổ mở cắt lọc rộng ngay trong đêm hôm đó :: Tử vong cao, nên trì hoãn, từng bước.
 - Theo dõi thêm vì sốt là do phản ứng viêm :: Bóng khí là nhiễm trùng.
 - Corticoid liều cao để giảm viêm toàn thân :: Có hại.
 ! Khí trong tụy: nhiễm trùng.
-?P4
-Bé 6 tuổi đau thượng vị, ói, khối căng thượng vị 5 tuần sau khi ngã đập bụng vào tay lái xe đạp. Siêu âm: nang 6 cm sau dạ dày, thành rõ. Chẩn đoán?
+?P4 CD
+Trẻ nam, 6 tuổi, đến khám vì đau thượng vị, ói, bụng trên căng.
+Bệnh sử: Ăn mau no.
+Tiền sử: Ngã đập bụng vào tay lái xe đạp 5 tuần trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,9 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Khối căng ở thượng vị.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nang 6 cm sau dạ dày, thành rõ.
+Lipase 210 U/L.
+? Chẩn đoán phù hợp nhất là gì?
 + Nang giả tụy sau chấn thương :: Xuất hiện sau 4 tuần, thành rõ.
 - Lồng ruột mạn tính ở hồi tràng :: Không phải nang.
 - U nguyên bào thận bên trái :: Ở hông lưng, đặc.
 - Nang ống mật chủ type I :: Ở vùng rốn gan, có vàng da.
 ! Tay lái và khối nang: tụy.
-?P5
-Bé gái 13 tuổi viêm tụy cấp lần thứ 3, huyết thanh đục như sữa, triglyceride 2.900 mg/dL, natri 124. Ngoài dịch và giảm đau, điều trị giúp hạ nguyên nhân?
+?P5 TH
+Trẻ gái, 13 tuổi, nhập viện vì viêm tụy cấp lần thứ 3.
+Bệnh sử: Đau thượng vị dữ từ hôm qua, ói.
+Tiền sử: Cha cũng từng viêm tụy lúc trẻ.
+Khám: Mệt, mạch 118 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 37,8 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Ấn đau thượng vị, vài u vàng nhỏ ở khuỷu tay.
+Xét nghiệm cận lâm sàng:
+Huyết thanh đục như sữa; triglyceride 2.900 mg/dL; Na 124 mmol/L; lipase 860 U/L.
+? Ngoài dịch và giảm đau, điều trị nguyên nhân phù hợp nhất là gì?
 + Insulin truyền tĩnh mạch kèm glucose :: Hoạt hóa lipoprotein lipase, hạ triglyceride.
 - Truyền nhũ tương lipid để đủ năng lượng :: Tăng triglyceride.
 - NaCl 3% để đưa natri lên 140 trong ngày :: Hạ natri giả do mỡ.
 - Cắt lách để hạ mỡ máu lâu dài cho bé :: Không có vai trò.
 ! Máu như sữa: insulin.
-?E4.3T
-Tiêu chuẩn men tụy để chẩn đoán viêm tụy cấp?
+?E4.3 CL
+Trẻ gái, 11 tuổi, nhập khoa Cấp cứu vì đau thượng vị lan lưng, bác sĩ trực phân vân kết quả men tụy đã đủ để gọi là viêm tụy cấp chưa.
+Bệnh sử: Đau 10 giờ, ói 4 lần.
+Tiền sử: Quai bị tuần trước.
+Khám: Mệt, mạch 108 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 37,7 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Ấn đau thượng vị.
+Xét nghiệm cận lâm sàng:
+Amylase 160 U/L (bình thường < 100); lipase đang chờ.
+Siêu âm: tụy bị hơi che.
+? Mức tăng men tụy phù hợp nhất để đủ tiêu chuẩn là gì?
 + Từ 3 lần giới hạn trên :: Amylase hoặc lipase.
 - Chỉ cần trên giới hạn trên :: Không đặc hiệu.
 - Trên 10 lần mới tính :: Bỏ sót nhiều.
 - Phải tăng cả hai men :: Một men là đủ.
 ! Ba lần.
-?E5.4
-Dấu hiệu nào cho biết viêm tụy cấp nặng?
+?E5.4 TL
+Khoa Hồi sức còn một giường, bác sĩ xem lại bốn trẻ viêm tụy cấp để chọn trẻ nặng nhất.
+Bệnh sử: Cả bốn nhập viện trong 3 ngày qua, đau thượng vị, ói.
+Tiền sử: Khỏe mạnh trước đó.
+Khám: Cả bốn tỉnh hoặc đang được an thần, huyết áp trong giới hạn theo tuổi.
+? Dấu hiệu phù hợp nhất với viêm tụy cấp nặng là gì?
 + Cần thở máy quá 48 giờ :: Suy tạng kéo dài.
 - Amylase 4.000 U/L :: Độ cao men không phản ánh độ nặng.
 - Đau lan ra sau lưng :: Hay gặp ở mọi mức độ.
 - Ói 5 lần ngày đầu :: Hay gặp ở mọi mức độ.
 ! Nặng là do tạng, không do men.
-?E6.5
-Bé 5 tuổi viêm tụy cấp lần 2, có vàng da từng đợt, sờ khối hạ sườn phải. Siêu âm: ống mật chủ giãn 28 mm hình thoi. Điều trị lâu dài?
+?E6.5 CT
+Trẻ gái, 5 tuổi, nhập viện vì viêm tụy cấp lần 2.
+Bệnh sử: Vàng da từng đợt từ năm ngoái.
+Tiền sử: Đợt viêm tụy trước cách đây 6 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37,4 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Vàng mắt nhẹ, sờ khối hạ sườn phải.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ống mật chủ giãn 28 mm hình thoi.
+? Điều trị lâu dài phù hợp nhất là gì?
 + Cắt nang ống mật chủ, nối gan – ruột :: Ngừa viêm tụy tái phát và ung thư đường mật.
 - Dẫn lưu nang vào tá tràng, giữ lại nang :: Còn nguy cơ ung thư.
 - Uống men tụy và ăn kiêng béo suốt đời :: Không chữa gốc.
@@ -349,57 +488,109 @@ Bé 5 tuổi viêm tụy cấp lần 2, có vàng da từng đợt, sờ khối 
 - Tìm ổ gốc: ruột thừa, đường mật.
 !! Bẫy thi: áp-xe amip thường **không có tiêu chảy** lúc khám.
 == Q
-?P3
-Bé 7 tuổi sốt 39 °C 9 ngày, đau hạ sườn phải, gan 4 cm ấn đau. Bạch cầu 22.000, CRP 210. Siêu âm: ổ giảm âm 7 cm thùy phải. Xử trí?
+?P3 TH
+Trẻ nam, 7 tuổi, nhập viện vì sốt 9 ngày và đau hạ sườn phải.
+Bệnh sử: Ăn kém, sụt 2 kg.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 124 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Gan 4 cm, ấn đau.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 22.000/mm3; CRP 210 mg/L.
+Siêu âm: ổ giảm âm 7 cm thùy phải gan.
+? Xử trí phù hợp nhất là gì?
 + Cấy máu, kháng sinh tĩnh mạch, dẫn lưu qua da :: Ổ > 5 cm, nhiễm độc.
 - Kháng sinh uống tại nhà, khám lại sau 4 tuần :: Ổ lớn, nhiễm độc.
 - Cắt thùy gan phải khẩn cấp ngay trong ngày :: Dẫn lưu trước.
 - Sinh thiết gan bằng kim lớn để tìm ung thư :: Bệnh cảnh nhiễm trùng rõ.
 ! Trên 5 cm: thuốc và dẫn lưu.
-?P4
-Bé 9 tuổi sống ở nông thôn, sốt nhẹ 3 tuần, sụt cân, đau hông phải. Một ổ 6 cm thùy phải, chọc ra dịch nâu sô-cô-la không mùi, nhuộm Gram âm, huyết thanh amip dương. Điều trị?
+?P4 TH
+Trẻ nam, 9 tuổi, sống ở nông thôn, nhập viện vì sốt nhẹ 3 tuần và đau hông phải.
+Bệnh sử: Sụt 3 kg. Tháng trước có tiêu nhầy máu vài ngày.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 108 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,2 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Gan 3 cm, ấn kẽ sườn đau.
+Xét nghiệm cận lâm sàng:
+Siêu âm: một ổ 6 cm thùy phải.
+Chọc hút: dịch nâu sô-cô-la không mùi, nhuộm Gram âm tính.
+Huyết thanh amip dương tính.
+? Điều trị phù hợp nhất là gì?
 + Metronidazole rồi thuốc diệt nang :: Áp-xe gan do amip.
 - Vancomycin đơn thuần trong sáu tuần :: Không diệt amip.
 - Triclabendazole một liều duy nhất :: Dành cho sán lá gan.
 - Isoniazid và rifampicin sáu tháng :: Dành cho lao.
 ! Mủ sô-cô-la: metro.
-?P5
-Bé trai 3 tuổi áp-xe gan do tụ cầu lần thứ 2 trong 14 tháng, từng viêm hạch mủ nách và viêm phổi do nấm. Dẫn lưu tốt. Bước không được quên?
+?P5 CL
+Trẻ nam, 3 tuổi, nằm viện vì áp-xe gan do tụ cầu lần thứ 2 trong 14 tháng.
+Bệnh sử: Đã dẫn lưu tốt, bớt sốt.
+Tiền sử: Từng viêm hạch mủ nách và viêm phổi do nấm.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 37,4 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Sẹo ở nách, gan 2 cm.
+Xét nghiệm cận lâm sàng:
+IgG, IgA, IgM, lympho bình thường.
+? Bước không được quên phù hợp nhất là gì?
 + Test DHR tìm bệnh u hạt mạn :: Khiếm khuyết diệt khuẩn của thực bào.
 - Nội soi dạ dày tìm H. pylori :: Không liên quan.
 - Định lượng yếu tố VIII và IX :: Không liên quan.
 - Đo điện tâm đồ Holter 24 giờ :: Không liên quan.
 ! Áp-xe quay lại: xét lính thực bào.
-?P4
-Bé 10 tuổi hay ăn rau cải xoong sống, sốt nhẹ, đau gan 1 tháng, bạch cầu ái toan 46%. CT: nhiều ổ nhỏ ngoằn ngoèo dưới bao gan. Thuốc?
+?P4 TH
+Trẻ gái, 10 tuổi, nhập viện vì sốt nhẹ và đau gan 1 tháng.
+Bệnh sử: Mệt, ăn kém, ngứa từng lúc.
+Tiền sử: Hay ăn rau cải xoong sống.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 37,9 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Gan 2 cm, ấn đau.
+Xét nghiệm cận lâm sàng:
+Bạch cầu ái toan 46%.
+CT bụng: nhiều ổ nhỏ ngoằn ngoèo dưới bao gan.
+? Thuốc phù hợp nhất là gì?
 + Triclabendazole :: Sán lá gan lớn Fasciola.
 - Metronidazole :: Dành cho amip.
 - Praziquantel :: Không hiệu quả với Fasciola.
 - Ceftriaxone :: Không diệt sán.
 ! Rau thủy sinh, ái toan ngất ngưởng: tricla.
-?P5
-Bé 6 tuổi áp-xe gan thùy trái 8 cm do amip, đang metronidazole ngày 2, đột ngột khó thở, tĩnh mạch cổ nổi, tiếng tim mờ, HA 74/58. Biến chứng và cứu ngay?
+?P5 CT
+Trẻ nam, 6 tuổi, nằm viện vì áp-xe gan thùy trái 8 cm do amip, đột ngột khó thở.
+Bệnh sử: Đang dùng metronidazole ngày 2. Đau lan lên ngực trái 30 phút nay.
+Tiền sử: Khỏe mạnh.
+Khám: Vật vã, mạch 156 lần/phút, huyết áp 74/58 mmHg, nhiệt độ 38,3 độ C, nhịp thở 44 lần/phút, SpO2 92% (khí trời). Tĩnh mạch cổ nổi, tiếng tim mờ, không mề đay, phổi trong.
+? Biến chứng và biện pháp cứu ngay phù hợp nhất là gì?
 + Vỡ vào màng tim; chọc hút dịch màng tim :: Chèn ép tim cấp.
 - Sốc phản vệ do metronidazole; adrenaline bắp :: Tiếng tim mờ, tĩnh mạch cổ nổi.
 - Thuyên tắc phổi; heparin tĩnh mạch liều cao :: Không phù hợp.
 - Viêm cơ tim do virus; milrinone truyền chậm :: Cần giải ép trước.
 ! Thùy trái nằm ngay dưới tim.
-?E1.3T
-Xét nghiệm hình ảnh đầu tiên khi nghi áp-xe gan ở trẻ em?
+?E1.3 CL
+Trẻ gái, 8 tuổi, nhập viện vì sốt 1 tuần và đau hạ sườn phải, bác sĩ nghĩ áp-xe gan.
+Bệnh sử: Đau tăng khi ho, ăn kém.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 118 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 39,2 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Gan 3 cm, ấn đau, không vàng da.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 19.000/mm3; CRP 156 mg/L.
+? Xét nghiệm hình ảnh đầu tiên phù hợp nhất là gì?
 + Siêu âm bụng :: Nhanh, không tia, hướng dẫn chọc hút.
 - MRI đường mật :: Khi nghi bệnh đường mật.
 - X-quang bụng đứng :: Ít giá trị.
 - PET-CT toàn thân :: Không cần.
 ! Siêu âm.
-?E2.4
-Bé áp-xe gan 4 cm đã dùng ceftriaxone và metronidazole 72 giờ, vẫn sốt 39,5 °C, đau tăng, ổ còn 5 cm. Bước tiếp?
+?E2.4 TH
+Trẻ nam, 5 tuổi, nằm viện vì áp-xe gan, đã dùng ceftriaxone và metronidazole 72 giờ.
+Bệnh sử: Vẫn sốt, đau tăng.
+Tiền sử: Nhọt ở mông 3 tuần trước.
+Khám: Mệt, mạch 132 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,5 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Gan 4 cm, ấn đau nhiều.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ổ từ 4 cm lên 5 cm, đã hóa mủ.
+Cấy máu đang chờ.
+? Bước tiếp theo phù hợp nhất là gì?
 + Dẫn lưu qua da, cấy mủ, thêm thuốc phủ tụ cầu :: Thất bại nội khoa sau 48–72 giờ.
 - Tiếp tục y nguyên thêm hai tuần nữa rồi đánh giá :: Đang xấu.
 - Chuyển sang uống và cho xuất viện theo dõi ngoại trú :: Nguy hiểm.
 - Thêm prednisone để giảm phản ứng viêm quanh ổ mủ :: Có hại.
 ! 72 giờ không đỡ: tháo mủ.
-?E3.5
-Bé 8 tuổi nhiều ổ áp-xe gan nhỏ, cấy máu E. coli. Ba tuần trước đau hố chậu phải tự uống thuốc rồi đỡ. Tĩnh mạch cửa có huyết khối. Nguồn gốc và việc cần tìm?
+?E3.5 CL 73
+Trẻ nam, 8 tuổi, nhập viện vì sốt cao, rét run và đau bụng.
+Bệnh sử: Sốt 6 ngày.
+Tiền sử: Ba tuần trước đau hố chậu phải, tự uống thuốc rồi đỡ.
+Khám: Mệt, mạch 130 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,7 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Gan 3 cm đau, ấn tức hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Cấy máu: E. coli.
+Siêu âm: nhiều ổ áp-xe gan nhỏ, huyết khối tĩnh mạch cửa.
+? Nguồn gốc và việc cần làm phù hợp nhất là gì?
 + Viêm ruột thừa biến chứng; CT bụng tìm ổ gốc :: Viêm tĩnh mạch cửa nhiễm trùng.
 - Viêm nội tâm mạc; siêu âm tim tìm mảnh sùi :: Hướng khi cấy ra tụ cầu, liên cầu.
 - Viêm tai giữa; nội soi tai và chụp CT xương :: Không theo đường cửa.
@@ -451,64 +642,118 @@ Bé 8 tuổi nhiều ổ áp-xe gan nhỏ, cấy máu E. coli. Ba tuần trướ
 - Lách to, gan tốt: huyết khối tĩnh mạch cửa.
 !! Bẫy thi: Hb bình thường trong **giờ đầu** không loại trừ mất máu nặng.
 == Q
-?P3
-Bé 2 tuổi khỏe, đột ngột tiêu máu đỏ sậm lượng nhiều 3 lần, không đau bụng, bụng mềm, xanh, mạch 158. Sau khi ổn huyết động, xét nghiệm nào giúp nhất?
+?P3 CL
+Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì đột ngột tiêu máu đỏ sậm lượng nhiều 3 lần.
+Bệnh sử: Không đau bụng, không sốt, không ói.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 158 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Xanh, bụng mềm. Sau bù dịch và máu, mạch còn 120 lần/phút.
+Xét nghiệm cận lâm sàng:
+Hb 7,2 g/dL.
+? Xét nghiệm giúp chẩn đoán phù hợp nhất là gì?
 + Xạ hình Tc-99m pertechnetate :: Túi thừa Meckel có niêm mạc dạ dày lạc chỗ.
 - Soi phân tìm trứng giun đũa :: Không gây chảy máu ồ ạt.
 - Test hơi thở tìm H. pylori :: Không phù hợp.
 - Chụp X-quang bụng đứng :: Ít giá trị.
 ! Máu nhiều mà không đau: Meckel.
-?P4
-Bé 6 tuổi ói máu đỏ 300 mL, mạch 162, HA 82/50, tay lạnh, lách 5 cm, gan không to, men gan và INR bình thường. Sinh non, từng đặt catheter tĩnh mạch rốn. Thuốc cần thêm song song hồi sức?
+?P4 TH
+Trẻ gái, 6 tuổi, nhập khoa Cấp cứu vì ói máu đỏ 300 mL.
+Bệnh sử: Ói 2 lần trong 1 giờ.
+Tiền sử: Sinh non, từng đặt catheter tĩnh mạch rốn.
+Khám: Lừ đừ, mạch 162 lần/phút, huyết áp 82/50 mmHg, nhiệt độ 36,6 độ C, nhịp thở 30 lần/phút, SpO2 96% (khí trời). Tay lạnh, lách 5 cm, gan không to.
+Xét nghiệm cận lâm sàng:
+Men gan và INR bình thường; tiểu cầu 92.000/mm3.
+? Thuốc cần thêm song song với hồi sức, phù hợp nhất là gì?
 + Octreotide truyền và ceftriaxone :: Giãn tĩnh mạch do huyết khối tĩnh mạch cửa.
 - Amoxicillin và clarithromycin uống :: Không cầm máu.
 - Vitamin K và chờ thêm sáu giờ :: INR bình thường.
 - Propranolol liều cao ngay lúc sốc :: Dùng phòng ngừa, không dùng lúc sốc.
 ! Lách to, gan tốt, rốn từng đặt ống.
-?P5
-Bé 9 tuổi xơ gan sau Kasai, vỡ giãn tĩnh mạch, đã ổn, Hb 7,8. Bác sĩ trẻ định truyền máu cho Hb lên 12. Góp ý đúng nhất?
+?P5 AT
+Trẻ nam, 9 tuổi, nằm khoa Hồi sức vì vỡ giãn tĩnh mạch thực quản, bác sĩ trẻ định truyền máu cho Hb lên 12 g/dL.
+Bệnh sử: Đã ổn, không ói máu thêm 8 giờ nay. Đang truyền octreotide.
+Tiền sử: Xơ gan sau mổ Kasai.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 36,9 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Chi ấm, lách to.
+Xét nghiệm cận lâm sàng:
+Hb 7,8 g/dL.
+? Góp ý phù hợp nhất là gì?
 + Không cần, giữ Hb 7–9; truyền quá gây vỡ lại :: Tăng áp lực tĩnh mạch cửa.
 - Đồng ý, Hb 12 mới bảo đảm oxy cho bé qua soi :: Nguy cơ tái xuất huyết.
 - Truyền huyết tương thay thế đến khi INR đạt 1,0 :: Quá tải, tăng áp cửa.
 - Ngưng octreotide trước rồi truyền máu thật nhanh :: Dễ vỡ lại.
 ! Giãn tĩnh mạch: đừng bơm quá căng.
-?P4
-Trẻ 2 ngày tuổi khỏe, bú mẹ, ói ra ít dịch lẫn máu đỏ. Núm vú mẹ nứt chảy máu. Đã tiêm vitamin K. Xét nghiệm giúp yên tâm?
+?P4 CL
+Trẻ gái, 2 ngày tuổi, sinh đủ tháng, ói ra ít dịch lẫn máu đỏ.
+Bệnh sử: Khỏe, bú mẹ. Núm vú mẹ nứt chảy máu.
+Tiền sử: Đã tiêm vitamin K lúc sinh.
+Khám: Hồng, mạch 142 lần/phút, huyết áp 66/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 46 lần/phút, SpO2 98% (khí trời). Bụng mềm, không bầm.
+Xét nghiệm cận lâm sàng:
+Hb 17,2 g/dL.
+? Xét nghiệm phù hợp nhất giúp yên tâm là gì?
 + Test Apt trên chất nôn :: Phân biệt HbA của mẹ và HbF của con.
 - Nội soi dạ dày cấp cứu :: Xâm lấn, trẻ khỏe.
 - Định lượng yếu tố VIII :: Không phù hợp.
 - CT bụng có cản quang :: Không cần.
 ! Máu của ai? Hỏi Apt.
-?P5
-Bé 20 tháng ăn kém, chảy dãi 10 ngày, nay ói một ít máu đỏ rồi ngưng. X-quang: vật tròn hai viền ở thực quản đoạn ngang quai động mạch chủ. Việc cần làm?
+?P5 CT 105
+Trẻ nam, 20 tháng tuổi, nhập khoa Cấp cứu vì ói một ít máu đỏ rồi ngưng.
+Bệnh sử: Ăn kém, chảy dãi 10 ngày.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 138 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 37,2 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Phổi trong, bụng mềm.
+Xét nghiệm cận lâm sàng:
+X quang ngực: vật tròn hai viền ở thực quản đoạn ngang quai động mạch chủ.
+? Việc cần làm phù hợp nhất là gì?
 + Báo ngoại lồng ngực, chuẩn bị máu trước khi lấy :: Pin cúc áo, chảy máu báo trước rò động mạch chủ.
 - Cho uống nước đẩy pin xuống dạ dày rồi theo dõi :: Nguy cơ chết đột ngột.
 - PPI và hẹn nội soi chương trình vào tuần kế tiếp :: Cấp cứu tối khẩn.
 - Gây nôn bằng siro ipecac để pin ra theo chất nôn :: Chống chỉ định.
 ! Hai viền và ít máu: bão sắp tới.
-?E4.3T
-Nguyên nhân tiêu máu đỏ lượng ít, dính ngoài phân cứng, đau khi đi cầu ở trẻ 3 tuổi?
+?E4.3 CD
+Trẻ nam, 3 tuổi, đến khám vì khóc mỗi lần đi cầu và có ít máu đỏ dính ngoài phân.
+Bệnh sử: Phân cứng, 4 ngày một lần, hay nín cầu.
+Tiền sử: Đang tập ngồi bô, ít ăn rau.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Bụng mềm, sờ được cục phân ở hố chậu trái.
+Xét nghiệm cận lâm sàng:
+Hb 12,1 g/dL.
+? Nguyên nhân phù hợp nhất là gì?
 + Nứt hậu môn :: Do táo bón, làm mềm phân.
 - Túi thừa Meckel :: Máu nhiều, không đau.
 - Lồng ruột :: Khóc cơn, phân nhầy máu.
 - Bệnh Crohn :: Hiếm ở tuổi này, có sụt cân.
 ! Phân cứng cứa rách.
-?E5.4
-Bé 4 tuổi khỏe, thỉnh thoảng có máu đỏ tươi phủ cuối phân, không đau, phân mềm, không táo bón, tăng trưởng tốt, 5 tháng nay. Chẩn đoán và xử trí?
+?E5.4 CD
+Trẻ gái, 4 tuổi, đến khám vì thỉnh thoảng có máu đỏ tươi phủ cuối phân 5 tháng nay.
+Bệnh sử: Không đau, phân mềm, không táo bón.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Bụng mềm, hậu môn không vết nứt, tăng trưởng tốt.
+Xét nghiệm cận lâm sàng:
+Hb 11,8 g/dL.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 + Polyp đại trực tràng thiếu niên; nội soi cắt :: Thường đơn độc, lành tính.
 - Lỵ trực trùng; ciprofloxacin trong ba ngày :: Không sốt, không mót rặn.
 - Bệnh trĩ; phẫu thuật cắt trĩ ngoại khoa sớm :: Hiếm ở trẻ nhỏ.
 - Dị ứng đạm bò; kiêng sữa cho đến hết đời :: Tuổi và diễn tiến không hợp.
 ! Máu cuối phân, bé vui: polyp.
-?E6.4
-Trẻ 5 tuổi ói máu, mạch 150, HA bình thường, chi mát, Hb 11,2 g/dL. Đánh giá đúng?
+?E6.4 TL
+Trẻ nam, 5 tuổi, nhập khoa Cấp cứu vì ói máu, người trực nói "huyết áp và Hb còn tốt nên chưa cần lo".
+Bệnh sử: Ói máu đỏ 2 lần trong 40 phút.
+Tiền sử: Uống ibuprofen 5 ngày vì sốt.
+Khám: Bứt rứt, mạch 150 lần/phút, huyết áp 94/62 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Chi mát, thời gian đổ đầy mao mạch 3 giây.
+Xét nghiệm cận lâm sàng:
+Hb 11,2 g/dL.
+? Đánh giá phù hợp nhất là gì?
 + Có thể đã mất 15–30% thể tích máu :: Độ II: mạch nhanh, Hb chưa kịp giảm.
 - Mất máu không đáng kể vì Hb còn trên 11 :: Hb chưa pha loãng.
 - An toàn vì huyết áp vẫn đang bình thường :: Huyết áp tụt muộn.
 - Mất trên 40%, sắp ngưng tim trong ít phút :: Phải hôn mê, tụt huyết áp.
 ! Mạch nói thật, Hb nói trễ.
-?E1.5
-Bé 8 tuổi loét tá tràng chảy máu, đã 20 mL/kg NaCl và 10 mL/kg hồng cầu lắng, vẫn mạch 160, HA 74/40, ống dạ dày ra máu đỏ liên tục. Bước quyết định?
+?E1.5 CT
+Trẻ nam, 8 tuổi, nằm khoa Hồi sức vì loét tá tràng chảy máu.
+Bệnh sử: Đã 20 mL/kg NaCl và 10 mL/kg hồng cầu lắng, ống dạ dày ra máu đỏ liên tục.
+Tiền sử: Đau thượng vị nhiều tháng.
+Khám: Lừ đừ, mạch 160 lần/phút, huyết áp 74/40 mmHg, nhiệt độ 36,4 độ C, nhịp thở 30 lần/phút, SpO2 96% (khí trời). Chi lạnh, xanh nhợt.
+Xét nghiệm cận lâm sàng:
+Hb 6,1 g/dL. Đang truyền PPI.
+? Bước quyết định phù hợp nhất là gì?
 + Tiếp tục truyền máu, nội soi cầm máu khẩn, báo ngoại khoa :: Chảy máu tiếp diễn dù hồi sức.
 - Chờ 24 giờ cho đủ thời gian PPI phát huy tác dụng rồi soi :: Trẻ đang sốc.
 - Chụp đại tràng cản quang để tìm thêm nguồn chảy máu dưới :: Nguồn ở trên đã rõ.

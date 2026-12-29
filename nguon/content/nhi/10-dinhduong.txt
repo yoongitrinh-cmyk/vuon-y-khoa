@@ -45,64 +45,106 @@
 - Non tháng: tuổi hiệu chỉnh đến 2 tuổi.
 !! Bẫy thi: nhìn **đường cong** quan trọng hơn một điểm; trẻ nhỏ con nhưng song song đường cong thường bình thường.
 == Q
-?P3
-Bé 12 tháng, sinh 3 kg. Nay đi vịn, nói "ba" có nghĩa, vẫy tay, 9,2 kg, dài 75 cm. Đánh giá?
+?P3 BS
+Trẻ gái, 12 tháng tuổi, khám sức khỏe định kỳ.
+Bệnh sử: Đi vịn, nói "ba" có nghĩa, vẫy tay.
+Tiền sử: Sinh đủ tháng, cân nặng lúc sinh 3 kg.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Cân nặng 9,2 kg, dài 75 cm.
+? Đánh giá phù hợp nhất là gì?
 + Bình thường về thể chất và tâm vận :: Gấp ba cân sinh, đủ mốc 12 tháng.
 - Chậm vận động vì chưa tự đi vững được :: Đến 15–18 tháng mới lo.
 - Chậm nói vì chưa nói được câu hai từ :: Mốc 24 tháng.
 - Suy dinh dưỡng vì chưa đạt đủ 12 kg :: 12 kg là mốc 2 tuổi.
 ! 1 tuổi: gấp ba cân, một từ.
-?P4
-Bé 22 tháng chưa nói từ nào, nhìn mắt, chỉ đồ, chơi bắt chước tốt, vận động bình thường. Từng viêm màng não mủ lúc 8 tháng. Xét nghiệm đầu tiên?
+?P4 CL
+Trẻ nam, 22 tháng tuổi, đến khám vì chưa nói từ nào.
+Bệnh sử: Nhìn mắt, chỉ đồ, chơi bắt chước tốt.
+Tiền sử: Viêm màng não mủ lúc 8 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Vận động bình thường, tai không viêm.
+? Xét nghiệm đầu tiên phù hợp nhất là gì?
 + Đo thính lực :: Điếc sau viêm màng não làm chậm nói.
 - Điện não đồ khi ngủ :: Không có cơn co giật.
 - M-CHAT rồi trị liệu tự kỷ :: Giao tiếp xã hội tốt.
 - Cắt thắng lưỡi ngay :: Không gây chậm nói hoàn toàn.
 ! Chưa nghe thì chưa nói.
-?P5
-Bé trai 19 tháng từng nói 10 từ, 3 tháng nay không nói nữa, gọi tên không quay lại, không chỉ tay, xếp xe thành hàng, thính lực bình thường. Bà nội nói "con trai chậm nói là thường". Việc đúng?
+?P5 PH
+Trẻ nam, 19 tháng tuổi, đến khám vì không nói nữa 3 tháng nay, bà nội nói "con trai chậm nói là thường".
+Bệnh sử: Từng nói 10 từ. Gọi tên không quay lại, không chỉ tay, xếp xe thành hàng.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, tránh nhìn mắt, mạch 114 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Vận động thô bình thường.
+Xét nghiệm cận lâm sàng:
+Đo thính lực: bình thường.
+? Việc nên làm phù hợp nhất là gì?
 + Gửi đánh giá tự kỷ và can thiệp sớm ngay :: Mất kỹ năng là dấu đỏ tuyệt đối.
 - Chờ đến 3 tuổi rồi mới đi khám chuyên khoa :: Mất giai đoạn vàng.
 - Cho học thêm video tiếng Anh mỗi ngày ở nhà :: Màn hình làm nặng thêm.
 - Uống thuốc bổ não trong ba tháng rồi xem lại :: Không có bằng chứng.
 ! Đã có rồi mất: đi ngay hôm nay.
-?P4
-Bé 9 tháng luôn với đồ bằng tay phải, tay trái nắm chặt, bò lệch, phản xạ gối trái tăng. Nghĩ đến?
+?P4 CD
+Trẻ nam, 9 tháng tuổi, khám sức khỏe, mẹ khoe con "thuận tay phải sớm".
+Bệnh sử: Luôn với đồ bằng tay phải, bò lệch.
+Tiền sử: Sinh đủ tháng, có nằm hồi sức 4 ngày.
+Khám: Tỉnh, mạch 126 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Tay trái nắm chặt, phản xạ gối trái tăng.
+? Chẩn đoán cần nghĩ phù hợp nhất là gì?
 + Yếu nửa người trái do tổn thương não :: Thuận tay trước 12–18 tháng là bất thường.
 - Thuận tay phải sớm vì bé thông minh hơn :: Diễn giải sai nguy hiểm.
 - Trật khớp vai trái bẩm sinh đơn thuần :: Không tăng phản xạ.
 - Chậm phát triển sinh lý, chờ 18 tháng :: Có dấu thần kinh khu trú.
 ! Thuận tay sớm: tay kia yếu.
-?P5
-Bé sinh 28 tuần (sớm 12 tuần), nay 9 tháng tuổi thật: ngồi chống tay, chuyền đồ, bập bẹ, chưa bò. Đánh giá?
+?P5 BS
+Trẻ gái, 9 tháng tuổi, sinh lúc 28 tuần (sớm 12 tuần), tái khám theo dõi phát triển.
+Bệnh sử: Ngồi chống tay, chuyền đồ, bập bẹ, chưa bò.
+Tiền sử: Bệnh màng trong, đã khỏi.
+Khám: Tỉnh, mạch 128 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Trương lực cơ bình thường, phản xạ đều hai bên.
+Xét nghiệm cận lâm sàng:
+Siêu âm não lúc xuất viện bình thường.
+? Đánh giá phù hợp nhất là gì?
 + Phù hợp với tuổi hiệu chỉnh 6 tháng :: Trừ 3 tháng sinh non.
 - Chậm phát triển nặng, cần chụp MRI não :: Quên hiệu chỉnh tuổi.
 - Chậm vận động do cho mang tã quá nhiều :: Không có căn cứ.
 - Phát triển vượt mức so với tuổi hiệu chỉnh :: Đúng mốc, không vượt.
 ! Non tháng: trừ phần sinh sớm.
-?E2.3T
-Trẻ bình thường tăng gấp ba cân nặng lúc sinh vào khoảng tuổi nào?
+?E2.3 BS
+Trẻ nam, 7 tháng tuổi, đến tiêm ngừa, mẹ lo con "đứng cân" vì tháng trước tăng 600 g mà tháng này chỉ tăng 400 g.
+Bệnh sử: Bú mẹ và ăn dặm tốt.
+Tiền sử: Sinh đủ tháng, cân nặng lúc sinh 3,2 kg.
+Khám: Tỉnh, mạch 130 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 34 lần/phút, SpO2 99% (khí trời). Cân nặng 8 kg, theo đúng đường bách phân vị.
+Bối cảnh: Bác sĩ giải thích tốc độ tăng cân chậm dần là bình thường và cho mẹ biết khi nào con nặng gấp ba lúc sinh.
+? Khoảng tuổi phù hợp nhất là gì?
 + 12 tháng :: Gấp đôi lúc 4–6 tháng.
 - 6 tháng :: Mới gấp đôi.
 - 24 tháng :: Khoảng gấp bốn.
 - 36 tháng :: Hơn gấp bốn.
 ! 6 đôi, 12 ba, 24 bốn.
-?E3.4
-Mốc nào ở trẻ 3 tuổi là bình thường?
+?E3.4 BS
+Một trường mầm non mời bác sĩ hướng dẫn cô giáo lớp 3 tuổi nhận ra trẻ chậm phát triển.
+Bệnh sử: Lớp có 18 trẻ vừa tròn 3 tuổi, tất cả sinh đủ tháng.
+Bối cảnh: Cô giáo soạn sẵn bốn nhóm kỹ năng và hỏi nhóm nào đúng với đa số trẻ tuổi này, để biết trẻ nào chưa theo kịp.
+? Nhóm kỹ năng phù hợp nhất với trẻ 3 tuổi là gì?
 + Đạp xe ba bánh, vẽ được vòng tròn :: Mốc 3 tuổi.
 - Nhảy dây, viết được tên của mình :: Khoảng 5–6 tuổi.
 - Mới biết đi vịn, nói một từ :: Mốc 12 tháng.
 - Vẽ hình tam giác, tự buộc dây giày :: Khoảng 5 tuổi trở lên.
 ! Ba tuổi: xe ba bánh, hình tròn.
-?E4.4
-Trẻ sơ sinh 4,3 kg sinh khó do kẹt vai. Phản xạ Moro tay phải không có, tay phải xoay trong, duỗi, bàn tay còn nắm. Tổn thương?
+?E4.4 BS
+Trẻ nam, 1 ngày tuổi, sinh đủ tháng, nặng 4,3 kg, được khám vì tay phải ít cử động.
+Bệnh sử: Bú tốt, khóc to.
+Tiền sử: Sinh khó do kẹt vai.
+Khám: Hồng, mạch 138 lần/phút, huyết áp 66/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Moro tay phải không có, tay phải xoay trong, duỗi, bàn tay còn nắm.
+Xét nghiệm cận lâm sàng:
+X quang: xương đòn và xương cánh tay bình thường.
+? Tổn thương phù hợp nhất là gì?
 + Liệt đám rối cánh tay C5–C6 :: Liệt Erb, tư thế "nhận tiền boa".
 - Xuất huyết não bán cầu phải :: Yếu bên trái, không khu trú vậy.
 - Bại não thể liệt cứng hai bên :: Không biểu hiện một bên lúc mới sinh.
 - Liệt Klumpke C8–T1 đơn thuần :: Mất nắm bàn tay.
 ! Kẹt vai, Moro một bên: Erb.
-?E5.5
-Bé 5 tháng, vòng đầu theo bách phân vị 50 lúc sinh, 75 lúc 2 tháng, 97 lúc này; cân nặng và chiều dài vẫn bách phân vị 50, thóp căng, mắt nhìn xuống. Bước tiếp?
+?E5.5 CL
+Trẻ nam, 5 tháng tuổi, khám sức khỏe, vòng đầu tăng nhanh.
+Bệnh sử: Bú kém hơn 2 tuần nay, hay quấy.
+Tiền sử: Vòng đầu ở bách phân vị 50 lúc sinh, 75 lúc 2 tháng.
+Khám: Tỉnh, mạch 124 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,7 độ C, nhịp thở 36 lần/phút, SpO2 99% (khí trời). Vòng đầu bách phân vị 97, cân nặng và chiều dài bách phân vị 50, thóp căng, mắt nhìn xuống.
+? Bước tiếp theo phù hợp nhất là gì?
 + Siêu âm não qua thóp, nghĩ não úng thủy :: Vòng đầu vượt đường, dấu mặt trời lặn.
 - Trấn an vì bách phân vị 97 vẫn còn trong giới hạn :: Đường cong đang vượt kênh.
 - Bổ sung vitamin D vì thóp chưa đóng lúc 5 tháng :: Thóp đóng 9–18 tháng.
@@ -152,64 +194,106 @@ Bé 5 tháng, vòng đầu theo bách phân vị 50 lúc sinh, 75 lúc 2 tháng,
 - Bú cạn một bên để có sữa béo.
 !! Bẫy thi: mẹ HBsAg dương **vẫn cho bú** sau khi bé đã tiêm HBIG và vắc-xin.
 == Q
-?P3
-Mẹ sinh ngày thứ 5 lo ít sữa. Bé bú 10 cữ/ngày, 7 tã ướt, phân vàng, cân đã ngừng sụt và tăng 25 g/ngày. Tư vấn?
+?P3 GT
+Sản phụ 26 tuổi, sau sinh ngày thứ 5, đến khám vì lo ít sữa.
+Bệnh sử: Trẻ bú 10 cữ/ngày, 7 tã ướt, phân vàng.
+Tiền sử: Con so, sinh thường, đủ tháng.
+Khám: Mẹ: hai vú căng, núm vú không nứt. Trẻ: mạch 142 lần/phút, huyết áp 68/40 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời), cân nặng đã ngừng sụt và tăng 25 g/ngày.
+? Tư vấn phù hợp nhất là gì?
 + Bé đủ sữa, tiếp tục bú mẹ hoàn toàn :: Tã ướt và cân nặng là thước đo.
 - Thêm 2 bình sữa công thức mỗi tối :: Làm giảm tiết sữa mẹ.
 - Uống thuốc kích sữa domperidone :: Không cần.
 - Cho uống thêm nước đường giữa cữ :: Không được trước 6 tháng.
 ! Đếm tã, xem cân.
-?P4
-Mẹ cho con bú 3 tuần, sốt 39 °C, vú trái đỏ, đau, cứng một vùng hình nêm, không phập phều. Xử trí?
+?P4 TH 45
+Phụ nữ 29 tuổi, đang cho con bú 3 tuần, đến khám vì sốt và đau vú trái.
+Bệnh sử: Sốt từ hôm qua, đau tăng khi cho bú.
+Tiền sử: Con so, sinh thường. Không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 39 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Vú trái đỏ, đau, cứng một vùng hình nêm, không phập phều.
+? Xử trí phù hợp nhất là gì?
 + Kháng sinh, tiếp tục cho bú và vắt cạn vú :: Viêm vú, bú giúp thông sữa.
 - Ngưng bú cả hai bên cho đến khi hết sốt :: Dễ thành áp-xe.
 - Rạch dẫn lưu ngay tại phòng khám trong ngày :: Chưa có áp-xe.
 - Bromocriptine để cai sữa trong vòng một tuần :: Không cần thiết.
 ! Viêm vú: bú tiếp cho thông.
-?P5
-Bé 6 ngày bú mẹ: ói, vàng da tăng, gan to, đục thủy tinh thể, nhiễm trùng huyết E. coli, chất khử niệu dương, glucose niệu âm. Việc dinh dưỡng phải làm ngay?
+?P5 TH
+Trẻ nam, 6 ngày tuổi, sinh đủ tháng, nhập viện vì ói và vàng da tăng.
+Bệnh sử: Bú mẹ hoàn toàn.
+Tiền sử: Cha mẹ cùng họ.
+Khám: Lừ đừ, mạch 168 lần/phút, huyết áp 62/36 mmHg, nhiệt độ 38,2 độ C, nhịp thở 54 lần/phút, SpO2 95% (khí trời). Vàng da, gan to, đục thủy tinh thể.
+Xét nghiệm cận lâm sàng:
+Cấy máu: E. coli.
+Nước tiểu: chất khử dương tính, glucose âm tính.
+? Việc dinh dưỡng phải làm ngay phù hợp nhất là gì?
 + Ngưng sữa mẹ, dùng sữa đậu nành không lactose :: Galactosemia.
 - Tăng số cữ bú mẹ để bilirubin xuống nhanh :: Nạp thêm galactose, hại gan não.
 - Đổi sang sữa công thức chuẩn từ đạm bò :: Vẫn có lactose.
 - Thêm bột gạo vào sữa mẹ để làm giảm ói :: Không giải quyết.
 ! Đục mắt, vàng da, E. coli: cấm galactose.
-?P4
-Bé 4 ngày tuổi vàng da 14 mg/dL, bú mẹ 5 cữ/ngày, sụt 11% cân, 2 tã ướt. Khám tốt. Biện pháp chính?
+?P4 PH 89
+Trẻ gái, 4 ngày tuổi, sinh đủ tháng, đến khám vì vàng da.
+Bệnh sử: Bú mẹ 5 cữ/ngày, 2 tã ướt.
+Tiền sử: Con đầu. Mẹ và con cùng nhóm máu.
+Khám: Tỉnh, mạch 146 lần/phút, huyết áp 66/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Vàng da tới bụng, sụt 11% cân nặng lúc sinh.
+Xét nghiệm cận lâm sàng:
+Bilirubin toàn phần 14 mg/dL, gián tiếp là chính.
+? Biện pháp chính phù hợp nhất là gì?
 + Sửa khớp ngậm, bú 8–12 cữ, theo dõi cân, bilirubin :: Vàng da do bú ít.
 - Ngưng bú mẹ hẳn hai tuần để tìm nguyên nhân :: Không có chỉ định.
 - Cho uống nước đường 5% giữa các cữ bú mẹ :: Làm bé bú ít hơn.
 - Thay máu ngay vì bilirubin đã vượt quá 10 mg :: Chưa tới ngưỡng ở trẻ đủ tháng khỏe.
 ! Bú ít thì vàng: cho bú nhiều.
-?P5
-Mẹ đi làm lại, vắt sữa lúc 7 giờ sáng để ở bàn (26 °C), 13 giờ mới cho vào ngăn mát, 6 ngày sau hỏi có dùng được không. Trả lời?
+?P5 PB
+Phụ nữ 30 tuổi, đi làm lại sau sinh 5 tháng, gọi điện hỏi sữa vắt để dành có dùng được không.
+Bệnh sử: Vắt sữa lúc 7 giờ sáng để ở bàn (26 độ C), 13 giờ mới cho vào ngăn mát, nay đã 6 ngày.
+Tiền sử: Trẻ khỏe, bú mẹ hoàn toàn.
+Bối cảnh: Ngăn mát tủ lạnh 4 độ C, sữa đựng trong bình có nắp, chưa hâm lần nào.
+? Trả lời phù hợp nhất là gì?
 + Không, vì quá 4 giờ ở phòng và quá 4 ngày :: Quy tắc 4 giờ – 4 ngày – 6 tháng.
 - Được, vì sữa mẹ có kháng thể nên không hỏng :: Vẫn nhiễm khuẩn.
 - Được, nếu đun sôi kỹ bằng lò vi sóng trước :: Nóng không đều, mất chất, không an toàn.
 - Được, nếu trộn chung với sữa mới vắt sáng nay :: Lây nhiễm khuẩn.
 ! 4 giờ, 4 ngày, 6 tháng.
-?E6.3T
-Hormone nào làm sữa phun ra khi bé mút?
+?E6.3 CS
+Sản phụ 24 tuổi, sau sinh ngày thứ 3, vú căng đầy nhưng sữa không chảy ra khi con mút.
+Bệnh sử: Lo lắng, đau vết khâu, mất ngủ. Trẻ ngậm đúng, mút mạnh rồi khóc.
+Tiền sử: Con so, sinh thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Hai vú căng, núm vú bình thường.
+Bối cảnh: Nữ hộ sinh cho nằm nghỉ, da kề da, chườm ấm và xoa lưng, 15 phút sau sữa phun ra.
+? Hormone phù hợp nhất giải thích hiện tượng sữa phun ra là gì?
 + Oxytocin :: Co tế bào cơ biểu mô quanh nang sữa.
 - Prolactin :: Tạo sữa.
 - Estrogen :: Ức chế tiết sữa.
 - Progesterone :: Ức chế tiết sữa trong thai kỳ.
 ! Pro tạo, oxy phun.
-?E1.4
-Trường hợp nào mẹ vẫn nên cho con bú?
+?E1.4 PB
+Khoa Hậu sản có bốn sản phụ được dặn "không cho con bú", bác sĩ xem lại từng người.
+Bệnh sử: Cả bốn đều muốn cho con bú, trẻ đủ tháng, khỏe.
+Tiền sử: Mỗi người có một bệnh hoặc đang dùng một thuốc khác nhau.
+Khám: Sinh hiệu của cả bốn bình thường.
+? Trường hợp phù hợp nhất để vẫn cho con bú là gì?
 + Mẹ viêm gan B mạn, bé đã tiêm HBIG và vắc-xin :: Bú mẹ không tăng lây.
 - Mẹ đang hóa trị ung thư vú bằng cyclophosphamide :: Chống chỉ định.
 - Mẹ vừa uống iod phóng xạ điều trị cường giáp :: Chống chỉ định.
 - Mẹ có mụn nước herpes ngay trên núm vú hai bên :: Tạm ngưng bên tổn thương.
 ! B và C vẫn bú.
-?E2.4
-Bé 2 tháng bú mẹ hoàn toàn, khỏe. Cần bổ sung chất gì mỗi ngày?
+?E2.4 PB
+Trẻ gái, 2 tháng tuổi, đến tiêm ngừa, mẹ hỏi có cần cho uống thêm chất gì mỗi ngày không.
+Bệnh sử: Bú mẹ hoàn toàn, khỏe.
+Tiền sử: Sinh đủ tháng. Mẹ con ít ra nắng vì ở chung cư.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Tăng cân tốt, khám bình thường.
+? Chất cần bổ sung phù hợp nhất là gì?
 + Vitamin D 400 IU :: Sữa mẹ nghèo vitamin D.
 - Vitamin C 100 mg :: Sữa mẹ đủ.
 - Calci 500 mg :: Sữa mẹ đủ.
 - Nước lọc 100 mL :: Không cho trước 6 tháng.
 ! Giọt nắng 400.
-?E3.5
-Bé 2 tháng bú mẹ, phân xanh lỏng bọt, đầy hơi, tăng cân ít. Mẹ đổi vú mỗi 5 phút "cho đều hai bên". Lý do và cách sửa?
+?E3.5 GT
+Trẻ nam, 2 tháng tuổi, đến khám vì tiêu phân xanh lỏng bọt và tăng cân ít.
+Bệnh sử: Đầy hơi. Mẹ đổi vú mỗi 5 phút "cho đều hai bên".
+Tiền sử: Sinh đủ tháng, bú mẹ hoàn toàn.
+Khám: Tỉnh, mạch 144 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Bụng mềm, không chàm, không máu trong phân.
+? Lý do và cách sửa phù hợp nhất là gì?
 + Bé nhận toàn sữa đầu; cho bú cạn một bên rồi mới đổi :: Sữa cuối giàu béo giúp tăng cân.
 - Bé dị ứng lactose; ngưng sữa mẹ vĩnh viễn từ hôm nay :: Không đúng.
 - Mẹ quá nhiều sữa; uống thuốc cai sữa để cho bớt sữa :: Không cần.
@@ -258,57 +342,94 @@ Bé 2 tháng bú mẹ, phân xanh lỏng bọt, đầy hơi, tăng cân ít. M�
 - Tiếp tục bú mẹ đến 24 tháng.
 !! Bẫy thi: nước hầm xương **không có** đủ đạm, sắt, calci; phải ăn **cả cái**.
 == Q
-?P3
-Bé tròn 6 tháng bú mẹ, ngồi có đỡ, với lấy muỗng của mẹ. Thực đơn khởi đầu tốt?
+?P3 PB
+Trẻ gái, 6 tháng tuổi, đến khám sức khỏe, mẹ hỏi thực đơn ăn dặm đầu tiên.
+Bệnh sử: Bú mẹ hoàn toàn, với lấy muỗng của mẹ.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 132 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 34 lần/phút, SpO2 99% (khí trời). Ngồi có đỡ, giữ đầu vững, tăng cân tốt.
+? Thực đơn khởi đầu phù hợp nhất là gì?
 + Bột loãng có thịt nghiền, rau, dầu, 1–2 bữa/ngày :: Đủ nhóm, giàu sắt, từ từ.
 - Nước hầm xương thay hẳn hai cữ bú mẹ mỗi ngày :: Nghèo đạm, sắt.
 - Mật ong pha nước ấm mỗi sáng cho nhuận trường :: Nguy cơ botulinum.
 - Nước cam ép 200 mL và bánh quy ngọt mỗi buổi :: Đường, không đủ chất.
 ! Có thịt, có dầu ngay từ đầu.
-?P4
-Bé 13 tháng chỉ ăn cháo xay với nước hầm xương, bú 900 mL sữa tươi/ngày, xanh, tăng cân chậm. Hai điều chỉnh quan trọng nhất?
+?P4 PB
+Trẻ nam, 13 tháng tuổi, đến khám vì xanh và tăng cân chậm.
+Bệnh sử: Chỉ ăn cháo xay với nước hầm xương, bú 900 mL sữa tươi/ngày.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 124 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Niêm nhạt, gan lách không to.
+Xét nghiệm cận lâm sàng:
+Hb 9,3 g/dL; MCV 66 fL.
+? Hai điều chỉnh phù hợp nhất là gì?
 + Ăn cả thịt băm, giảm sữa còn 400–500 mL :: Đủ sắt, đạm; sữa nhiều gây thiếu sắt.
 - Tăng nước hầm xương, thêm một bình sữa :: Làm nặng thêm.
 - Bỏ hẳn sữa, chỉ uống nước trái cây tươi :: Thiếu calci, thừa đường.
 - Uống men tiêu hóa, giữ nguyên chế độ ăn :: Không giải quyết.
 ! Ăn cái, bớt sữa.
-?P5
-Bé 5 tháng chàm nặng, dị ứng trứng đã xác định. Mẹ định tránh đậu phộng đến 3 tuổi. Lời khuyên theo bằng chứng hiện nay?
+?P5 PB 112
+Trẻ nam, 5 tháng tuổi, đến khám vì chàm nặng, mẹ định tránh đậu phộng đến 3 tuổi.
+Bệnh sử: Mới tập ăn dặm. Chưa từng ăn đậu phộng.
+Tiền sử: Dị ứng trứng đã xác định.
+Khám: Tỉnh, mạch 134 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,7 độ C, nhịp thở 36 lần/phút, SpO2 99% (khí trời). Chàm ở má và tay chân, phổi trong.
+? Lời khuyên theo bằng chứng hiện nay phù hợp nhất là gì?
 + Khám dị ứng, test rồi cho đậu phộng sớm nếu phù hợp :: Cho sớm giảm mạnh dị ứng đậu phộng.
 - Đồng ý tránh đậu phộng hoàn toàn đến khi đủ 3 tuổi :: Tăng nguy cơ dị ứng.
 - Cho ngay nguyên hạt đậu phộng rang để tập nhai :: Hóc dị vật.
 - Mẹ ngưng cho bú vì trong sữa có thể có đậu phộng :: Không có chỉ định.
 ! Tránh lâu lại dễ dị ứng.
-?P4
-Bé 2 tháng không có mẹ, 5 kg, khỏe. Bà pha sữa đặc có đường với nước. Hướng dẫn đúng?
+?P4 PB
+Trẻ gái, 2 tháng tuổi, đến khám sức khỏe, bà nuôi bằng sữa đặc có đường pha nước.
+Bệnh sử: Khỏe, bú 7 cữ mỗi ngày.
+Tiền sử: Không có mẹ. Sinh đủ tháng.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Cân nặng 5 kg.
+? Hướng dẫn phù hợp nhất là gì?
 + Sữa công thức nhũ nhi khoảng 750 mL/ngày :: 150 mL/kg/ngày, đúng thành phần.
 - Sữa đặc pha loãng hơn cho bé dễ tiêu :: Thừa đường, thiếu đạm.
 - Sữa đậu nành nấu tại nhà thay thế hẳn :: Không đủ chất.
 - Nước cháo loãng thêm chút muối và đường :: Suy dinh dưỡng, phù.
 ! 150 nhân với cân nặng.
-?P5
-Bé 3 tuổi khỏe, cân nặng trên bách phân vị 40 đều đặn, mẹ khổ sở vì "biếng ăn": mỗi bữa 90 phút, vừa ăn vừa xem điện thoại, bị ép nuốt, hay ói. Xử trí?
+?P5 GT
+Trẻ nam, 3 tuổi, đến khám vì mẹ than "biếng ăn".
+Bệnh sử: Mỗi bữa 90 phút, vừa ăn vừa xem điện thoại, bị ép nuốt, hay ói.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 102 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Cân nặng trên bách phân vị 40 đều đặn, khám bình thường.
+? Xử trí phù hợp nhất là gì?
 + Bữa ăn ≤ 30 phút, tắt màn hình, không ép, đúng giờ :: Tăng trưởng tốt; lỗi ở cách cho ăn.
 - Siro kích thích ăn có cyproheptadine trong sáu tháng :: Không chữa nguyên nhân.
 - Đặt ống thông dạ dày để bảo đảm năng lượng mỗi ngày :: Quá mức.
 - Tăng lên tám bữa mỗi ngày và tiếp tục ép đến khi hết :: Biếng ăn nặng thêm.
 ! Mẹ lo món, bé lo lượng.
-?E4.3T
-Thực phẩm nào không được cho trẻ dưới 1 tuổi vì nguy cơ ngộ độc botulinum?
+?E4.3 PB
+Trẻ gái, 8 tháng tuổi, đến khám sức khỏe, bà kể đang cho cháu ăn thêm vài món "cho mát và bổ".
+Bệnh sử: Ăn dặm 2 bữa mỗi ngày, bú mẹ. Táo bón nhẹ.
+Tiền sử: Sinh đủ tháng, không dị ứng.
+Khám: Tỉnh, mạch 128 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Tăng cân tốt, trương lực cơ bình thường.
+Bối cảnh: Bác sĩ xem danh sách món ăn bà ghi và cần khoanh đỏ một món phải ngưng ngay vì nguy cơ ngộ độc botulinum.
+? Món phù hợp nhất cần khoanh đỏ là gì?
 + Mật ong :: Có thể chứa bào tử Clostridium botulinum.
 - Lòng đỏ trứng chín :: Cho được từ khoảng 6 tháng.
 - Thịt bò băm chín :: Giàu sắt, nên cho.
 - Dầu mè, dầu ô liu :: Cần cho đủ năng lượng.
 ! Ong chờ sinh nhật đầu tiên.
-?E5.4
-Bé 4 tháng bú sữa công thức chuẩn, tiêu máu nhầy, chàm, mề đay sau bú. Loại sữa thay thế phù hợp?
+?E5.4 TH
+Trẻ nam, 4 tháng tuổi, đến khám vì tiêu máu nhầy và chàm.
+Bệnh sử: Bú sữa công thức chuẩn, nổi mề đay sau bú.
+Tiền sử: Mẹ bị hen.
+Khám: Tỉnh, mạch 138 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 38 lần/phút, SpO2 99% (khí trời). Chàm ở má, bụng mềm, tăng cân chậm.
+? Loại sữa thay thế phù hợp nhất là gì?
 + Sữa đạm thủy phân hoàn toàn :: Dị ứng đạm bò.
 - Sữa dê tươi tiệt trùng :: Dị ứng chéo cao.
 - Sữa không lactose thường :: Vẫn còn đạm bò.
 - Sữa thủy phân một phần :: Không đủ cho điều trị.
 ! Dị ứng đạm: cắt vụn đạm ra.
-?E6.5
-Bé 5 tháng nhập viện co giật, Na 116. Mẹ kể hết tiền nên pha 1 muỗng sữa với gấp ba lượng nước ghi trên hộp. Ngoài điều trị cấp, việc quan trọng nhất trước khi về?
+?E6.5 PB
+Trẻ gái, 5 tháng tuổi, nằm viện vì co giật do hạ natri, nay đã ổn, sắp về nhà.
+Bệnh sử: Mẹ kể hết tiền nên pha 1 muỗng sữa với gấp ba lượng nước ghi trên hộp.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 136 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,7 độ C, nhịp thở 36 lần/phút, SpO2 99% (khí trời). Cân nặng dưới bách phân vị 5, hết phù.
+Xét nghiệm cận lâm sàng:
+Na từ 116 lên 137 mmol/L.
+? Việc quan trọng và phù hợp nhất trước khi về là gì?
 + Dạy pha đúng, kết nối hỗ trợ sữa và xã hội :: Nguyên nhân là nghèo và pha loãng.
 - Kê muối viên cho bé uống mỗi ngày tại nhà :: Không giải quyết gốc.
 - Phenobarbital phòng co giật trong hai năm :: Co giật do hạ natri.
@@ -369,64 +490,108 @@ Bé 5 tháng nhập viện co giật, Na 116. Mẹ kể hết tiền nên pha 1 
 - Tăng > 10 g/kg/ngày là tốt.
 !! Bẫy thi: trẻ Kwashiorkor **cân nặng có thể gần bình thường** vì phù.
 == Q
-?P3
-Bé 18 tháng: CC/T −3,1 SD, CN/CC −0,5 SD, MUAC 138 mm, chơi tốt. Phân loại theo Waterlow?
+?P3 CD
+Trẻ gái, 18 tháng tuổi, khám dinh dưỡng tại trạm y tế.
+Bệnh sử: Chơi tốt, ăn đủ bữa.
+Tiền sử: Hai đợt viêm phổi trong năm đầu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 114 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). CC/T −3,1 SD, CN/CC −0,5 SD, MUAC 138 mm, không phù.
+? Phân loại theo Waterlow phù hợp nhất là gì?
 + Mạn đã hồi phục (thấp còi đơn thuần) :: Từng thiếu ăn lâu, hiện cân xứng.
 - Cấp tính mức độ nặng, cần nhập viện :: CN/CC bình thường.
 - Mạn đang tiến triển, cần dùng F-75 :: CN/CC phải thấp.
 - Bình thường, không cần tư vấn gì :: Chiều cao rất thấp.
 ! Thấp mà cân đối: chuyện cũ để lại.
-?P4
-Bé 2 tuổi phù hai chân và mặt, tóc hung dễ rụng, da bong từng mảng sẫm, gan 4 cm, lừ đừ, 35,2 °C, đường huyết 46. Việc đầu tiên?
+?P4 PH
+Trẻ nam, 2 tuổi, nhập viện vì phù hai chân và mặt.
+Bệnh sử: Bỏ ăn, lừ đừ 2 ngày.
+Tiền sử: Ăn cháo trắng nhiều tháng.
+Khám: Lừ đừ, mạch 96 lần/phút, huyết áp 82/48 mmHg, nhiệt độ 35,2 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Tóc hung dễ rụng, da bong từng mảng sẫm, gan 4 cm.
+Xét nghiệm cận lâm sàng:
+Đường huyết 46 mg/dL.
+? Việc cần làm đầu tiên phù hợp nhất là gì?
 + Glucose, ủ ấm, kháng sinh, F-75 cữ nhỏ :: Kwashiorkor giai đoạn ổn định.
 - Furosemide liều cao để rút phù trong ngày :: Giảm thể tích, tử vong.
 - F-100 và sắt liều cao cho mau tăng cân lại :: Quá sớm, nuôi ăn lại.
 - Albumin 20% truyền nhanh trong một giờ đầu :: Quá tải tim.
 ! Đường – ấm – kháng sinh – ăn ít một.
-?P5
-Bé 3 tuổi teo đét, ngày 3 nhập viện được cho ăn 200 kcal/kg/ngày "cho mau lại sức". Nay khó thở, phù, loạn nhịp, phospho 0,8 mg/dL, K 2,4. Chẩn đoán và xử trí?
+?P5 CD
+Trẻ gái, 3 tuổi, nằm viện ngày 3 vì suy dinh dưỡng nặng, nay khó thở.
+Bệnh sử: Được cho ăn 200 kcal/kg/ngày "cho mau lại sức".
+Tiền sử: Teo đét, ăn rất kém nhiều tháng.
+Khám: Mệt, mạch 148 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 93% (khí trời). Phù, mạch không đều, ran ẩm đáy phổi.
+Xét nghiệm cận lâm sàng:
+Phospho 0,8 mg/dL; K 2,4 mmol/L.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 + Hội chứng nuôi ăn lại; giảm năng lượng, bù phospho :: Kèm kali, magie, thiamine.
 - Nhiễm trùng huyết; chỉ cần đổi kháng sinh :: Hạ phospho sau tăng năng lượng.
 - Suy dinh dưỡng nặng thêm; tăng lên 250 kcal/kg :: Giết trẻ.
 - Suy thận cấp; hạn chế kali và lọc máu ngay :: Kali đang thấp.
 ! Đói lâu, ăn dồn: phospho sụp.
-?P4
-Bé 14 tháng MUAC 112 mm, không phù, tỉnh, đói, ăn hết gói thử RUTF, không sốt, không biến chứng. Nơi điều trị?
+?P4 PH
+Trẻ nam, 14 tháng tuổi, khám dinh dưỡng tại trạm y tế.
+Bệnh sử: Đói, ăn hết gói thử RUTF.
+Tiền sử: Cai sữa lúc 10 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 122 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,7 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). MUAC 112 mm, không phù, không sốt, không biến chứng.
+? Nơi điều trị phù hợp nhất là gì?
 + Ngoại trú với RUTF, khám mỗi tuần :: Suy dinh dưỡng cấp nặng không biến chứng, thèm ăn.
 - Nội trú đặt ống nuôi ăn bằng F-75 :: Dành cho có biến chứng, không thèm ăn.
 - Chỉ tư vấn ăn dặm, hẹn sau 6 tháng :: Nguy cơ tử vong cao.
 - Nuôi ăn tĩnh mạch hoàn toàn 2 tuần :: Nhiễm trùng, không cần.
 ! Còn thèm ăn thì ở nhà chữa được.
-?P5
-Bé 9 tháng CN/CC −3,4 SD, ăn đủ theo sổ ghi. Khám: thở 62, thổi toàn tâm thu, gan 3 cm, vã mồ hôi khi bú. Suy nghĩ đúng?
+?P5 CD 86
+Trẻ gái, 9 tháng tuổi, đến khám vì chậm tăng cân, mẹ bị trách "nuôi dở".
+Bệnh sử: Ăn đủ theo sổ ghi, vã mồ hôi khi bú.
+Tiền sử: Hai đợt viêm phổi.
+Khám: Tỉnh, mạch 152 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 62 lần/phút, SpO2 96% (khí trời). CN/CC −3,4 SD, thổi toàn tâm thu, gan 3 cm.
+? Suy nghĩ phù hợp nhất là gì?
 + Suy dinh dưỡng thứ phát do tim bẩm sinh, chữa tim song song :: Tiêu hao nhiều, bú mệt.
 - Suy dinh dưỡng do mẹ nuôi dở, chỉ cần dạy lại cách nấu bột :: Bỏ sót bệnh tim.
 - Bé có tạng gầy, không cần can thiệp vì ăn đã đủ theo tuổi :: < −3SD là nặng.
 - Suy dinh dưỡng do giun, tẩy giun rồi hẹn tái khám sau 3 tháng :: Không giải thích dấu tim.
 ! Ăn đủ mà gầy: tìm chỗ hao.
-?E1.3T
-Ngưỡng MUAC chẩn đoán suy dinh dưỡng cấp nặng ở trẻ 6–59 tháng?
+?E1.3 BS
+Cộng tác viên dinh dưỡng đo vòng cánh tay cho trẻ ở một xã sau lũ, cần biết con số nào phải chuyển đi điều trị ngay vì suy dinh dưỡng cấp nặng.
+Bệnh sử: Các gia đình ăn gạo cứu trợ và mì gói 3 tuần nay.
+Bảng số liệu: 86 trẻ 6–59 tháng được đo, MUAC từ 108 đến 162 mm, không trẻ nào phù. Trạm chỉ còn RUTF cho khoảng 10 trẻ.
+? Ngưỡng MUAC phù hợp nhất là bao nhiêu?
 + Dưới 115 mm :: Băng màu đỏ.
 - Dưới 125 mm :: Là mức vừa (115–125).
 - Dưới 135 mm :: Bình thường, nguy cơ nhẹ.
 - Dưới 145 mm :: Bình thường.
 ! 115 đỏ, 125 vàng.
-?E2.4
-Chất nào phải hoãn trong tuần đầu điều trị suy dinh dưỡng nặng nội trú?
+?E2.4 AT
+Trẻ gái, 16 tháng tuổi, nhập viện ngày đầu vì suy dinh dưỡng nặng, bác sĩ xem lại toa vi chất do phòng khám ghi.
+Bệnh sử: Tiêu lỏng, ăn kém.
+Tiền sử: Cai sữa lúc 8 tháng, ăn cháo trắng.
+Khám: Lừ đừ, mạch 138 lần/phút, huyết áp 80/44 mmHg, nhiệt độ 36 độ C, nhịp thở 34 lần/phút, SpO2 97% (khí trời). Phù mu chân, gan 3 cm.
+Bối cảnh: Toa có bốn chất, một chất phải hoãn trong tuần đầu.
+Xét nghiệm cận lâm sàng:
+Hb 8,6 g/dL; K 3,1 mmol/L.
+? Chất phù hợp nhất cần hoãn là gì?
 + Sắt :: Tăng stress oxy hóa, nuôi vi khuẩn.
 - Kẽm :: Cho từ đầu.
 - Kali :: Luôn cần thêm.
 - Vitamin A :: Cho theo chỉ định từ ngày đầu.
 ! Sắt đợi bé hết nhiễm trùng, thèm ăn.
-?E3.4
-Dấu hiệu nào phân biệt Kwashiorkor với Marasmus?
+?E3.4 CD
+Hai trẻ cùng 20 tháng tuổi nhập viện cùng ngày vì suy dinh dưỡng nặng, sinh viên được yêu cầu phân biệt thể Kwashiorkor với Marasmus.
+Bệnh sử: Cả hai ăn rất kém nhiều tháng, tiêu lỏng từng đợt.
+Tiền sử: Cả hai cai sữa trước 1 tuổi, ăn chủ yếu cháo trắng.
+Khám: Cả hai mạch 110–120 lần/phút, nhiệt độ 36 độ C, cơ mỏng, tóc thưa.
+? Dấu hiệu phù hợp nhất hướng tới Kwashiorkor là gì?
 + Phù và gan to nhiễm mỡ :: Thiếu đạm, vi chất, stress oxy hóa.
 - Mất lớp mỡ dưới da ở má :: Marasmus.
 - Vẻ mặt cụ già, mắt lanh lợi :: Marasmus.
 - Cơ mông teo, da nhăn thừa :: Marasmus.
 ! Kwash là phù.
-?E4.5
-Bé 20 tháng suy dinh dưỡng nặng, tiêu chảy, lơ mơ, chi lạnh, CRT 5 giây, mạch 180 yếu. Bù dịch thế nào?
+?E4.5 TH
+Trẻ nam, 20 tháng tuổi, nhập khoa Cấp cứu vì lơ mơ.
+Bệnh sử: Tiêu lỏng 3 ngày, không uống được.
+Tiền sử: Suy dinh dưỡng nặng.
+Khám: Lơ mơ, mạch 180 lần/phút, huyết áp 66/38 mmHg, nhiệt độ 35,6 độ C, nhịp thở 40 lần/phút, SpO2 95% (khí trời). Mạch yếu, chi lạnh, thời gian đổ đầy mao mạch 5 giây.
+Xét nghiệm cận lâm sàng:
+Đường huyết 58 mg/dL, đã được bù.
+? Cách bù dịch phù hợp nhất là gì?
 + Truyền 10–15 mL/kg trong 1 giờ, theo dõi sát :: Sốc thật mới truyền, chậm, đánh giá lại liên tục.
 - Bơm nhanh 20 mL/kg trong 5 phút, lặp ba lần :: Quá tải tim yếu.
 - Chỉ ReSoMal uống vì không bao giờ được truyền :: Sốc, lơ mơ cần tĩnh mạch.
@@ -482,64 +647,116 @@ Bé 20 tháng suy dinh dưỡng nặng, tiêu chảy, lơ mơ, chi lạnh, CRT 5
 - Vô phương với D: hạ phospho liên kết X.
 !! Bẫy thi: calci máu **bình thường** không loại trừ còi xương (PTH đang bù).
 == Q
-?P3
-Bé 14 tháng bú mẹ, ở nhà kín, chưa biết đi, trán dô, cổ tay to, chuỗi hạt sườn. Calci 8,8, phospho 2,6, phosphatase kiềm 1.450, 25-OH-D 7 ng/mL. Điều trị?
+?P3 TH
+Trẻ nam, 14 tháng tuổi, đến khám vì chưa biết đi.
+Bệnh sử: Bú mẹ, ở nhà kín, ra mồ hôi trộm.
+Tiền sử: Chưa từng uống vitamin D.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Trán dô, cổ tay to, chuỗi hạt sườn.
+Xét nghiệm cận lâm sàng:
+Calci 8,8 mg/dL; phospho 2,6 mg/dL; phosphatase kiềm 1.450 U/L; 25-OH-D 7 ng/mL.
+? Điều trị phù hợp nhất là gì?
 + Vitamin D 2.000 IU/ngày ≥ 3 tháng kèm calci :: Còi xương do thiếu vitamin D.
 - Vitamin D 400 IU/ngày trong hai tuần đầu :: Liều phòng ngừa.
 - Phospho uống và burosumab tiêm mỗi tháng :: Dành cho thể liên kết X.
 - Bó bột nắn chân cong trong vòng sáu tháng :: Chưa cần, sẽ tự thẳng dần.
 ! Xương loe, D thấp: 2.000 trong 3 tháng.
-?P4
-Bé 2 tuổi 10 kg đang mắc sởi, loét miệng, sợ ánh sáng, chưa từng uống vitamin A. Bổ sung thế nào?
+?P4 TH
+Trẻ gái, 2 tuổi, nằm viện vì sởi.
+Bệnh sử: Loét miệng, sợ ánh sáng, ăn kém.
+Tiền sử: Chưa từng uống vitamin A, chưa tiêm sởi.
+Khám: Mệt, mạch 134 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 39,2 độ C, nhịp thở 34 lần/phút, SpO2 96% (khí trời). Cân nặng 10 kg. Ban đỏ toàn thân, giác mạc còn trong.
+? Cách bổ sung vitamin A phù hợp nhất là gì?
 + 200.000 IU hôm nay và ngày mai, nhắc sau 2 tuần :: Có dấu mắt, trên 1 tuổi.
 - 100.000 IU một liều duy nhất, không cần nhắc lại :: Liều 6–12 tháng, thiếu lần.
 - Không cho vì vitamin A có thể làm cho sởi nặng lên :: Giảm tử vong và mù.
 - 10.000 IU uống mỗi ngày liên tục trong sáu tháng :: Không phải phác đồ.
 ! Sởi: hai ngày, hai viên.
-?P5
-Bé 4 tháng bú mẹ, mẹ kiêng cữ chỉ ăn cơm trắng với muối, đột ngột khóc không thành tiếng, tím, tim nhanh, gan to, sốc, lactate 12. Điều trị nội khoa thường quy không đỡ. Thuốc thử cứu mạng?
+?P5 TH
+Trẻ nam, 4 tháng tuổi, nhập khoa Cấp cứu vì đột ngột khóc không thành tiếng và tím.
+Bệnh sử: Điều trị nội khoa thường quy 2 giờ không đỡ.
+Tiền sử: Bú mẹ hoàn toàn. Mẹ kiêng cữ chỉ ăn cơm trắng với muối.
+Khám: Li bì, mạch 196 lần/phút, huyết áp 58/30 mmHg, nhiệt độ 36,4 độ C, nhịp thở 60 lần/phút, SpO2 88% (đang thở oxy). Gan 5 cm, chi lạnh, phù nhẹ.
+Xét nghiệm cận lâm sàng:
+Lactate 12 mmol/L.
+Siêu âm tim: tim phải giãn, cấu trúc bình thường.
+? Thuốc thử cứu mạng phù hợp nhất là gì?
 + Thiamine tĩnh mạch :: Beriberi thể tim, đáp ứng trong vài giờ.
 - Vitamin C tĩnh mạch :: Không giải thích suy tim.
 - Hydrocortisone tĩnh mạch :: Không phải lựa chọn đúng nguyên nhân.
 - Vitamin K tiêm bắp :: Không liên quan.
 ! Mẹ ăn cơm muối, con mất tiếng, tim suy: B1.
-?P4
-Bé 7 tháng cai sữa mẹ 3 tuần trước, nay viêm da đỏ tróc quanh miệng, hậu môn, đầu ngón, tiêu chảy, rụng tóc, bôi kháng nấm không đỡ. Phosphatase kiềm thấp. Thiếu gì?
+?P4 CD
+Trẻ gái, 7 tháng tuổi, đến khám vì viêm da đỏ tróc quanh miệng, hậu môn, đầu ngón.
+Bệnh sử: Tiêu chảy, rụng tóc. Bôi kháng nấm không đỡ.
+Tiền sử: Cai sữa mẹ 3 tuần trước.
+Khám: Quấy, mạch 138 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Mảng đỏ bờ rõ, tróc vảy, tóc thưa.
+Xét nghiệm cận lâm sàng:
+Phosphatase kiềm thấp; Hb 11,2 g/dL.
+? Chất bị thiếu phù hợp nhất là gì?
 + Kẽm :: Viêm da đầu chi – ruột, lộ ra khi cai sữa mẹ.
 - Vitamin A :: Tổn thương mắt.
 - Iod :: Bướu cổ, chậm phát triển.
 - Đồng :: Thiếu máu, giảm bạch cầu, tóc xoăn.
 ! Quanh các lỗ tự nhiên: kẽm.
-?P5
-Bé trai 3 tuổi chân cong, lùn, đã uống vitamin D đúng liều 6 tháng. Calci 9,6, PTH bình thường, phospho 1,9, 25-OH-D 38, phospho niệu cao; mẹ lùn chân cong. Chẩn đoán?
+?P5 CD
+Trẻ nam, 3 tuổi, tái khám vì chân cong và lùn, đã uống vitamin D đúng liều 6 tháng.
+Bệnh sử: Đi lạch bạch, không đau.
+Tiền sử: Mẹ lùn, chân cong.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Chân vòng kiềng, chiều cao dưới bách phân vị 3.
+Xét nghiệm cận lâm sàng:
+Calci 9,6 mg/dL; PTH bình thường; phospho 1,9 mg/dL; 25-OH-D 38 ng/mL; phospho niệu cao.
+? Chẩn đoán phù hợp nhất là gì?
 + Hạ phospho liên kết X (tăng FGF23) :: Thận mất phospho, không đáp ứng vitamin D.
 - Thiếu vitamin D, cần tăng liều gấp mười :: 25-OH-D đủ; dễ ngộ độc.
 - Thiếu calci do ăn ít sữa và hải sản :: PTH sẽ tăng.
 - Chân cong sinh lý, tự hết sau 4 tuổi :: Phospho rất thấp, lùn, gia đình.
 ! D đủ mà xương vẫn mềm: rò phospho.
-?E5.3T
-Dấu hiệu sớm nhất ở mắt khi thiếu vitamin A?
+?E5.3 BS
+Đoàn khám mắt lưu động đến một vùng nghèo, hỏi mẹ của từng trẻ để tìm sớm trẻ thiếu vitamin A.
+Bệnh sử: Trẻ 2–5 tuổi, ăn ít rau xanh, dầu mỡ và thịt cá.
+Tiền sử: Đợt uống vitamin A gần nhất cách đây hơn 1 năm.
+Khám: Khám mắt 60 trẻ đầu tiên: giác mạc trong, chưa thấy sẹo.
+Bối cảnh: Đoàn muốn đưa vào bảng hỏi dấu hiệu xuất hiện sớm nhất, trước khi mắt có tổn thương nhìn thấy được.
+? Dấu hiệu phù hợp nhất cần hỏi là gì?
 + Quáng gà :: Chậm tái tạo rhodopsin.
 - Vệt Bitot :: Xuất hiện sau.
 - Loét giác mạc :: Giai đoạn nặng.
 - Sẹo giác mạc :: Di chứng.
 ! Chập tối đi va: thiếu A.
-?E6.4
-Bé 5 tuổi tự kỷ chỉ ăn bánh quy và sữa 1 năm nay, đau chân không chịu đi, nướu sưng tím chảy máu, chấm xuất huyết quanh nang lông, tiểu cầu bình thường. Thiếu?
+?E6.4 CD
+Trẻ nam, 5 tuổi, đến khám vì đau chân không chịu đi.
+Bệnh sử: Chỉ ăn bánh quy và sữa 1 năm nay.
+Tiền sử: Tự kỷ.
+Khám: Quấy, mạch 112 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,9 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Nướu sưng tím chảy máu, chấm xuất huyết quanh nang lông, ấn đau cẳng chân.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu, PT, aPTỉnh, tiếp xúc tốt, bình thường.
+? Chất bị thiếu phù hợp nhất là gì?
 + Vitamin C :: Bệnh scurvy.
 - Vitamin D :: Đau xương nhưng không chảy máu nướu.
 - Vitamin K :: PT dài, không có dấu nang lông.
 - Vitamin B2 :: Khóe miệng nứt.
 ! Nướu tím, chân đau, ăn kén: C.
-?E1.4
-Bé 8 tuổi lao phổi đang uống isoniazid, suy dinh dưỡng. Cần bổ sung vitamin nào phòng bệnh thần kinh?
+?E1.4 PB
+Trẻ gái, 8 tuổi, tái khám lao phổi tháng thứ 2, bác sĩ ghi thêm vitamin để phòng bệnh thần kinh.
+Bệnh sử: Bớt ho, ăn còn kém.
+Tiền sử: Đang uống isoniazid trong phác đồ lao. Suy dinh dưỡng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Cảm giác và phản xạ hai chân còn bình thường.
+Xét nghiệm cận lâm sàng:
+AST, ALT bình thường.
+? Vitamin cần bổ sung phù hợp nhất là gì?
 + Vitamin B6 :: INH làm thiếu pyridoxine.
 - Vitamin B12 :: Không do INH.
 - Vitamin E :: Không do INH.
 - Vitamin A :: Không do INH.
 ! INH đi với B6.
-?E2.5
-Bé 10 tháng còi xương co giật do calci 5,6 mg/dL. Đồng nghiệp tiêm một liều vitamin D 300.000 IU rồi chờ. Vì sao có thể nguy hiểm hơn?
+?E2.5 AT
+Trẻ nam, 10 tháng tuổi, nằm khoa Cấp cứu vì co giật, đồng nghiệp đã tiêm một liều vitamin D 300.000 IU rồi chờ, chưa cho calci.
+Bệnh sử: Giật 2 cơn ngắn, nay còn co quắp bàn tay.
+Tiền sử: Còi xương, chưa từng uống vitamin D.
+Khám: Tỉnh, mạch 136 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Cổ tay bè, chuỗi hạt sườn.
+Xét nghiệm cận lâm sàng:
+Calci 5,6 mg/dL; phosphatase kiềm rất cao.
+? Lý do phù hợp nhất khiến cách làm này nguy hiểm hơn là gì?
 + Xương hút calci nhanh làm calci máu tụt thêm :: Phải bù calci trước và song song.
 - Vitamin D liều cao làm phospho tụt ngay lập tức :: Làm tăng hấp thu phospho.
 - Vitamin D gây co mạch não làm co giật nặng hơn :: Không đúng.
@@ -593,64 +810,105 @@ Bé 10 tháng còi xương co giật do calci 5,6 mg/dL. Đồng nghiệp tiêm 
 - HPV 9–14 tuổi: 2 mũi.
 !! Bẫy thi: trẻ sinh non tiêm theo **tuổi thật**, không theo tuổi hiệu chỉnh.
 == Q
-?P3
-Bé 2 tháng sinh 32 tuần, nay 3,4 kg, khỏe, hôm nay sổ mũi nhẹ, 37,4 °C, đến hẹn tiêm 6 trong 1 và uống rota. Quyết định?
+?P3 PB
+Trẻ nam, 2 tháng tuổi, sinh lúc 32 tuần, đến hẹn tiêm 6 trong 1 và uống rota, mẹ hỏi có nên hoãn không.
+Bệnh sử: Hôm nay sổ mũi nhẹ, bú tốt.
+Tiền sử: Xuất viện lúc 3 tuần tuổi, không bệnh phổi mạn.
+Khám: Tỉnh, mạch 146 lần/phút, huyết áp 78/44 mmHg, nhiệt độ 37,4 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Cân nặng 3,4 kg, phổi trong.
+? Quyết định phù hợp nhất là gì?
 + Tiêm và uống đúng lịch hôm nay :: Theo tuổi thật; cảm nhẹ không phải chống chỉ định.
 - Đợi đến 4 tháng theo tuổi hiệu chỉnh :: Trẻ non cần bảo vệ sớm.
 - Hoãn đến khi hết hẳn sổ mũi hai tuần :: Bỏ lỡ cơ hội.
 - Tiêm nửa liều vì bé sinh non nhẹ cân :: Không đủ miễn dịch.
 ! Tuổi thật, cảm nhẹ vẫn tiêm.
-?P4
-Bé 9 tháng, 5 phút sau tiêm sởi: mề đay toàn thân, khò khè, mạch 190, HA 58/30. 9 kg. Việc đầu tiên?
+?P4 TH 106
+Trẻ gái, 9 tháng tuổi, nổi mề đay toàn thân và khò khè 5 phút sau tiêm vắc xin sởi.
+Bệnh sử: Quấy khóc rồi lừ đừ.
+Tiền sử: Khỏe mạnh, các mũi trước không phản ứng.
+Khám: Lừ đừ, mạch 190 lần/phút, huyết áp 58/30 mmHg, nhiệt độ 36,8 độ C, nhịp thở 52 lần/phút, SpO2 90% (khí trời). Cân nặng 9 kg. Mề đay toàn thân, phổi ran rít.
+? Việc cần làm đầu tiên phù hợp nhất là gì?
 + Adrenaline 0,09 mg tiêm bắp mặt trước ngoài đùi :: Phản vệ: 0,01 mg/kg.
 - Diphenhydramine tĩnh mạch rồi theo dõi thêm :: Không cứu sốc.
 - Methylprednisolone tĩnh mạch 2 mg/kg trước :: Chậm.
 - Adrenaline 0,9 mg tiêm tĩnh mạch trực tiếp :: Quá liều, sai đường.
 ! Đùi, bắp, 0,01.
-?P5
-Bé 11 tháng vừa điều trị Kawasaki bằng IVIG 2 g/kg. Mẹ hỏi lịch sởi – quai bị – rubella và thủy đậu tháng sau. Trả lời?
+?P5 PB
+Trẻ nam, 11 tháng tuổi, tái khám sau bệnh Kawasaki, mẹ hỏi lịch sởi – quai bị – rubella và thủy đậu tháng sau.
+Bệnh sử: Hết sốt 2 tuần, ăn chơi tốt.
+Tiền sử: Vừa dùng IVIG 2 g/kg. Đang uống aspirin liều thấp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,7 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Tim đều, không thổi.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: động mạch vành bình thường.
+? Trả lời phù hợp nhất là gì?
 + Hoãn 11 tháng; vắc-xin bất hoạt vẫn đúng lịch :: Kháng thể trong IVIG trung hòa virus vắc-xin.
 - Tiêm đúng lịch vì hai vắc-xin này bất hoạt :: Đây là vắc-xin sống.
 - Hoãn tất cả mọi vắc-xin trong vòng một năm :: Bất hoạt không bị ảnh hưởng.
 - Không bao giờ được tiêm vắc-xin sống nữa :: Chỉ hoãn.
 ! IVIG 2 g: chờ 11 tháng.
-?P4
-Bé 14 tháng mới tiêm được 1 mũi 5 trong 1 lúc 2 tháng, sau đó bỏ. Lịch tiếp?
+?P4 PB
+Trẻ gái, 14 tháng tuổi, đến trạm y tế vì bỏ lịch tiêm, mẹ hỏi có phải tiêm lại từ đầu không.
+Bệnh sử: Khỏe.
+Tiền sử: Mới tiêm được 1 mũi 5 trong 1 lúc 2 tháng, sau đó bỏ. Không phản ứng sau tiêm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 116 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Khám bình thường.
+? Lịch tiêm tiếp phù hợp nhất là gì?
 + Tiêm tiếp mũi 2, mũi 3 cách nhau ≥ 4 tuần :: Không làm lại từ đầu.
 - Tiêm lại từ mũi 1 vì đã trễ quá 6 tháng :: Trí nhớ miễn dịch còn.
 - Bỏ luôn, chờ đến 6 tuổi rồi tiêm nhắc :: Trẻ không được bảo vệ.
 - Tiêm cả ba mũi còn thiếu trong một ngày :: Không đủ khoảng cách.
 ! Trễ thì đi tiếp.
-?P5
-Bà mẹ từ chối vắc-xin sởi vì đọc rằng gây tự kỷ. Trong xã đang có dịch sởi. Cách nói chuyện hiệu quả và đúng?
+?P5 GT
+Phụ nữ 28 tuổi, đưa con 10 tháng đến trạm y tế nhưng từ chối vắc xin sởi vì đọc rằng gây tự kỷ.
+Bệnh sử: Trong xã đang có dịch sởi, 6 trẻ đã nhập viện.
+Tiền sử: Trẻ khỏe, đã tiêm đủ các mũi khác.
+Khám: Trẻ: tỉnh, mạch 120 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Khám bình thường.
+? Cách nói chuyện phù hợp nhất là gì?
 + Lắng nghe, giải thích nghiên cứu lớn không thấy liên quan :: Tôn trọng, nêu nguy cơ sởi thật.
 - Cảnh cáo sẽ báo công an nếu gia đình không chịu tiêm :: Mất lòng tin.
 - Đồng ý hoãn đến khi bé 6 tuổi cho qua tuổi tự kỷ rồi tiêm :: Bé có thể mắc sởi nặng.
 - Nói nhanh là "không sao đâu" rồi chuyển sang bệnh nhân khác :: Không giải đáp lo lắng.
 ! Nghe trước, số liệu sau.
-?E3.3T
-Vắc-xin nào sau đây là vắc-xin sống giảm độc lực?
+?E3.3 AT
+Phòng tiêm rà lại tủ vắc xin trước khi tiêm cho một trẻ gái 5 tuổi đang hóa trị, cần để riêng vắc xin sống giảm độc lực.
+Bệnh sử: Trẻ đến hẹn, mẹ mang theo sổ tiêm.
+Tiền sử: Bạch cầu cấp dòng lympho, đang điều trị duy trì.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Sẹo buồng tiêm dưới da ở ngực, không sốt.
+Bối cảnh: Tủ có bốn loại vắc xin. Điều dưỡng cần dán nhãn đỏ "không tiêm cho trẻ này" lên một loại.
+? Vắc xin phù hợp nhất cần dán nhãn đỏ là gì?
 + BCG :: Tiêm trong da.
 - Viêm gan B :: Tái tổ hợp.
 - Uốn ván :: Giải độc tố.
 - Hib :: Cộng hợp polysaccharide.
 ! BCG, rota, sởi, thủy đậu, OPV.
-?E4.4
-Bé 6 tuần sau tiêm BCG có cục nhỏ loét nông ở vai trái, đóng mày, không sốt, hạch nách 0,8 cm. Xử trí?
+?E4.4 GT
+Trẻ nam, 6 tuần tuổi, đến khám vì cục nhỏ loét nông ở vai trái, mẹ sợ nhiễm trùng.
+Bệnh sử: Xuất hiện 3 tuần nay, đã đóng mày, không sốt, bú tốt.
+Tiền sử: Tiêm BCG lúc sinh.
+Khám: Tỉnh, mạch 144 lần/phút, huyết áp 78/44 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 99% (khí trời). Vai trái: cục 6 mm đóng mày, hạch nách 0,8 cm, không đau.
+? Xử trí phù hợp nhất là gì?
 + Giải thích bình thường, giữ sạch :: Diễn tiến tự nhiên, để lại sẹo.
 - Rạch dẫn lưu và cho kháng sinh :: Không cần, lâu lành.
 - Thuốc lao ba thứ trong 6 tháng :: Không phải bệnh lao.
 - Tiêm lại BCG ở vai bên phải :: Đã đáp ứng.
 ! Cục – loét – sẹo: đúng bài.
-?E5.4
-Bé 12 tháng tiêm thủy đậu sáng nay. Tuần sau mẹ định cho tiêm sởi – quai bị – rubella. Tư vấn?
+?E5.4 PB
+Trẻ gái, 12 tháng tuổi, tiêm thủy đậu sáng nay, mẹ định tuần sau cho tiêm sởi – quai bị – rubella.
+Bệnh sử: Khỏe, không sốt.
+Tiền sử: Các mũi trước không phản ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Khám bình thường.
+? Tư vấn phù hợp nhất là gì?
 + Đợi ít nhất 4 tuần sau mũi thủy đậu :: Hai vắc-xin sống không cùng ngày.
 - Tiêm tuần sau vì không ảnh hưởng gì :: Giảm đáp ứng.
 - Phải cách ít nhất một năm mới được :: Quá dài.
 - Tiêm sau 3 ngày cho hai loại hỗ trợ :: Sai.
 ! Cùng ngày, hoặc 4 tuần.
-?E6.5
-Bé 5 tuổi ALL đang duy trì mercaptopurine, methotrexate. Em trai 13 tháng khỏe sống chung. Kế hoạch tiêm cho hai bé trong mùa thủy đậu?
+?E6.5 PB
+Hai anh em đến phòng tiêm trong mùa thủy đậu: anh 5 tuổi đang hóa trị, em trai 13 tháng khỏe mạnh.
+Bệnh sử: Hai anh em ngủ chung phòng. Lớp mẫu giáo của anh có 3 ca thủy đậu.
+Tiền sử: Anh: ALL đang duy trì mercaptopurine, methotrexate. Em: chưa tiêm MMR và thủy đậu.
+Khám: Cả hai tỉnh, không sốt, sinh hiệu bình thường.
+Xét nghiệm cận lâm sàng:
+Anh: neutrophil 1.400/mm3, lympho 620/mm3.
+? Kế hoạch tiêm phù hợp nhất cho hai trẻ là gì?
 + Em tiêm MMR, thủy đậu; anh không tiêm vắc-xin sống :: Bảo vệ người yếu bằng "vòng kén".
 - Cả hai cùng tiêm thủy đậu để có miễn dịch gia đình :: Nguy hiểm cho bé đang hóa trị.
 - Cả hai cùng hoãn mọi vắc-xin cho đến hết hóa trị :: Em là nguồn lây.
