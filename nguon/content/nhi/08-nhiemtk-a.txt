@@ -50,64 +50,111 @@
 - Theo dõi natri.
 !! Bẫy thi: ceftriaxone **không** diệt được **Listeria**; trẻ nhỏ phải có ampicillin.
 == Q
-?P3
-Bé 20 ngày tuổi sốt 38,4 °C, bú kém, thóp phồng. Dịch não tủy đục, 2.400 bạch cầu, 85% neutrophil, đường 18 mg/dL. Kháng sinh ban đầu?
+?P3 TH
+Trẻ nam, 20 ngày tuổi, nhập khoa Cấp cứu vì sốt và bú kém.
+Bệnh sử: Quấy khóc từ đêm qua.
+Tiền sử: Sinh đủ tháng.
+Khám: Lừ đừ, mạch 174 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 38,4 độ C, nhịp thở 50 lần/phút, SpO2 96% (khí trời). Thóp phồng.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: đục, 2.400 bạch cầu, 85% neutrophil, đường 18 mg/dL.
+? Kháng sinh ban đầu phù hợp nhất là gì?
 + Cefotaxime và ampicillin :: Phủ liên cầu B, E. coli và Listeria.
 - Ceftriaxone đơn thuần :: Không phủ Listeria, tránh ở sơ sinh vàng da.
 - Vancomycin đơn thuần :: Không phủ Gram âm.
 - Azithromycin uống :: Không vào dịch não tủy.
 ! Sơ sinh: đừng quên ampicillin.
-?P4
-Bé 5 tuổi sốt, nhức đầu, cổ gượng, lơ mơ Glasgow 9, đồng tử phải 5 mm phản xạ chậm. Trình tự đúng?
+?P4 PH
+Trẻ gái, 5 tuổi, nhập khoa Cấp cứu vì sốt và nhức đầu.
+Bệnh sử: Sốt 2 ngày, ói, lơ mơ từ sáng.
+Tiền sử: Chưa tiêm phế cầu.
+Khám: Glasgow 9, mạch 96 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 39,5 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Cổ gượng, đồng tử phải 5 mm phản xạ chậm.
+? Trình tự xử trí phù hợp nhất là gì?
 + Cấy máu, dexamethasone, kháng sinh rồi CT sọ :: Có dấu tăng áp lực nội sọ, hoãn chọc dò.
 - Chọc dò tủy sống ngay rồi mới cho kháng sinh :: Nguy cơ tụt não.
 - CT sọ, đợi đọc kết quả rồi mới cho kháng sinh :: Trễ kháng sinh, tăng tử vong.
 - Mannitol rồi theo dõi, chưa cần dùng kháng sinh :: Không chữa nhiễm trùng.
 ! Thuốc trước, máy sau, kim cuối.
-?P5
-Bé 8 tháng viêm màng não do phế cầu, hết sốt ngày 3, nay ngày 8 sốt lại 38,8 °C, quấy, vòng đầu tăng 2 cm, thóp phồng. Dịch não tủy đang tốt lên. Bước tiếp?
+?P5 CL
+Trẻ nam, 8 tháng tuổi, nằm viện vì viêm màng não do phế cầu, sốt lại vào ngày 8.
+Bệnh sử: Hết sốt ngày 3, nay quấy, bú kém.
+Tiền sử: Chưa tiêm phế cầu.
+Khám: Quấy, mạch 152 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 38,8 độ C, nhịp thở 38 lần/phút, SpO2 98% (khí trời). Thóp phồng, vòng đầu tăng 2 cm.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy chọc lại: đang tốt lên.
+? Bước tiếp theo phù hợp nhất là gì?
 + Siêu âm hoặc CT tìm tụ dịch dưới màng cứng :: Biến chứng hay gặp ở nhũ nhi.
 - Đổi sang kháng sinh uống và cho xuất viện :: Đang có biến chứng.
 - Ngưng hết kháng sinh vì nghĩ là sốt do thuốc :: Vòng đầu tăng, thóp phồng.
 - Truyền thêm dịch vì thóp phồng do thiếu nước :: Thiếu nước thì thóp lõm.
 ! Sốt lại, đầu to ra: có dịch.
-?P4
-Bé 4 tuổi vừa khỏi viêm màng não do phế cầu, sắp xuất viện, khám thần kinh bình thường. Việc bắt buộc trước khi về hoặc trong 4 tuần?
+?P4 CL
+Trẻ gái, 4 tuổi, vừa khỏi viêm màng não do phế cầu, sắp xuất viện.
+Bệnh sử: Ăn chơi bình thường.
+Tiền sử: Không co giật trong đợt bệnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Khám thần kinh bình thường.
+? Việc bắt buộc trước khi về hoặc trong 4 tuần, phù hợp nhất là gì?
 + Đo thính lực :: Điếc là di chứng thường gặp nhất, can thiệp sớm.
 - Chụp MRI não mỗi tháng :: Không cần khi ổn.
 - Sinh thiết màng não :: Không có chỉ định.
 - Uống phenobarbital 2 năm :: Không dự phòng thường quy.
 ! Màng não khỏi, hỏi đôi tai.
-?P5
-Trường mẫu giáo có một bé nhập viện vì viêm màng não não mô cầu. Nhóm nào cần uống thuốc dự phòng ngay?
+?P5 PB
+Một trường mẫu giáo báo có một bé 4 tuổi vừa nhập viện vì viêm màng não não mô cầu.
+Bệnh sử: Bé đi học đến ngày hôm qua, ngủ trưa cùng lớp có 22 bạn. Ở nhà có cha mẹ và một em 2 tuổi.
+Bối cảnh: Hiện chưa ai khác sốt. Nhiều phụ huynh các lớp khác gọi điện xin thuốc.
+? Nhóm cần uống thuốc dự phòng ngay phù hợp nhất là ai?
 + Người nhà ở chung và bạn cùng lớp tiếp xúc gần :: Trong 24 giờ, rifampicin, ceftriaxone hoặc cipro.
 - Mọi trẻ trong toàn quận và các quận lân cận :: Quá mức, không cần.
 - Chỉ người đã có sốt và nhức đầu, cổ gượng :: Những người này cần điều trị, không phải dự phòng.
 - Không ai, vì chỉ cần tiêm vắc-xin là đủ rồi :: Vắc-xin cần 1–2 tuần mới có tác dụng.
 ! Gần – chung nhà – chung hơi thở: uống ngay.
-?E5.3T
-Dịch não tủy nào phù hợp viêm màng não mủ?
+?E5.3 CL
+Bốn trẻ cùng được chọc dò tủy sống trong một đêm trực, phòng xét nghiệm gọi báo kết quả để bác sĩ biết trẻ nào phải ưu tiên kháng sinh vì viêm màng não mủ.
+Bệnh sử: Cả bốn đều sốt và nhức đầu, chưa trẻ nào dùng kháng sinh.
+Tiền sử: Tiêm chủng của cả bốn chưa rõ.
+Khám: Cả bốn còn tỉnh, sinh hiệu ổn, cổ gượng nhẹ.
+Xét nghiệm cận lâm sàng:
+Đường huyết của cả bốn khoảng 90–100 mg/dL; kết quả dịch não tủy ghi trong các lựa chọn dưới đây.
+? Kết quả dịch não tủy phù hợp nhất với viêm màng não mủ là gì?
 + 3.200 bạch cầu, 90% neutrophil, đường 12 mg/dL :: Đục, đường rất thấp.
 - 120 bạch cầu, 90% lympho, đường 62 mg/dL :: Virus.
 - 4 bạch cầu, 100% lympho, đường 60 mg/dL :: Bình thường.
 - 260 bạch cầu, 80% lympho, đường 22 mg/dL :: Lao, đạm rất cao.
 ! Neutrophil nhiều, đường hết.
-?E6.4
-Bé 3 tuổi viêm màng não mủ, natri 121 mmol/L, tỉ trọng niệu cao, natri niệu 80, huyết áp và tưới máu bình thường, tăng cân 300 g. Xử trí chính?
+?E6.4 TH
+Trẻ nam, 3 tuổi, nằm viện ngày 2 vì viêm màng não mủ.
+Bệnh sử: Bớt sốt, tiểu ít, tăng cân 300 g.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37,9 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Tưới máu bình thường, không phù.
+Xét nghiệm cận lâm sàng:
+Na 121 mmol/L; natri niệu 80 mmol/L; tỉ trọng niệu cao.
+? Xử trí chính phù hợp nhất là gì?
 + Hạn chế dịch, theo dõi natri :: SIADH, đẳng tích.
 - Bolus NaCl 0,9% nhiều lần :: Không thiếu thể tích.
 - Truyền glucose 5% tự do :: Hạ natri nặng hơn.
 - Desmopressin xịt mũi :: Làm nặng thêm.
 ! Natri thấp mà không khô: giữ nước.
-?E1.4
-Bé 2 tuổi đã uống cefixime 3 ngày, nay cổ gượng. Dịch: 900 bạch cầu, 70% neutrophil, đường thấp, nhuộm Gram và cấy âm. Xét nghiệm tìm mầm bệnh nên thêm?
+?E1.4 CL
+Trẻ gái, 2 tuổi, nhập viện vì sốt và cổ gượng.
+Bệnh sử: Đã uống cefixime 3 ngày.
+Tiền sử: Chưa tiêm phế cầu.
+Khám: Mệt, mạch 138 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 39,1 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Cổ gượng.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 900 bạch cầu, 70% neutrophil, đường thấp; nhuộm Gram và cấy âm tính.
+? Xét nghiệm tìm mầm bệnh nên thêm phù hợp nhất là gì?
 + PCR vi khuẩn trong dịch não tủy :: Vẫn dương khi vi khuẩn đã chết vì kháng sinh.
 - Cấy lại dịch não tủy sau hai tuần nữa :: Quá trễ, ít giá trị.
 - Kháng thể ASO trong huyết thanh bé :: Không tìm được phế cầu.
 - Test da với tuberculin, chờ sau 72 giờ :: Không phải hướng chính.
 ! Cấy câm thì hỏi gen.
-?E2.5
-Bé 14 tháng chưa tiêm Hib, viêm màng não. Bác sĩ định cho dexamethasone sau liều kháng sinh đầu 12 giờ. Nhận xét đúng?
+?E2.5 TH
+Trẻ nam, 14 tháng tuổi, nằm viện vì viêm màng não, bác sĩ định cho dexamethasone lúc này.
+Bệnh sử: Liều kháng sinh đầu đã cho cách đây 12 giờ.
+Tiền sử: Chưa tiêm Hib.
+Khám: Lừ đừ, mạch 144 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 38,9 độ C, nhịp thở 34 lần/phút, SpO2 97% (khí trời). Cổ gượng, thóp phồng nhẹ.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 1.800 bạch cầu, 88% neutrophil, đang chờ cấy.
+? Nhận xét phù hợp nhất là gì?
 + Quá trễ; phải cho trước hoặc cùng liều đầu :: Mục đích là chặn bão viêm khi vi khuẩn vỡ.
 - Đúng lúc; dexamethasone cho lúc nào cũng được :: Hiệu quả mất sau vài giờ.
 - Không bao giờ dùng dexamethasone cho trẻ em :: Có lợi, nhất là Hib.
@@ -154,57 +201,109 @@ Bé 14 tháng chưa tiêm Hib, viêm màng não. Bác sĩ định cho dexamethas
 - Vắc-xin viêm não Nhật Bản.
 !! Bẫy thi: dịch não tủy **bình thường** ngày đầu vẫn có thể là viêm não.
 == Q
-?P3
-Bé 6 tuổi ở vùng trồng lúa, sốt 39,5 °C 3 ngày, ói, lơ mơ, run tay, cứng người. Chưa tiêm đủ vắc-xin. Dịch não tủy 80 lympho, đường bình thường. MRI tăng tín hiệu đồi thị hai bên. Xét nghiệm xác định?
+?P3 CL
+Trẻ nam, 6 tuổi, sống ở vùng trồng lúa, nhập viện vì sốt 3 ngày và lơ mơ.
+Bệnh sử: Ói, run tay, cứng người.
+Tiền sử: Chưa tiêm đủ vắc xin.
+Khám: Lơ mơ, mạch 128 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 39,5 độ C, nhịp thở 26 lần/phút, SpO2 97% (khí trời). Tăng trương lực cơ, run tay hai bên.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 80 lympho, đường bình thường.
+MRI não: tăng tín hiệu đồi thị hai bên.
+? Xét nghiệm xác định phù hợp nhất là gì?
 + IgM viêm não Nhật Bản trong dịch não tủy :: Đồi thị, mùa mưa, trẻ chưa tiêm.
 - PCR lao trong dịch não tủy lần thứ hai :: Đường phải thấp, bán cấp.
 - Kháng thể kháng dsDNA trong huyết thanh :: Không phù hợp.
 - Cấy máu tìm não mô cầu trong hai tuần :: Không phù hợp dịch lympho.
 ! Đồi thị và đồng lúa: Nhật Bản.
-?P4
-Bé 4 tuổi sốt, co giật cục bộ tay phải, nói nhảm 1 ngày. Dịch não tủy 60 lympho, 200 hồng cầu. PCR HSV gửi đi, 48 giờ mới có. Xử trí hôm nay?
+?P4 TH
+Trẻ gái, 4 tuổi, nhập viện vì sốt và co giật cục bộ tay phải.
+Bệnh sử: Nói nhảm 1 ngày.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 126 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39,2 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Cổ mềm, yếu nhẹ tay phải.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 60 lympho, 200 hồng cầu; PCR HSV gửi đi, 48 giờ mới có.
+? Xử trí hôm nay phù hợp nhất là gì?
 + Acyclovir tĩnh mạch ngay :: Trễ làm tăng tử vong, di chứng.
 - Chờ PCR dương tính rồi mới cho :: Mất 48 giờ vàng.
 - Methylprednisolone xung đơn thuần :: Chưa có cơ sở, chưa phủ HSV.
 - Oseltamivir uống trong năm ngày :: Dành cho cúm.
 ! Nghi viêm não là treo acyclovir.
-?P5
-Bé gái 13 tuổi 3 tuần nay nói lộn xộn, hoang tưởng, được gửi khoa tâm thần. Nay co giật, miệng chép liên tục, tay múa, mất nói, mạch và huyết áp dao động. Dịch 25 lympho, PCR HSV âm, điện não delta brush. Cần tìm thêm gì?
+?P5 CL
+Trẻ gái, 13 tuổi, nhập viện vì co giật, trước đó được gửi khoa tâm thần.
+Bệnh sử: 3 tuần nay nói lộn xộn, hoang tưởng, nay mất nói.
+Tiền sử: Khỏe mạnh.
+Khám: Không giao tiếp, mạch 132 lần/phút, huyết áp 136/84 mmHg, nhiệt độ 37,8 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời), mạch và huyết áp dao động. Miệng chép liên tục, tay múa.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 25 lympho, PCR HSV âm tính.
+Điện não: delta brush.
+? Bệnh cần tìm thêm phù hợp nhất là gì?
 + U quái buồng trứng bằng siêu âm hoặc MRI :: Viêm não anti-NMDA thường kèm u ở bé gái lớn.
 - Sán não bằng xét nghiệm huyết thanh, soi phân :: Không giải thích bệnh cảnh.
 - U tuyến yên bằng định lượng prolactin và GH :: Không liên quan.
 - Ngộ độc chì bằng chụp X-quang bụng và xương :: Không phù hợp.
 ! Hành vi lạ rồi múa miệng: tìm u quái.
-?P4
-Bé 5 tuổi lên thủy đậu 2 tuần trước, nay lơ mơ, yếu hai chân, nhìn mờ. MRI: nhiều ổ lớn bờ mờ ở chất trắng và đồi thị. Dịch: 30 lympho, không vi trùng. Điều trị đầu tay?
+?P4 TH
+Trẻ nam, 5 tuổi, nhập viện vì lơ mơ và yếu hai chân.
+Bệnh sử: Nhìn mờ từ hôm qua.
+Tiền sử: Thủy đậu 2 tuần trước.
+Khám: Lơ mơ, mạch 112 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 38 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Sức cơ hai chân 2/5, phản xạ tăng.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 30 lympho, không vi trùng.
+MRI não: nhiều ổ lớn bờ mờ ở chất trắng và đồi thị.
+? Điều trị đầu tay phù hợp nhất là gì?
 + Methylprednisolone tĩnh mạch liều cao :: ADEM sau nhiễm trùng.
 - Ceftriaxone và vancomycin trong 21 ngày :: Không phải vi khuẩn.
 - Thuốc kháng lao bốn thứ trong 12 tháng :: Không phù hợp.
 - Interferon beta kéo dài suốt nhiều năm :: Cho đa xơ cứng, chưa có chẩn đoán.
 ! Đa ổ sau virus: corticoid.
-?P5
-Bé 7 tuổi viêm não HSV đã đủ 21 ngày acyclovir, khá lên. Hai tuần sau kích động, múa vờn, mất ngủ, mất nói. PCR HSV lần này âm tính. Nguyên nhân nhiều khả năng?
+?P5 CD
+Trẻ nam, 7 tuổi, nhập viện lại vì kích động và múa vờn.
+Bệnh sử: Mất ngủ, mất nói 5 ngày nay.
+Tiền sử: Viêm não HSV, đã đủ 21 ngày acyclovir, khá lên và xuất viện 2 tuần.
+Khám: Kích động, mạch 118 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 37,2 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Tay chân múa vờn, không yếu liệt mới.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 12 lympho, PCR HSV lần này âm tính.
+? Nguyên nhân phù hợp nhất là gì?
 + Viêm não tự miễn anti-NMDA sau HSV :: Đáp ứng với liệu pháp miễn dịch.
 - HSV kháng acyclovir, cần tăng liều gấp đôi :: PCR âm.
 - Rối loạn tâm lý do nằm viện lâu ngày :: Có dấu thần kinh rõ.
 - Di chứng cố định, không cần làm thêm gì :: Đang xấu lại sau khi khá.
 ! Khá rồi xấu lại, PCR âm: tự miễn.
-?E3.3T
-Vùng não thường bị tổn thương nhất trong viêm não Herpes simplex ở trẻ lớn?
+?E3.3 CL
+Trẻ nam, 9 tuổi, nhập viện vì sốt, nói sảng và co giật, bác sĩ nghĩ viêm não Herpes simplex và gọi bàn trước với khoa hình ảnh.
+Bệnh sử: Hai ngày nay quên tên bạn, ngửi thấy mùi khét.
+Tiền sử: Khỏe mạnh, tiêm chủng đủ.
+Khám: Lú lẫn, mạch 112 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 39,1 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Nói khó, cổ mềm.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: 85 lympho, 340 hồng cầu, đường bình thường.
+? Vùng não cần xem kỹ, phù hợp nhất là vùng nào?
 + Thùy thái dương :: Thường một bên, xuất huyết.
 - Đồi thị hai bên :: Viêm não Nhật Bản.
 - Thân não :: Enterovirus A71.
 - Tiểu não :: Hay gặp sau thủy đậu.
 ! Herpes ở thái dương.
-?E4.4
-Bé đang truyền acyclovir ngày thứ 3, creatinine tăng từ 0,4 lên 1,3 mg/dL, tiểu ít, đang bị hạn chế dịch. Cách phòng đáng lẽ phải làm?
+?E4.4 AT
+Trẻ nam, 5 tuổi, đang truyền acyclovir ngày thứ 3 vì nghi viêm não HSV, tiểu ít.
+Bệnh sử: Đang bị hạn chế dịch, thuốc được truyền trong 15 phút.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh hơn, mạch 98 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 37,6 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Môi khô.
+Xét nghiệm cận lâm sàng:
+Creatinine từ 0,4 lên 1,3 mg/dL.
+? Cách phòng phù hợp nhất đáng lẽ phải làm là gì?
 + Bù đủ nước, truyền chậm trên 1 giờ :: Acyclovir kết tinh trong ống thận.
 - Cho uống sữa trước mỗi liều thuốc :: Không tác dụng.
 - Truyền nhanh trong 5 phút cho gọn :: Làm kết tinh nhiều hơn.
 - Dùng cùng gentamicin để giảm liều :: Thêm độc thận.
 ! Acyclovir cần nhiều nước và thời gian.
-?E5.5
-Bé 3 tuổi nghi viêm não HSV, triệu chứng 24 giờ, PCR HSV đầu tiên âm. MRI: tổn thương thái dương trái. Có ngưng acyclovir không?
+?E5.5 TH
+Trẻ gái, 3 tuổi, nằm viện vì nghi viêm não HSV, bác sĩ hỏi có ngưng acyclovir không.
+Bệnh sử: Triệu chứng mới 24 giờ khi chọc dò.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 128 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 38,9 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Yếu nhẹ tay phải.
+Xét nghiệm cận lâm sàng:
+PCR HSV đầu tiên âm tính.
+MRI não: tổn thương thái dương trái.
+? Quyết định phù hợp nhất là gì?
 + Không, tiếp tục và làm lại PCR sau 3–7 ngày :: PCR có thể âm trong 72 giờ đầu.
 - Ngưng ngay vì PCR có độ đặc hiệu tuyệt đối :: Vấn đề là âm giả sớm.
 - Đổi sang uống cho đủ năm ngày rồi xuất viện :: Không đủ nồng độ, thời gian.
@@ -266,57 +365,105 @@ Bé 3 tuổi nghi viêm não HSV, triệu chứng 24 giờ, PCR HSV đầu tiên
 - Viêm gan lạ > 3 tuổi: Wilson.
 !! Bẫy thi: ALT **giảm nhanh** khi INR **tăng** là xấu đi, không phải khỏi.
 == Q
-?P3
-Mẹ HBsAg (+), HBeAg (+). Bé vừa chào đời, đủ tháng. Việc trong 12 giờ đầu?
+?P3 PB
+Trẻ trai vừa chào đời đủ tháng, mẹ mang virus viêm gan B.
+Bệnh sử: Khóc to, hồng.
+Tiền sử: Mẹ HBsAg (+), HBeAg (+), chưa điều trị trong thai kỳ.
+Khám: Mạch 144 lần/phút, nhiệt độ 36,7 độ C, nhịp thở 46 lần/phút, SpO2 96% (khí trời). Cân nặng 3,2 kg. Khám bình thường.
+? Việc cần làm trong 12 giờ đầu phù hợp nhất là gì?
 + HBIG và vắc-xin viêm gan B, hai chỗ tiêm khác nhau :: Giảm lây 90–95%.
 - Vắc-xin viêm gan B đơn thuần lúc được hai tháng tuổi :: Quá trễ.
 - Cấm bú mẹ, không cần tiêm vắc-xin hay HBIG gì thêm :: Bú mẹ được, phải tiêm.
 - Entecavir uống cho bé trong sáu tháng đầu sau sinh :: Không có chỉ định.
 ! 12 giờ, hai mũi, hai bên đùi.
-?P4
-Bé 6 tuổi viêm gan A, vàng da 8 ngày. ALT từ 3.200 còn 240, bilirubin từ 8 lên 21 mg/dL, INR 1,4 lên 3,1 sau vitamin K, ngủ gà. Đánh giá?
+?P4 TL
+Trẻ nam, 6 tuổi, nằm viện vì viêm gan A, vàng da 8 ngày.
+Bệnh sử: Ngủ nhiều hơn, ăn kém.
+Tiền sử: Khỏe mạnh.
+Khám: Ngủ gà, mạch 112 lần/phút, huyết áp 96/56 mmHg, nhiệt độ 37,2 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Vàng da đậm, gan nhỏ lại so với hôm trước.
+Xét nghiệm cận lâm sàng:
+ALT từ 3.200 còn 240 U/L; bilirubin từ 8 lên 21 mg/dL; INR từ 1,4 lên 3,1 sau vitamin K.
+? Đánh giá phù hợp nhất là gì?
 + Suy gan cấp, cần hồi sức và liên hệ trung tâm ghép :: Tế bào gan hết, ALT tụt giả.
 - Đang hồi phục vì ALT giảm nhanh, có thể cho về :: Hiểu sai, nguy hiểm.
 - Vàng da tắc mật do sỏi, cần mổ lấy sỏi trong ngày :: INR không sửa được bằng vitamin K.
 - Thiếu vitamin K, tiêm lặp lại cho đến khi INR đẹp :: Đã tiêm mà không đáp ứng.
 ! ALT xuống, INR lên: gan đang chết.
-?P5
-Bé 9 tuổi HBsAg (+) từ nhỏ, HBeAg (+), HBV DNA 8 × 10⁸ IU/mL, ALT 22–28 U/L trong 2 năm, siêu âm gan bình thường. Mẹ xin thuốc diệt virus. Tư vấn?
+?P5 PH
+Trẻ gái, 9 tuổi, tái khám viêm gan B, mẹ xin thuốc diệt virus.
+Bệnh sử: Khỏe, học tốt.
+Tiền sử: HBsAg (+) từ nhỏ, mẹ cũng nhiễm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Gan lách không to.
+Xét nghiệm cận lâm sàng:
+HBeAg (+); HBV DNA 8 × 10⁸ IU/mL; ALT 22–28 U/L trong 2 năm.
+Siêu âm gan bình thường.
+? Tư vấn phù hợp nhất là gì?
 + Giai đoạn dung nạp miễn dịch, theo dõi mỗi 6 tháng :: Thuốc ít hiệu quả lúc này.
 - Tenofovir ngay vì DNA quá cao, uống đủ sáu tháng :: Không có chỉ định thường quy.
 - Ghép gan sớm để tránh bị ung thư gan khi trưởng thành :: Gan đang bình thường.
 - Đã khỏi hẳn vì ALT bình thường, không cần theo dõi :: Vẫn mạn, có nguy cơ về sau.
 ! Virus đông mà men yên: chờ thời điểm.
-?P4
-Bé 7 tháng, mẹ nhiễm HCV. Anti-HCV của bé dương tính. Bé khỏe, ALT bình thường. Bước đúng?
+?P4 CL
+Trẻ nam, 7 tháng tuổi, đến khám vì kết quả kháng thể viêm gan C dương tính.
+Bệnh sử: Khỏe, tăng cân tốt.
+Tiền sử: Mẹ nhiễm HCV.
+Khám: Tỉnh, mạch 132 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 99% (khí trời). Gan lách không to.
+Xét nghiệm cận lâm sàng:
+Anti-HCV dương tính; ALT bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Làm HCV RNA, chưa kết luận bằng anti-HCV :: Kháng thể mẹ còn tới 18 tháng.
 - Chẩn đoán viêm gan C mạn, điều trị DAA ngay :: Chưa đủ căn cứ, thuốc từ 3 tuổi.
 - Tiêm vắc-xin viêm gan C để loại virus ra ngoài :: Chưa có vắc-xin.
 - Ngưng bú mẹ vì HCV lây chủ yếu qua sữa mẹ :: Không phải đường lây chính.
 ! Dưới 18 tháng: kháng thể có thể của mẹ.
-?P5
-Bé trai 11 tuổi vàng da, tán huyết Coombs âm, INR 2,4, ALT 90, AST 210, phosphatase kiềm rất thấp, viêm gan A, B, C âm tính. Bệnh cần nghĩ và xét nghiệm?
+?P5 CD
+Trẻ nam, 11 tuổi, nhập viện vì vàng da.
+Bệnh sử: Mệt 1 tuần, học sút, viết xấu đi 3 tháng nay.
+Tiền sử: Cha mẹ cùng họ.
+Khám: Lừ đừ, mạch 108 lần/phút, huyết áp 100/58 mmHg, nhiệt độ 37 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Vàng da, niêm nhạt, gan 3 cm.
+Xét nghiệm cận lâm sàng:
+Hb 7,6 g/dL, Coombs âm tính; INR 2,4; ALT 90 U/L; AST 210 U/L; phosphatase kiềm rất thấp.
+Viêm gan A, B, C âm tính.
+? Bệnh cần nghĩ và xét nghiệm phù hợp nhất là gì?
 + Bệnh Wilson; ceruloplasmin, đồng niệu, đèn khe :: Suy gan kèm tán huyết, ALP thấp.
 - Viêm gan E; chỉ cần nghỉ ngơi và theo dõi tại nhà :: Không giải thích tán huyết Coombs âm.
 - Hội chứng Gilbert; không cần làm thêm xét nghiệm :: Không có INR kéo dài.
 - Teo đường mật bẩm sinh; mổ Kasai trong tuần này :: Biểu hiện từ sơ sinh.
 ! Gan suy, hồng cầu vỡ, tuổi học trò: đồng.
-?E6.3T
-Kết quả nào cho biết trẻ có miễn dịch nhờ tiêm vắc-xin viêm gan B?
+?E6.3 CL
+Bốn trẻ cùng lớp được thử máu viêm gan B sau khi một bạn trong lớp bị phát hiện mang virus.
+Bệnh sử: Cả bốn khỏe mạnh.
+Tiền sử: Phụ huynh không nhớ rõ con đã tiêm đủ chưa, sổ tiêm chủng thất lạc.
+Khám: Cả bốn khám bình thường, không vàng da.
+Xét nghiệm cận lâm sàng:
+Mỗi trẻ có một bộ kết quả HBsAg, anti-HBs, anti-HBc như trong các lựa chọn dưới đây.
+? Bộ kết quả phù hợp nhất với trẻ có miễn dịch nhờ tiêm vắc xin là gì?
 + HBsAg âm, anti-HBs dương, anti-HBc âm :: Vắc-xin chỉ chứa HBsAg.
 - HBsAg âm, anti-HBs dương, anti-HBc dương :: Đã nhiễm và khỏi.
 - HBsAg dương, anti-HBs âm, anti-HBc dương :: Đang nhiễm.
 - HBsAg âm, anti-HBs âm, anti-HBc âm :: Chưa có miễn dịch.
 ! Chỉ có "s" là do tiêm.
-?E1.4
-Bé 12 tháng con của mẹ HBsAg (+), đã tiêm HBIG và đủ vắc-xin. HBsAg âm, anti-HBs 4 mIU/mL. Làm gì tiếp?
+?E1.4 PB
+Trẻ nam, 12 tháng tuổi, tái khám theo dõi con của mẹ nhiễm viêm gan B.
+Bệnh sử: Khỏe.
+Tiền sử: Mẹ HBsAg (+). Trẻ đã tiêm HBIG lúc sinh và đủ vắc xin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Khám bình thường.
+Xét nghiệm cận lâm sàng:
+HBsAg âm tính; anti-HBs 4 mIU/mL.
+? Việc nên làm tiếp phù hợp nhất là gì?
 + Tiêm lại loạt vắc-xin rồi thử lại anti-HBs :: Chưa đủ bảo vệ (< 10 mIU/mL).
 - Không cần làm gì vì HBsAg đã âm tính rồi :: Còn sống chung với nguồn lây.
 - Entecavir phòng ngừa trong một năm liền :: Không nhiễm, không điều trị.
 - HBIG mỗi tháng cho đến khi bé đi học :: Không thực tế, không cần.
 ! Dưới 10: tiêm lại.
-?E2.5
-Thai phụ 26 tuần HBsAg (+), HBV DNA 4 × 10⁷ IU/mL, ALT bình thường. Biện pháp thêm nào giảm lây cho con ngoài HBIG và vắc-xin lúc sinh?
+?E2.5 PB
+Thai phụ 27 tuổi, thai 26 tuần, đến khám để hỏi cách giảm lây viêm gan B cho con.
+Bệnh sử: Khỏe, thai máy tốt.
+Tiền sử: HBsAg (+) từ trước, con đầu bị nhiễm dù đã tiêm ngừa lúc sinh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Tim thai 146 lần/phút.
+Xét nghiệm cận lâm sàng:
+HBV DNA 4 × 10⁷ IU/mL; ALT bình thường.
+? Ngoài HBIG và vắc xin lúc sinh, biện pháp thêm phù hợp nhất là gì?
 + Tenofovir cho mẹ từ tuần 28 :: DNA > 200.000 dễ thất bại dự phòng.
 - Mổ lấy thai chủ động ở tuần 37 :: Không chứng minh giảm lây thêm.
 - Ribavirin cho mẹ trong ba tháng :: Gây quái thai, không trị HBV.
@@ -361,64 +508,119 @@ Thai phụ 26 tuần HBsAg (+), HBV DNA 4 × 10⁷ IU/mL, ALT bình thường. B
 - Kháng trị: ABCS.
 !! Bẫy thi: Hct **giảm** ở bệnh nhân **còn sốc** là **chảy máu**, không phải khá lên.
 == Q
-?P3
-Bé 8 tuổi 25 kg, ngày 5, hết sốt sáng nay nhưng lừ đừ, tay chân lạnh, mạch 134 nhẹ, HA 90/72, gan 3 cm, Hct 48%. Xử trí?
+?P3 TH
+Trẻ gái, 8 tuổi, nhập khoa Cấp cứu vì lừ đừ trong ngày 5 của bệnh Dengue.
+Bệnh sử: Hết sốt sáng nay, đau bụng, tiểu ít.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 134 lần/phút, huyết áp 90/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Cân nặng 25 kg. Tay chân lạnh, mạch nhẹ, gan 3 cm.
+Xét nghiệm cận lâm sàng:
+Hct 48%; tiểu cầu 32.000/mm3.
+? Xử trí phù hợp nhất là gì?
 + Ringer lactate 20 mL/kg/giờ :: Sốc Dengue: hiệu áp 18 mmHg.
 - Uống Oresol, chiều tái khám :: Đang sốc.
 - Truyền tiểu cầu dự phòng ngay :: Không giải quyết thoát huyết tương.
 - Furosemide 1 mg/kg tiêm mạch :: Làm chết trẻ.
 ! Hết sốt, lạnh tay, hiệu áp hẹp: truyền ngay.
-?P4
-Bé 10 tuổi sốc Dengue, đã Ringer 40 mL/kg và cao phân tử 20 mL/kg, còn mạch nhanh nhẹ. Hct từ 50% còn 31%, bụng chướng, tiêu phân đen. Bước tiếp?
+?P4 CT
+Trẻ nam, 10 tuổi, đang điều trị sốc Dengue, còn mạch nhanh nhẹ.
+Bệnh sử: Đã Ringer 40 mL/kg và cao phân tử 20 mL/kg. Tiêu phân đen.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 144 lần/phút, huyết áp 84/66 mmHg, nhiệt độ 36,8 độ C, nhịp thở 32 lần/phút, SpO2 95% (khí trời). Bụng chướng, chi lạnh, niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Hct từ 50% còn 31%.
+? Bước tiếp theo phù hợp nhất là gì?
 + Truyền hồng cầu lắng hoặc máu tươi :: Hct tụt khi còn sốc là xuất huyết.
 - Tiếp tục cao phân tử liều gấp đôi :: Loãng máu thêm.
 - Giảm dịch vì Hct đã tốt lên nhiều :: Hiểu sai.
 - Chỉ dùng dopamine để nâng huyết áp :: Thiếu máu chưa bù.
 ! Hct xuống mà mạch vẫn nhẹ: chảy máu.
-?P5
-Bé 9 tuổi 60 kg (béo phì), ngày 7, đã ổn 24 giờ, tiểu nhiều, thèm ăn, Hct 36% nhưng dịch vẫn chạy 5 mL/kg/giờ. Nay khó thở, ran hai đáy, HA 130/60, mạch 76 đập mạnh. Xử trí?
+?P5 TH
+Trẻ nam, 9 tuổi, nằm viện ngày 7 của bệnh Dengue, nay khó thở.
+Bệnh sử: Đã ổn 24 giờ, tiểu nhiều, thèm ăn. Dịch vẫn chạy 5 mL/kg/giờ.
+Tiền sử: Béo phì.
+Khám: Tỉnh, mạch 76 lần/phút, huyết áp 130/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 92% (khí trời). Cân nặng 60 kg. Mạch đập mạnh, ran hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+Hct 36%.
+? Xử trí phù hợp nhất là gì?
 + Ngưng dịch, furosemide :: Giai đoạn tái hấp thu, quá tải.
 - Tăng dịch vì nghi tái sốc :: Mạch mạnh, huyết áp cao, tiểu nhiều.
 - Truyền cao phân tử giữ mạch :: Phù phổi nặng hơn.
 - Kháng sinh vì viêm phổi mới :: Bệnh cảnh là quá tải.
 ! Đã đói và tiểu nhiều: khóa dịch.
-?P4
-Bé 6 tuổi ngày 4 Dengue, còn uống được chút ít, nôn 5 lần trong 6 giờ, đau bụng nhiều, HA 100/65, mạch 110 rõ, Hct 44% (nền 37). Kế hoạch?
+?P4 PH
+Trẻ nam, 6 tuổi, đến khám ngày 4 của bệnh Dengue.
+Bệnh sử: Uống được chút ít, nôn 5 lần trong 6 giờ, đau bụng nhiều.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mệt, mạch 110 lần/phút, huyết áp 100/65 mmHg, nhiệt độ 38 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Mạch rõ, chi ấm, gan 2 cm.
+Xét nghiệm cận lâm sàng:
+Hct 44% (nền 37); tiểu cầu 78.000/mm3.
+? Kế hoạch phù hợp nhất là gì?
 + Nhập viện, Ringer 6–7 mL/kg/giờ, theo dõi Hct :: Dấu cảnh báo có chỉ định truyền dịch.
 - Về nhà uống Oresol, ba ngày sau tái khám lại :: Nguy cơ vào sốc trong đêm.
 - Cao phân tử 20 mL/kg bơm trong 15 phút ngay :: Chưa sốc.
 - Ibuprofen giảm đau bụng, theo dõi ở phòng khám :: Tăng xuất huyết.
 ! Đau bụng, nôn, Hct lên: truyền có tính toán.
-?P5
-Bé 7 tuổi sốc Dengue kháng trị sau nhiều loại dịch. Hct 40%, siêu âm: IVC tạm đủ, EF giảm nhẹ. pH 7,12, calci ion 0,8 mmol/L, đường huyết 48. Việc cần làm ngay?
+?P5 TH
+Trẻ gái, 7 tuổi, nằm khoa Hồi sức vì sốc Dengue kháng trị sau nhiều loại dịch.
+Bệnh sử: Tiểu ít, còn sốc giờ thứ 8.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 152 lần/phút, huyết áp 78/60 mmHg, nhiệt độ 36,4 độ C, nhịp thở 38 lần/phút, SpO2 94% (khí trời). Chi lạnh, gan 4 cm.
+Xét nghiệm cận lâm sàng:
+Hct 40%; pH 7,12; calci ion 0,8 mmol/L; đường huyết 48 mg/dL.
+Siêu âm: tĩnh mạch chủ dưới tạm đủ, EF giảm nhẹ.
+? Việc cần làm ngay phù hợp nhất là gì?
 + Bù calci, đường, sửa toan, xét vận mạch :: ABCS: các nguyên nhân làm sốc kháng trị.
 - Thêm 60 mL/kg cao phân tử trong hai giờ :: Thể tích đã đủ, sẽ quá tải.
 - Truyền tiểu cầu cho đến khi trên 100.000 :: Không sửa sốc.
 - Prednisone uống vì Dengue là bệnh miễn dịch :: Không có lợi.
 ! Sốc lì: nhớ ABCS.
-?E3.3T
-Xét nghiệm nào chẩn đoán Dengue tốt nhất vào ngày sốt thứ 2?
+?E3.3 CL
+Trẻ nam, 8 tuổi, đến khám vì sốt cao ngày thứ 2, nhà có hai người vừa bị sốt xuất huyết.
+Bệnh sử: Nhức đầu, đau mỏi người, chưa chảy máu.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 39,6 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Da sung huyết, họng hồng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 4.200/mm3; tiểu cầu 186.000/mm3; Hct 38%.
+? Xét nghiệm chẩn đoán phù hợp nhất hôm nay là gì?
 + Kháng nguyên NS1 :: Dương từ ngày 1, tốt nhất trong 5 ngày đầu.
 - IgM kháng Dengue :: Từ ngày 5 trở đi.
 - IgG kháng Dengue :: Tăng muộn khi nhiễm lần đầu.
 - Dấu dây thắt :: Không đặc hiệu.
 ! Sớm: NS1.
-?E4.4
-Bé 5 tuổi Dengue ngày 3 không dấu cảnh báo, sốt 39,5 °C. Bà mua aspirin cho cháu. Lời dặn đúng nhất?
+?E4.4 PB
+Trẻ gái, 5 tuổi, đến khám ngày 3 của bệnh Dengue, bà mua sẵn aspirin cho cháu.
+Bệnh sử: Sốt cao, uống được, không ói, không đau bụng.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 120 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39,5 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Da sung huyết, gan không to.
+Xét nghiệm cận lâm sàng:
+Hct 37%; tiểu cầu 142.000/mm3.
+? Lời dặn phù hợp nhất là gì?
 + Chỉ dùng paracetamol, uống nhiều nước, khám mỗi ngày :: Aspirin gây xuất huyết, Reye.
 - Dùng aspirin nửa viên, xen kẽ với ibuprofen mỗi 4 giờ :: Tăng xuất huyết.
 - Dùng paracetamol 30 mg/kg mỗi 3 giờ cho mau hạ sốt :: Quá liều, hại gan.
 - Truyền dịch tại nhà mỗi ngày một chai cho mau khỏe lại :: Nguy cơ quá tải, nhiễm trùng.
 ! Một thuốc, nhiều nước, mỗi ngày.
-?E5.4
-Bé Dengue ngày 5 tỉnh, ăn được, tiểu cầu 18.000, chỉ có chấm xuất huyết da. Người nhà đòi truyền tiểu cầu. Trả lời?
+?E5.4 TH
+Trẻ nam, 9 tuổi, nằm viện ngày 5 của bệnh Dengue, người nhà đòi truyền tiểu cầu.
+Bệnh sử: Tỉnh, ăn được, tiểu tốt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 102/66 mmHg, nhiệt độ 36,9 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Chấm xuất huyết ở da, không chảy máu niêm mạc.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 18.000/mm3; Hct 40%.
+? Trả lời phù hợp nhất là gì?
 + Không cần, vì không chảy máu nặng :: Truyền dự phòng vô ích, thêm nguy cơ.
 - Cần truyền ngay cho đến khi hơn 50.000 :: Không có lợi.
 - Cần vì dưới 20.000 chắc chắn xuất huyết não :: Không đúng.
 - Cần truyền huyết tương tươi thay cho tiểu cầu :: Không có chỉ định.
 ! Chữa chảy máu, không chữa con số.
-?E6.5
-Bé 11 tuổi Dengue ngày 5, tỉnh, không sốc, AST 4.200, ALT 2.900, INR 2,1, ngủ gà, đường huyết 52. Đã uống paracetamol 90 mg/kg/ngày trong 4 ngày. Phân độ và xử trí thêm?
+?E6.5 CD
+Trẻ gái, 11 tuổi, nhập viện ngày 5 của bệnh Dengue vì ngủ gà.
+Bệnh sử: Đã uống paracetamol 90 mg/kg/ngày trong 4 ngày.
+Tiền sử: Khỏe mạnh.
+Khám: Ngủ gà, gọi dậy trả lời được, mạch 108 lần/phút, huyết áp 102/68 mmHg, nhiệt độ 37,4 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Chi ấm, gan 4 cm, đau.
+Xét nghiệm cận lâm sàng:
+AST 4.200 U/L; ALT 2.900 U/L; INR 2,1; đường huyết 52 mg/dL.
+? Phân độ và xử trí thêm phù hợp nhất là gì?
 + Dengue nặng thể suy gan; N-acetylcysteine, glucose :: AST ≥ 1.000, có góp phần quá liều paracetamol.
 - Dengue có dấu cảnh báo; uống nước và theo dõi tại nhà :: Đã suy tạng.
 - Dengue thường; tiếp tục paracetamol khi có sốt lại :: Hại gan thêm.

@@ -43,57 +43,105 @@
 - Thang điểm chảy máu ISTH-BAT ≥ 3 ở trẻ em: bất thường.
 !! Bẫy thi: xét nghiệm đông máu cơ bản **bình thường** vẫn có thể là **von Willebrand**.
 == Q
-?P3
-Bé 6 tuần bú mẹ hoàn toàn, sinh tại nhà, lừ đừ, co giật, thóp phồng, tái. Tiểu cầu 310.000, PT 78 giây, aPTT 96 giây, fibrinogen bình thường. Điều trị ngay?
+?P3 TH
+Trẻ nam, 6 tuần tuổi, nhập khoa Cấp cứu vì lừ đừ và co giật.
+Bệnh sử: Bú mẹ hoàn toàn, bỏ bú từ sáng.
+Tiền sử: Sinh tại nhà.
+Khám: Li bì, mạch 174 lần/phút, huyết áp 76/42 mmHg, nhiệt độ 36,7 độ C, nhịp thở 46 lần/phút, SpO2 94% (khí trời). Thóp phồng, da tái.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 310.000/mm3; PT 78 giây; aPTỉnh, tiếp xúc tốt, 96 giây; fibrinogen bình thường.
+? Điều trị cần làm ngay phù hợp nhất là gì?
 + Vitamin K tĩnh mạch và huyết tương tươi :: Xuất huyết muộn do thiếu vitamin K.
 - Truyền tiểu cầu đậm đặc hai đơn vị :: Tiểu cầu bình thường.
 - Yếu tố VIII cô đặc 50 đơn vị/kg :: PT không dài trong hemophilia.
 - Prednisone 4 mg/kg/ngày trong 4 ngày :: Không phải ITP.
 ! Bú mẹ, chưa tiêm K, co giật: chảy máu não.
-?P4
-Bé gái 13 tuổi rong kinh từ kỳ đầu tiên, hay chảy máu cam 30 phút, mẹ từng băng huyết sau sinh. Hb 8,8, tiểu cầu 280.000, PT bình thường, aPTT 38 giây (gần bình thường). Xét nghiệm nào tiếp?
+?P4 CL
+Trẻ gái, 13 tuổi, đến khám vì rong kinh từ kỳ đầu tiên.
+Bệnh sử: Hay chảy máu cam 30 phút.
+Tiền sử: Mẹ từng băng huyết sau sinh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Niêm nhạt, vài vết bầm ở chân.
+Xét nghiệm cận lâm sàng:
+Hb 8,8 g/dL; tiểu cầu 280.000/mm3; PT bình thường; aPTỉnh, tiếp xúc tốt, 38 giây (gần bình thường).
+? Xét nghiệm tiếp theo phù hợp nhất là gì?
 + Kháng nguyên và hoạt tính vWF, yếu tố VIII :: Chảy máu niêm mạc, di truyền trội.
 - Tủy đồ tìm giảm sinh mẫu tiểu cầu :: Tiểu cầu bình thường.
 - Định lượng yếu tố VII và vitamin K :: PT bình thường.
 - Kháng thể kháng tiểu cầu trong máu :: Không giảm tiểu cầu.
 ! Mũi – kinh – mẹ cũng thế: von Willebrand.
-?P5
-Bé 3 tuổi sốt 6 giờ, lừ đừ, trên da nổi mảng tím sẫm lan nhanh từng phút, mạch nhẹ. Tiểu cầu 48.000, PT và aPTT dài, fibrinogen 80 mg/dL. Hành động có lợi nhất cho sống còn?
+?P5 TH
+Trẻ gái, 3 tuổi, nhập khoa Cấp cứu vì sốt 6 giờ và nổi mảng tím.
+Bệnh sử: Mảng tím sẫm lan nhanh từng phút.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 182 lần/phút, huyết áp 72/38 mmHg, nhiệt độ 39,7 độ C, nhịp thở 44 lần/phút, SpO2 94% (khí trời). Mạch nhẹ, chi lạnh.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 48.000/mm3; PT và aPTỉnh, tiếp xúc tốt, dài; fibrinogen 80 mg/dL.
+? Hành động có lợi nhất cho sống còn, phù hợp nhất là gì?
 + Ceftriaxone và hồi sức sốc ngay :: Nghi nhiễm não mô cầu tối cấp có DIC.
 - Truyền tiểu cầu rồi mới cấy máu :: Chưa chữa nguyên nhân.
 - Prednisone vì giảm tiểu cầu miễn dịch :: Trẻ ITP trông khỏe, đông máu bình thường.
 - Chọc dò tủy sống trước khi cho thuốc :: Sốc và rối loạn đông máu: chống chỉ định.
 ! Tử ban chạy: thuốc chạy nhanh hơn.
-?P4
-Bé 6 tuổi nổi ban xuất huyết sờ gồ ở hai cẳng chân và mông, đau hai gối. Đêm nay đau bụng từng cơn dữ, ói xanh, tiêu nhầy máu. Tiểu cầu 340.000. Biến chứng cần loại trừ ngay?
+?P4 CD
+Trẻ nam, 6 tuổi, nằm viện vì nổi ban xuất huyết, đêm nay đau bụng dữ.
+Bệnh sử: Đau từng cơn, ói xanh, tiêu nhầy máu. Đau hai gối từ 3 ngày trước.
+Tiền sử: Viêm họng 2 tuần trước.
+Khám: Mệt, mạch 128 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,4 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Ban sờ gồ ở hai cẳng chân và mông, bụng ấn đau quanh rốn.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 340.000/mm3.
+? Biến chứng cần loại trừ ngay phù hợp nhất là gì?
 + Lồng ruột :: Biến chứng của viêm mạch IgA, siêu âm bụng.
 - Vỡ lách :: Không có lách to, chấn thương.
 - Viêm tụy do sỏi :: Không hợp bệnh cảnh.
 - Tắc ruột do bã thức ăn :: Không giải thích ban.
 ! Ban chân, bụng quặn: siêu âm tìm lồng.
-?P5
-Bé trai 5 tháng chưa biết lật, có nhiều vết bầm tuổi khác nhau ở tai, cổ, lưng, hai cánh tay. Mẹ nói "cháu tự té". Công thức máu, PT, aPTT, vWF bình thường. Bước đúng?
+?P5 AT
+Trẻ nam, 5 tháng tuổi, được đưa đến khám vì nhiều vết bầm, mẹ nói "cháu tự té".
+Bệnh sử: Chưa biết lật.
+Tiền sử: Bỏ hẹn tiêm chủng 2 lần.
+Khám: Tỉnh, ít cười, mạch 136 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 99% (khí trời). Vết bầm tuổi khác nhau ở tai, cổ, lưng, hai cánh tay.
+Xét nghiệm cận lâm sàng:
+Công thức máu, PT, aPTT, vWF bình thường.
+? Bước xử trí phù hợp nhất là gì?
 + Nhập viện, tìm chấn thương khác, báo bảo vệ trẻ em :: Bầm vị trí lạ ở trẻ chưa di chuyển.
 - Cho về vì xét nghiệm máu và đông máu đều bình thường :: Bé có thể bị hại tiếp.
 - Truyền huyết tương tươi để phòng ngừa chảy máu thêm :: Không có rối loạn đông máu.
 - Tiêm vitamin K, dặn mẹ trông chừng bé cẩn thận hơn :: Bỏ sót nguy hiểm.
 ! Trẻ chưa biết bò thì không tự bầm.
-?E3.3T
-Rối loạn chảy máu di truyền thường gặp nhất?
+?E3.3 CD
+Cả nhà có ba người hay chảy máu cam đến khám chung: mẹ 36 tuổi, con gái 12 tuổi và con trai 9 tuổi.
+Bệnh sử: Mẹ và con gái rong kinh, con trai chảy máu lâu sau nhổ răng. Chưa ai bị tràn máu khớp.
+Tiền sử: Ông ngoại cũng hay chảy máu cam. Không ai dùng thuốc chống đông.
+Khám: Cả ba có sinh hiệu bình thường, vài vết bầm nhỏ.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu và PT của cả ba bình thường.
+? Rối loạn chảy máu di truyền thường gặp và phù hợp nhất cần nghĩ là gì?
 + Bệnh von Willebrand :: Di truyền trội, nhiều ca nhẹ.
 - Hemophilia A :: Đứng sau, ở bé trai.
 - Hemophilia B :: Ít hơn hemophilia A.
 - Thiếu yếu tố VII :: Hiếm.
 ! Von Willebrand.
-?E4.4
-Bé 8 tuổi xơ gan do teo đường mật, chảy máu cam. PT và aPTT dài, yếu tố V giảm, yếu tố VIII bình thường. Kết quả này ủng hộ điều gì hơn thiếu vitamin K?
+?E4.4 CL
+Trẻ nam, 8 tuổi, nhập viện vì chảy máu cam.
+Bệnh sử: Chảy 20 phút, đã nhét gạc cầm được.
+Tiền sử: Xơ gan do teo đường mật.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 94/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Vàng mắt, lách to, bụng báng nhẹ.
+Xét nghiệm cận lâm sàng:
+PT và aPTỉnh, tiếp xúc tốt, dài; yếu tố V giảm; yếu tố VIII bình thường.
+? Kết quả này ủng hộ nguyên nhân nào phù hợp nhất hơn thiếu vitamin K?
 + Suy tổng hợp của gan :: Yếu tố V không phụ thuộc vitamin K, do gan làm.
 - Đông máu nội mạch lan tỏa :: Yếu tố VIII sẽ giảm.
 - Hemophilia A kèm theo :: Yếu tố VIII bình thường.
 - Bệnh von Willebrand type 2 :: Không làm giảm yếu tố V.
 ! V thấp: gan; V bình thường: thiếu K.
-?E5.5
-Bé trai 4 tuổi chuẩn bị cắt amiđan, chưa từng chảy máu. aPTT 58 giây, trộn huyết tương không sửa được, mới viêm họng 2 tuần. Nghĩ nhiều nhất?
+?E5.5 CL
+Trẻ nam, 4 tuổi, được xét nghiệm trước khi cắt amiđan, có kết quả đông máu bất thường.
+Bệnh sử: Chưa từng chảy máu.
+Tiền sử: Viêm họng 2 tuần trước. Gia đình không ai chảy máu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Không bầm, khớp bình thường.
+Xét nghiệm cận lâm sàng:
+aPTỉnh, tiếp xúc tốt, 58 giây, trộn huyết tương không sửa được; PT, tiểu cầu bình thường.
+? Nguyên nhân phù hợp nhất là gì?
 + Kháng đông lupus thoáng qua sau nhiễm trùng :: Không sửa được, không chảy máu.
 - Hemophilia A thể nặng chưa phát hiện :: Trộn sẽ sửa được, có chảy máu.
 - Thiếu vitamin K do uống kháng sinh :: PT sẽ dài.
@@ -142,64 +190,118 @@ Bé trai 4 tuổi chuẩn bị cắt amiđan, chưa từng chảy máu. aPTT 58 
 - Hạch, gan lách to, giảm 2 dòng: tủy đồ.
 !! Bẫy thi: **truyền tiểu cầu dự phòng** cho ITP không chảy máu là vô ích, bị phá hủy ngay.
 == Q
-?P3
-Bé 3 tuổi chạy chơi bình thường, nổi chấm xuất huyết hai chân 2 ngày, cúm cách đây 2 tuần. Không hạch, gan lách không to. Tiểu cầu 9.000, Hb 12,2, bạch cầu 8.400, phết không blast. Xử trí?
+?P3 PH
+Trẻ gái, 3 tuổi, đến khám vì nổi chấm xuất huyết hai chân 2 ngày.
+Bệnh sử: Chạy chơi bình thường, không chảy máu mũi.
+Tiền sử: Cúm cách đây 2 tuần.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Hạch không to, gan lách không to.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 9.000/mm3; Hb 12,2 g/dL; bạch cầu 8.400/mm3.
+Phết máu: không có blast.
+? Xử trí phù hợp nhất là gì?
 + Theo dõi, dặn tránh va chạm và NSAID :: ITP chỉ chảy máu da.
 - Truyền tiểu cầu dự phòng đến khi > 50.000 :: Bị phá hủy ngay.
 - Tủy đồ khẩn để tìm bạch cầu cấp dòng lympho :: Bệnh cảnh điển hình, không cần.
 - Cắt lách sớm để ngừa nguy cơ xuất huyết não :: Đa số tự khỏi.
 ! Khỏe mà đầy chấm: chờ và dặn.
-?P4
-Bé 4 tuổi ITP, chảy máu mũi 45 phút không cầm, chảy máu nướu, tiểu cầu 4.000, Hb 10,1. Tim phổi ổn, tỉnh. Thuốc làm tăng tiểu cầu nhanh nhất?
+?P4 TH
+Trẻ nam, 4 tuổi, nhập khoa Cấp cứu vì chảy máu mũi 45 phút không cầm.
+Bệnh sử: Chảy máu nướu từ sáng.
+Tiền sử: Giảm tiểu cầu miễn dịch.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,8 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Chấm xuất huyết toàn thân, tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 4.000/mm3; Hb 10,1 g/dL.
+? Thuốc làm tăng tiểu cầu nhanh nhất, phù hợp nhất là gì?
 + IVIG 1 g/kg một liều :: Tăng trong 24–48 giờ.
 - Rituximab mỗi tuần :: Tác dụng sau nhiều tuần.
 - Eltrombopag uống :: Tác dụng sau 1–2 tuần.
 - Acid folic mỗi ngày :: Không có vai trò.
 ! Cần nhanh: globulin.
-?P5
-Bé 5 tuổi được chẩn đoán ITP tuần trước, tiểu cầu 7.000. Sáng nay nhức đầu dữ, ói 3 lần, lơ mơ. Trình tự đúng?
+?P5 CT
+Trẻ gái, 5 tuổi, nhập khoa Cấp cứu vì nhức đầu dữ và ói 3 lần.
+Bệnh sử: Từ sáng nay, lơ mơ dần.
+Tiền sử: Được chẩn đoán giảm tiểu cầu miễn dịch tuần trước, tiểu cầu 7.000/mm3.
+Khám: Lơ mơ, mạch 76 lần/phút, huyết áp 126/80 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Chấm xuất huyết hai chân, đồng tử hai bên đều.
+? Trình tự xử trí phù hợp nhất là gì?
 + Methylprednisolone, IVIG, truyền tiểu cầu rồi CT :: Nghi xuất huyết não, không chờ hình ảnh.
 - CT sọ, đợi kết quả rồi mới quyết định cho thuốc :: Mất thời gian.
 - Chỉ prednisone uống vì tiểu cầu truyền bị phá hủy :: Khi đe dọa tính mạng vẫn phải truyền.
 - Chọc dò tủy sống để loại viêm màng não trước tiên :: Tiểu cầu 7.000, tăng áp lực sọ: cấm.
 ! Đầu đau, tiểu cầu thấp: đánh cả ba.
-?P4
-Bé 7 tuổi được gọi là ITP: tiểu cầu 22.000, sốt nhẹ 3 tuần, đau xương chân, hạch cổ to, Hb 8,3, bạch cầu 2.800. Bước tiếp?
+?P4 AT 21
+Trẻ nam, 7 tuổi, được chuyển đến với chẩn đoán giảm tiểu cầu miễn dịch.
+Bệnh sử: Sốt nhẹ 3 tuần, đau xương chân.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 112 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Hạch cổ to, niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 22.000/mm3; Hb 8,3 g/dL; bạch cầu 2.800/mm3.
+? Bước tiếp theo phù hợp nhất là gì?
 + Tủy đồ trước khi dùng corticoid :: Ba dòng giảm, dấu toàn thân: nghi bạch cầu cấp.
 - Prednisone 4 mg/kg/ngày rồi theo dõi :: Che lấp bạch cầu cấp.
 - IVIG và cho về tái khám sau 1 tháng :: Trễ chẩn đoán ác tính.
 - Theo dõi vì chảy máu còn ở mức nhẹ :: Có nhiều dấu không phải ITP.
 ! Hơn một dòng: không phải ITP.
-?P5
-Bé trai 9 tháng giảm tiểu cầu từ sơ sinh, tiểu cầu kích thước rất nhỏ, chàm lan rộng, viêm tai giữa tái phát, anh trai mất vì nhiễm trùng. Chẩn đoán và hướng chữa khỏi?
+?P5 CD
+Trẻ nam, 9 tháng tuổi, nhập viện vì viêm tai giữa tái phát và chàm lan rộng.
+Bệnh sử: Tiêu lẫn máu nhiều lần.
+Tiền sử: Giảm tiểu cầu từ sơ sinh. Anh trai mất vì nhiễm trùng.
+Khám: Quấy, mạch 134 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 38,1 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Chàm toàn thân, chấm xuất huyết.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 31.000/mm3, kích thước rất nhỏ.
+? Chẩn đoán và hướng chữa khỏi phù hợp nhất là gì?
 + Wiskott-Aldrich; ghép tế bào gốc :: Bộ ba chàm, tiểu cầu nhỏ, nhiễm trùng ở bé trai.
 - ITP mạn; cắt lách trước 1 tuổi :: Nhiễm trùng nặng hơn.
 - Viêm da cơ địa; bôi corticoid :: Không giải thích tiểu cầu.
 - Thiếu vitamin K; tiêm vitamin K :: Tiểu cầu không giảm khi thiếu K.
 ! Tiểu cầu tí hon, chàm, nhiễm trùng.
-?E6.3T
-ITP ở trẻ em được gọi là mạn khi kéo dài?
+?E6.3 TL
+Trẻ gái, 8 tuổi, tái khám giảm tiểu cầu miễn dịch, mẹ hỏi bệnh của con đã gọi là "mạn" chưa.
+Bệnh sử: Chẩn đoán cách đây 7 tháng, thỉnh thoảng bầm nhẹ, không chảy máu.
+Tiền sử: Không dùng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Hai vết bầm nhỏ ở cẳng chân.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 46.000/mm3.
+? Mốc thời gian phù hợp nhất để gọi là mạn là gì?
 + Trên 12 tháng :: Khoảng 10–20% ca.
 - Trên 2 tuần :: Vẫn là mới mắc.
 - Trên 6 tuần :: Là mốc của viêm khớp mạn.
 - Trên 3 tháng :: Là giai đoạn kéo dài.
 ! 3 tháng – 12 tháng.
-?E1.4
-Bé 4 tuổi, tiểu cầu báo 18.000, hoàn toàn không có chấm xuất huyết, không bầm. Phết máu: tiểu cầu dính thành từng đám. Bước đúng?
+?E1.4 CL
+Trẻ gái, 4 tuổi, được gọi đi khám gấp vì tiểu cầu báo 18.000/mm3 khi thử máu trước tiêm ngừa.
+Bệnh sử: Khỏe, không chảy máu.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Không chấm xuất huyết, không bầm.
+Xét nghiệm cận lâm sàng:
+Hb và bạch cầu bình thường.
+Phết máu: tiểu cầu dính thành từng đám.
+? Bước xử trí phù hợp nhất là gì?
 + Lấy lại máu bằng ống citrate :: Giảm tiểu cầu giả do EDTA.
 - IVIG 1 g/kg một liều duy nhất :: Không có bệnh.
 - Nhập viện theo dõi chảy máu não :: Không cần.
 - Tủy đồ tìm giảm sinh tủy xương :: Không có căn cứ.
 ! Số thấp, da sạch: xem lại ống máu.
-?E2.4
-Bé 8 tuổi ITP mạn 18 tháng, tiểu cầu 12.000–20.000, chảy máu cam hằng tuần, nghỉ học nhiều, đã thử corticoid và IVIG. Lựa chọn tiếp theo hợp lý?
+?E2.4 TH
+Trẻ nam, 8 tuổi, tái khám giảm tiểu cầu miễn dịch mạn 18 tháng.
+Bệnh sử: Chảy máu cam hằng tuần, nghỉ học nhiều.
+Tiền sử: Đã thử corticoid và IVIG.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Chấm xuất huyết rải rác hai chân.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu dao động 12.000–20.000/mm3; Hb 11,8 g/dL.
+? Lựa chọn tiếp theo phù hợp nhất là gì?
 + Eltrombopag :: Đồng vận thụ thể thrombopoietin, kéo dài đáp ứng.
 - Prednisone liều cao mỗi ngày suốt đời :: Độc tính lớn.
 - Truyền tiểu cầu hai lần mỗi tuần :: Bị phá hủy, tạo kháng thể.
 - Warfarin liều thấp mỗi ngày :: Tăng chảy máu.
 ! Mạn: bảo tủy làm thêm tiểu cầu.
-?E3.5
-Bé sơ sinh đủ tháng 12 giờ tuổi khỏe, chấm xuất huyết khắp người, tiểu cầu 11.000. Mẹ khỏe, tiểu cầu mẹ 260.000, không dùng thuốc. Chẩn đoán và chế phẩm phù hợp?
+?E3.5 CD
+Trẻ gái, 12 giờ tuổi, sinh đủ tháng, nổi chấm xuất huyết khắp người.
+Bệnh sử: Bú tốt.
+Tiền sử: Con đầu. Mẹ khỏe, không dùng thuốc.
+Khám: Hồng, mạch 140 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Gan lách không to, thóp phẳng.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 11.000/mm3; tiểu cầu của mẹ 260.000/mm3.
+? Chẩn đoán và chế phẩm phù hợp nhất là gì?
 + Đồng miễn dịch; truyền tiểu cầu HPA-1a âm tính ± IVIG :: Mẹ tạo kháng thể chống tiểu cầu con.
 - ITP của mẹ truyền sang con; chỉ theo dõi tại nhà :: Tiểu cầu mẹ bình thường.
 - Nhiễm trùng huyết; không cần quan tâm tiểu cầu thấp :: Trẻ khỏe, tiểu cầu 11.000 dễ chảy máu não.
@@ -251,57 +353,107 @@ Bé sơ sinh đủ tháng 12 giờ tuổi khỏe, chấm xuất huyết khắp n
 - Đừng chờ đủ xét nghiệm khi trẻ nguy kịch.
 !! Bẫy thi: đang viêm mà **VS và fibrinogen tụt** là dấu xấu, không phải đang khỏi.
 == Q
-?P3
-Bé 2 tuổi sốt 12 ngày không đáp ứng kháng sinh, lách 5 cm, Hb 7,6, tiểu cầu 42.000, neutrophil 700, ferritin 14.500, triglyceride 5,2 mmol/L, fibrinogen 0,9 g/L. Chẩn đoán?
+?P3 CD
+Trẻ nam, 2 tuổi, nằm viện vì sốt 12 ngày không đáp ứng kháng sinh.
+Bệnh sử: Ăn kém, xanh dần.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 148 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 39,6 độ C, nhịp thở 36 lần/phút, SpO2 97% (khí trời). Lách 5 cm, gan 4 cm, vài chấm xuất huyết.
+Xét nghiệm cận lâm sàng:
+Hb 7,6 g/dL; tiểu cầu 42.000/mm3; neutrophil 700/mm3.
+Ferritin 14.500 ng/mL; triglyceride 5,2 mmol/L; fibrinogen 0,9 g/L.
+? Chẩn đoán phù hợp nhất là gì?
 + Hội chứng thực bào máu :: Đủ 5 tiêu chuẩn: sốt, lách, tế bào, mỡ/fibrinogen, ferritin.
 - Thiếu máu thiếu sắt nặng :: Ferritin phải thấp.
 - Viêm mạch IgA giai đoạn đầu :: Không giảm tế bào máu.
 - Giảm tiểu cầu miễn dịch cấp :: Trẻ khỏe, chỉ giảm tiểu cầu.
 ! Ferritin mười nghìn: HLH.
-?P4
-Bé 6 tuổi đủ 5 tiêu chuẩn HLH, tủy đồ không thấy thực bào máu. Lâm sàng xấu nhanh: vàng da, xuất huyết, lơ mơ. EBV PCR 10⁶ bản sao. Kế hoạch?
+?P4 TH
+Trẻ nam, 6 tuổi, nằm viện vì đủ 5 tiêu chuẩn HLH, lâm sàng xấu nhanh.
+Bệnh sử: Vàng da, xuất huyết từ hôm qua.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 146 lần/phút, huyết áp 88/48 mmHg, nhiệt độ 39,8 độ C, nhịp thở 34 lần/phút, SpO2 95% (khí trời). Vàng da, bầm nơi tiêm, gan lách to.
+Xét nghiệm cận lâm sàng:
+EBV PCR 10⁶ bản sao/mL.
+Tủy đồ: không thấy thực bào máu.
+? Kế hoạch phù hợp nhất là gì?
 + Dexamethasone, etoposide, thêm rituximab :: HLH do EBV nặng, không cần thấy thực bào máu.
 - Chờ tủy đồ lần hai rồi mới điều trị :: Tử vong trong lúc chờ.
 - Acyclovir uống đơn thuần bảy ngày :: Không kiểm soát được bão cytokine.
 - Ngưng mọi thuốc ức chế miễn dịch :: Đang cần dập viêm.
 ! Đủ 5/8 là đánh, không chờ tủy.
-?P5
-Bé gái 9 tuổi viêm khớp tự phát thể hệ thống, sốt cao liên tục. VS từ 96 xuống 12, tiểu cầu từ 620.000 còn 95.000, fibrinogen 1,1 g/L, ferritin 22.000. Bác sĩ trẻ mừng vì VS giảm. Diễn giải đúng?
+?P5 CD 113
+Trẻ gái, 9 tuổi, nằm viện vì viêm khớp tự phát thể hệ thống, nay sốt cao liên tục, bác sĩ trẻ mừng vì VS giảm.
+Bệnh sử: Mệt nhiều hơn, chảy máu nướu.
+Tiền sử: Bệnh 1 năm, đang uống corticoid liều thấp.
+Khám: Lừ đừ, mạch 144 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 39,9 độ C, nhịp thở 30 lần/phút, SpO2 97% (khí trời). Gan lách to hơn tuần trước.
+Xét nghiệm cận lâm sàng:
+VS từ 96 xuống 12 mm/giờ; tiểu cầu từ 620.000 còn 95.000/mm3; fibrinogen 1,1 g/L; ferritin 22.000 ng/mL.
+? Cách diễn giải và xử trí phù hợp nhất là gì?
 + Hội chứng kích hoạt đại thực bào: corticoid liều cao :: VS giảm vì fibrinogen cạn.
 - Bệnh khớp đang lui, có thể giảm liều corticoid :: Hiểu sai, nguy hiểm.
 - Tác dụng phụ của thuốc, chỉ cần truyền tiểu cầu :: Ferritin 22.000 không giải thích bằng thuốc.
 - Nhiễm trùng tiểu kèm theo, uống kháng sinh 7 ngày :: Không hợp.
 ! VS tụt mà sốt cao: báo động.
-?P4
-Bé 4 tháng, cha mẹ là anh em họ, anh trai mất lúc 5 tháng vì "sốt, gan lách to". Nay sốt, gan lách to, giảm ba dòng, ferritin 9.800, hoạt tính NK mất. Điều trị chữa khỏi?
+?P4 TH
+Trẻ nam, 4 tháng tuổi, nhập viện vì sốt, gan lách to.
+Bệnh sử: Sốt 10 ngày, bú kém.
+Tiền sử: Cha mẹ là anh em họ. Anh trai mất lúc 5 tháng vì "sốt, gan lách to".
+Khám: Lừ đừ, mạch 162 lần/phút, huyết áp 78/42 mmHg, nhiệt độ 39,2 độ C, nhịp thở 44 lần/phút, SpO2 96% (khí trời). Gan 5 cm, lách 6 cm.
+Xét nghiệm cận lâm sàng:
+Giảm ba dòng; ferritin 9.800 ng/mL; hoạt tính NK mất.
+? Điều trị chữa khỏi phù hợp nhất là gì?
 + Ghép tế bào gốc sau khi dập viêm :: HLH nguyên phát do đột biến gen.
 - Cắt lách khi bé được 1 tuổi :: Không chữa gen lỗi.
 - IVIG mỗi tháng suốt đời :: Không đủ.
 - Kháng sinh dự phòng kéo dài :: Không kiểm soát bệnh.
 ! Anh cũng mất vì sốt lách to: di truyền, ghép.
-?P5
-Bé 7 tuổi Dengue ngày thứ 10 vẫn sốt 39,5 °C, gan lách to dần, tiểu cầu không hồi phục, Hb giảm, AST 1.900, triglyceride 4,8, ferritin 31.000. Lý do đúng nhất để đổi chẩn đoán?
+?P5 CD
+Trẻ nam, 7 tuổi, nằm viện vì Dengue ngày thứ 10 vẫn còn sốt.
+Bệnh sử: Mệt nhiều hơn, ăn kém.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 132 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 39,5 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Gan lách to dần, chấm xuất huyết.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu không hồi phục; Hb giảm; AST 1.900 U/L; triglyceride 4,8 mmol/L; ferritin 31.000 ng/mL.
+? Lý do phù hợp nhất để đổi chẩn đoán là gì?
 + Dengue hiếm khi sốt quá 7 ngày kèm giảm dòng nặng hơn :: Nghĩ HLH thứ phát sau Dengue.
 - Dengue luôn sốt tới 14 ngày nên cứ tiếp tục theo dõi :: Sai diễn tiến tự nhiên.
 - Ferritin cao luôn có nghĩa là bé đang bị quá tải sắt :: Là dấu viêm, hoạt hóa đại thực bào.
 - AST cao chứng tỏ viêm gan A, chỉ cần nghỉ ngơi là khỏi :: Không giải thích giảm tế bào máu.
 ! Dengue mà không chịu hết sốt: thử ferritin.
-?E4.3T
-Virus nào hay gây hội chứng thực bào máu thứ phát nhất ở trẻ em?
+?E4.3 CD
+Trẻ gái, 5 tuổi, vừa được chẩn đoán hội chứng thực bào máu, bác sĩ tìm nhiễm trùng khởi phát.
+Bệnh sử: Sốt 9 ngày, đau họng, sưng hạch cổ trước đó.
+Tiền sử: Khỏe mạnh, cha mẹ không cùng họ, chưa ai trong nhà mất sớm.
+Khám: Mệt, mạch 138 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 39,4 độ C, nhịp thở 30 lần/phút, SpO2 97% (khí trời). Hạch cổ hai bên to, gan 3 cm, lách 4 cm.
+Xét nghiệm cận lâm sàng:
+Ferritin 12.000 ng/mL; bạch cầu 1.800/mm3, có lympho không điển hình.
+? Virus gây bệnh thường gặp, phù hợp nhất là gì?
 + EBV :: Đứng hàng đầu, nhất là ở châu Á.
 - Rotavirus :: Gây tiêu chảy.
 - RSV :: Gây viêm tiểu phế quản.
 - HPV :: Gây sùi mào gà.
 ! EBV.
-?E5.4
-Bé nghi HLH. Cặp xét nghiệm nào biến đổi ngược chiều với phản ứng viêm thông thường và gợi ý HLH?
+?E5.4 CL
+Trẻ nam, 3 tuổi, nằm viện vì sốt 8 ngày, gan lách to, bác sĩ phân vân giữa nhiễm trùng nặng và HLH.
+Bệnh sử: Kháng sinh 5 ngày chưa hết sốt.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 146 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 39,5 độ C, nhịp thở 34 lần/phút, SpO2 97% (khí trời). Lách 4 cm, niêm nhạt.
+Xét nghiệm cận lâm sàng:
+CRP 118 mg/L; Hb 8,2 g/dL; tiểu cầu 88.000/mm3; cấy máu âm tính.
+? Cặp xét nghiệm biến đổi ngược với viêm thông thường, phù hợp nhất gợi ý HLH là gì?
 + Fibrinogen giảm, triglyceride tăng :: Đại thực bào tiêu fibrin, ức chế lipase.
 - Fibrinogen tăng, tiểu cầu tăng :: Phản ứng viêm thông thường.
 - CRP bình thường, bạch cầu tăng :: Không đặc hiệu.
 - Albumin tăng, natri tăng :: Gợi ý mất nước.
 ! Mỡ lên, fibrin xuống.
-?E6.5
-Bé 11 tuổi nghi HLH đang nhiễm trùng huyết do Klebsiella. Bác sĩ do dự: "đang nhiễm trùng mà cho dexamethasone thì sao?" Cách làm hợp lý?
+?E6.5 TH
+Trẻ gái, 11 tuổi, nằm khoa Hồi sức vì nghi HLH và nhiễm trùng huyết do Klebsiella, bác sĩ do dự: "đang nhiễm trùng mà cho dexamethasone thì sao?"
+Bệnh sử: Sốt 11 ngày, xấu nhanh 24 giờ qua.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 142 lần/phút, huyết áp 86/46 mmHg, nhiệt độ 39,7 độ C, nhịp thở 32 lần/phút, SpO2 95% (khí trời). Gan lách to, bầm nơi tiêm.
+Xét nghiệm cận lâm sàng:
+Ferritin 26.000 ng/mL; tiểu cầu 24.000/mm3; fibrinogen 0,8 g/L.
+? Cách làm phù hợp nhất là gì?
 + Kháng sinh đủ và điều trị HLH song song :: Nhiễm trùng là ngòi nổ, bão cytokine mới giết trẻ.
 - Chỉ kháng sinh, hoãn HLH đến khi cấy máu âm tính :: Tử vong vì suy đa cơ quan.
 - Chỉ dexamethasone, ngưng kháng sinh để khỏi nhiễu :: Nhiễm trùng bùng phát.
@@ -352,57 +504,110 @@ Bé 11 tuổi nghi HLH đang nhiễm trùng huyết do Klebsiella. Bác sĩ do d
 - Máu chiếu xạ; tránh máu người nhà.
 !! Bẫy thi: suy tủy **không** làm gan lách to; thấy to thì tìm bệnh khác.
 == Q
-?P3
-Bé 9 tuổi xanh, chấm xuất huyết, không sốt, gan lách hạch không to. Hb 6,2; bạch cầu 1.900, neutrophil 320; tiểu cầu 9.000; lưới 0,2%. Sinh thiết: tủy toàn mỡ. Chẩn đoán?
+?P3 CD
+Trẻ nam, 9 tuổi, nhập viện vì xanh và nổi chấm xuất huyết.
+Bệnh sử: Mệt 3 tuần, không sốt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Niêm nhạt, gan lách hạch không to.
+Xét nghiệm cận lâm sàng:
+Hb 6,2 g/dL; bạch cầu 1.900/mm3, neutrophil 320/mm3; tiểu cầu 9.000/mm3; hồng cầu lưới 0,2%.
+Sinh thiết tủy: toàn mỡ.
+? Chẩn đoán phù hợp nhất là gì?
 + Suy tủy nặng :: Tủy nghèo tế bào, ba dòng rất thấp.
 - Bạch cầu cấp dòng lympho :: Tủy sẽ đầy blast.
 - Thiếu vitamin B12 nặng :: Tủy giàu tế bào, MCV to.
 - Cường lách do xơ gan :: Lách phải to.
 ! Tủy toàn mỡ: suy tủy.
-?P4
-Bé 9 tuổi suy tủy nặng, có em gái ruột hòa hợp HLA hoàn toàn. Điều trị đầu tay?
+?P4 TH
+Trẻ gái, 9 tuổi, vừa được chẩn đoán suy tủy nặng, gia đình hỏi hướng điều trị.
+Bệnh sử: Truyền máu 2 lần trong tháng.
+Tiền sử: Có em gái ruột hòa hợp HLA hoàn toàn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Niêm nhạt, chấm xuất huyết hai chân.
+Xét nghiệm cận lâm sàng:
+Neutrophil 280/mm3; tiểu cầu 11.000/mm3; test đứt gãy nhiễm sắc thể âm tính.
+? Điều trị đầu tay phù hợp nhất là gì?
 + Ghép tế bào gốc từ em gái :: Tỷ lệ khỏi cao nhất ở trẻ em.
 - ATG và cyclosporine trước một năm :: Dành cho khi không có người cho phù hợp.
 - Truyền máu hỗ trợ đơn thuần lâu dài :: Tử vong vì nhiễm trùng.
 - Prednisone liều cao trong sáu tháng :: Không hiệu quả.
 ! Có anh chị em hợp: ghép luôn.
-?P5
-Bé 5 tuổi giảm ba dòng chưa rõ nguyên nhân, chiều nay sốt 38,9 °C, neutrophil 90, HA 88/50, không ổ nhiễm trùng rõ. Việc đúng trong giờ đầu?
+?P5 TH
+Trẻ nam, 5 tuổi, nằm viện vì giảm ba dòng chưa rõ nguyên nhân, chiều nay sốt.
+Bệnh sử: Lạnh run, mệt.
+Tiền sử: Chưa dùng corticoid.
+Khám: Mệt, mạch 138 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 38,9 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Không thấy ổ nhiễm trùng rõ.
+Xét nghiệm cận lâm sàng:
+Neutrophil 90/mm3; tiểu cầu 16.000/mm3.
+? Việc cần làm trong giờ đầu phù hợp nhất là gì?
 + Cấy máu và piperacillin-tazobactam tĩnh mạch :: Sốt giảm bạch cầu hạt là cấp cứu.
 - Tủy đồ trước, có kết quả rồi mới kháng sinh :: Có thể sốc nhiễm trùng trong vài giờ.
 - Paracetamol và chờ thêm một lần sốt nữa :: Nguy hiểm.
 - Amoxicillin uống vì chưa tìm thấy ổ nhiễm :: Không phủ Pseudomonas, sai đường dùng.
 ! Neutrophil dưới 500 và sốt: đồng hồ 60 phút.
-?P4
-Bé 7 tuổi giảm ba dòng từ từ, cao dưới bách phân vị 3, ngón cái nhỏ, mảng cà phê sữa, thận móng ngựa. Xét nghiệm xác định?
+?P4 CL
+Trẻ nam, 7 tuổi, đến khám vì xanh từ từ và lùn.
+Bệnh sử: Hay bầm 6 tháng nay.
+Tiền sử: Cha mẹ cùng họ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 102 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Cao dưới bách phân vị 3, ngón cái nhỏ, mảng cà phê sữa.
+Xét nghiệm cận lâm sàng:
+Giảm ba dòng.
+Siêu âm: thận móng ngựa.
+? Xét nghiệm xác định phù hợp nhất là gì?
 + Test đứt gãy nhiễm sắc thể với DEB :: Thiếu máu Fanconi.
 - Điện di hemoglobin và đo HbA2 :: Không liên quan.
 - Kháng thể kháng nhân, anti-dsDNA :: Lupus không gây dị tật ngón cái.
 - Test mồ hôi và elastase trong phân :: Tìm xơ nang, Shwachman.
 ! Lùn, ngón cái, cà phê sữa: Fanconi.
-?P5
-Bé trai 14 tháng con của mẹ ăn chay trường, chỉ bú mẹ, thoái lui vận động, run, xanh. Hb 5,8, MCV 116, neutrophil nhiều múi 900, tiểu cầu 60.000. Tủy: nguyên hồng cầu khổng lồ. Điều trị?
+?P5 TH
+Trẻ nam, 14 tháng tuổi, nhập viện vì thoái lui vận động.
+Bệnh sử: Trước ngồi vững, nay không ngồi được, run tay.
+Tiền sử: Mẹ ăn chay trường, trẻ chỉ bú mẹ.
+Khám: Lờ đờ, mạch 142 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Niêm nhạt, trương lực cơ giảm.
+Xét nghiệm cận lâm sàng:
+Hb 5,8 g/dL; MCV 116 fL; neutrophil 900/mm3, nhiều múi; tiểu cầu 60.000/mm3.
+Tủy đồ: nguyên hồng cầu khổng lồ.
+? Điều trị phù hợp nhất là gì?
 + Vitamin B12 tiêm, theo dõi kali :: Thiếu B12 do mẹ; kali tụt khi tủy hồi phục.
 - Hóa trị tấn công theo phác đồ AML :: Tủy khổng lồ dễ nhầm, không phải ung thư.
 - Acid folic uống đơn thuần 5 mg/ngày :: Thần kinh nặng thêm.
 - Ghép tế bào gốc từ người cho phù hợp :: Không cần, chữa được bằng vitamin.
 ! Mẹ ăn chay, bé thoái lui: B12.
-?E1.3T
-Xét nghiệm quyết định để phân biệt suy tủy và bạch cầu cấp?
+?E1.3 CL
+Trẻ gái, 6 tuổi, nhập viện vì xanh, bầm và sốt, máu giảm cả ba dòng, bác sĩ phân vân giữa suy tủy và bạch cầu cấp.
+Bệnh sử: Mệt 2 tuần, đau chân thoáng qua.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 116 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 38,1 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Niêm nhạt, gan lách không rõ to.
+Xét nghiệm cận lâm sàng:
+Hb 6,9 g/dL; bạch cầu 1.700/mm3; tiểu cầu 14.000/mm3.
+Phết máu: không thấy blast.
+? Xét nghiệm quyết định phù hợp nhất là gì?
 + Tủy đồ và sinh thiết tủy :: Thấy tủy mỡ hay đầy blast.
 - Đo ferritin và sắt huyết thanh :: Không phân biệt được.
 - Đo PT, aPTT, fibrinogen :: Đánh giá đông máu.
 - Siêu âm bụng tổng quát :: Chỉ gợi ý gián tiếp.
 ! Nhìn vào nhà máy.
-?E2.4
-Bé 10 tuổi suy tủy, có khả năng ghép từ mẹ. Bà ngoại muốn hiến tiểu cầu cho cháu. Lời khuyên?
+?E2.4 AT
+Trẻ gái, 10 tuổi, nằm viện vì suy tủy, bà ngoại muốn hiến tiểu cầu cho cháu.
+Bệnh sử: Chảy máu nướu nhẹ.
+Tiền sử: Có khả năng ghép tế bào gốc từ mẹ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Chấm xuất huyết hai chân.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 8.000/mm3; Hb 7,4 g/dL.
+? Lời khuyên phù hợp nhất là gì?
 + Tránh máu người thân, dùng máu lọc bạch cầu, chiếu xạ :: Giảm mẫn cảm và bệnh mảnh ghép.
 - Tốt nhất là dùng máu của người thân vì hợp nhau hơn hẳn :: Tăng nguy cơ thải ghép.
 - Truyền máu toàn phần của mẹ mỗi tuần để quen với mô của mẹ :: Gây mẫn cảm.
 - Không truyền gì cho đến ngày ghép, dù tiểu cầu còn 3.000 :: Chảy máu não.
 ! Sắp ghép thì đừng "làm quen" sớm.
-?E3.5
-Bé 3 tuổi giảm ba dòng, gan lách không to, quầng thâm quanh hai mắt, khối cứng ở bụng vượt đường giữa, tủy đồ có đám tế bào nhỏ xếp hình hoa hồng. Bệnh nền?
+?E3.5 CD
+Trẻ nam, 3 tuổi, nhập viện vì xanh, đau chân và bụng to.
+Bệnh sử: Quấy đêm, ăn kém 1 tháng.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 124 lần/phút, huyết áp 112/72 mmHg, nhiệt độ 37,8 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Quầng thâm quanh hai mắt, khối cứng ở bụng vượt đường giữa, gan lách không to.
+Xét nghiệm cận lâm sàng:
+Giảm ba dòng.
+Tủy đồ: đám tế bào nhỏ xếp hình hoa hồng.
+? Bệnh nền phù hợp nhất là gì?
 + U nguyên bào thần kinh di căn tủy :: Quầng mắt gấu trúc, khối bụng, hình hoa hồng.
 - U Wilms khu trú ở một thận :: Hiếm khi di căn tủy, không vượt đường giữa.
 - Bạch cầu cấp dòng tủy M7 :: Không có khối bụng.
@@ -453,64 +658,116 @@ Bé 3 tuổi giảm ba dòng, gan lách không to, quầng thâm quanh hai mắt
 - ALL sống còn 80–90%.
 !! Bẫy thi: công thức máu có thể **bạch cầu bình thường hoặc thấp**, không thấy blast ngoại vi.
 == Q
-?P3
-Bé 4 tuổi xanh, sốt, đau chân ban đêm 3 tuần, hạch cổ, lách 3 cm. Hb 6,8, bạch cầu 12.000, tiểu cầu 28.000, tủy 85% nguyên bào lympho B, dịch não tủy sạch. Nhóm nguy cơ ban đầu?
+?P3 TL
+Trẻ nam, 4 tuổi, nhập viện vì xanh, sốt, đau chân ban đêm 3 tuần.
+Bệnh sử: Ăn kém, sụt 1 kg.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 122 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 38,2 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Hạch cổ, lách 3 cm, tinh hoàn bình thường.
+Xét nghiệm cận lâm sàng:
+Hb 6,8 g/dL; bạch cầu 12.000/mm3; tiểu cầu 28.000/mm3.
+Tủy đồ: 85% nguyên bào lympho B; dịch não tủy sạch.
+? Nhóm nguy cơ ban đầu phù hợp nhất là gì?
 + Nguy cơ chuẩn :: 1–< 10 tuổi, bạch cầu < 50.000.
 - Nguy cơ cao do tuổi :: Phải < 1 hoặc ≥ 10.
 - Nguy cơ cao do bạch cầu :: Phải ≥ 50.000.
 - Nguy cơ rất cao do não :: Dịch não tủy sạch.
 ! Tuổi đẹp, bạch cầu thấp: chuẩn.
-?P4
-Bé 8 tuổi ALL, bạch cầu 180.000, ngày thứ 2 hóa trị: kali 6,8, phospho 9,1, acid uric 14, calci 6,6, creatinine tăng, tiểu ít. G6PD bình thường. Thuốc hạ acid uric nhanh nhất?
+?P4 TH
+Trẻ nam, 8 tuổi, nằm viện vì ALL, đang hóa trị ngày thứ 2.
+Bệnh sử: Tiểu ít, buồn nôn.
+Tiền sử: Bạch cầu lúc vào 180.000/mm3. G6PD bình thường.
+Khám: Mệt, mạch 112 lần/phút, huyết áp 118/76 mmHg, nhiệt độ 37 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Phù nhẹ mi mắt.
+Xét nghiệm cận lâm sàng:
+K 6,8 mmol/L; phospho 9,1 mg/dL; acid uric 14 mg/dL; calci 6,6 mg/dL; creatinine tăng.
+? Thuốc hạ acid uric nhanh nhất, phù hợp nhất là gì?
 + Rasburicase :: Phân hủy acid uric đã có.
 - Allopurinol :: Chỉ ngăn tạo mới.
 - Colchicine :: Trị đau do gút, không hạ acid uric.
 - Furosemide đơn thuần :: Không hạ acid uric, dễ thiếu dịch.
 ! U tan ồ ạt: dịch và rasburicase.
-?P5
-Bé trai 12 tuổi khó thở khi nằm, mặt cổ phù, tĩnh mạch ngực nổi. X-quang: trung thất rộng. Bạch cầu 210.000. Bác sĩ định gây mê toàn thân để sinh thiết hạch. Góp ý đúng?
+?P5 AT
+Trẻ nam, 12 tuổi, nhập khoa Cấp cứu vì khó thở khi nằm, bác sĩ định gây mê toàn thân để sinh thiết hạch.
+Bệnh sử: Mặt cổ phù 1 tuần, ho khan.
+Tiền sử: Khỏe mạnh.
+Khám: Ngồi thở, mạch 118 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 37,4 độ C, nhịp thở 34 lần/phút, SpO2 93% (khí trời). Tĩnh mạch ngực nổi, hạch cổ to.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 210.000/mm3.
+X quang ngực: trung thất rộng.
+? Góp ý phù hợp nhất là gì?
 + Không gây mê, chẩn đoán bằng máu ngoại vi, nằm đầu cao :: Nghi ALL dòng T chèn đường thở.
 - Gây mê ngay, đặt nằm ngửa để dễ sinh thiết khối trung thất :: Có thể tắc đường thở không cứu được.
 - Cho an thần mạnh để bé nằm yên khi chụp CT có cản quang :: Mất trương lực cơ thở.
 - Truyền hồng cầu lắng nhanh cho Hb trên 12 rồi mới tính tiếp :: Tăng độ nhớt khi bạch cầu 210.000.
 ! Trung thất to: đừng cho ngủ, đừng cho nằm ngửa.
-?P4
-Bé 13 tuổi chảy máu nướu, bầm nhiều, tiểu cầu 14.000, fibrinogen 60 mg/dL, D-dimer rất cao, phết có tế bào chứa nhiều thể Auer. Thuốc cần cho ngay trước khi có kết quả gen?
+?P4 TH
+Trẻ gái, 13 tuổi, nhập viện vì chảy máu nướu, bầm nhiều.
+Bệnh sử: Rong kinh 10 ngày.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 108 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 37,6 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Nhiều vết bầm, gan lách không to.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 14.000/mm3; fibrinogen 60 mg/dL; D-dimer rất cao.
+Phết máu: tế bào chứa nhiều thể Auer.
+? Thuốc cần cho ngay trước khi có kết quả gen phù hợp nhất là gì?
 + ATRA (tretinoin) :: Nghi bạch cầu cấp tiền tủy bào, giảm DIC.
 - Imatinib :: Dành cho nhiễm sắc thể Philadelphia.
 - Mercaptopurine :: Thuốc duy trì ALL.
 - Hydroxychloroquine :: Dành cho lupus.
 ! Bó que Auer và DIC: vitamin A acid ngay.
-?P5
-Bé 6 tuổi ALL, cuối tuần thứ 4 tấn công: tủy 1% blast khi soi, MRD 1,2%. Gia đình hỏi "soi sạch rồi thì có cần thuốc mạnh hơn không?" Trả lời?
+?P5 TL
+Trẻ nam, 6 tuổi, điều trị ALL, vừa hết tuần thứ 4 tấn công, gia đình hỏi "soi sạch rồi thì có cần thuốc mạnh hơn không?"
+Bệnh sử: Ăn khá hơn, hết sốt.
+Tiền sử: ALL dòng B.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Hạch, gan, lách không to.
+Xét nghiệm cận lâm sàng:
+Tủy đồ: 1% blast khi soi; MRD 1,2%.
+? Trả lời phù hợp nhất là gì?
 + Cần, vì MRD ≥ 0,01% là yếu tố xấu nhất :: Chuyển nhóm nguy cơ cao hơn.
 - Không, vì soi thấy dưới 5% là đã khỏi hẳn :: Bệnh tối thiểu còn sót.
 - Không, chuyển ngay sang điều trị duy trì :: Dễ tái phát.
 - Không, ngưng hóa trị vì trẻ đã lui bệnh :: Tái phát gần như chắc chắn.
 ! Mắt nhìn sạch chưa chắc sạch: xem MRD.
-?E4.3T
-Loại ung thư thường gặp nhất ở trẻ em?
+?E4.3 CD
+Một khoa Ung bướu Nhi mới thành lập, cần chuẩn bị thuốc và giường cho loại ung thư sẽ gặp nhiều nhất.
+Bệnh sử: Khu vực có khoảng 900.000 trẻ dưới 15 tuổi.
+Bảng số liệu: năm qua có 118 trẻ trong vùng được chẩn đoán ung thư, phần lớn từ 2 đến 5 tuổi, đến khám vì xanh, sốt kéo dài, bầm và đau xương.
+? Loại ung thư thường gặp và phù hợp nhất với số liệu này là gì?
 + Bạch cầu cấp dòng lympho :: Đỉnh 2–5 tuổi.
 - Bạch cầu cấp dòng tủy :: Ít hơn khoảng 4–5 lần.
 - U Wilms :: U thận hay gặp nhất, nhưng ít hơn nhiều.
 - U nguyên bào võng mạc :: Hiếm.
 ! ALL.
-?E5.4
-Bé 2 tuổi hội chứng Down, giảm tiểu cầu, tủy có 30% blast dòng mẫu tiểu cầu. Nhận định đúng?
+?E5.4 CD
+Trẻ gái, 2 tuổi, nhập viện vì chấm xuất huyết và xanh.
+Bệnh sử: Mệt 3 tuần.
+Tiền sử: Hội chứng Down, không bệnh tim.
+Khám: Mệt, mạch 124 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 37 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Niêm nhạt, gan 2 cm.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 21.000/mm3; Hb 8,1 g/dL.
+Tủy đồ: 30% blast dòng mẫu tiểu cầu.
+? Nhận định phù hợp nhất là gì?
 + AML M7, đáp ứng tốt với hóa trị liều giảm :: Đặc trưng ở Down dưới 5 tuổi.
 - ALL dòng T, cần mổ u trung thất trước :: Không phù hợp.
 - ITP, chỉ cần theo dõi vì tự khỏi :: Có blast.
 - Bạch cầu mạn dòng tủy, cho imatinib :: Không có Ph.
 ! Down và mẫu tiểu cầu: M7.
-?E6.4
-Bé trai 7 tuổi ALL đã ngưng hóa trị 8 tháng, tinh hoàn trái to, cứng, không đau. Công thức máu bình thường. Nghĩ đến đầu tiên?
+?E6.4 CD
+Trẻ nam, 7 tuổi, tái khám vì tinh hoàn trái to dần 1 tháng.
+Bệnh sử: Không đau, không sốt.
+Tiền sử: ALL đã ngưng hóa trị 8 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Tinh hoàn trái to, cứng, không đau, soi đèn không sáng.
+Xét nghiệm cận lâm sàng:
+Công thức máu bình thường.
+? Chẩn đoán cần nghĩ đầu tiên phù hợp nhất là gì?
 + Tái phát ở tinh hoàn :: "Nơi ẩn náu" cùng với thần kinh trung ương.
 - Xoắn tinh hoàn :: Đau dữ, cấp.
 - Viêm mào tinh hoàn :: Đau, sốt.
 - Tràn dịch màng tinh sinh lý :: Mềm, soi sáng được.
 ! Tinh hoàn to không đau sau ALL: tái phát.
-?E1.5
-Sau tiêm thuốc hóa trị, phát hiện ống vincristine bị bơm nhầm vào tủy sống một bé 5 tuổi. Để không bao giờ lặp lại, biện pháp hệ thống tốt nhất?
+?E1.5 AT
+Một bệnh viện họp sau khi ống vincristine bị bơm nhầm vào tủy sống một bệnh nhi 5 tuổi.
+Bệnh sử: Hai ống thuốc cùng cỡ được đem đến phòng thủ thuật cùng lúc, một ống để tiêm tủy sống, một ống để tiêm tĩnh mạch.
+Bối cảnh: Người tiêm có 8 năm kinh nghiệm, hôm đó làm 11 thủ thuật liên tiếp. Quy trình chưa quy định giờ và nơi tiêm riêng cho từng thuốc.
+? Biện pháp hệ thống phù hợp nhất là gì?
 + Pha vincristine trong túi truyền, tách giờ và nơi thủ thuật :: Không thể lắp vào kim tủy sống.
 - Nhắc nhở điều dưỡng cẩn thận hơn trong buổi giao ban sáng :: Dựa vào trí nhớ, yếu.
 - Phạt người tiêm nhầm để cả khoa sợ và làm đúng về sau :: Làm che giấu sai sót.
@@ -553,57 +810,107 @@ Sau tiêm thuốc hóa trị, phát hiện ống vincristine bị bơm nhầm v�
 - Không vắc-xin sống khi thiếu T.
 !! Bẫy thi: **thiếu IgA** hay gặp nhất nhưng **không điều trị bằng IVIG**.
 == Q
-?P3
-Bé trai 14 tháng: 3 lần viêm phổi do phế cầu, 5 lần viêm tai từ lúc 7 tháng. Khám không thấy amiđan. IgG, IgA, IgM rất thấp, CD19 0%. Điều trị nền?
+?P3 TH
+Trẻ nam, 14 tháng tuổi, đến khám vì viêm phổi tái phát.
+Bệnh sử: 3 lần viêm phổi do phế cầu, 5 lần viêm tai từ lúc 7 tháng.
+Tiền sử: Cậu ruột mất lúc nhỏ vì nhiễm trùng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 37 độ C, nhịp thở 32 lần/phút, SpO2 97% (khí trời). Không thấy amiđan, không sờ thấy hạch.
+Xét nghiệm cận lâm sàng:
+IgG, IgA, IgM rất thấp; CD19 0%.
+? Điều trị nền phù hợp nhất là gì?
 + IVIG mỗi 3–4 tuần :: Bệnh Bruton, không có kháng thể.
 - Ghép tuyến ức :: Dành cho DiGeorge hoàn toàn.
 - Cắt amiđan :: Bé vốn không có amiđan.
 - Vitamin C liều cao :: Không thay thế kháng thể.
 ! Không amiđan, không B: cho mượn kháng thể.
-?P4
-Bé 3 tháng tiêu chảy kéo dài, tưa miệng dai dẳng, viêm phổi do Pneumocystis, chậm tăng cân, sẹo BCG loét, hạch nách mủ. Lympho 600/mm³. Ưu tiên?
+?P4 PH
+Trẻ nam, 3 tháng tuổi, nhập viện vì tiêu chảy kéo dài và viêm phổi.
+Bệnh sử: Tưa miệng dai dẳng, chậm tăng cân.
+Tiền sử: Đã tiêm BCG lúc sinh.
+Khám: Mệt, mạch 158 lần/phút, huyết áp 78/44 mmHg, nhiệt độ 38,3 độ C, nhịp thở 58 lần/phút, SpO2 90% (khí trời). Sẹo BCG loét, hạch nách mủ.
+Xét nghiệm cận lâm sàng:
+Lympho 600/mm3.
+Dịch rửa phế quản: Pneumocystis.
+? Việc cần ưu tiên phù hợp nhất là gì?
 + Cách ly, thuốc lao, máu chiếu xạ, chuẩn bị ghép :: SCID có BCG lan tỏa.
 - Tiêm nhắc các vắc-xin sống cho đủ lịch tuổi :: Chống chỉ định tuyệt đối.
 - Kháng sinh uống và hẹn khám lại lúc 6 tháng :: Trẻ sẽ tử vong.
 - Chỉ cần IVIG mỗi tháng, không cần ghép tủy :: Không thay được tế bào T.
 ! Lympho dưới 3.000 ở nhũ nhi: báo động đỏ.
-?P5
-Bé trai 4 tuổi áp-xe gan do tụ cầu lần 2, viêm phổi Aspergillus, viêm hạch mủ tái phát. Ig, lympho, bổ thể bình thường. Xét nghiệm và dự phòng đúng?
+?P5 CL
+Trẻ nam, 4 tuổi, nhập viện vì áp-xe gan do tụ cầu lần 2.
+Bệnh sử: Sốt 1 tuần.
+Tiền sử: Viêm phổi Aspergillus, viêm hạch mủ tái phát.
+Khám: Mệt, mạch 128 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Gan to, đau, sẹo dẫn lưu ở cổ.
+Xét nghiệm cận lâm sàng:
+Ig, lympho, bổ thể bình thường.
+? Xét nghiệm và dự phòng phù hợp nhất là gì?
 + DHR; cotrimoxazole và itraconazole :: Bệnh u hạt mạn, thực bào không diệt được mầm.
 - CH50; penicillin uống mỗi ngày suốt đời :: Dành cho khiếm khuyết bổ thể.
 - CD19; IVIG truyền mỗi tháng một lần :: Kháng thể bình thường.
 - TREC; ghép tuyến ức trong năm đầu đời :: Tế bào T bình thường.
 ! Áp-xe với nấm sợi: đo hô hấp bùng nổ.
-?P4
-Trẻ sơ sinh thân chung động mạch, co giật do calci 5,8 mg/dL, tai thấp, hàm nhỏ, X-quang không thấy bóng tuyến ức. Lưu ý khi cần truyền máu?
+?P4 AT 86
+Trẻ nam, 2 ngày tuổi, sinh đủ tháng, nằm hồi sức vì co giật và thân chung động mạch, sắp phải truyền máu.
+Bệnh sử: Bú kém, giật tay chân sáng nay.
+Tiền sử: Mẹ khỏe.
+Khám: Mạch 158 lần/phút, huyết áp 58/30 mmHg, nhiệt độ 36,7 độ C, nhịp thở 62 lần/phút, SpO2 88% (khí trời). Tai thấp, hàm nhỏ, thổi tâm thu 3/6.
+Xét nghiệm cận lâm sàng:
+Calci 5,8 mg/dL; Hb 9,8 g/dL.
+X quang ngực: không thấy bóng tuyến ức.
+? Lưu ý phù hợp nhất khi truyền máu là gì?
 + Dùng máu chiếu xạ, CMV âm tính :: Nghi DiGeorge, thiếu tế bào T gây bệnh mảnh ghép.
 - Dùng máu toàn phần tươi của mẹ :: Lympho mẹ có thể tấn công bé.
 - Không được truyền máu trong 1 năm :: Vẫn truyền khi cần.
 - Chỉ dùng máu có nhóm giống bố :: Không liên quan.
 ! Tim, calci, tuyến ức: 22q11.
-?P5
-Thiếu niên 15 tuổi viêm màng não do não mô cầu lần thứ 3, giữa các đợt hoàn toàn khỏe, IgG bình thường. Xét nghiệm và biện pháp phòng?
+?P5 PB
+Trẻ nam, 15 tuổi, nằm viện vì viêm màng não do não mô cầu lần thứ 3.
+Bệnh sử: Giữa các đợt hoàn toàn khỏe.
+Tiền sử: Hai đợt trước lúc 9 và 12 tuổi.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 38,4 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Cổ gượng, vài chấm xuất huyết.
+Xét nghiệm cận lâm sàng:
+IgG bình thường; bạch cầu 17.000/mm3.
+? Xét nghiệm và biện pháp phòng phù hợp nhất là gì?
 + CH50; vắc-xin não mô cầu A,C,W,Y và B :: Thiếu bổ thể cuối C5–C9.
 - Đếm CD4; cotrimoxazole mỗi ngày :: Hướng của HIV, thiếu T.
 - DHR; itraconazole mỗi ngày :: Hướng của u hạt mạn.
 - IgE; bôi corticoid ngoài da :: Hướng của hyper-IgE.
 ! Neisseria quay lại: hỏi bổ thể.
-?E2.3T
-Suy giảm miễn dịch bẩm sinh thường gặp nhất?
+?E2.3 CD
+Trẻ gái, 9 tuổi, đến khám vì mỗi năm viêm mũi xoang 5–6 lần, còn lại khỏe mạnh, bác sĩ nghĩ tới bệnh miễn dịch bẩm sinh hay gặp nhất.
+Bệnh sử: Chưa từng nằm viện vì nhiễm trùng nặng. Dị ứng thời tiết.
+Tiền sử: Tăng trưởng bình thường. Dì từng bị phản ứng khi truyền huyết tương.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Amiđan bình thường, phổi trong.
+Xét nghiệm cận lâm sàng:
+Công thức máu, IgG, IgM bình thường.
+? Bệnh phù hợp nhất là gì?
 + Thiếu IgA chọn lọc :: Nhiều người không triệu chứng.
 - Suy giảm miễn dịch kết hợp nặng :: Hiếm, rất nặng.
 - Bệnh u hạt mạn :: Hiếm.
 - Bệnh Bruton :: Hiếm, ở bé trai.
 ! IgA.
-?E3.4
-Bé sơ sinh 5 tuần rốn chưa rụng, viêm quanh rốn không có mủ, bạch cầu 68.000 đa số neutrophil. Cơ chế?
+?E3.4 CS
+Trẻ gái, 5 tuần tuổi, nhập viện vì viêm quanh rốn, rốn chưa rụng.
+Bệnh sử: Đỏ quanh rốn 3 ngày, không có mủ.
+Tiền sử: Chị ruột mất lúc 4 tháng vì nhiễm trùng da.
+Khám: Quấy, mạch 164 lần/phút, huyết áp 78/42 mmHg, nhiệt độ 38,2 độ C, nhịp thở 46 lần/phút, SpO2 98% (khí trời). Quanh rốn đỏ, cứng, không mủ.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 68.000/mm3, đa số neutrophil trưởng thành.
+? Cơ chế phù hợp nhất là gì?
 + Neutrophil không bám và xuyên mạch được :: Khiếm khuyết kết dính bạch cầu.
 - Tế bào B không tạo được kháng thể :: Không làm rốn rụng trễ.
 - Tủy tăng sinh ác tính dòng bạch cầu hạt :: Không giải thích rốn.
 - Thiếu bổ thể cuối nên không diệt Neisseria :: Bệnh cảnh khác.
 ! Lính đông ngoài đường mà không vào được nhà: rốn không rụng, không mủ.
-?E4.5
-Bé trai 10 tuần tuổi, anh ruột mất lúc 4 tháng vì SCID. Bé khỏe, đến lịch uống rota và tiêm mũi đầu. Lympho 1.100. Quyết định đúng?
+?E4.5 PB
+Trẻ nam, 10 tuần tuổi, đến lịch uống vắc xin rota và tiêm mũi đầu.
+Bệnh sử: Khỏe, bú tốt.
+Tiền sử: Anh ruột mất lúc 4 tháng vì SCID.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Không thấy hạch, phổi trong.
+Xét nghiệm cận lâm sàng:
+Lympho 1.100/mm3.
+? Quyết định phù hợp nhất là gì?
 + Hoãn mọi vắc-xin sống, đếm dưới nhóm T, B, NK :: Phải loại trừ SCID trước.
 - Cho uống rota vì bé đang khỏe và tăng cân tốt :: Có thể gây bệnh nặng kéo dài.
 - Tiêm và uống đủ như lịch rồi theo dõi tại nhà :: Nguy hiểm.

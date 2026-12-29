@@ -342,57 +342,107 @@ FT4 3,8 ng/dL; TSH < 0,01 mU/L.
 - Nhũ nhi sốt + natri cao: nghĩ tới.
 !! Bẫy thi: tiểu nhiều kèm **mất thị trường, nhức đầu, chậm lớn** là u vùng yên cho đến khi loại trừ.
 == Q
-?P3
-Bé 7 tuổi uống 5 L/ngày, thèm nước lạnh, dậy tiểu 5 lần mỗi đêm. Đường huyết 88 mg/dL, Na 148, áp lực máu 304, áp lực niệu 96 mOsm/kg. Bước tiếp?
+?P3 CL
+Trẻ nam, 7 tuổi, đến khám vì uống nhiều, tiểu nhiều.
+Bệnh sử: Uống 5 L/ngày, thèm nước lạnh, dậy tiểu 5 lần mỗi đêm, 2 tháng nay.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Môi hơi khô.
+Xét nghiệm cận lâm sàng:
+Đường huyết 88 mg/dL; Na 148 mmol/L; áp lực máu 304 mOsm/kg; áp lực niệu 96 mOsm/kg.
+? Bước tiếp theo phù hợp nhất là gì?
 + Cho DDAVP để phân biệt trung ương hay do thận :: Đã đủ chẩn đoán đái tháo nhạt.
 - Test nhịn nước 12 giờ tại nhà cho chắc chắn :: Nguy hiểm và không cần thiết.
 - Hạn chế nước uống còn 1 L/ngày trong hai tuần :: Gây tăng natri nặng.
 - Metformin và theo dõi đường huyết mỗi tháng :: Không có đái tháo đường.
 ! Máu đặc, niệu loãng: khỏi nhịn nước.
-?P4
-Bé 9 tuổi đái tháo nhạt, sau DDAVP áp lực niệu từ 110 lên 520. Kèm nhức đầu 3 tháng, hay va vào cửa bên cạnh, 1 năm không cao thêm. Bước bắt buộc?
+?P4 CL
+Trẻ gái, 9 tuổi, đến khám vì tiểu nhiều và nhức đầu 3 tháng.
+Bệnh sử: Hay va vào cửa bên cạnh, 1 năm không cao thêm.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Lùn, thị trường hai bên thái dương thu hẹp.
+Xét nghiệm cận lâm sàng:
+Sau DDAVP: áp lực niệu từ 110 lên 520 mOsm/kg.
+? Bước bắt buộc phù hợp nhất là gì?
 + MRI não vùng yên có thuốc cản từ :: Nghi u sọ hầu hoặc u tế bào mầm.
 - Siêu âm thận tìm nang và ứ nước :: Đáp ứng DDAVP nghĩa là trung ương.
 - Xét nghiệm gen AVPR2 cho bé và mẹ :: Dành cho thể do thận.
 - Theo dõi thêm một năm rồi tính :: Trễ chẩn đoán u.
 ! Đái nhạt cộng mất thị trường: u.
-?P5
-Bé trai 3 tháng sốt tái diễn không ổ nhiễm trùng, ói, táo bón, chậm tăng cân. Na 164, áp lực niệu 80, copeptin rất cao, không đổi sau DDAVP. Cậu ruột cũng từng bị. Điều trị nền?
+?P5 TH
+Trẻ nam, 3 tháng tuổi, nhập viện vì sốt tái diễn không ổ nhiễm trùng.
+Bệnh sử: Ói, táo bón, chậm tăng cân.
+Tiền sử: Cậu ruột cũng từng bị như vậy.
+Khám: Lừ đừ, mạch 158 lần/phút, huyết áp 78/44 mmHg, nhiệt độ 38,2 độ C, nhịp thở 40 lần/phút, SpO2 98% (khí trời). Môi khô, thóp lõm nhẹ.
+Xét nghiệm cận lâm sàng:
+Na 164 mmol/L; áp lực niệu 80 mOsm/kg, không đổi sau DDAVP; copeptin rất cao.
+? Điều trị nền phù hợp nhất là gì?
 + Hydrochlorothiazide, chế độ ít muối, đủ nước :: Do thận, di truyền X.
 - Desmopressin xịt mũi liều tăng dần đến khi hết :: Thận không đáp ứng.
 - Kháng sinh kéo dài vì sốt tái diễn nhiều lần :: Sốt do mất nước.
 - Sữa đặc hơn và nhiều muối hơn cho mau tăng cân :: Tăng tải chất tan, tiểu nhiều hơn.
 ! Thận điếc: lợi tiểu nghịch lý.
-?P4
-Bé 10 tuổi đái tháo nhạt trung ương dùng desmopressin. Hôm nay đi thi bơi, uống rất nhiều nước, chiều nhức đầu, ói, co giật. Na 117. Nguyên nhân?
+?P4 AT 92
+Trẻ nam, 10 tuổi, nhập khoa Cấp cứu vì co giật.
+Bệnh sử: Hôm nay đi thi bơi, uống rất nhiều nước, chiều nhức đầu, ói rồi co giật.
+Tiền sử: Đái tháo nhạt trung ương, dùng desmopressin đều.
+Khám: Lơ mơ sau giật, mạch 84 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Không dấu mất nước, không dấu thần kinh khu trú.
+Xét nghiệm cận lâm sàng:
+Na 117 mmol/L; đường huyết 96 mg/dL.
+? Nguyên nhân phù hợp nhất là gì?
 + Hạ natri do giữ nước khi còn tác dụng thuốc :: Uống nhiều mà thận không thải nước được.
 - Quên uống thuốc nên mất nước quá nhiều :: Sẽ tăng natri.
 - Hạ đường huyết do vận động quá sức :: Natri 117 đã giải thích.
 - U não lớn nhanh chèn ép gây co giật :: Có thể nhưng natri là nguyên nhân gần.
 ! Có desmopressin thì uống theo khát.
-?P5
-Bé 6 tuổi tiểu nhiều. Test nhịn nước: sau 8 giờ cân giảm 2%, Na 141, áp lực niệu 820 mOsm/kg. Ban đêm bé không dậy uống. Kết luận?
+?P5 CL
+Trẻ gái, 6 tuổi, nhập viện làm test nhịn nước vì tiểu nhiều.
+Bệnh sử: Uống nhiều ban ngày, ban đêm không dậy uống.
+Tiền sử: Khỏe mạnh, tăng trưởng tốt.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Không dấu mất nước.
+Xét nghiệm cận lâm sàng:
+Sau 8 giờ nhịn nước: cân giảm 2%, Na 141 mmol/L, áp lực niệu 820 mOsm/kg.
+Đường huyết 84 mg/dL.
+? Kết luận phù hợp nhất là gì?
 + Uống nhiều do thói quen, tập giảm dần :: Thận cô đặc tốt, ADH bình thường.
 - Đái tháo nhạt do thận, cần thiazide :: Không thể đạt 820.
 - Đái tháo nhạt trung ương, cần desmopressin :: Không thể đạt 820 khi thiếu ADH.
 - Đái tháo đường type 1 giai đoạn sớm :: Phải có đường huyết cao.
 ! Cô đặc được là thận và não đều ổn.
-?E3.3T
-Chất nào dùng để phân biệt đái tháo nhạt trung ương và do thận?
+?E3.3 TH
+Trẻ nam, 8 tuổi, đang nằm viện vì tiểu 6 L/ngày, vừa xong test nhịn nước mà nước tiểu vẫn loãng, bác sĩ chuẩn bị bước thử tiếp theo để biết bệnh ở não hay ở thận.
+Bệnh sử: Khát nhiều, thích nước lạnh.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Môi khô, sụt 3% cân nặng.
+Xét nghiệm cận lâm sàng:
+Na 149 mmol/L; áp lực niệu 118 mOsm/kg; đường huyết 90 mg/dL.
+? Chất phù hợp nhất để thử tiếp là gì?
 + Desmopressin :: Trung ương: áp lực niệu tăng trên 50%.
 - Furosemide :: Làm loãng nước tiểu.
 - Glucagon :: Dùng khi hạ đường huyết.
 - Captopril :: Dùng tìm hẹp động mạch thận.
 ! Cho hormone xem thận có nghe không.
-?E4.4
-Điện giải nào bất thường có thể gây đái tháo nhạt do thận mắc phải?
+?E4.4 CL
+Trẻ gái, 11 tuổi, đến khám vì mới tiểu nhiều 1 tháng nay, bác sĩ xem lại điện giải để tìm nguyên nhân mắc phải.
+Bệnh sử: Uống 4 L/ngày, mỏi cơ, hay tê tay.
+Tiền sử: Lúc nhỏ khỏe mạnh, không ai trong nhà bị tương tự.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Sức cơ gốc chi 4/5.
+Xét nghiệm cận lâm sàng:
+Áp lực niệu 160 mOsm/kg, không đổi sau DDAVP; đường huyết 88 mg/dL.
+? Kết quả điện giải phù hợp nhất có thể gây tình trạng này là gì?
 + Kali 2,4 mmol/L :: Hạ kali kéo dài làm giảm đáp ứng ADH.
 - Natri 136 mmol/L :: Bình thường.
 - Calci toàn phần 9,2 mg/dL :: Bình thường; phải tăng calci mới gây.
 - Phospho 4,8 mg/dL :: Bình thường ở trẻ.
 ! Kali thấp, calci cao: thận lãng tai.
-?E5.5
-Bé 4 tuổi đái tháo nhạt trung ương, MRI: dày cuống tuyến yên 5 mm, không thấy khối. Có viêm tai tái phát, tổn thương da bong vảy da đầu, X-quang sọ có ổ khuyết xương. Chẩn đoán nền?
+?E5.5 CD
+Trẻ nam, 4 tuổi, nhập viện vì đái tháo nhạt trung ương.
+Bệnh sử: Uống nhiều, tiểu nhiều 3 tháng.
+Tiền sử: Viêm tai tái phát, da đầu bong vảy kéo dài.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Da đầu có mảng bong vảy, tai chảy dịch.
+Xét nghiệm cận lâm sàng:
+MRI não: dày cuống tuyến yên 5 mm, không thấy khối.
+X quang sọ: ổ khuyết xương.
+? Chẩn đoán nền phù hợp nhất là gì?
 + Mô bào Langerhans :: Khuyết xương sọ, da đầu, tai, đái tháo nhạt.
 - Lao màng não cũ :: Không gây ổ khuyết xương sọ rõ.
 - Bệnh Wilson giai đoạn đầu :: Gan, não, không khuyết sọ.
@@ -442,57 +492,108 @@ Bé 4 tuổi đái tháo nhạt trung ương, MRI: dày cuống tuyến yên 5 m
 - Suy giáp: tuổi xương chậm.
 !! Bẫy thi: bé trai 6 tuổi có lông mu mà **tinh hoàn 2 mL** là **ngoại biên** (thượng thận).
 == Q
-?P3
-Bé gái 6 tuổi 10 tháng có vú Tanner 3, cao 9 cm trong năm qua, tuổi xương 9,5. LH nền 1,1 mUI/mL, test GnRH LH đỉnh 18. MRI não bình thường. Điều trị?
+?P3 TH
+Trẻ gái, 6 tuổi 10 tháng, đến khám vì vú phát triển sớm.
+Bệnh sử: Cao 9 cm trong năm qua, hay cáu.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Vú Tanner 3, chưa có kinh.
+Xét nghiệm cận lâm sàng:
+LH nền 1,1 mUI/mL; test GnRH: LH đỉnh 18 mUI/mL.
+X quang bàn tay: tuổi xương 9,5.
+MRI não bình thường.
+? Điều trị phù hợp nhất là gì?
 + Triptorelin mỗi 28 ngày :: Dậy thì sớm trung ương, tuổi xương tiến nhanh.
 - Hydrocortisone uống mỗi ngày :: Dành cho tăng sinh thượng thận.
 - Hormone tăng trưởng đơn thuần :: Không chặn được dậy thì.
 - Theo dõi đến 10 tuổi rồi tính :: Mất chiều cao khi trưởng thành.
 ! LH bật: khóa bằng GnRH liên tục.
-?P4
-Bé gái 18 tháng vú hai bên Tanner 2 từ 6 tháng nay, không lông mu, tốc độ cao bình thường, tuổi xương 18 tháng, LH rất thấp. Xử trí?
+?P4 PH
+Trẻ gái, 18 tháng tuổi, đến khám vì vú hai bên to từ 6 tháng nay.
+Bệnh sử: Ăn ngủ tốt, không ra huyết.
+Tiền sử: Khỏe mạnh, không tiếp xúc thuốc nội tiết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Vú Tanner 2, không lông mu, tốc độ cao bình thường.
+Xét nghiệm cận lâm sàng:
+LH rất thấp.
+X quang bàn tay: tuổi xương 18 tháng.
+? Xử trí phù hợp nhất là gì?
 + Theo dõi mỗi vài tháng :: Vú to sớm đơn thuần, lành tính.
 - Triptorelin mỗi 28 ngày :: Không phải dậy thì sớm trung ương.
 - Sinh thiết mô tuyến vú :: Có thể làm hỏng mầm vú.
 - MRI não và mổ thăm dò :: Không có chỉ định.
 ! Chỉ có vú, xương đứng yên: chờ.
-?P5
-Bé trai 7 tuổi giọng trầm, dương vật to, tinh hoàn hai bên 8 mL, cao nhanh, thỉnh thoảng có cơn cười vô cớ. LH đỉnh 22. Bước cần làm và nghi gì?
+?P5 CL
+Trẻ nam, 7 tuổi, đến khám vì giọng trầm và cao nhanh.
+Bệnh sử: Thỉnh thoảng có cơn cười vô cớ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Dương vật to, tinh hoàn hai bên 8 mL, có lông mu.
+Xét nghiệm cận lâm sàng:
+Test GnRH: LH đỉnh 22 mUI/mL.
+? Bước cần làm và bệnh cần nghĩ phù hợp nhất là gì?
 + MRI não, nghi hamartoma vùng dưới đồi :: Trai dậy thì trung ương kèm cơn cười.
 - 17-OHP, nghi tăng sinh thượng thận bẩm sinh :: Tinh hoàn sẽ nhỏ, LH thấp.
 - Siêu âm tinh hoàn, nghi u tế bào Leydig :: U chỉ làm to một bên, LH thấp.
 - Không cần làm gì vì bé trai thường vô căn :: Bé trai hay có tổn thương não.
 ! Trai – tinh hoàn to – cười: nhìn dưới đồi.
-?P4
-Bé gái 4 tuổi ra huyết âm đạo, có mảng da nâu lớn bờ răng cưa ở lưng, từng gãy xương đùi sau té nhẹ. LH rất thấp, estradiol cao từng đợt, nang buồng trứng. Chẩn đoán?
+?P4 CD
+Trẻ gái, 4 tuổi, đến khám vì ra huyết âm đạo.
+Bệnh sử: Ra huyết 3 ngày, không đau.
+Tiền sử: Từng gãy xương đùi sau té nhẹ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Vú Tanner 2, mảng da nâu lớn bờ răng cưa ở lưng.
+Xét nghiệm cận lâm sàng:
+LH rất thấp; estradiol cao từng đợt.
+Siêu âm: nang buồng trứng.
+? Chẩn đoán phù hợp nhất là gì?
 + Hội chứng McCune-Albright :: Bộ ba da – xương – dậy thì ngoại biên.
 - U sợi thần kinh type 1 :: Mảng cà phê sữa bờ nhẵn, nhiều mảng.
 - Dậy thì sớm trung ương vô căn :: LH phải tăng.
 - Dị vật âm đạo gây chảy máu :: Không giải thích da và xương.
 ! Bờ răng cưa, xương giòn, ra kinh sớm.
-?P5
-Bé gái 7 tuổi vú phát triển, ra huyết nhẹ, nhưng thấp, tăng cân, táo bón, da khô, tuổi xương chỉ 4,5. TSH 420. Điều trị đúng?
+?P5 TH 5
+Trẻ gái, 7 tuổi, đến khám vì vú phát triển và ra huyết nhẹ.
+Bệnh sử: Tăng cân, táo bón, học chậm lại.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 64 lần/phút, huyết áp 98/66 mmHg, nhiệt độ 36 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Thấp, da khô, vú Tanner 2.
+Xét nghiệm cận lâm sàng:
+TSH 420 mU/L.
+X quang bàn tay: tuổi xương 4,5.
+? Điều trị phù hợp nhất là gì?
 + Levothyroxine :: Suy giáp nặng gây dậy thì sớm, tuổi xương chậm.
 - Triptorelin :: Không cần, sẽ hết khi chữa suy giáp.
 - Cắt buồng trứng có nang :: Nang tự hết khi TSH về bình thường.
 - Hormone tăng trưởng :: Chưa sửa nguyên nhân.
 ! Dậy thì sớm mà xương chậm: tuyến giáp.
-?E6.3T
-Dấu hiệu đầu tiên của dậy thì ở bé trai?
+?E6.3 BS
+Trẻ nam, 11 tuổi, đi khám sức khỏe, cha hỏi con đã bắt đầu dậy thì chưa.
+Bệnh sử: Cao 5 cm trong năm qua, chưa vỡ giọng, chưa có râu.
+Tiền sử: Khỏe mạnh. Cha dậy thì lúc 13 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Không lông mu, không mụn. Bác sĩ dùng chuỗi hạt so kích thước để khám bộ phận sinh dục.
+? Dấu hiệu đầu tiên của dậy thì phù hợp nhất cần tìm ở trẻ này là gì?
 + Tinh hoàn to từ 4 mL :: Đo bằng thước Prader.
 - Vỡ giọng :: Xuất hiện muộn hơn.
 - Mọc râu mép :: Xuất hiện muộn.
 - Xuất tinh lần đầu :: Khoảng giữa dậy thì.
 ! Trai: tinh hoàn; gái: vú.
-?E1.4
-Bé gái 5 tuổi dậy thì sớm trung ương, khám thần kinh bình thường. Mẹ hỏi có cần chụp MRI não không vì "bé gái thường vô căn". Trả lời?
+?E1.4 CL
+Trẻ gái, 5 tuổi, đến khám vì dậy thì sớm trung ương, mẹ hỏi có cần chụp MRI não không vì "con gái thường vô căn".
+Bệnh sử: Vú to 4 tháng nay, không nhức đầu.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Vú Tanner 3, khám thần kinh bình thường.
+Xét nghiệm cận lâm sàng:
+Test GnRH: LH đỉnh 16 mUI/mL.
+? Trả lời phù hợp nhất là gì?
 + Vẫn cần, vì dưới 6 tuổi nguy cơ có tổn thương cao hơn :: Khuyến cáo MRI cho gái < 6 tuổi.
 - Không cần, chỉ bé trai mới phải chụp MRI trong mọi tuổi :: Bỏ sót ở bé gái nhỏ.
 - Không cần vì khám thần kinh bình thường là đủ loại trừ u :: Hamartoma có thể im lặng.
 - Chỉ cần X-quang sọ thẳng và nghiêng là đủ để loại trừ u :: Không thấy được vùng dưới đồi.
 ! Càng nhỏ càng phải nhìn não.
-?E2.5
-Bé gái 6,5 tuổi dậy thì sớm trung ương, tuổi xương 10. Ba mẹ nói: "Cháu cao nhất lớp, sao phải chữa?" Giải thích đúng nhất?
+?E2.5 GT
+Trẻ gái, 6 tuổi rưỡi, đến khám vì dậy thì sớm trung ương, cha mẹ nói: "Cháu cao nhất lớp, sao phải chữa?"
+Bệnh sử: Cao 10 cm trong năm qua.
+Tiền sử: Khỏe mạnh. MRI não bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Vú Tanner 3, chiều cao bách phân vị 97.
+Xét nghiệm cận lâm sàng:
+X quang bàn tay: tuổi xương 10.
+? Lời giải thích phù hợp nhất là gì?
 + Xương sẽ đóng sớm nên khi lớn dễ thấp hơn tiềm năng :: Cao sớm, dừng sớm.
 - Cao nhất lớp nghĩa là khi lớn chắc chắn cũng cao nhất :: Ngược lại.
 - Chữa để cháu cao nhanh hơn nữa ngay trong năm học này :: Thuốc làm chậm tốc độ cao.
@@ -554,64 +655,118 @@ Bé gái 6,5 tuổi dậy thì sớm trung ương, tuổi xương 10. Ba mẹ n�
 - Type 2: soi mắt, thử thận ngay từ đầu.
 !! Bẫy thi: trẻ có triệu chứng mà **chờ nghiệm pháp dung nạp** là sai, có thể vào toan ceton trong 1–2 ngày.
 == Q
-?P3
-Bé 8 tuổi tiểu dầm lại 2 tuần, uống nhiều, sụt 3 kg, tỉnh táo. Đường huyết bất kỳ 342 mg/dL, ceton niệu 2+, pH 7,36. Hành động đúng?
+?P3 TH
+Trẻ nam, 8 tuổi, đến khám vì tiểu dầm lại 2 tuần.
+Bệnh sử: Uống nhiều, sụt 3 kg.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Môi hơi khô, thở êm.
+Xét nghiệm cận lâm sàng:
+Đường huyết bất kỳ 342 mg/dL; pH 7,36.
+Ceton niệu 2+.
+? Hành động phù hợp nhất là gì?
 + Chẩn đoán đái tháo đường, bắt đầu insulin hôm nay :: Triệu chứng và ≥ 200 là đủ.
 - Hẹn nghiệm pháp dung nạp glucose vào tuần sau :: Trì hoãn, dễ vào toan ceton.
 - Metformin và giảm ngọt, khám lại sau một tháng :: Type 1 cần insulin.
 - Đo lại đường lúc đói ba ngày liền rồi kết luận :: Không cần khi có triệu chứng.
 ! Đủ dấu, đủ số: tiêm hôm nay.
-?P4
-Bé 5 tuổi 18 kg đái tháo đường type 1, ngã ra co giật ở lớp, đường huyết 34 mg/dL. Cô giáo có hộp glucagon. Làm gì?
+?P4 TH
+Trẻ gái, 5 tuổi, ngã ra co giật ở lớp học, cô giáo có hộp glucagon và gọi điện hỏi bác sĩ.
+Bệnh sử: Sáng tiêm insulin nhưng ăn ít. Đang co giật, không nuốt được.
+Tiền sử: Đái tháo đường type 1. Cân nặng 18 kg.
+Xét nghiệm cận lâm sàng:
+Đường huyết mao mạch 34 mg/dL.
+? Hướng dẫn phù hợp nhất là gì?
 + Tiêm bắp glucagon 0,5 mg, đặt nằm nghiêng :: Trẻ nhỏ mê: không cho uống.
 - Đổ nước đường vào miệng cho bé nuốt :: Dễ sặc khi đang co giật.
 - Tiêm thêm insulin nhanh theo liều bữa ăn :: Giết trẻ.
 - Chờ xe cấp cứu tới, không can thiệp gì :: Não thiếu đường từng phút.
 ! Mê: kim glucagon, không nước đường.
-?P5
-Bé 11 tuổi type 1 được 3 tháng, liều giảm dần còn 0,2 đơn vị/kg/ngày mà đường huyết đẹp, HbA1c 6,4%. Gia đình muốn ngưng insulin vì "thầy thuốc nam chữa khỏi". Tư vấn đúng?
+?P5 GT
+Trẻ nam, 11 tuổi, tái khám đái tháo đường type 1 được 3 tháng, gia đình muốn ngưng insulin vì "thầy thuốc nam chữa khỏi".
+Bệnh sử: Liều giảm dần còn 0,2 đơn vị/kg/ngày mà đường huyết đẹp.
+Tiền sử: Kháng GAD65 dương tính lúc chẩn đoán.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Tăng 2 kg từ lúc xuất viện.
+Xét nghiệm cận lâm sàng:
+HbA1c 6,4%.
+? Tư vấn phù hợp nhất là gì?
 + Đây là giai đoạn trăng mật, giữ liều thấp, không ngưng :: Tế bào β còn lại hồi phục tạm thời.
 - Bệnh đã khỏi, có thể ngưng insulin và ăn uống tự do :: Sẽ vào toan ceton.
 - Đổi sang metformin uống vì nhu cầu insulin đã rất thấp :: Không thay được insulin.
 - Tăng insulin lên lại 1 đơn vị/kg/ngày cho đúng cân nặng :: Gây hạ đường huyết.
 ! Trăng mật rồi cũng hết.
-?P4
-Bé gái 14 tuổi BMI bách phân vị 98, gai đen cổ, không triệu chứng. HbA1c 7,1%, lặp lại 7,0%; kháng thể âm, không ceton. Khởi đầu?
+?P4 TH
+Trẻ gái, 14 tuổi, đến khám vì kết quả đường huyết cao khi khám sức khỏe.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Mẹ đái tháo đường type 2.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). BMI ở bách phân vị 98, gai đen cổ.
+Xét nghiệm cận lâm sàng:
+HbA1c 7,1%, lặp lại 7,0%; kháng thể âm tính.
+Nước tiểu: không ceton.
+? Khởi đầu điều trị phù hợp nhất là gì?
 + Lối sống và metformin, tầm soát mắt, thận ngay :: Type 2, HbA1c < 8,5%.
 - Insulin nền – bữa ăn liều 1 đơn vị/kg/ngày :: Chưa cần khi HbA1c thấp, không ceton.
 - Chờ 5 năm sau mới soi đáy mắt và thử albumin niệu :: Đó là lịch của type 1.
 - Chỉ dặn giảm nước ngọt, một năm sau thử lại máu :: Đã đủ tiêu chuẩn, cần điều trị.
 ! Gai đen, kháng thể âm: metformin.
-?P5
-Bé 9 tuổi type 1 bị cúm, sốt, ăn ít. Mẹ hỏi: "Cháu không ăn thì tôi bỏ mũi insulin nền nhé?" Đường huyết 260, ceton máu 1,8 mmol/L. Trả lời?
+?P5 PB
+Trẻ nam, 9 tuổi, bị cúm, mẹ gọi điện hỏi: "Cháu không ăn thì tôi bỏ mũi insulin nền nhé?"
+Bệnh sử: Sốt 38,8 độ C, ăn ít từ sáng, uống được nước, chưa ói, tỉnh.
+Tiền sử: Đái tháo đường type 1, tiêm insulin nền – bữa ăn.
+Xét nghiệm cận lâm sàng:
+Đường huyết 260 mg/dL; ceton máu 1,8 mmol/L.
+? Trả lời phù hợp nhất là gì?
 + Giữ insulin nền, thêm liều nhanh, uống nhiều nước, đo ceton :: Bệnh làm tăng nhu cầu insulin.
 - Đồng ý bỏ, vì không ăn thì không cần insulin nữa :: Con đường nhanh nhất tới toan ceton.
 - Giảm nửa liều nền và cho uống nước ngọt có đường :: Đường huyết đang cao, có ceton.
 - Bỏ mọi mũi tiêm và theo dõi đường huyết ngày mai :: Nguy hiểm.
 ! Ngày bệnh: nền không bao giờ nghỉ.
-?E3.3T
-Kháng thể nào ủng hộ chẩn đoán đái tháo đường type 1?
+?E3.3 CL
+Trẻ gái, 10 tuổi, vừa được chẩn đoán đái tháo đường, hơi thừa cân, bác sĩ chưa chắc là type 1 hay type 2.
+Bệnh sử: Uống nhiều, tiểu nhiều 3 tuần, sụt 2 kg.
+Tiền sử: Bà ngoại đái tháo đường type 2, dì bị bệnh tuyến giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). BMI ở bách phân vị 88, không gai đen.
+Xét nghiệm cận lâm sàng:
+Đường huyết 310 mg/dL; HbA1c 10,2%.
+Ceton niệu 1+.
+? Kháng thể phù hợp nhất ủng hộ type 1 là gì?
 + Kháng GAD65 :: Tự miễn chống tế bào β.
 - Kháng TPO :: Bệnh giáp tự miễn.
 - Kháng dsDNA :: Lupus.
 - Kháng transglutaminase mô :: Celiac, có thể đi kèm.
 ! GAD, IA-2, insulin, ZnT8.
-?E4.4
-Bé 4 tháng tuổi đường huyết 480 mg/dL, kháng thể âm. Xét nghiệm nào có thể đổi hẳn cách điều trị?
+?E4.4 CL
+Trẻ nam, 4 tháng tuổi, nhập viện vì tiểu nhiều và chậm tăng cân.
+Bệnh sử: Bú nhiều nhưng tăng chỉ 200 g trong tháng qua.
+Tiền sử: Nhẹ cân lúc sinh.
+Khám: Tỉnh, mạch 148 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,9 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Môi khô, thóp lõm nhẹ.
+Xét nghiệm cận lâm sàng:
+Đường huyết 480 mg/dL; kháng thể kháng tiểu đảo âm tính.
+? Xét nghiệm phù hợp nhất, có thể đổi hẳn cách điều trị là gì?
 + Gen kênh kali KCNJ11/ABCC8 :: Đái tháo đường sơ sinh có thể chuyển sang sulfonylurea.
 - Kháng thể kháng tuyến giáp :: Không đổi điều trị đường huyết.
 - Nghiệm pháp dung nạp glucose :: Đã rõ chẩn đoán.
 - Test mồ hôi tìm xơ nang :: Ít giải thích ở tuổi này.
 ! Dưới 6 tháng: hỏi gen.
-?E5.4
-Bé 7 tuổi type 1, 25 kg, tổng liều 0,8 đơn vị/kg/ngày theo phác đồ nền – bữa ăn, nền chiếm 40%. Liều glargine mỗi ngày?
+?E5.4 TH
+Trẻ gái, 7 tuổi, vừa hết toan ceton, bác sĩ tính liều insulin để tiêm dưới da theo phác đồ nền – bữa ăn.
+Bệnh sử: Ăn được, hết ói.
+Tiền sử: Đái tháo đường type 1 mới chẩn đoán.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Cân nặng 25 kg.
+Y lệnh: tổng liều 0,8 đơn vị/kg/ngày, insulin nền chiếm 40%, dùng glargine.
+? Liều glargine mỗi ngày phù hợp nhất là bao nhiêu?
 + 8 đơn vị :: 25 × 0,8 = 20; 40% là 8.
 - 20 đơn vị :: Đó là tổng liều.
 - 12 đơn vị :: Đó là phần chia cho bữa ăn.
 - 4 đơn vị :: Là liều mỗi bữa.
 ! Tổng liều trước, rồi chia nền.
-?E6.5
-Bé 12 tuổi type 1 hay hạ đường huyết không rõ lý do, nhu cầu insulin giảm dần, mệt, sạm da, chóng mặt khi đứng, Na 130, K 5,8. Bệnh tự miễn đi kèm nào cần nghĩ?
+?E6.5 CD 13
+Trẻ nam, 12 tuổi, tái khám đái tháo đường type 1, hay hạ đường huyết không rõ lý do.
+Bệnh sử: Nhu cầu insulin giảm dần, mệt, chóng mặt khi đứng.
+Tiền sử: Đái tháo đường type 1 đã 5 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Sạm da ở nếp gấp và nướu.
+Xét nghiệm cận lâm sàng:
+Na 130 mmol/L; K 5,8 mmol/L.
+? Bệnh tự miễn đi kèm cần nghĩ phù hợp nhất là gì?
 + Bệnh Addison :: Thiếu cortisol làm tăng nhạy insulin, natri thấp, kali cao.
 - Viêm giáp Hashimoto :: Không gây sạm da, kali cao.
 - Bệnh celiac :: Có thể hạ đường nhưng không sạm da, tăng kali.
@@ -659,64 +814,117 @@ Bé 12 tuổi type 1 hay hạ đường huyết không rõ lý do, nhu cầu ins
 - Bù dịch 24–48 giờ.
 !! Bẫy thi: đường huyết về 180 nhưng HCO₃⁻ còn 9 thì **chưa được ngưng insulin**.
 == Q
-?P3
-Bé 7 tuổi 22 kg, ói, đau bụng, thở sâu, pH 7,08, HCO₃⁻ 6, đường 480, K 4,6, HA ổn, mất nước vừa. Giờ đầu tiên nên làm?
+?P3 TH
+Trẻ gái, 7 tuổi, nhập khoa Cấp cứu vì ói, đau bụng, thở sâu.
+Bệnh sử: Uống nhiều, tiểu nhiều 2 tuần.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 126 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,9 độ C, nhịp thở 36 lần/phút, SpO2 98% (khí trời). Cân nặng 22 kg. Mất nước vừa, bụng mềm.
+Xét nghiệm cận lâm sàng:
+pH 7,08; HCO₃⁻ 6 mmol/L; đường huyết 480 mg/dL; K 4,6 mmol/L.
+? Việc nên làm trong giờ đầu tiên phù hợp nhất là gì?
 + NaCl 0,9% 10 mL/kg, insulin bắt đầu giờ thứ hai :: Không sốc: dịch trước.
 - Bolus insulin 0,1 đơn vị/kg rồi mới truyền dịch :: Không bolus ở trẻ, tăng phù não, hạ kali.
 - Bicarbonate 2 mEq/kg vì pH dưới 7,1 :: Tăng nguy cơ phù não.
 - Mổ thăm dò vì đau bụng và phản ứng thành bụng :: Đau do toan, sẽ hết khi điều trị.
 ! Nước trước, insulin sau.
-?P4
-Bé 10 tuổi toan ceton, sau 5 giờ: đường huyết 230 mg/dL, pH 7,18, HCO₃⁻ 9, khoảng trống anion 24. Đang truyền insulin 0,1 đơn vị/kg/giờ và NaCl 0,9%. Điều chỉnh?
+?P4 TH
+Trẻ nam, 10 tuổi, đang điều trị toan ceton được 5 giờ.
+Bệnh sử: Đang truyền insulin 0,1 đơn vị/kg/giờ và NaCl 0,9%. Hết ói.
+Tiền sử: Đái tháo đường type 1.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 36,8 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Còn khô môi.
+Xét nghiệm cận lâm sàng:
+Đường huyết 230 mg/dL; pH 7,18; HCO₃⁻ 9 mmol/L; khoảng trống anion 24.
+? Cách điều chỉnh phù hợp nhất là gì?
 + Thêm dextrose vào dịch, giữ insulin :: Còn toan, cần insulin để hết ceton.
 - Ngưng insulin vì đường huyết đã gần bình thường :: Ceton sẽ tăng lại.
 - Giảm insulin còn 0,01 và ngưng hẳn dịch truyền :: Quá thấp để ức chế ceton.
 - Chuyển ngay sang tiêm dưới da và cho ăn cơm :: Chưa hết toan.
 ! Nhìn khoảng trống anion, đừng nhìn đường.
-?P5
-Bé 4 tuổi toan ceton mới mắc, sau 7 giờ điều trị đang tỉnh thì than nhức đầu, ói lại, ngủ gà, mạch từ 130 còn 68, HA 128/84. Việc đầu tiên?
+?P5 CT
+Trẻ gái, 4 tuổi, nhức đầu và ói lại sau 7 giờ điều trị toan ceton.
+Bệnh sử: Trước đó đã tỉnh, đang khá hơn.
+Tiền sử: Đái tháo đường type 1 mới mắc.
+Khám: Ngủ gà, mạch 68 lần/phút, huyết áp 128/84 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời), mạch lúc vào 130. Đồng tử hai bên 3 mm, còn phản xạ.
+? Việc đầu tiên phù hợp nhất là gì?
 + Mannitol 0,5–1 g/kg và nâng đầu cao :: Phù não: điều trị trước, CT sau.
 - Chụp CT sọ rồi mới quyết định thuốc :: Mất thời gian vàng.
 - Bolus thêm NaCl 0,9% 20 mL/kg :: Làm phù não nặng.
 - Tăng insulin gấp đôi để hết toan nhanh :: Áp lực thẩm thấu tụt nhanh hơn.
 ! Mạch chậm, huyết áp lên: não đang sưng.
-?P4
-Bé 12 tuổi toan ceton, K 2,7 mmol/L, ECG sóng U, đã tiểu. Đã bù NaCl 10 mL/kg. Bước tiếp?
+?P4 TH
+Trẻ nam, 12 tuổi, nhập khoa Cấp cứu vì toan ceton.
+Bệnh sử: Ói nhiều 2 ngày. Đã bù NaCl 10 mL/kg, đã tiểu.
+Tiền sử: Đái tháo đường type 1, bỏ insulin 3 ngày.
+Khám: Mệt, mạch 118 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Yếu tay chân.
+Xét nghiệm cận lâm sàng:
+pH 7,12; đường huyết 420 mg/dL; K 2,7 mmol/L.
+ECG: có sóng U.
+? Bước tiếp theo phù hợp nhất là gì?
 + Bù kali tĩnh mạch, hoãn insulin đến khi kali ổn :: Insulin đẩy kali vào tế bào gây loạn nhịp.
 - Bắt đầu insulin 0,1 đơn vị/kg/giờ ngay không kali :: Có thể ngưng tim.
 - Furosemide để bớt ceton ra theo đường nước tiểu :: Mất kali thêm.
 - Bicarbonate để pH lên nhanh rồi tính kali sau :: Kali tụt thêm.
 ! Kali dưới 3,5: nợ kali trả trước.
-?P5
-Bé trai 15 tuổi BMI 36, lơ mơ, đường huyết 1.080 mg/dL, áp lực thẩm thấu 368, pH 7,33, ceton rất ít, HA 86/50. So với toan ceton, điều trị khác ở điểm nào?
+?P5 TH
+Trẻ nam, 15 tuổi, nhập khoa Cấp cứu vì lơ mơ.
+Bệnh sử: Uống nhiều nước ngọt vì khát 2 tuần nay.
+Tiền sử: Béo phì.
+Khám: Lơ mơ, mạch 136 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 37,4 độ C, nhịp thở 24 lần/phút, SpO2 96% (khí trời). BMI 36 kg/m2, da khô, mắt trũng.
+Xét nghiệm cận lâm sàng:
+Đường huyết 1.080 mg/dL; áp lực thẩm thấu 368 mOsm/kg; pH 7,33; ceton rất ít.
+? So với toan ceton, điểm khác phù hợp nhất trong điều trị là gì?
 + Bù dịch nhiều hơn, insulin trễ và liều thấp hơn :: Tăng áp lực thẩm thấu: thiếu nước rất nặng.
 - Insulin liều cao hơn, truyền dịch ít hơn một nửa :: Gây trụy mạch.
 - Chỉ cần uống nước lọc và metformin tại nhà :: Nguy kịch.
 - Bicarbonate là thuốc chính trong bệnh cảnh này :: Không có toan.
 ! Đường trên nghìn, ít ceton: khát hơn là chua.
-?E1.3T
-Tiêu chuẩn nào cho biết toan ceton đã hết?
+?E1.3 CL
+Trẻ gái, 9 tuổi, đang truyền insulin giờ thứ 14 vì toan ceton, bác sĩ cân nhắc đã đủ điều kiện chuyển sang tiêm dưới da chưa.
+Bệnh sử: Hết ói, đòi ăn.
+Tiền sử: Đái tháo đường type 1.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Hết khô môi.
+Xét nghiệm cận lâm sàng:
+Đường huyết 186 mg/dL; các kết quả khác vừa có.
+? Tiêu chuẩn phù hợp nhất cho biết toan ceton đã hết là gì?
 + Khoảng trống anion về bình thường :: Kèm pH > 7,3, HCO₃⁻ > 15.
 - Đường huyết dưới 200 mg/dL :: Về trước khi hết ceton.
 - Ceton niệu âm tính :: Có thể dương kéo dài dù đã hết toan.
 - Kali máu trên 4 mmol/L :: Không liên quan.
 ! Đóng khoảng trống.
-?E2.4
-Bé 9 tuổi toan ceton: Na 128, đường huyết 600 mg/dL. Natri hiệu chỉnh khoảng bao nhiêu (hệ số 1,6)?
+?E2.4 CL
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì toan ceton, học viên lo natri máu quá thấp.
+Bệnh sử: Ói 1 ngày, uống nhiều nước.
+Tiền sử: Chưa biết bệnh gì.
+Khám: Mệt, mạch 122 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Mất nước vừa.
+Xét nghiệm cận lâm sàng:
+Na 128 mmol/L; đường huyết 600 mg/dL; pH 7,14.
+? Natri hiệu chỉnh (hệ số 1,6) phù hợp nhất là bao nhiêu?
 + 136 mmol/L :: 128 + 1,6 × 5.
 - 128 mmol/L :: Chưa hiệu chỉnh.
 - 120 mmol/L :: Trừ thay vì cộng.
 - 150 mmol/L :: Tính dư.
 ! Mỗi 100 mg đường dư, cộng 1,6.
-?E3.4
-Bé 11 tuổi hết toan ceton, ăn được, sắp chuyển từ truyền sang tiêm insulin nền – bữa ăn. Thứ tự đúng?
+?E3.4 TH
+Trẻ gái, 11 tuổi, đã hết toan ceton, sắp chuyển từ truyền sang tiêm insulin nền – bữa ăn.
+Bệnh sử: Ăn được, hết ói.
+Tiền sử: Đái tháo đường type 1.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Hết khô môi.
+Xét nghiệm cận lâm sàng:
+pH 7,37; khoảng trống anion 11; đường huyết 178 mg/dL.
+? Thứ tự chuyển thuốc phù hợp nhất là gì?
 + Tiêm insulin dưới da trước rồi mới ngưng truyền :: Tránh khoảng trống không có insulin.
 - Ngưng truyền 4 giờ rồi mới tiêm mũi dưới da đầu :: Ceton trở lại.
 - Ngưng truyền, đợi đường trên 300 thì mới tiêm :: Sai.
 - Truyền và tiêm cùng kéo dài thêm hai ngày nữa :: Hạ đường huyết.
 ! Chồng lên nhau một chút.
-?E4.5
-Bé 13 tuổi type 1 vào toan ceton lần thứ 5 trong một năm, HbA1c 12,8%, cân tụt, ở nhà một mình, thừa nhận bỏ mũi tiêm để gầy. Can thiệp quan trọng nhất sau khi ổn?
+?E4.5 PB
+Trẻ gái, 13 tuổi, nằm viện vì toan ceton lần thứ 5 trong một năm, nay đã ổn.
+Bệnh sử: Thừa nhận bỏ mũi tiêm để gầy. Ở nhà một mình cả ngày.
+Tiền sử: Đái tháo đường type 1.
+Khám: Tỉnh, ít nói, mạch 84 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Cân nặng tụt 6 kg trong năm.
+Xét nghiệm cận lâm sàng:
+HbA1c 12,8%.
+? Can thiệp quan trọng, phù hợp nhất là gì?
 + Người lớn giám sát tiêm, đánh giá tâm lý và ăn uống :: Bỏ insulin là nguyên nhân tái phát hàng đầu.
 - Tăng gấp đôi liều insulin ghi trong toa khi về nhà :: Vẫn không tiêm thì vô ích.
 - Đổi sang metformin vì bé không thích bị tiêm chích :: Type 1 cần insulin.
