@@ -64,71 +64,140 @@
 - Tìm yếu tố thúc đẩy: nhiễm trùng, nhồi máu, bỏ thuốc.
 !! Bẫy thi: DKA với K 5,8 rồi xuống 3,1 sau 3 giờ insulin: tạm ngưng insulin, bù kali. K cao lúc đầu không có nghĩa là đủ kali.
 == Q
-?P3
-Nữ 21 tuổi, đái tháo đường típ 1, bỏ insulin 3 ngày vì cảm cúm. Nôn, đau bụng, thở sâu nhanh. HA 98/60, mạch 122. Glucose 468, pH 7,12, HCO3 7, Na 130, Cl 96, K 4,8. Da khô, hơi thở mùi trái cây, bụng đau lan tỏa không đề kháng, phổi trong. Ceton máu 6,1 mmol/L, không có thai. Bước đầu tiên?
+?P3 PH
+Bệnh nhân nữ, 21 tuổi, nhập khoa Cấp cứu vì nôn và đau bụng.
+Bệnh sử: Bỏ insulin 3 ngày vì cảm cúm, nay nôn, đau bụng, thở sâu nhanh.
+Tiền sử: Đái tháo đường típ 1. Không có thai.
+Khám: Tỉnh, mạch 122 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,2 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Da khô, hơi thở mùi trái cây, bụng đau lan tỏa, không đề kháng, phổi trong.
+Xét nghiệm cận lâm sàng:
+Glucose 468 mg/dL; ceton máu 6,1 mmol/L.
+pH 7,12; HCO3 7 mmol/L.
+Na 130; Cl 96; K 4,8 mmol/L.
+? Bước xử trí đầu tiên phù hợp nhất là gì?
 + Truyền NaCl 0,9% 1 L trong 30–60 phút đầu :: DKA nặng, giảm thể tích; dịch trước. K 4,8 nên sau đó cho insulin và pha kali vào dịch.
 - Bicarbonate natri tĩnh mạch :: pH > 7,0, không chỉ định; làm hạ kali, chậm hết ceton.
 - Insulin tĩnh mạch 20 đơn vị một lần :: Sai liều và sai thứ tự.
 - Mổ thăm dò vì đau bụng :: Đau bụng do DKA thường hết khi chỉnh toan.
 ! Anion gap ở đây = 130 – (96 + 7) = 27.
-?P4
-Nam 34 tuổi, DKA. Anh bị đái tháo đường típ 1, nôn 2 ngày. Tỉnh, mạch 110, HA 108/66, yếu hai chân; ECG sóng T dẹt, có sóng U; ceton máu 5,2 mmol/L. Sau 1 L NaCl 0,9%: glucose 410, pH 7,15, K 2,9, nước tiểu tốt. Bước kế tiếp đúng nhất?
+?P4 TH 73
+Bệnh nhân nam, 34 tuổi, đang điều trị nhiễm toan ceton giờ thứ nhất.
+Bệnh sử: Nôn 2 ngày, vừa truyền xong 1 L NaCl 0,9%.
+Tiền sử: Đái tháo đường típ 1.
+Khám: Tỉnh, yếu hai chân, mạch 110 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 37 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Nước tiểu tốt.
+Xét nghiệm cận lâm sàng:
+Ceton máu 5,2 mmol/L.
+Glucose 410 mg/dL; pH 7,15; K 2,9 mmol/L.
+ECG: sóng T dẹt, có sóng U.
+? Bước kế tiếp phù hợp nhất là gì?
 + Bù KCl đến khi K ≥ 3,3 rồi mới insulin :: Insulin đẩy kali vào tế bào, có thể gây rung thất, liệt cơ hô hấp.
 - Insulin 0,1 đơn vị/kg/giờ ngay, bù kali sau :: Nguy hiểm khi K < 3,3.
 - Bicarbonate 100 mEq :: Đẩy kali vào tế bào thêm.
 - Ngưng dịch vì sợ phù não :: Vẫn thiếu dịch nhiều.
 ! K < 3,3: chưa được chạm insulin.
-?P5
-Nữ 28 tuổi, đái tháo đường típ 1, nhiễm toan ceton do bỏ insulin, đang điều trị giờ thứ 6. Lúc vào viện: glucose 512 mg/dL, pH 7,08, HCO3 6. Hiện tỉnh, hết nôn, mạch 96, HA 112/70, tiểu 80 mL/giờ. Xét nghiệm lại: glucose 218 mg/dL, pH 7,22, HCO3 11, anion gap 20, K 4,1. Đang truyền insulin 0,1 đơn vị/kg/giờ và NaCl 0,45%. Điều chỉnh hợp lý nhất?
+?P5 TH
+Bệnh nhân nữ, 28 tuổi, đang điều trị nhiễm toan ceton giờ thứ 6.
+Bệnh sử: Bỏ insulin 2 ngày. Hiện hết nôn, tỉnh. Đang truyền insulin 0,1 đơn vị/kg/giờ và NaCl 0,45%.
+Tiền sử: Đái tháo đường típ 1.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,9 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Nước tiểu 80 mL/giờ.
+Xét nghiệm cận lâm sàng:
+Lúc vào viện: glucose 512 mg/dL; pH 7,08; HCO3 6 mmol/L.
+Hiện tại: glucose 218 mg/dL; pH 7,22; HCO3 11 mmol/L; khoảng trống anion 20; K 4,1 mmol/L.
+? Điều chỉnh phù hợp nhất là gì?
 + Đổi sang dextrose 5%, giảm liều insulin :: Glucose đã xuống nhưng còn ceton; cần insulin để đóng anion gap mà không hạ đường huyết. Insulin còn 0,05 đơn vị/kg/giờ, dịch có KCl.
 - Ngưng insulin vì glucose đã gần bình thường :: Toan ceton sẽ nặng trở lại.
 - Đổi sang insulin dưới da ngay :: Chưa hết toan.
 - Tăng insulin lên 0,2 đơn vị/kg/giờ :: Gây hạ đường huyết.
 ! Trong DKA, đích là đóng anion gap, không phải hạ glucose.
-?P5
-Nữ 79 tuổi, đái tháo đường típ 2, viêm phổi 5 ngày, lơ mơ, yếu nửa người trái. Da khô, HA 90/54, mạch 118. Glucose 1.020, Na 148, ure cao, pH 7,34, HCO3 21, ceton (±). ALTT tính được khoảng 353. CT não không xuất huyết. Xử trí ban đầu và lưu ý?
+?P5 PH 113
+Bệnh nhân nữ, 79 tuổi, nhập khoa Cấp cứu vì lơ mơ.
+Bệnh sử: Viêm phổi 5 ngày, uống ít nước, hôm nay lơ mơ, yếu nửa người trái.
+Tiền sử: Đái tháo đường típ 2.
+Khám: Lơ mơ, mạch 118 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 38 độ C, nhịp thở 22 lần/phút, SpO2 94% (khí trời). Da khô, yếu nửa người trái.
+Xét nghiệm cận lâm sàng:
+Glucose 1.020 mg/dL; Na 148 mmol/L; ure cao; áp lực thẩm thấu máu tính được khoảng 353 mOsm/kg.
+pH 7,34; HCO3 21 mmol/L; ceton (±).
+CT não: không xuất huyết.
+? Xử trí ban đầu phù hợp nhất là gì?
 + NaCl 0,9% trước, insulin sau, hạ ALTT từ từ :: HHS: dịch là chủ lực, yếu khu trú có thể hồi phục khi chỉnh ALTT; hạ quá nhanh gây phù não. Kèm dự phòng huyết khối và kháng sinh khi có ổ nhiễm.
 - Alteplase vì yếu nửa người :: Dấu thần kinh khu trú có thể do HHS; glucose rất cao phải chỉnh trước.
 - Insulin 0,2 đơn vị/kg/giờ trước để hạ đường huyết nhanh :: Trụy mạch và phù não.
 - NaCl 3% vì Na bất thường :: Na cao, không phải hạ natri.
 ! ALTT = 2 × 148 + 1.020/18 ≈ 353.
-?P4
-Nam 74 tuổi, eGFR 28, dùng glibenclamide, vã mồ hôi, lơ mơ, đường huyết 34. Tỉnh sau glucose 50%. 3 giờ sau lại 46. Ông bỏ bữa một ngày vì cảm cúm. HA 132/76, mạch 104, không yếu liệt. Creatinine 2,3 mg/dL, men gan bình thường, không uống rượu, không dùng insulin. Xử trí tiếp theo tốt nhất?
+?P4 PH
+Bệnh nhân nam, 74 tuổi, nhập khoa Cấp cứu vì vã mồ hôi, lơ mơ.
+Bệnh sử: Bỏ bữa một ngày vì cảm cúm. Đường huyết lúc vào 34 mg/dL, tỉnh sau tiêm glucose 50%. 3 giờ sau đường huyết lại 46 mg/dL.
+Tiền sử: Đái tháo đường típ 2 dùng glibenclamide. Không dùng insulin, không uống rượu.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 132/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Không yếu liệt.
+Xét nghiệm cận lâm sàng:
+Creatinine 2,3 mg/dL; eGFR 28 mL/phút/1,73 m2; men gan bình thường.
+? Xử trí tiếp theo phù hợp nhất là gì?
 + Nhập viện, truyền glucose 10% và octreotide :: Sulfonylurea tích lũy khi suy thận kích tiết insulin kéo dài; octreotide ức chế tiết insulin. Theo dõi ít nhất 24–48 giờ.
 - Cho về vì đã tỉnh, dặn uống nước đường mỗi 2 giờ :: Hạ đường huyết sẽ tái phát.
 - Glucagon tiêm bắp mỗi giờ :: Kích thích tiết insulin thêm, cạn glycogen.
 - Tiếp tục glibenclamide liều nửa :: Chống chỉ định trong suy thận.
 ! Sulfonylurea + thận yếu = đường huyết tụt nhiều lần.
-?E1.3T
-Cần tiêm insulin nền dưới da vào lúc nào khi chuyển từ insulin truyền tĩnh mạch ở bệnh nhân DKA đã ổn?
+?E1.3 TH
+Bệnh nhân nam, 27 tuổi, đang điều trị nhiễm toan ceton, đã ổn định, chuẩn bị chuyển sang tiêm dưới da.
+Bệnh sử: Hết nôn, ăn uống được. Đang truyền insulin tĩnh mạch 0,05 đơn vị/kg/giờ. Đêm qua một bệnh nhân cùng phòng bị toan trở lại sau khi ngưng truyền insulin.
+Tiền sử: Đái tháo đường típ 1.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời).
+Xét nghiệm cận lâm sàng:
+Glucose 168 mg/dL; pH 7,36; HCO3 19 mmol/L; khoảng trống anion 11; K 4,2 mmol/L.
+? Thời điểm tiêm mũi insulin nền dưới da phù hợp nhất là khi nào?
 + 1–2 giờ trước khi ngưng truyền :: Insulin tĩnh mạch có thời gian bán hủy vài phút; ngưng ngay gây tái phát toan.
 - Ngay sau khi ngưng truyền :: Có khoảng trống không insulin.
 - 6 giờ sau khi ngưng truyền :: Toan ceton quay lại.
 - Chỉ khi đường huyết > 300 :: Người típ 1 luôn cần insulin nền.
 ! Gối đầu 1–2 giờ.
-?E2.4
-Nữ 24 tuổi, đái tháo đường típ 1, vào viện vì nhiễm toan ceton, nôn và khát 2 ngày. Tỉnh, mạch 118, HA 102/64, da khô. Glucose 600 mg/dL, Na đo được 128 mmol/L, K 4,6 mmol/L, pH 7,16. Natri hiệu chỉnh theo hệ số 1,6 là bao nhiêu?
+?E2.4 CL 73
+Bệnh nhân nữ, 24 tuổi, nhập viện vì nôn và khát 2 ngày.
+Bệnh sử: Nôn nhiều lần, tiểu nhiều, mệt lả.
+Tiền sử: Đái tháo đường típ 1.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 37 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Da khô.
+Xét nghiệm cận lâm sàng:
+Glucose 600 mg/dL; pH 7,16.
+Na đo được 128 mmol/L; K 4,6 mmol/L.
+? Natri hiệu chỉnh theo hệ số 1,6 phù hợp nhất là bao nhiêu?
 + Khoảng 136 mmol/L :: 128 + 1,6 × (600 – 100)/100 = 136.
 - Khoảng 120 mmol/L :: Hiệu chỉnh phải cộng, không trừ.
 - Khoảng 144 mmol/L :: Dùng sai hệ số 3,2.
 - Vẫn 128 mmol/L :: Tăng glucose kéo nước ra làm Na thấp giả.
 ! Mỗi 100 mg/dL glucose thừa: cộng 1,6.
-?E3.4
-Trẻ 9 tuổi, DKA mới chẩn đoán đái tháo đường, sau 6 giờ điều trị đau đầu, lơ mơ, mạch 58, HA 142/92, đồng tử không đều. Lúc vào viện pH 6,98; cháu đã được truyền NaCl 0,9% và insulin 0,1 đơn vị/kg/giờ. Glucose hiện 240 mg/dL, SpO2 98%, nhịp thở không đều. Hành động ngay?
+?E3.4 PH
+Trẻ nam, 9 tuổi, đang điều trị nhiễm toan ceton giờ thứ 6, đau đầu và lơ mơ.
+Bệnh sử: Mới được chẩn đoán đái tháo đường. Đã được truyền NaCl 0,9% và insulin 0,1 đơn vị/kg/giờ.
+Tiền sử: Trước đây khỏe mạnh.
+Khám: Lơ mơ, mạch 58 lần/phút, huyết áp 142/92 mmHg, nhiệt độ 36,9 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời), nhịp thở không đều, đồng tử không đều.
+Xét nghiệm cận lâm sàng:
+pH lúc vào viện 6,98.
+Glucose hiện tại 240 mg/dL.
+? Hành động ngay phù hợp nhất là gì?
 + Mannitol hoặc NaCl 3% tĩnh mạch ngay :: Phù não do hạ ALTT nhanh, biến chứng tử vong hàng đầu của DKA trẻ em.
 - Bolus NaCl 0,9% 20 mL/kg :: Làm phù não nặng hơn.
 - CT não trước khi điều trị :: Không chờ hình ảnh khi có dấu tụt não.
 - Ngưng insulin và cho glucose 50% tĩnh mạch :: Không giải quyết phù não.
 ! Trẻ DKA đau đầu + mạch chậm: phù não đến khi chứng minh khác.
-?E4.4
-Nữ 30 tuổi, đái tháo đường típ 1, vừa bơi xong, run, vã mồ hôi, tỉnh, đường huyết 61. Chị đã tiêm insulin nhanh lúc trưa như thường lệ và bỏ bữa phụ trước khi bơi. Mạch 104, HA 116/70, nói rõ ràng, nuốt tốt, không nôn. Xử trí đúng?
+?E4.4 PH
+Bệnh nhân nữ, 30 tuổi, thấy run và vã mồ hôi ngay sau khi bơi, đang ở phòng y tế hồ bơi.
+Bệnh sử: Đã tiêm insulin nhanh lúc trưa như thường lệ và bỏ bữa phụ trước khi bơi. Không nôn.
+Tiền sử: Đái tháo đường típ 1.
+Khám: Tỉnh, nói rõ ràng, nuốt tốt, mạch 104 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 36,5 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Vã mồ hôi, run tay.
+Xét nghiệm cận lâm sàng:
+Đường huyết mao mạch 61 mg/dL.
+? Xử trí phù hợp nhất là gì?
 + Uống 15 g đường, đo lại sau 15 phút :: Hạ đường huyết độ 1, còn tỉnh, nuốt được.
 - Glucagon tiêm bắp :: Dành cho mất ý thức hoặc không nuốt được.
 - Uống sữa nguyên kem :: Chất béo làm chậm hấp thu đường.
 - Tiêm insulin nhanh rồi ăn cơm ngay sau đó :: Làm nặng hạ đường huyết.
 ! Quy tắc 15–15.
-?E2.3T
-Tiêu chuẩn nào phù hợp HHS hơn DKA?
+?E2.3 CD
+Bệnh nhân nữ, 76 tuổi, được đưa vào khoa Cấp cứu vì lơ mơ dần trong 6 ngày.
+Bệnh sử: Tiểu nhiều, uống ít, ngủ nhiều dần sau khi viêm bàng quang.
+Tiền sử: Đái tháo đường típ 2, tăng huyết áp.
+Khám: Lơ mơ, mạch 112 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,6 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Da rất khô, hơi thở không mùi trái cây.
+Xét nghiệm cận lâm sàng:
+Đang chờ kết quả đường huyết, khí máu và áp lực thẩm thấu máu.
+? Bộ kết quả nào phù hợp nhất với tình trạng tăng áp lực thẩm thấu do tăng đường huyết ở bệnh nhân này?
 + ALTT 340, HCO3 22, glucose 890 :: ALTT > 320, không toan, glucose > 600.
 - pH 7,18, anion gap 24 :: DKA.
 - Ceton máu dương tính mạnh :: DKA.
@@ -177,64 +246,128 @@ Tiêu chuẩn nào phù hợp HHS hơn DKA?
 - MRI yên bình thường không loại trừ bệnh Cushing.
 !! Bẫy thi: uống thuốc "gia truyền" chữa khớp, mặt tròn, cortisol sáng THẤP: Cushing do thuốc kèm suy thượng thận, không phải Cushing nội sinh.
 == Q
-?P3
-Nữ 34 tuổi, tăng 14 kg trong 1 năm, mặt tròn đỏ, rạn da tím rộng 1,5 cm, dễ bầm, đứng lên khó. HA 156/98, glucose đói 142. Không dùng thuốc nào. Chị kinh thưa, nổi mụn, rậm lông. Tay chân teo cơ, đệm mỡ sau gáy, K 3,3 mmol/L, không có thai, giờ giấc ngủ đều đặn. Xét nghiệm đầu tiên phù hợp?
+?P3 CL
+Bệnh nhân nữ, 34 tuổi, đến khám vì tăng cân.
+Bệnh sử: Tăng 14 kg trong 1 năm, kinh thưa, nổi mụn, rậm lông, dễ bầm, đứng lên khó.
+Tiền sử: Không dùng thuốc nào. Giờ giấc ngủ đều đặn. Không có thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 156/98 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mặt tròn đỏ, rạn da tím rộng 1,5 cm, đệm mỡ sau gáy, tay chân teo cơ.
+Xét nghiệm cận lâm sàng:
+Đường huyết đói 142 mg/dL; K 3,3 mmol/L.
+? Xét nghiệm đầu tiên phù hợp nhất là gì?
 + Ức chế dexamethasone 1 mg qua đêm :: Phải chứng minh thừa cortisol trước khi định vị. Cortisol niệu 24 giờ là lựa chọn thay thế.
 - MRI tuyến yên có gadolinium ngay từ đầu :: Chụp trước dễ thấy u tình cờ, định vị sai.
 - CT thượng thận :: Cùng lý do, chỉ làm sau khi ACTH thấp.
 - ACTH máu đơn thuần :: ACTH chỉ dùng để phân nhóm sau khi xác nhận cortisol cao.
 ! Bước 1 là "có thừa cortisol không?", không phải "u ở đâu?".
-?P4
-Nữ 38 tuổi, mặt tròn, rạn da tím, yếu cơ gốc chi, HA 158/96. Hội chứng Cushing đã được xác nhận: cortisol tự do niệu 24 giờ tăng gấp 4, dexamethasone 1 mg không ức chế được cortisol. ACTH 62 pg/mL (bình thường 10–60). Dexamethasone 8 mg: cortisol giảm 68%. MRI tuyến yên: u 5 mm, thị trường bình thường. Điều trị đầu tay?
+?P4 CT
+Bệnh nhân nữ, 38 tuổi, được hội chẩn để chọn điều trị hội chứng Cushing đã xác định.
+Bệnh sử: Mặt tròn, yếu cơ gốc chi tăng dần 8 tháng.
+Tiền sử: Không dùng corticoid.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 158/96 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Rạn da tím, yếu cơ gốc chi, thị trường bình thường.
+Xét nghiệm cận lâm sàng:
+Cortisol tự do niệu 24 giờ tăng gấp 4; dexamethasone 1 mg không ức chế được cortisol.
+ACTH 62 pg/mL (bình thường 10–60).
+Dexamethasone 8 mg: cortisol giảm 68%.
+MRI tuyến yên: u 5 mm.
+? Điều trị đầu tay phù hợp nhất là gì?
 + Mổ u tuyến yên qua xoang bướm :: Phụ thuộc ACTH, bị ức chế liều cao, có u yên: bệnh Cushing; phẫu thuật chữa khỏi 70–80%.
 - Cắt tuyến thượng thận hai bên :: Dành cho thất bại, nguy cơ hội chứng Nelson.
 - Ketoconazole suốt đời :: Cầu nối hoặc khi không mổ được.
 - Xạ trị vùng yên trước rồi mổ sau :: Hàng hai, tác dụng chậm.
 ! U yên: mũi trước, bụng sau.
-?P5
-Nam 62 tuổi, hút thuốc 45 gói-năm, yếu cơ nhanh trong 6 tuần, sụt cân, da sạm, mặt không tròn rõ. HA 172/104, glucose 246, K 2,4, HCO3 34. Cortisol niệu gấp 12 lần bình thường, ACTH 390 pg/mL, không ức chế với dexamethasone 8 mg. Bước chẩn đoán tiếp theo?
+?P5 CL
+Bệnh nhân nam, 62 tuổi, nhập viện vì yếu cơ tăng nhanh.
+Bệnh sử: Yếu cơ, sụt cân trong 6 tuần.
+Tiền sử: Hút thuốc lá 45 gói-năm. Không dùng corticoid.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 172/104 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 95% (khí trời). Da sạm, mặt không tròn rõ, yếu cơ gốc chi.
+Xét nghiệm cận lâm sàng:
+Glucose 246 mg/dL; K 2,4 mmol/L; HCO3 34 mmol/L.
+Cortisol niệu gấp 12 lần bình thường; ACTH 390 pg/mL (bình thường 10–60); không ức chế với dexamethasone 8 mg.
+? Bước chẩn đoán tiếp theo phù hợp nhất là gì?
 + CT ngực :: ACTH lạc chỗ (ACTH rất cao, không ức chế, hạ kali, sạm da); ung thư phổi tế bào nhỏ là nguyên nhân hàng đầu ở người hút thuốc.
 - MRI tuyến yên rồi mổ xoang bướm :: Bệnh Cushing ức chế được, ACTH chỉ tăng vừa, diễn tiến chậm.
 - CT thượng thận tìm adenoma :: U thượng thận làm ACTH thấp.
 - Đo aldosterone/renin :: Cortisol quá cao tự gây hạ kali.
 ! Hạ kali nặng trong Cushing: nghĩ lạc chỗ.
-?P5
-Nữ 57 tuổi, đau khớp gối, 2 năm uống "thuốc viên khớp" mua chợ mỗi ngày. Mặt tròn, bầm tay, đường huyết 178. Ba ngày nay ngưng thuốc: mệt lả, nôn, HA 82/50. Mạch 118, da mỏng, rạn da tím, bụng mềm, không sốt. Glucose hiện 64 mg/dL, Na 131, K 4,3 mmol/L. Cortisol 8 giờ: 2 µg/dL, ACTH thấp. Đánh giá và xử trí đúng?
+?P5 PH 112
+Bệnh nhân nữ, 57 tuổi, nhập khoa Cấp cứu vì mệt lả và nôn.
+Bệnh sử: 2 năm nay uống "thuốc viên khớp" mua ở chợ mỗi ngày, ngưng 3 ngày nay thì mệt lả, nôn.
+Tiền sử: Thoái hóa khớp gối. Đường huyết tháng trước 178 mg/dL.
+Khám: Lừ đừ, mạch 118 lần/phút, huyết áp 82/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Mặt tròn, da mỏng, bầm tay, rạn da tím, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Glucose 64 mg/dL; Na 131; K 4,3 mmol/L.
+Cortisol 8 giờ 2 µg/dL; ACTH thấp.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 + Cushing do thuốc kèm suy thượng thận; hydrocortisone tĩnh mạch :: Corticoid ngoại sinh ức chế trục; ngưng đột ngột gây cơn suy thượng thận. Sau ổn định mới giảm liều corticoid dần.
 - Bệnh Cushing nội sinh; MRI tuyến yên :: Cortisol và ACTH thấp loại trừ thừa cortisol nội sinh.
 - Suy thượng thận nguyên phát; fludrocortisone đơn thuần :: ACTH thấp là thứ phát; không cần mineralocorticoid.
 - Viêm dạ dày ruột; bù dịch và cho về :: Bỏ sót cơn suy thượng thận.
 ! Vừa có hình dáng Cushing vừa thiếu cortisol: hỏi thuốc không rõ nguồn gốc.
-?P4
-Nữ 42 tuổi vừa cắt tuyến thượng thận phải vì adenoma tiết cortisol gây hội chứng Cushing; quanh cuộc mổ không được dùng corticoid. Ngày 1 sau mổ: mệt lả, buồn nôn, HA 84/52, mạch 112, nhiệt độ 37,2°C. Vết mổ khô, dẫn lưu ít dịch hồng, Hb 12,4 g/dL không đổi. Na 128, K 4,4 mmol/L, glucose 58 mg/dL. Nguyên nhân và điều trị?
+?P4 TH 112
+Bệnh nhân nữ, 42 tuổi, mệt lả, buồn nôn ngày 1 sau mổ.
+Bệnh sử: Vừa cắt tuyến thượng thận phải vì adenoma tiết cortisol. Quanh cuộc mổ không được dùng corticoid.
+Tiền sử: Hội chứng Cushing.
+Khám: Tỉnh, mệt, mạch 112 lần/phút, huyết áp 84/52 mmHg, nhiệt độ 37,2 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Vết mổ khô, dẫn lưu ít dịch hồng.
+Xét nghiệm cận lâm sàng:
+Hb 12,4 g/dL, không đổi.
+Na 128; K 4,4 mmol/L; glucose 58 mg/dL.
+? Nguyên nhân và điều trị phù hợp nhất là gì?
 + Tuyến thượng thận trái teo; hydrocortisone :: Cortisol thừa lâu ngày ức chế ACTH làm tuyến đối bên teo; phải bù chu phẫu.
 - Chảy máu sau mổ; truyền máu :: Cần loại trừ, nhưng Na và glucose thấp gợi ý thiếu cortisol.
 - Nhiễm trùng vết mổ; kháng sinh phổ rộng :: Quá sớm sau mổ.
 - Hội chứng Nelson; mổ yên :: Xảy ra sau cắt hai thượng thận trong bệnh Cushing.
 ! Cắt u cortisol: bù cortisol trước, trong và sau mổ.
-?E1.3T
-Ở bệnh nhân Cushing có ACTH < 5 pg/mL, xét nghiệm hình ảnh kế tiếp?
+?E1.3 CL
+Bệnh nhân nữ, 46 tuổi, đang được tìm nguyên nhân hội chứng Cushing.
+Bệnh sử: Tăng cân, dễ bầm, yếu hai đùi 9 tháng nay.
+Tiền sử: Không dùng corticoid dưới bất kỳ dạng nào.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 154/94 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mặt tròn, rạn da tím ở bụng.
+Xét nghiệm cận lâm sàng:
+Cortisol tự do niệu 24 giờ tăng gấp 5 trong hai lần đo.
+ACTH < 5 pg/mL (bình thường 10–60), đo lại vẫn như vậy.
+? Khảo sát hình ảnh kế tiếp phù hợp nhất là gì?
 + CT thượng thận :: ACTH thấp nghĩa là nguồn cortisol từ thượng thận hoặc từ ngoài.
 - MRI tuyến yên :: U yên có ACTH bình thường/cao.
 - CT ngực :: Tìm u tiết ACTH lạc chỗ, khi ACTH rất cao.
 - Xạ hình octreotide :: Tìm carcinoid tiết ACTH.
 ! ACTH thấp nhìn xuống bụng, ACTH cao nhìn lên đầu và ngực.
-?E2.4
-Nam 51 tuổi, uống rượu nhiều, mặt đỏ, béo bụng, cortisol niệu tăng 1,4 lần, dexamethasone 1 mg không ức chế hoàn toàn. Không rạn da, không bầm, cơ tốt. HA 142/90, BMI 30, gan to nhẹ, AST 118, ALT 52, GGT 340 U/L, MCV 102 fL, glucose 108 mg/dL. Ông không dùng corticoid dưới bất kỳ dạng nào. Bước phù hợp?
+?E2.4 PH 13
+Bệnh nhân nam, 51 tuổi, được gửi đến vì nghi hội chứng Cushing.
+Bệnh sử: Béo bụng, mặt đỏ nhiều năm. Không dùng corticoid dưới bất kỳ dạng nào.
+Tiền sử: Uống rượu nhiều mỗi ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 142/90 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 30 kg/m2. Không rạn da, không bầm, cơ tốt, gan to nhẹ.
+Xét nghiệm cận lâm sàng:
+Cortisol niệu tăng 1,4 lần; dexamethasone 1 mg không ức chế hoàn toàn.
+AST 118; ALT 52; GGT 340 U/L; MCV 102 fL; glucose 108 mg/dL.
+? Bước tiếp theo phù hợp nhất là gì?
 + Cai rượu 2–4 tuần rồi thử lại :: Giả Cushing do rượu; cortisol tăng nhẹ sẽ hết.
 - CT thượng thận hai bên ngay hôm nay :: Chưa xác nhận Cushing thật.
 - Ketoconazole :: Không điều trị khi chưa chẩn đoán.
 - Mổ xoang bướm :: Hoàn toàn không có chỉ định.
 ! Cortisol tăng nhẹ + rượu/trầm cảm/béo phì: nghĩ giả Cushing.
-?E3.4
-Nữ 29 tuổi, Cushing phụ thuộc ACTH, dexamethasone 8 mg ức chế 55%, MRI yên bình thường. Chị yếu cơ gốc chi 8 tháng, rạn da tím, HA 152/94, K 3,4 mmol/L. ACTH 74 pg/mL, CT ngực bụng không thấy u. Trung tâm có đủ kỹ thuật. Bước định vị tốt nhất?
+?E3.4 CL
+Bệnh nhân nữ, 29 tuổi, được hội chẩn tìm vị trí tổn thương gây hội chứng Cushing.
+Bệnh sử: Yếu cơ gốc chi 8 tháng nay. Trung tâm có đủ kỹ thuật chuyên sâu.
+Tiền sử: Không dùng corticoid.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 152/94 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Rạn da tím, yếu cơ gốc chi.
+Xét nghiệm cận lâm sàng:
+ACTH 74 pg/mL; K 3,4 mmol/L.
+Dexamethasone 8 mg ức chế được 55%.
+MRI tuyến yên bình thường; CT ngực bụng không thấy u.
+? Bước định vị tổn thương phù hợp nhất là gì?
 + Lấy máu xoang đá dưới :: Phân biệt yên với lạc chỗ khi MRI không rõ, chính xác nhất. Lấy sau kích thích CRH hoặc desmopressin.
 - Cắt hai thượng thận ngay :: Chưa định vị, gây suy thượng thận vĩnh viễn.
 - Loại trừ bệnh Cushing vì MRI bình thường :: MRI bỏ sót gần một nửa u nhỏ.
 - CT bụng tìm u tuyến thượng thận :: ACTH không thấp.
 ! MRI yên âm tính không có nghĩa là không có u yên.
-?E4.4
-Nữ 27 tuổi, BMI 34, tăng 12 kg trong 18 tháng, lo mình bị Cushing sau khi đọc trên mạng. Chị không dùng thuốc gì. HA 144/92, glucose đói 118 mg/dL, kinh thưa, bụng to. Khi khám, dấu hiệu nào giúp phân biệt hội chứng Cushing với béo phì đơn thuần tốt nhất?
+?E4.4 BS 100
+Bệnh nhân nữ, 27 tuổi, đến khám vì lo mình bị hội chứng Cushing sau khi đọc trên mạng.
+Bệnh sử: Tăng 12 kg trong 18 tháng, kinh thưa.
+Tiền sử: Không dùng thuốc gì.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 144/92 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 34 kg/m2, bụng to. Bác sĩ đang khám da và cơ.
+Xét nghiệm cận lâm sàng:
+Đường huyết đói 118 mg/dL.
+? Dấu hiệu nào phù hợp nhất để phân biệt hội chứng Cushing với béo phì đơn thuần?
 + Yếu cơ gốc chi, rạn da tím rộng :: Phản ánh dị hóa protein của thừa cortisol.
 - Béo bụng kèm đái tháo đường típ 2 :: Gặp thường xuyên trong béo phì.
 - Tăng huyết áp :: Không đặc hiệu.
@@ -304,64 +437,126 @@ Nữ 27 tuổi, BMI 34, tăng 12 kg trong 18 tháng, lo mình bị Cushing sau k
 - Hạ Na + tăng K + tụt huyết áp + sạm da = Addison.
 !! Bẫy thi: tụt huyết áp sau mổ ở người từng uống prednisone nhiều tháng, không đáp ứng dịch: tiêm hydrocortisone, không tiếp tục tăng noradrenaline.
 == Q
-?P3
-Nữ 44 tuổi, mệt, sụt 7 kg, thèm muối, chóng mặt khi đứng 4 tháng. Da sạm ở nếp gấp bàn tay, niêm mạc miệng đốm sạm. HA 92/58. Na 127, K 5,9, glucose 66. HA còn 74/50 khi đứng, mạch 96. Kinh không đều, rụng lông nách. HCO3 19 mmol/L, creatinine 1,2 mg/dL, ái toan 7%; chưa từng dùng corticoid. Chẩn đoán khả dĩ nhất?
+?P3 CD
+Bệnh nhân nữ, 44 tuổi, đến khám vì mệt và sụt cân.
+Bệnh sử: 4 tháng nay mệt, sụt 7 kg, thèm muối, chóng mặt khi đứng, kinh không đều.
+Tiền sử: Chưa từng dùng corticoid.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 92/58 mmHg, nhiệt độ 36,5 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời); khi đứng huyết áp 74/50 mmHg. Da sạm ở nếp gấp bàn tay, niêm mạc miệng đốm sạm, rụng lông nách.
+Xét nghiệm cận lâm sàng:
+Na 127; K 5,9; HCO3 19 mmol/L; glucose 66 mg/dL; creatinine 1,2 mg/dL.
+Bạch cầu ái toan 7%.
+? Chẩn đoán phù hợp nhất là gì?
 + Suy thượng thận nguyên phát :: Sạm da (ACTH cao), tăng K (thiếu aldosterone), hạ Na, hạ glucose.
 - Suy thượng thận thứ phát :: Không sạm da, K bình thường.
 - Suy giáp :: Không gây tăng K, sạm da.
 - SIADH :: K bình thường, không tụt huyết áp tư thế, không sạm.
 ! K cao + sạm da: tuyến thượng thận hỏng tại chỗ.
-?P4
-Nữ 39 tuổi, da sạm, sụt cân, thèm muối 5 tháng, đang chờ kết quả cortisol. Na 124, K 6,1. Đột ngột nôn, đau bụng, 38,9°C, HA 70/40, lơ mơ. Mạch 132, SpO2 96%, chi lạnh, bụng mềm, cổ mềm, glucose 52 mg/dL. Chị tiểu buốt từ 2 ngày trước. Bước đúng nhất?
+?P4 PH 112
+Bệnh nhân nữ, 39 tuổi, nhập khoa Cấp cứu vì nôn, đau bụng và lơ mơ.
+Bệnh sử: 5 tháng nay da sạm, sụt cân, thèm muối, đang chờ kết quả cortisol. Tiểu buốt 2 ngày, hôm nay đột ngột nôn, đau bụng.
+Tiền sử: Trước đó khỏe mạnh.
+Khám: Lơ mơ, chi lạnh, mạch 132 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 38,9 độ C, nhịp thở 26 lần/phút, SpO2 96% (khí trời). Bụng mềm, cổ mềm.
+Xét nghiệm cận lâm sàng:
+Na 124; K 6,1 mmol/L; glucose 52 mg/dL.
+? Bước xử trí phù hợp nhất là gì?
 + Lấy cortisol, ACTH rồi hydrocortisone 100 mg ngay :: Cơn suy thượng thận cấp; trì hoãn chờ xét nghiệm có thể tử vong. Song song truyền NaCl 0,9% 1 L.
 - Làm xong test Synacthen 250 µg rồi mới điều trị corticoid :: Không trì hoãn điều trị cấp cứu.
 - Noradrenaline đơn thuần :: Mạch không đáp ứng vận mạch khi thiếu cortisol.
 - Fludrocortisone uống :: Hydrocortisone liều cao đã đủ tác dụng mineralocorticoid.
 ! "Khi nghi ngờ, hãy tiêm."
-?P5
-Nam 66 tuổi, COPD, prednisone 10 mg/ngày 8 tháng, mổ gãy cổ xương đùi. Hậu phẫu 8 giờ: HA 76/44 dù 2 L dịch và noradrenaline, mạch 108, không chảy máu, Hb ổn, siêu âm tim tốt, K 4,2. Da mỏng, bầm tay, SpO2 95%, phổi không ran mới, nhiệt độ 36,9°C, lactate 2,1 mmol/L, glucose 64 mg/dL. Bảng thuốc trước mổ không ghi prednisone. Nguyên nhân và xử trí?
+?P5 PH 112
+Bệnh nhân nam, 66 tuổi, tụt huyết áp 8 giờ sau mổ gãy cổ xương đùi.
+Bệnh sử: Huyết áp thấp dù đã truyền 2 L dịch và noradrenaline. Không chảy máu. Bảng thuốc trước mổ không ghi prednisone.
+Tiền sử: COPD, dùng prednisone 10 mg/ngày 8 tháng nay.
+Khám: Lừ đừ, mạch 108 lần/phút, huyết áp 76/44 mmHg, nhiệt độ 36,9 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Da mỏng, bầm tay, phổi không ran mới.
+Xét nghiệm cận lâm sàng:
+Hb ổn định; K 4,2 mmol/L; glucose 64 mg/dL; lactate 2,1 mmol/L.
+Siêu âm tim: co bóp tốt.
+? Nguyên nhân và xử trí phù hợp nhất là gì?
 + Suy thượng thận do thuốc; hydrocortisone 100 mg :: Dùng corticoid dài ngày, thiếu liều stress quanh mổ; K bình thường phù hợp thứ phát. Sau đó 200 mg/24 giờ.
 - Choáng tim; dobutamine :: Siêu âm tim tốt.
 - Nhiễm trùng huyết; kháng sinh phổ rộng đơn thuần :: Chỉ 8 giờ sau mổ, không sốt; dù vậy vẫn cần cortisol.
 - Thuyên tắc mỡ; heparin :: Không có hạ oxy, chấm xuất huyết.
 ! Bệnh nhân từng dùng corticoid + mổ: hỏi "đã cho liều stress chưa?".
-?P5
-Nữ 38 tuổi, prednisone 20 mg/ngày 5 tháng vì viêm khớp, nay giảm còn 5 mg. Cortisol 8 giờ (24 giờ sau liều cuối): 6 µg/dL (165 nmol/L). HA 122/76, không chóng mặt khi đứng. Glucose 92 mg/dL, Na 138, K 4,1 mmol/L. Khớp không sưng, CRP bình thường, mặt còn tròn nhẹ. Bà mệt nhẹ, muốn ngưng thuốc. Bước hợp lý nhất?
+?P5 TH
+Bệnh nhân nữ, 38 tuổi, tái khám, muốn ngưng prednisone.
+Bệnh sử: Mệt nhẹ, không chóng mặt khi đứng.
+Tiền sử: Viêm khớp, dùng prednisone 20 mg/ngày 5 tháng, nay giảm còn 5 mg.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mặt còn tròn nhẹ, khớp không sưng.
+Xét nghiệm cận lâm sàng:
+Cortisol 8 giờ (24 giờ sau liều cuối): 6 µg/dL (165 nmol/L).
+Glucose 92 mg/dL; Na 138; K 4,1 mmol/L; CRP bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Đổi sang hydrocortisone sáng, làm test Synacthen :: Cortisol 85–275 nmol/L là vùng nghi ngờ; ngưng ngay có thể gây suy cấp. Chỉ ngưng hẳn khi trục đã hồi phục.
 - Ngưng hẳn prednisone hôm nay vì liều đã rất thấp :: Trục chưa chắc hồi phục.
 - Tăng lại 20 mg và giữ 1 năm :: Làm ức chế trục thêm.
 - Thêm fludrocortisone suốt đời :: Suy thứ phát không cần.
 ! Cortisol sáng 3–10 µg/dL: chưa an toàn để ngưng.
-?P4
-Nam 49 tuổi, Addison, hydrocortisone 20 mg/ngày. Sốt 38,8°C và tiêu chảy 1 ngày, còn uống được, HA 118/74. Ông tỉnh táo, không nôn, mạch 92, tiểu bình thường, Na 135, K 4,6 mmol/L. Thuốc khác: fludrocortisone 0,1 mg/ngày; ở nhà có sẵn ống hydrocortisone tiêm. Lời khuyên tốt nhất?
+?P4 PB
+Bệnh nhân nam, 49 tuổi, gọi điện hỏi bác sĩ vì sốt và tiêu chảy.
+Bệnh sử: Sốt 38,8 độ C và tiêu chảy 1 ngày, còn uống được, không nôn, tiểu bình thường. Ở nhà có sẵn ống hydrocortisone tiêm.
+Tiền sử: Bệnh Addison, dùng hydrocortisone 20 mg/ngày và fludrocortisone 0,1 mg/ngày.
+Khám: Đo tại trạm y tế: tỉnh táo, mạch 92 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 38,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Na 135; K 4,6 mmol/L.
+? Lời khuyên phù hợp nhất là gì?
 + Tăng gấp đôi, gấp ba hydrocortisone đến khi khỏi :: Quy tắc ngày bệnh; nôn thì phải tiêm hydrocortisone. Uống nhiều nước, vào viện ngay nếu nôn.
 - Giữ nguyên liều, đợi hạ sốt :: Nhu cầu cortisol tăng khi sốt.
 - Ngưng thuốc tạm thời vì sợ corticoid làm giảm miễn dịch :: Gây cơn cấp.
 - Chỉ tăng fludrocortisone :: Không thay được cortisol.
 ! Sốt: gấp đôi. Nôn: tiêm.
-?E1.3T
-Thuốc nào CẦN thêm vào hydrocortisone ở suy thượng thận nguyên phát nhưng không cần ở suy thứ phát?
+?E1.3 TH
+Bệnh nhân nữ, 41 tuổi, tái khám 3 tuần sau khi bắt đầu hydrocortisone.
+Bệnh sử: Đỡ mệt nhưng còn chóng mặt khi đứng, thèm muối.
+Tiền sử: Suy thượng thận nguyên phát do tự miễn, dùng hydrocortisone 20 mg/ngày chia 2 lần.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 98/62 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời); khi đứng huyết áp 80/54 mmHg. Da sạm.
+Xét nghiệm cận lâm sàng:
+Na 130; K 5,5 mmol/L; hoạt tính renin tăng cao; glucose 88 mg/dL.
+? Thuốc cần thêm phù hợp nhất là gì?
 + Fludrocortisone :: Nguyên phát mất aldosterone; thứ phát giữ được aldosterone nhờ hệ renin.
 - Dexamethasone :: Không có tác dụng mineralocorticoid.
 - Levothyroxine :: Bù trong suy giáp trung ương.
 - Desmopressin :: Bù trong đái tháo nhạt.
 ! Hỏng tại tuyến = mất cả hai hormone.
-?E2.4
-Nam 51 tuổi, suy thượng thận mới chẩn đoán, sụt cân, sốt chiều nhiều tháng. CT: hai thượng thận to, có vôi hóa. X-quang ngực: xơ hang đỉnh phổi. Da sạm, HA 94/60, Na 128, K 5,6 mmol/L. Cortisol sáng 3 µg/dL, ACTH rất cao, HIV âm tính, không dùng kháng đông. Nguyên nhân khả dĩ nhất ở Việt Nam?
+?E2.4 CD
+Bệnh nhân nam, 51 tuổi, nhập viện vì mệt, sụt cân.
+Bệnh sử: Nhiều tháng nay sụt cân, sốt về chiều, chóng mặt khi đứng.
+Tiền sử: Không dùng kháng đông, không dùng corticoid.
+Khám: Tỉnh, gầy, mạch 92 lần/phút, huyết áp 94/60 mmHg, nhiệt độ 37,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Da sạm.
+Xét nghiệm cận lâm sàng:
+Cortisol sáng 3 µg/dL; ACTH rất cao.
+Na 128; K 5,6 mmol/L; HIV âm tính.
+X quang ngực: xơ hang đỉnh phổi.
+CT bụng: hai tuyến thượng thận to, có vôi hóa.
+? Nguyên nhân phù hợp nhất là gì?
 + Lao thượng thận :: Hai tuyến to rồi vôi hóa, bằng chứng lao phổi cũ.
 - Addison tự miễn :: Tuyến teo nhỏ, không vôi.
 - U tủy thượng thận hai bên :: Tăng huyết áp kịch phát.
 - Dùng corticoid ngoại sinh :: Tuyến teo hai bên.
 ! Thượng thận to + vôi: lao, di căn, xuất huyết. Nhỏ: tự miễn, do thuốc.
-?E3.4
-Nữ 35 tuổi, da sạm, mệt lả, HA 84/50, mạch 118, Na 125, K 5,8 mmol/L, glucose 60 mg/dL, nghi suy thượng thận cấp. Đã lấy máu đo ACTH và đang truyền NaCl 0,9%. Bác sĩ cần cho corticoid ngay nhưng vẫn muốn làm test Synacthen sau 2 giờ nữa. Thuốc nào không làm sai kết quả đo cortisol?
+?E3.4 TH 112
+Bệnh nhân nữ, 35 tuổi, nhập khoa Cấp cứu vì mệt lả.
+Bệnh sử: Nôn, mệt lả 2 ngày. Đã lấy máu đo ACTH và đang truyền NaCl 0,9%. Bác sĩ cần cho corticoid ngay nhưng vẫn muốn làm test Synacthen sau 2 giờ nữa.
+Tiền sử: Chưa từng dùng corticoid.
+Khám: Lừ đừ, mạch 118 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 37 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Da sạm.
+Xét nghiệm cận lâm sàng:
+Na 125; K 5,8 mmol/L; glucose 60 mg/dL.
+? Corticoid nào phù hợp nhất vì không làm sai kết quả đo cortisol?
 + Dexamethasone :: Không phản ứng chéo với xét nghiệm cortisol.
 - Hydrocortisone :: Chính là cortisol, làm kết quả cao giả.
 - Prednisolone :: Phản ứng chéo đáng kể.
 - Cortisone acetate :: Chuyển thành cortisol.
 ! Dexa cho phép vừa điều trị vừa đo.
-?E4.5
-Nữ 36 tuổi, 3 tháng sau sinh có băng huyết nặng: không tiết sữa, mất kinh, sợ lạnh, mệt. HA 88/56, Na 126, K 4,1, glucose 58. TSH 1,2, FT4 thấp. ACTH thấp, cortisol 1,5 µg/dL. Mạch 62, da nhợt chứ không sạm, lông nách thưa, phản xạ gân xương chậm, Hb 10,9 g/dL. MRI: tuyến yên nhỏ, không có khối u. Trình tự điều trị đúng?
+?E4.5 TH 83
+Sản phụ 36 tuổi, PARA 2002, nhập viện vì mệt 3 tháng sau sinh.
+Bệnh sử: Không tiết sữa, mất kinh, sợ lạnh, mệt.
+Tiền sử: Băng huyết nặng khi sinh.
+Khám: Tỉnh, mạch 62 lần/phút, huyết áp 88/56 mmHg, nhiệt độ 36 độ C, nhịp thở 14 lần/phút, SpO2 97% (khí trời). Da nhợt, không sạm, lông nách thưa, phản xạ gân xương chậm.
+Xét nghiệm cận lâm sàng:
+Na 126; K 4,1 mmol/L; glucose 58 mg/dL; Hb 10,9 g/dL.
+TSH 1,2 mIU/L; FT4 thấp; ACTH thấp; cortisol 1,5 µg/dL.
+MRI: tuyến yên nhỏ, không có khối u.
+? Trình tự điều trị phù hợp nhất là gì?
 + Hydrocortisone trước, sau đó levothyroxine :: Hội chứng Sheehan: suy tuyến yên toàn bộ; cho T4 trước làm tăng chuyển hóa cortisol, gây suy cấp.
 - Levothyroxine trước, cortisol sau 1 tuần :: Nguy hiểm.
 - Fludrocortisone đơn thuần :: Aldosterone còn (K bình thường).

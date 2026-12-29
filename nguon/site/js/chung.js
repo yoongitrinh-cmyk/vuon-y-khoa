@@ -4,6 +4,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const fmt = s => esc(s).replace(/==(.+?)==/g, '<mark>$1</mark>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_([^_]+)_/g, '<i>$1</i>').replace(/\n/g, '<br>');
 const plain = s => String(s).replace(/\*\*|==|\{\{|\}\}|_/g, '');
 const norm = s => plain(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+let NL = {}, VD = {};   /* tên năng lực và vấn đề chuyên môn theo Quyết định 91/QĐ-HĐYKQG */
 const BLOOM = { 3: 'Bloom 3 · Áp dụng', 4: 'Bloom 4 · Phân tích', 5: 'Bloom 5 · Đánh giá' }, STAGE = ['Chưa học', 'Đã có 1 bước', 'Còn 1 bước', 'Hoa đã nở'];
 let LES = [], QS = [], Lm = {}, Qm = {}, run = null, quiz = null, tick = 0, cur = '';
 const group = id => GROUPS.find(g => g.id === id), G = l => Lm[l].group, M = l => Lm[l].m, lesOf = m => LES.filter(l => m === 'all' || l.m === m), short = l => l.short || l.title;

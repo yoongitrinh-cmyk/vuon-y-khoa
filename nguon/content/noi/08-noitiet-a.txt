@@ -49,64 +49,131 @@
 - Rung nhĩ mới ở người già: nhớ kiểm tra TSH.
 !! Bẫy thi: trong bão giáp, cho iod TRƯỚC thuốc kháng giáp là sai vì cung cấp thêm nguyên liệu tổng hợp hormone.
 == Q
-?P3
-Nữ 32 tuổi, sụt 6 kg trong 3 tháng, hồi hộp, run tay, mắt lồi, bướu giáp lan tỏa có âm thổi. Mạch 112, TSH < 0,01 mIU/L, FT4 tăng gấp 3. Không mang thai, đang dùng biện pháp tránh thai. HA 132/62, nhiệt độ 37,2°C, nhịp xoang, da ấm ẩm. TRAb dương tính; công thức máu và men gan bình thường. Khởi trị phù hợp nhất?
+?P3 TH
+Bệnh nhân nữ, 32 tuổi, đến khám vì sụt cân và hồi hộp.
+Bệnh sử: 3 tháng nay sụt 6 kg, hồi hộp, run tay, sợ nóng.
+Tiền sử: Đang dùng biện pháp tránh thai, không mang thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 132/62 mmHg, nhiệt độ 37,2 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Da ấm ẩm, mắt lồi, bướu giáp lan tỏa có âm thổi.
+Xét nghiệm cận lâm sàng:
+TSH < 0,01 mIU/L; FT4 tăng gấp 3; TRAb dương tính.
+ECG: nhịp nhanh xoang.
+Công thức máu và men gan bình thường.
+? Điều trị khởi đầu phù hợp nhất là gì?
 + Methimazole và propranolol :: Basedow điển hình; methimazole đầu tay, chẹn beta giảm triệu chứng vì nhịp nghỉ > 90.
 - Propylthiouracil đơn trị :: Độc gan nhiều hơn, chỉ ưu tiên khi thai 3 tháng đầu hoặc bão giáp.
 - Levothyroxine và propranolol :: Levothyroxine làm nặng cường giáp.
 - Cắt toàn bộ tuyến giáp ngay :: Mổ khi chưa bình giáp có thể gây bão giáp.
 ! Đủ dấu Basedow thì không cần xạ hình để chẩn đoán.
-?P4
-Nữ 29 tuổi, dùng methimazole 30 mg/ngày được 5 tuần, đến khám vì sốt 39,2°C và đau họng 2 ngày. Họng đỏ, có loét. Mạch 104. HA 118/70, SpO2 98%, không khó thở, phổi trong, hạch cổ đau nhẹ. FT4 tuần trước còn cao gấp 1,5 lần; chị chưa được dặn về tác dụng phụ của thuốc. Việc cần làm đầu tiên?
+?P4 AT 8
+Bệnh nhân nữ, 29 tuổi, đến khám vì sốt và đau họng.
+Bệnh sử: Sốt 39,2 độ C và đau họng 2 ngày. Chưa được dặn về tác dụng phụ của thuốc.
+Tiền sử: Bệnh Basedow, dùng methimazole 30 mg/ngày được 5 tuần.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 39,2 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Họng đỏ, có loét, hạch cổ đau nhẹ. Phổi trong.
+Xét nghiệm cận lâm sàng:
+FT4 tuần trước còn cao gấp 1,5 lần giới hạn trên.
+? Việc cần làm đầu tiên phù hợp nhất là gì?
 + Ngưng methimazole và làm công thức máu khẩn :: Nghi mất bạch cầu hạt, biến chứng hiếm nhưng tử vong; thường trong 3 tháng đầu.
 - Cho amoxicillin, tiếp tục methimazole :: Bỏ sót biến chứng nguy hiểm nhất của thuốc.
 - Đổi ngay sang propylthiouracil :: Có phản ứng chéo, cũng gây mất bạch cầu hạt.
 - Tăng methimazole vì mạch còn nhanh :: Mạch nhanh do sốt; tăng liều càng nguy hiểm.
 ! Dặn mọi người bệnh: sốt hoặc đau họng thì ngưng thuốc và đi thử máu.
-?P5
-Nữ 41 tuổi, cổ đau lan lên tai 10 ngày sau cảm cúm, hồi hộp, tuyến giáp cứng và rất đau. TSH 0,02, FT4 tăng nhẹ, VS 88 mm/giờ, TRAb âm. Độ tập trung iod 24 giờ: 2%. Mạch 104, HA 124/70, nhiệt độ 38°C, run tay nhẹ, không lồi mắt. Bạch cầu 9,8 G/L, siêu âm không có ổ áp xe. Kế hoạch nào đúng?
+?P5 TH 96
+Bệnh nhân nữ, 41 tuổi, đến khám vì đau vùng cổ.
+Bệnh sử: 10 ngày sau cảm cúm, cổ đau lan lên tai, hồi hộp.
+Tiền sử: Không bệnh tuyến giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 124/70 mmHg, nhiệt độ 38 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Tuyến giáp cứng và rất đau, run tay nhẹ, không lồi mắt.
+Xét nghiệm cận lâm sàng:
+TSH 0,02 mIU/L; FT4 tăng nhẹ; TRAb âm tính.
+VS 88 mm/giờ; bạch cầu 9,8 G/L.
+Độ tập trung iod 24 giờ: 2%.
+Siêu âm: không có ổ áp-xe.
+? Kế hoạch điều trị phù hợp nhất là gì?
 + Ibuprofen, propranolol, theo dõi suy giáp :: Viêm giáp bán cấp: hormone thoát ra do phá hủy; tự giới hạn, có thể qua pha suy giáp.
 - Methimazole 12–18 tháng :: Tuyến không tăng tổng hợp nên thuốc vô ích.
 - Iod phóng xạ liều 10 mCi :: Tuyến không bắt iod, không tác dụng.
 - Kháng sinh tĩnh mạch và chọc dẫn lưu tuyến giáp :: Không có áp-xe, diễn tiến sau siêu vi.
 ! Tuyến đau + iod thấp + VS cao: viêm giáp bán cấp.
-?P5
-Nữ 36 tuổi, Basedow tự bỏ thuốc 2 tháng. Sau mổ ruột thừa 12 giờ: 40,1°C, mạch 164 rung nhĩ, kích động rồi lơ mơ, nôn, vàng mắt. TSH < 0,01, FT4 rất cao. HA 104/58, SpO2 94%, ran ẩm ít hai đáy, vết mổ khô, bụng mềm. Bilirubin 3,4 mg/dL, đường huyết 96 mg/dL, điểm Burch–Wartofsky trên 45. Thứ tự thuốc đúng?
+?P5 PH 113
+Bệnh nhân nữ, 36 tuổi, sốt cao và lơ mơ sau mổ ruột thừa 12 giờ.
+Bệnh sử: Kích động rồi lơ mơ, nôn nhiều lần.
+Tiền sử: Bệnh Basedow, tự bỏ thuốc 2 tháng.
+Khám: Lơ mơ, mạch 164 lần/phút, huyết áp 104/58 mmHg, nhiệt độ 40,1 độ C, nhịp thở 28 lần/phút, SpO2 94% (khí trời), nhịp không đều. Vàng mắt, ran ẩm ít hai đáy phổi, vết mổ khô, bụng mềm.
+Xét nghiệm cận lâm sàng:
+ECG: rung nhĩ.
+TSH < 0,01 mIU/L; FT4 rất cao.
+Bilirubin 3,4 mg/dL; đường huyết 96 mg/dL.
+Điểm Burch–Wartofsky trên 45.
+? Thứ tự dùng thuốc phù hợp nhất là gì?
 + Propranolol, PTU, hydrocortisone, rồi Lugol :: Chặn giao cảm và tổng hợp trước; iod đưa sau để không làm nguyên liệu. Lugol phải cách PTU ít nhất 1 giờ.
 - Lugol ngay để chặn phóng thích, propranolol, rồi PTU :: Iod trước làm tăng tổng hợp hormone.
 - Aspirin hạ sốt, methimazole, theo dõi :: Aspirin đẩy hormone khỏi protein gắn; thiếu chẹn beta và corticoid.
 - Iod phóng xạ cấp cứu và digoxin :: Xạ trị tác dụng chậm và có thể làm nặng bão giáp.
 ! Bão giáp là chẩn đoán lâm sàng: điều trị trước, chờ kết quả sau.
-?P4
-Nữ 27 tuổi, Basedow đang dùng methimazole 10 mg, FT4 bình thường. Que thử thai dương tính, thai 6 tuần. Mạch 82, HA 112/68, không run tay, bướu giáp độ I, TRAb còn dương tính. Men gan và công thức máu bình thường. Tư vấn phù hợp nhất?
+?P4 TH
+Thai phụ 27 tuổi, PARA 0000, thai 6 tuần, đến khám vì vừa biết có thai.
+Bệnh sử: Không hồi hộp, không sụt cân, chưa nghén.
+Tiền sử: Bệnh Basedow đang dùng methimazole 10 mg/ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Không run tay, bướu giáp độ I.
+Xét nghiệm cận lâm sàng:
+FT4 bình thường; TRAb còn dương tính.
+Men gan và công thức máu bình thường.
+? Tư vấn điều trị phù hợp nhất là gì?
 + Đổi sang PTU trong 3 tháng đầu :: Methimazole gây bất sản da đầu, hẹp hậu môn mũi; PTU an toàn hơn ở giai đoạn tạo cơ quan. Theo dõi FT4 mỗi 2–4 tuần.
 - Ngưng mọi thuốc và cho iod phóng xạ :: Chống chỉ định tuyệt đối, phá hủy tuyến giáp thai.
 - Giữ methimazole và tăng gấp đôi liều :: Tăng nguy cơ dị tật và suy giáp thai.
 - Phẫu thuật tuyến giáp ngay tuần này :: Phẫu thuật nếu cần thì nên ở 3 tháng giữa.
 ! Thai kỳ: PTU 3 tháng đầu, sau đó cân nhắc trở lại methimazole.
-?E1.3T
-Dấu hiệu nào ĐẶC HIỆU cho bệnh Basedow so với các nguyên nhân cường giáp khác?
+?E1.3 BS
+Bệnh nhân nữ, 37 tuổi, đến khám vì hồi hộp, sụt cân.
+Bệnh sử: 4 tháng nay sụt 5 kg, run tay, hồi hộp, mất ngủ.
+Tiền sử: Chị ruột bị bệnh tuyến giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 128/64 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Co kéo mi trên hai bên, run đầu chi, da ấm ẩm, mảng da dày màu hồng ở mặt trước cẳng chân. Tuyến giáp to lan tỏa độ I.
+Xét nghiệm cận lâm sàng:
+TSH < 0,01 mIU/L; FT4 tăng gấp 2. TRAb chưa có kết quả.
+? Dấu hiệu nào ở bệnh nhân này phù hợp nhất để hướng tới Basedow hơn là các nguyên nhân cường giáp khác?
 + Phù niêm trước xương chày :: Do kháng thể kích hoạt nguyên bào sợi; cùng lồi mắt và TRAb.
 - Co kéo mi trên hai bên :: Do cường giao cảm, gặp mọi nguyên nhân.
 - Run đầu chi :: Gặp mọi nguyên nhân cường giáp.
 - Nhịp nhanh xoang lúc nghỉ :: Không đặc hiệu.
 ! Lồi mắt, phù niêm, âm thổi: ba dấu của Basedow.
-?E2.4
-Nữ y tá 25 tuổi, sụt cân, hồi hộp. Tuyến giáp không to, không lồi mắt. TSH < 0,01, FT4 cao, tập trung iod 1%, VS bình thường, thyroglobulin rất thấp. Mạch 108, HA 126/64, run tay mịn, ấn tuyến giáp không đau. Chị đang ăn kiêng giảm cân và lúng túng khi được hỏi về thuốc. TRAb âm tính, không có thai. Nguyên nhân khả dĩ nhất?
+?E2.4 CD
+Bệnh nhân nữ, 25 tuổi, là điều dưỡng, đến khám vì sụt cân và hồi hộp.
+Bệnh sử: Sụt cân, hồi hộp 2 tháng. Đang ăn kiêng giảm cân, lúng túng khi được hỏi về thuốc.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 126/64 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Run tay mịn, không lồi mắt, tuyến giáp không to, ấn không đau.
+Xét nghiệm cận lâm sàng:
+TSH < 0,01 mIU/L; FT4 cao; TRAb âm tính.
+Độ tập trung iod 1%; VS bình thường; thyroglobulin rất thấp.
+hCG âm tính.
+? Nguyên nhân phù hợp nhất là gì?
 + Tự uống levothyroxine :: Hormone từ ngoài làm tuyến ngưng hoạt động nên thyroglobulin thấp.
 - Viêm giáp thầm lặng :: Thyroglobulin tăng do phá hủy tuyến.
 - Bệnh Basedow giai đoạn sớm :: Tập trung iod phải tăng.
 - U tuyến yên tiết TSH :: TSH phải bình thường hoặc cao.
 ! Iod thấp: thyroglobulin cao là viêm, thấp là uống từ ngoài.
-?E3.4
-Nam 54 tuổi, hút thuốc, Basedow tái phát sau 18 tháng methimazole. Lồi mắt đang tiến triển, nhìn đôi, kết mạc đỏ. TSH < 0,01 mIU/L, FT4 tăng gấp 2, TRAb rất cao. Mạch 98, HA 134/70, độ lồi 23 mm hai mắt, phù mi, thị lực còn tốt, bướu lan tỏa không chèn ép. Lựa chọn nào nên TRÁNH vì làm nặng bệnh mắt?
+?E3.4 TH
+Bệnh nhân nam, 54 tuổi, đến khám vì cường giáp tái phát và nhìn đôi.
+Bệnh sử: Mắt lồi tăng dần 3 tháng, nhìn đôi, đỏ mắt.
+Tiền sử: Bệnh Basedow, tái phát sau 18 tháng methimazole. Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 134/70 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Độ lồi 23 mm hai mắt, phù mi, kết mạc đỏ, thị lực còn tốt. Bướu lan tỏa, không chèn ép.
+Xét nghiệm cận lâm sàng:
+TSH < 0,01 mIU/L; FT4 tăng gấp 2; TRAb rất cao.
+? Lựa chọn nào cần tránh vì có thể làm nặng bệnh mắt?
 + Iod phóng xạ :: Làm bùng phát bệnh mắt Basedow, nhất là người hút thuốc và bệnh đang hoạt động.
 - Tiếp tục methimazole liều thấp :: An toàn cho mắt, là một lựa chọn khi tái phát.
 - Cắt toàn bộ tuyến giáp :: Không làm nặng bệnh mắt.
 - Cai thuốc lá :: Cải thiện bệnh mắt rõ rệt.
 ! Mắt Basedow hoạt động: đừng xạ, và phải bỏ thuốc lá.
-?E4.5
-Nữ 74 tuổi, mệt, sụt 5 kg, rung nhĩ mới, suy tim nhẹ, không run, không lồi mắt. Bướu nhiều nhân. TSH 0,03, FT4 cao. Hai tuần trước chụp CT có cản quang. Xạ hình: nhiều ổ tăng bắt giữ. Kết luận và điều trị lâu dài hợp lý?
+?E4.5 TH
+Bệnh nhân nữ, 74 tuổi, nhập viện vì mệt và hồi hộp.
+Bệnh sử: Mệt, sụt 5 kg, khó thở khi gắng sức. 2 tuần trước chụp CT có cản quang.
+Tiền sử: Bướu cổ nhiều năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 126/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời), nhịp không đều. Bướu giáp nhiều nhân, không run, không lồi mắt, phù nhẹ mắt cá.
+Xét nghiệm cận lâm sàng:
+ECG: rung nhĩ.
+TSH 0,03 mIU/L; FT4 cao.
+Xạ hình tuyến giáp: nhiều ổ tăng bắt giữ.
+? Chẩn đoán và điều trị lâu dài phù hợp nhất là gì?
 + Bướu đa nhân độc; iod phóng xạ hoặc phẫu thuật :: Bướu đa nhân tự chủ hiếm khi lui bệnh bằng thuốc; iod cản quang có thể khởi phát cường giáp. Đưa về bình giáp trước khi can thiệp.
 - Basedow; methimazole 12–18 tháng rồi ngưng thuốc :: Không có dấu Basedow; thuốc không đem lại lui bệnh trong bướu đa nhân độc.
 - Viêm giáp bán cấp; ibuprofen :: Không đau, xạ hình tăng bắt giữ.
@@ -161,64 +228,130 @@ Nữ 74 tuổi, mệt, sụt 5 kg, rung nhĩ mới, suy tim nhẹ, không run, k
 - Bướu giáp đơn thuần không triệu chứng: theo dõi.
 !! Bẫy thi: levothyroxine "không tác dụng" thường do uống chung với sắt, canxi, PPI, hoặc uống không đều. Hỏi cách uống trước khi tăng liều.
 == Q
-?P3
-Nữ 45 tuổi, mệt, sợ lạnh, tăng 5 kg, táo bón, da khô 6 tháng. Mạch 56, phản xạ gân gót giãn chậm. TSH 38 mIU/L, FT4 thấp, anti-TPO dương tính. ECG bình thường. 60 kg. Chị rong kinh, giọng khàn. HA 138/92, tuyến giáp to nhẹ, chắc, không đau; LDL 176 mg/dL. Không bệnh tim, không có thai. Điều trị khởi đầu?
+?P3 TH
+Bệnh nhân nữ, 45 tuổi, đến khám vì mệt, sợ lạnh.
+Bệnh sử: 6 tháng nay mệt, sợ lạnh, tăng 5 kg, táo bón, rong kinh.
+Tiền sử: Không bệnh tim, không có thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 56 lần/phút, huyết áp 138/92 mmHg, nhiệt độ 36,2 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời). Cân nặng 60 kg. Da khô, giọng khàn, phản xạ gân gót giãn chậm. Tuyến giáp to nhẹ, chắc, không đau.
+Xét nghiệm cận lâm sàng:
+TSH 38 mIU/L; FT4 thấp; anti-TPO dương tính.
+LDL-C 176 mg/dL.
+ECG bình thường.
+? Điều trị khởi đầu phù hợp nhất là gì?
 + Levothyroxine 100 µg/ngày, TSH lại sau 6 tuần :: Suy giáp nguyên phát rõ, trẻ, không bệnh tim: 1,6 µg/kg là liều thay thế đầy đủ.
 - Levothyroxine 12,5 µg/ngày, TSH lại sau 1 tuần :: Quá thấp và kiểm tra quá sớm; TSH cần khoảng 6 tuần ổn định.
 - Liothyronine (T3) 3 lần/ngày :: Dao động nồng độ, không phải điều trị chuẩn.
 - Chưa điều trị, theo dõi TSH và FT4 sau 6 tháng :: Đã suy giáp rõ, phải điều trị.
 ! T4 có thời gian bán hủy 7 ngày: đợi 6 tuần rồi mới chỉnh liều.
-?P4
-Nữ 78 tuổi, nhồi máu cơ tim cũ, còn đau ngực khi gắng sức. TSH 46, FT4 thấp. 58 kg. Bà táo bón, phù mi, mạch 54, HA 146/84. Đang dùng aspirin, atorvastatin, bisoprolol. ECG: sóng Q thành dưới; EF 50%, cortisol sáng bình thường. Cách khởi trị an toàn nhất?
+?P4 TH
+Bệnh nhân nữ, 78 tuổi, đến khám vì mệt, táo bón.
+Bệnh sử: Mệt, táo bón 4 tháng, còn đau ngực khi gắng sức.
+Tiền sử: Nhồi máu cơ tim cũ, đang dùng aspirin, atorvastatin, bisoprolol.
+Khám: Tỉnh, tiếp xúc tốt, mạch 54 lần/phút, huyết áp 146/84 mmHg, nhiệt độ 36,1 độ C, nhịp thở 14 lần/phút, SpO2 97% (khí trời). Cân nặng 58 kg. Phù mi, da khô.
+Xét nghiệm cận lâm sàng:
+TSH 46 mIU/L; FT4 thấp; cortisol sáng bình thường.
+ECG: sóng Q thành dưới.
+Siêu âm tim: EF 50%.
+? Cách khởi trị phù hợp nhất là gì?
 + Levothyroxine 12,5–25 µg/ngày, tăng dần :: Thay đủ liều ngay làm tăng nhu cầu oxy cơ tim, gây nhồi máu, loạn nhịp.
 - Levothyroxine 100 µg/ngày ngay từ đầu :: Phù hợp với người trẻ không bệnh tim.
 - Không điều trị vì tuổi cao :: Suy giáp rõ luôn cần điều trị.
 - T3 tĩnh mạch :: Nguy hiểm ở bệnh mạch vành.
 ! Người già, tim yếu: "bắt đầu thấp, đi chậm".
-?P5
-Nữ 82 tuổi, được đưa vào mùa lạnh vì lơ mơ. 33,8°C, mạch 42, HA 86/54, thở 8 lần/phút, da khô, sẹo cổ ngang. Na 118, PaCO2 68. X-quang: đông đặc đáy phải. TSH 92, FT4 không đo được. Sau hỗ trợ hô hấp, bộ xử trí nào đúng?
+?P5 PH 113
+Bệnh nhân nữ, 82 tuổi, được đưa vào khoa Cấp cứu vì lơ mơ trong mùa lạnh.
+Bệnh sử: Ho đàm 4 ngày, ăn kém, ngủ nhiều dần rồi lơ mơ.
+Tiền sử: Từng mổ vùng cổ, không rõ đang dùng thuốc gì.
+Khám: Lơ mơ, mạch 42 lần/phút, huyết áp 86/54 mmHg, nhiệt độ 33,8 độ C, nhịp thở 8 lần/phút, SpO2 84% (khí trời). Da khô, sẹo cổ ngang, ran nổ đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+TSH 92 mIU/L; FT4 không đo được.
+Na 118 mmol/L; PaCO2 68 mmHg.
+X quang ngực: đông đặc đáy phải.
+? Sau khi hỗ trợ hô hấp, bộ xử trí phù hợp nhất là gì?
 + Hydrocortisone, levothyroxine tĩnh mạch, ủ ấm thụ động :: Hôn mê phù niêm do viêm phổi; corticoid trước vì có thể kèm suy thượng thận. Kèm kháng sinh khi nghi nhiễm trùng thúc đẩy.
 - Levothyroxine uống 50 µg và ủ ấm nhanh bằng chăn điện :: Hấp thu kém; ủ ấm chủ động gây giãn mạch, tụt huyết áp.
 - Truyền NaCl 3% nhanh đến Na 135 :: Tăng Na quá nhanh gây hủy myelin.
 - Levothyroxine tĩnh mạch liều cao, không corticoid :: Có thể gây cơn suy thượng thận cấp.
 ! Suy giáp nặng cấp cứu: cortisol đi trước T4.
-?P5
-Nữ 39 tuổi, khối cổ sờ thấy 2 tháng, không triệu chứng. Không khàn tiếng, không nuốt vướng, chưa từng xạ trị vùng cổ; dì ruột bị ung thư tuyến giáp. HA 118/74, mạch 72. Nhân thùy phải 1,8 cm, cứng. TSH 2,1. Siêu âm: giảm âm, vi vôi hóa, bờ không đều, cao hơn rộng; hạch cổ phải 1,2 cm mất rốn. Bước tiếp theo?
+?P5 CL 96
+Bệnh nhân nữ, 39 tuổi, đến khám vì khối ở cổ.
+Bệnh sử: Tự sờ thấy khối ở cổ 2 tháng, không khàn tiếng, không nuốt vướng.
+Tiền sử: Dì ruột bị ung thư tuyến giáp. Chưa từng xạ trị vùng cổ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Nhân thùy phải tuyến giáp 1,8 cm, cứng.
+Xét nghiệm cận lâm sàng:
+TSH 2,1 mIU/L.
+Siêu âm: nhân giảm âm, vi vôi hóa, bờ không đều, cao hơn rộng; hạch cổ phải 1,2 cm mất rốn.
+? Bước tiếp theo phù hợp nhất là gì?
 + FNA nhân giáp và hạch dưới siêu âm :: TSH bình thường, siêu âm nghi ngờ cao: cần tế bào học trước khi quyết định mổ.
 - Xạ hình tuyến giáp với iod-123 :: Chỉ làm khi TSH thấp.
 - Levothyroxine ức chế, siêu âm lại 1 năm :: Không loại trừ ung thư, chậm chẩn đoán.
 - Theo dõi vì 95% nhân lành tính :: Tỷ lệ chung không áp dụng khi có dấu ác tính.
 ! TSH quyết định hướng đi: thấp thì xạ hình, còn lại thì kim.
-?P4
-Nữ 30 tuổi, suy giáp ổn định với levothyroxine 100 µg, TSH 1,8. Chị bị viêm giáp Hashimoto, uống thuốc đều mỗi sáng lúc đói. Mạch 72, HA 110/68, không mệt; con đầu 4 tuổi khỏe mạnh. Vừa biết có thai 5 tuần. Hành động phù hợp nhất?
+?P4 TH
+Thai phụ 30 tuổi, PARA 1001, thai 5 tuần, đến khám vì vừa biết có thai.
+Bệnh sử: Không mệt, không nghén nhiều.
+Tiền sử: Viêm giáp Hashimoto, suy giáp ổn định với levothyroxine 100 µg uống mỗi sáng lúc đói. Con đầu 4 tuổi khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 110/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tuyến giáp to nhẹ.
+Xét nghiệm cận lâm sàng:
+TSH tháng trước: 1,8 mIU/L.
+? Xử trí phù hợp nhất là gì?
 + Tăng liều khoảng 25–50% ngay, TSH mỗi 4 tuần :: Nhu cầu T4 tăng sớm do estrogen làm tăng TBG và hCG; suy giáp ảnh hưởng phát triển thần kinh thai.
 - Giữ nguyên, kiểm tra TSH ở 3 tháng cuối :: Thai cần T4 mẹ nhất trong 3 tháng đầu.
 - Ngưng thuốc vì sợ ảnh hưởng thai :: Tăng sẩy thai, sinh non.
 - Đổi sang methimazole :: Là thuốc điều trị cường giáp.
 ! Thai + suy giáp: tăng ngay, đừng chờ xét nghiệm.
-?E1.3T
-Bệnh nhân suy giáp trung ương cần được bù hormone nào TRƯỚC levothyroxine?
+?E1.3 TH
+Bệnh nhân nam, 49 tuổi, đến khám 3 tháng sau mổ u tuyến yên.
+Bệnh sử: Mệt, sợ lạnh, chóng mặt khi đứng, sụt 3 kg, giảm ham muốn.
+Tiền sử: Mổ u tuyến yên không chế tiết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 60 lần/phút, huyết áp 96/60 mmHg, nhiệt độ 36,1 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Da nhợt, lông thưa, phản xạ gân gót chậm.
+Xét nghiệm cận lâm sàng:
+TSH 0,9 mIU/L; FT4 thấp; cortisol 8 giờ 3 µg/dL; testosterone thấp.
+Na 131 mmol/L; K 4,2 mmol/L.
+? Hormone nào cần được bù trước levothyroxine là phù hợp nhất?
 + Cortisol :: T4 làm tăng chuyển hóa cortisol, có thể gây cơn suy thượng thận cấp nếu thiếu.
 - Estrogen :: Không cấp cứu, bù sau.
 - Hormone tăng trưởng :: Bù sau cùng.
 - Vasopressin :: Chỉ khi có đái tháo nhạt, không liên quan thứ tự này.
 ! Tuyến yên suy: Cortisol trước, T4 sau.
-?E2.4
-Nữ 50 tuổi, levothyroxine 125 µg/ngày, TSH tăng từ 2,0 lên 14 trong 4 tháng dù "uống đều". Bà mệt lại, táo bón, tăng 2 kg, mạch 60. Không tiêu chảy, không đổi nhãn thuốc, cân nặng 62 kg. Hb 10,8 g/dL, ferritin 9 ng/mL, anti-tTG âm tính. Mới dùng thêm viên sắt và canxi cùng lúc buổi sáng. Bước đúng?
+?E2.4 TH
+Bệnh nhân nữ, 50 tuổi, tái khám vì mệt lại dù uống thuốc đều.
+Bệnh sử: Mệt, táo bón, tăng 2 kg. Gần đây dùng thêm viên sắt và canxi, uống cùng lúc với thuốc giáp buổi sáng. Không tiêu chảy, không đổi nhãn thuốc.
+Tiền sử: Suy giáp, levothyroxine 125 µg/ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 60 lần/phút, huyết áp 126/80 mmHg, nhiệt độ 36,4 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Cân nặng 62 kg. Da khô nhẹ.
+Xét nghiệm cận lâm sàng:
+TSH tăng từ 2,0 lên 14 mIU/L trong 4 tháng.
+Hb 10,8 g/dL; ferritin 9 ng/mL; anti-tTG âm tính.
+? Xử trí phù hợp nhất là gì?
 + Uống cách sắt và canxi ít nhất 4 giờ :: Sắt và canxi tạo phức làm giảm hấp thu. Thử TSH lại sau 6 tuần.
 - Tăng ngay levothyroxine lên 200 µg/ngày :: Dễ quá liều khi tách thuốc.
 - Đổi sang T3 đơn thuần :: Không cần.
 - MRI tuyến yên :: TSH cao là do tuyến giáp, không phải tuyến yên.
 ! Hỏi "chị uống thuốc lúc nào, cùng với gì?".
-?E3.4
-Nữ 71 tuổi, khám định kỳ, không triệu chứng. TSH 5,8, FT4 bình thường, đo lại sau 3 tháng TSH 6,1. Không bướu. Không bệnh tim mạch, HA 134/78, mạch 70, LDL 118 mg/dL. Anti-TPO âm tính, không dùng amiodarone hay lithium. Xử trí phù hợp?
+?E3.4 PH
+Bệnh nhân nữ, 71 tuổi, khám sức khỏe định kỳ.
+Bệnh sử: Không triệu chứng, không mệt, không táo bón.
+Tiền sử: Không bệnh tim mạch. Không dùng amiodarone hay lithium.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 134/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Không bướu giáp.
+Xét nghiệm cận lâm sàng:
+TSH 5,8 mIU/L, đo lại sau 3 tháng 6,1 mIU/L; FT4 bình thường; anti-TPO âm tính.
+LDL-C 118 mg/dL.
+? Xử trí phù hợp nhất là gì?
 + Theo dõi TSH, chưa điều trị :: Lớn tuổi, TSH < 7, không triệu chứng: điều trị không có lợi, tăng nguy cơ rung nhĩ, loãng xương.
 - Levothyroxine 100 µg/ngày lâu dài :: Quá liều ở người già.
 - FNA tuyến giáp :: Không có nhân.
 - Iod phóng xạ :: Gây suy giáp nặng thêm.
 ! TSH tăng nhẹ theo tuổi, đừng chữa con số.
-?E4.4
-Nữ 50 tuổi, bướu giáp 15 năm, gần đây khó thở khi nằm, nuốt nghẹn. TSH 2,6. MRI: tuyến giáp to đẩy lệch khí quản. Bà giơ hai tay lên đầu thì mặt đỏ bừng, có tiếng rít nhẹ khi gắng sức, không khàn tiếng. SpO2 97%, FT4 bình thường. FNA lành tính. Điều trị phù hợp nhất?
+?E4.4 CT 96
+Bệnh nhân nữ, 50 tuổi, đến khám vì khó thở khi nằm và nuốt nghẹn.
+Bệnh sử: Vài tháng nay khó thở khi nằm, nuốt nghẹn, có tiếng rít nhẹ khi gắng sức. Không khàn tiếng.
+Tiền sử: Bướu giáp 15 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Bướu giáp to hai thùy; khi giơ hai tay lên đầu, mặt đỏ bừng.
+Xét nghiệm cận lâm sàng:
+TSH 2,6 mIU/L; FT4 bình thường.
+FNA: lành tính.
+MRI: tuyến giáp to, đẩy lệch khí quản.
+? Điều trị phù hợp nhất là gì?
 + Phẫu thuật cắt tuyến giáp :: Bướu giáp đơn thuần lớn gây chèn ép là chỉ định mổ.
 - Levothyroxine liều ức chế TSH :: Bướu lớn lâu năm không đáp ứng, nguy cơ cường giáp.
 - Iod phóng xạ :: Tác dụng chậm nhiều tháng, có thể sưng thêm lúc đầu.
@@ -312,71 +445,140 @@ Nữ 50 tuổi, bướu giáp 15 năm, gần đây khó thở khi nằm, nuốt 
 - Đường huyết đói cao mà đêm bình thường → đo 3 giờ sáng (Somogyi hay hiện tượng bình minh).
 !! Bẫy thi: người mới dùng SGLT2i nôn, mệt, toan máu mà đường huyết 180: vẫn là nhiễm toan ceton.
 == Q
-?P3
-Nam 52 tuổi, BMI 28, không triệu chứng. Đường huyết đói 131 mg/dL, HbA1c 6,7% cùng ngày. eGFR 88, không bệnh tim. Cha ông bị đái tháo đường. HA 136/86, LDL 124 mg/dL, men gan bình thường, vòng bụng 98 cm, da gáy sạm dày, không sụt cân, ceton niệu âm tính. Kết luận và khởi trị?
+?P3 TH
+Bệnh nhân nam, 52 tuổi, khám sức khỏe định kỳ.
+Bệnh sử: Không khát, không tiểu nhiều, không sụt cân.
+Tiền sử: Cha bị đái tháo đường. Không bệnh tim.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 136/86 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 28 kg/m2, vòng bụng 98 cm, da gáy sạm dày.
+Xét nghiệm cận lâm sàng:
+Đường huyết đói 131 mg/dL; HbA1c 6,7% (cùng ngày); ceton niệu âm tính.
+LDL-C 124 mg/dL; eGFR 88 mL/phút/1,73 m2; men gan bình thường.
+? Kết luận và điều trị khởi đầu phù hợp nhất là gì?
 + Típ 2; metformin và thay đổi lối sống :: Hai xét nghiệm khác nhau cùng vượt ngưỡng trong một lần là đủ xác nhận.
 - Tiền đái tháo đường; chỉ ăn kiêng :: Cả hai chỉ số đã qua ngưỡng đái tháo đường.
 - Chưa đủ tiêu chuẩn, đo lại glucose đói sau 1 năm :: Hai xét nghiệm đồng thuận đã đủ.
 - Đái tháo đường típ 1; insulin nền-trước ăn :: Không dị hóa, thừa cân, khởi phát từ từ.
 ! Hai xét nghiệm khác loại cùng dương tính = xác nhận.
-?P4
-Nữ 67 tuổi, đái tháo đường típ 2, HFrEF EF 35%, albumin niệu 380 mg/g, eGFR 48. HbA1c 7,1% với metformin 1 g × 2. NYHA II, HA 124/72, BMI 29, phù nhẹ mắt cá, K 4,6 mmol/L. Bà đang dùng sacubitril-valsartan, bisoprolol, spironolactone; chưa từng hạ đường huyết hay nhiễm trùng tiểu. Thuốc thêm có lợi nhất?
+?P4 TH
+Bệnh nhân nữ, 67 tuổi, tái khám đái tháo đường.
+Bệnh sử: Khó thở nhẹ khi gắng sức (NYHA II). Chưa từng hạ đường huyết hay nhiễm trùng tiểu.
+Tiền sử: Đái tháo đường típ 2 dùng metformin 1 g × 2. Suy tim dùng sacubitril-valsartan, bisoprolol, spironolactone.
+Khám: Tỉnh, tiếp xúc tốt, mạch 68 lần/phút, huyết áp 124/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). BMI 29 kg/m2. Phù nhẹ mắt cá.
+Xét nghiệm cận lâm sàng:
+HbA1c 7,1%; albumin niệu 380 mg/g; eGFR 48 mL/phút/1,73 m2; K 4,6 mmol/L.
+Siêu âm tim: EF 35%.
+? Thuốc cần thêm phù hợp nhất là gì?
 + Empagliflozin :: Giảm nhập viện suy tim và làm chậm bệnh thận, độc lập với HbA1c; hiệu quả hạ đường giảm khi eGFR thấp nhưng lợi ích tim thận còn.
 - Pioglitazone :: Giữ nước, chống chỉ định suy tim.
 - Glimepiride :: Hạ đường huyết, không lợi tim thận.
 - Không thêm vì HbA1c gần đạt :: Bỏ lỡ lợi ích tim thận của SGLT2i.
 ! Suy tim hoặc albumin niệu: SGLT2i bất kể HbA1c.
-?P5
-Nữ 48 tuổi, đái tháo đường 6 năm, dùng metformin và empagliflozin. Sau mổ nha khoa ăn ít 2 ngày, nôn, đau bụng, thở sâu. Đường huyết 194 mg/dL, pH 7,19, HCO3 9, anion gap 24, creatinine 1,3, lactate 1,6. Mạch 116, HA 102/64, da khô, hơi thở mùi trái cây, bụng mềm. Beta-hydroxybutyrate 5,8 mmol/L. Chẩn đoán và hướng xử trí?
+?P5 PH
+Bệnh nhân nữ, 48 tuổi, nhập khoa Cấp cứu vì nôn và đau bụng.
+Bệnh sử: Sau mổ nha khoa ăn ít 2 ngày, nay nôn, đau bụng, thở sâu.
+Tiền sử: Đái tháo đường 6 năm, dùng metformin và empagliflozin.
+Khám: Tỉnh, mệt, mạch 116 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 37 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Da khô, hơi thở mùi trái cây, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Đường huyết 194 mg/dL; beta-hydroxybutyrate 5,8 mmol/L.
+pH 7,19; HCO3 9 mmol/L; khoảng trống anion 24; lactate 1,6 mmol/L.
+Creatinine 1,3 mg/dL.
+? Chẩn đoán và hướng xử trí phù hợp nhất là gì?
 + Nhiễm toan ceton; ngưng empagliflozin, insulin và glucose truyền :: SGLT2i thải đường qua niệu nên che lấp; đo β-hydroxybutyrate; phải có glucose để tiếp tục insulin. Đây là thể đường huyết gần bình thường.
 - Toan lactic do metformin; ngưng metformin và lọc máu cấp cứu :: Lactate bình thường.
 - Ngộ độc rượu ethylene glycol; fomepizole và theo dõi :: Bệnh cảnh và thuốc đang dùng gợi ý ceton hơn.
 - Viêm dạ dày; cho về với thuốc chống nôn :: Bỏ sót toan chuyển hóa nặng.
 ! SGLT2i + anion gap cao: đo ceton dù đường huyết "đẹp".
-?P5
-Nữ 81 tuổi, đái tháo đường 20 năm, sa sút trí tuệ nhẹ, sống một mình, eGFR 34. Đang glimepiride 4 mg và metformin 1 g × 2, HbA1c 6,1%. Bà nặng 46 kg, ăn thất thường, HA 128/70. Con gái chỉ ghé thăm mỗi cuối tuần. Tháng này 2 lần ngã, lần sau đường huyết 48. Điều chỉnh tốt nhất?
+?P5 TH 101
+Bệnh nhân nữ, 81 tuổi, đến khám sau khi té ngã.
+Bệnh sử: Tháng này ngã 2 lần, lần sau đo đường huyết 48 mg/dL. Ăn thất thường, sống một mình, con gái chỉ ghé thăm cuối tuần.
+Tiền sử: Đái tháo đường 20 năm, sa sút trí tuệ nhẹ. Đang dùng glimepiride 4 mg và metformin 1 g × 2.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Cân nặng 46 kg. Bầm nhẹ hông phải, không hạn chế vận động.
+Xét nghiệm cận lâm sàng:
+HbA1c 6,1%; eGFR 34 mL/phút/1,73 m2.
+? Điều chỉnh thuốc phù hợp nhất là gì?
 + Ngưng glimepiride, giảm metformin :: Quá điều trị ở người già yếu; hạ đường huyết nguy hiểm hơn đường huyết cao vừa. Metformin tối đa 1 g/ngày, nới đích HbA1c < 8%.
 - Thêm insulin nền để kiểm soát chặt hơn :: Tăng hạ đường huyết.
 - Giữ thuốc vì HbA1c tốt :: HbA1c 6,1% đạt được nhờ hạ đường huyết.
 - Đổi glimepiride sang glibenclamide :: Hạ đường huyết kéo dài hơn, tệ nhất ở suy thận.
 ! HbA1c 6,1% ở cụ già đang dùng sulfonylurea là dấu báo động, không phải thành tích.
-?P4
-Nam 58 tuổi, đái tháo đường 10 năm, hai bàn chân bỏng rát về đêm, monofilament mất cảm giác. HA 142/86, trầm cảm nhẹ, không tăng nhãn áp, eGFR 76. Đau 7/10, mất ngủ, mạch mu chân rõ, không loét. Men gan và vitamin B12 bình thường, không uống rượu; HbA1c 7,6% với metformin và gliclazide. Thuốc giảm đau phù hợp nhất?
+?P4 TH 17
+Bệnh nhân nam, 58 tuổi, đến khám vì bỏng rát hai bàn chân.
+Bệnh sử: Bỏng rát về đêm, đau 7/10, mất ngủ 3 tháng nay.
+Tiền sử: Đái tháo đường 10 năm, dùng metformin và gliclazide. Trầm cảm nhẹ. Không tăng nhãn áp, không uống rượu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 142/86 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mất cảm giác với monofilament hai bàn chân, mạch mu chân rõ, không loét.
+Xét nghiệm cận lâm sàng:
+HbA1c 7,6%; eGFR 76 mL/phút/1,73 m2; men gan và vitamin B12 bình thường.
+? Thuốc giảm đau phù hợp nhất là gì?
 + Duloxetine :: Hiệu quả cho đau thần kinh đái tháo đường và có lợi cho trầm cảm đi kèm.
 - Tramadol dài ngày :: Hàng cuối, nguy cơ lệ thuộc và hội chứng serotonin.
 - Ibuprofen :: Không hiệu quả với đau thần kinh, hại thận, tăng huyết áp.
 - Amitriptyline liều 150 mg :: Kháng cholinergic, loạn nhịp ở liều cao.
 ! Chọn thuốc đau thần kinh theo bệnh kèm: trầm cảm → duloxetine; mất ngủ → pregabalin/gabapentin.
-?E1.3T
-Xét nghiệm nào KHÔNG đáng tin để chẩn đoán đái tháo đường ở người thalassemia?
+?E1.3 CL
+Bệnh nhân nữ, 30 tuổi, đến khám vì khát và tiểu nhiều nhẹ.
+Bệnh sử: 2 tháng nay hay khát, tiểu đêm 2 lần, không sụt cân.
+Tiền sử: Thalassemia thể trung gian, thỉnh thoảng truyền máu. Mẹ bị đái tháo đường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 25 kg/m2. Niêm nhạt, lách to.
+Xét nghiệm cận lâm sàng:
+HbA1c 5,1%.
+Hb 8,8 g/dL; hồng cầu lưới tăng.
+? Xét nghiệm nào không nên dựa vào để loại trừ đái tháo đường ở bệnh nhân này?
 + HbA1c :: Đời sống hồng cầu và loại hemoglobin thay đổi làm HbA1c sai lệch.
 - Đường huyết đói :: Không bị ảnh hưởng.
 - Nghiệm pháp dung nạp 75 g glucose :: Không bị ảnh hưởng.
 - Đường huyết bất kỳ kèm triệu chứng :: Không bị ảnh hưởng.
 ! Hồng cầu bất thường: dùng đường huyết thay HbA1c.
-?E2.4
-Nam 45 tuổi, sụt 7 kg, tiểu nhiều, khát 1 tháng. Đường huyết 386, HbA1c 12,4%, ceton niệu 1+. BMI 26, pH bình thường. Ông mờ mắt, không đau bụng, không nôn. HA 124/78, mạch 88, da hơi khô. HCO3 23 mmol/L, creatinine 0,9 mg/dL, kháng thể GAD âm tính. Khởi trị phù hợp nhất?
+?E2.4 TH
+Bệnh nhân nam, 45 tuổi, đến khám vì khát và sụt cân.
+Bệnh sử: 1 tháng nay sụt 7 kg, tiểu nhiều, khát, mờ mắt. Không đau bụng, không nôn.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 26 kg/m2. Da hơi khô.
+Xét nghiệm cận lâm sàng:
+Đường huyết 386 mg/dL; HbA1c 12,4%; ceton niệu 1+; pH bình thường; HCO3 23 mmol/L.
+Creatinine 0,9 mg/dL; kháng thể GAD âm tính.
+? Điều trị khởi đầu phù hợp nhất là gì?
 + Insulin nền và metformin :: HbA1c > 10%, triệu chứng dị hóa: cần insulin sớm, có thể giảm dần khi hồi phục.
 - Metformin đơn trị :: Không đủ khi có dị hóa.
 - Gliclazide đơn trị :: Tế bào β đang "kiệt sức" do nhiễm độc đường.
 - Chỉ ăn kiêng 3 tháng :: Nguy hiểm.
 ! Sụt cân + ceton + HbA1c rất cao: insulin trước.
-?E3.4
-Nam 60 tuổi, đái tháo đường, nhồi máu cơ tim 2 năm trước, BMI 33, eGFR 80, EF 60%. HbA1c 8,2% với metformin. HA 130/78, LDL 62 mg/dL, albumin niệu âm tính, đáy mắt bình thường. Không tiền sử viêm tụy hay ung thư giáp thể tủy. Thêm thuốc nào giảm biến cố tim mạch và cân nặng nhiều nhất?
+?E3.4 TH
+Bệnh nhân nam, 60 tuổi, tái khám đái tháo đường, mong giảm cân.
+Bệnh sử: Không đau ngực, không khó thở.
+Tiền sử: Đái tháo đường típ 2 dùng metformin. Nhồi máu cơ tim 2 năm trước. Không tiền sử viêm tụy hay ung thư giáp thể tủy.
+Khám: Tỉnh, tiếp xúc tốt, mạch 68 lần/phút, huyết áp 130/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 33 kg/m2.
+Xét nghiệm cận lâm sàng:
+HbA1c 8,2%; LDL-C 62 mg/dL; albumin niệu âm tính; eGFR 80 mL/phút/1,73 m2.
+Siêu âm tim: EF 60%.
+Đáy mắt bình thường.
+? Thuốc cần thêm phù hợp nhất để giảm cả biến cố tim mạch và cân nặng là gì?
 + Semaglutide :: GLP-1 RA giảm biến cố tim mạch lớn (SUSTAIN-6), giảm cân rõ.
 - Sitagliptin :: Trung tính tim mạch, không giảm cân.
 - Glimepiride :: Tăng cân, hạ đường huyết.
 - Insulin glargine :: Trung tính tim mạch, tăng cân.
 ! Xơ vữa + béo phì: GLP-1 RA.
-?E4.4
-Nữ 56 tuổi, đái tháo đường típ 2 mới chẩn đoán hôm nay. Bệnh phát hiện tình cờ khi khám sức khỏe: HbA1c 7,4%, đường huyết đói 148 mg/dL. HA 138/84, creatinine 0,8 mg/dL, nhìn rõ, không tê chân. Cần khám mắt và xét nghiệm albumin niệu khi nào?
+?E4.4 PB
+Bệnh nhân nữ, 56 tuổi, được chẩn đoán đái tháo đường hôm nay.
+Bệnh sử: Phát hiện tình cờ khi khám sức khỏe, nhìn rõ, không tê chân.
+Tiền sử: Tăng huyết áp nhẹ, không dùng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 138/84 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Cảm giác bàn chân bình thường.
+Xét nghiệm cận lâm sàng:
+HbA1c 7,4%; đường huyết đói 148 mg/dL; creatinine 0,8 mg/dL.
+? Thời điểm khám đáy mắt và xét nghiệm albumin niệu phù hợp nhất là khi nào?
 + Ngay bây giờ, rồi hằng năm :: Típ 2 thường đã mắc nhiều năm trước khi chẩn đoán nên biến chứng có thể có sẵn.
 - Sau 5 năm kể từ khi chẩn đoán :: Áp dụng cho típ 1.
 - Khi thị lực giảm :: Bệnh võng mạc giai đoạn đầu không triệu chứng.
 - Khi HbA1c > 9% :: Không phụ thuộc HbA1c.
 ! Típ 2: ngay. Típ 1: sau 5 năm.
-?E2.5
-Nam 63 tuổi, đái tháo đường, đang insulin glargine 40 đơn vị tối. Đường huyết đói 210–240 mỗi sáng, mồ hôi trộm, ác mộng. Vợ kể ông hay vật vã, áo ướt đẫm lúc nửa đêm. Ông ăn tối đủ bữa, không uống rượu, nặng 64 kg, HbA1c 8,1%, creatinine 1,0 mg/dL. 3 giờ sáng: 58 mg/dL. Điều chỉnh đúng?
+?E2.5 TH
+Bệnh nhân nam, 63 tuổi, tái khám vì đường huyết sáng cao.
+Bệnh sử: Đường huyết đói 210–240 mg/dL mỗi sáng. Đổ mồ hôi trộm, ác mộng; vợ kể hay vật vã, áo ướt đẫm lúc nửa đêm. Ăn tối đủ bữa, không uống rượu.
+Tiền sử: Đái tháo đường, đang dùng insulin glargine 40 đơn vị buổi tối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 130/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Cân nặng 64 kg.
+Xét nghiệm cận lâm sàng:
+HbA1c 8,1%; creatinine 1,0 mg/dL.
+Đường huyết lúc 3 giờ sáng: 58 mg/dL.
+? Điều chỉnh phù hợp nhất là gì?
 + Giảm liều glargine tối :: Hiệu ứng Somogyi: hạ đường huyết đêm gây tăng hormone đối kháng, tăng đường huyết sáng.
 - Tăng glargine lên 48 đơn vị :: Làm hạ đường huyết đêm nặng hơn.
 - Thêm insulin nhanh trước ăn sáng :: Không giải quyết nguyên nhân.

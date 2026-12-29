@@ -54,71 +54,148 @@
 - Hiệu chỉnh AG theo albumin: +2,5 cho mỗi g/dL giảm.
 !! Bẫy thi: bệnh nhân DKA nôn nhiều có thể có pH gần bình thường vì kiềm chuyển hóa che toan. Luôn tính AG.
 == Q
-?P3
-Nam 34 tuổi, đái tháo đường típ 1, nôn, thở nhanh sâu. Anh khát và tiểu nhiều 3 ngày, bỏ tiêm insulin vì chán ăn. Mạch 122, HA 104/66, nhịp thở 30, da khô, hơi thở mùi trái cây. Glucose 468 mg/dL, ceton máu 5,6 mmol/L. pH 7,18; PaCO2 22 mmHg; HCO3 8 mEq/L; Na 134; Cl 98; K 5,2. Phân tích nào đúng?
+?P3 CL 94
+Bệnh nhân nam, 34 tuổi, nhập khoa Cấp cứu vì nôn và thở nhanh sâu.
+Bệnh sử: 3 ngày nay khát và tiểu nhiều, bỏ tiêm insulin vì chán ăn. Hôm nay nôn nhiều lần, thở nhanh.
+Tiền sử: Đái tháo đường típ 1.
+Khám: Tỉnh, mệt, mạch 122 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 37 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Da khô, hơi thở mùi trái cây, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Glucose 468 mg/dL; ceton máu 5,6 mmol/L.
+Khí máu động mạch: pH 7,18; PaCO2 22 mmHg; HCO3 8 mEq/L.
+Na 134; K 5,2; Cl 98 mEq/L.
+? Phân tích rối loạn toan kiềm phù hợp nhất là gì?
 + Toan chuyển hóa tăng AG, bù đủ :: AG = 134 – (98 + 8) = 28. Winter: 1,5 × 8 + 8 = 20 ± 2, PaCO2 22 nằm trong khoảng dự đoán.
 - Toan chuyển hóa kèm toan hô hấp :: Chỉ khi PaCO2 > 22; ở đây vẫn trong khoảng 18–22.
 - Toan chuyển hóa AG bình thường :: AG 28 tăng rõ.
 - Kiềm hô hấp nguyên phát, bù chuyển hóa một phần :: pH đang toan; PaCO2 thấp là bù trừ.
 ! Tính theo thứ tự, đừng nhìn PaCO2 thấp mà kết luận kiềm hô hấp.
-?P4
-Nữ 20 tuổi, tiêu chảy phân nước 12 lần/ngày trong 2 ngày. Mạch 116, HA 90/60. Na 138; K 2,9; Cl 114; HCO3 12; pH 7,26; PaCO2 27; albumin 4 g/dL. Na niệu 20, K niệu 15, Cl niệu 70. Phân không máu, không dùng lợi tiểu hay nhuận trường. Môi khô, véo da chậm, nhịp thở 24; lactate 1,6 mmol/L, glucose 92 mg/dL, ceton niệu âm tính. Nguyên nhân toan máu?
+?P4 CS 60
+Bệnh nhân nữ, 20 tuổi, nhập viện vì tiêu chảy.
+Bệnh sử: 2 ngày nay tiêu phân nước 12 lần/ngày, không máu. Không dùng lợi tiểu hay thuốc nhuận trường.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, môi khô, véo da mất chậm, mạch 116 lần/phút, huyết áp 90/60 mmHg, nhiệt độ 37,1 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời).
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch: pH 7,26; PaCO2 27 mmHg; HCO3 12 mEq/L.
+Na 138; K 2,9; Cl 114 mEq/L; albumin 4 g/dL.
+Ion đồ niệu: Na 20; K 15; Cl 70 mEq/L.
+Lactate 1,6 mmol/L; glucose 92 mg/dL; ceton niệu âm tính.
+? Cơ chế gây toan máu phù hợp nhất là gì?
 + Mất HCO3 qua tiêu hóa :: AG = 12 bình thường; khoảng trống anion niệu 20 + 15 – 70 = –35 (âm) chứng tỏ thận thải NH4 tốt.
 - Toan hóa ống thận xa :: Khoảng trống anion niệu sẽ dương vì thận không thải được NH4.
 - Toan lactic do sốc :: AG sẽ tăng.
 - Nhiễm toan ceton do đói :: AG sẽ tăng.
 ! AG bình thường: nhìn khoảng trống anion niệu. Âm là ruột, dương là ống thận.
-?P5
-Nữ 22 tuổi được đưa vào vì lơ mơ, ù tai, nôn, thở nhanh 34 lần/phút, 38,6°C. Bạn cùng phòng thấy vỉ thuốc giảm đau rỗng cạnh giường, không rõ uống lúc nào. Mạch 120, HA 108/62, đồng tử bình thường, không dấu màng não, phổi trong. pH 7,42; PaCO2 18 mmHg; HCO3 11 mEq/L; Na 140; Cl 104; glucose 95 mg/dL. Kết luận nào đúng?
+?P5 CL 104
+Bệnh nhân nữ, 22 tuổi, được bạn cùng phòng đưa vào khoa Cấp cứu vì lơ mơ.
+Bệnh sử: Nôn, ù tai, thở nhanh, lơ mơ dần. Bạn thấy vỉ thuốc giảm đau rỗng cạnh giường, không rõ uống lúc nào.
+Tiền sử: Trước đây khỏe mạnh.
+Khám: Lơ mơ, mạch 120 lần/phút, huyết áp 108/62 mmHg, nhiệt độ 38,6 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Đồng tử bình thường, cổ mềm, phổi trong.
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch: pH 7,42; PaCO2 18 mmHg; HCO3 11 mEq/L.
+Na 140; Cl 104 mEq/L; glucose 95 mg/dL.
+? Kết luận về rối loạn toan kiềm phù hợp nhất là gì?
 + Kiềm hô hấp kèm toan chuyển hóa tăng AG :: AG = 25. Winter dự đoán PaCO2 24,5 ± 2 mà thực tế 18, nên có kiềm hô hấp nguyên phát. Ù tai và sốt điển hình salicylate. Kiểu phối hợp này gợi ý ngộ độc salicylate.
 - Khí máu bình thường vì pH bình thường :: PaCO2 và HCO3 đều lệch nặng; pH bình thường do hai rối loạn ngược nhau.
 - Toan chuyển hóa đơn thuần bù đủ :: Bù trừ không đưa pH về 7,42 và PaCO2 thấp hơn dự đoán.
 - Kiềm hô hấp mạn đơn thuần do lo âu :: Kiềm hô hấp đơn thuần không làm AG tăng lên 25.
 ! Ù tai + thở nhanh + AG tăng: salicylate. Kiềm hóa nước tiểu, lọc máu nếu nặng.
-?P4
-Nam 45 tuổi, hẹp môn vị do loét, nôn 6 ngày. HA 95/60, da khô. pH 7,54; PaCO2 48; HCO3 40; Na 136; K 2,6; Cl 82; Cl niệu 8 mEq/L. Anh sụt 5 kg, nôn ra thức ăn cũ, bụng óc ách lúc đói, chuột rút bắp chân. Mạch 108, creatinine 1,5 mg/dL, BUN 42 mg/dL, ECG có sóng U. Điều trị phù hợp nhất?
+?P4 TH 73
+Bệnh nhân nam, 45 tuổi, nhập viện vì nôn kéo dài.
+Bệnh sử: 6 ngày nay nôn ra thức ăn cũ, sụt 5 kg, chuột rút bắp chân.
+Tiền sử: Loét tá tràng nhiều năm, đã được chẩn đoán hẹp môn vị.
+Khám: Tỉnh, da khô, mạch 108 lần/phút, huyết áp 95/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 14 lần/phút, SpO2 97% (khí trời). Bụng óc ách lúc đói.
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch: pH 7,54; PaCO2 48 mmHg; HCO3 40 mEq/L.
+Na 136; K 2,6; Cl 82 mEq/L; Cl niệu 8 mEq/L.
+BUN 42 mg/dL; creatinine 1,5 mg/dL.
+ECG: nhịp xoang, có sóng U.
+? Điều trị phù hợp nhất là gì?
 + Truyền NaCl 0,9% và bù KCl :: Kiềm chuyển hóa giảm clo, giảm thể tích, Cl niệu < 20: đáp ứng với muối. Bù thể tích giúp thận thải bicarbonate.
 - Acetazolamide đơn thuần :: Gây mất thêm nước và kali ở bệnh nhân đang giảm thể tích.
 - Spironolactone :: Dành cho kiềm chuyển hóa do cường aldosterone (Cl niệu > 20, tăng huyết áp).
 - Truyền HCl loãng :: Chỉ khi kiềm rất nặng và không thể dùng biện pháp khác.
 ! Cl niệu thấp: cho muối. Cl niệu cao: tìm aldosterone.
-?P5
-Nam 60 tuổi, nghiện rượu, viêm tụy, nôn nhiều ngày. Đau thượng vị lan ra lưng 4 ngày, lơ mơ nhẹ. Mạch 124, HA 88/54, nhịp thở 26, chi lạnh. Lipase 1.840 U/L, glucose 148 mg/dL, creatinine 2,1 mg/dL. pH 7,38; PaCO2 38; HCO3 22; Na 142; Cl 88; albumin 2,0 g/dL; lactate 9 mmol/L. Đánh giá đầy đủ nhất?
+?P5 CL
+Bệnh nhân nam, 60 tuổi, nhập khoa Cấp cứu vì đau bụng và nôn.
+Bệnh sử: 4 ngày nay đau thượng vị lan ra lưng, nôn nhiều lần mỗi ngày, hôm nay lơ mơ.
+Tiền sử: Nghiện rượu.
+Khám: Lơ mơ nhẹ, chi lạnh, mạch 124 lần/phút, huyết áp 88/54 mmHg, nhiệt độ 37,8 độ C, nhịp thở 26 lần/phút, SpO2 95% (khí trời). Ấn đau thượng vị.
+Xét nghiệm cận lâm sàng:
+Lipase 1.840 U/L; glucose 148 mg/dL; creatinine 2,1 mg/dL.
+Khí máu động mạch: pH 7,38; PaCO2 38 mmHg; HCO3 22 mEq/L.
+Na 142; Cl 88 mEq/L; albumin 2,0 g/dL; lactate 9 mmol/L.
+? Đánh giá rối loạn toan kiềm đầy đủ và phù hợp nhất là gì?
 + Toan tăng AG nặng phối hợp kiềm chuyển hóa :: AG = 32, hiệu chỉnh albumin thành 37. Delta: 25 + 22 = 47 > 26 nên có kiềm chuyển hóa do nôn che lấp toan lactic.
 - Bình thường vì pH và HCO3 gần trị số chuẩn, không can thiệp :: Ba con số khí máu "đẹp" nhưng AG tăng rất cao.
 - Toan chuyển hóa AG bình thường :: AG 32 không thể coi là bình thường.
 - Toan hô hấp mạn đã bù bằng giữ bicarbonate :: PaCO2 38 là bình thường.
 ! Không bao giờ đọc khí máu mà thiếu điện giải đồ.
-?E1.4
-Nam 71 tuổi, COPD, ổn định. Ông tái khám định kỳ, không tăng khó thở, đàm không đổi màu. Tỉnh táo, nhịp thở 18, SpO2 89% khí trời, lồng ngực hình thùng, FEV1 38% dự đoán, không dùng lợi tiểu. Na 140, Cl 97. pH 7,36; PaCO2 60 mmHg; HCO3 33 mEq/L; PaO2 58. Kết quả này cho thấy điều gì?
+?E1.4 CL
+Bệnh nhân nam, 71 tuổi, tái khám định kỳ bệnh phổi.
+Bệnh sử: Không tăng khó thở so với mọi ngày, đàm không đổi màu.
+Tiền sử: COPD, FEV1 38% dự đoán. Không dùng lợi tiểu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 89% (khí trời). Lồng ngực hình thùng, rì rào phế nang giảm, không ran.
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch, khí trời: pH 7,36; PaCO2 60 mmHg; HCO3 33 mEq/L; PaO2 58 mmHg.
+Na 140; Cl 97 mEq/L.
+? Diễn giải khí máu phù hợp nhất là gì?
 + Toan hô hấp mạn đã bù bởi thận :: PaCO2 tăng 20 nên HCO3 dự đoán 24 + 8 = 32, phù hợp mạn tính.
 - Toan hô hấp cấp :: Nếu cấp, HCO3 chỉ khoảng 26 và pH khoảng 7,24.
 - Kiềm chuyển hóa nguyên phát :: pH không kiềm; HCO3 tăng là do bù.
 - Toan chuyển hóa kèm toan hô hấp :: HCO3 đang tăng, không giảm.
 ! Mạn: mỗi 10 mmHg PaCO2 → 4 mEq HCO3.
-?E2.3T
-Tình trạng nào gây toan chuyển hóa với khoảng trống anion BÌNH THƯỜNG?
-+ Truyền lượng lớn NaCl 0,9% :: Toan tăng clo, AG không đổi.
-- Ngộ độc methanol :: Tạo acid formic, AG tăng.
-- Sốc nhiễm trùng với lactate 8 mmol/L :: Toan lactic, AG tăng.
-- Suy thận giai đoạn cuối :: Ứ sulfate, phosphate, AG tăng.
+?E2.3 CS
+Bệnh nhân nam, 63 tuổi, vừa được hồi sức sau mổ đại phẫu bụng, xét nghiệm lại thấy toan máu.
+Bệnh sử: Trong và sau mổ được truyền nhanh 7 L NaCl 0,9%. Hiện hết đau, tiểu 60 mL/giờ.
+Tiền sử: Tăng huyết áp, chức năng thận bình thường trước mổ.
+Khám: Tỉnh, chi ấm, mạch 88 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch: pH 7,30; PaCO2 33 mmHg; HCO3 17 mEq/L.
+Na 142; Cl 117; K 4,0 mEq/L (khoảng trống anion 8).
+Lactate 1,2 mmol/L; creatinine 0,9 mg/dL; ceton âm tính.
+? Cơ chế gây toan máu phù hợp nhất là gì?
++ Thừa clo do truyền lượng lớn NaCl 0,9% :: Khoảng trống anion bình thường, clo tăng: toan tăng clo do dịch truyền giàu clo.
+- Ngộ độc methanol :: Methanol làm tăng khoảng trống anion, thường có nhìn mờ.
+- Toan lactic do giảm tưới máu mô :: Lactate 1,2, chi ấm, nước tiểu tốt; toan lactic làm tăng khoảng trống anion.
+- Ứ acid do suy thận :: Creatinine bình thường; suy thận nặng làm tăng khoảng trống anion.
 ! AG bình thường nghĩa là clo đi lên thay cho bicarbonate.
-?E3.4
-Nữ 65 tuổi sau mổ thay khớp háng ngày 5, khó thở đột ngột, đau ngực, mạch 118, nhịp thở 30, SpO2 89%. Bắp chân phải sưng đau từ hôm trước; HA 112/70, tỉnh, phổi trong. Khí trời: pH 7,50; PaCO2 28; HCO3 22; PaO2 56. X-quang ngực bình thường. A–a gradient tính được 59 mmHg. Nhận định đúng nhất?
+?E3.4 CD 115
+Bệnh nhân nữ, 65 tuổi, đang nằm viện, khó thở đột ngột.
+Bệnh sử: Sau mổ thay khớp háng ngày thứ 5, đột ngột khó thở, đau ngực. Bắp chân phải sưng đau từ hôm trước.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 37,2 độ C, nhịp thở 30 lần/phút, SpO2 89% (khí trời). Phổi trong, bắp chân phải sưng, ấn đau.
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch, khí trời: pH 7,50; PaCO2 28 mmHg; HCO3 22 mEq/L; PaO2 56 mmHg; chênh áp oxy phế nang – động mạch 59 mmHg.
+X quang ngực: bình thường.
+? Nhận định phù hợp nhất là gì?
 + Kiềm hô hấp cấp, nghĩ thuyên tắc phổi :: PaCO2 giảm 12, HCO3 giảm khoảng 2 là cấp. Giảm oxy với X-quang sạch và A–a cao sau mổ chỉnh hình rất gợi ý thuyên tắc phổi.
 - Tăng thông khí do lo âu :: Lo âu không làm PaO2 giảm hay A–a tăng.
 - Giảm thông khí do thuốc giảm đau opioid :: PaCO2 sẽ tăng và A–a bình thường.
 - Kiềm chuyển hóa do nôn :: HCO3 không tăng.
 ! A–a tăng = vấn đề ở phổi hoặc mạch máu phổi. A–a bình thường = vấn đề ở "bơm" thở.
-?E4.4
-Nam 26 tuổi, được tìm thấy hôn mê, đồng tử co nhỏ, nhịp thở 6 lần/phút. Người đi cùng nói anh tiêm chích trước đó 1 giờ. HA 96/58, mạch 58, nhiệt độ 35,8°C, nhiều vết kim ở nếp khuỷu, phổi trong, đường huyết 104 mg/dL. Khí trời: pH 7,16; PaCO2 82; HCO3 28; PaO2 46. A–a gradient 1,2 mmHg. Cơ chế giảm oxy máu là gì?
+?E4.4 CS 104
+Bệnh nhân nam, 26 tuổi, được đưa vào khoa Cấp cứu vì hôn mê.
+Bệnh sử: Người đi cùng cho biết bệnh nhân tiêm chích trước đó 1 giờ.
+Tiền sử: Nghiện heroin.
+Khám: Hôn mê, đồng tử co nhỏ, mạch 58 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 35,8 độ C, nhịp thở 6 lần/phút. Nhiều vết kim ở nếp khuỷu, phổi trong.
+Xét nghiệm cận lâm sàng:
+Đường huyết 104 mg/dL.
+Khí máu động mạch, khí trời: pH 7,16; PaCO2 82 mmHg; HCO3 28 mEq/L; PaO2 46 mmHg; chênh áp oxy phế nang – động mạch 1,2 mmHg.
+? Cơ chế gây giảm oxy máu phù hợp nhất là gì?
 + Giảm thông khí phế nang :: A–a gradient bình thường, PaCO2 cao; phù hợp ngộ độc opioid. Hỗ trợ thông khí và naloxone.
 - Shunt phải – trái :: A–a sẽ tăng, không cải thiện với oxy 100%.
 - Rối loạn khuếch tán :: A–a tăng, nhất là khi gắng sức.
 - Bất tương hợp V/Q do thuyên tắc phổi :: A–a tăng và PaCO2 thường thấp.
 ! PaCO2 cao + A–a bình thường: phổi vô can, trung khu hô hấp hoặc cơ hô hấp có vấn đề.
-?E2.5
-Nữ 54 tuổi, suy thận mạn, nhập viện vì sốt, HA 82/46. pH 7,02; PaCO2 38; HCO3 9,5; Na 138; Cl 100. Bà đau hông lưng trái 3 ngày. Mạch 128, nhiệt độ 39,2°C, SpO2 94%, co kéo cơ ức đòn chũm, nói từng từ. Lactate 7,4 mmol/L. Nhịp thở 24, bệnh nhân mệt lả. Nhận định nào ảnh hưởng nhiều nhất đến quyết định hồi sức hô hấp?
+?E2.5 TL 112
+Bệnh nhân nữ, 54 tuổi, nhập khoa Cấp cứu vì sốt và mệt lả.
+Bệnh sử: 3 ngày nay đau hông lưng trái, sốt lạnh run, tiểu ít.
+Tiền sử: Bệnh thận mạn.
+Khám: Mệt lả, nói từng từ, mạch 128 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 39,2 độ C, nhịp thở 24 lần/phút, SpO2 94% (khí trời), co kéo cơ ức đòn chũm. Ấn đau hông lưng trái.
+Xét nghiệm cận lâm sàng:
+Khí máu động mạch: pH 7,02; PaCO2 38 mmHg; HCO3 9,5 mEq/L.
+Na 138; Cl 100 mEq/L; lactate 7,4 mmol/L.
+? Nhận định nào ảnh hưởng nhiều nhất đến quyết định hồi sức hô hấp?
 + PaCO2 38 là cao bất thường, nguy cơ kiệt cơ :: Winter: 1,5 × 9,5 + 8 = 22 ± 2. Bệnh nhân không tăng thông khí đủ, cần hỗ trợ thông khí sớm. PaCO2 dự đoán chỉ khoảng 22, tức có toan hô hấp kèm theo.
 - PaCO2 bình thường nên hô hấp ổn định :: "Bình thường" ở đây là thất bại bù trừ.
 - AG bình thường nên đây là toan hóa ống thận đơn thuần :: AG = 28,5, tăng do lactate và ure máu.
@@ -171,64 +248,127 @@ Nữ 54 tuổi, suy thận mạn, nhập viện vì sốt, HA 82/46. pH 7,02; Pa
 - Tầm soát CT liều thấp: 50–80 tuổi, ≥ 20 gói-năm, bỏ < 15 năm.
 !! Bẫy thi: X-quang ngực KHÔNG dùng để tầm soát ung thư phổi.
 == Q
-?P3
-Ông P., 64 tuổi, hút thuốc 50 gói-năm, ho ra máu, sụt 7 kg, táo bón, khát và tiểu nhiều. X-quang: khối trung tâm cạnh rốn phổi phải có hang. Canxi máu 13,2 mg/dL, PTH thấp. Ông mệt, lơ mơ nhẹ, môi khô, ngón tay dùi trống. Na 139 mmol/L, creatinine 1,6 mg/dL, phosphat thấp; xạ hình xương không thấy di căn. Loại mô học khả dĩ nhất?
+?P3 CD 41
+Bệnh nhân nam, 64 tuổi, nhập viện vì ho ra máu.
+Bệnh sử: 2 tháng nay ho lẫn máu, sụt 7 kg, táo bón, khát và tiểu nhiều. Tuần này mệt, hay lẫn.
+Tiền sử: Hút thuốc lá 50 gói-năm.
+Khám: Lơ mơ nhẹ, môi khô, mạch 96 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,9 độ C, nhịp thở 20 lần/phút, SpO2 94% (khí trời). Ngón tay dùi trống. Phổi phải giảm phế âm vùng rốn phổi.
+Xét nghiệm cận lâm sàng:
+X quang ngực: khối trung tâm cạnh rốn phổi phải, có hang.
+Canxi máu 13,2 mg/dL (8,5–10,5); PTH thấp; phosphat thấp.
+Na 139 mmol/L; creatinine 1,6 mg/dL.
+Xạ hình xương: không thấy di căn.
+? Loại mô học phù hợp nhất là gì?
 + Ung thư tế bào gai tiết PTHrP :: Khối trung tâm, tạo hang, tăng canxi với PTH bị ức chế là điển hình.
 - Ung thư tế bào nhỏ tiết ADH :: Gây hạ natri do SIADH, không phải tăng canxi.
 - Ung thư tuyến :: Thường ở ngoại biên, ít tạo hang, ít gây tăng canxi qua PTHrP.
 - U carcinoid :: Tiến triển chậm, liên quan đỏ bừng và tiêu chảy.
 ! "sCa++mous": squamous và calcium.
-?P4
-Nữ 48 tuổi, không hút thuốc, khám sức khỏe phát hiện nốt 9 mm thùy trên phải. Không triệu chứng. Không ho, không sụt cân, gia đình không ai bị ung thư phổi. Khám phổi và hạch bình thường. CT: nốt đặc, bờ tròn đều, không vôi hóa. Bà nhớ có chụp CT ngực 3 năm trước ở bệnh viện khác. Bước tiếp theo?
+?P4 PH
+Bệnh nhân nữ, 48 tuổi, được phát hiện nốt phổi khi khám sức khỏe định kỳ.
+Bệnh sử: Không ho, không đau ngực, không sụt cân. Bệnh nhân nhớ có chụp CT ngực 3 năm trước ở bệnh viện khác.
+Tiền sử: Không hút thuốc. Gia đình không ai bị ung thư phổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Phổi trong, không sờ thấy hạch.
+Xét nghiệm cận lâm sàng:
+CT ngực: nốt đặc 9 mm thùy trên phải, bờ tròn đều, không vôi hóa, không hạch trung thất.
+? Bước xử trí tiếp theo phù hợp nhất là gì?
 + Lấy phim CT cũ để so sánh :: Nốt đặc không đổi ≥ 2 năm gần như lành tính, tránh thủ thuật không cần thiết.
 - Sinh thiết xuyên thành ngực ngay :: Có nguy cơ tràn khí; chưa cần khi chưa so sánh phim cũ.
 - Cắt thùy trên phải nội soi :: Quá mức với người nguy cơ thấp.
 - Bỏ qua vì không hút thuốc :: Ung thư tuyến vẫn gặp ở người không hút thuốc; cần theo dõi có kế hoạch.
 ! Phim cũ là xét nghiệm rẻ nhất và giá trị nhất của nốt phổi.
-?P4
-Nam 59 tuổi, 40 gói-năm, đau vai phải 4 tháng lan mặt trong cánh tay, đã điều trị "viêm quanh khớp vai". Khám: sụp mi nhẹ và đồng tử phải nhỏ, teo cơ gian cốt bàn tay phải. Ông sụt 5 kg, tê ngón út và mặt trong bàn tay phải, đau tăng về đêm. Vai vận động thụ động không giới hạn; không yếu chân, không rối loạn cơ tròn. Cận lâm sàng cần làm đầu tiên?
+?P4 CL 31
+Bệnh nhân nam, 59 tuổi, đến khám vì đau vai phải kéo dài.
+Bệnh sử: Đau vai phải 4 tháng, lan mặt trong cánh tay, tăng về đêm, tê ngón út và mặt trong bàn tay. Đã điều trị "viêm quanh khớp vai" không đỡ. Sụt 5 kg. Không yếu chân, không rối loạn đi tiêu, đi tiểu.
+Tiền sử: Hút thuốc lá 40 gói-năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 130/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Mắt phải sụp mi nhẹ, đồng tử nhỏ. Teo cơ gian cốt bàn tay phải. Khớp vai vận động thụ động không giới hạn.
+Xét nghiệm cận lâm sàng:
+X quang khớp vai phải (tuyến trước): không tổn thương xương khớp.
+? Cận lâm sàng cần làm đầu tiên phù hợp nhất là gì?
 + CT ngực có cản quang :: U đỉnh phổi (Pancoast) xâm lấn đám rối cánh tay dưới và chuỗi giao cảm cổ.
 - MRI khớp vai :: Không giải thích được Horner và teo cơ bàn tay.
 - Điện cơ và đo dẫn truyền thần kinh :: Có thể xác nhận tổn thương C8–T1 nhưng không tìm nguyên nhân.
 - Siêu âm tuyến giáp :: Ít phù hợp với vị trí đau và teo cơ.
 ! Đau vai ở người hút thuốc: nhìn vào mắt và bàn tay.
-?P5
-Nam 66 tuổi, hút thuốc nặng, lú lẫn 3 ngày. Da niêm không khô, không phù, HA 128/76. Na 114 mmol/L, osmol máu 240, osmol niệu 560, Na niệu 62. CT ngực: khối trung tâm trái 5 cm xâm lấn trung thất, hạch rốn phổi. CT não không di căn. Kế hoạch nào đúng nhất?
+?P5 PH 73
+Bệnh nhân nam, 66 tuổi, nhập viện vì lú lẫn 3 ngày.
+Bệnh sử: Ho kéo dài 2 tháng, 3 ngày nay nói nhầm, ngủ nhiều, buồn nôn. Không nôn, không tiêu chảy.
+Tiền sử: Hút thuốc lá 60 gói-năm. Không dùng lợi tiểu.
+Khám: Lú lẫn, mạch 82 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 95% (khí trời). Da niêm không khô, không phù, không yếu liệt.
+Xét nghiệm cận lâm sàng:
+Na 114 mmol/L; osmol máu 240 mOsm/kg; osmol niệu 560 mOsm/kg; Na niệu 62 mmol/L.
+CT ngực: khối trung tâm trái 5 cm xâm lấn trung thất, hạch rốn phổi.
+CT não: không di căn.
+? Kế hoạch xử trí phù hợp nhất là gì?
 + NaCl 3% thận trọng, sinh thiết, rồi hóa trị kết hợp xạ trị :: SIADH do SCLC. Có triệu chứng thần kinh nên cần muối ưu trương; SCLC nhạy hóa xạ trị, không mổ.
 - Truyền NaCl 0,9% nhanh và chuyển mổ cắt phổi trái :: NaCl 0,9% có thể làm natri giảm thêm trong SIADH; SCLC không mổ.
 - Nâng natri lên 140 trong 24 giờ :: Vượt mức an toàn (khoảng 8 mmol/L/24 giờ), gây hủy myelin.
 - Hạn chế nước 1 L/ngày rồi hẹn khám ung bướu sau 1 tháng :: Lú lẫn với Na 114 là cấp cứu.
 ! Hạ natri đẳng thể tích + khối trung tâm: SCLC đến khi chứng minh ngược lại.
-?P5
-Nữ 57 tuổi, ung thư tuyến phổi. CT: u 3 cm thùy dưới trái, không hạch trung thất. PET: tăng hấp thu u nguyên phát và một nốt tuyến thượng thận phải 2,2 cm. MRI não bình thường. FEV1 85%. Bà vẫn sinh hoạt bình thường, không sụt cân, không hạch thượng đòn; cortisol và metanephrine máu bình thường. Bước quyết định hướng điều trị?
+?P5 CL
+Bệnh nhân nữ, 57 tuổi, được hội chẩn để chọn hướng điều trị ung thư phổi.
+Bệnh sử: Phát hiện u phổi khi chụp phim vì ho kéo dài. Vẫn sinh hoạt bình thường, không sụt cân.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Không hạch thượng đòn, phổi trong.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: ung thư tuyến phổi.
+CT ngực: u 3 cm thùy dưới trái, không hạch trung thất.
+PET: tăng hấp thu ở u nguyên phát và một nốt tuyến thượng thận phải 2,2 cm.
+MRI não bình thường; FEV1 85% dự đoán; cortisol và metanephrine máu bình thường.
+? Bước quyết định hướng điều trị phù hợp nhất là gì?
 + Sinh thiết nốt thượng thận :: Nếu là di căn thì giai đoạn IV, thay đổi hoàn toàn chỉ định mổ. Cần mô học vì u tuyến thượng thận lành cũng có thể tăng hấp thu.
 - Phẫu thuật cắt thùy dưới trái ngay :: Có thể mổ không cần thiết nếu đã di căn.
 - Hóa trị toàn thân ngay như giai đoạn IV :: Có thể làm mất cơ hội chữa khỏi nếu nốt thượng thận lành tính.
 - Nội soi phế quản sinh thiết lại u nguyên phát :: Đã có chẩn đoán mô học, không giải đáp vấn đề giai đoạn.
 ! Sinh thiết nơi cho giai đoạn cao nhất.
-?E1.3T
-Đặc điểm nào của nốt phổi đơn độc gợi ý lành tính?
+?E1.3 CL
+Bệnh nhân nữ, 52 tuổi, được chuyển đến vì nốt phổi đơn độc phát hiện tình cờ trước mổ sỏi mật.
+Bệnh sử: Không ho, không sụt cân.
+Tiền sử: Hút thuốc lá thụ động. Chưa từng chụp phim ngực trước đây.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phổi trong, không hạch.
+Xét nghiệm cận lâm sàng:
+X quang ngực: nốt tròn 1,5 cm thùy dưới phải.
+CT ngực có cản quang đang được đọc.
+? Đặc điểm nào trên CT phù hợp nhất để kết luận nốt này lành tính?
 + Vôi hóa dạng bắp rang :: Điển hình hamartoma; vôi hóa trung tâm, đồng nhất, nhiều lớp cũng lành.
 - Bờ tua gai :: Gợi ý ác tính mạnh.
 - Vôi hóa lệch tâm :: Có khả năng ác tính cao hơn.
 - Tăng quang > 20 HU sau tiêm thuốc :: Gợi ý tăng sinh mạch, ác tính.
 ! Bắp rang, bia bắn (nhiều lớp), trung tâm, đồng nhất: lành.
-?E2.3T
-Đối tượng nào nên tầm soát ung thư phổi bằng CT liều thấp hằng năm?
+?E2.3 PB 107
+Bốn người đến phòng khám hỏi về tầm soát ung thư phổi bằng CT liều thấp hằng năm.
+Bệnh sử: Cả bốn đều không ho, không sụt cân, không ho ra máu.
+Tiền sử: Tuổi và mức hút thuốc của từng người ghi trong các lựa chọn dưới đây; không ai có bệnh nặng làm giảm tuổi thọ, tất cả đồng ý phẫu thuật nếu phát hiện bệnh.
+Khám: Cả bốn tỉnh, sinh hiệu bình thường, phổi trong.
+? Người nào có chỉ định tầm soát phù hợp nhất?
 + Nam 58 tuổi, 30 gói-năm, bỏ thuốc 6 năm :: Trong 50–80 tuổi, ≥ 20 gói-năm, bỏ thuốc chưa quá 15 năm.
 - Nữ 45 tuổi, 25 gói-năm, đang hút :: Chưa đủ 50 tuổi.
 - Nam 70 tuổi, 40 gói-năm, bỏ thuốc 22 năm :: Bỏ thuốc đã quá 15 năm.
 - Nam 60 tuổi, 10 gói-năm, đang hút :: Chưa đủ 20 gói-năm.
 ! 50–80, 20 gói-năm, 15 năm.
-?E3.4
-Nam 61 tuổi, 3 tuần nay phù mặt và hai tay, nặng hơn khi cúi, khó thở nhẹ, đau đầu. Tĩnh mạch cổ nổi không đập, tuần hoàn bàng hệ trước ngực. SpO2 95%, không thở rít, tỉnh. CT: khối trung thất phải chèn tĩnh mạch chủ trên. Xử trí phù hợp nhất?
+?E3.4 PH
+Bệnh nhân nam, 61 tuổi, nhập viện vì phù mặt và hai tay.
+Bệnh sử: 3 tuần nay phù mặt và hai tay, nặng hơn khi cúi, khó thở nhẹ, đau đầu.
+Tiền sử: Hút thuốc lá 45 gói-năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 134/82 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Không thở rít. Tĩnh mạch cổ nổi không đập, tuần hoàn bàng hệ trước ngực.
+Xét nghiệm cận lâm sàng:
+CT ngực: khối trung thất phải chèn tĩnh mạch chủ trên, khí quản không hẹp.
+? Xử trí phù hợp nhất là gì?
 + Lấy mô chẩn đoán rồi điều trị theo loại u :: Không có dấu đe dọa tính mạng (thở rít, phù não); mô học quyết định hóa hay xạ trị và điều trị sớm có thể làm sai kết quả.
 - Xạ trị trung thất cấp cứu trước khi có giải phẫu bệnh :: Làm mất cơ hội chẩn đoán; chỉ cân nhắc khi nguy kịch.
 - Furosemide liều cao và cho về :: Không giải quyết tắc nghẽn.
 - Chọc tháo màng ngoài tim :: Không có chèn ép tim (huyết áp, tĩnh mạch cổ không đập do tắc phía trên).
 ! Tĩnh mạch chủ trên: ổn định thì mô học trước.
-?E4.4
-Nữ 52 tuổi, chưa từng hút thuốc, ho khan 2 tháng. CT: u 2,5 cm ngoại biên thùy trên phải, tràn dịch màng phổi phải; tế bào học dịch: carcinoma tuyến. Đột biến EGFR exon 19 dương tính. Bà vẫn đi làm, không sụt cân, SpO2 96%, rì rào phế nang giảm ở đáy phải. MRI não không di căn, men gan bình thường, QTc 418 ms. Điều trị bước một hợp lý nhất?
+?E4.4 TH
+Bệnh nhân nữ, 52 tuổi, đến khám vì ho khan 2 tháng.
+Bệnh sử: Ho khan, không ho ra máu, không sụt cân, vẫn đi làm.
+Tiền sử: Chưa từng hút thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Rì rào phế nang giảm ở đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+CT ngực: u 2,5 cm ngoại biên thùy trên phải, tràn dịch màng phổi phải.
+Tế bào học dịch màng phổi: carcinoma tuyến; đột biến EGFR exon 19 dương tính.
+MRI não: không di căn; men gan bình thường; QTc 418 ms.
+? Điều trị bước một phù hợp nhất là gì?
 + Osimertinib (ức chế EGFR) :: Tràn dịch ác tính là giai đoạn IV; đột biến EGFR cho đáp ứng tốt với thuốc nhắm trúng đích.
 - Cắt thùy trên phải và nạo hạch trung thất :: Tràn dịch ác tính (M1a) không còn chỉ định mổ triệt căn.
 - Hóa trị cisplatin-etoposide :: Phác đồ của ung thư tế bào nhỏ.
@@ -291,64 +431,127 @@ Nữ 52 tuổi, chưa từng hút thuốc, ho khan 2 tháng. CT: u 2,5 cm ngoạ
 - Viêm xoang + đảo phủ tạng + vô sinh: Kartagener.
 !! Bẫy thi: macrolide dài hạn khi đang nhiễm Mycobacterium không lao (NTM) sẽ gây kháng macrolide.
 == Q
-?P3
-Bà S., 55 tuổi, từng điều trị lao phổi năm 30 tuổi, 5 năm nay khạc mỗi ngày khoảng nửa chén đàm vàng, thỉnh thoảng lẫn máu, năm nào cũng nhập viện vì viêm phổi 2–3 lần. Ngón tay dùi trống, ran nổ cố định vùng đỉnh phải. X-quang: nhiều đường mờ song song thùy trên phải. Xét nghiệm xác định chẩn đoán?
+?P3 CL 40
+Bệnh nhân nữ, 55 tuổi, đến khám vì ho đàm kéo dài.
+Bệnh sử: 5 năm nay khạc mỗi ngày khoảng nửa chén đàm vàng, thỉnh thoảng lẫn máu, năm nào cũng nhập viện vì viêm phổi 2–3 lần.
+Tiền sử: Lao phổi đã điều trị năm 30 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,9 độ C, nhịp thở 20 lần/phút, SpO2 94% (khí trời). Ngón tay dùi trống, ran nổ cố định vùng đỉnh phổi phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: nhiều đường mờ song song ở thùy trên phải.
+AFB đàm âm tính.
+? Cận lâm sàng phù hợp nhất để xác định chẩn đoán là gì?
 + CT ngực độ phân giải cao :: Tiêu chuẩn vàng cho thấy phế quản giãn, dấu nhẫn, đường ray.
 - Hô hấp ký :: Có thể tắc nghẽn nhưng không đặc hiệu.
 - Chụp phế quản cản quang :: Phương pháp cũ, xâm lấn, đã được thay bằng HRCT.
 - Cấy đàm :: Cần để hướng dẫn điều trị nhưng không xác định chẩn đoán.
 ! Lao cũ + đàm mủ mỗi ngày: HRCT.
-?P4
-Nam 47 tuổi, giãn phế quản thùy dưới trái, vào viện vì ho ra khoảng 300 mL máu đỏ tươi trong 2 giờ. Mạch 118, HA 108/68, nhịp thở 28, SpO2 89%. Ông ho đàm mủ nhiều năm, từng ho máu ít hai lần. Da tái, vã mồ hôi, ran nổ đáy trái. Hb 11,2 g/dL, tiểu cầu 230 G/L, INR 1,0. Việc làm đầu tiên?
+?P4 CT
+Bệnh nhân nam, 47 tuổi, nhập khoa Cấp cứu vì ho ra máu.
+Bệnh sử: Ho ra khoảng 300 mL máu đỏ tươi trong 2 giờ, hiện còn ho máu.
+Tiền sử: Giãn phế quản thùy dưới trái, ho đàm mủ nhiều năm, từng ho máu ít hai lần.
+Khám: Tỉnh, da tái, vã mồ hôi, mạch 118 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,9 độ C, nhịp thở 28 lần/phút, SpO2 89% (khí trời). Ran nổ đáy phổi trái.
+Xét nghiệm cận lâm sàng:
+Hb 11,2 g/dL; tiểu cầu 230 G/L; INR 1,0.
+? Việc cần làm đầu tiên phù hợp nhất là gì?
 + Nằm nghiêng trái, bảo đảm đường thở :: Bên chảy máu ở dưới để máu không tràn sang phổi lành; ngạt là nguyên nhân tử vong chính.
 - Nằm nghiêng phải để phổi trái dễ thở hơn :: Máu từ phổi trái tràn sang phổi phải lành.
 - Truyền 2 đơn vị hồng cầu lắng trước :: Huyết động còn chấp nhận được; nguy cơ trước mắt là đường thở.
 - Đưa ngay đi chụp CT mạch phế quản :: Chỉ sau khi ổn định đường thở.
 ! Ho ra máu ồ ạt: A (airway) luôn đi trước.
-?P4
-Nam 52 tuổi, giãn phế quản, ho ra 400 mL máu đỏ tươi trong 3 giờ, đã được đặt nội khí quản. Nội soi thấy máu từ phế quản thùy dưới trái, chảy còn tiếp diễn dù đã bơm nước muối lạnh và tranexamic acid. Đông máu bình thường. FEV1 trước đây 42%. Can thiệp tiếp theo phù hợp nhất?
+?P4 CT
+Bệnh nhân nam, 52 tuổi, đang ở khoa Hồi sức vì ho ra máu lượng nhiều.
+Bệnh sử: Ho ra 400 mL máu đỏ tươi trong 3 giờ, đã được đặt nội khí quản.
+Tiền sử: Giãn phế quản, FEV1 trước đây 42% dự đoán.
+Khám: An thần, thở máy, mạch 112 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,8 độ C, SpO2 95% với FiO2 60%.
+Diễn tiến: Nội soi phế quản thấy máu từ phế quản thùy dưới trái, chảy còn tiếp diễn dù đã bơm nước muối lạnh và tranexamic acid.
+Xét nghiệm cận lâm sàng:
+Đông máu và tiểu cầu bình thường; Hb 9,8 g/dL.
+? Can thiệp tiếp theo phù hợp nhất là gì?
 + Thuyên tắc động mạch phế quản :: Hiệu quả cao, ít xâm lấn; nguồn chảy đa số từ động mạch phế quản hệ áp lực cao.
 - Cắt thùy dưới trái cấp cứu :: Dự trữ hô hấp kém và đang chảy máu, tử vong cao; để dành khi thuyên tắc thất bại.
 - Xạ trị ngoài khu trú :: Dành cho ung thư, không có vai trò cấp cứu ở đây.
 - Truyền octreotide :: Dùng cho giãn tĩnh mạch thực quản.
 ! BAE là lựa chọn hàng đầu khi ho ra máu tiếp diễn.
-?P5
-Nữ 40 tuổi, giãn phế quản hai bên, 4 đợt cấp trong năm qua dù tập vật lý trị liệu hô hấp mỗi ngày. Cấy đàm gần nhất: Haemophilus influenzae. ECG: QTc 420 ms. Bác sĩ định dùng azithromycin 3 lần/tuần kéo dài. Xét nghiệm nào bắt buộc có trước khi bắt đầu?
+?P5 CL 40
+Bệnh nhân nữ, 40 tuổi, tái khám vì nhiều đợt cấp giãn phế quản.
+Bệnh sử: 4 đợt cấp trong năm qua dù tập vật lý trị liệu hô hấp mỗi ngày. Bác sĩ dự định cho azithromycin 3 lần/tuần kéo dài.
+Tiền sử: Giãn phế quản hai bên. Nghe bình thường, không bệnh gan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Ran nổ hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+Cấy đàm gần nhất: Haemophilus influenzae.
+ECG: nhịp xoang, QTc 420 ms.
+? Xét nghiệm nào cần có trước khi bắt đầu azithromycin kéo dài là phù hợp nhất?
 + Cấy đàm tìm Mycobacterium không lao :: Macrolide đơn trị kéo dài làm NTM kháng macrolide, mất thuốc chủ lực.
 - Nội soi phế quản sinh thiết niêm mạc :: Không cần khi tổn thương lan tỏa, đã rõ chẩn đoán.
 - Đo DLCO :: Không ảnh hưởng quyết định dùng macrolide.
 - Định lượng procalcitonin :: Không có ý nghĩa ở giai đoạn ổn định.
 ! Trước azithromycin dài hạn: AFB/NTM, QTc, thính lực, men gan.
-?P5
-Nam 29 tuổi, hen khó kiểm soát từ nhỏ, khạc ra nút đàm nâu. Bạch cầu ái toan 1.800/µL, IgE toàn phần 2.400 IU/mL, IgE đặc hiệu Aspergillus fumigatus dương tính. CT: giãn phế quản trung tâm hai bên, nút nhầy đậm độ cao. Điều trị phù hợp nhất?
+?P5 TH 42
+Bệnh nhân nam, 29 tuổi, đến khám vì hen khó kiểm soát.
+Bệnh sử: 6 tháng nay khò khè tăng, khạc ra nút đàm nâu, sốt nhẹ từng đợt.
+Tiền sử: Hen từ nhỏ, đang dùng ICS-LABA liều cao đúng kỹ thuật.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 120/74 mmHg, nhiệt độ 37,3 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Phổi khò khè rải rác, ran nổ vùng giữa hai bên.
+Xét nghiệm cận lâm sàng:
+Bạch cầu ái toan 1.800/µL; IgE toàn phần 2.400 IU/mL; IgE đặc hiệu Aspergillus fumigatus dương tính.
+CT ngực: giãn phế quản trung tâm hai bên, nút nhầy đậm độ cao.
+? Điều trị phù hợp nhất là gì?
 + Prednisone uống ± itraconazole :: Aspergillosis phế quản phổi dị ứng: phản ứng quá mẫn cần corticoid toàn thân; itraconazole giảm tải lượng nấm.
 - Amphotericin B truyền tĩnh mạch :: Dành cho aspergillosis xâm lấn ở người suy giảm miễn dịch.
 - Cắt phổi :: Dành cho u nấm khu trú gây ho ra máu.
 - Isoniazid + rifampicin :: Không có bằng chứng lao; giãn phế quản lao thường ở thùy trên.
 ! Hen + ái toan + IgE > 1.000 + giãn phế quản trung tâm: ABPA.
-?E1.3T
-Hình ảnh CT nào đặc trưng cho giãn phế quản?
+?E1.3 CL 40
+Bệnh nhân nam, 50 tuổi, đến khám vì ho đàm mủ mỗi ngày 3 năm nay.
+Bệnh sử: Đàm nhiều vào buổi sáng, mỗi năm 2–3 đợt sốt phải dùng kháng sinh.
+Tiền sử: Sởi nặng kèm viêm phổi lúc nhỏ. Không hút thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 95% (khí trời). Ran nổ cố định đáy phổi trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tăng đậm phế huyết quản đáy trái.
+Bệnh nhân được chụp CT ngực độ phân giải cao.
+? Hình ảnh CT nào phù hợp nhất với chẩn đoán đang nghĩ đến?
 + Phế quản lớn hơn động mạch đi kèm :: Tỷ số phế quản/động mạch > 1 kèm mất thuôn nhỏ là tiêu chuẩn chính.
 - Kính mờ hai đáy phổi :: Gợi ý viêm phổi mô kẽ, phù phổi hoặc siêu vi.
 - Hình tổ ong sát màng phổi hai đáy :: Gợi ý xơ phổi tiến triển.
 - Nốt kê lan tỏa :: Gợi ý lao kê, di căn.
 ! Nhẫn có mặt: nhẫn là phế quản, hạt đá là động mạch.
-?E2.4
-Nữ 63 tuổi, giãn phế quản, cấy đàm trước đây ra Pseudomonas aeruginosa. Bốn ngày nay ho tăng, đàm xanh đặc nhiều hơn, mệt, khó thở. SpO2 94%, HA 124/70, uống được thuốc. Dị ứng: không. Nhiệt độ 37,9°C, nhịp thở 22, ran nổ hai đáy, X-quang không có đông đặc mới. Creatinine 0,8 mg/dL, QTc 420 ms, không dùng corticoid. Kháng sinh phù hợp nhất?
+?E2.4 TH 40
+Bệnh nhân nữ, 63 tuổi, đến khám vì ho đàm tăng.
+Bệnh sử: 4 ngày nay ho tăng, đàm xanh đặc nhiều hơn, mệt, khó thở. Vẫn ăn uống được.
+Tiền sử: Giãn phế quản, cấy đàm trước đây ra Pseudomonas aeruginosa. Không dị ứng thuốc, không dùng corticoid.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 124/70 mmHg, nhiệt độ 37,9 độ C, nhịp thở 22 lần/phút, SpO2 94% (khí trời). Ran nổ hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+X quang ngực: không có đông đặc mới.
+Creatinine 0,8 mg/dL; QTc 420 ms.
+? Kháng sinh phù hợp nhất là gì?
 + Ciprofloxacin uống 14 ngày :: Đợt cấp mức nhẹ–vừa có tiền sử Pseudomonas; ciprofloxacin là kháng sinh uống có hoạt tính, thời gian 14 ngày.
 - Amoxicillin uống 5 ngày :: Không phủ Pseudomonas và quá ngắn.
 - Azithromycin uống 3 ngày :: Không diệt được Pseudomonas trong đợt cấp.
 - Ceftriaxone tĩnh mạch 7 ngày :: Không có hoạt tính trên Pseudomonas.
 ! Giãn phế quản: xem kết quả cấy đàm cũ trước khi kê toa.
-?E3.4
-Nam 24 tuổi khám vô sinh, từ nhỏ viêm xoang và viêm phổi tái diễn. Khám: tiếng tim nghe rõ bên phải, ran nổ đáy hai phổi. X-quang: bóng tim lệch phải, bóng hơi dạ dày bên phải. Anh ho đàm nhiều mỗi sáng, ngón tay dùi trống. Tinh dịch đồ: đủ số lượng nhưng tinh trùng không di động. Clo mồ hôi 22 mmol/L, IgA bình thường. Cơ chế bệnh sinh chính?
+?E3.4 CS 40
+Bệnh nhân nam, 24 tuổi, đến khám vì vô sinh.
+Bệnh sử: Lập gia đình 2 năm chưa có con. Ho đàm nhiều mỗi sáng.
+Tiền sử: Từ nhỏ viêm xoang và viêm phổi tái diễn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Ngón tay dùi trống. Tiếng tim nghe rõ bên phải, ran nổ đáy hai phổi.
+Xét nghiệm cận lâm sàng:
+X quang ngực: bóng tim lệch phải, bóng hơi dạ dày bên phải.
+Tinh dịch đồ: đủ số lượng nhưng tinh trùng không di động.
+Clo mồ hôi 22 mmol/L (bình thường < 40); IgA bình thường.
+? Cơ chế bệnh sinh phù hợp nhất là gì?
 + Bất thường cấu trúc lông chuyển :: Hội chứng Kartagener: giãn phế quản, viêm xoang, đảo phủ tạng; tinh trùng bất động gây vô sinh.
 - Đột biến kênh clo CFTR tại biểu mô :: Xơ nang cũng gây vô sinh, giãn phế quản nhưng không đảo phủ tạng.
 - Thiếu α1-antitrypsin :: Gây khí phế thũng và bệnh gan.
 - Suy giảm IgA chọn lọc :: Nhiễm trùng xoang phổi tái diễn nhưng không đảo phủ tạng.
 ! Tim bên phải + viêm xoang + giãn phế quản: Kartagener.
-?E4.3T
-Trong ho ra máu lượng nhiều, nguồn chảy máu thường gặp nhất là:
+?E4.3 CS
+Bệnh nhân nam, 56 tuổi, ho ra khoảng 250 mL máu đỏ tươi từ sáng, đang chuẩn bị can thiệp nội mạch cầm máu.
+Bệnh sử: Ho đàm mủ nhiều năm, 3 ngày nay ho máu tăng dần, đã dùng thuốc cầm máu không đỡ.
+Tiền sử: Giãn phế quản sau lao phổi cũ.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,9 độ C, nhịp thở 24 lần/phút, SpO2 92% (khí trời). Ran nổ đỉnh phổi trái.
+Xét nghiệm cận lâm sàng:
+CT mạch máu ngực: giãn phế quản thùy trên trái, mạch máu ngoằn ngoèo, giãn quanh vùng tổn thương.
+Hb 11,5 g/dL; đông máu bình thường.
+? Nguồn chảy máu phù hợp nhất cần tìm khi can thiệp là gì?
 + Động mạch phế quản :: Hệ chủ, áp lực cao, chiếm khoảng 90%.
 - Động mạch phổi :: Áp lực thấp, chiếm khoảng 5% (phình Rasmussen, chấn thương do catheter).
 - Tĩnh mạch phổi :: Hiếm, ví dụ hẹp van hai lá nặng.

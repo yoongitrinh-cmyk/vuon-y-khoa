@@ -91,71 +91,142 @@
 - Hạ kali + THA: đo **tỷ số aldosterone/renin**.
 !! Bẫy thi: nhồi máu não cấp với HA 190/100, không tiêu sợi huyết: KHÔNG hạ áp.
 == Q
-?P3
-Ông Đ., 52 tuổi, đo HA tại phòng khám hai lần cách nhau 1 tuần: 164/96 và 168/98 mmHg. HA tại nhà trung bình 156/94. BMI 27, đường huyết và creatinine bình thường, ECG bình thường, không albumin niệu. Ông không triệu chứng, không dùng NSAID hay thuốc thông mũi. Cha đột quỵ năm 58 tuổi. K 4,2 mmol/L, LDL 128 mg/dL, soi đáy mắt bình thường. Khởi trị phù hợp nhất?
+?P3 TH
+Bệnh nhân nam, 52 tuổi, đến khám vì huyết áp cao phát hiện tình cờ.
+Bệnh sử: Đo tại phòng khám hai lần cách nhau 1 tuần: 164/96 và 168/98 mmHg; tại nhà trung bình 156/94 mmHg. Không triệu chứng, không dùng NSAID hay thuốc thông mũi.
+Tiền sử: Cha đột quỵ năm 58 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 168/98 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 27 kg/m2. Tim đều, không âm thổi bụng. Soi đáy mắt bình thường.
+Xét nghiệm cận lâm sàng:
+Đường huyết, creatinine bình thường; K 4,2 mmol/L; LDL-C 128 mg/dL.
+Không albumin niệu.
+ECG: bình thường.
+? Điều trị ban đầu phù hợp nhất là gì?
 + Đổi lối sống kèm viên phối hợp perindopril/amlodipine :: THA độ 2 đã xác nhận ngoài phòng khám; khuyến cáo phối hợp hai thuốc A + C ngay từ đầu.
 - Thay đổi lối sống đơn thuần 3 tháng rồi tái khám đánh giá lại :: Chỉ phù hợp cho huyết áp bình thường cao hoặc độ 1 nguy cơ thấp.
 - Bisoprolol đơn trị :: Chẹn beta không phải đầu tay khi không có chỉ định đặc hiệu (mạch vành, suy tim, loạn nhịp).
 - Perindopril kết hợp losartan :: Phối hợp ức chế men chuyển và chẹn thụ thể gây tăng kali, suy thận, không thêm lợi ích.
 ! THA độ 2 trở lên: hai thuốc, một viên, ngay từ đầu.
-?P4
-Nữ 33 tuổi, THA 2 năm, đang dùng amlodipine 10 mg, valsartan 160 mg, hydrochlorothiazide 25 mg đều đặn, HA vẫn 158/98. Hay yếu cơ và chuột rút. Na 146, K 2,8 mmol/L trước khi dùng thiazide đã là 3,1. Không âm thổi bụng. Xét nghiệm tiếp theo hợp lý nhất?
+?P4 CL
+Bệnh nhân nữ, 33 tuổi, đến khám vì huyết áp không kiểm soát.
+Bệnh sử: Uống thuốc đều đặn nhưng huyết áp vẫn cao, hay yếu cơ và chuột rút.
+Tiền sử: Tăng huyết áp 2 năm, đang dùng amlodipine 10 mg, valsartan 160 mg, hydrochlorothiazide 25 mg. Trước khi dùng thiazide, K máu đã là 3,1 mmol/L.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 158/98 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Không âm thổi bụng, không vẻ mặt tròn, không rạn da.
+Xét nghiệm cận lâm sàng:
+Na 146 mmol/L; K 2,8 mmol/L; creatinine 0,8 mg/dL.
+? Xét nghiệm tiếp theo phù hợp nhất là gì?
 + Tỷ số aldosterone/renin huyết tương :: THA kháng trị ở người trẻ kèm hạ kali tự phát là chỉ định tầm soát cường aldosterone nguyên phát.
 - Metanephrine nước tiểu 24 giờ :: Dành cho cơn kịch phát đau đầu, hồi hộp, vã mồ hôi.
 - Siêu âm Doppler động mạch thận :: Hợp lý nếu có âm thổi hoặc creatinine tăng sau ARB; ở đây hạ kali nổi bật hơn.
 - Cortisol niệu 24 giờ :: Cần thêm dấu Cushing (rạn da tím, yếu gốc chi, mặt tròn).
 ! THA + K thấp trước khi dùng lợi tiểu: aldosterone.
-?P4
-Nam 61 tuổi, HA 212/124, khó thở dữ dội 1 giờ, ngồi thở, ran ẩm hai phổi, SpO2 86%. ECG phì đại thất trái, không ST chênh. Creatinine 1,2 mg/dL. Ông bỏ thuốc hạ áp 2 tuần nay. Vã mồ hôi, nhịp thở 36, mạch 114 đều, có tiếng T4, không phù chân. X-quang: mờ hình cánh bướm quanh hai rốn phổi; troponin lần đầu bình thường. Điều trị phù hợp nhất cùng với oxy/CPAP?
+?P4 TH 115
+Bệnh nhân nam, 61 tuổi, nhập khoa Cấp cứu vì khó thở dữ dội.
+Bệnh sử: Khó thở đột ngột 1 giờ, phải ngồi thở, không đau ngực. Bỏ thuốc hạ áp 2 tuần nay.
+Tiền sử: Tăng huyết áp nhiều năm.
+Khám: Bứt rứt, vã mồ hôi, mạch 114 lần/phút, huyết áp 212/124 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 86% (khí trời). Ran ẩm hai phổi, tim đều, có tiếng T4, không phù chân.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ hình cánh bướm quanh hai rốn phổi.
+ECG: phì đại thất trái, ST không chênh.
+Troponin lần đầu bình thường; creatinine 1,2 mg/dL.
+? Cùng với oxy/CPAP, thuốc điều trị phù hợp nhất là gì?
 + Nitroglycerin và furosemide tĩnh mạch :: THA cấp cứu có phù phổi cấp; giãn mạch giảm tiền tải và hậu tải nhanh. Đích là hạ tâm thu < 140 ngay.
 - Nifedipine 10 mg ngậm dưới lưỡi :: Hạ áp không kiểm soát, gây thiếu máu não và cơ tim.
 - Esmolol truyền tĩnh mạch :: Ức chế co bóp trong phù phổi cấp có thể làm suy tim nặng thêm.
 - Amlodipine 10 mg uống, hạ dần trong 48 giờ :: Cách xử trí của THA khẩn cấp, không có tổn thương cơ quan đích.
 ! Tìm tổn thương đích trước, rồi chọn thuốc theo cơ quan bị tổn thương.
-?P5
-Nam 70 tuổi, yếu nửa người phải và nói khó từ lúc 6 giờ sáng, nay là 13 giờ. HA 196/104 mmHg, tỉnh, đường huyết 142 mg/dL. CT não không xuất huyết. CT mạch không tắc mạch lớn. Ông có THA dùng amlodipine, không dùng kháng đông. NIHSS 9 điểm, mạch 78 đều, SpO2 96%, không đau ngực, không khó thở, phổi trong. Quyết định về huyết áp nào đúng?
+?P5 PH 114
+Bệnh nhân nam, 70 tuổi, nhập khoa Cấp cứu vì yếu nửa người phải.
+Bệnh sử: Yếu nửa người phải và nói khó từ lúc 6 giờ sáng, nay là 13 giờ. Không đau ngực, không khó thở.
+Tiền sử: Tăng huyết áp dùng amlodipine. Không dùng kháng đông.
+Khám: Tỉnh, mạch 78 lần/phút, huyết áp 196/104 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Yếu nửa người phải, NIHSS 9 điểm. Phổi trong.
+Xét nghiệm cận lâm sàng:
+Đường huyết 142 mg/dL.
+CT não: không xuất huyết.
+CT mạch máu não: không tắc mạch lớn.
+? Quyết định về huyết áp phù hợp nhất là gì?
 + Không dùng thuốc hạ áp lúc này, theo dõi sát :: Nhồi máu não ngoài cửa sổ tiêu sợi huyết (7 giờ), chỉ hạ áp khi > 220/120; hạ áp làm giảm tưới máu vùng tranh tối tranh sáng.
 - Hạ xuống < 140/90 trong 1 giờ bằng nicardipine :: Có hại trong nhồi máu não cấp; đích này gần với xuất huyết não.
 - Hạ xuống < 185/110 rồi truyền alteplase :: Đã quá 4,5 giờ.
 - Hạ 25% huyết áp trung bình trong giờ đầu :: Nguyên tắc chung không áp dụng cho nhồi máu não.
 ! Não thiếu máu cần huyết áp. Ba mốc: 220/120 (không tiêu sợi huyết), 185/110 (có), 180 xuống 130–150 (xuất huyết não).
-?P5
-Nữ 58 tuổi, đái tháo đường 10 năm, albumin niệu 420 mg/g, eGFR 52, HA 152/88 với amlodipine 5 mg. Bắt đầu perindopril 5 mg. Sau 2 tuần: HA 136/80, creatinine từ 1,15 tăng lên 1,40 mg/dL (tăng 22%), K 5,1 mmol/L. Bà không tiêu chảy, không dùng NSAID hay lợi tiểu; siêu âm hai thận đều nhau, không ứ nước. Xử trí đúng nhất?
+?P5 TH 68
+Bệnh nhân nữ, 58 tuổi, tái khám sau 2 tuần uống thuốc mới.
+Bệnh sử: Bắt đầu perindopril 5 mg cách đây 2 tuần vì huyết áp 152/88 mmHg dù dùng amlodipine 5 mg. Không tiêu chảy, không dùng NSAID hay lợi tiểu.
+Tiền sử: Đái tháo đường 10 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 136/80 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Không phù.
+Xét nghiệm cận lâm sàng:
+Creatinine từ 1,15 tăng lên 1,40 mg/dL (tăng 22%); K 5,1 mmol/L.
+Trước điều trị: albumin niệu 420 mg/g, eGFR 52 mL/phút/1,73 m2.
+Siêu âm: hai thận đều nhau, không ứ nước.
+? Xử trí phù hợp nhất là gì?
 + Tiếp tục perindopril, thử lại sau 1–2 tuần :: Creatinine tăng < 30% sau khởi trị là chấp nhận được, phản ánh giảm áp lực lọc và có lợi lâu dài. Dặn ăn giảm kali trong lúc chờ.
 - Ngưng perindopril vĩnh viễn vì suy thận :: Chỉ ngưng và tìm hẹp động mạch thận khi tăng > 30%, hoặc K > 5,5–6.
 - Đổi sang losartan để tránh tăng creatinine :: Cơ chế huyết động giống nhau, không tránh được.
 - Thêm spironolactone để tăng tác dụng :: K 5,1 và eGFR 52 làm nguy cơ tăng kali máu cao.
 ! Sau khi cho ACEi/ARB: kiểm tra creatinine và K sau 1–2 tuần, ngưỡng 30%.
-?E1.4
-Nam 48 tuổi, đột ngột đau ngực như xé lan ra sau lưng, vã mồ hôi. HA tay phải 198/110, tay trái 152/90, mạch 108. Âm thổi tâm trương bờ trái xương ức. X-quang: trung thất rộng. Ông có THA bỏ điều trị 3 năm, hút thuốc. Tỉnh, da lạnh, phổi trong, không yếu liệt. ECG: nhịp nhanh xoang, không ST chênh; troponin bình thường, creatinine 1,1 mg/dL. Trong khi chờ CT mạch, thuốc đầu tiên nên dùng?
+?E1.4 TH 33
+Bệnh nhân nam, 48 tuổi, nhập khoa Cấp cứu vì đau ngực dữ dội.
+Bệnh sử: Đột ngột đau ngực như xé, lan ra sau lưng, vã mồ hôi.
+Tiền sử: Tăng huyết áp bỏ điều trị 3 năm, hút thuốc lá.
+Khám: Tỉnh, da lạnh, mạch 108 lần/phút, huyết áp 198/110 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời) đo ở tay phải, tay trái huyết áp 152/90 mmHg. Âm thổi tâm trương bờ trái xương ức. Phổi trong, không yếu liệt.
+Xét nghiệm cận lâm sàng:
+X quang ngực: trung thất rộng.
+ECG: nhịp nhanh xoang, ST không chênh.
+Troponin bình thường; creatinine 1,1 mg/dL.
+? Trong khi chờ CT mạch máu, thuốc đầu tiên phù hợp nhất là gì?
 + Esmolol tĩnh mạch, đưa nhịp tim < 60 :: Bóc tách động mạch chủ; chẹn beta trước để giảm lực xé, rồi mới thêm giãn mạch đưa tâm thu < 120.
 - Nitroprusside truyền tĩnh mạch đơn thuần :: Gây nhịp nhanh phản xạ, tăng lực xé thành động mạch chủ.
 - Aspirin và heparin :: Có hại nếu bóc tách; phải loại trừ trước.
 - Alteplase :: Chống chỉ định tuyệt đối khi nghi bóc tách.
 ! Bóc tách: nhịp trước, áp sau.
-?E2.3T
-Phối hợp thuốc hạ áp nào KHÔNG được khuyến cáo?
-+ Ức chế men chuyển + chẹn thụ thể :: Tăng kali, suy thận, tụt huyết áp mà không giảm thêm biến cố.
-- Ức chế men chuyển + chẹn kênh canxi :: Phối hợp đầu tay.
-- Chẹn thụ thể + thiazide :: Phối hợp đầu tay.
-- Chẹn kênh canxi DHP + thiazide :: Phối hợp được, dùng khi không dùng được A.
+?E2.3 AT
+Bệnh nhân nam, 59 tuổi, tái khám tăng huyết áp, mang theo toa thuốc của hai phòng khám khác nhau.
+Bệnh sử: Uống cả hai toa 3 tuần nay. Thỉnh thoảng choáng khi đứng dậy.
+Tiền sử: Tăng huyết áp, đái tháo đường típ 2. Toa một: perindopril 5 mg, amlodipine 5 mg. Toa hai: losartan 50 mg, indapamide 1,5 mg.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Không phù.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,3 mg/dL (nền 1,0); K 5,6 mmol/L; Na 137 mmol/L.
+? Cặp thuốc nào trong hai toa trên cần tách bỏ là phù hợp nhất?
++ Perindopril và losartan :: Phối hợp ức chế men chuyển với chẹn thụ thể tăng nguy cơ tăng kali, tổn thương thận cấp và tụt áp mà không thêm lợi ích tim mạch.
+- Perindopril và amlodipine :: Phối hợp được khuyến cáo hàng đầu.
+- Losartan và indapamide :: Phối hợp tốt, thiazide làm giảm bớt xu hướng tăng kali.
+- Amlodipine và indapamide :: Phối hợp được, có bằng chứng ở người lớn tuổi.
 ! A không đi với A.
-?E3.4
-Nữ 29 tuổi, thai 22 tuần, HA 156/98 và 154/96 đo cách 6 giờ, không protein niệu, tiểu cầu và men gan bình thường. Chị mang thai con so, không hen, không trầm cảm. Không nhức đầu, không đau hạ sườn phải, phản xạ gân xương bình thường, thai phát triển đúng tuổi. Thuốc hạ áp nào phù hợp?
+?E3.4 TH 80
+Thai phụ 29 tuổi, PARA 0000, thai 22 tuần, đến khám thai vì huyết áp cao.
+Bệnh sử: Đo huyết áp 156/98 và 154/96 mmHg cách nhau 6 giờ. Không nhức đầu, không nhìn mờ, không đau hạ sườn phải.
+Tiền sử: Không hen, không trầm cảm, không tăng huyết áp trước mang thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 154/96 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phản xạ gân xương bình thường, không phù. Bề cao tử cung đúng tuổi thai.
+Xét nghiệm cận lâm sàng:
+Không protein niệu; tiểu cầu và men gan bình thường; creatinine 0,6 mg/dL.
+? Thuốc hạ áp phù hợp nhất là gì?
 + Methyldopa uống :: An toàn trong thai kỳ, có kinh nghiệm lâu dài; labetalol và nifedipine phóng thích chậm cũng được dùng.
 - Enalapril :: Gây suy thận thai, thiểu ối, dị tật; chống chỉ định.
 - Losartan :: Cùng nhóm tác động lên hệ renin, chống chỉ định.
 - Spironolactone :: Kháng androgen, không dùng trong thai kỳ.
 ! Thai kỳ: "Mẹ Là Nhất" = Methyldopa, Labetalol, Nifedipine.
-?E4.4
-Nam 66 tuổi, HA phòng khám 172/98 nhiều lần nhưng HA tại nhà luôn 124–130/76–80. Không triệu chứng, không tổn thương cơ quan đích, xét nghiệm bình thường. Ông đo đúng tư thế bằng máy đã chuẩn hóa, luôn hồi hộp khi vào viện, gần đây thỉnh thoảng choáng khi đứng dậy. Bác sĩ định thêm thuốc thứ ba vào amlodipine và telmisartan. Bước nào hợp lý nhất?
+?E4.4 CL
+Bệnh nhân nam, 66 tuổi, đến khám vì huyết áp cao dù đang dùng hai thuốc.
+Bệnh sử: Huyết áp tại phòng khám 172/98 mmHg nhiều lần, nhưng tại nhà luôn 124–130/76–80 mmHg, đo đúng tư thế bằng máy đã chuẩn hóa. Luôn hồi hộp khi vào viện, gần đây thỉnh thoảng choáng khi đứng dậy. Bác sĩ định thêm thuốc thứ ba.
+Tiền sử: Tăng huyết áp, đang dùng amlodipine và telmisartan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 172/98 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim phổi bình thường, không tổn thương cơ quan đích.
+Xét nghiệm cận lâm sàng:
+Creatinine, K máu, ECG, tổng phân tích nước tiểu bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Đo huyết áp 24 giờ trước đã :: Nghi hiệu ứng áo choàng trắng; thêm thuốc có thể gây tụt huyết áp.
 - Thêm indapamide ngay :: Không cần nếu HA ngoài phòng khám đã đạt đích.
 - Chụp CT mạch thận tìm hẹp động mạch :: Chưa phải THA kháng trị thực sự.
 - Ngưng toàn bộ thuốc :: HA tại nhà đạt đích là nhờ thuốc.
 ! THA "kháng trị" phải loại trừ giả kháng trị: đo sai, áo choàng trắng, không uống thuốc.
-?E3.5
-Nam 57 tuổi, THA, gút, đang uống hydrochlorothiazide 25 mg và losartan 50 mg. Ba tuần sau thêm ibuprofen đau gối, HA tăng từ 128/78 lên 158/92, phù nhẹ cổ chân, creatinine từ 0,9 lên 1,6 mg/dL, K 5,4. Không tiền sử bệnh thận, siêu âm hai thận bình thường, cặn lắng nước tiểu sạch. Giải thích và xử trí đúng nhất?
+?E3.5 PH 70
+Bệnh nhân nam, 57 tuổi, đến khám vì huyết áp tăng trở lại và phù nhẹ cổ chân.
+Bệnh sử: 3 tuần trước tự uống thêm ibuprofen vì đau gối. Huyết áp tăng từ 128/78 lên 158/92 mmHg.
+Tiền sử: Tăng huyết áp, gút. Đang uống hydrochlorothiazide 25 mg và losartan 50 mg. Không tiền sử bệnh thận.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 158/92 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phù nhẹ cổ chân, phổi trong.
+Xét nghiệm cận lâm sàng:
+Creatinine từ 0,9 lên 1,6 mg/dL; K 5,4 mmol/L.
+Siêu âm hai thận bình thường; cặn lắng nước tiểu sạch.
+? Giải thích và xử trí phù hợp nhất là gì?
 + Hại thận do NSAID + ARB + lợi tiểu; ngưng ibuprofen :: NSAID làm co tiểu động mạch đến, giữ muối nước, mất tác dụng hạ áp; đây là tương tác kinh điển.
 - THA tiến triển; tăng losartan lên 100 mg :: Làm nặng thêm suy thận và tăng kali.
 - Gút gây bệnh thận; thêm colchicine liều cao :: Không giải thích được diễn tiến 3 tuần sau NSAID.
@@ -223,64 +294,131 @@ Nam 57 tuổi, THA, gút, đang uống hydrochlorothiazide 25 mg và losartan 50
 - Đau xuất hiện khi nghỉ, mới khởi phát hoặc tăng dần = hội chứng vành **cấp**, không còn là mạn.
 !! Bẫy thi: đau thắt ngực Prinzmetal (đau nửa đêm, ST chênh thoáng qua) dùng chẹn canxi, TRÁNH chẹn beta.
 == Q
-?P3
-Ông G., 63 tuổi, THA, hút thuốc, 4 tháng nay nặng sau xương ức khi leo 1 tầng lầu, hết sau 3 phút nghỉ, tần suất không đổi. ECG lúc nghỉ bình thường, siêu âm tim EF 60%. Nhịp tim 82, HA 142/84. Toa thuốc ban đầu nào đầy đủ nhất?
+?P3 TH
+Bệnh nhân nam, 63 tuổi, đến khám vì nặng ngực khi gắng sức.
+Bệnh sử: 4 tháng nay nặng sau xương ức khi leo 1 tầng lầu, hết sau 3 phút nghỉ, tần suất không đổi.
+Tiền sử: Tăng huyết áp, hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 142/84 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim đều, không âm thổi, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG lúc nghỉ: bình thường.
+Siêu âm tim: EF 60%, không rối loạn vận động vùng.
+? Toa thuốc ban đầu phù hợp nhất là gì?
 + Aspirin, atorvastatin, bisoprolol, nitroglycerin khi cần :: Bao gồm thuốc giảm biến cố (aspirin, statin) và giảm triệu chứng (chẹn beta), cùng thuốc cắt cơn.
 - Nitrate kéo dài đơn thuần :: Chỉ giảm triệu chứng, không giảm biến cố, dễ lờn thuốc.
 - Aspirin, clopidogrel, enoxaparin :: Phác đồ của hội chứng vành cấp.
 - Bisoprolol phối hợp verapamil để giảm nhu cầu oxy tối đa :: Nguy cơ nhịp chậm, block nhĩ thất.
 ! Toa mạch vành mạn thiếu statin hoặc aspirin là toa thiếu.
-?P4
-Nữ 64 tuổi, THA, đau ngực không điển hình khi gắng sức. ECG: block nhánh trái hoàn toàn. Đi lại hạn chế vì thoái hóa khớp gối. Bà đau sau xương ức khi đi chợ, kéo dài 5–10 phút, lúc giảm khi nghỉ lúc không. Không hen, không block nhĩ thất. HA 142/84, mạch 70, EF 58%, LDL 148 mg/dL. Thăm dò không xâm lấn phù hợp nhất?
+?P4 CL
+Bệnh nhân nữ, 64 tuổi, đến khám vì đau ngực.
+Bệnh sử: Đau sau xương ức khi đi chợ, kéo dài 5–10 phút, lúc giảm khi nghỉ lúc không. Đi lại hạn chế vì đau khớp gối.
+Tiền sử: Tăng huyết áp, thoái hóa khớp gối. Không hen.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 142/84 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim đều, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: block nhánh trái hoàn toàn, không block nhĩ thất.
+Siêu âm tim: EF 58%.
+LDL-C 148 mg/dL.
+? Thăm dò không xâm lấn phù hợp nhất là gì?
 + Xạ hình tim với adenosine :: ECG nền không đọc được ST và không gắng sức được; hình ảnh bằng thuốc giãn mạch là phù hợp, nhất là trong block nhánh trái.
 - ECG gắng sức thảm lăn theo protocol Bruce :: Block nhánh trái làm ST không diễn giải được, lại không đi được.
 - Holter ECG 24 giờ :: Độ nhạy thấp cho thiếu máu cục bộ.
 - Men tim lặp lại sau 3 giờ :: Dành cho hội chứng vành cấp.
 ! Hai câu hỏi trước test gắng sức: ECG nền đọc được không? Bệnh nhân đi được không?
-?P5
-Nam 59 tuổi, đái tháo đường típ 2, đau thắt ngực CCS III dù bisoprolol, amlodipine, trimetazidine. Chụp mạch vành: hẹp 80% LAD đoạn gần, 85% LCx, 75% RCA; SYNTAX 29; EF 42%. HbA1c 7,9%, creatinine 1,0 mg/dL, chưa từng đột quỵ, chức năng hô hấp bình thường. HA 128/76, mạch 58; nguy cơ phẫu thuật được đánh giá thấp. Phương án tái thông tốt nhất?
+?P5 CT
+Bệnh nhân nam, 59 tuổi, được hội chẩn về tái thông mạch vành.
+Bệnh sử: Đau thắt ngực CCS III dù đang dùng bisoprolol, amlodipine, trimetazidine.
+Tiền sử: Đái tháo đường típ 2. Chưa từng đột quỵ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 58 lần/phút, huyết áp 128/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim đều, phổi trong.
+Xét nghiệm cận lâm sàng:
+Chụp mạch vành: hẹp 80% LAD đoạn gần, 85% LCx, 75% RCA; điểm SYNTAX 29.
+Siêu âm tim: EF 42%.
+HbA1c 7,9%; creatinine 1,0 mg/dL; chức năng hô hấp bình thường.
+Nguy cơ phẫu thuật được đánh giá thấp.
+? Phương án tái thông phù hợp nhất là gì?
 + Phẫu thuật bắc cầu động mạch vành :: Bệnh 3 nhánh kèm đái tháo đường và EF giảm: CABG giảm tử vong và nhồi máu so với PCI (thử nghiệm FREEDOM).
 - PCI đặt stent phủ thuốc 3 nhánh :: Kém hơn CABG về sống còn ở người đái tháo đường bệnh nhiều nhánh.
 - Tiếp tục nội khoa, thêm ranolazine :: Đã thất bại nội khoa và có tổn thương ảnh hưởng tiên lượng.
 - Tiêu sợi huyết :: Không có vai trò trong hội chứng mạch vành mạn.
 ! Đái tháo đường + nhiều nhánh = CABG.
-?P4
-Nữ 42 tuổi, đau thắt ngực lúc 4–5 giờ sáng, mỗi cơn 10 phút, không liên quan gắng sức, hút thuốc 1 gói/ngày, hay đau nửa đầu. ECG trong cơn: ST chênh lên DII, DIII, aVF rồi về bình thường khi hết đau. Mạch vành không hẹp. Điều trị dài hạn?
+?P4 TH
+Bệnh nhân nữ, 42 tuổi, đến khám vì đau thắt ngực về sáng.
+Bệnh sử: Đau ngực lúc 4–5 giờ sáng, mỗi cơn 10 phút, không liên quan gắng sức.
+Tiền sử: Hút thuốc lá 1 gói/ngày, hay đau nửa đầu.
+Khám: Ngoài cơn: mạch 74 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời), tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+ECG trong cơn: ST chênh lên DII, DIII, aVF, trở về bình thường khi hết đau.
+Chụp mạch vành: không hẹp.
+? Điều trị dài hạn phù hợp nhất là gì?
 + Diltiazem và bỏ thuốc lá :: Đau thắt ngực do co thắt mạch vành; chẹn kênh canxi là đầu tay, thuốc lá là yếu tố kích thích chính.
 - Propranolol :: Chẹn beta không chọn lọc để lại tác dụng alpha gây co thắt nặng hơn.
 - Aspirin liều cao :: Có thể làm nặng co thắt do giảm prostacyclin.
 - Đặt stent động mạch vành phải :: Không có hẹp cố định.
 ! Đau nửa đêm + ST chênh thoáng qua: canxi, không beta.
-?P5
-Nam 67 tuổi, đặt stent LAD chương trình 4 tháng trước, đang aspirin + clopidogrel + atorvastatin. Nay cần mổ cắt đại tràng do ung thư, hội chẩn trong 1 tuần. Nguy cơ chảy máu của phẫu thuật cao. Hướng xử lý kháng tiểu cầu hợp lý nhất?
+?P5 TH 110
+Bệnh nhân nam, 67 tuổi, được hội chẩn trước mổ cắt đại tràng do ung thư, dự kiến trong 1 tuần.
+Bệnh sử: Hiện không đau ngực, đi bộ 1 km không mệt.
+Tiền sử: Đặt stent LAD chương trình 4 tháng trước, đang dùng aspirin + clopidogrel + atorvastatin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim đều, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp xoang, không thiếu máu cơ tim.
+Hb 11,2 g/dL; tiểu cầu 260 G/L.
+Phẫu thuật được xếp nguy cơ chảy máu cao.
+? Hướng xử trí thuốc kháng tiểu cầu phù hợp nhất là gì?
 + Ngưng clopidogrel 5 ngày trước mổ, giữ aspirin :: Bệnh ác tính không trì hoãn được; đã qua ≥ 1–3 tháng, giữ aspirin để giảm nguy cơ huyết khối stent. Quyết định sau hội chẩn tim mạch; dùng lại clopidogrel sớm sau mổ.
 - Ngưng cả hai thuốc 10 ngày và bắc cầu bằng enoxaparin :: Heparin không thay thế được kháng tiểu cầu trong ngừa huyết khối stent.
 - Giữ nguyên cả hai, mổ ngay :: Nguy cơ chảy máu cao không cần thiết.
 - Hoãn mổ ung thư thêm 8 tháng cho đủ DAPT 12 tháng :: Hại cho tiên lượng ung thư; DAPT ở bệnh mạn chỉ cần 6 tháng, có thể ngắn hơn.
 ! Aspirin là thuốc cuối cùng được phép ngưng ở người mang stent.
-?E1.3T
-Thuốc nào có bằng chứng giảm biến cố tim mạch (không chỉ giảm đau) ở hội chứng mạch vành mạn?
-+ Statin cường độ cao :: Giảm nhồi máu, đột quỵ và tử vong.
+?E1.3 TH
+Bệnh nhân nam, 61 tuổi, tái khám đau thắt ngực ổn định, muốn bớt thuốc.
+Bệnh sử: Hiện đau ngực 1 lần mỗi tháng khi leo dốc. Bệnh nhân nói: "chỉ giữ thuốc nào giúp tôi khỏi nhồi máu thôi".
+Tiền sử: Hội chứng mạch vành mạn. Đang dùng aspirin, rosuvastatin 20 mg, isosorbide mononitrate, trimetazidine, ivabradine.
+Khám: Tỉnh, tiếp xúc tốt, mạch 62 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+LDL-C 62 mg/dL.
+Siêu âm tim: EF 60%.
+? Ngoài aspirin, thuốc nào trong toa có bằng chứng giảm biến cố tim mạch nên cần giữ lại nhất?
++ Rosuvastatin 20 mg :: Statin giảm tử vong và nhồi máu cơ tim, ổn định mảng xơ vữa.
 - Isosorbide mononitrate :: Chỉ giảm triệu chứng.
-- Trimetazidine :: Thuốc hàng hai giảm đau thắt ngực.
-- Ivabradine :: Giảm triệu chứng, không cải thiện sống còn trong mạch vành mạn không suy tim.
+- Trimetazidine :: Giảm đau thắt ngực, không giảm biến cố.
+- Ivabradine :: Giảm nhịp tim và triệu chứng; không giảm biến cố ở bệnh mạch vành có EF bình thường.
 ! Sống lâu: aspirin, statin, ACEi, và chẹn beta nếu EF giảm hoặc sau nhồi máu.
-?E2.4
-Nam 60 tuổi, đau thắt ngực ổn định dùng atenolol 50 mg, còn đau 2 lần/tuần. HA 138/82, nhịp tim 58. Đau khi leo 2 tầng lầu, hết sau 3 phút nghỉ, ba tháng nay không đổi. EF 60%, nhịp xoang, PR 180 ms; ông đã dùng aspirin và statin. Bước tăng thuốc phù hợp?
+?E2.4 TH
+Bệnh nhân nam, 60 tuổi, tái khám vì còn đau thắt ngực.
+Bệnh sử: Còn đau 2 lần/tuần khi leo 2 tầng lầu, hết sau 3 phút nghỉ, 3 tháng nay không đổi.
+Tiền sử: Đau thắt ngực ổn định, đang dùng atenolol 50 mg, aspirin và statin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 58 lần/phút, huyết áp 138/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim đều, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp xoang, PR 180 ms.
+Siêu âm tim: EF 60%.
+? Bước tăng thuốc phù hợp nhất là gì?
 + Thêm amlodipine :: Nhịp tim đã đạt đích nên không tăng chẹn beta; amlodipine giãn mạch vành, không làm chậm nhịp.
 - Thêm verapamil :: Phối hợp với atenolol khi nhịp 58 dễ gây block, vô tâm thu.
 - Tăng atenolol lên 100 mg :: Nhịp tim đã 58, nguy cơ nhịp chậm.
 - Thêm ivabradine :: Làm chậm nhịp thêm; chỉ dùng khi nhịp > 70–80.
 ! Nhìn nhịp tim và huyết áp để chọn thuốc tiếp theo.
-?E3.4
-Nam 55 tuổi đau thắt ngực ổn định, đang dùng isosorbide mononitrate. Ông còn đau nhẹ khi leo dốc khoảng 2 lần mỗi tháng, HA 122/74, mạch 64, EF 57%. Thuốc khác: bisoprolol, aspirin, atorvastatin. Ông xin toa sildenafil để dùng cuối tuần. Lời khuyên đúng nhất?
+?E3.4 AT
+Bệnh nhân nam, 55 tuổi, tái khám đau thắt ngực, xin toa sildenafil để dùng cuối tuần.
+Bệnh sử: Còn đau nhẹ khi leo dốc khoảng 2 lần mỗi tháng.
+Tiền sử: Đau thắt ngực ổn định, đang dùng isosorbide mononitrate, bisoprolol, aspirin, atorvastatin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 64 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 57%.
+? Lời khuyên phù hợp nhất là gì?
 + Không dùng chung; phải đổi thuốc đau thắt ngực :: Cộng hưởng tăng cGMP gây tụt huyết áp nặng, có thể tử vong.
 - Dùng chung được nếu uống cách nhau ít nhất 6 giờ :: Cần ít nhất 24 giờ (sildenafil), 48 giờ (tadalafil) giữa liều PDE5 và nitrate; người dùng nitrate mỗi ngày thì chống chỉ định.
 - Dùng chung được nếu giảm nửa liều sildenafil :: Vẫn nguy hiểm.
 - Dùng nitroglycerin ngậm trước để an toàn hơn :: Càng nguy hiểm.
 ! Nitrate và PDE5i không bao giờ gặp nhau.
-?E4.4
-Nữ 50 tuổi, đau ngực không điển hình, không yếu tố nguy cơ ngoài THA nhẹ, ECG và siêu âm tim bình thường. Bà đau nhói ngực trái vài phút, cả khi gắng sức lẫn lúc nghỉ, 2 tháng nay. HA 136/84, nhịp xoang 62, BMI 24, creatinine 0,8 mg/dL, không dị ứng thuốc cản quang. Xác suất tiền nghiệm thấp–trung bình. Thăm dò có giá trị loại trừ bệnh mạch vành tốt nhất?
+?E4.4 CL
+Bệnh nhân nữ, 50 tuổi, đến khám vì đau nhói ngực trái.
+Bệnh sử: 2 tháng nay đau nhói ngực trái vài phút, cả khi gắng sức lẫn lúc nghỉ. Xác suất tiền nghiệm bệnh mạch vành thấp – trung bình.
+Tiền sử: Tăng huyết áp nhẹ. Không dị ứng thuốc cản quang.
+Khám: Tỉnh, tiếp xúc tốt, mạch 62 lần/phút, huyết áp 136/84 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 24 kg/m2. Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp xoang, bình thường.
+Siêu âm tim: bình thường.
+Creatinine 0,8 mg/dL.
+? Thăm dò phù hợp nhất để loại trừ bệnh mạch vành là gì?
 + CT mạch vành cản quang :: Giá trị tiên đoán âm rất cao, thích hợp loại trừ ở nhóm này.
 - Chụp mạch vành xâm lấn :: Quá xâm lấn cho xác suất thấp.
 - Troponin một lần :: Không đánh giá được hẹp mạn tính.
@@ -344,64 +482,128 @@ Nữ 50 tuổi, đau ngực không điển hình, không yếu tố nguy cơ ngo
 - Tái kiểm tra 4–12 tuần.
 !! Bẫy thi: men gan tăng nhẹ < 3 lần hoặc gan nhiễm mỡ KHÔNG phải lý do ngưng statin.
 == Q
-?P3
-Nam 56 tuổi, đái tháo đường típ 2 bảy năm, không bệnh tim mạch, HA 134/82, không hút thuốc, albumin niệu âm. LDL-C 118 mg/dL. HbA1c 7,1%, eGFR 88, TG 168 mg/dL, HDL 42 mg/dL, men gan bình thường, không bệnh võng mạc, gia đình không có bệnh mạch vành sớm. Điều trị lipid phù hợp nhất?
+?P3 TH
+Bệnh nhân nam, 56 tuổi, tái khám đái tháo đường, hỏi có cần thuốc mỡ máu không.
+Bệnh sử: Không đau ngực, không khó thở. Gia đình không có bệnh mạch vành sớm.
+Tiền sử: Đái tháo đường típ 2 bảy năm. Không bệnh tim mạch, không hút thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 134/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mạch chi bắt đều, soi đáy mắt không bệnh võng mạc.
+Xét nghiệm cận lâm sàng:
+LDL-C 118; HDL-C 42; triglyceride 168 mg/dL.
+HbA1c 7,1%; eGFR 88 mL/phút/1,73 m2; albumin niệu âm tính; men gan bình thường.
+? Điều trị lipid máu phù hợp nhất là gì?
 + Statin cường độ trung bình :: Đái tháo đường 40–75 tuổi có chỉ định statin trung bình bất kể LDL nền; nâng lên cao khi nhiều yếu tố nguy cơ.
 - Không cần thuốc vì LDL-C < 130 :: Quyết định dựa trên nguy cơ, không dựa trên LDL đơn thuần.
 - Fenofibrate :: Không có chỉ định khi triglyceride không cao.
 - Ezetimibe đơn trị :: Chỉ thêm vào statin hoặc khi không dung nạp statin.
 ! Đái tháo đường, 40–75 tuổi: có statin.
-?P4
-Nam 62 tuổi, nhồi máu cơ tim 5 tháng trước, đang dùng atorvastatin 80 mg đều đặn. LDL-C ban đầu 142, nay 86 mg/dL. Không đau cơ, men gan bình thường. Ông đã bỏ thuốc lá, ăn giảm béo bão hòa. HDL 41, TG 138 mg/dL, HbA1c 5,7%, TSH bình thường, EF 52%, HA 124/76; dùng thêm aspirin, ticagrelor, bisoprolol. Bước tiếp theo?
+?P4 TH
+Bệnh nhân nam, 62 tuổi, tái khám sau nhồi máu cơ tim.
+Bệnh sử: Nhồi máu cơ tim 5 tháng trước, nay không đau ngực, không đau cơ. Đã bỏ thuốc lá, ăn giảm béo bão hòa.
+Tiền sử: Đang dùng atorvastatin 80 mg đều đặn, aspirin, ticagrelor, bisoprolol.
+Khám: Tỉnh, tiếp xúc tốt, mạch 62 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+LDL-C ban đầu 142, nay 86 mg/dL; HDL-C 41; triglyceride 138 mg/dL.
+HbA1c 5,7%; TSH và men gan bình thường.
+Siêu âm tim: EF 52%.
+? Bước điều trị tiếp theo phù hợp nhất là gì?
 + Thêm ezetimibe 10 mg :: ASCVD nguy cơ rất cao, LDL-C còn ≥ 70 dù statin tối đa; ezetimibe là bước kế tiếp, uống và rẻ.
 - Đổi sang pravastatin 40 mg :: Là statin cường độ trung bình, LDL sẽ tăng.
 - Thêm gemfibrozil :: Tăng nguy cơ tiêu cơ vân, không giảm biến cố.
 - Giữ nguyên vì LDL đã < 100 :: Chưa đạt mục tiêu của nhóm nguy cơ rất cao.
 ! Statin tối đa → ezetimibe → PCSK9.
-?P5
-Nữ 58 tuổi, dùng simvastatin 40 mg 2 năm. Mười ngày trước được kê clarithromycin vì viêm phế quản. Nay đau mỏi cơ hai đùi dữ dội, nước tiểu sẫm màu. CK 18.400 U/L, creatinine 2,1 mg/dL (nền 0,8), K 5,8. Không sốt, không ban da, HA 112/68, tiểu 25 mL/giờ. Que thử nước tiểu: máu 3+, soi không có hồng cầu. Xử trí đúng nhất?
+?P5 PH 104
+Bệnh nhân nữ, 58 tuổi, nhập khoa Cấp cứu vì đau cơ và tiểu sẫm màu.
+Bệnh sử: 10 ngày trước được kê clarithromycin vì viêm phế quản. Nay đau mỏi cơ hai đùi dữ dội, nước tiểu sẫm màu, tiểu ít.
+Tiền sử: Dùng simvastatin 40 mg 2 năm.
+Khám: Tỉnh, mạch 96 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Ấn đau cơ hai đùi, không ban da. Nước tiểu 25 mL/giờ.
+Xét nghiệm cận lâm sàng:
+CK 18.400 U/L; creatinine 2,1 mg/dL (nền 0,8); K 5,8 mmol/L.
+Que thử nước tiểu: máu 3+, soi không có hồng cầu.
+? Xử trí phù hợp nhất là gì?
 + Ngưng hai thuốc, truyền dịch đẳng trương tích cực :: Tiêu cơ vân do clarithromycin ức chế CYP3A4 làm tăng nồng độ simvastatin; bù dịch bảo vệ thận. Đồng thời xử trí tăng kali.
 - Đổi sang rosuvastatin và tái khám 1 tháng :: Không tái dùng statin khi đang tiêu cơ vân; cần nhập viện.
 - Bổ sung coenzyme Q10, tiếp tục simvastatin liều thấp hơn :: Nguy hiểm, CK > 10 lần giới hạn trên.
 - Prednisone 60 mg/ngày vì viêm đa cơ :: Diễn tiến cấp, có tương tác thuốc rõ.
 ! Simvastatin/atorvastatin + clarithromycin: đổi kháng sinh (azithromycin) hoặc tạm ngưng statin.
-?P5
-Nam 34 tuổi khám vì anh ruột nhồi máu cơ tim lúc 41 tuổi. Gân gót hai bên dày, có u cục. TC 372, HDL 44, TG 130, LDL 302 mg/dL; TSH, glucose, nước tiểu bình thường. Anh không hút thuốc, BMI 23, HA 122/74, có vòng trắng quanh giác mạc, không đau ngực. Cha đột tử năm 45 tuổi. Men gan bình thường. Kế hoạch nào đúng nhất?
+?P5 PH
+Bệnh nhân nam, 34 tuổi, đến khám vì lo bệnh tim giống người nhà.
+Bệnh sử: Không đau ngực, không khó thở.
+Tiền sử: Anh ruột nhồi máu cơ tim lúc 41 tuổi, cha đột tử năm 45 tuổi. Không hút thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 23 kg/m2. Gân gót hai bên dày, có u cục; vòng trắng quanh giác mạc.
+Xét nghiệm cận lâm sàng:
+Cholesterol toàn phần 372; HDL-C 44; triglyceride 130; LDL-C 302 mg/dL.
+TSH, glucose, men gan, nước tiểu bình thường.
+? Kế hoạch xử trí phù hợp nhất là gì?
 + Rosuvastatin 40 mg và tầm soát người thân bậc một :: Tăng cholesterol gia đình (LDL ≥ 190, u vàng gân); điều trị ngay cường độ cao và tầm soát theo dòng họ. Dự kiến phải thêm ezetimibe để đạt đích.
 - Tính nguy cơ ASCVD 10 năm; nếu < 7,5% thì chỉ thay đổi lối sống :: Không dùng máy tính nguy cơ khi LDL ≥ 190 hoặc ngoài 40–79 tuổi.
 - Ăn kiêng 6 tháng rồi đánh giá lại :: Chế độ ăn không đủ để giảm LDL từ 302.
 - Fenofibrate 160 mg :: Hạ LDL ít, TG bình thường.
 ! U vàng gân gót + gia đình bệnh mạch vành sớm: đừng tính nguy cơ, hãy điều trị.
-?P4
-Nam 45 tuổi, béo phì, uống rượu mỗi ngày, đường huyết đói 168 mg/dL. TG 1.450 mg/dL, huyết thanh đục như sữa, HDL 28. Không đau bụng. BMI 33, HA 138/86, gan to 2 cm dưới sườn, nhiều sẩn vàng ở mông. HbA1c 8,4%; TSH, creatinine và lipase bình thường. Ưu tiên điều trị trước mắt?
+?P4 TH
+Bệnh nhân nam, 45 tuổi, đến khám vì nhiều sẩn vàng ở mông.
+Bệnh sử: Sẩn nổi 1 tháng nay, không đau bụng, không nôn.
+Tiền sử: Béo phì, uống rượu mỗi ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 138/86 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 33 kg/m2. Nhiều sẩn vàng ở mông, gan to 2 cm dưới sườn, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Huyết thanh đục như sữa: triglyceride 1.450 mg/dL; HDL-C 28 mg/dL.
+Đường huyết đói 168 mg/dL; HbA1c 8,4%.
+TSH, creatinine và lipase bình thường.
+? Ưu tiên điều trị trước mắt phù hợp nhất là gì?
 + Fenofibrate, ngưng rượu, ăn rất ít béo :: TG > 1.000 nguy cơ viêm tụy cấp cao; phải hạ TG trước.
 - Atorvastatin 80 mg đơn trị để giảm nguy cơ tim mạch :: Statin hạ TG 20–30%, không đủ; bổ sung sau khi TG giảm.
 - Ezetimibe :: Hầu như không ảnh hưởng TG.
 - Niacin liều cao :: Làm tăng đường huyết, acid uric, không giảm biến cố.
 ! TG 4 con số = nguy cơ viêm tụy, không phải chuyện xơ vữa lâu dài.
-?E1.3T
-Thuốc nào là statin CƯỜNG ĐỘ CAO?
+?E1.3 TH
+Bệnh nhân nam, 57 tuổi, được xuất viện sau nhồi máu cơ tim, bác sĩ chọn statin cường độ cao.
+Bệnh sử: Nằm viện 5 ngày, đã đặt stent LAD, hiện không đau ngực, không đau cơ.
+Tiền sử: Trước đây chưa dùng thuốc mỡ máu. Không bệnh gan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 66 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+LDL-C 146 mg/dL; men gan bình thường; creatinine 0,9 mg/dL.
+? Toa nào dưới đây phù hợp nhất với mục tiêu giảm LDL-C ít nhất 50%?
 + Rosuvastatin 20 mg :: Giảm LDL-C ≥ 50%.
 - Atorvastatin 20 mg :: Cường độ trung bình.
 - Simvastatin 40 mg :: Cường độ trung bình.
 - Pravastatin 80 mg :: Cường độ trung bình.
 ! Chỉ hai: atorvastatin 40–80, rosuvastatin 20–40.
-?E2.4
-Nữ 47 tuổi, mệt mỏi, tăng 6 kg, táo bón. TC 296, LDL 198, TG 210. Men gan bình thường, CK 420 U/L (nhẹ). Da khô, phản xạ gân gót chậm. Bà sợ lạnh, giọng khàn, mặt hơi phù, không uống rượu, không dùng thuốc. Mạch 56, HA 138/92, đường huyết 88 mg/dL, nước tiểu không đạm. Bước nào hợp lý nhất trước khi cho statin?
+?E2.4 CL 95
+Bệnh nhân nữ, 47 tuổi, đến khám vì mệt mỏi và tăng cân.
+Bệnh sử: Mệt mỏi, tăng 6 kg, táo bón, sợ lạnh. Xét nghiệm nơi khác thấy mỡ máu cao, định cho statin.
+Tiền sử: Không uống rượu, không dùng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 56 lần/phút, huyết áp 138/92 mmHg, nhiệt độ 36,2 độ C, nhịp thở 14 lần/phút, SpO2 98% (khí trời). Giọng khàn, mặt hơi phù, da khô, phản xạ gân gót chậm.
+Xét nghiệm cận lâm sàng:
+Cholesterol toàn phần 296; LDL-C 198; triglyceride 210 mg/dL.
+CK 420 U/L (tăng nhẹ); men gan bình thường; đường huyết 88 mg/dL; nước tiểu không đạm.
+? Bước phù hợp nhất trước khi cho statin là gì?
 + Xét nghiệm TSH :: Suy giáp gây tăng LDL và CK; bù levothyroxine có thể đưa lipid về bình thường và giảm nguy cơ bệnh cơ do statin.
 - Xét nghiệm gen thụ thể LDL :: Chưa cần khi chưa loại trừ nguyên nhân thứ phát.
 - Bắt đầu ngay atorvastatin 80 mg :: Suy giáp chưa điều trị làm tăng nguy cơ tiêu cơ vân.
 - Sinh thiết cơ :: CK tăng nhẹ có giải thích hợp lý hơn.
 ! Lipid cao mới phát hiện: TSH, đường huyết, đạm niệu, men gan.
-?E3.4
-Nam 52 tuổi, không triệu chứng, nguy cơ ASCVD 10 năm 9,2%, LDL 138. HA 132/80 không dùng thuốc, không đái tháo đường, bỏ thuốc lá 10 năm, HDL 43 mg/dL. Cha nhồi máu cơ tim lúc 60 tuổi. Men gan và TSH bình thường. Ông ngần ngại dùng statin suốt đời. Yếu tố giúp ra quyết định tốt nhất?
+?E3.4 CL
+Bệnh nhân nam, 52 tuổi, đến khám để quyết định có dùng statin hay không.
+Bệnh sử: Không triệu chứng. Bệnh nhân ngần ngại dùng statin suốt đời.
+Tiền sử: Bỏ thuốc lá 10 năm, không đái tháo đường. Cha nhồi máu cơ tim lúc 60 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 132/80 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+LDL-C 138; HDL-C 43 mg/dL; men gan và TSH bình thường.
+Nguy cơ bệnh tim mạch xơ vữa 10 năm: 9,2%.
+? Thăm dò giúp ra quyết định phù hợp nhất là gì?
 + Điểm canxi mạch vành :: Nhóm nguy cơ trung gian còn phân vân: CAC = 0 có thể hoãn statin, ≥ 100 thì nên dùng.
 - Chụp mạch vành xâm lấn :: Không có chỉ định ở người không triệu chứng.
 - ECG gắng sức :: Không giúp quyết định statin dự phòng nguyên phát.
 - Đo lipid lại mỗi tuần :: Không thêm thông tin nguy cơ.
 ! CAC là "trọng tài" cho nhóm nguy cơ trung gian.
-?E4.4
-Nữ 31 tuổi, LDL 212 đang dùng atorvastatin 40 mg, dự định có thai trong 2 tháng tới. Chị được chẩn đoán tăng cholesterol gia đình dị hợp tử từ năm 24 tuổi, chưa có biến cố tim mạch. HA 112/70, siêu âm tim và động mạch cảnh bình thường, đang ngừa thai bằng bao cao su. Tư vấn phù hợp nhất?
+?E4.4 TH
+Bệnh nhân nữ, 31 tuổi, đến khám, dự định có thai trong 2 tháng tới.
+Bệnh sử: Không đau ngực, đang ngừa thai bằng bao cao su.
+Tiền sử: Tăng cholesterol gia đình dị hợp tử từ năm 24 tuổi, đang dùng atorvastatin 40 mg. Chưa có biến cố tim mạch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+LDL-C 212 mg/dL.
+Siêu âm tim và động mạch cảnh bình thường.
+? Tư vấn phù hợp nhất là gì?
 + Ngưng statin trước khi thụ thai :: Statin được khuyên ngưng khi mang thai và cho bú; xơ vữa tiến triển chậm nên tạm ngưng chấp nhận được.
 - Tiếp tục atorvastatin vì LDL đang rất cao :: Khuyến cáo chung là ngưng; chỉ cân nhắc đặc biệt ở thể đồng hợp tử, có chuyên khoa theo dõi.
 - Đổi sang rosuvastatin :: Cùng nhóm statin, cùng khuyến cáo.

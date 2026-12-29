@@ -56,64 +56,131 @@
 - Co thắt mạch vành: tránh chẹn beta.
 !! Bẫy thi: đau ngực sau dùng cocaine: benzodiazepine + nitrate, KHÔNG chẹn beta.
 == Q
-?P3
-Nam 66 tuổi, THA, hút thuốc, đau ngực sau xương ức khi nghỉ 40 phút, đã hết. ECG: ST chênh xuống 1 mm V4–V6. Troponin T siêu nhạy: 0 giờ 48 ng/L, 1 giờ 96 ng/L (bình thường < 14). HA 134/80, mạch 84, phổi trong. GRACE 128. Thời điểm chụp mạch vành phù hợp?
+?P3 CT
+Bệnh nhân nam, 66 tuổi, nhập khoa Cấp cứu vì đau ngực.
+Bệnh sử: Đau ngực sau xương ức khi nghỉ 40 phút, nay đã hết đau.
+Tiền sử: Tăng huyết áp, hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 134/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Tim đều, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh xuống 1 mm V4–V6.
+Troponin T siêu nhạy: 0 giờ 48 ng/L, 1 giờ 96 ng/L (bình thường < 14).
+Điểm GRACE 128.
+? Thời điểm chụp mạch vành phù hợp nhất là gì?
 + Trong vòng 24 giờ :: NSTEMI xác định (troponin tăng có động học) và ST thay đổi là nguy cơ cao, dù GRACE < 140.
 - Trong vòng 2 giờ :: Không có tiêu chuẩn nguy cơ rất cao.
 - Sau 7 ngày khi ổn định :: Trì hoãn quá mức làm tăng nhồi máu tái phát.
 - Tiêu sợi huyết ngay rồi chụp :: Có hại trong hội chứng vành cấp không ST chênh lên.
 ! Chỉ cần một tiêu chuẩn nguy cơ cao là < 24 giờ.
-?P4
-Nữ 69 tuổi, NSTEMI, từng TIA 3 năm trước, cân nặng 52 kg, eGFR 68. Bà đau ngực lúc nghỉ 20 phút, ST chênh xuống 1 mm V4–V6, troponin I siêu nhạy từ 45 lên 380 ng/L. HA 134/78, mạch 74, chưa từng xuất huyết, Hb 13,1 g/dL. Dự kiến PCI ngày mai. Lựa chọn thuốc P2Y12 đi kèm aspirin?
+?P4 TH
+Bệnh nhân nữ, 69 tuổi, nhập viện vì đau ngực, dự kiến can thiệp mạch vành ngày mai.
+Bệnh sử: Đau ngực lúc nghỉ 20 phút, nay hết đau.
+Tiền sử: Cơn thoáng thiếu máu não 3 năm trước. Chưa từng xuất huyết. Cân nặng 52 kg.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 134/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim đều, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh xuống 1 mm V4–V6.
+Troponin I siêu nhạy từ 45 lên 380 ng/L (bình thường < 26).
+eGFR 68 mL/phút/1,73 m2; Hb 13,1 g/dL.
+? Thuốc ức chế P2Y12 đi kèm aspirin phù hợp nhất là gì?
 + Ticagrelor :: Hiệu quả hơn clopidogrel, không chống chỉ định khi từng nhồi máu não/TIA.
 - Prasugrel :: Chống chỉ định khi có tiền sử đột quỵ/TIA; thêm cân nặng < 60 kg làm tăng chảy máu.
 - Không cần P2Y12, chỉ aspirin :: DAPT là bắt buộc sau hội chứng vành cấp.
 - Dipyridamole :: Không có vai trò trong hội chứng vành cấp.
 ! TIA + prasugrel = không bao giờ.
-?P5
-Nam 58 tuổi, đau ngực 1 giờ, vã mồ hôi. ECG: ST chênh xuống 2–3 mm ở DI, DII, aVL, V3–V6, ST chênh lên 1,5 mm ở aVR. HA 88/60, mạch 116, ran ẩm 1/2 phổi. Ông có đái tháo đường, hút thuốc. Da lạnh ẩm, SpO2 90%, lactate 3,9 mmol/L, không nghe âm thổi. Troponin đang chờ. Quyết định nào đúng?
+?P5 CT 112
+Bệnh nhân nam, 58 tuổi, nhập khoa Cấp cứu vì đau ngực và vã mồ hôi.
+Bệnh sử: Đau ngực 1 giờ, khó thở tăng nhanh.
+Tiền sử: Đái tháo đường, hút thuốc lá.
+Khám: Bứt rứt, da lạnh ẩm, mạch 116 lần/phút, huyết áp 88/60 mmHg, nhiệt độ 36,4 độ C, nhịp thở 28 lần/phút, SpO2 90% (khí trời). Ran ẩm 1/2 dưới hai phổi, không nghe âm thổi.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh xuống 2–3 mm ở DI, DII, aVL, V3–V6; ST chênh lên 1,5 mm ở aVR.
+Lactate 3,9 mmol/L; troponin đang chờ kết quả.
+? Quyết định xử trí phù hợp nhất là gì?
 + Chụp mạch vành trong 2 giờ, không chờ troponin :: ST xuống lan tỏa kèm aVR lên gợi ý thân chung hoặc 3 nhánh; kèm sốc tim là nguy cơ rất cao. Hội chẩn cả PCI và phẫu thuật bắc cầu.
 - Chờ troponin 0/3 giờ để phân tầng rồi mới quyết định :: Không được trì hoãn khi huyết động không ổn.
 - Alteplase liều chuẩn :: ST chênh lên aVR đơn độc không phải chỉ định tiêu sợi huyết.
 - Metoprolol tĩnh mạch để giảm nhu cầu oxy :: Chống chỉ định trong sốc tim, suy tim cấp.
 ! ECG "xuống khắp nơi, lên ở aVR": nghĩ thân chung.
-?P4
-Nam 29 tuổi, đau ngực 1 giờ sau khi hít cocaine. HA 172/104, mạch 124, kích động, đồng tử giãn. ECG: ST chênh xuống nhẹ V4–V6. Nhiệt độ 37,9°C, SpO2 98%, vã mồ hôi, phổi trong, mạch quay hai bên đều nhau. X-quang ngực bình thường, troponin lần đầu bình thường. Điều trị ban đầu phù hợp nhất?
+?P4 TH 104
+Bệnh nhân nam, 29 tuổi, nhập khoa Cấp cứu vì đau ngực.
+Bệnh sử: Đau ngực 1 giờ sau khi hít cocaine.
+Tiền sử: Trước đây khỏe mạnh.
+Khám: Kích động, vã mồ hôi, đồng tử giãn, mạch 124 lần/phút, huyết áp 172/104 mmHg, nhiệt độ 37,9 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Phổi trong, mạch quay hai bên đều nhau.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh xuống nhẹ V4–V6.
+X quang ngực bình thường; troponin lần đầu bình thường.
+? Điều trị ban đầu phù hợp nhất là gì?
 + Lorazepam, nitroglycerin, aspirin :: Benzodiazepine giảm giao cảm, nitrate giãn mạch vành co thắt.
 - Propranolol tĩnh mạch chậm, lặp lại khi cần :: Chẹn beta để lại kích thích alpha gây co thắt mạch vành và THA nặng hơn.
 - Tiêu sợi huyết :: Không ST chênh lên, nguy cơ xuất huyết não cao khi HA cao.
 - Haloperidol :: Hạ ngưỡng co giật, kéo dài QT.
 ! Cocaine: benzo trước, beta tránh.
-?P5
-Nữ 74 tuổi, rung nhĩ dùng apixaban, NSTEMI vừa đặt 1 stent phủ thuốc. HAS-BLED 3. CHA2DS2-VASc 4 điểm, HA 132/76, nhịp 72, Hb 12,4 g/dL, creatinine 0,9 mg/dL. Bà chưa từng xuất huyết tiêu hóa hay đột quỵ; stent ở đoạn giữa LAD, kết quả tốt. Chế độ chống huyết khối tốt nhất từ lúc xuất viện?
+?P5 TH 35
+Bệnh nhân nữ, 74 tuổi, chuẩn bị xuất viện sau can thiệp mạch vành.
+Bệnh sử: Nhồi máu cơ tim không ST chênh, vừa đặt 1 stent phủ thuốc ở đoạn giữa LAD, kết quả tốt.
+Tiền sử: Rung nhĩ dùng apixaban. Chưa từng xuất huyết tiêu hóa hay đột quỵ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 132/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời), nhịp không đều. Phổi trong.
+Xét nghiệm cận lâm sàng:
+Hb 12,4 g/dL; creatinine 0,9 mg/dL.
+Điểm CHA2DS2-VASc 4, HAS-BLED 3.
+? Chế độ chống huyết khối từ lúc xuất viện phù hợp nhất là gì?
 + Apixaban + clopidogrel 12 tháng, rồi apixaban đơn thuần :: Chiến lược bộ đôi sớm giảm chảy máu mà không tăng thiếu máu cục bộ đáng kể (AUGUSTUS). Aspirin chỉ dùng khoảng 1 tuần đầu.
 - Apixaban + aspirin + ticagrelor đủ 12 tháng, rồi ngưng apixaban :: Bộ ba kéo dài với ticagrelor gây chảy máu rất nhiều.
 - Aspirin + clopidogrel, ngưng apixaban :: DAPT không đủ ngừa đột quỵ do rung nhĩ.
 - Apixaban đơn thuần ngay từ đầu :: Không đủ ngừa huyết khối stent giai đoạn sớm.
 ! Rung nhĩ + stent: ba thuốc thật ngắn, hai thuốc một năm, rồi còn một.
-?E1.3T
-Tiêu chuẩn nào xếp bệnh nhân hội chứng vành cấp không ST chênh vào nhóm nguy cơ RẤT CAO, cần can thiệp < 2 giờ?
+?E1.3 TL
+Bệnh nhân nam, 64 tuổi, nhập khoa Cấp cứu vì đau ngực khi nghỉ 3 giờ.
+Bệnh sử: Đau ngực lan tay trái, còn đau nhiều dù đã dùng nitroglycerin truyền tĩnh mạch, chẹn bêta, aspirin và heparin.
+Tiền sử: Đái tháo đường, tăng huyết áp.
+Khám: Tỉnh, vã mồ hôi, mạch 88 lần/phút, huyết áp 138/82 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh xuống 1 mm V3–V5.
+Troponin I siêu nhạy từ 120 lên 940 ng/L (bình thường < 26).
+Điểm GRACE 145.
+? Dữ kiện nào xếp bệnh nhân này vào nhóm cần chụp mạch vành trong vòng 2 giờ?
 + Đau ngực kháng trị nội khoa :: Cùng với sốc, loạn nhịp ác tính, biến chứng cơ học, suy tim cấp.
 - GRACE 145 :: Nguy cơ cao, < 24 giờ.
 - Troponin tăng có động học điển hình :: Nguy cơ cao, < 24 giờ.
 - Đái tháo đường :: Yếu tố nguy cơ nhưng không quyết định mốc 2 giờ.
 ! "Không ổn" = 2 giờ. "Dương tính nhưng ổn" = 24 giờ.
-?E2.4
-Nam 71 tuổi, creatinine 2,4 mg/dL ổn định từ lâu, khó thở nhẹ, không đau ngực. ECG phì đại thất trái không đổi. Troponin I siêu nhạy: 62 ng/L; sau 3 giờ 64 ng/L (bình thường < 26). Ông có THA và đái tháo đường lâu năm. HA 148/82, mạch 72, SpO2 96%, phù mắt cá nhẹ, phổi không ran. Siêu âm tim: EF 58%, không rối loạn vận động vùng. Diễn giải phù hợp nhất?
+?E2.4 CL 71
+Bệnh nhân nam, 71 tuổi, đến khám vì khó thở nhẹ, được thử troponin.
+Bệnh sử: Khó thở nhẹ khi leo lầu vài tuần nay, không đau ngực.
+Tiền sử: Tăng huyết áp và đái tháo đường lâu năm. Creatinine 2,4 mg/dL ổn định từ lâu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 148/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Phù mắt cá nhẹ, phổi không ran.
+Xét nghiệm cận lâm sàng:
+ECG: phì đại thất trái, không đổi so với trước.
+Troponin I siêu nhạy: 62 ng/L, sau 3 giờ 64 ng/L (bình thường < 26).
+Siêu âm tim: EF 58%, không rối loạn vận động vùng.
+? Diễn giải kết quả phù hợp nhất là gì?
 + Tổn thương cơ tim mạn do bệnh thận :: Không có động học tăng/giảm (thay đổi < 20%) nên không đủ tiêu chuẩn nhồi máu cấp.
 - NSTEMI, cho DAPT và enoxaparin liều điều trị :: Thiếu động học và triệu chứng; dùng kháng đông gây hại, nhất là suy thận.
 - Dương tính giả, bỏ qua :: Troponin tăng mạn vẫn có ý nghĩa tiên lượng, cần đánh giá tim.
 - Nhồi máu cơ tim type 2 cấp :: Vẫn cần có động học.
 ! Nhồi máu = troponin tăng VÀ thay đổi, cộng bằng chứng thiếu máu.
-?E3.4
-Nữ 63 tuổi NSTEMI, đang dùng aspirin, ticagrelor, enoxaparin, atorvastatin. HA 102/64, mạch 62, ran ẩm đáy phổi, NT-proBNP cao, EF 35%. Bà đã đặt stent LAD hôm qua. Chi ấm, tiểu 45 mL/giờ, SpO2 93% với oxy 2 L/phút, có tiếng T3, phù nhẹ mắt cá. PR 190 ms, không hen. Thuốc nào nên HOÃN trong giai đoạn này?
+?E3.4 TH
+Bệnh nhân nữ, 63 tuổi, đang nằm khoa Tim mạch sau can thiệp mạch vành ngày 1.
+Bệnh sử: Nhồi máu cơ tim không ST chênh, đã đặt stent LAD hôm qua. Hôm nay còn khó thở khi nằm.
+Tiền sử: Tăng huyết áp, không hen. Đang dùng aspirin, ticagrelor, enoxaparin, atorvastatin; dự kiến thêm furosemide tĩnh mạch và metoprolol.
+Khám: Tỉnh, chi ấm, mạch 62 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 93% với oxy 2 L/phút. Tiếng T3, ran ẩm hai đáy phổi, phù nhẹ mắt cá. Nước tiểu 45 mL/giờ.
+Xét nghiệm cận lâm sàng:
+NT-proBNP tăng cao; siêu âm tim: EF 35%.
+ECG: PR 190 ms.
+? Thuốc nào cần hoãn trong giai đoạn này là phù hợp nhất?
 + Metoprolol :: Suy tim cấp, HA thấp, nhịp đã chậm: hoãn chẹn beta đến khi hết ứ huyết.
 - Atorvastatin :: Nên dùng ngay.
 - Aspirin :: Nền tảng, không hoãn.
 - Furosemide tĩnh mạch :: Cần để giảm ứ huyết.
 ! Chẹn beta: đợi khô phổi rồi mới cho, liều thấp tăng dần.
-?E4.5
-Nam 54 tuổi, đau ngực tái diễn khi nghỉ tuần qua, hiện không đau. Troponin 0/3 giờ âm tính. ECG lúc không đau: T hai pha V2–V3, không sóng Q, R còn nguyên. Bác sĩ trực định cho làm ECG gắng sức sáng mai. Nhận định nào đúng?
+?E4.5 CD
+Bệnh nhân nam, 54 tuổi, nhập viện vì đau ngực tái diễn khi nghỉ.
+Bệnh sử: Đau ngực nhiều lần khi nghỉ trong tuần qua, hiện không đau. Bác sĩ trực định cho làm ECG gắng sức sáng mai.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 70 lần/phút, huyết áp 128/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+Troponin 0/3 giờ âm tính.
+ECG lúc không đau: sóng T hai pha V2–V3, không sóng Q, sóng R còn nguyên.
+? Nhận định và hướng xử trí phù hợp nhất là gì?
 + Không gắng sức; dấu Wellens, chụp mạch vành sớm :: Gợi ý hẹp nặng LAD đoạn gần; gắng sức có thể gây nhồi máu thành trước rộng.
 - Đồng ý vì troponin âm tính :: Wellens thường có troponin bình thường hoặc tăng nhẹ.
 - T âm lành tính ở người trẻ, cho về và hẹn khám sau 1 tháng :: Bệnh cảnh đau khi nghỉ và T hai pha V2–V3 không lành tính.
@@ -178,71 +245,138 @@ Nam 54 tuổi, đau ngực tái diễn khi nghỉ tuần qua, hiện không đau
 - Block nhĩ thất do thành dưới thường thoáng qua; do thành trước rộng thì nặng, cần tạo nhịp.
 !! Bẫy thi: nhịp tự thất gia tốc (60–110 lần/phút, QRS rộng) sau tái tưới máu là dấu hiệu tốt, KHÔNG điều trị.
 == Q
-?P3
-Nam 58 tuổi, đau ngực dữ dội 2 giờ. ECG: ST chênh lên 3–4 mm V1–V4. HA 132/78, mạch 92. Ông có THA dùng amlodipine, chưa từng đột quỵ, không phẫu thuật hay chấn thương gần đây, không dùng kháng đông. SpO2 97%, phổi trong, HA hai tay bằng nhau. Bệnh viện huyện không có phòng thông tim, đến trung tâm PCI gần nhất mất 3 giờ. Không chống chỉ định. Chiến lược đúng?
+?P3 CT
+Bệnh nhân nam, 58 tuổi, nhập bệnh viện huyện vì đau ngực dữ dội.
+Bệnh sử: Đau ngực dữ dội 2 giờ, lan vai trái. Bệnh viện không có phòng thông tim, đến trung tâm can thiệp mạch vành gần nhất mất 3 giờ.
+Tiền sử: Tăng huyết áp dùng amlodipine. Chưa từng đột quỵ, không phẫu thuật hay chấn thương gần đây, không dùng kháng đông. Không có chống chỉ định tiêu sợi huyết.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Huyết áp hai tay bằng nhau, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh lên 3–4 mm V1–V4.
+? Chiến lược tái tưới máu phù hợp nhất là gì?
 + Tenecteplase trong 10 phút rồi chuyển viện :: Thời gian đến PCI > 120 phút, khởi phát < 12 giờ: tiêu sợi huyết ngay và chuyển viện (chiến lược dược lý – xâm lấn).
 - Chuyển ngay để PCI tiên phát, không tiêu sợi huyết :: Chậm trễ 3 giờ làm mất cơ tim.
 - Chờ troponin rồi quyết định :: ECG đã đủ chẩn đoán.
 - Heparin và theo dõi 24 giờ :: Không tái thông mạch bị tắc.
 ! Hỏi đồng hồ: PCI có kịp trong 120 phút không?
-?P4
-Nữ 67 tuổi, đau thượng vị và vã mồ hôi 3 giờ. HA 82/54, mạch 52, tĩnh mạch cổ nổi, phổi trong. ECG: ST chênh lên DII, DIII > DII, aVF, ST chênh lên 1,5 mm V4R. Xử trí ban đầu nào đúng, song song với chuẩn bị PCI?
+?P4 PH
+Bệnh nhân nữ, 67 tuổi, nhập khoa Cấp cứu vì đau thượng vị.
+Bệnh sử: Đau thượng vị và vã mồ hôi 3 giờ, buồn nôn, không tiêu chảy.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, chi lạnh, mạch 52 lần/phút, huyết áp 82/54 mmHg, nhiệt độ 36,4 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Tĩnh mạch cổ nổi, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh lên DII, DIII (DIII > DII), aVF; ST chênh lên 1,5 mm ở V4R.
+? Song song với chuẩn bị can thiệp mạch vành, xử trí ban đầu phù hợp nhất là gì?
 + Truyền NaCl 0,9% 500 mL, tránh nitrate :: Nhồi máu thất phải phụ thuộc tiền tải. Sách PNT cho 0,5–1 L để nâng huyết áp: truyền từng đợt, nghe phổi lại sau mỗi đợt. Không đáp ứng thì dobutamine/norepinephrine.
 - Nitroglycerin ngậm dưới lưỡi giảm đau :: Giảm tiền tải làm tụt huyết áp sụp đổ.
 - Furosemide 40 mg vì tĩnh mạch cổ nổi :: Phổi trong; lợi tiểu làm giảm cung lượng thêm.
 - Metoprolol tĩnh mạch :: Đang nhịp chậm và tụt huyết áp.
 ! Nhồi máu thành dưới + tụt huyết áp + phổi trong: thất phải.
-?P5
-Nam 63 tuổi, nhồi máu thành dưới ngày thứ 4 (đến muộn, không tái tưới máu). Đột ngột khó thở dữ dội, HA 86/50, mạch 122, ran ẩm hai phổi. Âm thổi tâm thu ngắn, nhẹ ở mỏm; không rung miu. Bão hòa oxy buồng tim phải không tăng. Chẩn đoán khả dĩ nhất?
+?P5 CD 115
+Bệnh nhân nam, 63 tuổi, đang nằm viện, đột ngột khó thở dữ dội.
+Bệnh sử: Nhồi máu cơ tim thành dưới ngày thứ 4, đến muộn, không được tái tưới máu. Sáng nay đột ngột khó thở, không nằm được.
+Tiền sử: Tăng huyết áp, hút thuốc lá.
+Khám: Vã mồ hôi, mạch 122 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 84% (khí trời). Ran ẩm hai phổi. Âm thổi tâm thu ngắn, nhẹ ở mỏm, không rung miu.
+Xét nghiệm cận lâm sàng:
+Thông tim phải: bão hòa oxy ở các buồng tim phải không tăng.
+ECG: nhịp nhanh xoang, sóng Q ở DII, DIII, aVF.
+? Chẩn đoán phù hợp nhất là gì?
 + Đứt cơ nhú gây hở hai lá cấp :: Cơ nhú sau giữa chỉ do một mạch (RCA) nuôi nên hay đứt sau nhồi máu thành dưới; âm thổi có thể nhẹ vì áp lực nhĩ trái tăng nhanh.
 - Thủng vách liên thất :: Âm thổi toàn tâm thu to, rung miu, và có bước nhảy oxy từ nhĩ phải sang thất phải.
 - Vỡ thành tự do thất trái :: Chèn ép tim, phân ly điện cơ, phổi thường trong.
 - Hội chứng Dressler :: Xảy ra sau nhiều tuần, đau kiểu màng ngoài tim, sốt.
 ! Phù phổi cấp ngày 3–7 + âm thổi mỏm nhẹ: siêu âm tim ngay.
-?P5
-Nam 60 tuổi, STEMI trước, tiêu sợi huyết bằng alteplase lúc 9:00. 10:30: còn đau ngực 7/10, ST chênh lên giảm từ 4 mm còn 3 mm; monitor có đoạn nhịp QRS rộng đều 82 lần/phút dài 20 giây, HA 118/72. Ông tỉnh, da ấm, SpO2 96%, không ran phổi, không dấu xuất huyết. Hành động đúng nhất?
+?P5 CT
+Bệnh nhân nam, 60 tuổi, đang được theo dõi sau tiêu sợi huyết.
+Bệnh sử: Nhồi máu cơ tim thành trước có ST chênh lên, dùng alteplase lúc 9 giờ. Đến 10 giờ 30 còn đau ngực 7/10.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, da ấm, mạch 84 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Phổi không ran, không dấu xuất huyết.
+Xét nghiệm cận lâm sàng:
+ECG lúc 10 giờ 30: ST chênh lên giảm từ 4 mm còn 3 mm.
+Monitor: có đoạn nhịp QRS rộng đều 82 lần/phút dài 20 giây, trong lúc đó huyết áp không đổi.
+? Xử trí phù hợp nhất là gì?
 + PCI cứu vãn ngay, không trị nhịp QRS rộng này :: ST giảm < 50% sau 90 phút và còn đau là tiêu sợi huyết thất bại; nhịp tự thất gia tốc là lành tính, không phải bằng chứng tái thông chắc chắn.
 - Lặp lại alteplase liều đầy đủ :: Tăng xuất huyết não, kém hiệu quả so với PCI cứu vãn.
 - Sốc điện đồng bộ nhịp QRS rộng :: Nhịp 82, huyết động ổn, là nhịp tự thất gia tốc.
 - Chụp mạch vành sau 24 giờ vì nhịp này chứng tỏ đã tái thông :: Tiêu chuẩn tái thông chưa đạt.
 ! ST giảm ≥ 50% ở phút 60–90 là thước đo thành công.
-?P4
-Nam 55 tuổi, STEMI thành dưới giờ thứ 2, đã dùng aspirin, ticagrelor và heparin, đang chờ vào phòng thông tim. Mười phút trước HA 128/80, mạch 64, K 3,9 mmol/L. Đột ngột ông mất ý thức, thở ngáp, không bắt được mạch cảnh; monitor: đường ngoằn ngoèo biên độ lớn, không đều. Máy sốc điện ở ngay cạnh giường. Hành động đầu tiên?
+?P4 CT 111
+Bệnh nhân nam, 55 tuổi, đang chờ vào phòng thông tim, đột ngột mất ý thức.
+Bệnh sử: Nhồi máu cơ tim thành dưới có ST chênh lên giờ thứ 2, đã dùng aspirin, ticagrelor và heparin.
+Tiền sử: Hút thuốc lá.
+Khám: 10 phút trước: mạch 64 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Hiện mất ý thức, thở ngáp, không bắt được mạch cảnh. Máy sốc điện ở ngay cạnh giường.
+Xét nghiệm cận lâm sàng:
+Monitor: đường ngoằn ngoèo biên độ lớn, không đều.
+K máu lúc vào 3,9 mmol/L.
+? Hành động đầu tiên phù hợp nhất là gì?
 + Sốc điện không đồng bộ ngay, ép tim :: Rung thất là nguyên nhân tử vong sớm hàng đầu; phá rung sớm quyết định sống còn.
 - Amiodarone 300 mg tĩnh mạch :: Dùng sau cú sốc thứ 3.
 - Sốc điện đồng bộ 100 J :: Đồng bộ dùng cho nhịp nhanh còn mạch; máy không tìm được QRS sẽ không phóng điện.
 - Adrenaline 1 mg trước rồi mới sốc :: Với nhịp sốc được, ưu tiên sốc.
 ! Không mạch + VF/VT: SỐC. Còn mạch mà không ổn: sốc ĐỒNG BỘ.
-?E1.4
-Nữ 72 tuổi, đau ngực 4 giờ, ECG: ST chênh lên 3 mm V2–V5. Bệnh viện không có phòng thông tim, chuyển đến nơi có PCI mất khoảng 180 phút. Tiền sử: THA, nhồi máu não 10 tuần trước đã hồi phục tốt. HA 158/90, mạch 88, SpO2 95%, phổi trong. Quyết định nào đúng?
+?E1.4 CT
+Bệnh nhân nữ, 72 tuổi, nhập bệnh viện tỉnh vì đau ngực 4 giờ.
+Bệnh sử: Đau sau xương ức liên tục. Bệnh viện không có phòng thông tim, chuyển đến nơi can thiệp mạch vành mất khoảng 180 phút.
+Tiền sử: Tăng huyết áp. Nhồi máu não 10 tuần trước, đã hồi phục tốt.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 158/90 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Phổi trong, không yếu liệt.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh lên 3 mm V2–V5.
+? Quyết định xử trí phù hợp nhất là gì?
 + Không tiêu sợi huyết, chuyển PCI nhanh nhất :: Nhồi máu não < 6 tháng là chống chỉ định tuyệt đối.
 - Tenecteplase nửa liều vì tuổi cao :: Giảm liều áp dụng ≥ 75 tuổi, không giải quyết được chống chỉ định.
 - Streptokinase vì ít xuất huyết não hơn :: Vẫn là chống chỉ định.
 - Chỉ điều trị nội khoa, không chuyển viện :: PCI vẫn có lợi trong 12 giờ và xa hơn nếu còn thiếu máu.
 ! Hỏi về não trước khi cho tiêu sợi huyết.
-?E2.3T
-Nhồi máu cơ tim có ST chênh lên ở DI, aVL, V5–V6 thường do tắc động mạch nào?
+?E2.3 CL
+Bệnh nhân nam, 59 tuổi, nhập khoa Cấp cứu vì đau ngực 90 phút.
+Bệnh sử: Đau ngực trái lan vai trái, vã mồ hôi, buồn nôn.
+Tiền sử: Hút thuốc lá, rối loạn lipid máu.
+Khám: Tỉnh, mạch 86 lần/phút, huyết áp 136/84 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Tim đều, phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh lên 2 mm ở DI, aVL, V5–V6; ST chênh xuống ở DIII, aVF. Các chuyển đạo V1–V4 bình thường.
+? Nhánh mạch vành thủ phạm phù hợp nhất cần tìm khi chụp mạch là gì?
 + Động mạch mũ (LCx) :: Tưới máu thành bên thất trái.
 - Động mạch vành phải :: Thành dưới: DII, DIII, aVF.
 - LAD đoạn xa đơn độc :: V3–V4, mỏm tim.
 - Động mạch nút xoang :: Không tạo ST chênh lên thành bên.
 ! Bên = mũ.
-?E3.4
-Nam 62 tuổi, 5 tuần sau nhồi máu thành trước, sốt 38,3°C, đau ngực tăng khi hít sâu và nằm, giảm khi cúi trước. Có tiếng cọ màng ngoài tim. Bạch cầu 13 G/L, CRP cao, troponin bình thường. HA 126/78, mạch 98, phổi trong. ECG: ST chênh lên lõm lan tỏa, PR chênh xuống. Siêu âm: dịch màng ngoài tim lượng ít, EF 45%. Điều trị phù hợp nhất?
+?E3.4 TH
+Bệnh nhân nam, 62 tuổi, nhập viện vì sốt và đau ngực.
+Bệnh sử: Đau ngực tăng khi hít sâu và khi nằm, giảm khi cúi trước, sốt 3 ngày nay.
+Tiền sử: Nhồi máu cơ tim thành trước 5 tuần trước, đã đặt stent.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 38,3 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Tiếng cọ màng ngoài tim, phổi trong.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13 G/L; CRP cao; troponin bình thường.
+ECG: ST chênh lên lõm lan tỏa, PR chênh xuống.
+Siêu âm tim: dịch màng ngoài tim lượng ít, EF 45%.
+? Điều trị phù hợp nhất là gì?
 + Aspirin liều cao và colchicine :: Hội chứng Dressler do tự miễn; aspirin ưu tiên hơn NSAID khác vì không ảnh hưởng lành sẹo cơ tim.
 - PCI cấp cứu vì tái nhồi máu :: Đau kiểu màng ngoài tim, troponin bình thường.
 - Enoxaparin liều điều trị :: Tăng nguy cơ tràn máu màng ngoài tim.
 - Ceftriaxone + vancomycin :: Không có bằng chứng nhiễm khuẩn.
 ! Đau ngực vài tuần sau nhồi máu + cọ màng tim + sốt: Dressler.
-?E4.3T
-Sau STEMI có EF 35% và khó thở khi gắng sức, thuốc nào KHÔNG giúp cải thiện sống còn?
+?E4.3 TH 44
+Bệnh nhân nam, 64 tuổi, tái khám 3 tháng sau nhồi máu cơ tim có ST chênh lên.
+Bệnh sử: Khó thở khi leo một tầng lầu, không đau ngực. Bệnh nhân than uống nhiều thuốc, muốn bớt một loại.
+Tiền sử: Đang dùng ramipril, bisoprolol, eplerenone, amlodipine 5 mg, aspirin, statin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 64 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Phù nhẹ mắt cá chân, phổi trong.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 35%.
+K 4,5 mmol/L; creatinine 1,0 mg/dL.
+? Trong các thuốc sau, thuốc nào có thể bỏ trước tiên vì không cải thiện sống còn?
 + Amlodipine :: Trung tính về sống còn, chỉ dùng khi còn THA hoặc đau thắt ngực.
 - Ramipril :: Giảm tử vong, giảm tái cấu trúc.
 - Bisoprolol :: Giảm tử vong và loạn nhịp.
 - Eplerenone :: Giảm tử vong khi EF ≤ 40% kèm suy tim hoặc đái tháo đường.
 ! Chẹn canxi không cứu sống trong suy tim EF giảm.
-?E4.5
-Nữ 70 tuổi, STEMI trước ngày thứ 5, đang ổn thì đột ngột ngã gục. Monitor: nhịp xoang 90, không bắt được mạch. Tĩnh mạch cổ nổi rõ, phổi trong, tiếng tim xa xăm. Siêu âm tại giường: dịch màng ngoài tim lượng vừa có cục máu. Kế hoạch cứu sống?
+?E4.5 PH 111
+Bệnh nhân nữ, 70 tuổi, đang nằm viện, đột ngột ngã gục.
+Bệnh sử: Nhồi máu cơ tim thành trước ngày thứ 5, đang ổn định.
+Tiền sử: Tăng huyết áp.
+Khám: Mất ý thức, không bắt được mạch. Tĩnh mạch cổ nổi rõ, phổi trong (bóp bóng), tiếng tim xa xăm.
+Xét nghiệm cận lâm sàng:
+Monitor: nhịp xoang 90 lần/phút.
+Siêu âm tại giường: dịch màng ngoài tim lượng vừa, có cục máu.
+? Song song với ép tim, kế hoạch xử trí phù hợp nhất là gì?
 + Chọc dịch màng ngoài tim tạm thời và mổ khẩn :: Vỡ thành tự do thất trái gây chèn ép tim và phân ly điện cơ (PEA); chỉ phẫu thuật mới chữa được.
 - Sốc điện 200 J :: PEA không phải nhịp sốc được.
 - Tiêu sợi huyết liều đầy đủ vì nghi thuyên tắc phổi :: Tràn máu màng ngoài tim, tiêu sợi huyết sẽ gây tử vong.
@@ -324,71 +458,146 @@ Nữ 70 tuổi, STEMI trước ngày thứ 5, đang ổn thì đột ngột ngã
 - Theo dõi: cân nặng mỗi ngày; tăng > 2 kg/3 ngày thì báo bác sĩ.
 !! Bẫy thi: đang mất bù cấp, phổi đầy ran: KHÔNG khởi đầu chẹn beta. Đang dùng từ trước thì thường giữ, giảm liều nếu tụt áp/sốc.
 == Q
-?P3
-Nam 61 tuổi, sau nhồi máu cơ tim 1 năm, khó thở khi leo một tầng lầu. EF 32%. HA 124/76, mạch 78, không phù, phổi trong. Đang dùng enalapril 10 mg × 2, bisoprolol 5 mg. K 4,4, eGFR 71, HbA1c 5,6%. Bước tối ưu hóa phù hợp nhất?
+?P3 TH
+Bệnh nhân nam, 61 tuổi, tái khám vì khó thở khi gắng sức.
+Bệnh sử: Khó thở khi leo một tầng lầu, không khó thở khi nằm, không phù.
+Tiền sử: Nhồi máu cơ tim 1 năm trước. Đang dùng enalapril 10 mg × 2, bisoprolol 5 mg.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Tim đều, phổi trong, không phù.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 32%.
+K 4,4 mmol/L; eGFR 71 mL/phút/1,73 m2; HbA1c 5,6%.
+? Bước tối ưu hóa điều trị phù hợp nhất là gì?
 + Thêm spironolactone và dapagliflozin :: Còn thiếu hai trụ giảm tử vong; SGLT2i có lợi cả khi không đái tháo đường.
 - Thêm furosemide 40 mg mỗi ngày :: Không ứ huyết; không giảm tử vong.
 - Thêm diltiazem để giảm nhịp :: Chống chỉ định trong HFrEF.
 - Thêm digoxin :: Chỉ giảm nhập viện, dành cho còn triệu chứng sau tứ trụ hoặc rung nhĩ.
 ! Đếm trụ: thiếu trụ nào thì thêm trụ đó.
-?P4
-Nữ 68 tuổi, HFrEF EF 28%, NYHA III, đang dùng ramipril 5 mg × 2, carvedilol, spironolactone, empagliflozin. HA 118/70. Bà đi 50 m đã mệt, phù nhẹ mắt cá, phổi không ran. Mạch 66, K 4,6 mmol/L, eGFR 58, chưa từng phù mạch, liều ramipril gần nhất uống sáng nay. Bác sĩ muốn đổi sang sacubitril-valsartan. Cách chuyển an toàn?
+?P4 TH
+Bệnh nhân nữ, 68 tuổi, tái khám suy tim, bác sĩ muốn đổi sang sacubitril-valsartan.
+Bệnh sử: Đi 50 m đã mệt (NYHA III). Liều ramipril gần nhất uống sáng nay.
+Tiền sử: Suy tim phân suất tống máu giảm, đang dùng ramipril 5 mg × 2, carvedilol, spironolactone, empagliflozin. Chưa từng phù mạch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 66 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Phù nhẹ mắt cá, phổi không ran.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 28%.
+K 4,6 mmol/L; eGFR 58 mL/phút/1,73 m2.
+? Cách chuyển thuốc phù hợp nhất là gì?
 + Ngưng ramipril ít nhất 36 giờ rồi mới đổi :: Ức chế neprilysin và ACE cùng lúc làm tích tụ bradykinin, gây phù mạch.
 - Dùng chồng hai thuốc 1 tuần :: Nguy cơ phù mạch đe dọa tính mạng.
 - Đổi ngay trong ngày vì hai thuốc cùng cơ chế :: Khác cơ chế, cần khoảng nghỉ; chỉ chuyển từ ARB mới không cần nghỉ.
 - Ngưng carvedilol trước khi đổi :: Không liên quan.
 ! ACEi → ARNI: 36 giờ. ARB → ARNI: không cần nghỉ.
-?P5
-Nam 57 tuổi, HFrEF EF 27% dù ARNI, bisoprolol 10 mg, spironolactone, dapagliflozin 6 tháng, NYHA III. ECG: nhịp xoang 66, QRS 164 ms dạng block nhánh trái. Mạch vành không hẹp. HA 108/66, K 4,7 mmol/L, eGFR 62, Hb 13,8 g/dL, sắt bình thường. Không ngất, Holter không có nhịp nhanh thất, tuân thủ thuốc tốt. Can thiệp tiếp theo có lợi nhất?
+?P5 CT
+Bệnh nhân nam, 57 tuổi, tái khám suy tim còn triệu chứng dù điều trị đủ thuốc.
+Bệnh sử: NYHA III suốt 6 tháng dù dùng ARNI, bisoprolol 10 mg, spironolactone, dapagliflozin đều đặn. Không ngất.
+Tiền sử: Bệnh cơ tim giãn, chụp mạch vành không hẹp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 66 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Phổi trong, không phù.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 27%.
+ECG: nhịp xoang 66 lần/phút, QRS 164 ms dạng block nhánh trái.
+Holter: không nhịp nhanh thất.
+K 4,7 mmol/L; eGFR 62; Hb 13,8 g/dL; sắt bình thường.
+? Can thiệp tiếp theo phù hợp nhất là gì?
 + Tái đồng bộ tim (CRT-D) :: EF ≤ 35%, nhịp xoang, LBBB ≥ 150 ms, còn triệu chứng sau ≥ 3 tháng thuốc tối ưu: chỉ định loại I.
 - ICD một buồng phòng ngừa nguyên phát :: Ngừa đột tử nhưng không sửa mất đồng bộ, không cải thiện triệu chứng.
 - Thêm ivabradine :: Nhịp xoang đã < 70.
 - Ghép tim ngay :: Dành cho giai đoạn cuối khi thất bại các biện pháp khác.
 ! QRS rộng LBBB: đồng bộ lại tim.
-?P5
-Nữ 76 tuổi, HFrEF ổn định nhiều tháng, nhập viện vì phù chân, khó thở, tăng 5 kg trong 10 ngày. Bà mới đau khớp, tự mua diclofenac uống, và 3 tuần trước được thêm một thuốc tiểu đường. HA 148/86, creatinine 1,5 (nền 1,0). Cặp thuốc nào có khả năng gây mất bù nhất?
-+ Diclofenac và pioglitazone :: NSAID giữ muối nước, giảm tác dụng lợi tiểu; glitazone giữ nước, chống chỉ định NYHA III–IV.
-- Metformin và empagliflozin :: SGLT2i giảm nhập viện suy tim; metformin an toàn khi eGFR ≥ 30.
-- Liraglutide và paracetamol :: Không gây giữ muối nước đáng kể.
-- Insulin glargine và amlodipine :: Amlodipine có thể phù chân nhưng trung tính với suy tim.
+?P5 AT
+Bệnh nhân nữ, 76 tuổi, nhập viện vì phù chân và khó thở.
+Bệnh sử: Tăng 5 kg trong 10 ngày. Mới đau khớp, tự mua diclofenac uống, và 3 tuần trước được thêm một thuốc tiểu đường, không nhớ tên.
+Tiền sử: Suy tim phân suất tống máu giảm ổn định nhiều tháng, đái tháo đường típ 2. Toa cũ: metformin, empagliflozin, bisoprolol, sacubitril-valsartan. Thỉnh thoảng dùng paracetamol.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 148/86 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 93% (khí trời). Tĩnh mạch cổ nổi, ran ẩm hai đáy phổi, phù hai chân.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,5 mg/dL (nền 1,0); K 5,0 mmol/L.
+? Cặp thuốc nào phù hợp nhất với nguyên nhân gây mất bù lần này?
+- Metformin và empagliflozin :: Metformin không gây giữ nước; empagliflozin còn giảm nhập viện vì suy tim.
++ Diclofenac và pioglitazone :: Cả hai gây giữ muối nước: NSAID giảm tưới máu thận, pioglitazone tăng tái hấp thu natri ở ống thận. Cần ngưng cả hai.
+- Bisoprolol và empagliflozin :: Đang dùng liều ổn định nhiều tháng, đều cải thiện sống còn.
+- Sacubitril-valsartan và paracetamol :: Đều không phải nguyên nhân giữ nước.
 ! Mất bù: luôn hỏi "bác mới uống thêm thuốc gì?".
-?P4
-Nữ 73 tuổi, béo phì BMI 36, THA, đái tháo đường, khó thở khi đi 200 m, phù nhẹ. EF 62%, nhĩ trái lớn, E/e' 17, NT-proBNP 310 pg/mL. HA 134/78, mạch 74 đều, tĩnh mạch cổ nổi nhẹ, ran ẩm ít hai đáy. HbA1c 7,4%, eGFR 61, K 4,3 mmol/L, Hb 12,9 g/dL. Bà đang dùng telmisartan và metformin. Ngoài furosemide khi phù và kiểm soát HA, thuốc nào giảm nhập viện suy tim rõ nhất?
+?P4 TH
+Bệnh nhân nữ, 73 tuổi, đến khám vì khó thở khi gắng sức.
+Bệnh sử: Khó thở khi đi 200 m, phù nhẹ hai chân về chiều.
+Tiền sử: Béo phì, tăng huyết áp, đái tháo đường típ 2. Đang dùng telmisartan và metformin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 134/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). BMI 36 kg/m2. Tĩnh mạch cổ nổi nhẹ, ran ẩm ít hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 62%, nhĩ trái lớn, E/e' 17.
+NT-proBNP 310 pg/mL.
+HbA1c 7,4%; eGFR 61; K 4,3 mmol/L; Hb 12,9 g/dL.
+? Ngoài furosemide và kiểm soát huyết áp, thuốc giảm nhập viện vì suy tim phù hợp nhất là gì?
 + Empagliflozin :: HFpEF: SGLT2i là nhóm có bằng chứng nhất quán giảm nhập viện suy tim, lại có lợi cho đái tháo đường.
 - Bisoprolol liều cao :: Không cải thiện kết cục trong HFpEF nếu không có chỉ định khác.
 - Digoxin :: Không có lợi trong HFpEF nhịp xoang.
 - Isosorbide mononitrate :: Giảm khả năng hoạt động trong HFpEF (NEAT-HFpEF).
 ! HFpEF ngày nay = SGLT2i + lợi tiểu + trị bệnh nền.
-?E1.3T
-Thuốc nào làm giảm triệu chứng nhưng KHÔNG giảm tử vong trong HFrEF?
+?E1.3 TH
+Bệnh nhân nam, 66 tuổi, tái khám suy tim, hỏi thuốc nào có thể giảm liều hoặc ngưng khi đã hết phù.
+Bệnh sử: 2 tháng nay hết phù, hết khó thở khi nằm, cân nặng ổn định.
+Tiền sử: Suy tim phân suất tống máu giảm. Đang dùng furosemide 40 mg, carvedilol, spironolactone, dapagliflozin, sacubitril-valsartan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 62 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phổi trong, không phù, da khô nhẹ.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 33%.
+Creatinine 1,2 mg/dL; K 4,4 mmol/L.
+? Thuốc nào phù hợp nhất để giảm trước vì chỉ giảm triệu chứng, không giảm tử vong?
 + Furosemide :: Giảm ứ huyết, cần liều thấp nhất có hiệu quả.
 - Carvedilol :: Giảm tử vong khoảng 35%.
 - Spironolactone :: Giảm tử vong (RALES).
 - Dapagliflozin :: Giảm tử vong tim mạch và nhập viện (DAPA-HF).
 ! Lợi tiểu quai và digoxin: dễ chịu hơn, không sống lâu hơn.
-?E2.4
-Nam 65 tuổi HFrEF dùng spironolactone 25 mg, đau và to hai vú 2 tháng, còn các chỉ số tốt, K 4,6. Ông dùng thêm sacubitril-valsartan, bisoprolol, dapagliflozin. NYHA II, EF 32%, HA 112/70, creatinine 1,1 mg/dL. Khám: mô tuyến vú 3 cm hai bên, ấn đau, không hạch nách. Xử trí hợp lý nhất?
+?E2.4 TH
+Bệnh nhân nam, 65 tuổi, đến khám vì đau và to hai vú.
+Bệnh sử: Hai vú to dần, đau 2 tháng nay. Khó thở nhẹ khi gắng sức (NYHA II).
+Tiền sử: Suy tim phân suất tống máu giảm, đang dùng spironolactone 25 mg, sacubitril-valsartan, bisoprolol, dapagliflozin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 64 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Mô tuyến vú 3 cm hai bên, ấn đau, không hạch nách.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 32%.
+K 4,6 mmol/L; creatinine 1,1 mg/dL.
+? Xử trí phù hợp nhất là gì?
 + Đổi sang eplerenone :: Chọn lọc hơn trên thụ thể mineralocorticoid, ít gây nữ hóa tuyến vú, vẫn giảm tử vong.
 - Ngưng hẳn nhóm kháng aldosterone :: Mất một trụ giảm tử vong khi có thuốc thay thế.
 - Thêm tamoxifen :: Không cần thiết.
 - Đổi sang amiloride :: Giữ kali nhưng không giảm tử vong.
 ! Vú to do spironolactone → eplerenone.
-?E3.4
-Nữ 64 tuổi, HFrEF, NYHA III dù tứ trụ. EF 31%, HA 106/64, nhịp xoang 62, phổi không ran, không phù, NT-proBNP 1.240 pg/mL. Đi bộ 6 phút được 280 m. eGFR 64, TSH và vitamin B12 bình thường. Hb 11,8 g/dL, ferritin 74 ng/mL, TSAT 15%. Nội soi tiêu hóa bình thường. Bước nào cải thiện triệu chứng và chất lượng sống?
+?E3.4 TH 7
+Bệnh nhân nữ, 64 tuổi, tái khám vì mệt, khó thở khi đi bộ.
+Bệnh sử: NYHA III dù dùng đủ bốn nhóm thuốc suy tim. Không đi tiêu phân đen.
+Tiền sử: Suy tim phân suất tống máu giảm. Nội soi tiêu hóa bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 62 lần/phút, huyết áp 106/64 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Niêm hồng nhạt, phổi không ran, không phù.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 31%.
+NT-proBNP 1.240 pg/mL; đi bộ 6 phút được 280 m.
+Hb 11,8 g/dL; ferritin 74 ng/mL; độ bão hòa transferrin 15%.
+eGFR 64; TSH và vitamin B12 bình thường.
+? Điều trị phù hợp nhất để cải thiện triệu chứng và chất lượng sống là gì?
 + Truyền sắt tĩnh mạch :: Thiếu sắt trong suy tim (ferritin < 100); sắt tĩnh mạch cải thiện khả năng gắng sức, giảm nhập viện.
 - Sắt uống 3 tháng :: Hấp thu kém trong suy tim, thử nghiệm không cho thấy lợi ích.
 - Erythropoietin :: Không lợi, tăng huyết khối.
 - Truyền 2 đơn vị hồng cầu lắng :: Không có chỉ định với Hb 11,8.
 ! Suy tim: kiểm tra ferritin và TSAT ngay cả khi chưa thiếu máu.
-?E4.4
-Nam 70 tuổi, HFrEF ổn định, đang bisoprolol 5 mg, sacubitril-valsartan, eplerenone. Nhập viện vì ứ huyết: phù hai chân, ran hai đáy, HA 126/78, mạch 84, chi ấm, SpO2 93%. Ông tăng 4 kg trong 1 tuần sau nhiều bữa ăn mặn, vẫn uống thuốc đều. Creatinine 1,2 mg/dL, K 4,4 mmol/L, lactate 1,1 mmol/L, PR 180 ms. Quyết định về bisoprolol?
+?E4.4 TH
+Bệnh nhân nam, 70 tuổi, nhập viện vì phù và khó thở.
+Bệnh sử: Tăng 4 kg trong 1 tuần sau nhiều bữa ăn mặn, vẫn uống thuốc đều.
+Tiền sử: Suy tim phân suất tống máu giảm ổn định, đang dùng bisoprolol 5 mg, sacubitril-valsartan, eplerenone.
+Khám: Tỉnh, chi ấm, mạch 84 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 93% (khí trời). Ran hai đáy phổi, phù hai chân.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,2 mg/dL; K 4,4 mmol/L; lactate 1,1 mmol/L.
+ECG: PR 180 ms.
+? Quyết định về bisoprolol phù hợp nhất là gì?
 + Giữ liều bisoprolol, cho furosemide tĩnh mạch :: Mất bù "ướt và ấm", huyết áp ổn: ngưng chẹn beta làm tăng tử vong.
 - Ngưng hẳn bisoprolol và không bao giờ dùng lại :: Chỉ giảm hoặc tạm ngưng khi sốc, tụt áp, nhịp chậm nặng.
 - Tăng gấp đôi bisoprolol :: Không tăng khi đang ứ huyết.
 - Đổi sang metoprolol tartrate :: Không có bằng chứng giảm tử vong như bisoprolol.
 ! Đang dùng thì giữ, chưa dùng thì chờ khô.
-?E2.5
-Nam 48 tuổi, uống 6–8 lon bia mỗi ngày 15 năm, khó thở, EF 25%, bốn buồng tim giãn, mạch vành bình thường. Mạch 142 không đều, rung nhĩ từ lúc nào không rõ. TSH bình thường. Yếu tố nào có khả năng HỒI PHỤC EF nhiều nhất?
+?E2.5 PH 13
+Bệnh nhân nam, 48 tuổi, nhập viện vì khó thở và hồi hộp.
+Bệnh sử: Khó thở tăng dần 2 tháng, hồi hộp, không rõ bắt đầu từ lúc nào.
+Tiền sử: Uống 6–8 lon bia mỗi ngày trong 15 năm.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 112/74 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 94% (khí trời), nhịp không đều. Ran ẩm hai đáy phổi, phù chân.
+Xét nghiệm cận lâm sàng:
+ECG: rung nhĩ.
+Siêu âm tim: EF 25%, bốn buồng tim giãn.
+Chụp mạch vành bình thường; TSH bình thường.
+? Hướng điều trị phù hợp nhất để phân suất tống máu có thể hồi phục là gì?
 + Kiểm soát rung nhĩ và cai rượu hoàn toàn :: Bệnh cơ tim do nhịp nhanh và do rượu đều có thể hồi phục; cần điều trị đồng thời với tứ trụ.
 - Đặt ICD ngay hôm nay :: Phải đợi ≥ 3 tháng điều trị vì EF có thể hồi phục.
 - Ghép tim :: Quá sớm khi có nguyên nhân hồi phục được.
@@ -455,64 +664,133 @@ Nam 48 tuổi, uống 6–8 lon bia mỗi ngày 15 năm, khó thở, EF 25%, b�
 - ARDS: PCWP ≤ 18, bệnh nền nhiễm trùng, tim không to.
 !! Bẫy thi: phù phổi cấp do rung nhĩ nhanh có tụt huyết áp: sốc điện đồng bộ, không phải tăng furosemide.
 == Q
-?P3
-Nữ 70 tuổi, THA, hết thuốc 1 tuần. Đột ngột khó thở lúc 2 giờ sáng, ngồi thở, khạc bọt hồng. HA 206/112, mạch 118, nhịp thở 36, SpO2 82%. Ran ẩm khắp hai phổi, chi ấm. Bà không hen, không COPD, còn tỉnh và ho khạc được. ECG: nhịp nhanh xoang, phì đại thất trái, không ST chênh lên; creatinine 1,1 mg/dL. Bộ xử trí ban đầu tốt nhất?
+?P3 PH
+Bệnh nhân nữ, 70 tuổi, nhập khoa Cấp cứu vì khó thở đột ngột.
+Bệnh sử: Đột ngột khó thở lúc 2 giờ sáng, phải ngồi thở, khạc bọt hồng. Hết thuốc hạ áp 1 tuần.
+Tiền sử: Tăng huyết áp. Không hen, không COPD.
+Khám: Tỉnh, ho khạc được, chi ấm, mạch 118 lần/phút, huyết áp 206/112 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 82% (khí trời). Ran ẩm khắp hai phổi.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp nhanh xoang, phì đại thất trái, ST không chênh lên.
+Creatinine 1,1 mg/dL.
+? Bộ xử trí ban đầu phù hợp nhất là gì?
 + BiPAP, nitroglycerin, furosemide tĩnh mạch :: "Ấm và ướt", HA cao: giãn mạch hạ hậu tải là chủ lực, kèm hỗ trợ thông khí.
 - Dobutamine và norepinephrine :: Dành cho "lạnh và ướt", tụt áp.
 - Bolus NaCl 0,9% 500 mL :: Làm nặng phù phổi.
 - Metoprolol tĩnh mạch hạ mạch và huyết áp :: Ức chế co bóp khi đang phù phổi.
 ! Nhìn huyết áp để chọn: cao thì giãn mạch, thấp thì tăng co bóp.
-?P4
-Nam 64 tuổi, nhồi máu cơ tim trước 5 giờ. HA 78/52, mạch 124, chi lạnh, thiểu niệu, lơ mơ, ran ẩm 2/3 phổi, lactate 5,6. ECG: ST chênh lên 4 mm V1–V5. SpO2 88% với mask túi dự trữ, tiểu 10 mL/giờ. Siêu âm: EF 22%, vách trước vô động, không hở hai lá cấp, không dịch màng tim. Trung tâm có PCI. Ưu tiên nào cải thiện sống còn nhất?
+?P4 PH 112
+Bệnh nhân nam, 64 tuổi, nhập khoa Cấp cứu vì đau ngực và khó thở.
+Bệnh sử: Đau ngực 5 giờ, khó thở tăng dần. Trung tâm có phòng can thiệp mạch vành.
+Tiền sử: Đái tháo đường.
+Khám: Lơ mơ, chi lạnh, mạch 124 lần/phút, huyết áp 78/52 mmHg, nhiệt độ 36,3 độ C, nhịp thở 32 lần/phút, SpO2 88% với mặt nạ có túi dự trữ. Ran ẩm 2/3 hai phổi. Nước tiểu 10 mL/giờ.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh lên 4 mm V1–V5.
+Lactate 5,6 mmol/L.
+Siêu âm tim: EF 22%, vách trước vô động, không hở hai lá cấp, không dịch màng tim.
+? Ưu tiên xử trí phù hợp nhất để cải thiện sống còn là gì?
 + Norepinephrine để giữ huyết áp và PCI mạch thủ phạm ngay :: Tái thông sớm là can thiệp duy nhất chứng minh giảm tử vong trong choáng tim do nhồi máu (SHOCK).
 - Đặt bóng dội ngược động mạch chủ và theo dõi 24 giờ :: IABP-SHOCK II không cho thấy giảm tử vong.
 - Truyền 2 L NaCl 0,9% :: Đang phù phổi.
 - Dopamine liều thấp bảo vệ thận :: Không bảo vệ thận, tăng loạn nhịp.
 ! Choáng tim + nhồi máu = đường nhanh nhất đến phòng thông tim.
-?P5
-Ba bệnh nhân choáng được đo Swan-Ganz. Bệnh nhân X: CI 1,7; SVR 1.900; PCWP 26; CVP 14. Bệnh nhân Y: CI 4,6; SVR 520; PCWP 9; CVP 6. Bệnh nhân Z: CI 1,8; SVR 1.850; PCWP 5; CVP 2. Thứ tự chẩn đoán X, Y, Z đúng nhất?
+?P5 CL 112
+Ba bệnh nhân choáng tại khoa Hồi sức được đặt catheter động mạch phổi để tìm nguyên nhân.
+Bệnh sử: Cả ba đều tụt huyết áp, lơ mơ, thiểu niệu trong 6 giờ qua, đã bù 500 mL dịch chưa đáp ứng.
+Khám: Bệnh nhân X và Z chi lạnh, bệnh nhân Y chi ấm.
+Xét nghiệm cận lâm sàng:
+Bệnh nhân X: chỉ số tim (CI) 1,7; sức cản mạch hệ thống (SVR) 1.900; áp lực mao mạch phổi bít (PCWP) 26; CVP 14.
+Bệnh nhân Y: CI 4,6; SVR 520; PCWP 9; CVP 6.
+Bệnh nhân Z: CI 1,8; SVR 1.850; PCWP 5; CVP 2.
+Bình thường: CI 2,5–4 L/phút/m2; SVR 800–1.200 dyn·s/cm5; PCWP 6–12 mmHg; CVP 2–8 mmHg.
+? Chẩn đoán theo thứ tự X, Y, Z phù hợp nhất là gì?
 + Choáng tim, choáng nhiễm trùng, choáng giảm thể tích :: X: cung lượng thấp với áp lực đổ đầy cao. Y: SVR rất thấp. Z: cung lượng thấp, đổ đầy thấp.
 - Choáng nhiễm trùng, choáng tim, choáng giảm thể tích :: SVR 1.900 loại trừ choáng phân bố ở X.
 - Choáng tim, choáng giảm thể tích, choáng nhiễm trùng :: Đảo Y và Z.
 - Thuyên tắc phổi, choáng tim, choáng phản vệ :: PCWP 26 không phù hợp thuyên tắc phổi (PCWP bình thường/thấp).
 ! PCWP cao → tim trái. SVR thấp → phân bố. Cả hai thấp thể tích → mất nước/máu.
-?P4
-Nữ 46 tuổi, viêm tụy cấp nặng ngày 3, khó thở nặng dần. SpO2 80% với oxy 15 L, X-quang mờ hai bên lan tỏa, bóng tim bình thường. Siêu âm EF 65%, tĩnh mạch chủ dưới xẹp theo hô hấp. PaO2/FiO2 110. Xử trí hô hấp phù hợp nhất?
+?P4 CT
+Bệnh nhân nữ, 46 tuổi, đang nằm viện ngày thứ 3, khó thở nặng dần.
+Bệnh sử: Viêm tụy cấp nặng, khó thở tăng nhanh từ đêm qua.
+Tiền sử: Trước đây khỏe mạnh.
+Khám: Bứt rứt, mạch 124 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 38 độ C, nhịp thở 38 lần/phút, SpO2 80% với oxy 15 L/phút. Ran nổ lan tỏa hai phổi, tĩnh mạch cổ không nổi.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ hai bên lan tỏa, bóng tim bình thường.
+Siêu âm tim: EF 65%, tĩnh mạch chủ dưới xẹp theo hô hấp.
+PaO2/FiO2 110 mmHg.
+? Xử trí hô hấp phù hợp nhất là gì?
 + Đặt nội khí quản, thở máy 6 mL/kg với PEEP :: ARDS mức trung bình–nặng; thông khí bảo vệ phổi giảm tử vong. Tính theo cân nặng lý tưởng.
 - Furosemide 80 mg và nitroglycerin :: Không phải phù phổi do tim, áp lực đổ đầy thấp.
 - Đặt nội khí quản, thở máy 12 mL/kg để cải thiện thải CO2 :: Gây chấn thương phổi do thở máy.
 - BiPAP tại phòng thường, chờ 24 giờ :: P/F 110 cần hồi sức; trì hoãn làm tăng tử vong.
 ! Mờ hai bên + tim tốt + viêm tụy: ARDS.
-?P5
-Nam 67 tuổi, HFrEF, 2 ngày mệt lả. HA 84/60 (hiệu áp hẹp), mạch 112, chi lạnh ẩm, ran ẩm hai đáy, phù chân, creatinine 2,6 (nền 1,3), lactate 3,8. HA nền 108/66, EF 22%. Không sốt, không đau ngực, nhịp xoang, tiểu 15 mL/giờ, K 5,3 mmol/L, troponin tăng nhẹ không đổi. Đang dùng bisoprolol, sacubitril-valsartan, furosemide. Hướng xử trí đúng nhất?
+?P5 PH 112
+Bệnh nhân nam, 67 tuổi, nhập viện vì mệt lả 2 ngày.
+Bệnh sử: Mệt lả, ăn kém, tiểu ít dần. Không đau ngực, không sốt.
+Tiền sử: Suy tim phân suất tống máu giảm, EF 22%, huyết áp nền 108/66 mmHg. Đang dùng bisoprolol, sacubitril-valsartan, furosemide.
+Khám: Lừ đừ, chi lạnh ẩm, mạch 112 lần/phút, huyết áp 84/60 mmHg, nhiệt độ 36,3 độ C, nhịp thở 24 lần/phút, SpO2 93% (khí trời). Ran ẩm hai đáy phổi, phù chân. Nước tiểu 15 mL/giờ.
+Xét nghiệm cận lâm sàng:
+Creatinine 2,6 mg/dL (nền 1,3); K 5,3 mmol/L; lactate 3,8 mmol/L.
+Troponin tăng nhẹ, không đổi.
+ECG: nhịp xoang.
+? Hướng xử trí phù hợp nhất là gì?
 + Tạm ngưng thuốc hạ áp, cho dobutamine ± norepinephrine :: "Lạnh và ướt": phục hồi cung lượng trước; thuốc hạ áp và ức chế co bóp phải tạm ngưng. Tức là tạm ngưng bisoprolol và sacubitril-valsartan; lợi tiểu khi tưới máu đã cải thiện.
 - Tăng furosemide lên 240 mg, tiếp tục mọi thuốc suy tim đang dùng :: Không giải quyết giảm cung lượng, làm suy thận nặng thêm.
 - Truyền nitroglycerin 50 µg/phút :: HA 84 không cho phép giãn mạch.
 - Truyền NaCl 0,9% 1 L vì suy thận trước thận :: Đang ứ huyết; suy thận do giảm cung lượng (hội chứng tim thận).
 ! Hiệu áp hẹp + chi lạnh = cung lượng thấp.
-?E1.3T
-Bộ thông số huyết động nào phù hợp choáng tim?
+?E1.3 CL 112
+Bệnh nhân nam, 62 tuổi, đang ở khoa Hồi sức vì tụt huyết áp sau nhồi máu cơ tim.
+Bệnh sử: Nhồi máu cơ tim thành trước ngày thứ 2, từ sáng nay khó thở, tiểu ít.
+Tiền sử: Đái tháo đường, hút thuốc lá.
+Khám: Lơ mơ, chi lạnh ẩm, mạch 118 lần/phút, huyết áp 76/54 mmHg, nhiệt độ 36,3 độ C, nhịp thở 30 lần/phút, SpO2 88% (khí trời). Tĩnh mạch cổ nổi, ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+Lactate 4,9 mmol/L.
+Siêu âm tim: EF 20%.
+Bệnh nhân được đặt catheter động mạch phổi.
+? Bộ thông số huyết động nào phù hợp nhất với bệnh nhân này?
 + CI 1,8; PCWP 24; SVR tăng :: CI < 2,2 và PCWP > 15.
 - CI 4,2; PCWP 8; SVR giảm :: Choáng phân bố.
 - CI 1,9; PCWP 4; SVR tăng :: Choáng giảm thể tích.
 - CI 2,8; PCWP 12; SVR bình thường :: Gần bình thường.
 ! 2,2 và 15.
-?E2.4
-Nam 58 tuổi, rung nhĩ mới, đáp ứng thất 168 lần/phút, phù phổi cấp, HA 78/46, lơ mơ. Ông hồi hộp từ 3 giờ trước, da lạnh, SpO2 84%, ran ẩm hai phổi. Tiền sử THA, chưa dùng kháng đông; K 4,1 mmol/L. Hành động ngay?
+?E2.4 CT 35
+Bệnh nhân nam, 58 tuổi, nhập khoa Cấp cứu vì hồi hộp và khó thở.
+Bệnh sử: Hồi hộp từ 3 giờ trước, khó thở tăng nhanh.
+Tiền sử: Tăng huyết áp, chưa dùng kháng đông.
+Khám: Lơ mơ, da lạnh, mạch 168 lần/phút, huyết áp 78/46 mmHg, nhiệt độ 36,5 độ C, nhịp thở 34 lần/phút, SpO2 84% (khí trời), nhịp không đều. Ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+ECG: rung nhĩ, đáp ứng thất 168 lần/phút, QRS hẹp.
+K 4,1 mmol/L.
+? Xử trí ngay phù hợp nhất là gì?
 + Sốc điện chuyển nhịp đồng bộ :: Loạn nhịp nhanh gây mất ổn định huyết động (sốc, phù phổi, rối loạn tri giác).
 - Amiodarone uống :: Chậm, không dùng khi không ổn định.
 - Diltiazem tĩnh mạch :: Tụt huyết áp nặng thêm.
 - Furosemide 80 mg và chờ 2 giờ :: Không giải quyết nguyên nhân là loạn nhịp.
 ! Nhịp nhanh + không ổn định = sốc điện đồng bộ.
-?E3.4
-Nam 69 tuổi phù phổi cấp, đã BiPAP, furosemide 40 mg tĩnh mạch và nitroglycerin. Sau 2 giờ Na niệu 22 mmol/L, nước tiểu 60 mL/giờ, còn ran ẩm. HA 138/80. Ông có HFrEF EF 30%, ở nhà uống furosemide 40 mg mỗi ngày. Nhịp thở 26, SpO2 94% với BiPAP, mạch 96, chi ấm, creatinine 1,3 mg/dL, K 4,2 mmol/L. Bước tiếp theo?
+?E3.4 TH
+Bệnh nhân nam, 69 tuổi, đang điều trị phù phổi cấp tại khoa Cấp cứu giờ thứ 2.
+Bệnh sử: Đã thở BiPAP, dùng furosemide 40 mg tĩnh mạch và nitroglycerin, còn khó thở.
+Tiền sử: Suy tim phân suất tống máu giảm (EF 30%), ở nhà uống furosemide 40 mg mỗi ngày.
+Khám: Tỉnh, chi ấm, mạch 96 lần/phút, huyết áp 138/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 26 lần/phút, SpO2 94% với BiPAP. Còn ran ẩm hai phổi. Nước tiểu 60 mL/giờ.
+Xét nghiệm cận lâm sàng:
+Na niệu sau 2 giờ: 22 mmol/L.
+Creatinine 1,3 mg/dL; K 4,2 mmol/L.
+? Bước điều trị tiếp theo phù hợp nhất là gì?
 + Tăng gấp đôi liều furosemide tĩnh mạch :: Na niệu < 50–70 và nước tiểu < 100–150 mL/giờ chứng tỏ đáp ứng lợi tiểu kém; khuyến cáo tăng gấp đôi liều.
 - Giữ liều, đánh giá lại sáng hôm sau :: Trì hoãn giải ứ huyết.
 - Dopamine liều thấp :: Không cải thiện kết cục.
 - Đặt nội khí quản ngay :: Chưa có chỉ định khi đang đáp ứng BiPAP.
 ! Na niệu 2 giờ sau liều đầu là "thước đo" lợi tiểu.
-?E4.5
-Nữ 24 tuổi, sau viêm họng siêu vi 8 ngày, đau ngực, khó thở tăng nhanh. HA 76/50, mạch 130, chi lạnh, ran ẩm hai phổi. Troponin rất cao, ST chênh lên lan tỏa, EF 15%, mạch vành bình thường. Đang norepinephrine và dobutamine liều cao, lactate vẫn tăng 7,2. Bước phù hợp nhất?
+?E4.5 CT 112
+Bệnh nhân nữ, 24 tuổi, đang ở khoa Hồi sức vì choáng.
+Bệnh sử: Viêm họng siêu vi 8 ngày trước, sau đó đau ngực, khó thở tăng nhanh. Đang dùng norepinephrine và dobutamine liều cao.
+Tiền sử: Trước đây khỏe mạnh.
+Khám: Lừ đừ, chi lạnh, mạch 130 lần/phút, huyết áp 76/50 mmHg, nhiệt độ 37,4 độ C, nhịp thở 34 lần/phút, SpO2 88% (khí trời). Ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+Troponin rất cao; lactate vẫn tăng, 7,2 mmol/L.
+ECG: ST chênh lên lan tỏa.
+Siêu âm tim: EF 15%; chụp mạch vành bình thường.
+? Bước xử trí tiếp theo phù hợp nhất là gì?
 + Hỗ trợ tuần hoàn cơ học (VA-ECMO) tại trung tâm chuyên sâu :: Viêm cơ tim tối cấp có khả năng hồi phục cao nếu được hỗ trợ tuần hoàn sớm.
 - Tiêu sợi huyết :: Mạch vành bình thường.
 - Tăng dobutamine đến tối đa và chờ 24 giờ :: Lactate tăng dù liều cao là chỉ định leo thang.

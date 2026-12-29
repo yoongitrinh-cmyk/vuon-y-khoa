@@ -61,7 +61,7 @@ function oldRun(c, ma) {
 }
 async function start(data) {
   $('#logo').innerHTML = cat('ok'); if ($('#load-cat')) $('#load-cat').innerHTML = cat('ok'); frame(''); $('#tim').innerHTML = icon('search'); got = 0;
-  try { const [X, ...F] = await Promise.all([load('quoc-te.json'), ...OPEN.flatMap(m => [load(m.id + '-bai.json'), load(m.id + '-cau.json')])]); LES = F.filter((_, i) => i % 2 === 0).flatMap(a => a.map((l, n) => ({ ...l, n }))); QS = F.filter((_, i) => i % 2).flat(); ({ q: QT, doc: DOC } = X); QT.forEach(q => q.s = plain(q.v.join(' '))); }
+  try { const [X, ...F] = await Promise.all([load('quoc-te.json'), ...OPEN.flatMap(m => [load(m.id + '-bai.json'), load(m.id + '-cau.json')])]); LES = F.filter((_, i) => i % 2 === 0).flatMap(a => a.map((l, n) => ({ ...l, n }))); QS = F.filter((_, i) => i % 2).flat(); ({ q: QT, doc: DOC, nl: NL, vd: VD } = X); QT.forEach(q => q.s = plain(q.v.join(' '))); }
   catch (e) { main(`<section class="load">${cat('buon')}<h1>Chưa mở được sách</h1><p>Kiểm tra mạng rồi bấm thử lại nhé.</p><button class="btn" type="button" id="re">Thử lại</button></section>`); $('#re').onclick = () => { main('<section class="load"><div id="load-cat"></div><h1>Đang thử lại…</h1><p id="load-note"></p><div class="bar"><i id="load-bar"></i></div></section>'); start(data); }; return; }
   const at = l => GROUPS.findIndex(g => g.id === l.group); LES.sort((a, b) => at(a) - at(b) || a.n - b.n);
   Lm = Object.fromEntries(LES.map(l => [l.id, l])); Qm = Object.fromEntries([...QS, ...QT].map(q => [q.id, q]));

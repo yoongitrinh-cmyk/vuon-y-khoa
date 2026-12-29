@@ -64,71 +64,144 @@
 - Van cơ: warfarin suốt đời.
 !! Bẫy thi: EF 58% trong hở hai lá nặng KHÔNG phải bình thường. EF phải > 60% vì máu còn trào về nhĩ.
 == Q
-?P3
-Nam 76 tuổi, ngất khi leo cầu thang, đau ngực khi đi bộ. Âm thổi tâm thu dạng phụt liên sườn 2 phải lan cổ, mạch cảnh yếu chậm. Siêu âm: diện tích van chủ 0,7 cm², vận tốc 4,6 m/s, chênh áp trung bình 52 mmHg, EF 60%. Điều trị quyết định?
+?P3 CT
+Bệnh nhân nam, 76 tuổi, nhập viện vì ngất khi leo cầu thang.
+Bệnh sử: 3 tháng nay đau ngực khi đi bộ. Hôm nay ngất khi leo cầu thang, tự tỉnh sau vài giây.
+Tiền sử: Tăng huyết áp nhẹ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 118/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Âm thổi tâm thu dạng phụt liên sườn 2 phải lan lên cổ, mạch cảnh yếu và chậm. Phổi trong.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: diện tích van động mạch chủ 0,7 cm2, vận tốc 4,6 m/s, chênh áp trung bình 52 mmHg, EF 60%.
+? Điều trị quyết định phù hợp nhất là gì?
 + Thay van động mạch chủ (TAVI hoặc mổ) :: Hẹp khít có triệu chứng: chỉ định loại I, không có thuốc nào thay thế.
 - Nitrate kéo dài và theo dõi :: Giảm tiền tải có thể gây ngất; không thay đổi tiên lượng.
 - Amlodipine và tái khám 6 tháng :: Trì hoãn, nguy cơ đột tử.
 - Nong van bằng bóng làm điều trị triệt để :: Ở người lớn chỉ là cầu nối tạm thời, tái hẹp nhanh.
 ! Hẹp chủ khít + 1 triệu chứng = thay van.
-?P4
-Nữ 34 tuổi, khó thở khi gắng sức. T1 đanh, clac mở van, rù tâm trương mỏm. Siêu âm: diện tích van hai lá 1,1 cm², Wilkins 7, hở hai lá nhẹ, không huyết khối tiểu nhĩ trên siêu âm thực quản. Nhịp xoang. Can thiệp phù hợp?
+?P4 CT
+Bệnh nhân nữ, 34 tuổi, đến khám vì khó thở khi gắng sức.
+Bệnh sử: 6 tháng nay khó thở khi leo 2 tầng lầu, không ho máu, không hồi hộp.
+Tiền sử: Thấp tim lúc nhỏ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). T1 đanh, clac mở van, rù tâm trương ở mỏm. Phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp xoang, dày nhĩ trái.
+Siêu âm tim: diện tích van hai lá 1,1 cm2, điểm Wilkins 7, hở hai lá nhẹ; siêu âm qua thực quản không có huyết khối tiểu nhĩ.
+? Can thiệp phù hợp nhất là gì?
 + Nong van bằng bóng qua da :: Khít có triệu chứng, hình thái van thuận lợi, không chống chỉ định.
 - Thay van hai lá bằng van cơ học :: Xâm lấn hơn, phải dùng warfarin khi chưa cần, nhất là phụ nữ trẻ.
 - Digoxin và theo dõi :: Nhịp xoang, không giải quyết tắc nghẽn.
 - Phẫu thuật sửa van hai lá :: Là sửa chữa cho hở van; van hẹp do thấp thì nong bóng trước.
 ! Wilkins ≤ 8 + không cục máu + hở nhẹ = bóng.
-?P5
-Nam 52 tuổi, hở hai lá nặng do sa lá sau, hoàn toàn không triệu chứng, chạy bộ 5 km. EF 57%, đường kính thất trái cuối tâm thu 42 mm. Âm thổi toàn tâm thu 4/6 ở mỏm lan nách. HA 124/76, nhịp xoang 68, nhĩ trái 46 mm, áp lực động mạch phổi tâm thu 32 mmHg. Van sửa được. Quyết định tốt nhất?
+?P5 CT
+Bệnh nhân nam, 52 tuổi, đến khám vì được phát hiện âm thổi ở tim.
+Bệnh sử: Hoàn toàn không triệu chứng, chạy bộ 5 km mỗi ngày.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 68 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Âm thổi toàn tâm thu 4/6 ở mỏm, lan nách. Phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp xoang.
+Siêu âm tim: hở hai lá nặng do sa lá sau, van sửa được; EF 57%, đường kính thất trái cuối tâm thu 42 mm, nhĩ trái 46 mm, áp lực động mạch phổi tâm thu 32 mmHg.
+? Quyết định điều trị phù hợp nhất là gì?
 + Phẫu thuật sửa van sớm :: Hở nguyên phát nặng với EF ≤ 60% hoặc LVESD ≥ 40 mm là đã có rối loạn chức năng thất trái, dù không triệu chứng.
 - Theo dõi vì EF trên 55% :: EF "bình thường giả" do hở về nhĩ trái.
 - Enalapril để làm chậm bệnh :: Không có lợi khi HA bình thường, EF bảo tồn.
 - Thay van sinh học :: Sửa van tốt hơn thay van về sống còn.
 ! Hở hai lá: ngưỡng 60 và 40.
-?P5
-Nữ 29 tuổi, hẹp hai lá do thấp diện tích 1,3 cm², đang thai 26 tuần. Đột ngột rung nhĩ 152 lần/phút, phù phổi, HA 112/70, SpO2 91%. Ran ẩm hai đáy, K 4,0 mmol/L, Hb 11,4 g/dL, EF 60%, nhĩ trái 52 mm, tim thai 144 lần/phút. Sau oxy và furosemide còn khó thở. Bước quan trọng nhất về sinh lý?
+?P5 TH 116
+Thai phụ 29 tuổi, PARA 0000, thai 26 tuần, nhập khoa Cấp cứu vì khó thở đột ngột.
+Bệnh sử: Đột ngột hồi hộp, khó thở, không nằm được. Sau thở oxy và furosemide còn khó thở.
+Tiền sử: Hẹp van hai lá do thấp.
+Khám: Tỉnh, mạch 152 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 30 lần/phút, SpO2 91% (khí trời), nhịp không đều. Ran ẩm hai đáy phổi. Tim thai 144 lần/phút.
+Xét nghiệm cận lâm sàng:
+ECG: rung nhĩ 152 lần/phút.
+Siêu âm tim: diện tích van hai lá 1,3 cm2, EF 60%, nhĩ trái 52 mm.
+K 4,0 mmol/L; Hb 11,4 g/dL.
+? Bước điều trị phù hợp nhất với sinh lý bệnh là gì?
 + Metoprolol làm chậm tần số thất, kèm heparin :: Nhịp nhanh rút ngắn tâm trương làm áp lực nhĩ trái tăng; giảm tần số là chìa khóa. Kháng đông vì hẹp hai lá có rung nhĩ. Dùng heparin trọng lượng phân tử thấp vì an toàn cho thai.
 - Nitroglycerin liều cao :: Không giải quyết cơ chế nhịp nhanh; giảm tiền tải quá mức.
 - Dobutamine tăng co bóp thất trái và cung lượng :: Tăng nhịp tim làm nặng thêm.
 - Apixaban :: Không dùng DOAC trong hẹp hai lá và thai kỳ.
 ! Hẹp hai lá sợ nhất ba thứ: nhịp nhanh, rung nhĩ, thai kỳ.
-?P4
-Bé gái 11 tuổi, 3 tuần sau đau họng, sốt 38,5°C, sưng đau gối phải rồi chuyển sang cổ chân trái. Âm thổi toàn tâm thu mỏm mới. ASO 680 đơn vị, CRP 74, PR 220 ms. Mạch 118, HA 98/60, không khó thở, không ban da, không dị ứng penicillin. Siêu âm tim: hở hai lá nhẹ, EF 63%, không dịch màng tim. Kế hoạch đầy đủ nhất?
+?P4 PH 31
+Trẻ gái, 11 tuổi, nhập viện vì sốt và sưng đau khớp.
+Bệnh sử: 3 tuần sau đau họng, trẻ sốt 38,5 độ C, sưng đau gối phải rồi chuyển sang cổ chân trái. Không khó thở.
+Tiền sử: Không dị ứng penicillin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,5 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Gối phải đỡ sưng, cổ chân trái sưng nóng. Âm thổi toàn tâm thu ở mỏm mới xuất hiện. Không ban da.
+Xét nghiệm cận lâm sàng:
+ASO 680 đơn vị; CRP 74 mg/L.
+ECG: PR 220 ms.
+Siêu âm tim: hở hai lá nhẹ, EF 63%, không dịch màng tim.
+? Kế hoạch điều trị phù hợp nhất là gì?
 + Penicillin, aspirin, rồi benzathine penicillin ≥ 10 năm :: Đủ Jones (viêm khớp, viêm tim + bằng chứng liên cầu); có viêm tim nên phòng thấp kéo dài. Tiêm mỗi 3–4 tuần; siêu âm tim để đánh giá van.
 - Amoxicillin 10 ngày rồi ngưng, không cần dự phòng :: Tái nhiễm làm nặng thêm bệnh van.
 - Methotrexate vì viêm khớp thiếu niên :: Viêm khớp di chuyển có âm thổi mới và ASO cao là thấp tim.
 - Chọc dịch khớp gối và kháng sinh tĩnh mạch 4 tuần :: Khớp di chuyển nhanh, không giống nhiễm khuẩn.
 ! Khớp "nhảy", tim "thổi", họng "đau 3 tuần trước".
-?E1.3T
-Âm thổi nào tăng cường độ khi hít vào sâu?
+?E1.3 BS
+Bệnh nhân nữ, 43 tuổi, đến khám vì phù chân và nặng hạ sườn phải.
+Bệnh sử: 5 tháng nay phù chân về chiều, bụng căng, mệt.
+Tiền sử: Tăng áp phổi đã được chẩn đoán.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 112/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 94% (khí trời). Tĩnh mạch cổ nổi, gan to, phù hai chân. Âm thổi toàn tâm thu nghe rõ ở bờ trái thấp xương ức.
+Xét nghiệm cận lâm sàng:
+ECG: dày thất phải.
+X quang ngực: bóng tim to, cung động mạch phổi phồng.
+? Khi cho bệnh nhân hít vào sâu, âm thổi này to lên rõ. Tổn thương van phù hợp nhất là gì?
 + Hở van ba lá :: Hít vào tăng hồi lưu tĩnh mạch về tim phải (dấu Carvallo).
 - Hẹp van động mạch chủ :: Âm thổi tim trái, thường giảm khi hít vào.
 - Hở van hai lá :: Tim trái.
 - Hở van động mạch chủ :: Tim trái, rõ khi thở ra, cúi trước.
 ! Phải – hít vào; Trái – thở ra.
-?E2.4
-Nam 71 tuổi, khó thở, EF 32%, diện tích van chủ 0,8 cm², chênh áp trung bình 26 mmHg. Ông NYHA III, HA 108/70, mạch cảnh nảy yếu và chậm, âm thổi tâm thu 2/6 ở đáy tim. Thể tích nhát bóp 28 mL/m², mạch vành hẹp không đáng kể, nhịp xoang. Bước đánh giá tiếp theo?
+?E2.4 CL
+Bệnh nhân nam, 71 tuổi, nhập viện vì khó thở tăng dần.
+Bệnh sử: NYHA III 2 tháng nay, không đau ngực, không ngất.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 108/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Mạch cảnh nảy yếu và chậm, âm thổi tâm thu 2/6 ở đáy tim. Phù nhẹ mắt cá.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp xoang.
+Siêu âm tim: EF 32%, diện tích van động mạch chủ 0,8 cm2, chênh áp trung bình 26 mmHg, thể tích nhát bóp 28 mL/m2.
+Chụp mạch vành: hẹp không đáng kể.
+? Bước đánh giá tiếp theo phù hợp nhất là gì?
 + Siêu âm tim gắng sức dobutamine :: Lưu lượng thấp, chênh áp thấp: dobutamine phân biệt hẹp khít thật (diện tích vẫn < 1, vận tốc ≥ 4) với giả khít.
 - Kết luận hẹp vừa vì chênh áp thấp :: Chênh áp phụ thuộc lưu lượng, EF giảm làm chênh áp thấp giả.
 - Thay van ngay không cần đánh giá :: Cần xác nhận khít thật và dự trữ co bóp.
 - Bỏ qua van, chỉ điều trị suy tim nội khoa :: Có thể bỏ lỡ nguyên nhân chữa được.
 ! EF thấp + chênh áp thấp: hãy "đánh thức" cơ tim bằng dobutamine.
-?E3.4
-Nam 47 tuổi cần thay van động mạch chủ, đi biển dài ngày, khó xét nghiệm INR đều, từng loét dạ dày xuất huyết. Ông hẹp chủ nặng do van hai mảnh, khó thở khi lên 2 tầng lầu. EF 58%, nhịp xoang, chức năng gan thận bình thường; ông hiểu rằng có thể phải mổ lại sau này. Loại van phù hợp nhất sau khi trao đổi?
+?E3.4 GT
+Bệnh nhân nam, 47 tuổi, được tư vấn trước mổ thay van động mạch chủ.
+Bệnh sử: Khó thở khi lên 2 tầng lầu. Bệnh nhân làm nghề đi biển dài ngày, khó xét nghiệm INR đều; hiểu rằng có thể phải mổ lại sau này.
+Tiền sử: Van động mạch chủ hai mảnh. Từng loét dạ dày xuất huyết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/80 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Âm thổi tâm thu 4/6 ở đáy tim.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: hẹp van động mạch chủ nặng, EF 58%.
+ECG: nhịp xoang.
+Chức năng gan, thận bình thường.
+? Loại van phù hợp nhất sau khi trao đổi với bệnh nhân là gì?
 + Van sinh học :: Dưới 50 tuổi thường chọn cơ học, nhưng không theo dõi được INR và nguy cơ chảy máu cao nghiêng về sinh học; phải biết khả năng thay lại sau 10–15 năm.
 - Van cơ học vì trẻ :: Đúng về độ bền, nhưng warfarin không an toàn với người này.
 - Van cơ học kèm apixaban :: DOAC chống chỉ định với van cơ học.
 - Không thay van :: Có chỉ định thay van.
 ! Chọn van là chọn giữa "mổ lại" và "warfarin suốt đời".
-?E4.4
-Nữ 60 tuổi, van hai lá cơ học, INR đích 3,0. Nay INR 6,8, không chảy máu. Mới uống metronidazole 5 ngày. Bà không nhức đầu, không tiểu máu, phân vàng. HA 128/74, mạch 76, tiếng van cơ học rõ, Hb 12,6 g/dL không đổi; metronidazole đã ngưng hôm qua. Xử trí phù hợp nhất?
+?E4.4 TH 6
+Bệnh nhân nữ, 60 tuổi, đến khám vì kết quả INR cao.
+Bệnh sử: Mới uống metronidazole 5 ngày, đã ngưng hôm qua. Không nhức đầu, không tiểu máu, phân vàng, không bầm.
+Tiền sử: Van hai lá cơ học, dùng warfarin, INR đích 3,0.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 128/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tiếng van cơ học rõ, không dấu xuất huyết.
+Xét nghiệm cận lâm sàng:
+INR 6,8.
+Hb 12,6 g/dL, không đổi.
+? Xử trí phù hợp nhất là gì?
 + Ngưng 1–2 liều warfarin, theo dõi INR :: INR 4,5–10 không chảy máu; metronidazole ức chế CYP2C9. Vitamin K liều cao gây kháng warfarin và huyết khối van.
 - Vitamin K 10 mg tĩnh mạch chậm, ngưng warfarin :: Chỉ khi chảy máu nặng, dễ gây huyết khối van cơ học.
 - Phức hợp prothrombin cô đặc :: Dành cho chảy máu đe dọa tính mạng.
 - Tiếp tục liều cũ, kiểm tra sau 1 tháng :: Nguy cơ chảy máu cao.
 ! Van cơ học: đảo ngược INR phải nhẹ tay.
-?E2.3T
-Tiêu chuẩn siêu âm nào xác định hẹp van động mạch chủ KHÍT?
+?E2.3 CL
+Bệnh nhân nam, 73 tuổi, được giới thiệu đến vì âm thổi tâm thu và khó thở nhẹ.
+Bệnh sử: Khó thở khi leo dốc 3 tháng nay, không ngất, không đau ngực.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 128/84 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Âm thổi tâm thu dạng phụt 3/6 ở liên sườn 2 phải, lan cổ.
+Xét nghiệm cận lâm sàng:
+ECG: phì đại thất trái.
+Siêu âm tim: van động mạch chủ ba mảnh, vôi hóa, EF 61%; đang chờ các số đo mức độ hẹp.
+? Bộ số đo nào phù hợp nhất với hẹp van khít, cần xét can thiệp?
 + < 1,0 cm² và vận tốc ≥ 4 m/s :: Kèm chênh áp trung bình ≥ 40 mmHg.
 - Diện tích < 1,5 cm² :: Đây là ngưỡng hẹp khít của van hai lá.
 - Chênh áp trung bình ≥ 10 mmHg :: Ngưỡng nặng trong hẹp hai lá.
@@ -175,64 +248,134 @@ Tiêu chuẩn siêu âm nào xác định hẹp van động mạch chủ KHÍT?
 - RCM giống co thắt màng tim: phân biệt bằng CT/MRI màng tim, BNP.
 !! Bẫy thi: ngất ở người trẻ đang chơi thể thao không bao giờ là "hạ đường huyết" cho đến khi có ECG và siêu âm tim.
 == Q
-?P3
-Nam 19 tuổi, ngất khi đá bóng. Chú ruột đột tử năm 28 tuổi. Âm thổi tâm thu bờ trái xương ức to lên khi đứng dậy, nhỏ đi khi ngồi xổm. ECG: phì đại thất trái, Q sâu hẹp DI, aVL. Trước khi ngất anh hồi hộp, tối sầm mắt, tỉnh lại sau 20 giây, không co giật. HA 122/70, mạch 62, mạch cảnh nảy hai đỉnh, phổi trong. Chẩn đoán khả dĩ nhất?
+?P3 CD 113
+Bệnh nhân nam, 19 tuổi, được đưa vào khoa Cấp cứu vì ngất khi đá bóng.
+Bệnh sử: Trước khi ngất thấy hồi hộp, tối sầm mắt, tỉnh lại sau 20 giây, không co giật.
+Tiền sử: Chú ruột đột tử năm 28 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 62 lần/phút, huyết áp 122/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mạch cảnh nảy hai đỉnh. Âm thổi tâm thu bờ trái xương ức to lên khi đứng dậy, nhỏ đi khi ngồi xổm. Phổi trong.
+Xét nghiệm cận lâm sàng:
+ECG: phì đại thất trái, sóng Q sâu hẹp ở DI, aVL.
+? Chẩn đoán phù hợp nhất là gì?
 + Bệnh cơ tim phì đại tắc nghẽn :: Đứng dậy giảm tiền tải làm tăng tắc đường ra, thổi to lên; tiền sử gia đình đột tử.
 - Hẹp van động mạch chủ bẩm sinh :: Thổi giảm khi đứng, lan cổ, mạch yếu chậm.
 - Âm thổi vô hại :: Không đi kèm ngất và ECG bất thường.
 - Hở van ba lá :: Tăng khi hít vào.
 ! Đứng dậy mà thổi to lên: HCM hoặc sa hai lá.
-?P4
-Nam 19 tuổi, bệnh cơ tim phì đại tắc nghẽn (vách liên thất 22 mm, chênh áp đường ra 72 mmHg), khó thở NYHA II. Anh họ đột tử năm 25 tuổi. HA 118/72, mạch 82 nhịp xoang, EF 70%, chưa từng ngất, Holter 48 giờ không có nhịp nhanh thất. Cha mẹ hỏi về thuốc và sinh hoạt. Kế hoạch nào đúng?
+?P4 PH
+Bệnh nhân nam, 19 tuổi, đến khám cùng cha mẹ để hỏi về thuốc và sinh hoạt.
+Bệnh sử: Khó thở khi chạy (NYHA II), chưa từng ngất.
+Tiền sử: Bệnh cơ tim phì đại tắc nghẽn mới được chẩn đoán. Anh họ đột tử năm 25 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Âm thổi tâm thu bờ trái xương ức.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: vách liên thất 22 mm, chênh áp đường ra thất trái 72 mmHg, EF 70%.
+Holter 48 giờ: nhịp xoang, không nhịp nhanh thất.
+? Kế hoạch xử trí phù hợp nhất là gì?
 + Metoprolol, tránh gắng sức nặng, tầm soát anh chị em :: Chẹn beta giảm tắc nghẽn; ngất và gia đình đột tử là yếu tố đặt ICD. Dặn uống đủ nước và đánh giá chỉ định ICD.
 - Isosorbide mononitrate và furosemide để giảm khó thở :: Giảm tiền tải, làm tắc nặng thêm.
 - Digoxin :: Tăng co bóp làm tăng chênh áp.
 - Không cần tầm soát gia đình vì đã 19 tuổi :: Di truyền trội, người thân có 50% nguy cơ.
 ! HCM: chậm lại, đầy lên, bớt mạnh.
-?P5
-Nam 74 tuổi, khó thở, phù, từng mổ ống cổ tay hai bên. Siêu âm: thất trái dày 17 mm, EF 54%, nhĩ to. ECG: điện thế thấp chuyển đạo ngoại vi, giả nhồi máu trước vách. Chuỗi nhẹ tự do và điện di miễn dịch bình thường. Xét nghiệm xác định tiếp theo hợp lý nhất?
+?P5 CL
+Bệnh nhân nam, 74 tuổi, nhập viện vì khó thở và phù.
+Bệnh sử: 4 tháng nay khó thở khi gắng sức, phù hai chân.
+Tiền sử: Mổ hội chứng ống cổ tay hai bên.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Tĩnh mạch cổ nổi, phù hai chân.
+Xét nghiệm cận lâm sàng:
+ECG: điện thế thấp ở chuyển đạo ngoại vi, hình ảnh giả nhồi máu trước vách.
+Siêu âm tim: thất trái dày 17 mm, EF 54%, nhĩ to.
+Chuỗi nhẹ tự do và điện di miễn dịch bình thường.
+? Xét nghiệm tiếp theo phù hợp nhất để xác định chẩn đoán là gì?
 + Xạ hình 99mTc-pyrophosphate :: Dày thành tim nhưng ECG thấp là amyloid; đã loại trừ AL nên xạ hình PYP dương tính đủ chẩn đoán ATTR không cần sinh thiết.
 - Chụp mạch vành :: Không giải thích được thành dày và điện thế thấp.
 - Sinh thiết cơ tim ngay :: Chỉ cần khi kết quả không tương hợp hoặc có gamma đơn dòng.
 - Đo tỷ số aldosterone/renin huyết tương :: Phì đại do THA có ECG điện thế CAO.
 ! Siêu âm dày – ECG thấp: thứ dày lên không phải là cơ.
-?P5
-Nữ 66 tuổi, đau ngực dữ dội 1 giờ sau tin chồng mất. ECG: ST chênh lên V2–V5. Troponin tăng nhẹ. Chụp mạch vành cấp: không hẹp. Buồng thất trái: mỏm phình, đáy co bóp mạnh, EF 35%. HA 124/72. Mạch 88, SpO2 96%, ran ẩm ít hai đáy. Không hở van, không chênh áp đường ra thất trái, NT-proBNP 2.900 pg/mL; trước đây không bệnh tim. Quản lý phù hợp?
+?P5 PH 33
+Bệnh nhân nữ, 66 tuổi, nhập khoa Cấp cứu vì đau ngực dữ dội.
+Bệnh sử: Đau ngực dữ dội 1 giờ sau khi nghe tin chồng mất, khó thở nhẹ.
+Tiền sử: Trước đây không bệnh tim.
+Khám: Tỉnh, mạch 88 lần/phút, huyết áp 124/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Ran ẩm ít hai đáy phổi, không âm thổi.
+Xét nghiệm cận lâm sàng:
+ECG: ST chênh lên V2–V5.
+Troponin tăng nhẹ; NT-proBNP 2.900 pg/mL.
+Chụp mạch vành cấp: không hẹp.
+Chụp buồng thất trái: mỏm phình, đáy co bóp mạnh, EF 35%; không hở van, không chênh áp đường ra.
+? Xử trí phù hợp nhất là gì?
 + Điều trị như suy tim, theo dõi siêu âm :: Bệnh cơ tim Takotsubo; cần theo dõi huyết khối mỏm và loạn nhịp. Thường hồi phục trong vài tuần.
 - Tiêu sợi huyết :: Mạch vành không tắc.
 - DAPT 12 tháng kèm statin cường độ cao :: Không có tổn thương xơ vữa thủ phạm.
 - Đặt ICD ngay :: EF thường hồi phục hoàn toàn.
 ! Không thể chẩn đoán Takotsubo trước khi chụp mạch vành.
-?P4
-Nữ 30 tuổi, 3 tuần sau sinh, khó thở khi nằm, phù, ran ẩm. EF 30%, thất trái giãn, trước đó khỏe mạnh. HA 112/70, mạch 108, SpO2 93%, tĩnh mạch cổ nổi, có tiếng T3. NT-proBNP 4.100 pg/mL, troponin bình thường, CT mạch phổi không thấy huyết khối. Đang cho con bú. Chẩn đoán và lời khuyên quan trọng về lần mang thai sau?
+?P4 GT 83
+Sản phụ 30 tuổi, PARA 1001, nhập viện vì khó thở 3 tuần sau sinh.
+Bệnh sử: Khó thở khi nằm, phù chân tăng dần. Đang cho con bú.
+Tiền sử: Trước mang thai khỏe mạnh, thai kỳ bình thường.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 93% (khí trời). Tĩnh mạch cổ nổi, tiếng T3, ran ẩm hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 30%, thất trái giãn.
+NT-proBNP 4.100 pg/mL; troponin bình thường.
+CT mạch phổi: không thấy huyết khối.
+? Chẩn đoán và tư vấn về lần mang thai sau phù hợp nhất là gì?
 + Bệnh cơ tim chu sinh; tránh thai nếu EF không hồi phục :: EF chưa về bình thường mà mang thai lại có nguy cơ tử vong mẹ cao.
 - Thuyên tắc phổi; không ảnh hưởng thai kỳ sau :: Bệnh cảnh suy tim trái, EF giảm.
 - Suy tim do thiếu máu sinh lý thai kỳ; không cần theo dõi :: Thiếu máu nhẹ không làm EF 30%.
 - Bệnh cơ tim chu sinh; mang thai lại sau 3 tháng là an toàn :: Sai và nguy hiểm.
 ! Suy tim quanh sinh: từ tháng cuối đến tháng thứ 5 sau sinh.
-?E1.3T
-Thủ thuật nào làm âm thổi của bệnh cơ tim phì đại tắc nghẽn TO LÊN?
+?E1.3 BS
+Bệnh nhân nam, 23 tuổi, đến khám vì khó thở khi chạy, nghi bệnh cơ tim phì đại tắc nghẽn.
+Bệnh sử: Khó thở, nặng ngực khi chạy bộ 3 tháng nay, một lần choáng.
+Tiền sử: Cha đột tử năm 40 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Khi nằm yên, âm thổi tâm thu bờ trái xương ức chỉ 1/6.
+Xét nghiệm cận lâm sàng:
+ECG: phì đại thất trái.
+Siêu âm tim hẹn sáng mai.
+? Nghiệm pháp tại giường nào phù hợp nhất để làm âm thổi này rõ hơn?
 + Nghiệm pháp Valsalva :: Giảm hồi lưu, buồng thất nhỏ lại, tắc nặng hơn.
 - Ngồi xổm :: Tăng tiền tải và hậu tải, thổi nhỏ đi.
 - Nắm chặt tay :: Tăng hậu tải, thổi nhỏ đi.
 - Nâng hai chân thụ động :: Tăng tiền tải, thổi nhỏ đi.
 ! Tim rỗng thì thổi to.
-?E2.4
-Nữ 58 tuổi, từng hóa trị doxorubicin tổng liều 480 mg/m² vì lymphoma 4 năm trước, khó thở tăng dần. EF 33%, thất trái giãn, mạch vành bình thường. Bà NYHA III, HA 118/72, mạch 88 nhịp xoang, phù nhẹ mắt cá, K 4,3 mmol/L, eGFR 78. EF trước hóa trị là 62%; lymphoma đã lui bệnh hoàn toàn. Điều trị?
+?E2.4 TH 44
+Bệnh nhân nữ, 58 tuổi, nhập viện vì khó thở tăng dần.
+Bệnh sử: NYHA III 2 tháng nay, phù nhẹ mắt cá.
+Tiền sử: Lymphôm 4 năm trước, hóa trị doxorubicin tổng liều 480 mg/m2, đã lui bệnh hoàn toàn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Phù nhẹ mắt cá, phổi trong.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 33%, thất trái giãn (trước hóa trị EF 62%).
+Chụp mạch vành bình thường.
+ECG: nhịp xoang; K 4,3 mmol/L; eGFR 78 mL/phút/1,73 m2.
+? Điều trị phù hợp nhất là gì?
 + Tứ trụ điều trị HFrEF :: Bệnh cơ tim giãn do anthracycline phụ thuộc liều; điều trị chuẩn suy tim, bắt đầu sớm tăng khả năng hồi phục.
 - Dexrazoxane :: Dự phòng trước/đang hóa trị, không điều trị suy tim đã có.
 - Digoxin đơn thuần liều thấp :: Không cải thiện sống còn.
 - Corticoid liều cao :: Không phải viêm cơ tim miễn dịch.
 ! Anthracycline: hỏi tổng liều tích lũy.
-?E3.4
-Nam 27 tuổi, HCM không triệu chứng, vách 17 mm, chênh áp nghỉ 20 mmHg, không ngất, gia đình không đột tử, Holter không VT, EF 65%. Bệnh được phát hiện khi khám sức khỏe. HA 122/74, mạch 64; khi chạy thảm lăn HA tăng bình thường; MRI tim gần như không có sẹo. Quản lý?
+?E3.4 PB
+Bệnh nhân nam, 27 tuổi, được phát hiện cơ tim dày khi khám sức khỏe.
+Bệnh sử: Không triệu chứng, chưa từng ngất.
+Tiền sử: Gia đình không có người đột tử.
+Khám: Tỉnh, tiếp xúc tốt, mạch 64 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Âm thổi tâm thu nhẹ bờ trái xương ức.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: vách liên thất 17 mm, chênh áp lúc nghỉ 20 mmHg, EF 65%.
+Holter: không nhịp nhanh thất.
+Gắng sức: huyết áp tăng bình thường.
+MRI tim: gần như không có sẹo.
+? Hướng quản lý phù hợp nhất là gì?
 + Theo dõi, tránh mất nước, tầm soát người thân :: Không có yếu tố nguy cơ đột tử chính, không triệu chứng.
 - Cắt vách liên thất phòng ngừa trước khi có triệu chứng :: Chỉ khi còn triệu chứng nặng dù thuốc và chênh áp ≥ 50.
 - ICD phòng ngừa nguyên phát :: Không có chỉ định ở nguy cơ thấp.
 - Amiodarone dự phòng :: Độc tính nhiều, không ngừa đột tử tốt.
 ! Điều trị HCM theo triệu chứng; ICD theo nguy cơ đột tử.
-?E4.4
-Nam 49 tuổi, da sạm, đái tháo đường, men gan tăng, khó thở. EF 45%, đổ đầy hạn chế. Ferritin 3.100 ng/mL, độ bão hòa transferrin 78%. Ông đau khớp bàn ngón 2 và 3 hai bên, giảm ham muốn. HA 112/70, mạch 86, gan to 3 cm, phù nhẹ. Hb 15,2 g/dL, gen HFE C282Y đồng hợp tử. Điều trị giúp cải thiện tim?
+?E4.4 TH
+Bệnh nhân nam, 49 tuổi, nhập viện vì khó thở khi gắng sức.
+Bệnh sử: 6 tháng nay khó thở, mệt, giảm ham muốn, đau khớp bàn ngón 2 và 3 hai bên.
+Tiền sử: Đái tháo đường 2 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Da sạm, gan to 3 cm dưới sườn, phù nhẹ hai chân.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 45%, đổ đầy kiểu hạn chế.
+Ferritin 3.100 ng/mL; độ bão hòa transferrin 78%; men gan tăng; Hb 15,2 g/dL.
+Gen HFE: C282Y đồng hợp tử.
+? Điều trị phù hợp nhất để cải thiện chức năng tim là gì?
 + Trích máu định kỳ :: Bệnh nhiễm sắc tố sắt; loại sắt sớm có thể đảo ngược bệnh cơ tim.
 - Truyền sắt tĩnh mạch :: Chống chỉ định, đang thừa sắt.
 - Prednisone :: Dành cho sarcoid.
@@ -299,64 +442,127 @@ Nam 49 tuổi, da sạm, đái tháo đường, men gan tăng, khó thở. EF 45
 - Màng lọc tĩnh mạch chủ chỉ khi không dùng được kháng đông.
 !! Bẫy thi: D-dimer dương tính KHÔNG chẩn đoán được huyết khối; giá trị là ở kết quả âm tính.
 == Q
-?P3
-Nam 63 tuổi, hút thuốc, đái tháo đường, đau bắp chân phải sau khi đi 200 m, hết sau 3 phút đứng nghỉ. Mạch mu chân phải yếu. ABI phải 0,68; trái 0,94. HA 136/82, LDL 132 mg/dL, HbA1c 7,8%, EF 58%. Da cẳng chân khô, ít lông, không loét, không đau khi nghỉ; ông chưa từng xuất huyết. Điều trị nền phù hợp nhất?
+?P3 TH
+Bệnh nhân nam, 63 tuổi, đến khám vì đau bắp chân khi đi bộ.
+Bệnh sử: Đau bắp chân phải sau khi đi 200 m, hết sau 3 phút đứng nghỉ. Không đau khi nghỉ.
+Tiền sử: Hút thuốc lá, đái tháo đường. Chưa từng xuất huyết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 136/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mạch mu chân phải yếu, da cẳng chân khô, ít lông, không loét.
+Xét nghiệm cận lâm sàng:
+Chỉ số cổ chân – cánh tay (ABI): phải 0,68; trái 0,94.
+LDL-C 132 mg/dL; HbA1c 7,8%.
+Siêu âm tim: EF 58%.
+? Điều trị nền phù hợp nhất là gì?
 + Bỏ thuốc lá, tập đi bộ, atorvastatin, clopidogrel :: PAD có triệu chứng: giảm biến cố tim mạch và tăng quãng đường đi.
 - Đặt stent động mạch đùi ngay, kèm kháng tiểu cầu kép :: Can thiệp khi thất bại điều trị hoặc đe dọa chi.
 - Warfarin INR 2–3 :: Không có lợi, tăng chảy máu.
 - Nghỉ ngơi, tránh đi bộ :: Ngược lại, tập đi bộ là điều trị hiệu quả.
 ! PAD: bệnh ở chân nhưng tử vong ở tim.
-?P4
-Nữ 70 tuổi, rung nhĩ không dùng kháng đông. Đột ngột đau chân trái 2 giờ, chân tái lạnh, tê, còn cử động ngón, mất mạch từ bẹn trở xuống. Mạch 112 không đều, HA 144/84. Chân phải ấm, mạch rõ, trước đây không đau cách hồi. Creatinine 0,9 mg/dL, CK bình thường. Bước đầu tiên?
+?P4 PH
+Bệnh nhân nữ, 70 tuổi, nhập khoa Cấp cứu vì đau chân trái đột ngột.
+Bệnh sử: Đau chân trái 2 giờ, tê, lạnh. Trước đây không đau cách hồi.
+Tiền sử: Rung nhĩ, không dùng kháng đông.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 144/84 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời), nhịp không đều. Chân trái tái lạnh, giảm cảm giác, còn cử động ngón, mất mạch từ bẹn trở xuống. Chân phải ấm, mạch rõ.
+Xét nghiệm cận lâm sàng:
+Creatinine 0,9 mg/dL; CK bình thường.
+? Bước đầu tiên phù hợp nhất là gì?
 + Heparin và hội chẩn mạch máu cấp :: Tắc động mạch cấp do thuyên tắc; còn cảm giác và vận động nên còn cứu được, cần tái thông trong 6 giờ.
 - Chườm ấm và siêu âm Doppler ngày mai :: Chậm trễ dẫn đến cắt cụt.
 - Aspirin và tái khám :: Không đủ.
 - Đoạn chi cấp cứu :: Chi còn sống.
 ! 6P: heparin trước, hình ảnh sau.
-?P5
-Nữ 31 tuổi, dùng viên tránh thai phối hợp, bay 12 giờ. Đau, sưng bắp chân trái, chu vi hơn bên phải 4 cm, phù lõm, đau dọc tĩnh mạch sâu. Siêu âm: huyết khối tĩnh mạch đùi. Mạch 84, SpO2 99%, không đau ngực, không khó thở. Bản thân và gia đình chưa ai bị huyết khối; không có thai, eGFR 102, tiểu cầu 248 G/L. Kế hoạch đầy đủ nhất?
+?P5 TH
+Bệnh nhân nữ, 31 tuổi, đến khám vì sưng đau chân trái.
+Bệnh sử: Vừa bay 12 giờ, sau đó đau, sưng bắp chân trái 2 ngày. Không đau ngực, không khó thở.
+Tiền sử: Dùng viên tránh thai phối hợp. Bản thân và gia đình chưa ai bị huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bắp chân trái to hơn bên phải 4 cm, phù lõm, đau dọc tĩnh mạch sâu.
+Xét nghiệm cận lâm sàng:
+Siêu âm Doppler: huyết khối tĩnh mạch đùi trái.
+eGFR 102 mL/phút/1,73 m2; tiểu cầu 248 G/L; hCG âm tính.
+? Kế hoạch điều trị phù hợp nhất là gì?
 + Rivaroxaban 3 tháng, ngưng thuốc tránh thai có estrogen :: Yếu tố thúc đẩy tạm thời; 3 tháng là đủ. Thuốc chỉ chứa progestin hoặc vòng tránh thai phù hợp hơn.
 - Rivaroxaban suốt đời, vẫn tiếp tục thuốc tránh thai hiện tại :: Quá mức và giữ lại nguyên nhân.
 - Đặt màng lọc tĩnh mạch chủ dưới :: Không có chống chỉ định kháng đông.
 - Vớ áp lực và aspirin :: Không điều trị được huyết khối đoạn gần.
 ! Estrogen + bất động = Virchow đủ hai cạnh.
-?P5
-Nam 55 tuổi, sau mổ gãy xương đùi ngày 7, đột ngột khó thở, ngất. HA 78/46, mạch 134, SpO2 82%. Siêu âm tại giường: thất phải giãn, vách lệch trái. Quá nặng để đi CT. Hội chẩn: vết mổ kiểm soát được. Quyết định nào tốt nhất?
+?P5 CT 112
+Bệnh nhân nam, 55 tuổi, đang nằm viện, đột ngột khó thở và ngất.
+Bệnh sử: Sau mổ gãy xương đùi ngày thứ 7. Hội chẩn ngoại: nếu chảy máu vết mổ thì kiểm soát được.
+Tiền sử: Trước đây khỏe mạnh.
+Khám: Lơ mơ, mạch 134 lần/phút, huyết áp 78/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 82% (khí trời). Tĩnh mạch cổ nổi, phổi trong. Bệnh nhân quá nặng để đi chụp CT.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim tại giường: thất phải giãn, vách liên thất lệch trái.
+? Quyết định xử trí phù hợp nhất là gì?
 + Tái tưới máu ngay cùng heparin :: Thuyên tắc phổi nguy cơ cao có sốc; siêu âm tim phải đủ để hành động. Lựa chọn: tiêu sợi huyết, hoặc ưu tiên lấy huyết khối qua catheter/phẫu thuật vì vừa mổ.
 - Đợi CT mạch phổi xác nhận chẩn đoán :: Bệnh nhân có thể tử vong trên đường.
 - Truyền 3 L dịch :: Thất phải quá tải, dịch nhiều làm suy thêm.
 - Rivaroxaban uống :: Không đủ nhanh trong sốc.
 ! Sốc + thất phải to + bối cảnh huyết khối: xử trí như thuyên tắc phổi khối lớn.
-?P4
-Nữ 48 tuổi, khó thở nhẹ và đau ngực trái khi hít sâu 1 ngày. Mạch 108, HA 126/78, nhịp thở 20, SpO2 97%, phổi trong, không phù chân. Không ho máu, không tiền sử huyết khối, không phẫu thuật gần đây, không ung thư, không có thai. ECG: nhịp nhanh xoang; X-quang ngực bình thường. Wells thuyên tắc phổi 1,5 điểm. Bước hợp lý nhất?
+?P4 CL 33
+Bệnh nhân nữ, 48 tuổi, nhập khoa Cấp cứu vì đau ngực trái.
+Bệnh sử: Khó thở nhẹ và đau ngực trái khi hít sâu 1 ngày. Không ho máu.
+Tiền sử: Không tiền sử huyết khối, không phẫu thuật gần đây, không ung thư, không có thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Phổi trong, không phù chân.
+Xét nghiệm cận lâm sàng:
+ECG: nhịp nhanh xoang.
+X quang ngực: bình thường.
+Điểm Wells thuyên tắc phổi: 1,5.
+? Bước tiếp theo phù hợp nhất là gì?
 + D-dimer độ nhạy cao :: Xác suất thấp/ít khả năng: D-dimer âm tính loại trừ, tránh CT.
 - CT mạch phổi ngay :: Không cần nếu D-dimer âm.
 - Siêu âm Doppler hai chân :: Không phải bước đầu tiên ở nhóm này.
 - Cho rivaroxaban, không xét nghiệm :: Điều trị quá mức.
 ! Wells trước, D-dimer sau, CT cuối cùng.
-?E1.3T
-ABI = 1,52 ở bệnh nhân đái tháo đường, loét ngón chân có ý nghĩa gì?
+?E1.3 CL
+Bệnh nhân nam, 67 tuổi, đến khám vì loét ngón chân cái không lành 6 tuần.
+Bệnh sử: Loét khô, đau ít, không sốt.
+Tiền sử: Đái tháo đường 18 năm, bệnh thận mạn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 142/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Loét 1 cm đầu ngón cái phải, bàn chân lạnh, mạch mu chân khó bắt.
+Xét nghiệm cận lâm sàng:
+Chỉ số cổ chân – cánh tay (ABI) phải 1,52.
+HbA1c 8,4%; bạch cầu 8,2 G/L.
+? Diễn giải kết quả ABI phù hợp nhất là gì?
 + Mạch vôi hóa; cần đo chỉ số ngón chân :: ABI > 1,40 không loại trừ PAD.
 - Tuần hoàn chi dưới rất tốt, vết loét sẽ tự lành :: Diễn giải sai nguy hiểm.
 - Huyết khối tĩnh mạch sâu :: ABI không đánh giá tĩnh mạch.
 - Hẹp ống sống :: Không liên quan.
 ! ABI cao là mạch cứng, không phải mạch khỏe.
-?E2.4
-Nam 71 tuổi, đau hai mông và đùi khi đi bộ, đỡ khi cúi người đẩy xe đi chợ hoặc ngồi xuống; đứng yên không đỡ. Mạch chân đều rõ, ABI 1,1. Ông tê hai cẳng chân sau khi đứng 10 phút. HA 134/80, da chân ấm, lông bình thường, không loét, phản xạ gân gót giảm nhẹ hai bên. Chẩn đoán?
+?E2.4 CD 32
+Bệnh nhân nam, 71 tuổi, đến khám vì đau mông và đùi khi đi bộ.
+Bệnh sử: Đau hai mông và đùi khi đi, đỡ khi cúi người đẩy xe đi chợ hoặc ngồi xuống; đứng yên không đỡ. Tê hai cẳng chân sau khi đứng 10 phút.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 134/80 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mạch chân đều rõ, da ấm, lông bình thường, không loét. Phản xạ gân gót giảm nhẹ hai bên.
+Xét nghiệm cận lâm sàng:
+Chỉ số cổ chân – cánh tay (ABI): 1,1 hai bên.
+? Chẩn đoán phù hợp nhất là gì?
 + Hẹp ống sống thắt lưng :: Đau tăng khi đứng, ưỡn; giảm khi gập người; mạch và ABI bình thường.
 - Bệnh động mạch chi dưới :: Đứng nghỉ là đỡ, ABI giảm.
 - Huyết khối tĩnh mạch sâu hai bên :: Không phụ thuộc tư thế như vậy, chân sưng.
 - Hội chứng Leriche :: Đau mông cách hồi kèm mất mạch bẹn, rối loạn cương.
 ! "Dấu xe đẩy siêu thị" = hẹp ống sống.
-?E3.4
-Nữ 59 tuổi, PAD, đau cách hồi 150 m. Đang aspirin, statin, đi bộ đều. EF 34%. HA 118/70, mạch 72, NYHA II, không loét chân, ABI trái 0,62, creatinine 1,0 mg/dL. Bà muốn dùng thêm thuốc để đi được xa hơn. Thuốc giảm đau cách hồi nào CHỐNG CHỈ ĐỊNH?
+?E3.4 TH
+Bệnh nhân nữ, 59 tuổi, tái khám đau cách hồi, muốn dùng thêm thuốc để đi được xa hơn.
+Bệnh sử: Đau bắp chân trái sau khi đi 150 m dù đã đi bộ đều đặn mỗi ngày.
+Tiền sử: Bệnh động mạch chi dưới, suy tim. Đang dùng aspirin và statin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). NYHA II, không loét chân.
+Xét nghiệm cận lâm sàng:
+ABI trái 0,62.
+Siêu âm tim: EF 34%.
+Creatinine 1,0 mg/dL.
+? Thuốc nào chống chỉ định ở bệnh nhân này?
 + Cilostazol :: Ức chế PDE3 làm tăng tử vong ở bệnh nhân suy tim.
 - Atorvastatin :: Nên dùng.
 - Clopidogrel :: Dùng được.
 - Ramipril :: Giảm biến cố tim mạch, tốt cho suy tim.
 ! Cilostazol và suy tim: không.
-?E4.5
-Nam 68 tuổi, HKTMS đùi phải tự phát (không yếu tố thúc đẩy). Sụt 7 kg, Hb 10,1 MCV 71. Ông không mổ, không đi xa, gia đình không ai bị huyết khối. Hai tháng nay phân nhỏ dẹt, chưa từng nội soi. HA 132/78, SpO2 97%, eGFR 78. Đã bắt đầu apixaban. Quyết định nào đúng nhất?
+?E4.5 PH 107
+Bệnh nhân nam, 68 tuổi, tái khám sau khi phát hiện huyết khối tĩnh mạch sâu.
+Bệnh sử: Huyết khối tĩnh mạch đùi phải tự phát, đã bắt đầu apixaban. 2 tháng nay phân nhỏ dẹt, sụt 7 kg.
+Tiền sử: Không mổ, không đi xa, gia đình không ai bị huyết khối. Chưa từng nội soi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Niêm nhạt, đùi phải còn phù nhẹ, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 10,1 g/dL; MCV 71 fL.
+eGFR 78 mL/phút/1,73 m2.
+? Quyết định phù hợp nhất là gì?
 + Nội soi đại tràng, kháng đông kéo dài hơn 3 tháng :: Huyết khối tự phát ở người lớn tuổi kèm sụt cân, thiếu máu thiếu sắt: tầm soát ung thư theo triệu chứng.
 - Ngưng apixaban sau 6 tuần :: Quá ngắn.
 - Không cần tầm soát gì thêm :: Bỏ sót dấu báo động.

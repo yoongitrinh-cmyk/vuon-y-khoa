@@ -64,6 +64,33 @@ def split_q(s):
     cut = [c for c in cut if len(s) - c >= 14 and not re.search(r"\b(BS|TS|ThS|ông|bà|anh|chị|[A-ZĐ])\.\s*$", s[:c], re.I)]
     return (s[:cut[-1]].strip(), s[cut[-1]:].strip()) if cut else ("", s)
 
+def nang_luc():
+    """content/nang-luc.txt: tên năng lực, vấn đề chuyên môn theo Quyết định 91/QĐ-HĐYKQG, và vấn đề chính của từng bài."""
+    nl, vd, bai, he, phan = {}, {}, {}, "", ""
+    for s in rd(f"{ROOT}/content/nang-luc.txt").split("\n"):
+        s = s.strip()
+        if s.startswith("%% "): phan = s[3:]
+        elif not s or not phan: continue
+        elif s.startswith("= "): he = s[2:]
+        elif phan == "năng lực": k, v = s.split(" | "); nl[k] = v
+        elif phan == "vấn đề": k, v = s.split(" | "); vd[int(k)] = [he, v]
+        else:
+            for x in s.split(";"): k, v = x.split(); bai[k] = int(v)
+    return nl, vd, bai
+NL, VD, BAI_VD = nang_luc()
+CHUYEN = {"noi": "Nội", "ngoai": "Ngoại", "nhi": "Nhi", "san": "Sản phụ khoa"}
+NHAN = ("Bệnh sử:", "Tiền sử:", "Khám:", "Diễn tiến:", "Xét nghiệm cận lâm sàng:")
+def khuon(q, nl, vd):
+    """khuôn đề của Hội đồng Y khoa Quốc gia: mở đầu, Bệnh sử, Tiền sử, Khám, Xét nghiệm cận lâm sàng, rồi câu hỏi. nl: mã năng lực; vd: số vấn đề nếu khác vấn đề chính của bài."""
+    q["c"] = nl
+    if vd: q["v"] = int(vd)
+    if nl not in NL: errs.append(f"{q['id']}: mã năng lực lạ {nl}")
+    if vd and int(vd) not in VD: errs.append(f"{q['id']}: vấn đề lạ {vd}")
+    ds = [x for x in q["s"].split("\n") if x]
+    if q["th"]: errs.append(f"{q['id']}: câu theo khuôn Hội đồng thì bỏ chữ T")
+    if len(q["s"]) < 150: errs.append(f"{q['id']}: ca quá ngắn ({len(q['s'])} chữ)")
+    if ds and ds[0].startswith(NHAN): errs.append(f"{q['id']}: thiếu dòng mở đầu")
+
 def mon_a(m, expect):
     lessons, questions = [], []
     def flush(cur, buf):
@@ -92,10 +119,12 @@ def mon_a(m, expect):
         for s in buf["Q"]:
             s = s.strip()
             if not s: continue
-            t = re.fullmatch(r"\?(P|E([1-6])\.)(\d)(T?)", s)
+            t = re.fullmatch(r"\?(P|E([1-6])\.)(\d)(T?)(?: ([A-Z]{2}))?(?: (\d+))?", s)
             if t:
                 endq(); kind = "P" if t[1] == "P" else "E" + t[2]; n[kind[0]] += 1
                 q = {"id": f"{w}-{kind[0].lower()}{n[kind[0]]}", "l": w, "u": kind, "b": int(t[3]), "th": 1 if t[4] else 0, "s": "", "o": []}
+                if t[5]: q["nl"] = (t[5], t[6])
+            elif s.startswith("? "): q["q"] = s[2:].strip()
             elif s[0] in "+-" and s[1] == " ":
                 a, sep, b = s[2:].partition(" :: ")
                 if not sep: errs.append(f"{q['id']}: thiếu ' :: ': {s[:60]}")
@@ -118,7 +147,8 @@ def mon_a(m, expect):
         flush(cur, buf)
     balance(lessons, questions, expect, m)
     for q in questions:
-        q["s"], q["q"] = split_q(q["s"])
+        if "q" not in q: q["s"], q["q"] = split_q(q["s"])
+        if "nl" in q: khuon(q, *q.pop("nl"))
         if not q["q"].endswith(("?", ":")): errs.append(f"{q['id']}: câu hỏi phải nằm cuối đề và kết thúc bằng ? hoặc dấu hai chấm: {(q['q'] or q['s'])[-50:]}")
     return lessons, questions
 
@@ -128,6 +158,11 @@ def balance(lessons, questions, expect, m):
     """Chia câu đề thi vào các đề cố định: mỗi đề 50 câu, cân lý thuyết và Bloom. Kết quả luôn như nhau nếu content không đổi.
     Môn ≤ 50 bài: đề nào cũng đủ mọi bài. Môn đông bài hơn (Nhi 86 bài, 6 đề): hai đề liền nhau (1–2, 3–4, 5–6) cộng lại đủ mọi bài."""
     ex, pool = EX(m), defaultdict(list); need = 50 * len(ex)
+    co = json.load(open(f"{ROOT}/content/chia-de.json"))   # cách chia đã khoá: sửa lời câu hỏi không làm đổi đề
+    if all(q["id"] in co for q in questions if q["u"] != "P"):
+        for q in questions:
+            if q["u"] != "P": q["u"] = f"E{co[q['id']]}"
+        return
     for q in questions:
         if q["u"] != "P": pool[q["l"]].append(q)
     if len(lessons) != expect: warns.append(f"{m}: có {len(lessons)} bài, đang chờ {expect}")
@@ -212,7 +247,7 @@ def quiz_b(text, l, head, kind, plan=()):
     for ch in re.split(rf"^(?={head}\s*$)", text, flags=re.M):
         ls = [x for x in ch.strip().split("\n") if x.strip()]
         if not ls: continue
-        t = re.fullmatch(r"#([345])([tc]?)", ls[0].strip())
+        t = re.fullmatch(r"#([345])([tc]?)(?: ([A-Z]{2}))?(?: (\d+))?", ls[0].strip())
         if not t: errs.append(f"{l}: dòng đầu câu lạ: {ls[0][:60]}"); continue
         q = {"id": f"{l}-{kind}{len(out) + 1}", "l": l, "u": "P" if kind == "p" else f"E{plan[len(out)] if len(out) < len(plan) else 0}", "b": int(t[1]), "th": int(t[2] == "t"), "s": [], "q": "", "o": [], "e": ""}
         for x in ls[1:]:
@@ -222,6 +257,7 @@ def quiz_b(text, l, head, kind, plan=()):
             elif q["q"] or q["o"]: errs.append(f"{q['id']}: dòng lạc: {x[:70]}")
             else: q["s"].append(x.strip())
         q["s"] = "\n".join(q["s"])
+        if t[3]: khuon(q, t[3], t[4])
         if len(q["o"]) != 4 or sum(len(o) == 3 for o in q["o"]) != 1: errs.append(f"{q['id']}: cần 4 phương án, 1 đúng")
         if not q["q"] or not q["e"]: errs.append(f"{q['id']}: thiếu câu hỏi hoặc giải thích")
         out.append(q)
@@ -252,9 +288,9 @@ def mon_san():
         lessons.append({"id": w, "m": "san", "group": SAN_GROUP[int(d["part"])], "title": d["title"], "short": SAN_SHORT.get(n, d["title"]), "lead": d["lead"], "src": [d["src"]],
                         "overview": blocks_b(S["learn"], w), "ask": pair("ask", "::"), "note": [re.sub(r"^- ", "", x).strip() for x in S["note"] if x.strip()], "core": core})
         phac_do(lessons[-1], d.get("hd"))
-        questions += quiz_b("\n".join(S["quiz"]), w, "#[3-5]", "p")
+        questions += quiz_b("\n".join(S["quiz"]), w, "#[3-5][^\n]*", "p")
         de = f"{ROOT}/content/san/de/{n:02d}.txt"
-        if os.path.exists(de): questions += quiz_b(rd(de), w, "#[34][tc]", "e", plan.get(str(n), []))
+        if os.path.exists(de): questions += quiz_b(rd(de), w, "#[34][tc][^\n]*", "e", plan.get(str(n), []))
     order = list(SAN_GROUP.values()); lessons.sort(key=lambda l: (order.index(l["group"]), int(l["id"][1:])))
     return lessons, questions
 
@@ -351,7 +387,7 @@ def dump(name, arr):
     open(f"{out}/{name}", "w", encoding="utf-8").write(s); files["data/" + name] = s
 for m, load in MON.items():
     L, Q = load(); allL += L; allQ += Q
-    for l in L: l["so"] = co_so(l)
+    for l in L: l["so"] = co_so(l); l["vd"] = BAI_VD.get(l["id"]) or errs.append(f"{l['id']}: chưa có vấn đề chuyên môn trong nang-luc.txt")
     print(f"{m}: {len(L)} bài {dict(Counter(l['group'] for l in L))}; {sum(q['u'] == 'P' for q in Q)} ca luyện, {sum(q['u'] != 'P' for q in Q)} câu đề thi")
     print(f"   cảnh báo đầu bài: {sum(l['so'] == 2 for l in L)} bài có liều thuốc, {sum(l['so'] == 1 for l in L)} bài có ngưỡng số, không cần: {[l['id'] for l in L if not l['so']]}")
     phu = {}
@@ -366,7 +402,7 @@ for m, load in MON.items():
             if len(phu[f"E{c}"] | phu[f"E{c + 1}"]) != len(L): errs.append(f"{m} đề {c} và {c + 1} cộng lại thiếu bài")
     dump(f"{m}-bai.json", L); dump(f"{m}-cau.json", Q)
     if m == "san": s = json.dumps(ma_cu(Q), separators=(",", ":")); open(f"{out}/san-ma-cu.json", "w").write(s); files["data/san-ma-cu.json"] = s
-QT = quoc_te({l["id"] for l in allL}); s = json.dumps({"q": QT, "doc": huong_dan()}, ensure_ascii=False, separators=(",", ":")); open(f"{out}/quoc-te.json", "w", encoding="utf-8").write(s); files["data/quoc-te.json"] = s
+QT = quoc_te({l["id"] for l in allL}); s = json.dumps({"q": QT, "doc": huong_dan(), "nl": NL, "vd": VD}, ensure_ascii=False, separators=(",", ":")); open(f"{out}/quoc-te.json", "w", encoding="utf-8").write(s); files["data/quoc-te.json"] = s
 errs += [f"trùng mã {k}" for k, v in (Counter(l["id"] for l in allL) + Counter(q["id"] for q in allQ + QT)).items() if v > 1]
 errs += [f"trùng đề: {k}" for k, v in Counter(re.sub(r"\W+", "", (q["s"] + q["q"]).lower())[:120] for q in allQ).items() if v > 1]
 if "-q" in sys.argv: print(*sorted({q["q"] for q in allQ}, key=len)[:40], sep="\n")

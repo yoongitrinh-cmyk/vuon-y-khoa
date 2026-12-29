@@ -70,64 +70,134 @@
 - Kháng sinh nên cho **sớm**, không chờ kết quả cấy.
 !! Bẫy thi: dùng fluoroquinolone khi chưa loại trừ lao sẽ che lấp và làm chậm chẩn đoán lao phổi.
 == Q
-?P3
-Ông B., 72 tuổi, tăng huyết áp, sốt 39°C và ho đàm vàng 3 ngày. Tỉnh nhưng nói sai ngày tháng (trước đây minh mẫn), mạch 108, HA 108/62 mmHg, nhịp thở 32 lần/phút, SpO2 91% khí trời. Ran nổ đáy phổi phải. X-quang: đông đặc thùy dưới phải. Ure máu 9,2 mmol/L. CURB-65 và nơi điều trị phù hợp?
+?P3 TL
+Bệnh nhân nam, 72 tuổi, được người nhà đưa vào khoa Cấp cứu vì sốt và ho đàm.
+Bệnh sử: 3 ngày nay sốt 39 độ C, ho đàm vàng, ăn kém. Từ sáng nay nói sai ngày tháng, trước đây minh mẫn.
+Tiền sử: Tăng huyết áp.
+Khám: Lẫn, mạch 108 lần/phút, huyết áp 108/62 mmHg, nhiệt độ 39 độ C, nhịp thở 32 lần/phút, SpO2 91% (khí trời). Ran nổ đáy phổi phải, rung thanh tăng.
+Xét nghiệm cận lâm sàng:
+X quang ngực: đông đặc thùy dưới phải.
+Ure máu 9,2 mmol/L; creatinine 110 µmol/L.
+Bạch cầu 16 G/L, neutrophil 86%.
+? Điểm CURB-65 và nơi điều trị phù hợp nhất là gì?
 + 4 điểm; nhập viện, đánh giá nhập hồi sức :: Lú lẫn 1, ure > 7 là 1, nhịp thở ≥ 30 là 1, tuổi ≥ 65 là 1. Huyết áp 108/62 không tính điểm. Từ 3 điểm là viêm phổi nặng.
 - 1 điểm; điều trị ngoại trú :: Bỏ sót lú lẫn, ure và nhịp thở.
 - 2 điểm; theo dõi ngắn tại khoa cấp cứu :: Tính thiếu hai tiêu chuẩn.
 - 5 điểm; đặt nội khí quản ngay :: Huyết áp chưa đạt tiêu chuẩn (tâm thu < 90 hoặc tâm trương ≤ 60); đặt ống không quyết định bằng CURB-65.
 ! Lú lẫn mới xuất hiện ở người già là một điểm CURB-65 rất hay bị bỏ quên.
-?P4
-Chị N., 38 tuổi, khỏe mạnh, không dùng kháng sinh gần đây. Sốt 38,8°C, ho đàm vàng 2 ngày, đau ngực phải khi hít sâu. Tỉnh táo, mạch 96, HA 118/72, nhịp thở 20, SpO2 97%. X-quang: thâm nhiễm thùy giữa phải. Ure 4,5 mmol/L. Điều trị phù hợp nhất?
+?P4 TH
+Bệnh nhân nữ, 38 tuổi, đến phòng khám vì sốt và ho.
+Bệnh sử: 2 ngày nay sốt 38,8 độ C, ho đàm vàng, đau ngực phải khi hít sâu.
+Tiền sử: Khỏe mạnh, không dùng kháng sinh gần đây, không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 38,8 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Ran nổ vùng giữa phổi phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: thâm nhiễm thùy giữa phải.
+Ure máu 4,5 mmol/L.
+Bạch cầu 13 G/L.
+? Điều trị phù hợp nhất là gì?
 + Amoxicillin uống, tái khám sau 48–72 giờ :: CURB-65 bằng 0, không bệnh nền: điều trị ngoại trú, bao phủ phế cầu bằng amoxicillin.
 - Ceftriaxone + azithromycin tĩnh mạch nội trú :: Quá mức cần thiết với bệnh nhân nguy cơ thấp.
 - Levofloxacin uống :: Nên để dành cho người có bệnh nền hoặc dị ứng β-lactam; còn che lấp lao.
 - Vancomycin + piperacillin-tazobactam :: Không có yếu tố nguy cơ MRSA hay Pseudomonas.
 ! Ngoại trú khỏe mạnh: chọn thuốc phổ hẹp nhất đủ phủ phế cầu.
-?P4
-Nam 55 tuổi, sau chuyến công tác ở khách sạn 6 ngày thì sốt 39,8°C, ho khan, tiêu chảy 5 lần/ngày, đau đầu, lơ mơ. Mạch 88, HA 112/70, nhịp thở 28, SpO2 90%. X-quang: thâm nhiễm thùy dưới trái lan nhanh. Na 124 mmol/L, AST 96 U/L, bạch cầu 14 G/L. Nhuộm Gram đàm nhiều bạch cầu, không thấy vi khuẩn. Đã dùng ceftriaxone 48 giờ không giảm. Điều chỉnh kháng sinh phù hợp nhất?
+?P4 TH
+Bệnh nhân nam, 55 tuổi, đang nằm viện vì viêm phổi, không đáp ứng điều trị.
+Bệnh sử: Khởi bệnh 6 ngày sau chuyến công tác ở khách sạn: sốt 39,8 độ C, ho khan, tiêu chảy 5 lần/ngày, đau đầu, lơ mơ. Đã dùng ceftriaxone 48 giờ không giảm.
+Tiền sử: Hút thuốc lá 20 gói-năm.
+Khám: Lơ mơ nhẹ, mạch 88 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 39,5 độ C, nhịp thở 28 lần/phút, SpO2 90% (khí trời). Ran nổ đáy phổi trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: thâm nhiễm thùy dưới trái, lan nhanh so với phim trước.
+Na 124 mmol/L; AST 96 U/L; bạch cầu 14 G/L.
+Nhuộm Gram đàm: nhiều bạch cầu, không thấy vi khuẩn.
+? Điều chỉnh kháng sinh phù hợp nhất là gì?
 + Levofloxacin tĩnh mạch :: Bệnh cảnh Legionella: tiêu chảy, hạ natri, mạch chậm tương đối, Gram âm tính, không đáp ứng β-lactam. Fluoroquinolone hoặc azithromycin là lựa chọn đầu.
 - Tăng ceftriaxone lên 2 g mỗi 12 giờ :: Vi khuẩn nội bào, β-lactam không có tác dụng.
 - Đổi sang vancomycin :: Không có bằng chứng tụ cầu (sau cúm, tạo hang).
 - Đổi sang amoxicillin-clavulanate :: Vẫn là β-lactam, không tác dụng trên Legionella.
 ! Viêm phổi + tiêu chảy + hạ natri: nghĩ Legionella, gửi kháng nguyên niệu.
-?P5
-Ông Q., 60 tuổi, đái tháo đường, viêm phổi thùy dưới phải điều trị ceftriaxone + azithromycin 4 ngày. Vẫn sốt 39°C, đau ngực phải tăng. Khám: phổi phải gõ đục, rì rào phế nang mất, rung thanh giảm. Bạch cầu 22 G/L. X-quang: mờ 1/2 phế trường phải, mất góc sườn hoành. Chọc dò: dịch đục, pH 7,05; glucose 28 mg/dL; LDH 1.900 U/L. Quyết định nào đúng nhất?
+?P5 PH 46
+Bệnh nhân nam, 60 tuổi, đang nằm viện vì viêm phổi, còn sốt sau 4 ngày điều trị.
+Bệnh sử: Viêm phổi thùy dưới phải, đã dùng ceftriaxone + azithromycin 4 ngày. Vẫn sốt 39 độ C, đau ngực phải tăng.
+Tiền sử: Đái tháo đường típ 2.
+Khám: Tỉnh, vẻ nhiễm trùng, mạch 110 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 39 độ C, nhịp thở 26 lần/phút, SpO2 92% (khí trời). Phổi phải: gõ đục, rì rào phế nang mất, rung thanh giảm.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 22 G/L.
+X quang ngực: mờ 1/2 phế trường phải, mất góc sườn hoành.
+Dịch màng phổi: đục, pH 7,05; glucose 28 mg/dL; LDH 1.900 U/L.
+? Xử trí phù hợp nhất là gì?
 + Đặt dẫn lưu màng phổi, thêm kháng sinh phủ kỵ khí :: Tràn dịch cận viêm có biến chứng/mủ màng phổi: pH < 7,2, glucose < 60 mg/dL. Kháng sinh đơn thuần không đủ.
 - Tiếp tục phác đồ cũ, chụp lại sau 1 tuần :: Trì hoãn dẫn lưu làm vách hóa, dày dính màng phổi.
 - Đổi sang meropenem đơn thuần, không cần can thiệp màng phổi :: Vấn đề chính là ổ mủ chưa được dẫn lưu, không chỉ là phổ kháng sinh.
 - Chọc tháo 1 lần rồi theo dõi ngoại trú :: Dịch pH 7,05 tái lập nhanh, cần dẫn lưu liên tục nội trú.
 ! Viêm phổi "không đáp ứng" kèm gõ đục: phải chọc dò màng phổi.
-?P5
-Nữ 68 tuổi, giãn phế quản, cấy đàm 4 tháng trước ra Pseudomonas aeruginosa, tháng trước nằm viện tiêm kháng sinh. Nay viêm phổi hai bên, HA 84/50 sau bù 30 mL/kg, lactate 4,8 mmol/L, SpO2 86% với mask 10 L. Creatinine 1,1 mg/dL. Phác đồ kinh nghiệm và nơi điều trị nào phù hợp nhất?
+?P5 PH 112
+Bệnh nhân nữ, 68 tuổi, nhập khoa Cấp cứu vì sốt, khó thở và tụt huyết áp.
+Bệnh sử: 3 ngày nay sốt, ho đàm xanh nhiều, khó thở tăng dần.
+Tiền sử: Giãn phế quản. Cấy đàm 4 tháng trước ra Pseudomonas aeruginosa. Tháng trước nằm viện tiêm kháng sinh.
+Khám: Bứt rứt, mạch 126 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 38,9 độ C, nhịp thở 34 lần/phút (sau bù dịch 30 mL/kg), SpO2 86% với mặt nạ 10 L/phút. Ran nổ hai phổi, chi lạnh.
+Xét nghiệm cận lâm sàng:
+X quang ngực: thâm nhiễm hai bên.
+Lactate 4,8 mmol/L; creatinine 1,1 mg/dL.
+Bạch cầu 21 G/L.
+? Nơi điều trị và phác đồ kinh nghiệm phù hợp nhất là gì?
 + ICU; norepinephrine; cefepime + ciprofloxacin :: Sốc nhiễm trùng là tiêu chuẩn chính của viêm phổi nặng; tiền sử phân lập Pseudomonas buộc phải phủ hai thuốc chống Pseudomonas. Lấy cấy máu và đàm trước kháng sinh; cân nhắc thêm linezolid khi nghi MRSA.
 - Khoa nội; ceftriaxone + azithromycin, bù dịch và theo dõi :: Ceftriaxone không phủ Pseudomonas; bệnh nhân cần hồi sức.
 - ICU; levofloxacin đơn trị :: Viêm phổi nặng không đơn trị, nhất là khi nguy cơ Pseudomonas.
 - ICU; ertapenem + clarithromycin :: Ertapenem là carbapenem không có hoạt tính trên Pseudomonas.
 ! Ceftriaxone và ertapenem không phủ Pseudomonas.
-?E1.4
-Nam 28 tuổi, 1 tuần sau khi bị cúm A, đang đỡ thì sốt cao trở lại, ho đàm lẫn máu, khó thở nhanh. HA 98/60, nhịp thở 34, SpO2 87%. CT ngực: nhiều nốt đông đặc hai bên, vài ổ tạo hang. Cần thêm thuốc nào vào phác đồ β-lactam + macrolide?
+?E1.4 TH
+Bệnh nhân nam, 28 tuổi, nhập viện vì sốt cao trở lại và khó thở.
+Bệnh sử: 1 tuần trước bị cúm A, đang đỡ thì sốt cao trở lại, ho đàm lẫn máu, khó thở nhanh.
+Tiền sử: Khỏe mạnh, không tiêm ngừa cúm.
+Khám: Tỉnh, mệt, mạch 124 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 39,6 độ C, nhịp thở 34 lần/phút, SpO2 87% (khí trời). Ran nổ rải rác hai phổi.
+Xét nghiệm cận lâm sàng:
+CT ngực: nhiều nốt đông đặc hai bên, vài ổ tạo hang.
+Bạch cầu 3,1 G/L; CRP 260 mg/L.
+? Ngoài β-lactam và macrolide, kháng sinh cần thêm phù hợp nhất là gì?
 + Vancomycin hoặc linezolid :: Viêm phổi hoại tử sau cúm rất gợi ý S. aureus, kể cả MRSA cộng đồng.
 - Metronidazole phủ kỵ khí :: Kỵ khí gây áp-xe sau hít sặc, diễn tiến bán cấp, không phải sau cúm.
 - Fluconazole :: Nấm Candida gần như không gây viêm phổi ở người miễn dịch bình thường.
 - Gentamicin phối hợp hiệp đồng :: Thấm phổi kém, không phủ MRSA đáng tin cậy.
 ! Sau cúm + tạo hang = tụ cầu cho đến khi chứng minh ngược lại.
-?E2.3T
-Theo ATS/IDSA, yếu tố nào đủ để xếp viêm phổi cộng đồng là NẶNG và cần nhập ICU?
-+ Sốc nhiễm trùng cần vận mạch :: Là một trong hai tiêu chuẩn chính (cùng với suy hô hấp cần thở máy xâm lấn).
-- Tuổi trên 65 :: Chỉ là một điểm CURB-65, không phải tiêu chuẩn nặng.
-- Sốt trên 39°C :: Không nằm trong tiêu chuẩn; hạ thân nhiệt mới là tiêu chuẩn phụ.
-- Tràn dịch màng phổi lượng ít cùng bên :: Không thuộc tiêu chuẩn nặng.
-! 1 tiêu chuẩn chính hoặc ≥ 3 tiêu chuẩn phụ.
-?E3.4
-Nữ 45 tuổi, viêm phổi thùy, nội trú dùng ceftriaxone + azithromycin. Ngày thứ 4: hết sốt 50 giờ, mạch 84, HA 122/74, nhịp thở 18, SpO2 96% khí trời, ăn uống được, tỉnh táo. X-quang còn thâm nhiễm giảm nhẹ. Không bệnh nền, sống cùng chồng, nhà gần bệnh viện. Bạch cầu từ 17 còn 9,2 G/L, CRP từ 180 còn 42 mg/L, hai mẫu cấy máu sau 72 giờ âm tính. Kế hoạch hợp lý nhất?
+?E2.3 TL
+Bệnh nhân nam, 58 tuổi, nhập khoa Cấp cứu vì sốt và ho đàm 3 ngày.
+Bệnh sử: Sốt cao, ho đàm gỉ sắt, đau ngực trái khi hít sâu, mệt nhiều từ sáng nay.
+Tiền sử: Tăng huyết áp, hút thuốc lá.
+Khám: Tỉnh, mạch 122 lần/phút, huyết áp 78/46 mmHg, nhiệt độ 39,2 độ C, nhịp thở 28 lần/phút, SpO2 92% (khí trời) (đo lại sau khi truyền 30 mL/kg dịch, phải bắt đầu noradrenaline). Ran nổ đáy phổi trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: đông đặc thùy dưới trái, tràn dịch lượng ít cùng bên.
+Bạch cầu 19 G/L; lactate 3,6 mmol/L.
+? Dữ kiện nào sau đây một mình đã đủ để xếp viêm phổi nặng và nhập hồi sức theo ATS/IDSA?
++ Tụt huyết áp phải dùng vận mạch sau bù dịch :: Sốc nhiễm trùng cần vận mạch là tiêu chuẩn chính; chỉ một tiêu chuẩn chính (sốc cần vận mạch hoặc suy hô hấp cần thở máy) là đủ.
+- Nhiệt độ 39,2 độ C :: Sốt cao không nằm trong tiêu chuẩn nặng; hạ thân nhiệt < 36 độ C mới là tiêu chuẩn phụ.
+- Nhịp thở 28 lần/phút :: Tiêu chuẩn phụ là ≥ 30 lần/phút, và cần ít nhất 3 tiêu chuẩn phụ.
+- Tràn dịch màng phổi lượng ít cùng bên :: Không nằm trong tiêu chuẩn ATS/IDSA; cần theo dõi riêng.
+! Một tiêu chuẩn chính là đủ: thở máy, hoặc sốc phải dùng vận mạch.
+?E3.4 PH
+Bệnh nhân nữ, 45 tuổi, đang nằm viện ngày thứ 4 vì viêm phổi thùy.
+Bệnh sử: Đã dùng ceftriaxone + azithromycin. Hết sốt 50 giờ, ăn uống được, đỡ ho.
+Tiền sử: Không bệnh nền. Sống cùng chồng, nhà gần bệnh viện.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 96% (khí trời). Còn ít ran nổ đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu từ 17 còn 9,2 G/L; CRP từ 180 còn 42 mg/L.
+Hai mẫu cấy máu sau 72 giờ âm tính.
+X quang ngực: còn thâm nhiễm, giảm nhẹ.
+? Kế hoạch điều trị tiếp theo phù hợp nhất là gì?
 + Chuyển kháng sinh uống, cho xuất viện, hoàn tất ít nhất 5 ngày :: Đã ổn định lâm sàng ≥ 48 giờ; hình ảnh X-quang luôn hồi phục chậm hơn lâm sàng.
 - Tiếp tục tĩnh mạch đến khi X-quang sạch hoàn toàn :: X-quang có thể mất vài tuần, không dùng làm tiêu chuẩn ngưng thuốc.
 - Kéo dài kháng sinh 14 ngày :: Không thêm lợi ích, tăng kháng thuốc và C. difficile.
 - Đổi sang kháng sinh phổ rộng hơn vì X-quang chưa sạch :: Bệnh nhân đang đáp ứng tốt.
 ! Điều trị người bệnh, không điều trị phim X-quang.
-?E4.5
-Nam 52 tuổi, nghiện rượu, ho đàm hôi 3 tuần, sốt về chiều, sụt 4 kg, răng sâu nhiều. X-quang: ổ hang có mực nước hơi ở phân thùy đỉnh thùy dưới phải, thành dày. AFB đàm âm tính 3 mẫu, GeneXpert âm tính. Hướng chẩn đoán và điều trị nào hợp lý nhất?
+?E4.5 PH 47
+Bệnh nhân nam, 52 tuổi, nhập viện vì ho đàm hôi.
+Bệnh sử: 3 tuần nay ho đàm hôi, sốt về chiều, sụt 4 kg.
+Tiền sử: Nghiện rượu, nhiều lần say nôn ói.
+Khám: Tỉnh, gầy, mạch 98 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 38,2 độ C, nhịp thở 22 lần/phút, SpO2 95% (khí trời). Răng sâu nhiều, hơi thở hôi. Ran nổ vùng dưới phổi phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: ổ hang thành dày có mực nước hơi ở phân thùy đỉnh thùy dưới phải.
+AFB đàm âm tính 3 mẫu; GeneXpert MTB âm tính.
+Bạch cầu 17 G/L.
+? Chẩn đoán và điều trị phù hợp nhất là gì?
 + Áp-xe phổi do hít sặc; ampicillin-sulbactam nhiều tuần :: Nghiện rượu, vệ sinh răng kém, đàm hôi, vị trí phụ thuộc trọng lực và mực nước hơi là điển hình.
 - Lao phổi; khởi trị phác đồ 4 thuốc ngay :: AFB và GeneXpert âm tính, đàm hôi không gợi ý lao.
 - Viêm phổi do Mycoplasma; azithromycin 5 ngày :: Mycoplasma không tạo hang, không làm đàm hôi.
@@ -188,64 +258,128 @@ Nam 52 tuổi, nghiện rượu, ho đàm hôi 3 tuần, sốt về chiều, s�
 - Tháo dịch ≤ 1,5 L/lần.
 !! Bẫy thi: suy tim dùng lợi tiểu cho kết quả Light "dịch tiết". Tính chênh albumin > 1,2 g/dL để không đi tìm ung thư oan.
 == Q
-?P3
-Ông C., 70 tuổi, suy tim EF 30%, khó thở tăng. X-quang: tràn dịch hai bên, phải nhiều hơn trái. Ông đã truyền furosemide 3 ngày trước khi chọc dò. Dịch: protein 3,3 g/dL (máu 6,4), LDH 150 U/L (máu 240, giới hạn trên 250), albumin 1,8 g/dL (máu 3,4). Kết luận đúng nhất?
+?P3 CL
+Bệnh nhân nam, 70 tuổi, nhập viện vì khó thở tăng.
+Bệnh sử: 1 tuần nay khó thở khi nằm, phù chân tăng. Đã truyền furosemide 3 ngày trước khi chọc dò màng phổi.
+Tiền sử: Suy tim, phân suất tống máu 30%.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 93% (khí trời). Tĩnh mạch cổ nổi, gõ đục hai đáy phổi, phải nhiều hơn trái, phù hai chân.
+Xét nghiệm cận lâm sàng:
+X quang ngực: bóng tim to, tràn dịch hai bên, phải nhiều hơn trái.
+Dịch màng phổi: protein 3,3 g/dL; LDH 150 U/L; albumin 1,8 g/dL.
+Máu: protein 6,4 g/dL; LDH 240 U/L (giới hạn trên 250); albumin 3,4 g/dL.
+? Kết luận phù hợp nhất về dịch màng phổi là gì?
 + Dịch thấm do suy tim, bị phân loại nhầm vì lợi tiểu :: Protein tỷ số 0,52 và LDH tỷ số 0,625 vừa vượt ngưỡng, nhưng chênh albumin 1,6 g/dL > 1,2 chứng tỏ là dịch thấm.
 - Dịch tiết, cần sinh thiết màng phổi tìm ung thư :: Kết quả Light chỉ vượt nhẹ sau lợi tiểu; chênh albumin bác bỏ.
 - Mủ màng phổi, cần dẫn lưu :: Không có mủ, pH và glucose không gợi ý, không sốt.
 - Tràn máu màng phổi :: Cần Hct dịch > 50% Hct máu.
 ! Light nhạy nhưng gọi nhầm khoảng 20–25% dịch thấm, nhất là sau lợi tiểu.
-?P4
-Nam 23 tuổi, cao 1,82 m nặng 58 kg, hút thuốc, đột ngột đau ngực trái và khó thở nhẹ khi đang ngồi học. Mạch 92, HA 122/78, SpO2 96%, khí quản giữa. Phổi trái gõ vang, rì rào phế nang giảm. X-quang: đường màng phổi tạng cách đỉnh lồng ngực 1,5 cm. Xử trí phù hợp nhất?
+?P4 CT
+Bệnh nhân nam, 23 tuổi, nhập khoa Cấp cứu vì đau ngực trái đột ngột.
+Bệnh sử: Đang ngồi học thì đau ngực trái đột ngột, khó thở nhẹ, không ho, không sốt.
+Tiền sử: Hút thuốc lá 3 năm. Không bệnh phổi. Cao 1,82 m, nặng 58 kg.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Khí quản giữa, phổi trái gõ vang, rì rào phế nang giảm.
+Xét nghiệm cận lâm sàng:
+X quang ngực thẳng: đường màng phổi tạng cách đỉnh lồng ngực trái 1,5 cm, trung thất không lệch.
+? Xử trí phù hợp nhất là gì?
 + Thở oxy, chụp lại X-quang :: Tràn khí tự phát nguyên phát lần đầu, lượng ít (< 3 cm ở đỉnh), ổn định; oxy giúp hấp thu khí nhanh hơn.
 - Chọc kim giải áp khẩn :: Không có dấu tràn khí áp lực.
 - Đặt ống dẫn lưu lớn 28 Fr :: Quá mức; nếu cần thì chọc hút hoặc ống nhỏ.
 - Mổ nội soi cắt bóng khí ngay trong ngày :: Dành cho tái phát, dò khí kéo dài hoặc nghề nguy cơ.
 ! Hai câu hỏi: có ổn định không? lượng bao nhiêu?
-?P4
-Nam 54 tuổi, ARDS do viêm phổi, thở máy ngày thứ 5 với PEEP 14 cmH2O, vừa đặt catheter tĩnh mạch dưới đòn phải cách đây 40 phút. Đột ngột HA 70/40, mạch 142, SpO2 78%, áp lực đường thở tăng vọt. Tĩnh mạch cổ nổi, ngực phải phồng, gõ vang, không nghe rì rào phế nang, khí quản lệch trái. Lactate 4,8 mmol/L. Việc cần làm ngay?
+?P4 CT 115
+Bệnh nhân nam, 54 tuổi, đang thở máy tại khoa Hồi sức, đột ngột tụt huyết áp.
+Bệnh sử: ARDS do viêm phổi, thở máy ngày thứ 5 với PEEP 14 cmH2O. Vừa đặt catheter tĩnh mạch dưới đòn phải cách đây 40 phút.
+Tiền sử: Trước đây khỏe mạnh.
+Khám: An thần, mạch 142 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 37,8 độ C, nhịp thở 28 lần/phút, SpO2 78%. Áp lực đường thở tăng vọt. Tĩnh mạch cổ nổi, ngực phải phồng, gõ vang, không nghe rì rào phế nang, khí quản lệch trái.
+Xét nghiệm cận lâm sàng:
+Lactate 4,8 mmol/L.
+X quang ngực sáng nay, trước khi đặt catheter: thâm nhiễm hai bên, không tràn khí.
+? Việc cần làm ngay phù hợp nhất là gì?
 + Chọc kim giải áp rồi đặt ống dẫn lưu :: Tràn khí áp lực là chẩn đoán lâm sàng; giải áp ngay lập tức cứu mạng.
 - Chụp X-quang ngực tại giường để xác nhận chẩn đoán :: Trì hoãn vài phút có thể ngưng tim.
 - Bolus 1 L dịch và tăng norepinephrine :: Không giải quyết tắc nghẽn hồi lưu tĩnh mạch.
 - Tăng PEEP để cải thiện oxy :: Làm tràn khí nặng thêm.
 ! Thở máy + tụt huyết áp đột ngột + gõ vang một bên: chọc kim.
-?P5
-Nữ 26 tuổi, sốt chiều, ho khan, đau ngực trái, sụt 3 kg trong 4 tuần. Tràn dịch trái lượng vừa. Dịch vàng chanh, protein 5,2 g/dL (máu 7,4), LDH 520 U/L, tế bào 2.400/µL với 88% lympho, glucose 62 mg/dL, pH 7,32, ADA 68 U/L; AFB dịch âm, tế bào học không thấy tế bào ác tính. Bước hợp lý nhất tiếp theo?
+?P5 CD
+Bệnh nhân nữ, 26 tuổi, đến khám vì sốt và đau ngực trái.
+Bệnh sử: 4 tuần nay sốt về chiều, ho khan, đau ngực trái, sụt 3 kg.
+Tiền sử: Khỏe mạnh. Sống cùng phòng trọ với người đang điều trị ho kéo dài.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 110/68 mmHg, nhiệt độ 37,9 độ C, nhịp thở 20 lần/phút, SpO2 96% (khí trời). Gõ đục, giảm phế âm 1/3 dưới phổi trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tràn dịch màng phổi trái lượng vừa.
+Dịch màng phổi: vàng chanh, protein 5,2 g/dL (máu 7,4); LDH 520 U/L; glucose 62 mg/dL; pH 7,32; tế bào 2.400/µL với 88% lympho; ADA 68 U/L.
+AFB dịch âm tính; tế bào học không thấy tế bào ác tính.
+? Hướng chẩn đoán và xử trí tiếp theo phù hợp nhất là gì?
 + Nghĩ lao màng phổi, sinh thiết và khởi trị lao :: Dịch tiết lympho với ADA > 40 ở vùng dịch tễ lao, người trẻ. AFB dịch chỉ dương tính < 10%, nên âm tính không loại trừ. Có thể thay sinh thiết bằng GeneXpert, cấy dịch hoặc mảnh sinh thiết.
 - Loại trừ lao vì AFB dịch âm; cho amoxicillin 7 ngày :: AFB dịch có độ nhạy rất thấp; dịch lympho không phải cận viêm phổi.
 - Đặt dẫn lưu màng phổi vì là mủ màng phổi :: pH > 7,2, glucose > 60, dịch trong: không phải mủ.
 - Kết luận ung thư, chụp PET/CT :: Có thể nhưng ít phù hợp với tuổi, ADA và bệnh cảnh.
 ! Dịch lympho ở Việt Nam: lao và ung thư là hai chẩn đoán phải nghĩ trước.
-?P5
-Ông V., 67 tuổi, COPD nặng, đột ngột khó thở. SpO2 85%, mạch 118, HA 128/80. X-quang: tràn khí phải, cách đỉnh 2 cm. Ông hút thuốc 60 gói-năm, FEV1 34%, sống một mình. Nhịp thở 28, co kéo cơ hô hấp phụ, rì rào phế nang giảm bên phải, khí quản không lệch; pH 7,33, PaCO2 56. Một bác sĩ đề nghị "lượng ít nên cho về theo dõi". Lập luận nào đúng?
+?P5 AT 115
+Bệnh nhân nam, 67 tuổi, nhập khoa Cấp cứu vì khó thở đột ngột.
+Bệnh sử: Sáng nay ho mạnh rồi đột ngột khó thở, đau ngực phải. Một bác sĩ trong ca trực đề nghị "lượng ít nên cho về theo dõi".
+Tiền sử: COPD nặng, FEV1 34%, hút thuốc 60 gói-năm. Sống một mình.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 85% (khí trời), co kéo cơ hô hấp phụ. Rì rào phế nang giảm bên phải, khí quản không lệch.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tràn khí màng phổi phải, cách đỉnh 2 cm.
+Khí máu động mạch: pH 7,33; PaCO2 56 mmHg.
+? Ý kiến phản hồi phù hợp nhất với đề nghị trên là gì?
 + Không đồng ý: cần nhập viện và đặt dẫn lưu :: Tràn khí thứ phát do COPD dù ít cũng nguy hiểm, hiếm khi tự khỏi và dễ tái phát.
 - Đồng ý: tràn khí dưới 3 cm chỉ cần theo dõi ngoại trú :: Ngưỡng 3 cm áp dụng cho tràn khí nguyên phát, bệnh nhân ổn định.
 - Chỉ cần chọc hút một lần rồi về :: Chọc hút ít thành công trong tràn khí thứ phát.
 - Thở BiPAP để cải thiện oxy trước khi quyết định dẫn lưu :: Áp lực dương khi chưa dẫn lưu có thể gây tràn khí áp lực.
 ! Nguyên phát nhìn kích thước; thứ phát nhìn bệnh nền.
-?E1.3T
-Dịch màng phổi nào chắc chắn là dịch tiết theo tiêu chuẩn Light?
+?E1.3 CL
+Bệnh nhân nữ, 59 tuổi, nhập viện vì khó thở và đau ngực phải 2 tuần.
+Bệnh sử: Đau ngực phải khi hít sâu, sốt nhẹ, khó thở khi gắng sức.
+Tiền sử: Tăng huyết áp. Không suy tim, không bệnh gan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 37,8 độ C, nhịp thở 22 lần/phút, SpO2 94% (khí trời). Gõ đục, rung thanh giảm 1/3 dưới phổi phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tràn dịch màng phổi phải lượng vừa.
+Dịch và máu được lấy cùng lúc để so sánh theo tiêu chuẩn Light.
+? Kết quả nào sau đây phù hợp nhất với dịch tiết?
 + LDH dịch/LDH máu = 0,8; protein dịch/protein máu = 0,4 :: Chỉ cần một tiêu chuẩn: LDH tỷ số > 0,6.
 - LDH dịch/LDH máu = 0,4; protein dịch/protein máu = 0,3; LDH dịch bằng 1/3 giới hạn trên :: Không tiêu chuẩn nào đạt, là dịch thấm.
 - Dịch vàng trong, pH 7,45, glucose bằng huyết thanh :: Tính chất của dịch thấm; không thuộc tiêu chuẩn Light.
 - Dịch hai bên ở bệnh nhân xơ gan :: Bối cảnh gợi ý dịch thấm, chưa đủ để kết luận dịch tiết.
 ! 0,5 – 0,6 – 2/3, một là đủ.
-?E2.4
-Nam 58 tuổi, viêm phổi 6 ngày, tràn dịch phải. Còn sốt 38,6°C dù đang dùng ceftriaxone, đau ngực khi hít sâu, gõ đục 1/3 dưới phổi phải. Siêu âm: dịch tự do, không vách, dày 2,5 cm. Bạch cầu 16,8 G/L. Bạn chọc ra 20 mL dịch vàng đục, chưa thành mủ. Kết quả nào buộc phải đặt dẫn lưu?
+?E2.4 CL
+Bệnh nhân nam, 58 tuổi, đang nằm viện ngày thứ 6 vì viêm phổi phải.
+Bệnh sử: Còn sốt, đau ngực khi hít sâu dù đang dùng ceftriaxone.
+Tiền sử: Hút thuốc lá, không bệnh nền khác.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 122/74 mmHg, nhiệt độ 38,6 độ C, nhịp thở 24 lần/phút, SpO2 93% (khí trời). Gõ đục 1/3 dưới phổi phải, rung thanh giảm.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 16,8 G/L.
+Siêu âm màng phổi: dịch tự do, không vách, dày 2,5 cm.
+Chọc dò: 20 mL dịch vàng đục, chưa thành mủ, đang chờ kết quả.
+? Kết quả dịch nào sau đây buộc phải đặt ống dẫn lưu màng phổi?
 + pH 7,12; Gram thấy cầu khuẩn :: Hai tiêu chuẩn của tràn dịch cận viêm có biến chứng.
 - pH 7,38; glucose 90 mg/dL; LDH 400 U/L :: Tràn dịch cận viêm đơn giản, điều trị kháng sinh.
 - Protein dịch 4,5 g/dL; LDH 280 U/L :: Chỉ xác nhận dịch tiết, không quyết định dẫn lưu.
 - Neutrophil 85% :: Phù hợp cận viêm nhưng không phải tiêu chuẩn dẫn lưu.
 ! "Mặt trời không được lặn trên một ổ mủ màng phổi."
-?E3.4
-Nữ 62 tuổi, ung thư vú di căn, tràn dịch màng phổi phải lượng nhiều. Sau khi tháo nhanh 2,6 L trong 25 phút, bà ho liên tục, khó thở, SpO2 giảm từ 95% xuống 84%, phổi phải đầy ran nổ. X-quang: mờ dạng phế nang lan tỏa phổi phải, không tràn khí. Nguyên nhân khả dĩ nhất?
+?E3.4 CD 115
+Bệnh nhân nữ, 62 tuổi, khó thở ngay sau thủ thuật tháo dịch màng phổi.
+Bệnh sử: Vừa được tháo nhanh 2,6 L dịch màng phổi phải trong 25 phút. Sau đó ho liên tục, khó thở tăng dần.
+Tiền sử: Ung thư vú di căn, tràn dịch màng phổi phải lượng nhiều.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,8 độ C, nhịp thở 30 lần/phút, SpO2 giảm từ 95% xuống 84%. Phổi phải đầy ran nổ, khí quản giữa.
+Xét nghiệm cận lâm sàng:
+X quang ngực sau thủ thuật: mờ dạng phế nang lan tỏa phổi phải, không tràn khí.
+? Nguyên nhân phù hợp nhất là gì?
 + Phù phổi do tái giãn nở :: Tháo dịch > 1,5 L nhanh ở phổi bị xẹp lâu gây tổn thương mao mạch khi nở lại; điều trị hỗ trợ.
 - Tràn khí áp lực do thủ thuật :: X-quang không tràn khí, phổi có ran nổ chứ không phải gõ vang.
 - Thuyên tắc phổi khối lớn :: X-quang mờ phế nang khu trú bên vừa tháo dịch và thời điểm gợi ý tái giãn nở.
 - Phản ứng dị ứng lidocaine :: Không mề đay, tụt huyết áp hay co thắt phế quản.
 ! Tháo dịch chậm, dừng ở khoảng 1,5 L hoặc khi bệnh nhân ho, đau ngực.
-?E4.3T
-Kết quả dịch màng phổi nào phù hợp nhất với tràn dưỡng chấp?
+?E4.3 CL
+Bệnh nhân nam, 47 tuổi, nhập viện vì khó thở tăng dần 10 ngày.
+Bệnh sử: Khó thở, nặng ngực trái, không sốt, không đau ngực.
+Tiền sử: Lymphôm không Hodgkin, hạch trung thất to. 2 tuần trước mổ sinh thiết hạch trung thất.
+Khám: Tỉnh, mạch 94 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 93% (khí trời). Gõ đục 2/3 dưới phổi trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tràn dịch màng phổi trái lượng nhiều.
+Chọc dò ra dịch trắng đục, để lắng không tách lớp, nghi rò ống ngực.
+? Kết quả dịch nào phù hợp nhất để xác định chẩn đoán nghi ngờ trên?
 + Triglyceride 240 mg/dL, dịch đục như sữa :: Triglyceride > 110 mg/dL là ngưỡng chẩn đoán, do tổn thương ống ngực (lymphoma, chấn thương, phẫu thuật).
 - Triglyceride 30 mg/dL, cholesterol 220 mg/dL :: Gợi ý giả dưỡng chấp trong tràn dịch mạn tính (lao, thấp).
 - Amylase 3.200 U/L :: Gợi ý viêm tụy hoặc vỡ thực quản.

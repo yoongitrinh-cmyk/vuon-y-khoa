@@ -1,0 +1,169 @@
+Danh mục năng lực, hệ cơ quan và vấn đề chuyên môn theo phụ lục Quyết định 91/QĐ-HĐYKQG ngày 22/12/2026 của Hội đồng Y khoa Quốc gia.
+Dùng cho bảng "Thông tin câu hỏi" hiện sau khi trả lời. Dòng "%% bài": mã bài | số vấn đề | bệnh lý (không ghi thì lấy tên bài).
+
+%% năng lực
+CS | Áp dụng khái niệm khoa học cơ bản
+BS | Chẩn đoán – Bệnh sử / Thăm khám thực thể
+CL | Chẩn đoán – Cận lâm sàng / Xét nghiệm chẩn đoán
+CD | Chẩn đoán
+TL | Chẩn đoán – Tiên lượng / Kết cục
+PB | Xử trí – Duy trì sức khỏe / Phòng bệnh
+TH | Xử trí – Liệu pháp thuốc
+CT | Xử trí – Can thiệp lâm sàng
+PH | Xử trí – Xử trí phối hợp
+HT | Học tập và cải thiện dựa trên thực hành
+GT | Giao tiếp và tính chuyên nghiệp
+AT | Thực hành dựa trên hệ thống và an toàn bệnh nhân
+
+%% vấn đề
+= Hệ miễn dịch
+1 | Chủng ngừa (tiêm ngừa/tiêm phòng) ở trẻ em và người lớn
+2 | Sốt và sốt phát ban
+3 | Bất thường thân nhiệt ở trẻ sơ sinh
+4 | HIV/AIDS – phòng ngừa phơi nhiễm HIV
+5 | Phản vệ
+= Hệ máu – lưới – bạch huyết
+6 | Xuất huyết bất thường (chảy máu, ban xuất huyết, bầm máu, ổ tụ máu)
+7 | Thiếu máu
+8 | Bất thường tế bào bạch cầu
+9 | Tai biến truyền máu
+= Sức khỏe hành vi – tâm thần
+10 | Rối loạn phát triển ở trẻ em
+11 | Rối loạn khí sắc
+12 | Lo âu/hoảng loạn/ám ảnh
+13 | Nghiện/rối loạn sử dụng chất
+= Hệ thần kinh và các giác quan
+14 | Giảm trí nhớ và suy giảm nhận thức
+15 | Đau đầu
+16 | Chóng mặt, choáng váng
+17 | Rối loạn cảm giác
+18 | Yếu liệt vận động
+19 | Rối loạn vận động
+20 | Co giật – cơn động kinh
+21 | Hội chứng màng não
+22 | Đỏ mắt
+23 | Ù tai/đau tai/chảy dịch tai
+= Da – mô dưới da
+24 | Ngứa
+25 | Mày đay
+26 | Viêm da cơ địa
+= Hệ cơ – xương – khớp
+27 | Nhiễm trùng mô mềm/tổn thương mô mềm
+28 | Gãy xương do chấn thương
+29 | Tổn thương gân – dây chằng
+30 | Trật khớp
+31 | Đau chi trên/chi dưới không do chấn thương
+32 | Đau cổ/ngực, lưng
+= Hệ tim mạch
+33 | Đau ngực
+34 | Tiếng tim và âm thổi bất thường
+35 | Hồi hộp/rối loạn nhịp tim/bất thường điện tâm đồ
+36 | Tăng huyết áp
+37 | Bệnh lý mạch máu ngoại biên
+= Hệ hô hấp
+38 | Đau họng và/hoặc chảy mũi
+39 | Khàn tiếng
+40 | Ho đàm – ho khan
+41 | Ho ra máu
+42 | Khò khè
+43 | Thở rít
+44 | Khó thở mạn
+45 | Tím – giảm oxy máu
+46 | Tràn dịch màng phổi
+47 | Bất thường X quang ngực
+48 | Trị số khí máu động mạch bất thường
+= Hệ tiêu hóa
+49 | Buồn nôn/nôn
+50 | Nghẹn, nuốt khó
+51 | Đau bụng cấp
+52 | Đau bụng mạn ở người lớn/ợ nóng/ợ trớ/khó tiêu
+53 | Báng bụng (cổ trướng)
+54 | Khối ở bụng
+55 | Trướng bụng
+56 | Xuất huyết tiêu hóa trên
+57 | Xuất huyết tiêu hóa dưới
+58 | Đau hậu môn – ngứa hậu môn – khối lồi ra ở hậu môn
+59 | Khối ở bẹn bìu
+60 | Tiêu chảy cấp
+61 | Táo bón, thay đổi dạng phân, thay đổi thói quen đi tiêu (đại tiện)
+62 | Vàng da
+63 | Bất thường chức năng gan/men gan
+64 | Tầm soát ung thư đại trực tràng
+= Hệ thận – niệu
+65 | Tắc nghẽn đường tiết niệu, bí tiểu
+66 | Rối loạn đi tiểu
+67 | Tiểu máu
+68 | Tiểu đạm (protein niệu)
+69 | Phù
+70 | Tổn thương thận cấp
+71 | Bệnh thận mạn
+72 | Bất thường xét nghiệm tổng phân tích nước tiểu, cặn lắng nước tiểu
+73 | Rối loạn điện giải
+= Thai kỳ, chuyển dạ, sinh đẻ và hậu sản
+74 | Khám thai và tầm soát trong nửa đầu thai kỳ
+75 | Xuất huyết âm đạo 3 tháng đầu thai kỳ
+76 | Suy thai
+77 | Thai giới hạn tăng trưởng trong tử cung
+78 | Sinh non
+79 | Vết mổ cũ lấy thai
+80 | Tăng huyết áp thai kỳ
+81 | Đái tháo đường thai kỳ
+82 | Chăm sóc cơ bản trong chuyển dạ
+83 | Các vấn đề trong thời kỳ hậu sản
+84 | Các vấn đề thường gặp khi cho con bú sữa mẹ
+= Hệ sinh dục, vú và sức khỏe sinh sản
+85 | Khối ở vú – tầm soát ung thư vú
+86 | Vô kinh – rối loạn phóng noãn
+87 | Xuất huyết âm đạo – tử cung bất thường
+88 | Viêm vùng chậu cấp
+89 | Tiết dịch âm đạo bất thường
+90 | Nhiễm khuẩn lây qua tình dục
+91 | Khối vùng chậu
+92 | Tầm soát ung thư cổ tử cung
+93 | Tránh thai/tránh thai khẩn cấp
+= Hệ nội tiết – dinh dưỡng – chuyển hóa
+94 | Rối loạn đường huyết
+95 | Bất thường chức năng tuyến giáp
+96 | Khối ở cổ
+97 | Hội chứng Cushing
+98 | Bất thường lipid máu
+99 | Sụt cân/suy dinh dưỡng/tư vấn chế độ ăn
+100 | Tăng cân/béo phì
+= Rối loạn đa cơ quan
+101 | Té ngã
+102 | Đuối nước
+103 | Vết cắn do động vật/côn trùng
+104 | Ngộ độc/nhiễm độc
+105 | Cứng hàm
+106 | Vàng da sơ sinh
+107 | Tầm soát bệnh không triệu chứng – khám sức khỏe định kỳ cho cá nhân và gia đình
+108 | Kiểm soát đau
+109 | Nhiễm khuẩn vết mổ
+110 | Đánh giá trước phẫu thuật
+= Y học cấp cứu
+111 | Ngưng tim, ngưng thở
+112 | Sốc
+113 | Rối loạn ý thức
+114 | Đột quỵ
+115 | Khó thở cấp
+116 | Cấp cứu sản khoa
+117 | Chấn thương sọ não – cột sống
+118 | Chấn thương – tổn thương ngực
+119 | Chấn thương – vết thương mạch máu
+120 | Chấn thương – vết thương bụng
+121 | Đa chấn thương
+122 | Bỏng
+= Thống kê y sinh học, dịch tễ học/sức khỏe dân số và diễn giải kết quả nghiên cứu trong y văn
+123 | Thống kê y sinh học và diễn giải kết quả nghiên cứu trong y văn
+124 | Dịch tễ học/sức khỏe dân số
+= Khoa học xã hội trong y học
+125 | Kỹ năng giao tiếp
+126 | Y đức
+127 | An toàn người bệnh
+128 | Luật pháp và chính sách y tế
+
+%% bài
+copd 44; hen 42; vpcd 40; mangphoi 46; khimau 48; kphoi 47; gpq 41; tha 36; mvman 33; lipid 98; nstemi 33; stemi 33; suytim 44; phuphoi 115; mangtim 33; vntm 2; loannhip 35; vantim 34; cotim 34; machngoaibien 37; cuonggiap 95; suygiap 95; dtd2 94; dtdcap 94; cushing 97; suythuongthan 73; viemgan 63; xogan 53; xhth 56; vtc 51; loetdd 52; gerd 52; tieuchay 60; ibsibd 61; daubung 51; utin 66; aki 70; ckd 71; cauthan 68; gout 31; loangxuong 32; thoaihoa 31; vkdt 31; vknk 31
+g1 109; g2 27; g3 110; g4 118; g5 120; g6 112; g7 119; g8 96; g9 47; g15 50; g10 51; g11 51; g12 51; g13 51; g14 55; g21 59; g16 52; g17 61; g18 61; g19 58; g20 58; g22 62; g23 51; g24 62; g25 54; g26 54; g27 51
+h1 111; h2 112; h3 112; h4 5; h5 113; h6 73; h7 104; h8 102; h9 103; h10 103; h11 122; h12 115; h13 115; h14 115; h15 78; h16 3; h17 55; h18 106; h19 113; h20 49; h21 44; h22 99; h23 45; h24 38; h25 40; h26 42; h27 42; h28 46; h29 115; h30 41; h31 34; h32 34; h33 115; h34 31; h35 69; h36 67; h37 66; h38 70; h39 71; h40 68; h41 73; h42 95; h43 66; h44 10; h45 94; h46 94; h47 7; h48 7; h49 7; h50 7; h51 7; h52 6; h53 6; h54 6; h55 8; h56 8; h57 8; h58 2; h59 21; h60 113; h61 63; h62 2; h63 2; h64 20; h65 20; h66 20; h67 18; h68 18; h69 18; h70 49; h71 51; h72 49; h73 60; h74 60; h75 60; h76 49; h77 56; h78 51; h79 54; h80 57; h81 10; h82 84; h83 99; h84 99; h85 99; h86 1
+s1 86; s2 90; s3 87; s4 74; s5 74; s6 77; s7 80; s8 81; s9 34; s10 95; s11 51; s12 115; s13 7; s14 116; s15 116; s16 116; s17 4; s18 82; s19 6; s20 92; s21 92; s22 87; s23 75; s24 93; s25 93; s26 93; s27 93
