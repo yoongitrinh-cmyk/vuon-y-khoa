@@ -60,64 +60,113 @@
 - Sau hồi sức: SpO₂ > 94%, tránh sốt, tiên lượng sau 72 giờ.
 !! Bẫy thi: đường thẳng (vô tâm thu) thì **không sốc điện**.
 == Q
-?P3
-Bé 4 tuổi ngưng tim trong phòng cấp cứu, không cân được. Cần tiêm adrenalin tĩnh mạch loại 1/10.000. Thể tích một lần tiêm?
+?P3 TH
+Trẻ nam, 4 tuổi, ngưng tim trong khoa Cấp cứu.
+Bệnh sử: Đang nằm theo dõi viêm phổi nặng thì tím tái, mất mạch. Không cân được trẻ.
+Tiền sử: Khỏe mạnh, phát triển bình thường.
+Khám: Không thở, không có mạch bẹn. Ê-kíp đang ấn tim và bóp bóng, đã có đường tĩnh mạch. Cân nặng ước theo tuổi.
+Xét nghiệm cận lâm sàng:
+Monitor: vô tâm thu. Có sẵn adrenalin loại 1/10.000.
+? Thể tích adrenalin một lần tiêm tĩnh mạch phù hợp nhất là bao nhiêu?
 + 1,7 mL :: Cân nặng ước tính 4 × 2 + 9 = 17 kg; 0,1 mL/kg.
 - 0,17 mL :: Thấp hơn 10 lần, là thể tích của loại 1/1.000 tiêm bắp.
 - 17 mL :: Gấp 10 lần liều đúng.
 - 3,4 mL :: Gấp đôi liều; liều sau vẫn giữ 0,1 mL/kg.
 ! Tuổi × 2 + 9, rồi chia 10.
-?P4
-Bé 3 tuổi được vớt khỏi hồ, tím, không thở, không có mạch bẹn. Hai nhân viên y tế có bóng và mặt nạ, chưa có nội khí quản. Cách hồi sức đúng?
+?P4 CT
+Trẻ gái, 3 tuổi, được vớt khỏi hồ, tím, không thở.
+Bệnh sử: Chìm khoảng 4 phút. Hai nhân viên y tế có bóng và mặt nạ, chưa có nội khí quản.
+Tiền sử: Khỏe mạnh.
+Khám: Hôn mê, không thở, không có mạch bẹn, da tím lạnh, đồng tử 4 mm.
+? Cách hồi sức phù hợp nhất là gì?
 + Ấn tim 15 lần rồi bóp bóng 2 lần :: Hai người cứu trẻ trước dậy thì: 15:2.
 - Ấn tim 30 lần rồi bóp bóng 2 lần :: Dành cho một người cứu hoặc trẻ đã dậy thì.
 - Chỉ ấn tim liên tục, không bóp bóng :: Trẻ ngạt nước ngừng tim do thiếu oxy, phải thông khí.
 - Bóp bóng 5 phút rồi mới ấn tim :: Không có mạch thì phải ấn tim ngay.
 ! Hai người, trẻ nhỏ: mười lăm – hai.
-?P5
-Bé 20 kg đang được hồi sức, máy theo dõi hiện rung thất. Vừa sốc điện 40 J, đã ấn tim 2 phút, vẫn rung thất. Bước tiếp theo?
+?P5 CT
+Trẻ nam, 6 tuổi, đang được hồi sức vì ngưng tim.
+Bệnh sử: Vừa sốc điện 40 J, đã ấn tim 2 phút, bóp bóng oxy 100%.
+Tiền sử: Viêm cơ tim đang điều trị.
+Khám: Hôn mê, không có mạch bẹn. Cân nặng 20 kg.
+Xét nghiệm cận lâm sàng:
+Monitor: vẫn rung thất.
+? Bước tiếp theo phù hợp nhất là gì?
 + Sốc điện 80 J rồi ấn tim tiếp ngay :: Lần hai 4 J/kg; đồng thời cho adrenalin.
 - Sốc lại 40 J ba lần liên tiếp :: Không sốc chồng; mỗi cú sốc cách nhau 2 phút ấn tim.
 - Ngưng ấn tim để bắt mạch trong 1 phút :: Gián đoạn quá lâu, mất tưới máu vành.
 - Tiêm atropin rồi chờ nhịp chậm lại :: Atropin không dùng cho rung thất.
 ! 2 rồi 4 J/kg, giữa hai cú là 2 phút ấn tim.
-?P4
-Bé 9 tháng đang ăn đậu phộng thì ho sặc rồi tím, không khóc thành tiếng, còn tỉnh. Xử trí đầu tiên?
+?P4 CT
+Trẻ gái, 9 tháng tuổi, được đưa đến vì ho sặc và tím.
+Bệnh sử: Đang ăn đậu phộng thì ho sặc rồi tím, không khóc thành tiếng, 1 phút nay.
+Tiền sử: Khỏe mạnh.
+Khám: Còn tỉnh, hốt hoảng, tím môi, mạch 168 lần/phút, co kéo mạnh, ho không ra tiếng.
+? Xử trí đầu tiên phù hợp nhất là gì?
 + 5 lần vỗ lưng xen kẽ 5 lần ấn ngực :: Tắc hoàn toàn ở trẻ nhỏ còn tỉnh.
 - Thủ thuật Heimlich ấn bụng nhiều lần :: Dễ vỡ gan ở trẻ nhỏ.
 - Dùng ngón tay móc mù trong họng :: Có thể đẩy dị vật vào sâu hơn.
 - Cho uống nước để dị vật trôi xuống :: Tăng nguy cơ sặc.
 ! Trẻ nhỏ: vỗ lưng – ấn ngực, không ấn bụng.
-?P5
-Bé 6 tuổi suy thận mạn, đang mệt thì mất mạch. ECG trước đó: T cao nhọn, QRS rộng. Đang ấn tim, đã cho adrenalin. Thuốc cần thêm ngay?
+?P5 TH
+Trẻ nam, 6 tuổi, đang nằm viện, đột ngột mất mạch.
+Bệnh sử: Mệt, yếu tay chân từ sáng. Đang được ấn tim, đã cho adrenalin.
+Tiền sử: Suy thận mạn.
+Khám: Hôn mê, không có mạch bẹn, phù nhẹ hai chân.
+Xét nghiệm cận lâm sàng:
+ECG trước đó: T cao nhọn, QRS rộng.
+? Thuốc cần thêm ngay phù hợp nhất là gì?
 + Calci clorua hoặc calci gluconate tĩnh mạch :: Bảo vệ cơ tim khi tăng kali máu.
 - Kali clorua truyền tĩnh mạch nhanh :: Làm nặng thêm tăng kali.
 - Amiodarone tĩnh mạch liều 5 mg/kg :: Dành cho rung thất kháng sốc.
 - Magnesium sulfate tĩnh mạch chậm :: Dành cho xoắn đỉnh, hạ magnesi.
 ! T nhọn, QRS rộng: nghĩ kali, cho calci.
-?E1.3T
-Nguyên nhân thường gặp nhất dẫn đến ngừng tim ở trẻ em là gì?
+?E1.3 CS
+Một khoa Cấp cứu Nhi xem lại 40 trường hợp ngưng tim trong năm để quyết định nội dung tập huấn trước tiên.
+Bệnh sử: Đa số trẻ dưới 5 tuổi, trước khi ngưng tim có thở nhanh, rút lõm ngực, tím dần rồi mạch chậm.
+Tiền sử: Phần lớn không có bệnh tim.
+Xét nghiệm cận lâm sàng:
+Nhịp ghi được đầu tiên: vô tâm thu hoặc nhịp chậm mất mạch ở 34 trường hợp, rung thất ở 3 trường hợp.
+? Nguyên nhân phù hợp nhất dẫn đến ngưng tim ở nhóm trẻ này là gì?
 + Thiếu oxy do suy hô hấp :: Tim trẻ thường khỏe, ngừng vì thiếu oxy.
 - Nhồi máu cơ tim cấp :: Là nguyên nhân của người lớn.
 - Rung thất nguyên phát :: Ít gặp ở trẻ em.
 - Thuyên tắc động mạch phổi :: Hiếm ở trẻ em.
 ! Trẻ ngừng thở trước, ngừng tim sau.
-?E2.4
-Bé 5 tuổi viêm phổi nặng, ngừng tim, đã đặt nội khí quản. Một người ấn tim, một người bóp bóng. Cách phối hợp đúng?
+?E2.4 CT
+Trẻ nam, 5 tuổi, ngưng tim ở khoa Hồi sức.
+Bệnh sử: Viêm phổi nặng ngày 3, đã đặt nội khí quản. Một người ấn tim, một người bóp bóng.
+Tiền sử: Khỏe mạnh trước đó.
+Khám: Hôn mê, không có mạch bẹn. Ống nội khí quản đúng vị trí, lồng ngực nhô đều hai bên.
+Xét nghiệm cận lâm sàng:
+Monitor: nhịp chậm 38 lần/phút, không có mạch.
+? Cách phối hợp ấn tim và bóp bóng phù hợp nhất là gì?
 + Ấn 100–120 lần/phút liên tục, bóp bóng 20–30 lần/phút :: Đã có ống thì không cần dừng ấn tim.
 - Ấn 15 lần rồi dừng hẳn để bóp bóng 2 lần :: Dành cho lúc chưa có nội khí quản.
 - Ấn 60 lần/phút, bóp bóng 60 lần/phút :: Ấn quá chậm, thông khí quá nhiều.
 - Ấn 140 lần/phút, bóp bóng 10 lần/phút :: Quá nhanh, tim không kịp đầy; thông khí ít.
 ! Có ống: ai làm việc nấy, không chờ nhau.
-?E3.4
-Bé 11 tháng ngừng tim, đã lấy ven 4 phút không được, đang bóp bóng qua mặt nạ hiệu quả. Cách đưa adrenalin tốt nhất?
+?E3.4 CT
+Trẻ gái, 11 tháng tuổi, ngưng tim ở khoa Cấp cứu.
+Bệnh sử: Đã lấy đường tĩnh mạch 4 phút không được. Đang bóp bóng qua mặt nạ hiệu quả.
+Tiền sử: Tiêu chảy 4 ngày.
+Khám: Hôn mê, không có mạch bẹn, da nhăn, mắt trũng. Hai cẳng chân không gãy xương, da lành.
+Xét nghiệm cận lâm sàng:
+Monitor: vô tâm thu.
+? Cách đưa adrenalin phù hợp nhất là gì?
 + Tiêm tủy xương ở đầu trên xương chày :: Nhanh, liều như tĩnh mạch.
 - Tiêm bắp mặt trước ngoài đùi :: Ngừng tim thì thuốc không hấp thu.
 - Bộc lộ tĩnh mạch hiển trong rồi mới tiêm :: Mất nhiều thời gian.
 - Tiếp tục tìm ven thêm 10 phút nữa :: Trì hoãn thuốc cứu mạng.
 ! Quá 2–5 phút không có ven: khoan xương.
-?E4.5
-Bé 7 tuổi có tim lại sau 12 phút hồi sức. Sáu giờ sau: Glasgow 5, đồng tử 4 mm phản xạ chậm, sốt 38,6 °C, SpO₂ 97%. Gia đình hỏi "có tỉnh lại không". Việc làm đúng nhất?
+?E4.5 TL
+Trẻ nam, 7 tuổi, nằm khoa Hồi sức sau ngưng tim, gia đình hỏi "có tỉnh lại không".
+Bệnh sử: Có tim lại sau 12 phút hồi sức, nay được 6 giờ.
+Tiền sử: Khỏe mạnh. Ngạt nước.
+Khám: Glasgow 5, mạch 118 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,6 độ C, nhịp thở 20 lần/phút, SpO2 97% (đang thở máy). Đồng tử 4 mm, phản xạ chậm.
+Xét nghiệm cận lâm sàng:
+Đường huyết 118 mg/dL.
+? Việc làm phù hợp nhất lúc này là gì?
 + Hạ sốt giữ dưới 37,5 °C, hẹn đánh giá não sau 72 giờ :: Sốt làm hại não; kết luận sớm dễ sai.
 - Trả lời chắc chắn là không hồi phục được nữa :: Chưa đủ thời gian và dữ kiện.
 - Làm lạnh xuống 32 °C trong ba ngày :: Không cải thiện kết cục ở trẻ em.
@@ -177,57 +226,97 @@ Bé 7 tuổi có tim lại sau 12 phút hồi sức. Sáu giờ sau: Glasgow 5, 
 - Ra sốc: chi ấm, CRT < 2 giây, tiểu đủ, lactate < 2.
 !! Bẫy thi: huyết áp bình thường **không** loại được sốc.
 == Q
-?P3
-Bé trai 5 tuổi, sốt 2 ngày, mạch 160, huyết áp 75/45 mmHg, tay chân lạnh. Theo tuổi, huyết áp tâm thu thấp nhất còn chấp nhận được là bao nhiêu?
+?P3 BS
+Trẻ nam, 5 tuổi, nhập khoa Cấp cứu vì sốt 2 ngày.
+Bệnh sử: Sốt cao, mệt, tiểu ít từ sáng.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 160 lần/phút, huyết áp 75/45 mmHg, nhiệt độ 39,4 độ C, nhịp thở 34 lần/phút, SpO2 96% (khí trời). Tay chân lạnh, mạch quay nhẹ.
+? Theo tuổi của trẻ này, huyết áp tâm thu thấp nhất còn chấp nhận được phù hợp nhất là bao nhiêu?
 + 80 mmHg :: 70 + 2 × 5 = 80; bé đang tụt huyết áp.
 - 60 mmHg :: Ngưỡng của trẻ sơ sinh.
 - 70 mmHg :: Ngưỡng của trẻ 1–12 tháng.
 - 90 mmHg :: Ngưỡng của trẻ trên 10 tuổi.
 ! 70 cộng hai lần tuổi.
-?P4
-Bé 14 tháng tiêu chảy 3 ngày, li bì. Mạch 176, HA 88/56, chi lạnh tới gối, đổ đầy mao mạch 4 giây, 8 giờ chưa tiểu. Sinh viên nói "HA bình thường nên chưa sốc". Nhận định đúng?
+?P4 CD
+Trẻ gái, 14 tháng tuổi, nhập khoa Cấp cứu vì tiêu chảy 3 ngày, li bì.
+Bệnh sử: Tiêu lỏng nhiều lần, 8 giờ chưa tiểu. Sinh viên nói "huyết áp bình thường nên chưa sốc".
+Tiền sử: Khỏe mạnh.
+Khám: Li bì, mạch 176 lần/phút, huyết áp 88/56 mmHg, nhiệt độ 37,6 độ C, nhịp thở 40 lần/phút, SpO2 96% (khí trời). Chi lạnh tới gối, đổ đầy mao mạch 4 giây, mắt trũng.
+? Nhận định và xử trí phù hợp nhất là gì?
 + Đang sốc còn bù, truyền 20 mL/kg trong 15 phút :: Mạch nhanh, chi lạnh, tiểu ít đã đủ.
 - Chưa sốc, cho uống bù dịch và theo dõi thêm :: Bỏ lỡ sốc còn bù; trẻ li bì không uống được.
 - Mất nước nhẹ, truyền dịch duy trì trong 24 giờ :: Quá chậm so với sốc.
 - Sốc tim, cho dobutamine và lợi tiểu ngay :: Không có gan to, gallop; bệnh sử mất nước.
 ! Nhìn tay chân trước, nhìn huyết áp sau.
-?P5
-Bé 6 tháng bú kém 3 ngày, thở nhanh, vã mồ hôi khi bú. Mạch 190, HA 62/40, gan 5 cm dưới sườn, gallop, ran ẩm hai đáy, bóng tim to. Đã truyền 20 mL/kg, khó thở tăng. Xử trí tiếp?
+?P5 CD
+Trẻ nam, 6 tháng tuổi, nhập khoa Cấp cứu vì bú kém 3 ngày, thở nhanh.
+Bệnh sử: Vã mồ hôi khi bú. Đã truyền 20 mL/kg thì khó thở tăng.
+Tiền sử: Sinh đủ tháng, sổ mũi tuần trước.
+Khám: Bứt rứt, mạch 190 lần/phút, huyết áp 62/40 mmHg, nhiệt độ 37,3 độ C, nhịp thở 68 lần/phút, SpO2 90% (khí trời). Gan 5 cm dưới sườn, gallop, ran ẩm hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+X quang ngực: bóng tim to, phổi sung huyết.
+? Xử trí tiếp theo phù hợp nhất là gì?
 + Ngưng bù dịch, cho dobutamine và hỗ trợ hô hấp :: Sốc tim: gan to, gallop, nặng lên khi truyền.
 - Truyền thêm 20 mL/kg tinh thể trong 15 phút :: Làm phù phổi nặng hơn.
 - Đổi sang cao phân tử truyền nhanh 20 mL/kg :: Vẫn là quá tải thể tích.
 - Tiêm bắp adrenalin, lặp lại sau 5 phút :: Không có dấu phản vệ.
 ! Gan to – gallop – ran: dừng dịch.
-?P4
-Bé 8 tuổi nặng 24 kg, sốt cao, chi ấm, da đỏ, mạch nảy mạnh, HA 78/30, đổ đầy mao mạch dưới 1 giây. Đã truyền 60 mL/kg. Vận mạch phù hợp?
+?P4 TH
+Trẻ nam, 8 tuổi, nhập khoa Hồi sức vì sốt cao và tụt huyết áp.
+Bệnh sử: Sốt 2 ngày. Đã truyền 60 mL/kg.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 158 lần/phút, huyết áp 78/30 mmHg, nhiệt độ 39,8 độ C, nhịp thở 32 lần/phút, SpO2 95% (khí trời). Cân nặng 24 kg. Chi ấm, da đỏ, mạch nảy mạnh, đổ đầy mao mạch dưới 1 giây.
+Xét nghiệm cận lâm sàng:
+Lactate 4,8 mmol/L.
+? Thuốc vận mạch phù hợp nhất là gì?
 + Noradrenalin :: Sốc ấm, giãn mạch: cần co mạch.
 - Dobutamine :: Làm giãn mạch thêm.
 - Milrinone :: Giãn mạch, tụt huyết áp nặng hơn.
 - Furosemide :: Không phải vận mạch, giảm thể tích.
 ! Ấm thì "nor", lạnh thì "adre".
-?P5
-Bé 10 kg cần dobutamine 5 µg/kg/phút. Điều dưỡng pha 30 mg trong đủ 50 mL dextrose 5%. Tốc độ bơm tiêm điện?
+?P5 TH
+Trẻ gái, 11 tháng tuổi, được chỉ định truyền dobutamine vì sốc tim.
+Bệnh sử: Viêm cơ tim, đang thở oxy.
+Tiền sử: Khỏe mạnh trước đó.
+Khám: Lừ đừ, mạch 172 lần/phút, huyết áp 68/42 mmHg, nhiệt độ 37,4 độ C, nhịp thở 52 lần/phút, SpO2 94% (đang thở oxy). Cân nặng 10 kg. Gan 4 cm dưới sườn.
+Y lệnh: dobutamine 5 µg/kg/phút. Điều dưỡng đã pha 30 mg trong đủ 50 mL dextrose 5%.
+? Tốc độ bơm tiêm điện phù hợp nhất là bao nhiêu?
 + 5 mL/giờ :: Pha cân nặng × 3 mg trong 50 mL thì 1 mL/giờ = 1 µg/kg/phút.
 - 0,5 mL/giờ :: Chỉ được 0,5 µg/kg/phút.
 - 15 mL/giờ :: Gấp 3 lần liều.
 - 50 mL/giờ :: Gấp 10 lần liều.
 ! Nhân 3: số mL/giờ bằng số µg/kg/phút.
-?E5.3T
-Dấu hiệu nào xuất hiện muộn nhất trong sốc giảm thể tích ở trẻ em?
+?E5.3 BS
+Trẻ gái, 3 tuổi, nằm theo dõi tiêu chảy mất nước, điều dưỡng được dặn những dấu hiệu nào phải báo ngay và dấu nào là "đã quá trễ".
+Bệnh sử: Tiêu lỏng 12 lần từ hôm qua, ói 5 lần, tiểu ít dần.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 148 lần/phút, huyết áp 94/60 mmHg, nhiệt độ 37,5 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Tay chân mát, mắt trũng, đổ đầy mao mạch 3 giây.
+? Dấu hiệu xuất hiện muộn nhất nếu trẻ tiếp tục mất dịch phù hợp nhất là gì?
 + Tụt huyết áp :: Trẻ co mạch và tăng nhịp tim để giữ huyết áp rất lâu.
 - Mạch nhanh :: Xuất hiện sớm nhất.
 - Tay chân lạnh :: Sớm, do co mạch ngoại biên.
 - Tiểu ít dần :: Có từ giai đoạn còn bù.
 ! Huyết áp tụt là hồi chuông cuối.
-?E6.4
-Bé 7 tuổi té xe, bụng chướng đau, da tái, mạch 150, HA 70/40, Hct 21%. FAST có dịch ổ bụng. Đã truyền 40 mL/kg Ringer lactate, HA lên rồi lại tụt. Việc cần làm?
+?E6.4 CT 112
+Trẻ nam, 7 tuổi, nhập khoa Cấp cứu sau té xe.
+Bệnh sử: Đau bụng. Đã truyền 40 mL/kg Ringer lactate, huyết áp lên rồi lại tụt.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, da tái, mạch 150 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 36,4 độ C, nhịp thở 30 lần/phút, SpO2 96% (khí trời). Bụng chướng, đau.
+Xét nghiệm cận lâm sàng:
+Hct 21%.
+FAST: dịch ổ bụng.
+? Việc cần làm phù hợp nhất là gì?
 + Truyền máu và gọi ngoại khoa cầm máu :: Đang chảy máu, đáp ứng thoáng qua.
 - Truyền thêm 40 mL/kg dung dịch tinh thể nữa :: Làm loãng máu, hạ thân nhiệt.
 - Noradrenalin liều cao thay cho máu :: Không bù được thể tích máu.
 - Chụp CT rồi mới quyết định truyền máu :: Chậm trễ ở trẻ đang sốc.
 ! Mất máu thì trả máu.
-?E1.5
-Bé 9 tuổi viêm cơ ức đòn chũm đang tiêm ceftriaxone thì ngứa, nổi mề đay, khò khè, HA 60/30, mạch 170. Điều dưỡng đã có dịch truyền sẵn. Thứ tự đúng?
+?E1.5 PH
+Trẻ nam, 9 tuổi, đang tiêm ceftriaxone thì ngứa, nổi mề đay.
+Bệnh sử: Tiêm được 3 phút thì khò khè, choáng. Đã có dịch truyền sẵn.
+Tiền sử: Viêm cơ ức đòn chũm ngày 2. Chưa từng dị ứng.
+Khám: Lừ đừ, mạch 170 lần/phút, huyết áp 60/30 mmHg, nhiệt độ 37,8 độ C, nhịp thở 36 lần/phút, SpO2 91% (khí trời). Mề đay toàn thân, phổi ran rít.
+? Thứ tự xử trí phù hợp nhất là gì?
 + Ngưng thuốc, adrenalin tiêm bắp, rồi truyền dịch :: Adrenalin là thuốc cứu mạng, cho trước tiên.
 - Truyền 60 mL/kg dịch rồi mới xét adrenalin :: Để chậm adrenalin làm tăng tử vong.
 - Hydrocortisone trước, 15 phút sau adrenalin :: Corticoid tác dụng chậm nhiều giờ.
@@ -291,57 +380,102 @@ Bé 9 tuổi viêm cơ ức đòn chũm đang tiêm ceftriaxone thì ngứa, n�
 - Dẫn lưu ổ nhiễm trùng.
 !! Bẫy thi: tiêu chuẩn mới **không còn dùng SIRS** để định nghĩa sepsis ở trẻ em.
 == Q
-?P3
-Bé 3 tuổi nghi viêm phổi, đang thở máy, PaO₂/FiO₂ 180 (2 điểm hô hấp), lactate 6 mmol/L, huyết áp bình thường, tiểu cầu 210.000, Glasgow 14. Theo Phoenix, xếp loại nào đúng?
+?P3 CD
+Trẻ gái, 3 tuổi, đang thở máy vì viêm phổi.
+Bệnh sử: Sốt, ho 3 ngày, thở máy từ tối qua.
+Tiền sử: Khỏe mạnh.
+Khám: Glasgow 14 khi giảm an thần, mạch 146 lần/phút, huyết áp 92/58 mmHg, nhiệt độ 39 độ C. Ran nổ hai phổi.
+Xét nghiệm cận lâm sàng:
+PaO₂/FiO₂ 180 (2 điểm hô hấp); lactate 6 mmol/L; tiểu cầu 210.000/mm3.
+? Theo Phoenix, cách xếp loại phù hợp nhất là gì?
 + Sốc nhiễm khuẩn :: Tổng ≥ 2 điểm và có 1 điểm tim mạch do lactate ≥ 5.
 - Nhiễm khuẩn huyết chưa có sốc :: Lactate ≥ 5 đã cho điểm tim mạch.
 - Chỉ là đáp ứng viêm toàn thân :: Đã có suy cơ quan.
 - Viêm phổi không biến chứng :: Có tổn thương hô hấp và tuần hoàn.
 ! Lactate từ 5 là một điểm tim mạch.
-?P4
-Bé 2 tuổi sốt 39,8 °C 10 giờ, li bì, tử ban lan nhanh ở chân, mạch 180, HA 70/35, chi lạnh. Vừa lấy được ven. Việc cần làm trong giờ đầu?
+?P4 CT
+Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì sốt 10 giờ và nổi tử ban.
+Bệnh sử: Tử ban lan nhanh ở chân, li bì. Vừa lấy được đường tĩnh mạch.
+Tiền sử: Khỏe mạnh.
+Khám: Li bì, mạch 180 lần/phút, huyết áp 70/35 mmHg, nhiệt độ 39,8 độ C, nhịp thở 44 lần/phút, SpO2 94% (khí trời). Chi lạnh, tử ban hoại tử hai chân.
+? Việc cần làm trong giờ đầu phù hợp nhất là gì?
 + Cấy máu, ceftriaxone ngay và truyền dịch 20 mL/kg :: Nghi não mô cầu: kháng sinh và dịch cùng lúc.
 - Chọc dò tủy sống trước rồi mới cho kháng sinh :: Đang sốc: chống chỉ định, làm chậm kháng sinh.
 - Truyền dịch đủ 3 giờ rồi đánh giá kháng sinh :: Mất giờ vàng.
 - Truyền tiểu cầu và chờ kết quả đông máu :: Chưa điều trị nguyên nhân.
 ! Tử ban lan: kháng sinh đi trước chẩn đoán.
-?P5
-Bé 5 tuổi 18 kg sốc nhiễm khuẩn, đã nhận 60 mL/kg, adrenalin 0,4 và noradrenalin 0,5 µg/kg/phút, vẫn HA 68/30, chi lạnh, đường huyết 52 mg/dL. Bước hợp lý tiếp theo?
+?P5 TH
+Trẻ nam, 5 tuổi, đang điều trị sốc nhiễm khuẩn ở khoa Hồi sức.
+Bệnh sử: Đã nhận 60 mL/kg, adrenalin 0,4 và noradrenalin 0,5 µg/kg/phút, vẫn tụt huyết áp.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 168 lần/phút, huyết áp 68/30 mmHg, nhiệt độ 39 độ C, nhịp thở 34 lần/phút, SpO2 95% (khí trời). Cân nặng 18 kg. Chi lạnh.
+Xét nghiệm cận lâm sàng:
+Đường huyết 52 mg/dL; lactate 7 mmol/L.
+? Bước tiếp theo phù hợp nhất là gì?
 + Hydrocortisone 2 mg/kg và glucose tĩnh mạch :: Kháng catecholamine kèm hạ đường huyết: nghi suy thượng thận.
 - Tăng dịch tinh thể thêm 60 mL/kg trong một giờ :: Đã đủ dịch, nguy cơ phù phổi.
 - Đổi kháng sinh rồi đánh giá lại ngày mai :: Không giải quyết sốc hiện tại.
 - Ngưng adrenalin vì làm tăng đường huyết :: Đường huyết đang thấp và còn sốc.
 ! Vận mạch cao mà còn tụt: thêm hydrocortisone.
-?P4
-Bé 7 tháng viêm phúc mạc, chi lạnh nổi bông, đổ đầy mao mạch 5 giây, mạch yếu, HA 58/40 sau 50 mL/kg dịch. Chưa có đường trung tâm. Chọn lựa đúng?
+?P4 TH
+Trẻ nam, 7 tháng tuổi, nhập khoa Hồi sức vì viêm phúc mạc.
+Bệnh sử: Đã truyền 50 mL/kg dịch. Chưa có đường trung tâm.
+Tiền sử: Lồng ruột mổ muộn.
+Khám: Lừ đừ, mạch 186 lần/phút, huyết áp 58/40 mmHg, nhiệt độ 38,8 độ C, nhịp thở 52 lần/phút, SpO2 93% (khí trời). Chi lạnh nổi bông, mạch yếu, đổ đầy mao mạch 5 giây.
+Xét nghiệm cận lâm sàng:
+Lactate 6,2 mmol/L.
+? Lựa chọn phù hợp nhất là gì?
 + Adrenalin truyền tạm qua ven ngoại biên :: Sốc lạnh; không trì hoãn vận mạch vì chưa có đường trung tâm.
 - Chờ đặt xong đường trung tâm rồi mới cho :: Trễ làm tăng tử vong.
 - Noradrenalin liều cao vì huyết áp thấp :: Sốc lạnh đã co mạch, cần tăng co bóp.
 - Milrinone đơn độc khi huyết áp đang tụt :: Giãn mạch, tụt thêm.
 ! Vận mạch sớm, đường nào cũng được.
-?P5
-Bé 9 tuổi sốc nhiễm khuẩn sau 6 giờ: HA đạt, chi ấm, tiểu 1 mL/kg/giờ, lactate 6 → 1,6, còn sốt 39 °C. Siêu âm: áp xe cơ thắt lưng 6 cm. Ưu tiên bây giờ?
+?P5 CT
+Trẻ gái, 9 tuổi, đang điều trị sốc nhiễm khuẩn giờ thứ 6.
+Bệnh sử: Huyết áp đã đạt, tiểu 1 mL/kg/giờ, còn sốt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mệt, mạch 112 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 39 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Chi ấm, đau khi duỗi háng phải.
+Xét nghiệm cận lâm sàng:
+Lactate 6 xuống 1,6 mmol/L.
+Siêu âm: áp-xe cơ thắt lưng 6 cm.
+? Việc cần ưu tiên bây giờ phù hợp nhất là gì?
 + Dẫn lưu ổ áp xe sớm, tiếp tục kháng sinh :: Đã ra sốc, phải kiểm soát nguồn.
 - Tăng liều vận mạch vì bệnh nhi còn sốt cao :: Tưới máu đã đủ.
 - Đổi kháng sinh, chờ hết sốt mới dẫn lưu :: Thuốc khó vào ổ mủ lớn.
 - Ngưng kháng sinh vì lactate đã về bình thường :: Nhiễm trùng còn nguyên.
 ! Hết sốc chưa phải hết ổ.
-?E2.3T
-Thời điểm cho kháng sinh ở trẻ sốc nhiễm khuẩn?
+?E2.3 TH
+Trẻ nam, 4 tuổi, vừa vào khoa Cấp cứu vì sốt cao và lừ đừ, bác sĩ trực định chờ kết quả cấy rồi mới cho kháng sinh.
+Bệnh sử: Sốt 1 ngày, tiểu ít. Đã lấy cấy máu lúc 14 giờ 10 phút.
+Tiền sử: Khỏe mạnh, chưa dùng kháng sinh.
+Khám: Lừ đừ, mạch 172 lần/phút, huyết áp 78/40 mmHg, nhiệt độ 39,6 độ C, nhịp thở 40 lần/phút, SpO2 94% (khí trời). Chi lạnh, đổ đầy mao mạch 4 giây.
+Xét nghiệm cận lâm sàng:
+Lactate 5,1 mmol/L; bạch cầu 24.000/mm3.
+? Thời điểm cho kháng sinh phù hợp nhất là khi nào?
 + Trong giờ đầu tiên :: Mỗi giờ trễ làm tăng tử vong.
 - Sau khi có kết quả cấy máu :: Mất 24–72 giờ.
 - Sau khi huyết áp ổn định :: Phải song song với hồi sức.
 - Trong vòng 6–12 giờ đầu :: Quá trễ với sốc.
 ! Kháng sinh nằm trong giờ vàng.
-?E3.4
-Bé 4 tuổi nghi nhiễm khuẩn huyết. Vừa truyền xong lần hai 20 mL/kg, thấy ran ẩm đáy phổi, gan từ 1 cm thành 4 cm, HA 72/40, chi lạnh. Xử trí đúng?
+?E3.4 TH
+Trẻ gái, 4 tuổi, đang được hồi sức vì nghi nhiễm khuẩn huyết.
+Bệnh sử: Vừa truyền xong lần hai 20 mL/kg.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 174 lần/phút, huyết áp 72/40 mmHg, nhiệt độ 39,2 độ C, nhịp thở 50 lần/phút, SpO2 91% (khí trời). Chi lạnh, ran ẩm đáy phổi mới xuất hiện, gan từ 1 cm thành 4 cm dưới sườn.
+? Xử trí phù hợp nhất là gì?
 + Ngưng bolus, bắt đầu adrenalin, xét thở áp lực dương :: Dấu quá tải: chuyển sang vận mạch.
 - Truyền nhanh lần ba vì chưa đủ 60 mL/kg :: Con số không quan trọng bằng dấu quá tải.
 - Furosemide liều cao rồi truyền dịch tiếp :: Đang tụt huyết áp, lợi tiểu làm sốc nặng.
 - Theo dõi thêm một giờ xem gan nhỏ lại :: Trẻ vẫn đang sốc.
 ! Sau mỗi bolus: nghe phổi, sờ gan.
-?E4.5
-Bé 6 tuổi lupus đang uống prednisone 8 tháng, tự ngưng thuốc 5 ngày, nay sốt, ói, HA 65/30 sau 60 mL/kg dịch, Na 124, K 6,1, đường huyết 48. Điều chỉnh nào cứu mạng nhất?
+?E4.5 TH 100
+Trẻ gái, 6 tuổi, nhập khoa Cấp cứu vì sốt, ói, tụt huyết áp.
+Bệnh sử: Tự ngưng thuốc 5 ngày. Đã truyền 60 mL/kg dịch.
+Tiền sử: Lupus đang uống prednisone 8 tháng.
+Khám: Lơ mơ, mạch 164 lần/phút, huyết áp 65/30 mmHg, nhiệt độ 38,8 độ C, nhịp thở 34 lần/phút, SpO2 95% (khí trời). Mặt tròn, chi mát.
+Xét nghiệm cận lâm sàng:
+Na 124 mmol/L; K 6,1 mmol/L; đường huyết 48 mg/dL.
+? Cách điều chỉnh cứu mạng, phù hợp nhất là gì?
 + Hydrocortisone tĩnh mạch liều sốc ngay :: Suy thượng thận cấp do ngưng corticoid đột ngột.
 - Insulin và glucose để hạ kali trước tiên :: Đường đang thấp; gốc là thiếu cortisol.
 - NaCl 3% truyền nhanh vì natri 124 :: Chưa có co giật; natri sẽ lên khi có corticoid.
@@ -406,64 +540,100 @@ Bé 6 tuổi lupus đang uống prednisone 8 tháng, tự ngưng thuốc 5 ngày
 - Dặn tránh dị nguyên, thẻ dị ứng.
 !! Bẫy thi: "tiêm corticoid trước" luôn là đáp án sai.
 == Q
-?P3
-Bé 12 kg ăn tôm 20 phút, nổi mề đay toàn thân, ói 3 lần, khò khè. Liều adrenalin 1 mg/mL tiêm bắp?
+?P3 TH
+Trẻ gái, 2 tuổi, nhập khoa Cấp cứu vì nổi mề đay và khò khè.
+Bệnh sử: Ăn tôm 20 phút trước, nổi mề đay toàn thân, ói 3 lần.
+Tiền sử: Chưa từng dị ứng.
+Khám: Tỉnh, quấy, mạch 148 lần/phút, huyết áp 88/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 93% (khí trời). Cân nặng 12 kg. Phổi ran rít.
+? Thể tích adrenalin 1 mg/mL tiêm bắp phù hợp nhất là bao nhiêu?
 + 0,12 mL :: 0,01 mL/kg × 12 kg.
 - 1,2 mL :: Gấp 10 lần, là thể tích của loại 1/10.000 tiêm mạch.
 - 0,5 mL :: Liều tối đa của trẻ từ 30 kg và người lớn.
 - 0,012 mL :: Thiếu 10 lần.
 ! Một phần trăm mL cho mỗi kg.
-?P4
-Bé 6 tuổi uống amoxicillin 15 phút thì chỉ nổi vài mảng mề đay ở bụng, ngứa. Không ho, không ói, HA 100/60, SpO₂ 99%. Xử trí?
+?P4 PH
+Trẻ nam, 6 tuổi, đến khám vì nổi mề đay sau uống amoxicillin 15 phút.
+Bệnh sử: Chỉ nổi vài mảng ở bụng, ngứa. Không ho, không ói.
+Tiền sử: Chưa từng dị ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Vài mảng mề đay ở bụng, môi lưỡi không phù, phổi trong.
+? Xử trí phù hợp nhất là gì?
 + Ngưng thuốc, kháng histamin uống, theo dõi sát :: Độ I: chỉ da niêm.
 - Adrenalin tiêm bắp hai lần cách 5 phút :: Chỉ định từ độ II.
 - Cho uống tiếp vì mề đay là phản ứng nhẹ :: Có thể nặng lên ở liều sau.
 - Cho về ngay, tự theo dõi ở nhà :: Độ I có thể chuyển nặng nhanh.
 ! Chỉ có da: độ I, chưa tiêm nhưng phải canh.
-?P5
-Bé 9 tuổi 25 kg, ong đốt, HA 60/30, thở rít. Đã tiêm bắp adrenalin 0,25 mg hai lần cách 5 phút và truyền 20 mL/kg, vẫn HA 65/35. Bước kế?
+?P5 TH
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì ong đốt.
+Bệnh sử: Đã tiêm bắp adrenalin 0,25 mg hai lần cách 5 phút và truyền 20 mL/kg.
+Tiền sử: Không bệnh nền.
+Khám: Lừ đừ, mạch 156 lần/phút, huyết áp 65/35 mmHg, nhiệt độ 36,6 độ C, nhịp thở 34 lần/phút, SpO2 91% (khí trời), huyết áp lúc vào 60/30 mmHg. Cân nặng 25 kg. Thở rít, mề đay toàn thân.
+? Bước kế tiếp phù hợp nhất là gì?
 + Adrenalin truyền tĩnh mạch liên tục có monitor :: Sau hai lần tiêm bắp chưa khá và đã có đường truyền.
 - Methylprednisolone rồi chờ 30 phút :: Corticoid không cứu tụt huyết áp cấp.
 - Diphenhydramine tĩnh mạch liều gấp đôi :: Kháng histamin gây ngủ, tụt huyết áp thêm.
 - Noradrenalin tiêm dưới da mỗi 5 phút :: Sai thuốc và sai đường.
 ! Hai mũi bắp không xong: lên đường truyền.
-?P4
-Bé 11 tuổi hen, phản vệ do đậu phộng, sau một mũi adrenalin và khí dung thì khỏe hẳn sau 1 giờ. Mẹ xin về vì nhà xa 40 km. Tư vấn đúng?
+?P4 PH
+Trẻ gái, 11 tuổi, nằm ở khoa Cấp cứu sau phản vệ do đậu phộng, mẹ xin về vì nhà xa 40 km.
+Bệnh sử: Sau một mũi adrenalin và khí dung thì khỏe hẳn sau 1 giờ.
+Tiền sử: Hen.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Phổi trong, hết mề đay.
+? Tư vấn phù hợp nhất là gì?
 + Ở lại theo dõi ít nhất 24 giờ :: Có hen, nhà xa: nguy cơ phản vệ hai pha.
 - Về được vì đã hết triệu chứng :: Pha hai có thể đến nhiều giờ sau.
 - Về và uống corticoid ba ngày cho chắc :: Corticoid không ngừa được chắc chắn pha hai.
 - Ở lại một giờ nữa rồi về :: Quá ngắn với trẻ có nguy cơ.
 ! Khỏe lại chưa phải là hết.
-?P5
-Bé 14 tuổi 45 kg uống propranolol phòng migraine, ăn hải sản rồi phù môi, thở rít, HA 70/40, mạch 72. Ba mũi adrenalin 0,45 mg không khá, đã bù dịch. Thuốc nên thêm?
+?P5 TH
+Trẻ nam, 14 tuổi, nhập khoa Cấp cứu vì phù môi, thở rít sau ăn hải sản.
+Bệnh sử: Ba mũi adrenalin 0,45 mg không khá, đã bù dịch.
+Tiền sử: Đau nửa đầu, uống propranolol dự phòng mỗi ngày.
+Khám: Lừ đừ, mạch 72 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 36,6 độ C, nhịp thở 32 lần/phút, SpO2 90% (khí trời). Cân nặng 45 kg. Phù môi, thở rít.
+? Thuốc nên thêm phù hợp nhất là gì?
 + Glucagon tĩnh mạch chậm :: Chẹn beta làm trơ adrenalin; glucagon đi đường khác.
 - Atropin tĩnh mạch liều cao :: Không giải quyết co thắt và giãn mạch.
 - Tăng gấp ba liều propranolol :: Làm nặng thêm.
 - Salbutamol uống mỗi 4 giờ :: Tác dụng chậm, cũng bị chẹn beta.
 ! Adrenalin trơ, mạch không nhanh: hỏi chẹn beta.
-?E1.3T
-Vị trí và đường tiêm adrenalin đầu tay trong phản vệ?
+?E1.3 TH
+Trẻ nam, 7 tuổi, nổi mề đay, khàn tiếng và khò khè 10 phút sau khi ăn cua ở căn tin, nhân viên y tế trường mở hộp chống sốc.
+Bệnh sử: Triệu chứng nặng lên nhanh. Hộp có adrenalin 1 mg/mL, bơm tiêm 1 mL.
+Tiền sử: Từng ngứa khi ăn cua.
+Khám: Hốt hoảng, mạch 138 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 93% (khí trời). Cân nặng 22 kg. Mề đay toàn thân, ran rít.
+? Vị trí và đường tiêm adrenalin phù hợp nhất là gì?
 + Tiêm bắp mặt trước ngoài đùi :: Hấp thu nhanh và đều nhất.
 - Tiêm dưới da vùng cánh tay :: Hấp thu chậm do co mạch.
 - Tiêm bắp cơ mông lớn :: Lớp mỡ dày, hấp thu thất thường.
 - Tiêm mạch nhanh nguyên ống :: Dễ loạn nhịp, tăng huyết áp.
 ! Đùi, giữa, mặt ngoài.
-?E2.4
-Bé 5 tuổi bò sữa hôm qua vẫn uống. Hôm nay tiêm cefotaxime 3 phút thì tím, HA 50/20, không có mề đay hay phù môi. Nhận định đúng?
+?E2.4 CD
+Trẻ nam, 5 tuổi, đột ngột tím sau tiêm cefotaxime 3 phút.
+Bệnh sử: Hôm qua vẫn uống sữa bò. Không có mề đay hay phù môi.
+Tiền sử: Viêm phổi ngày 1. Không bệnh tim.
+Khám: Li bì, mạch 158 lần/phút, huyết áp 50/20 mmHg, nhiệt độ 37,6 độ C, nhịp thở 36 lần/phút, SpO2 86% (khí trời). Da tái lạnh, phổi ran rít nhẹ.
+? Nhận định phù hợp nhất là gì?
 + Vẫn là phản vệ, tiêm bắp adrenalin ngay :: Khoảng 10% không có biểu hiện da.
 - Không phải phản vệ vì da bình thường :: Da bình thường không loại trừ.
 - Cơn khóc tím, trấn an và theo dõi :: Có tụt huyết áp sau thuốc.
 - Sốc nhiễm khuẩn, đổi kháng sinh khác :: Khởi phát 3 phút sau tiêm.
 ! Vừa tiêm xong mà tụt huyết áp: cứ tiêm adrenalin.
-?E3.4
-Bé 8 tuổi 28 kg, sau ăn mực: mề đay, đau quặn bụng, ói liên tục, HA 95/60, SpO₂ 98%. Bác sĩ định cho loratadine và về. Ý kiến đúng?
+?E3.4 CD
+Trẻ nam, 8 tuổi, nhập khoa Cấp cứu vì đau bụng sau ăn mực, bác sĩ định cho loratadine và về.
+Bệnh sử: Nổi mề đay, đau quặn bụng, ói liên tục.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, mệt, mạch 118 lần/phút, huyết áp 95/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Cân nặng 28 kg. Mề đay toàn thân, bụng mềm.
+? Ý kiến phù hợp nhất là gì?
 + Độ II, tiêm bắp 0,28 mg adrenalin và theo dõi 24 giờ :: Da và tiêu hóa là hai cơ quan.
 - Độ I, loratadine và corticoid uống là đủ :: Không chỉ có da.
 - Ngộ độc thức ăn, bù nước và cho về :: Mề đay xuất hiện nhanh sau ăn.
 - Độ III, đặt nội khí quản ngay :: Chưa suy hô hấp, chưa tụt huyết áp.
 ! Đếm cơ quan, đừng đợi tụt huyết áp.
-?E4.5
-Bé 10 tuổi phản vệ tại trường, y tế tiêm adrenalin và em đỡ nhiều. Em ngồi bật dậy đi lại xe cấp cứu, lập tức ngất, mất mạch. Lỗi nào trực tiếp nhất?
+?E4.5 AT
+Trẻ gái, 10 tuổi, mất mạch ngay sau khi tự đi bộ lại xe cấp cứu.
+Bệnh sử: Phản vệ tại trường, y tế tiêm adrenalin và trẻ đỡ nhiều. Trẻ ngồi bật dậy đi lại xe, lập tức ngất.
+Tiền sử: Dị ứng đậu phộng.
+Khám: Hôn mê, không có mạch bẹn. Đang được ấn tim.
+? Lỗi trực tiếp phù hợp nhất dẫn đến diễn biến này là gì?
 + Cho đứng lên khi tuần hoàn chưa ổn :: Máu dồn xuống chân, tim rỗng đột ngột.
 - Tiêm adrenalin quá sớm khi chưa có bác sĩ :: Tiêm sớm là đúng.
 - Không cho corticoid ngay sau adrenalin :: Corticoid không ngăn được việc này.
@@ -520,57 +690,98 @@ Bé 10 tuổi phản vệ tại trường, y tế tiêm adrenalin và em đỡ n
 - Trẻ < 2 tháng tái, hôn mê, thóp phồng: xuất huyết não do thiếu vitamin K.
 !! Bẫy thi: hoãn chọc dò tủy sống nhưng **vẫn cho kháng sinh ngay**.
 == Q
-?P3
-Bé 2 tuổi: mở mắt khi đau, rên khi đau, co tay lại khi bị véo. Điểm Glasgow?
+?P3 BS
+Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì li bì sau té.
+Bệnh sử: Té từ võng 2 giờ trước, ói 2 lần.
+Tiền sử: Khỏe mạnh.
+Khám: Mạch 124 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 37 độ C, nhịp thở 26 lần/phút, SpO2 97% (khí trời). Mở mắt khi đau, rên khi đau, co tay lại khi bị véo.
+? Điểm Glasgow phù hợp nhất là bao nhiêu?
 + 8 :: Mắt 2, lời 2, vận động 4 (rút chi khi đau).
 - 6 :: Thấp hơn thực tế.
 - 10 :: Cần lời hoặc vận động tốt hơn.
 - 12 :: Trẻ này không mở mắt khi gọi.
 ! Mắt 2 – lời 2 – vận động 4.
-?P4
-Bé 40 ngày bú mẹ hoàn toàn, sinh tại nhà. Hôm nay bỏ bú, da xanh, co giật, thóp phồng, không sốt. Hb 6 g/dL, PT kéo dài, tiểu cầu bình thường. Chẩn đoán nghĩ nhiều nhất?
+?P4 CD
+Trẻ nam, 40 ngày tuổi, nhập khoa Cấp cứu vì bỏ bú và co giật.
+Bệnh sử: Hôm nay bỏ bú, da xanh, co giật. Không sốt.
+Tiền sử: Sinh tại nhà, bú mẹ hoàn toàn.
+Khám: Li bì, mạch 168 lần/phút, huyết áp 78/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 48 lần/phút, SpO2 95% (khí trời). Thóp phồng, da xanh.
+Xét nghiệm cận lâm sàng:
+Hb 6 g/dL; PT kéo dài; tiểu cầu bình thường.
+? Chẩn đoán phù hợp nhất là gì?
 + Xuất huyết não do thiếu vitamin K :: Bú mẹ, không tiêm vitamin K, PT dài, tiểu cầu đủ.
 - Viêm màng não mủ sơ sinh muộn :: Không giải thích thiếu máu và PT dài.
 - Giảm tiểu cầu miễn dịch :: Tiểu cầu bình thường.
 - Động kinh nguyên phát :: Có thóp phồng và thiếu máu cấp.
 ! Xanh, giật, thóp phồng ở trẻ 1–2 tháng: nghĩ vitamin K.
-?P5
-Bé 5 tuổi viêm não ngày 3, Glasgow 6, đồng tử phải 5 mm mất phản xạ, trái 2 mm, mạch 58, HA 150/90, thở không đều. Thứ tự xử trí đúng?
+?P5 PH
+Trẻ nam, 5 tuổi, đang nằm viện vì viêm não ngày 3, tri giác xấu đi.
+Bệnh sử: Sốt, co giật hôm qua. Từ 30 phút nay gọi không đáp ứng.
+Tiền sử: Khỏe mạnh.
+Khám: Glasgow 6, mạch 58 lần/phút, huyết áp 150/90 mmHg, nhiệt độ 38,4 độ C, nhịp thở 14 lần/phút, SpO2 93% (khí trời), thở không đều. Đồng tử phải 5 mm mất phản xạ, trái 2 mm.
+? Thứ tự xử trí phù hợp nhất là gì?
 + Đặt ống thở, đầu cao 30°, thuốc thẩm thấu, rồi CT :: Đang tụt não: hạ áp lực trước.
 - Chọc dò tủy sống ngay để tìm tác nhân gây bệnh :: Có thể làm tụt não nặng hơn.
 - Đi chụp CT trước, về rồi mới xử trí đường thở :: Trẻ có thể ngừng thở trên đường đi.
 - Hạ huyết áp nhanh bằng nicardipine tĩnh mạch :: Huyết áp cao là để giữ máu lên não.
 ! Cushing và đồng tử lệch: hạ áp lực sọ ngay.
-?P4
-Bé 3 tuổi vào viện hôn mê, thở 10 lần/phút, đồng tử co như đầu kim, SpO₂ 84%. Ở nhà có bà ngoại ung thư dùng thuốc giảm đau. Sau khi bóp bóng, thuốc nào nên cho?
+?P4 TH
+Trẻ gái, 3 tuổi, nhập khoa Cấp cứu vì hôn mê.
+Bệnh sử: Người nhà thấy ngủ mê gọi không dậy.
+Tiền sử: Bà ngoại ở cùng nhà bị ung thư, dùng thuốc giảm đau.
+Khám: Hôn mê, mạch 92 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,4 độ C, nhịp thở 10 lần/phút, SpO2 84% (khí trời). Đồng tử co như đầu kim, phổi trong.
+Diễn tiến: Đã được bóp bóng qua mặt nạ, SpO2 lên 97%.
+Xét nghiệm cận lâm sàng:
+Đường huyết mao mạch 96 mg/dL.
+? Thuốc nên cho phù hợp nhất là gì?
 + Naloxone :: Đồng tử kim, thở chậm: ngộ độc opioid.
 - Atropin :: Dùng cho phospho hữu cơ có tăng tiết.
 - Flumazenil :: Dùng cho benzodiazepine, đồng tử không co kim.
 - Mannitol :: Không có dấu tăng áp lực nội sọ.
 ! Kim – chậm – mê: naloxone.
-?P5
-Bé 6 tuổi sốt 2 ngày, đau đầu, ói, cổ gượng, Glasgow 9, yếu nửa người trái. Kế hoạch đúng nhất?
+?P5 PH
+Trẻ nam, 6 tuổi, nhập khoa Cấp cứu vì đau đầu và ói.
+Bệnh sử: Sốt 2 ngày, đau đầu, ói. Lơ mơ từ sáng.
+Tiền sử: Viêm tai giữa tuần trước.
+Khám: Glasgow 9, mạch 112 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 39,4 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Cổ gượng, yếu nửa người trái.
+? Kế hoạch phù hợp nhất là gì?
 + Cấy máu, ceftriaxone ngay, CT sọ, hoãn chọc dò :: Dấu khu trú: chưa chọc dò, nhưng không chờ kháng sinh.
 - Chọc dò tủy sống trước rồi mới cho kháng sinh :: Nguy cơ tụt não.
 - CT sọ, chọc dò, có kết quả rồi mới kháng sinh :: Trễ nhiều giờ.
 - Chờ MRI vào sáng mai rồi điều trị :: Viêm màng não mủ là cấp cứu.
 ! Hoãn kim, không hoãn thuốc.
-?E5.3T
-Xét nghiệm nào phải làm ngay tại giường ở mọi trẻ hôn mê?
+?E5.3 CL
+Trẻ gái, 4 tuổi, nhập khoa Cấp cứu vì hôn mê, chưa rõ nguyên nhân.
+Bệnh sử: Sáng gọi không dậy. Tối qua ăn ít, không sốt, không té.
+Tiền sử: Khỏe mạnh, không dùng thuốc.
+Khám: Glasgow 8, mạch 118 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 36,3 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Cổ mềm, đồng tử 3 mm đều, còn phản xạ.
+? Xét nghiệm phải làm ngay tại giường phù hợp nhất là gì?
 + Đường huyết mao mạch :: Hạ đường huyết hay gặp, chữa ngay được.
 - Điện não đồ :: Làm sau khi ổn định.
 - Amoniac máu :: Chọn lọc khi nghi bệnh chuyển hóa.
 - Chọc dò tủy sống :: Có nhiều chống chỉ định, làm sau.
 ! Một giọt máu ngón tay có thể cứu não.
-?E6.4
-Bé 9 tuổi mổ não, đang hôn mê, HA 80/40, Na 131. Xuất hiện dấu tăng áp lực nội sọ. Thuốc thẩm thấu phù hợp hơn?
+?E6.4 TH
+Trẻ nam, 9 tuổi, đang hôn mê sau mổ não, xuất hiện dấu tăng áp lực nội sọ.
+Bệnh sử: Hậu phẫu ngày 1, mất dịch nhiều trong mổ.
+Tiền sử: U hố sau.
+Khám: Glasgow 7, mạch 62 lần/phút, huyết áp 80/40 mmHg, nhiệt độ 37,2 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Đồng tử phải 4 mm, phản xạ chậm.
+Xét nghiệm cận lâm sàng:
+Na 131 mmol/L; Hb 10,2 g/dL.
+? Thuốc thẩm thấu phù hợp nhất là gì?
 + NaCl 3% 3–4 mL/kg :: Hạ áp lực sọ mà không làm tụt huyết áp, lại nâng natri.
 - Mannitol 20% 1 g/kg :: Lợi tiểu mạnh, tụt huyết áp thêm.
 - Dextrose 5% truyền nhanh :: Dịch nhược trương làm phù não.
 - Furosemide liều cao :: Giảm thể tích, tụt huyết áp.
 ! Huyết áp thấp: chọn muối, đừng chọn mannitol.
-?E1.5
-Bé 4 tuổi ngủ li bì từ sáng, tối qua người lớn trong nhà có tiệc rượu. Glasgow 9, thở có mùi rượu, 35,6 °C, đường huyết 32 mg/dL. Xử trí đầu tiên?
+?E1.5 CT 98
+Trẻ nam, 4 tuổi, nhập khoa Cấp cứu vì ngủ li bì từ sáng.
+Bệnh sử: Tối qua người lớn trong nhà có tiệc rượu.
+Tiền sử: Khỏe mạnh.
+Khám: Glasgow 9, mạch 112 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 35,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Hơi thở có mùi rượu.
+Xét nghiệm cận lâm sàng:
+Đường huyết 32 mg/dL.
+? Xử trí đầu tiên phù hợp nhất là gì?
 + Dextrose tĩnh mạch rồi truyền glucose duy trì :: Rượu ức chế tân tạo đường ở trẻ nhỏ.
 - Rửa dạ dày bằng nước ấm rồi than hoạt :: Rượu hấp thu nhanh; trẻ mê dễ hít sặc.
 - Naloxone lặp lại mỗi 5 phút :: Không có dấu opioid.
@@ -623,64 +834,119 @@ Bé 4 tuổi ngủ li bì từ sáng, tối qua người lớn trong nhà có ti
 - Dịch duy trì: đẳng trương.
 !! Bẫy thi: calci **không làm giảm** kali máu, chỉ giữ nhịp tim.
 == Q
-?P3
-Bé 10 kg viêm màng não co giật, Na 116 mmol/L, đường huyết bình thường. Dịch cho ngay?
+?P3 TH
+Trẻ nam, 11 tháng tuổi, đang co giật ở khoa Cấp cứu.
+Bệnh sử: Sốt 3 ngày, co giật toàn thân 5 phút chưa ngưng.
+Tiền sử: Viêm màng não đang điều trị.
+Khám: Đang giật, mạch 164 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 38,6 độ C, nhịp thở 40 lần/phút, SpO2 93% (khí trời). Cân nặng 10 kg. Thóp phồng, không phù.
+Xét nghiệm cận lâm sàng:
+Na 116 mmol/L; đường huyết bình thường.
+? Dịch cần cho ngay phù hợp nhất là gì?
 + NaCl 3% 25 mL trong 20–30 phút :: 2–3 mL/kg khi hạ natri có co giật.
 - NaCl 0,9% 200 mL trong 15 phút :: Không đủ đậm, lại dễ nặng thêm do SIADH.
 - Dextrose 5% 100 mL trong một giờ :: Làm natri thấp hơn.
 - Furosemide 10 mg rồi chờ lợi tiểu :: Không nâng natri kịp.
 ! Giật vì natri thấp: muối 3%.
-?P4
-Bé 7 tháng tiêu chảy 4 ngày, mẹ pha oresol "đặc gấp đôi cho mau khỏe". Na 168, khát, bứt rứt, da nhão bột. Đã hết sốc. Truyền dịch, sau 12 giờ Na còn 146 thì bé co giật. Giải thích?
+?P4 CD
+Trẻ gái, 7 tháng tuổi, co giật sau 12 giờ truyền dịch vì tiêu chảy.
+Bệnh sử: Tiêu chảy 4 ngày, mẹ pha oresol "đặc gấp đôi cho mau khỏe". Đã hết sốc trước khi truyền.
+Tiền sử: Khỏe mạnh.
+Khám: Co giật toàn thân, mạch 158 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 37,4 độ C, nhịp thở 40 lần/phút, SpO2 94% (khí trời). Lúc vào: khát, bứt rứt, da nhão bột.
+Xét nghiệm cận lâm sàng:
+Na lúc vào 168 mmol/L, sau 12 giờ còn 146 mmol/L; đường huyết bình thường.
+? Giải thích phù hợp nhất là gì?
 + Phù não do hạ natri quá nhanh :: Giảm 22 mEq/L trong 12 giờ, gấp gần 4 lần cho phép.
 - Hủy myelin do thẩm thấu :: Xảy ra khi nâng nhanh natri thấp.
 - Hạ kali do truyền dịch :: Hạ kali gây yếu cơ, không giật.
 - Sốt co giật đơn thuần :: Diễn tiến gắn với tốc độ sửa natri.
 ! Natri cao phải hạ thong thả.
-?P5
-Bé 12 tuổi viêm cầu thận, tiểu 80 mL/ngày. K 7,4, ECG: mất sóng P, QRS rộng. Thuốc đầu tiên?
+?P5 TH
+Trẻ nam, 12 tuổi, nhập viện vì tiểu ít và yếu tay chân.
+Bệnh sử: Tiểu 80 mL/ngày 2 ngày nay.
+Tiền sử: Viêm cầu thận cấp.
+Khám: Tỉnh, mệt, mạch 58 lần/phút, huyết áp 138/90 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Phù mặt, yếu hai chân.
+Xét nghiệm cận lâm sàng:
+K 7,4 mmol/L; creatinine 5,2 mg/dL.
+ECG: mất sóng P, QRS rộng.
+? Thuốc đầu tiên phù hợp nhất là gì?
 + Calci gluconate 10% tĩnh mạch chậm :: Ổn định màng cơ tim trong 2 phút.
 - Resin trao đổi ion đường hậu môn :: Tác dụng sau nhiều giờ.
 - Insulin và glucose truyền tĩnh mạch :: Bước hai, cần 5–30 phút.
 - Khí dung salbutamol liều cao :: Bước hai, không bảo vệ tim ngay.
 ! QRS rộng: calci đi trước.
-?P4
-Bé 8 tháng tiêu chảy 1 tuần, bụng chướng căng, mất tiếng ruột, ngóc đầu yếu. K 2,3, đang tiểu tốt, ói liên tục. Cách bù đúng?
+?P4 TH
+Trẻ nam, 8 tháng tuổi, nhập viện vì tiêu chảy 1 tuần, bụng chướng.
+Bệnh sử: Ói liên tục, đang tiểu tốt.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 148 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 37 độ C, nhịp thở 38 lần/phút, SpO2 97% (khí trời). Bụng chướng căng, mất tiếng ruột, ngóc đầu yếu.
+Xét nghiệm cận lâm sàng:
+K 2,3 mmol/L; Na 136 mmol/L; creatinine bình thường.
+? Cách bù kali phù hợp nhất là gì?
 + Truyền kali 40 mmol/L có theo dõi điện tim :: Ói nhiều, hạ nặng: truyền với nồng độ và tốc độ an toàn.
 - Tiêm mạch chậm 5 mL kali clorua 10% :: Có thể ngừng tim.
 - Tiêm bắp kali clorua hai bên đùi :: Hoại tử cơ, không dùng.
 - Uống kali liều gấp ba qua ống thông :: Ói liên tục, liệt ruột, không hấp thu.
 ! Kali: pha loãng, chảy chậm, nhìn điện tim.
-?P5
-Bé 5 tuổi hội chứng thận hư, tay co quắp, QT 0,52 giây. Calci ion 0,8. Đã cho calci gluconate hai lần, vẫn co cứng, K 2,9 dù đang bù đủ. Nên làm gì?
+?P5 TH
+Trẻ nam, 5 tuổi, đang nằm viện, tay co quắp không hết.
+Bệnh sử: Đã cho calci gluconate hai lần, vẫn co cứng.
+Tiền sử: Hội chứng thận hư, dùng lợi tiểu nhiều ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Hai bàn tay co quắp, phù nhẹ.
+Xét nghiệm cận lâm sàng:
+Calci ion 0,8 mmol/L; K 2,9 mmol/L dù đang bù đủ.
+ECG: QT 0,52 giây.
+? Việc nên làm tiếp phù hợp nhất là gì?
 + Đo và bù magnesi :: Thiếu magnesi làm calci và kali bù không lên.
 - Tăng gấp ba liều calci tiêm nhanh :: Nguy cơ ngừng tim.
 - Ngưng bù kali vì không hiệu quả :: Kali còn thấp, cần tìm lý do.
 - Cho vitamin D uống rồi hẹn tái khám :: Không giải quyết cơn co cứng cấp.
 ! Bù hoài không lên: gọi tên magnesi.
-?E2.3T
-Dịch duy trì thường được khuyên cho trẻ nằm viện vì bệnh cấp là loại nào?
+?E2.3 TH
+Trẻ nam, 6 tuổi, nhập viện vì viêm phổi, cần truyền dịch duy trì vì ăn uống kém.
+Bệnh sử: Sốt, ho 3 ngày, ói sau ăn. Học viên định dùng dextrose 5% đơn thuần "vì trẻ nhịn đói".
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,6 độ C, nhịp thở 34 lần/phút, SpO2 95% (khí trời). Cân nặng 20 kg. Không dấu mất nước.
+Xét nghiệm cận lâm sàng:
+Na 137 mmol/L; K 3,9 mmol/L; đường huyết 88 mg/dL; creatinine bình thường.
+? Loại dịch duy trì phù hợp nhất là gì?
 + Dextrose 5% trong NaCl 0,9% :: Đẳng trương giúp ngừa hạ natri do ADH tăng.
 - Dextrose 5% đơn thuần :: Rất nhược trương, dễ hạ natri.
 - Dextrose 5% trong NaCl 0,2% :: Nhược trương, dễ hạ natri.
 - NaCl 3% truyền chậm :: Chỉ dùng cấp cứu.
 ! Trẻ bệnh giữ nước: chọn dịch đẳng trương.
-?E3.4
-Bé 4 tuổi viêm phổi, Na 124, tỉnh, HA bình thường, không phù, không mất nước. Áp suất thẩm thấu nước tiểu 520, Na niệu 60. Điều trị đúng?
+?E3.4 TH
+Trẻ gái, 4 tuổi, đang nằm viện vì viêm phổi, xét nghiệm có natri thấp.
+Bệnh sử: Hết khó thở, ăn được, uống nhiều nước.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37,8 độ C, nhịp thở 30 lần/phút, SpO2 96% (khí trời). Không phù, không dấu mất nước.
+Xét nghiệm cận lâm sàng:
+Na 124 mmol/L; áp suất thẩm thấu nước tiểu 520 mOsm/kg; Na niệu 60 mmol/L.
+? Điều trị phù hợp nhất là gì?
 + Hạn chế dịch nhập, theo dõi natri :: SIADH không có triệu chứng thần kinh.
 - NaCl 3% ngay 5 mL/kg trong 10 phút :: Chỉ khi co giật, hôn mê.
 - Truyền NaCl 0,9% 20 mL/kg nhanh :: Không giảm thể tích; có thể làm nặng thêm.
 - Desmopressin uống mỗi 12 giờ :: Là ADH, làm natri thấp hơn.
 ! Thể tích bình thường, niệu đặc: bớt nước.
-?E4.4
-Bé khỏe mạnh 2 tuổi tái khám, lấy máu khó, phải nặn gót chân. K 6,8, creatinine bình thường, ECG bình thường. Bước tiếp theo?
+?E4.4 CL
+Trẻ gái, 2 tuổi, tái khám sau viêm họng, có kết quả kali cao.
+Bệnh sử: Khỏe, chơi bình thường. Lấy máu khó, phải nặn gót chân.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,7 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Không phù, sức cơ bình thường.
+Xét nghiệm cận lâm sàng:
+K 6,8 mmol/L; creatinine bình thường.
+ECG bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Lấy lại máu tĩnh mạch để thử lại :: Nặn máu làm vỡ hồng cầu, kali tăng giả.
 - Insulin và glucose truyền ngay :: Nguy cơ hạ đường huyết không cần thiết.
 - Calci gluconate tĩnh mạch dự phòng :: ECG bình thường, chưa xác nhận.
 - Chuyển lọc máu cấp cứu :: Không có cơ sở.
 ! Người và điện tim không khớp con số: thử lại.
-?E5.5
-Bé 3 tháng tuổi co giật toàn thân 3 phút, không sốt. Mẹ nói sữa hết sớm nên pha loãng gấp đôi suốt 2 tuần. Tỉnh sau giật, phù nhẹ. Rối loạn nghĩ nhiều nhất và cách sửa?
+?E5.5 CD
+Trẻ nam, 3 tháng tuổi, nhập khoa Cấp cứu vì co giật toàn thân 3 phút.
+Bệnh sử: Không sốt. Sữa hết sớm nên mẹ pha loãng gấp đôi suốt 2 tuần.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh sau giật, mạch 146 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,3 độ C, nhịp thở 40 lần/phút, SpO2 98% (khí trời). Phù nhẹ mi mắt, thóp phẳng.
+? Rối loạn và cách sửa phù hợp nhất là gì?
 + Hạ natri do dư nước; NaCl 3% nếu còn giật :: Sữa pha loãng làm trẻ nhận quá nhiều nước tự do.
 - Tăng natri; dextrose 5% truyền nhanh trong 2 giờ :: Tăng natri do pha đặc, không phải loãng.
 - Tăng kali; calci gluconate tiêm mạch chậm :: Không liên quan đến pha loãng sữa.

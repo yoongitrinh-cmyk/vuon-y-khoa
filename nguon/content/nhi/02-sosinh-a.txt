@@ -47,64 +47,109 @@
 - Oxy vừa đủ, 90–95% ở trẻ non.
 !! Bẫy thi: tím khi bú, **hồng khi khóc** là teo mũi sau, không phải tim.
 == Q
-?P3
-Bé 38 tuần, mổ lấy thai chủ động, thở 78 lần/phút sau sinh 1 giờ, rên nhẹ, SpO₂ 93% với oxy 30%. X-quang: rãnh liên thùy dày, mạch máu đậm, phổi nở tốt. Chẩn đoán?
+?P3 CD
+Trẻ nam, 1 giờ tuổi, thở nhanh sau mổ lấy thai chủ động ở tuổi thai 38 tuần.
+Bệnh sử: Thở nhanh từ sau sinh, rên nhẹ.
+Tiền sử: Mẹ không sốt, ối trong, chưa vào chuyển dạ. Đường huyết mẹ bình thường.
+Khám: Hồng với oxy 30%, mạch 146 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,7 độ C, nhịp thở 78 lần/phút, SpO2 93% (đang thở oxy). Co lõm nhẹ.
+Xét nghiệm cận lâm sàng:
+X quang ngực: rãnh liên thùy dày, mạch máu đậm, phổi nở tốt.
+? Chẩn đoán phù hợp nhất là gì?
 + Cơn khó thở nhanh thoáng qua :: Mổ chưa chuyển dạ, còn dịch phổi, tự hết trong 72 giờ.
 - Bệnh màng trong :: Phổi nhỏ, lưới hạt, hay ở trẻ non.
 - Hội chứng hít phân su :: Ối xanh, X-quang loang lổ ứ khí.
 - Thoát vị hoành bẩm sinh :: Có quai ruột trong lồng ngực.
 ! Mổ chủ động, rãnh liên thùy đậm: phổi ướt.
-?P4
-Bé 40 tuần, tím từ 6 giờ tuổi, thở 55 lần/phút, không co lõm, phổi sáng, không âm thổi. Thở oxy 100% 15 phút: PaO₂ 38 mmHg. Bước quan trọng nhất ngay lúc này?
+?P4 TH
+Trẻ nam, 8 giờ tuổi, tím từ lúc 6 giờ tuổi.
+Bệnh sử: Tím tăng dần, bú kém. Thở oxy 100% 15 phút không hồng hơn.
+Tiền sử: Thai 40 tuần, sinh thường, ối trong.
+Khám: Tím môi và đầu chi, mạch 158 lần/phút, huyết áp 62/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 55 lần/phút, SpO2 72% (khí trời). Không co lõm, không âm thổi.
+Xét nghiệm cận lâm sàng:
+PaO₂ 38 mmHg khi thở oxy 100%.
+X quang ngực: phổi sáng.
+? Bước quan trọng, phù hợp nhất ngay lúc này là gì?
 + Truyền prostaglandin E1 và hẹn siêu âm tim gấp :: PaO₂ không tăng: tim bẩm sinh tím lệ thuộc ống động mạch.
 - Bơm surfactant qua ống nội khí quản rồi thở máy :: Đủ tháng, phổi sáng, không khó thở.
 - Tăng oxy và chờ siêu âm tim vào sáng ngày mai :: Ống đóng thì trẻ chết trước khi siêu âm.
 - Kháng sinh đơn thuần vì nghĩ viêm phổi sơ sinh :: Phổi sáng, không đáp ứng oxy.
 ! Tím êm, oxy không lên: giữ ống mở.
-?P5
-Bé đủ tháng vừa sinh, tím, bụng lõm, lồng ngực trái phồng, không nghe âm phế bào bên trái, tim lệch phải. Điều dưỡng chuẩn bị bóp bóng qua mặt nạ. Việc đúng?
+?P5 CT
+Trẻ trai vừa sinh ở tuổi thai 39 tuần, tím và khó thở, điều dưỡng chuẩn bị bóp bóng qua mặt nạ.
+Bệnh sử: Tím ngay sau sinh, khóc yếu.
+Tiền sử: Mẹ không khám thai 3 tháng cuối.
+Khám: Tím, mạch 108 lần/phút, nhiệt độ 36,5 độ C, nhịp thở 70 lần/phút, SpO2 65% (khí trời). Bụng lõm, lồng ngực trái phồng, không nghe âm phế bào bên trái, tim lệch phải.
+? Việc làm phù hợp nhất là gì?
 + Đặt nội khí quản và ống thông dạ dày hút liên tục :: Thoát vị hoành: tránh bơm khí vào ruột.
 - Bóp bóng qua mặt nạ với áp lực cao hơn :: Ruột phồng chèn thêm phổi.
 - Chọc hút khí màng phổi trái ngay lập tức :: Có thể chọc vào ruột.
 - Cho bú sớm để ruột xuống lại ổ bụng :: Nguy hiểm khi suy hô hấp.
 ! Bụng lõm: không bóp mask.
-?P4
-Bé 30 giờ tuổi khỏe mạnh được tầm soát tim bẩm sinh: SpO₂ tay phải 97%, chân 89%. Việc cần làm?
+?P4 CL
+Trẻ gái, 30 giờ tuổi, được tầm soát tim bẩm sinh trước khi xuất viện.
+Bệnh sử: Bú tốt, khóc to, đã tiểu và tiêu phân su.
+Tiền sử: Thai 39 tuần, sinh thường.
+Khám: Hồng, mạch 136 lần/phút, huyết áp 66/40 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút. SpO2 tay phải 97%, chân 89%. Không âm thổi.
+? Việc cần làm phù hợp nhất là gì?
 + Siêu âm tim ngay :: Có vị trí < 90% và lệch 8%: không đạt.
 - Đo lại sau 1 giờ :: Chỉ lặp lại khi 90–94%.
 - Cho về vì tay phải bình thường :: Chân thấp gợi ý hẹp eo hoặc tăng áp phổi.
 - Đo khí máu hằng ngày rồi tái khám :: Chậm trễ chẩn đoán.
 ! Dưới 90% một chỗ là đủ để siêu âm.
-?P5
-Bé 41 tuần, ối xanh đặc, sinh ra mềm, không khóc, nhịp tim 80. Theo khuyến cáo hiện nay, làm gì trước?
+?P5 CT
+Trẻ gái vừa sinh ở tuổi thai 41 tuần, không khóc.
+Bệnh sử: Ối xanh đặc. Sinh ra mềm, không thở.
+Tiền sử: Mẹ khỏe, chuyển dạ 14 giờ.
+Khám: Tím, trương lực mềm, nhịp tim 80 lần/phút, không thở.
+? Theo khuyến cáo hiện nay, việc làm trước phù hợp nhất là gì?
 + Làm ấm, hút miệng mũi, thông khí áp lực dương :: Thông khí là ưu tiên khi nhịp tim < 100.
 - Soi thanh quản hút khí quản nhiều lần đến khi sạch :: Không còn làm thường quy, trì hoãn thông khí.
 - Rửa phế quản bằng surfactant pha loãng ngay tại bàn :: Không phải bước hồi sức ban đầu.
 - Ấn tim liền rồi mới thông khí sau một phút :: Chỉ ấn tim khi nhịp < 60 sau thông khí tốt.
 ! Phân su hay không: thổi trước.
-?E3.3T
-Dấu hiệu X-quang điển hình của bệnh màng trong là gì?
+?E3.3 CL
+Trẻ nam, 2 giờ tuổi, sinh lúc 30 tuần, thở rên và co lõm tăng dần từ sau sinh, bác sĩ nghi bệnh màng trong.
+Bệnh sử: Cần oxy tăng dần từ 30% lên 45%.
+Tiền sử: Mẹ chưa kịp tiêm corticoid trước sinh, không sốt, ối trong.
+Khám: Hồng với CPAP, mạch 156 lần/phút, huyết áp 48/28 mmHg, nhiệt độ 36,5 độ C, nhịp thở 72 lần/phút, SpO2 90% (đang thở CPAP). Co lõm ngực rõ, thở rên.
+Xét nghiệm cận lâm sàng:
+X quang ngực vừa chụp, đang chờ đọc.
+? Hình ảnh X quang phù hợp nhất với chẩn đoán này là gì?
 + Phổi nhỏ, mờ kính, có khí phế quản đồ :: Do xẹp phế nang lan tỏa.
 - Phổi ứ khí, đám mờ loang lổ hai bên :: Hít phân su.
 - Dịch rãnh liên thùy, mạch máu phổi đậm :: Khó thở nhanh thoáng qua.
 - Quai ruột trong lồng ngực bên trái :: Thoát vị hoành.
 ! Kính mờ có cành cây khí.
-?E4.4
-Bé đủ tháng, tím và khó thở mỗi khi bú, khóc thì hồng lại. Đặt ống thông 6F qua mũi không xuống họng được hai bên. Xử trí ban đầu?
+?E4.4 CT
+Trẻ gái, 5 giờ tuổi, tím và khó thở mỗi khi bú, khóc thì hồng lại.
+Bệnh sử: Từ lúc sinh không bú được trọn cữ nào.
+Tiền sử: Thai 39 tuần, sinh thường.
+Khám: Hồng khi khóc, mạch 142 lần/phút, huyết áp 64/40 mmHg, nhiệt độ 36,7 độ C, nhịp thở 50 lần/phút, SpO2 92% (khí trời), co lõm khi ngậm miệng. Ống thông 6F qua mũi không xuống họng được hai bên.
+? Xử trí ban đầu phù hợp nhất là gì?
 + Đặt ống thông miệng hầu, hội chẩn tai mũi họng :: Teo mũi sau hai bên; trẻ sơ sinh thở bằng mũi.
 - Prostaglandin E1 truyền tĩnh mạch liên tục :: Tím do tim không hồng lên khi khóc.
 - Nhỏ thuốc co mạch mũi rồi cho bú tiếp :: Không giải quyết tắc nghẽn xương.
 - Phẫu thuật nối tận tận thực quản khẩn :: Teo thực quản: ống không xuống dạ dày, sùi bọt cua.
 ! Khóc thì hồng: mũi bị bít.
-?E5.4
-Bé 34 tuần đang thở CPAP 5 cmH₂O, FiO₂ 45%. Trong 1 giờ có 5 cơn ngưng thở dài cần bóp bóng, pH 7,16, PaCO₂ 72. Bước tiếp?
+?E5.4 CT
+Trẻ nam, 20 giờ tuổi, sinh lúc 34 tuần, đang thở CPAP 5 cmH2O.
+Bệnh sử: Trong 1 giờ có 5 cơn ngưng thở dài cần bóp bóng.
+Tiền sử: Mẹ sinh non không rõ nguyên nhân.
+Khám: Lừ đừ, mạch 118 lần/phút, huyết áp 50/30 mmHg, nhiệt độ 36,4 độ C, nhịp thở 28 lần/phút, SpO2 88% (đang thở CPAP), FiO₂ 45%.
+Xét nghiệm cận lâm sàng:
+pH 7,16; PaCO₂ 72 mmHg.
+? Bước tiếp theo phù hợp nhất là gì?
 + Đặt nội khí quản thở máy :: Ngưng thở nhiều lần, toan hô hấp: CPAP thất bại.
 - Tăng CPAP lên 12 cmH₂O :: Quá cao, dễ tràn khí, không giải quyết ngưng thở.
 - Chuyển sang oxy qua cannula :: Giảm hỗ trợ khi đang nặng thêm.
 - Bicarbonat liều cao tĩnh mạch :: Toan hô hấp cần thông khí.
 ! Ngưng thở và CO₂ cao: giao cho máy thở.
-?E6.5
-Bé 41 tuần hít phân su, đang thở CPAP thì đột ngột tím, HA tụt, ngực phải phồng, âm phế bào phải mất, tim đẩy sang trái. Xử trí ngay?
+?E6.5 CT
+Trẻ nam, 10 giờ tuổi, sinh lúc 41 tuần, đang thở CPAP vì hít phân su, đột ngột tím.
+Bệnh sử: Xấu đi trong 2 phút.
+Tiền sử: Ối phân su đặc.
+Khám: Tím, mạch 72 lần/phút, huyết áp 38/20 mmHg, nhiệt độ 36,6 độ C, nhịp thở 68 lần/phút, SpO2 60% (đang thở CPAP). Ngực phải phồng, âm phế bào phải mất, tim đẩy sang trái.
+? Xử trí ngay phù hợp nhất là gì?
 + Chọc hút khí màng phổi phải bằng kim :: Tràn khí áp lực, biến chứng của phân su và áp lực dương.
 - Chụp X-quang đứng rồi mới quyết định :: Không đủ thời gian, chẩn đoán bằng khám hoặc soi đèn.
 - Tăng CPAP lên 8 cmH₂O và FiO₂ 100% :: Bơm thêm khí vào khoang màng phổi.
@@ -162,57 +207,98 @@ Bé 41 tuần hít phân su, đang thở CPAP thì đột ngột tím, HA tụt,
 - Khó thở lại đột ngột: nghĩ **tràn khí**; khó thở lại ngày 3–5: nghĩ **còn ống động mạch**.
 !! Bẫy thi: **mẹ tiểu đường** thì trẻ 36–37 tuần vẫn có thể bị bệnh màng trong.
 == Q
-?P3
-Bé trai 29 tuần 1.250 g, rên, co lõm ngay sau sinh, X-quang phổi mờ kính, có khí phế quản đồ. Đang CPAP 6 cmH₂O, FiO₂ 0,45 để SpO₂ đạt 91%. Bước tiếp theo?
+?P3 TH
+Trẻ nam, 3 giờ tuổi, sinh lúc 29 tuần, rên và co lõm ngay sau sinh.
+Bệnh sử: Đang thở CPAP 6 cmH2O, còn tự thở, cần FiO₂ 0,45 để SpO₂ đạt 91%.
+Tiền sử: Mẹ tiêm được 1 liều betamethasone.
+Khám: Hồng với CPAP, mạch 154 lần/phút, huyết áp 46/26 mmHg, nhiệt độ 36,6 độ C, nhịp thở 70 lần/phút, SpO2 91% (đang thở CPAP). Cân nặng 1.250 g. Co lõm ngực.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ kính, có khí phế quản đồ.
+? Bước tiếp theo phù hợp nhất là gì?
 + Bơm surfactant bằng ống thông mảnh khi bé còn tự thở :: FiO₂ > 0,30 với bệnh màng trong là có chỉ định.
 - Tăng FiO₂ lên 0,8 và theo dõi thêm trong 12 giờ :: Trì hoãn, dư oxy gây hại phổi và mắt.
 - Betamethasone tiêm bắp cho bé hai liều cách 24 giờ :: Corticoid trước sinh là tiêm cho mẹ.
 - Ngưng CPAP, chuyển sang oxy cannula 1 L/phút :: Giảm hỗ trợ khi đang xẹp phổi.
 ! CPAP rồi mà vẫn trên 0,30: bơm.
-?P4
-Thai phụ 31 tuần, cơn gò đều, cổ tử cung mở 3 cm, chưa vỡ ối. Biện pháp giảm bệnh màng trong hiệu quả nhất cho bé?
+?P4 PB
+Thai phụ 27 tuổi, PARA 0000, thai 31 tuần, nhập viện vì đau bụng từng cơn, bác sĩ nhi được mời hội chẩn chuẩn bị đón trẻ non.
+Bệnh sử: Cơn gò đều, chưa vỡ ối.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Tim thai 146 lần/phút, cổ tử cung mở 3 cm.
+? Biện pháp phù hợp nhất để giảm bệnh màng trong cho trẻ là gì?
 + Betamethasone 12 mg tiêm bắp, lặp lại sau 24 giờ :: 24 đến < 34 tuần, sắp sinh.
 - Mổ lấy thai chủ động ngay trong giờ này :: Mổ chưa chuyển dạ còn tăng nguy cơ.
 - Magnesium sulfate đơn độc, không corticoid :: Bảo vệ não, không trưởng thành phổi.
 - Surfactant truyền tĩnh mạch cho mẹ hai liều :: Surfactant chỉ bơm vào phổi trẻ.
 ! Phổi con chữa từ tay mẹ.
-?P5
-Bé 27 tuần bệnh màng trong, cải thiện sau surfactant. Ngày thứ 4: cần oxy tăng lại, mạch nảy mạnh, âm thổi liên tục dưới đòn trái, hiệu áp rộng, gan to, X-quang tim to và phổi sung huyết. Nguyên nhân?
+?P5 CD
+Trẻ nam, 4 ngày tuổi, sinh lúc 27 tuần, cần oxy tăng lại sau khi đã khá hơn nhờ surfactant.
+Bệnh sử: Từ sáng cần FiO₂ tăng từ 25% lên 40%.
+Tiền sử: Bệnh màng trong, đã bơm surfactant 1 liều.
+Khám: Hồng với CPAP, mạch 168 lần/phút, huyết áp 52/20 mmHg, nhiệt độ 36,7 độ C, nhịp thở 66 lần/phút, SpO2 90% (đang thở CPAP). Mạch nảy mạnh, âm thổi liên tục dưới đòn trái, gan to.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tim to, phổi sung huyết.
+? Nguyên nhân phù hợp nhất là gì?
 + Còn ống động mạch :: Kháng lực phổi giảm làm máu chảy trái – phải.
 - Bệnh màng trong tái phát :: Đã khá, nay có dấu mạch nảy và âm thổi.
 - Tràn khí màng phổi áp lực :: Đột ngột, mất âm một bên, tụt huyết áp.
 - Loạn sản phế quản phổi :: Chẩn đoán lúc 36 tuần tuổi hiệu chỉnh.
 ! Ngày 3–5 nặng lại, mạch nảy: ống động mạch.
-?P4
-Bé 30 tuần vừa bơm surfactant 10 phút, đang thở máy cài đặt như cũ. SpO₂ lên 100%, lồng ngực nhô rất cao. Việc cần làm ngay?
+?P4 CT
+Trẻ gái, 4 giờ tuổi, sinh lúc 30 tuần, vừa bơm surfactant 10 phút.
+Bệnh sử: Đang thở máy với cài đặt như cũ, trước bơm SpO₂ 86%.
+Tiền sử: Bệnh màng trong.
+Khám: An thần nhẹ, mạch 148 lần/phút, huyết áp 48/28 mmHg, nhiệt độ 36,6 độ C, nhịp thở 40 lần/phút, SpO2 100% (đang thở máy). Lồng ngực nhô rất cao theo nhịp máy.
+? Việc cần làm ngay phù hợp nhất là gì?
 + Giảm áp lực thở vào và FiO₂ :: Phổi đã giãn nở tốt hơn, giữ nguyên sẽ gây tràn khí.
 - Giữ nguyên để tận dụng thuốc :: Nguy cơ vỡ phế nang, độc oxy.
 - Bơm ngay liều surfactant thứ hai :: Chỉ lặp khi còn cần FiO₂ > 0,30 sau 6 giờ.
 - Tăng tần số thở để thải thêm CO₂ :: Dễ làm CO₂ thấp, giảm máu não.
 ! Phổi vừa mềm: tay phải nhẹ lại.
-?P5
-Bé 36 tuần 3.900 g, mẹ tiểu đường thai kỳ kiểm soát kém, mổ lấy thai. Khó thở ngay sau sinh, phổi mờ lưới hạt, đường huyết 28 mg/dL. Lý giải đúng?
+?P5 CS
+Trẻ nam, 2 giờ tuổi, khó thở ngay sau mổ lấy thai lúc 36 tuần, học viên hỏi vì sao trẻ to vậy mà phổi chưa chín.
+Bệnh sử: Thở rên từ phút thứ 10.
+Tiền sử: Mẹ đái tháo đường thai kỳ kiểm soát kém.
+Khám: Hồng với oxy 40%, mạch 152 lần/phút, huyết áp 58/34 mmHg, nhiệt độ 36,5 độ C, nhịp thở 74 lần/phút, SpO2 91% (đang thở oxy). Cân nặng 3.900 g.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ lưới hạt.
+Đường huyết 28 mg/dL.
+? Lý giải phù hợp nhất là gì?
 + Insulin thai cao ức chế surfactant và gây hạ đường :: Bệnh màng trong có thể gặp ở trẻ to của mẹ tiểu đường.
 - Bé 36 tuần thì không thể nào bị bệnh màng trong :: Mẹ tiểu đường làm phổi trưởng thành trễ.
 - Khó thở là do bé quá to chèn ép vào cơ hoành :: Không giải thích hình lưới hạt.
 - Phổi bị nhiễm trùng do đường huyết mẹ quá cao :: Có thể loại trừ sau, nhưng không giải thích hạ đường.
 ! Con mẹ tiểu đường: to xác mà phổi non.
-?E6.3T
-Surfactant được tiết ra từ đâu?
+?E6.3 CS
+Trẻ nam, 1 ngày tuổi, sinh lúc 28 tuần, đang thở CPAP vì bệnh màng trong, bác sĩ giải thích cho cha mẹ vì sao phổi chưa có đủ "chất làm phổi không xẹp".
+Bệnh sử: Thở rên từ sau sinh, đỡ hơn sau bơm surfactant.
+Tiền sử: Mẹ sinh non do vỡ ối, chưa tiêm corticoid.
+Khám: Hồng với CPAP, mạch 150 lần/phút, huyết áp 46/26 mmHg, nhiệt độ 36,6 độ C, nhịp thở 62 lần/phút, SpO2 92% (đang thở CPAP).
+Xét nghiệm cận lâm sàng:
+X quang ngực trước bơm thuốc: mờ kính hai phổi, khí phế quản đồ.
+? Loại tế bào tiết surfactant phù hợp nhất là gì?
 + Tế bào phế nang loại II :: Tiết và dự trữ trong thể lá.
 - Tế bào phế nang loại I :: Mỏng, để trao đổi khí.
 - Đại thực bào phế nang :: Dọn dẹp surfactant cũ.
 - Tế bào đài phế quản :: Tiết nhầy.
 ! Loại II tiết, loại I trao đổi.
-?E1.4
-Bé 28 tuần 1.050 g vừa sinh, tự thở, khóc yếu, nhịp tim 130, co lõm, SpO₂ 80% lúc 5 phút. Hỗ trợ hô hấp ban đầu tốt nhất ở phòng sinh?
+?E1.4 CT
+Trẻ gái vừa sinh ở tuổi thai 28 tuần, đang được hỗ trợ ở phòng sinh.
+Bệnh sử: Tự thở, khóc yếu.
+Tiền sử: Mẹ đã tiêm đủ betamethasone.
+Khám: Mạch 130 lần/phút, nhiệt độ 36,6 độ C, nhịp thở 60 lần/phút, SpO2 80% (khí trời), SpO2 đo lúc 5 phút tuổi. Cân nặng 1.050 g. Co lõm ngực.
+? Hỗ trợ hô hấp ban đầu phù hợp nhất là gì?
 + CPAP 5–6 cmH₂O :: Trẻ tự thở: CPAP sớm giảm nhu cầu thở máy.
 - Đặt ống thở máy thường quy :: Tăng tổn thương phổi so với CPAP sớm.
 - Oxy 100% qua mặt nạ hở :: Không giữ phế nang mở, dư oxy.
 - Chỉ ủ ấm, xem lại sau một giờ :: Đang suy hô hấp.
 ! Còn tự thở: cho áp lực dương, khoan đặt ống.
-?E2.5
-Bé 26 tuần đang thở máy ngày 2, SpO₂ được giữ 98–100% "cho an toàn". Điều chỉnh đúng và lý do?
+?E2.5 AT
+Trẻ nam, 2 ngày tuổi, sinh lúc 26 tuần, đang thở máy, SpO₂ được giữ 98–100% "cho an toàn".
+Bệnh sử: Bệnh màng trong, đã bơm surfactant.
+Tiền sử: Mẹ đủ liều corticoid.
+Khám: An thần nhẹ, mạch 146 lần/phút, huyết áp 42/24 mmHg, nhiệt độ 36,7 độ C, nhịp thở 40 lần/phút, SpO2 99% (đang thở máy), FiO₂ 0,5.
+? Cách điều chỉnh và lý do phù hợp nhất là gì?
 + Hạ đích còn 90–95% để giảm hại mắt và phổi :: Dư oxy gây bệnh võng mạc, loạn sản phổi.
 - Giữ nguyên vì oxy càng cao não càng được bảo vệ :: Oxy dư tạo gốc tự do.
 - Hạ xuống 80–85% để tránh hẳn bệnh võng mạc :: Quá thấp làm tăng tử vong.
@@ -267,57 +353,103 @@ Bé 26 tuần đang thở máy ngày 2, SpO₂ được giữ 98–100% "cho an 
 - Phòng: **rửa tay**, kháng sinh trong chuyển dạ.
 !! Bẫy thi: gentamicin đơn độc **không** diệt Listeria; phải có **ampicillin**.
 == Q
-?P3
-Bé 38 tuần, ối vỡ 26 giờ, mẹ sốt 38,6 °C. Sáu giờ tuổi thở 80 lần/phút, rên, 35,8 °C, bạch cầu 3.800. X-quang mờ hai bên. Kháng sinh ban đầu?
+?P3 TH
+Trẻ nam, 6 giờ tuổi, thở nhanh và rên.
+Bệnh sử: Khó thở tăng dần từ 3 giờ tuổi.
+Tiền sử: Thai 38 tuần, ối vỡ 26 giờ, mẹ sốt 38,6 độ C.
+Khám: Lừ đừ, mạch 164 lần/phút, huyết áp 58/34 mmHg, nhiệt độ 35,8 độ C, nhịp thở 80 lần/phút, SpO2 90% (khí trời). Co lõm nhẹ.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 3.800/mm3.
+X quang ngực: mờ hai bên.
+? Kháng sinh ban đầu phù hợp nhất là gì?
 + Ampicillin và gentamicin :: Phủ liên cầu nhóm B, E. coli, Listeria.
 - Ceftriaxone đơn thuần :: Không phủ Listeria, đẩy bilirubin khỏi albumin.
 - Azithromycin đơn thuần :: Dành cho Chlamydia, ho gà.
 - Vancomycin và meropenem :: Dành cho nhiễm trùng bệnh viện, đa kháng.
 ! Sớm: ampi – genta.
-?P4
-Bé 6 tuần tuổi ho từng tràng 10 ngày, thở 62 lần/phút, không sốt, vẫn bú. Lúc 10 ngày tuổi từng bị mắt đỏ ghèn. Bạch cầu ái toan 900/mm³. X-quang ứ khí, thâm nhiễm mô kẽ. Tác nhân?
+?P4 CD
+Trẻ gái, 6 tuần tuổi, đến khám vì ho từng tràng 10 ngày.
+Bệnh sử: Không sốt, vẫn bú.
+Tiền sử: Mắt đỏ ghèn lúc 10 ngày tuổi. Sinh thường.
+Khám: Tỉnh, mạch 148 lần/phút, huyết áp 82/48 mmHg, nhiệt độ 36,9 độ C, nhịp thở 62 lần/phút, SpO2 94% (khí trời). Ran nổ rải rác hai phổi.
+Xét nghiệm cận lâm sàng:
+Bạch cầu ái toan 900/mm3.
+X quang ngực: ứ khí, thâm nhiễm mô kẽ.
+? Tác nhân phù hợp nhất là gì?
 + Chlamydia trachomatis :: Ho không sốt, viêm kết mạc trước đó, tăng ái toan.
 - Liên cầu nhóm B :: Khởi phát rất sớm, toàn trạng nặng.
 - Tụ cầu vàng :: Sốt cao, tràn mủ, bóng khí.
 - Virus hợp bào hô hấp :: Khò khè, sổ mũi, không có tiền sử viêm kết mạc.
 ! Mắt ghèn rồi ho không sốt: Chlamydia.
-?P5
-Bé 29 tuần thở máy ngày thứ 9, nay tăng nhu cầu oxy, đàm mủ, 35,9 °C, X-quang thêm đám mờ thùy trên phải. Khoa đang có nhiều Klebsiella kháng cephalosporin. Hướng xử trí đúng?
+?P5 TH
+Trẻ nam, 9 ngày tuổi, sinh lúc 29 tuần, đang thở máy, nay tăng nhu cầu oxy.
+Bệnh sử: Đàm mủ từ hôm qua. Khoa đang có nhiều Klebsiella kháng cephalosporin.
+Tiền sử: Bệnh màng trong, thở máy từ lúc sinh.
+Khám: Lừ đừ, mạch 172 lần/phút, huyết áp 46/26 mmHg, nhiệt độ 35,9 độ C, nhịp thở 50 lần/phút, SpO2 88% (đang thở máy). Ran ẩm phổi phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: thêm đám mờ thùy trên phải.
+? Hướng xử trí phù hợp nhất là gì?
 + Cấy máu, đàm; kháng sinh theo vi trùng của khoa :: Viêm phổi thở máy: chọn phủ Gram âm kháng thuốc rồi xuống thang.
 - Tiếp tục ampicillin và gentamicin như ngày đầu tiên :: Không phủ vi trùng bệnh viện kháng thuốc.
 - Chờ kết quả cấy sau 5 ngày rồi mới đổi kháng sinh :: Trẻ non dễ sốc trong vài giờ.
 - Nghĩ bệnh màng trong tái phát, bơm thêm surfactant :: Không giải thích đàm mủ, hạ nhiệt.
 ! Trong viện lâu: hỏi "khoa mình có con gì".
-?P4
-Bé 12 ngày tuổi viêm phổi nặng, X-quang có nhiều bóng khí thành mỏng và tràn dịch phải, chọc ra mủ. Vi trùng nghĩ nhiều nhất và thuốc nên có?
+?P4 CD
+Trẻ nam, 12 ngày tuổi, nhập khoa Cấp cứu vì khó thở và sốt.
+Bệnh sử: Bú kém 2 ngày, thở nhanh dần.
+Tiền sử: Sinh đủ tháng, có mụn mủ ở da tuần trước.
+Khám: Lừ đừ, mạch 178 lần/phút, huyết áp 64/36 mmHg, nhiệt độ 38,7 độ C, nhịp thở 76 lần/phút, SpO2 88% (khí trời). Phổi phải gõ đục, giảm âm.
+Xét nghiệm cận lâm sàng:
+X quang ngực: nhiều bóng khí thành mỏng, tràn dịch phải.
+Chọc màng phổi ra mủ.
+? Vi trùng và thuốc nên có phù hợp nhất là gì?
 + Tụ cầu vàng; vancomycin khi nghi kháng methicillin :: Bóng khí và tràn mủ là đặc trưng.
 - Liên cầu nhóm B; chỉ cần penicillin uống tại nhà :: Trẻ nặng phải dùng tĩnh mạch.
 - Chlamydia trachomatis; azithromycin uống ba ngày :: Không gây mủ và bóng khí.
 - Virus hợp bào hô hấp; ribavirin khí dung thường quy :: Virus không gây tràn mủ.
 ! Bóng khí và mủ: tụ cầu.
-?P5
-Bé 4 ngày tuổi viêm phổi, bilirubin 16 mg/dL, đang truyền calci gluconate vì hạ calci. Bác sĩ định cho ceftriaxone. Nhận xét đúng?
+?P5 TH
+Trẻ nam, 4 ngày tuổi, nằm viện vì viêm phổi, bác sĩ định cho ceftriaxone.
+Bệnh sử: Thở nhanh, bú kém từ hôm qua. Đang truyền calci gluconate vì hạ calci.
+Tiền sử: Sinh lúc 38 tuần.
+Khám: Vàng da tới đùi, mạch 158 lần/phút, huyết áp 62/38 mmHg, nhiệt độ 36,2 độ C, nhịp thở 68 lần/phút, SpO2 92% (khí trời). Ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+Bilirubin 16 mg/dL.
+? Nhận xét phù hợp nhất là gì?
 + Không dùng; chọn cefotaxime thay thế :: Ceftriaxone đẩy bilirubin và kết tủa với calci.
 - Dùng được nếu tiêm bắp liều gấp đôi :: Nguy cơ vẫn còn.
 - Dùng được khi truyền chung với calci :: Kết tủa gây tử vong ở sơ sinh.
 - Dùng được vì trẻ đã trên 72 giờ tuổi :: Chống chỉ định trong cả tháng đầu có vàng da.
 ! Sơ sinh: "cefo-taxime", không phải "ceftri".
-?E3.3T
-Tác nhân thường gặp nhất của viêm phổi sơ sinh khởi phát sớm ở trẻ đủ tháng?
+?E3.3 CD
+Trẻ nam, 10 giờ tuổi, sinh lúc 39 tuần, thở rên và lừ đừ, bác sĩ chọn kháng sinh dựa vào tác nhân thường gặp nhất.
+Bệnh sử: Thở nhanh từ 4 giờ tuổi, bỏ bú.
+Tiền sử: Mẹ sốt 38,4 độ C khi chuyển dạ, chưa tầm soát vi trùng âm đạo.
+Khám: Lừ đừ, mạch 172 lần/phút, huyết áp 54/30 mmHg, nhiệt độ 35,9 độ C, nhịp thở 76 lần/phút, SpO2 89% (khí trời). Co lõm nhẹ.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ lan tỏa hai bên; bạch cầu 4.100/mm3.
+? Tác nhân phù hợp nhất là gì?
 + Liên cầu nhóm B :: Lây từ đường sinh dục mẹ.
 - Phế cầu :: Ít gặp ở sơ sinh.
 - Acinetobacter :: Nhiễm trùng bệnh viện, khởi phát muộn.
 - Mycoplasma pneumoniae :: Trẻ lớn, trên 5 tuổi.
 ! Sớm – đủ tháng: liên cầu B.
-?E4.4
-Bé 3 ngày tuổi, thở 70 lần/phút, bú kém, 35,6 °C, không ho, phổi không ran. Người học nói "không ho, không sốt nên không phải viêm phổi". Nhận định?
+?E4.4 BS
+Trẻ gái, 3 ngày tuổi, bú kém và thở nhanh, học viên nói "không ho, không sốt nên không phải viêm phổi".
+Bệnh sử: Bú giảm một nửa từ hôm qua.
+Tiền sử: Thai 39 tuần, sinh thường.
+Khám: Lừ đừ, mạch 156 lần/phút, huyết áp 60/36 mmHg, nhiệt độ 35,6 độ C, nhịp thở 70 lần/phút, SpO2 92% (khí trời). Phổi không ran.
+? Nhận định phù hợp nhất về ý kiến của học viên là gì?
 + Sai; sơ sinh hay hạ nhiệt và ít ho :: Thở nhanh, bú kém, hạ nhiệt đủ để nghi và điều trị.
 - Đúng; viêm phổi luôn phải có ho và ran nổ :: Đó là ở trẻ lớn.
 - Đúng; chỉ cần ủ ấm rồi cho bú tiếp ở nhà :: Bỏ sót nhiễm trùng nặng.
 - Sai; nhưng nên đợi khi có sốt mới chụp phim :: Trễ, trẻ sơ sinh nặng rất nhanh.
 ! Sơ sinh lạnh và thở nhanh: coi như nhiễm trùng.
-?E5.5
-Ba trẻ cùng phòng sơ sinh viêm phổi do Klebsiella trong một tuần. Việc giảm lây hiệu quả và đơn giản nhất?
+?E5.5 AT
+Một khoa Sơ sinh họp vì có ba trẻ cùng phòng bị viêm phổi do Klebsiella trong một tuần.
+Bệnh sử: Cả ba đều đang thở máy hoặc CPAP, do cùng một nhóm điều dưỡng chăm sóc.
+Bối cảnh: Quan sát trong một ca trực, nhân viên bỏ qua việc rửa tay ở 4 trên 10 lần chuyển từ trẻ này sang trẻ khác. Phòng có đủ dung dịch rửa tay.
+? Việc phù hợp nhất để giảm lây, hiệu quả và đơn giản nhất là gì?
 + Rửa tay đúng cách trước và sau mỗi lần chạm trẻ :: Bàn tay nhân viên là đường lây chính.
 - Kháng sinh dự phòng cho tất cả trẻ trong khoa :: Tạo thêm vi trùng kháng thuốc.
 - Phun thuốc khử trùng không khí mỗi giờ một lần :: Không phải đường lây chính.
@@ -385,57 +517,95 @@ Ba trẻ cùng phòng sơ sinh viêm phổi do Klebsiella trong một tuần. Vi
 - Vitamin K cho mọi trẻ.
 !! Bẫy thi: trẻ non **không** dời lịch tiêm theo tuổi hiệu chỉnh.
 == Q
-?P3
-Bé sinh lúc 30 tuần, nay 4 tháng tuổi, 5 kg, khỏe. Mẹ hỏi khi nào tiêm mũi 6 trong 1 đầu tiên. Trả lời đúng?
+?P3 PB
+Trẻ nam, 4 tháng tuổi, đến khám tư vấn tiêm chủng, mẹ hỏi khi nào tiêm mũi 6 trong 1 đầu tiên.
+Bệnh sử: Bú tốt, tăng cân đều. Chưa tiêm mũi nào ngoài viêm gan B và lao.
+Tiền sử: Sinh lúc 30 tuần.
+Khám: Tỉnh, tiếp xúc tốt, mạch 138 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,7 độ C, nhịp thở 38 lần/phút, SpO2 99% (khí trời). Cân nặng 5 kg. Tim phổi bình thường.
+? Trả lời phù hợp nhất là gì?
 + Đã trễ, nên tiêm ngay :: Tính theo tuổi đời, mũi đầu từ 2 tháng.
 - Đợi thêm 2 tháng rưỡi nữa :: Không trừ tuổi non tháng khi tiêm.
 - Đợi đủ 10 kg mới được tiêm :: Không có tiêu chuẩn này.
 - Chỉ tiêm nửa liều vì sinh non :: Luôn dùng đủ liều.
 ! Vắc-xin tính ngày sinh, không tính tuần thai.
-?P4
-Bé 27 tuần, giờ thứ 40 đột ngột xanh, thóp phồng, co giật, Hct giảm từ 48% còn 34%. Bước chẩn đoán phù hợp nhất?
+?P4 CL
+Trẻ nam, 40 giờ tuổi, sinh lúc 27 tuần, đột ngột xanh và co giật.
+Bệnh sử: Trước đó ổn định với CPAP.
+Tiền sử: Mẹ chưa kịp tiêm corticoid.
+Khám: Xanh, mạch 178 lần/phút, huyết áp 34/18 mmHg, nhiệt độ 36,2 độ C, nhịp thở 50 lần/phút, SpO2 86% (đang thở CPAP). Thóp phồng, giật tay chân.
+Xét nghiệm cận lâm sàng:
+Hct giảm từ 48% còn 34%.
+? Bước chẩn đoán phù hợp nhất là gì?
 + Siêu âm não qua thóp :: Nghi xuất huyết não thất, làm ngay tại giường.
 - Chụp MRI não khẩn cấp :: Phải di chuyển trẻ rất nặng.
 - Điện não đồ kéo dài :: Không cho biết chảy máu.
 - Soi đáy mắt tìm bệnh võng mạc :: Không liên quan diễn tiến cấp.
 ! Cực non, 72 giờ đầu, xanh đột ngột: nhìn vào não thất.
-?P5
-Bé 29 tuần, 10 ngày tuổi, hồng, bú ống tốt, mỗi ngày 6 cơn ngưng thở 20 giây kèm nhịp tim 80, tự hồi phục khi kích thích. Không sốt, công thức máu, CRP, đường huyết, siêu âm não bình thường. Điều trị?
+?P5 TH
+Trẻ gái, 10 ngày tuổi, sinh lúc 29 tuần, có nhiều cơn ngưng thở.
+Bệnh sử: Mỗi ngày 6 cơn ngưng thở 20 giây kèm nhịp tim 80, tự hồi phục khi kích thích. Bú ống tốt.
+Tiền sử: Bệnh màng trong nhẹ, đã cai CPAP.
+Khám: Hồng, mạch 152 lần/phút, huyết áp 54/32 mmHg, nhiệt độ 36,7 độ C, nhịp thở 46 lần/phút, SpO2 96% (khí trời). Thóp phẳng.
+Xét nghiệm cận lâm sàng:
+Công thức máu, CRP, đường huyết, siêu âm não bình thường.
+? Điều trị phù hợp nhất là gì?
 + Caffeine citrate :: Ngưng thở ở trẻ non sau khi đã loại nguyên nhân khác.
 - Phenobarbital kéo dài :: Không phải co giật, còn ức chế hô hấp.
 - Ngưng ăn hoàn toàn và kháng sinh :: Không có dấu nhiễm trùng, viêm ruột.
 - Đặt nội khí quản thở máy ngay :: Cơn ngắn, đáp ứng kích thích.
 ! Não quên thở: cho "cà phê".
-?P4
-Bé 42 tuần 3 ngày, gầy, da nứt bong, móng vàng, vừa sinh 4 giờ. Run chi, bú kém, da đỏ tía, Hct tĩnh mạch 69%. Hai xét nghiệm hoặc rối loạn cần nghĩ và sửa trước tiên?
+?P4 CD
+Trẻ nam, 4 giờ tuổi, sinh lúc 42 tuần 3 ngày, run chi và bú kém.
+Bệnh sử: Run từ 2 giờ tuổi.
+Tiền sử: Mẹ thiểu ối tuần cuối.
+Khám: Da đỏ tía, mạch 164 lần/phút, huyết áp 66/40 mmHg, nhiệt độ 36,4 độ C, nhịp thở 58 lần/phút, SpO2 93% (khí trời). Gầy, da nứt bong, móng vàng.
+Xét nghiệm cận lâm sàng:
+Hct tĩnh mạch 69%.
+? Hai rối loạn cần nghĩ và sửa trước tiên phù hợp nhất là gì?
 + Hạ đường huyết và đa hồng cầu :: Dự trữ glycogen cạn, thiếu oxy mạn trong tử cung.
 - Tăng natri và suy giáp bẩm sinh :: Không giải thích Hct cao, run chi.
 - Tăng calci và tăng bạch cầu :: Không phải rối loạn thường gặp.
 - Bệnh màng trong và còn ống động mạch :: Bệnh của trẻ non.
 ! Già tháng: đói đường và đặc máu.
-?P5
-Bé gái sinh 28 tuần, nay 9 tháng tuổi đời, chưa ngồi vững một mình, lật tốt, cầm chuyền đồ vật. Ông bà lo "chậm phát triển". Đánh giá hợp lý?
+?P5 BS
+Trẻ gái, 9 tháng tuổi, đến khám vì ông bà lo "chậm phát triển".
+Bệnh sử: Chưa ngồi vững một mình, lật tốt, cầm chuyền đồ vật, cười với người quen.
+Tiền sử: Sinh lúc 28 tuần, siêu âm não bình thường khi xuất viện.
+Khám: Tỉnh, tiếp xúc tốt, mạch 124 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Trương lực cơ bình thường, vòng đầu theo đúng đường tăng trưởng.
+? Đánh giá phù hợp nhất là gì?
 + Phù hợp với tuổi hiệu chỉnh 6 tháng, tiếp tục theo dõi :: 9 tháng trừ 3 tháng sinh sớm.
 - Chậm phát triển nặng, cần chụp MRI não ngay lập tức :: Chưa tính tuổi hiệu chỉnh.
 - Bại não chắc chắn, bắt đầu tiêm botulinum sớm :: Không có dấu co cứng.
 - Bình thường, không cần khám phát triển nữa :: Trẻ cực non vẫn phải theo dõi sát.
 ! Phát triển thì trừ đi số tuần sinh sớm.
-?E6.3T
-Yếu tố nào làm tăng nguy cơ bệnh võng mạc ở trẻ sinh non mà ta kiểm soát được?
+?E6.3 PB
+Trẻ nam, 3 ngày tuổi, sinh lúc 27 tuần, đang thở CPAP, mẹ hỏi làm sao để con khỏi bị mù vì bệnh võng mạc.
+Bệnh sử: Bú sữa mẹ qua ống, dung nạp tốt. SpO₂ trên máy thường ở mức 98–100% với FiO₂ 40%.
+Tiền sử: Đã tiêm vitamin K sau sinh.
+Khám: Hồng, mạch 150 lần/phút, huyết áp 48/28 mmHg, nhiệt độ 36,7 độ C, nhịp thở 50 lần/phút, SpO2 99% (đang thở CPAP). Cân nặng 980 g.
+? Yếu tố nguy cơ kiểm soát được, phù hợp nhất là gì?
 + Thở oxy quá mức cần thiết :: Giữ SpO₂ 90–95%.
 - Ánh sáng phòng ban ngày :: Không phải nguyên nhân.
 - Uống sữa mẹ quá sớm :: Sữa mẹ còn bảo vệ.
 - Tiêm vitamin K sau sinh :: Không liên quan.
 ! Oxy vừa đủ để giữ đôi mắt.
-?E1.4
-Tại trạm y tế, bé 33 tuần 1.700 g vừa sinh, hồng, thở tốt, chưa có lồng ấp, phải chuyển viện 40 km. Cách giữ ấm tốt nhất trên đường?
+?E1.4 PB
+Trẻ gái vừa sinh ở tuổi thai 33 tuần tại trạm y tế, phải chuyển viện 40 km, trạm chưa có lồng ấp.
+Bệnh sử: Khóc to sau sinh.
+Tiền sử: Mẹ khỏe, sinh thường, đi cùng con được.
+Khám: Hồng, mạch 146 lần/phút, nhiệt độ 36,6 độ C, nhịp thở 48 lần/phút, SpO2 95% (khí trời). Cân nặng 1.700 g. Thở tốt.
+? Cách giữ ấm phù hợp nhất trên đường là gì?
 + Da kề da trên ngực mẹ, đội mũ, ủ khăn ngoài :: Kangaroo hiệu quả, vừa theo dõi được trẻ.
 - Đặt chai nước nóng sát hai bên người trẻ :: Dễ phỏng da mỏng.
 - Quấn khăn ẩm rồi đặt nằm riêng trên băng ca :: Bay hơi làm lạnh thêm.
 - Bật máy lạnh chiều nóng, để trẻ mặc tã thôi :: Da trần mất nhiệt nhanh.
 ! Lồng ấp tốt nhất trên đường: ngực mẹ.
-?E2.5
-Bé 25 tuần 700 g vừa sinh tại bệnh viện tuyến cuối. Trong phút vàng đầu tiên, chuỗi việc hợp lý nhất?
+?E2.5 CT
+Trẻ trai vừa sinh ở tuổi thai 25 tuần tại bệnh viện tuyến cuối, ê-kíp hồi sức đã sẵn sàng.
+Bệnh sử: Có cử động, thở yếu.
+Tiền sử: Mẹ đã tiêm đủ corticoid và magnesium sulfate.
+Khám: Cân nặng 700 g, nhịp tim 120 lần/phút, co lõm ngực.
+? Trong phút vàng đầu tiên, chuỗi việc phù hợp nhất là gì?
 + Bọc túi nhựa không lau khô, CPAP, oxy tăng dần theo SpO₂ :: Ngừa hạ nhiệt, giữ phổi mở, tránh dư oxy.
 - Lau khô kỹ, tắm sạch, rồi cho nằm giường sưởi thở khí trời :: Trẻ cực non mất nhiệt rất nhanh.
 - Oxy 100% ngay từ đầu và giữ SpO₂ 99% trong giờ đầu tiên :: Dư oxy gây hại.
@@ -496,64 +666,115 @@ Bé 25 tuần 700 g vừa sinh tại bệnh viện tuyến cuối. Trong phút v
 - Không dùng ceftriaxone khi vàng da.
 !! Bẫy thi: CRP bình thường lúc vài giờ tuổi **không** loại trừ nhiễm trùng.
 == Q
-?P3
-Bé 12 ngày tuổi, bú kém từ sáng, sốt 38,4 °C, khám không thấy ổ nhiễm trùng, trông vẫn hồng. Bước xử trí đúng?
+?P3 CT
+Trẻ nam, 12 ngày tuổi, được đưa đến khám vì sốt và bú kém từ sáng.
+Bệnh sử: Bú giảm một nửa. Không ho, không tiêu chảy.
+Tiền sử: Thai 39 tuần, sinh thường, xuất viện ngày 2.
+Khám: Hồng, mạch 168 lần/phút, huyết áp 68/40 mmHg, nhiệt độ 38,4 độ C, nhịp thở 48 lần/phút, SpO2 97% (khí trời). Thóp phẳng, không thấy ổ nhiễm trùng.
+? Bước xử trí phù hợp nhất là gì?
 + Nhập viện, cấy máu, nước tiểu, dịch não tủy, kháng sinh :: Sốt ở trẻ ≤ 28 ngày luôn là cấp cứu.
 - Paracetamol, dặn mẹ theo dõi tại nhà thêm 24 giờ :: Có thể nhiễm khuẩn huyết dù còn hồng.
 - Chỉ thử công thức máu, bình thường thì cho về :: Bạch cầu bình thường không loại trừ.
 - Amoxicillin uống 7 ngày và hẹn khám lại :: Hấp thu thất thường, che mất viêm màng não.
 ! Dưới 28 ngày: có sốt là vào viện.
-?P4
-Bé 26 tuần, 18 ngày tuổi, có catheter trung tâm nuôi ăn, nay ngưng thở nhiều, 35,7 °C, tiểu cầu từ 180.000 còn 62.000. Phác đồ ban đầu hợp lý?
+?P4 TH
+Trẻ gái, 18 ngày tuổi, sinh lúc 26 tuần, nay ngưng thở nhiều.
+Bệnh sử: Có catheter trung tâm để nuôi ăn 12 ngày nay.
+Tiền sử: Đã dùng kháng sinh 5 ngày đầu đời.
+Khám: Lừ đừ, mạch 174 lần/phút, huyết áp 40/22 mmHg, nhiệt độ 35,7 độ C, nhịp thở 40 lần/phút, SpO2 88% (khí trời). Chi lạnh.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu từ 180.000 còn 62.000/mm3.
+? Phác đồ ban đầu phù hợp nhất là gì?
 + Vancomycin kèm thuốc phủ Gram âm, xem lại catheter :: Nhiễm trùng muộn liên quan catheter.
 - Ampicillin và gentamicin như trẻ vừa mới sinh :: Không phủ tụ cầu coagulase âm.
 - Penicillin G đơn thuần vì nghi liên cầu nhóm B :: Ít gặp trong bối cảnh này.
 - Chỉ caffeine vì đây là ngưng thở của trẻ non :: Có hạ nhiệt, giảm tiểu cầu: nhiễm trùng.
 ! Catheter và tiểu cầu tụt: vanco.
-?P5
-Bé 9 ngày tuổi co giật, 36 °C, có 4 mụn nước nhỏ trên da đầu. Dịch não tủy: bạch cầu 90, chủ yếu lympho, hồng cầu 300, đạm 180. ALT 620. Đã cho ampicillin và cefotaxime. Bổ sung nào cứu bé?
+?P5 TH
+Trẻ nam, 9 ngày tuổi, nhập khoa Cấp cứu vì co giật.
+Bệnh sử: Bú kém 1 ngày. Đã cho ampicillin và cefotaxime.
+Tiền sử: Sinh thường, mẹ không có tổn thương sinh dục nào nhìn thấy.
+Khám: Lừ đừ, mạch 166 lần/phút, huyết áp 60/36 mmHg, nhiệt độ 36 độ C, nhịp thở 50 lần/phút, SpO2 94% (khí trời). Bốn mụn nước nhỏ trên da đầu.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: bạch cầu 90, chủ yếu lympho, hồng cầu 300, đạm 180 mg/dL.
+ALT 620 U/L.
+? Thuốc bổ sung phù hợp nhất là gì?
 + Acyclovir tĩnh mạch :: Nhiễm HSV lan tỏa: mụn nước, co giật, viêm gan.
 - Vancomycin tĩnh mạch :: Không điều trị virus.
 - Ganciclovir uống :: Dành cho CMV.
 - Phenytoin và chờ PCR :: Trễ acyclovir làm tăng tử vong.
 ! Mụn nước – co giật – men gan: acyclovir ngay.
-?P4
-Bé 39 tuần, 4 giờ tuổi, khỏe, bú tốt. Mẹ ối vỡ 20 giờ, không sốt, liên cầu nhóm B âm tính. EOS calculator: 0,3/1.000. Xử trí?
+?P4 PH
+Trẻ gái, 4 giờ tuổi, sinh lúc 39 tuần, được đánh giá nguy cơ nhiễm trùng vì mẹ ối vỡ lâu.
+Bệnh sử: Khỏe, bú tốt.
+Tiền sử: Mẹ ối vỡ 20 giờ, không sốt, liên cầu nhóm B âm tính.
+Khám: Hồng, mạch 138 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Khám bình thường.
+Xét nghiệm cận lâm sàng:
+EOS calculator: nguy cơ 0,3/1.000.
+? Xử trí phù hợp nhất là gì?
 + Theo dõi lâm sàng, chưa cấy máu và chưa kháng sinh :: Nguy cơ thấp, trẻ khỏe: đèn xanh.
 - Ampicillin và gentamicin ngay vì ối vỡ trên 18 giờ :: Dùng thừa kháng sinh hại hệ vi sinh, tách mẹ con.
 - Chọc dò tủy sống thường quy cho mọi trẻ ối vỡ lâu :: Trẻ không triệu chứng thì không cần.
 - Cho xuất viện ngay vì xét nghiệm của mẹ âm tính :: Vẫn cần theo dõi ít nhất 24–48 giờ.
 ! Trẻ khỏe, đèn xanh: chỉ cần nhìn kỹ.
-?P5
-Bé 36 tuần được cho ampicillin và gentamicin lúc 2 giờ tuổi vì thở nhanh. Sau 48 giờ: khỏe, bú tốt, cấy máu âm, CRP 3 mg/L hai lần. Quyết định đúng?
+?P5 TH
+Trẻ nam, 2 ngày tuổi, sinh lúc 36 tuần, được xem lại kháng sinh sau 48 giờ.
+Bệnh sử: Dùng ampicillin và gentamicin từ lúc 2 giờ tuổi vì thở nhanh. Nay khỏe, bú tốt.
+Tiền sử: Mẹ không sốt, ối vỡ 6 giờ.
+Khám: Hồng, mạch 140 lần/phút, huyết áp 62/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Phổi trong.
+Xét nghiệm cận lâm sàng:
+Cấy máu âm tính sau 48 giờ; CRP 3 mg/L hai lần.
+? Quyết định phù hợp nhất là gì?
 + Ngưng kháng sinh :: Cấy âm, lâm sàng tốt sau 36–48 giờ.
 - Dùng cho đủ 7 ngày để an toàn :: Tăng viêm ruột hoại tử, kháng thuốc.
 - Đổi sang uống thêm 5 ngày :: Không còn chỉ định.
 - Nâng lên cefotaxime vì đã sinh non :: Không có nhiễm trùng.
 ! Biết dừng cũng là điều trị.
-?E3.3T
-Chỉ số huyết học nào đặc hiệu hơn cho nhiễm trùng huyết sơ sinh?
+?E3.3 CL
+Trẻ gái, 6 giờ tuổi, sinh lúc 38 tuần, lừ đừ và bú kém, bác sĩ nghi nhiễm trùng huyết và xem công thức máu.
+Bệnh sử: Bỏ một cữ bú.
+Tiền sử: Ối vỡ 22 giờ, mẹ sốt 38,2 độ C.
+Khám: Lừ đừ, mạch 166 lần/phút, huyết áp 56/32 mmHg, nhiệt độ 36 độ C, nhịp thở 62 lần/phút, SpO2 94% (khí trời). Da nổi bông nhẹ.
+Xét nghiệm cận lâm sàng:
+Công thức máu lấy lúc 6 giờ tuổi, vừa có kết quả.
+? Kết quả huyết học đặc hiệu hơn, phù hợp nhất với nhiễm trùng huyết sơ sinh là gì?
 + Bạch cầu dưới 5.000/mm³ :: Độ nhạy thấp nhưng đặc hiệu trên 90%.
 - Bạch cầu 18.000/mm³ lúc 6 giờ tuổi :: Bình thường ở trẻ mới sinh.
 - Hồng cầu nhân 3 trên 100 bạch cầu :: Có thể gặp bình thường.
 - Tiểu cầu 220.000/mm³ :: Bình thường.
 ! Sơ sinh: bạch cầu cạn mới đáng sợ.
-?E4.4
-Bé 20 ngày tuổi viêm màng não do E. coli, đáp ứng tốt với cefotaxime. Thời gian kháng sinh tối thiểu?
+?E4.4 TH
+Trẻ nam, 20 ngày tuổi, đang điều trị viêm màng não, mẹ hỏi bao giờ được ngưng thuốc.
+Bệnh sử: Hết sốt từ ngày 3, bú tốt.
+Tiền sử: Sinh lúc 38 tuần.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 70/42 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Thóp phẳng, không co giật.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: cấy ra E. coli nhạy cefotaxime, chọc lại sau 48 giờ đã vô trùng.
+? Thời gian kháng sinh tối thiểu phù hợp nhất là bao lâu?
 + 21 ngày :: Vi trùng Gram âm cần lâu nhất.
 - 7 ngày :: Thời gian cho não mô cầu.
 - 10 ngày :: Thời gian cho phế cầu ở trẻ lớn.
 - 14 ngày :: Thời gian cho liên cầu nhóm B không biến chứng.
 ! Gram âm: ba tuần.
-?E5.4
-Bé 30 giờ tuổi, bú kém, thở rên, 35,8 °C, HA 38/20, da nổi bông. Bác sĩ muốn chọc dò tủy sống trước khi cho kháng sinh. Ý kiến đúng?
+?E5.4 CT
+Trẻ nam, 30 giờ tuổi, bú kém, thở rên, bác sĩ muốn chọc dò tủy sống trước khi cho kháng sinh.
+Bệnh sử: Xấu đi nhanh trong 3 giờ.
+Tiền sử: Thai 38 tuần, ối vỡ 20 giờ.
+Khám: Li bì, mạch 182 lần/phút, huyết áp 38/20 mmHg, nhiệt độ 35,8 độ C, nhịp thở 70 lần/phút, SpO2 88% (khí trời). Da nổi bông, đổ đầy mao mạch 5 giây.
+? Ý kiến phù hợp nhất là gì?
 + Cấy máu, kháng sinh và dịch ngay, chọc dò khi ổn :: Đang sốc: chọc dò lúc này nguy hiểm.
 - Đồng ý, phải có dịch não tủy mới được cho kháng sinh :: Mỗi giờ trễ tăng tử vong.
 - Bỏ hẳn chọc dò, chỉ dựa vào cấy máu là đủ :: Cấy máu âm vẫn có thể viêm màng não.
 - Chụp MRI não trước để quyết định chọc dò :: Không khả thi khi đang sốc.
 ! Sốc thì thuốc trước, kim sau.
-?E6.5
-Bé đủ tháng 14 giờ tuổi: vàng da tới ngực, li bì, lách to. Mẹ sốt nhẹ, đau cơ, đi tiêu chảy hai tuần trước sinh sau khi ăn phô mai tươi nhập. Ối màu nâu. Cấy máu có trực khuẩn Gram dương. Thuốc bắt buộc phải có?
+?E6.5 TH
+Trẻ gái, 14 giờ tuổi, sinh lúc 38 tuần, vàng da sớm và li bì.
+Bệnh sử: Bỏ bú từ 10 giờ tuổi.
+Tiền sử: Mẹ sốt nhẹ, đau cơ, tiêu chảy hai tuần trước sinh, sau khi ăn phô mai tươi nhập. Ối màu nâu.
+Khám: Li bì, mạch 174 lần/phút, huyết áp 48/28 mmHg, nhiệt độ 36 độ C, nhịp thở 64 lần/phút, SpO2 91% (khí trời). Vàng da tới ngực, lách to.
+Xét nghiệm cận lâm sàng:
+Cấy máu: trực khuẩn Gram dương.
+? Thuốc bắt buộc phải có, phù hợp nhất là gì?
 + Ampicillin :: Listeria: cephalosporin không có tác dụng.
 - Cefotaxime đơn thuần :: Listeria kháng tự nhiên.
 - Ceftriaxone đơn thuần :: Kháng, lại tăng vàng da nhân.
@@ -604,57 +825,104 @@ Bé đủ tháng 14 giờ tuổi: vàng da tới ngực, li bì, lách to. Mẹ 
 - Đủ tháng bị: tìm tim bẩm sinh, đa hồng cầu.
 !! Bẫy thi: hơi trong thành ruột **chưa** phải chỉ định mổ.
 == Q
-?P3
-Bé 28 tuần, 16 ngày tuổi, đang tăng sữa công thức. Hôm nay chướng bụng, dịch dạ dày xanh, phân máu, ngưng thở. X-quang: hơi trong thành ruột, không hơi tự do. Xử trí ban đầu?
+?P3 CT
+Trẻ nam, 16 ngày tuổi, sinh lúc 28 tuần, chướng bụng và ngưng thở từ sáng nay.
+Bệnh sử: Đang tăng dần sữa công thức. Dịch dạ dày xanh, phân máu.
+Tiền sử: Bệnh màng trong, đã cai máy.
+Khám: Lừ đừ, mạch 170 lần/phút, huyết áp 48/28 mmHg, nhiệt độ 36,1 độ C, nhịp thở 58 lần/phút, SpO2 91% (khí trời). Bụng chướng, mềm.
+Xét nghiệm cận lâm sàng:
+X quang bụng: hơi trong thành ruột, không hơi tự do.
+? Xử trí ban đầu phù hợp nhất là gì?
 + Nhịn ăn, hút dạ dày, nuôi tĩnh mạch, kháng sinh :: Bell II: điều trị nội, theo dõi sát.
 - Mổ cắt ruột cấp cứu ngay trong giờ đầu :: Chưa thủng, chưa thất bại nội khoa.
 - Đổi sang sữa thủy phân và cho ăn tiếp :: Ruột đang hoại tử, phải nghỉ.
 - Thụt tháo bằng dung dịch cản quang :: Dễ thủng ruột.
 ! Hơi thành ruột: cho ruột nghỉ.
-?P4
-Bé viêm ruột hoại tử ngày thứ 2, đang điều trị nội. X-quang nằm nghiêng trái thấy dải sáng giữa gan và thành bụng. Bước tiếp theo?
+?P4 CT
+Trẻ gái, 14 ngày tuổi, sinh lúc 29 tuần, đang điều trị nội viêm ruột hoại tử ngày thứ 2.
+Bệnh sử: Bụng chướng tăng, ngưng thở nhiều hơn.
+Tiền sử: Nuôi ăn bằng sữa công thức từ ngày 5.
+Khám: Lừ đừ, mạch 182 lần/phút, huyết áp 40/22 mmHg, nhiệt độ 35,8 độ C, nhịp thở 64 lần/phút, SpO2 89% (đang thở CPAP). Bụng căng, ấn đau.
+Xét nghiệm cận lâm sàng:
+X quang bụng nằm nghiêng trái: dải sáng giữa gan và thành bụng.
+? Bước tiếp theo phù hợp nhất là gì?
 + Hội chẩn ngoại mổ khẩn :: Hơi tự do nghĩa là ruột đã thủng.
 - Thêm kháng nấm rồi chụp lại ngày mai :: Bỏ lỡ viêm phúc mạc do thủng.
 - Cho ăn lại lượng nhỏ kích thích ruột :: Chống chỉ định.
 - Chụp cản quang ruột non qua ống thông :: Không cần, đã rõ thủng.
 ! Sáng cạnh gan: gọi ngoại.
-?P5
-Bé 27 tuần 5 tuần tuổi, viêm ruột hoại tử điều trị nội khỏi 3 tuần trước, đã ăn lại. Nay chướng bụng tăng dần, ói mật, ít đi tiêu, không sốt, phân không máu, CRP 2. X-quang ruột giãn một đoạn, không hơi thành ruột. Nguyên nhân?
+?P5 CD
+Trẻ nam, 5 tuần tuổi, sinh lúc 27 tuần, chướng bụng tăng dần và ói mật.
+Bệnh sử: Ít đi tiêu, phân không máu, không sốt. Đã ăn lại được 2 tuần.
+Tiền sử: Viêm ruột hoại tử điều trị nội khỏi 3 tuần trước.
+Khám: Tỉnh, mạch 150 lần/phút, huyết áp 62/36 mmHg, nhiệt độ 36,8 độ C, nhịp thở 46 lần/phút, SpO2 96% (khí trời). Bụng chướng, thấy quai ruột nổi.
+Xét nghiệm cận lâm sàng:
+CRP 2 mg/L.
+X quang bụng: ruột giãn một đoạn, không hơi thành ruột.
+? Nguyên nhân phù hợp nhất là gì?
 + Hẹp ruột sau viêm ruột hoại tử :: Sẹo co rút sau vài tuần, hay ở đại tràng trái.
 - Viêm ruột hoại tử tái phát nặng :: Không có dấu nhiễm trùng, hơi thành ruột.
 - Dị ứng đạm sữa bò cấp :: Thường tiêu máu, ít gây tắc ruột.
 - Bệnh Hirschsprung di truyền :: Có thể giống, nhưng tiền sử gợi ý hẹp.
 ! Khỏi rồi lại tắc: tìm chỗ hẹp.
-?P4
-Bé đủ tháng 3 ngày tuổi, tiêu máu, chướng bụng, hơi thành ruột. Khám: âm thổi, mạch bẹn yếu, SpO₂ chân thấp hơn tay. Xét nghiệm nào giúp tìm nguyên nhân nền?
+?P4 CL 86
+Trẻ nam, 3 ngày tuổi, sinh lúc 39 tuần, tiêu máu và chướng bụng.
+Bệnh sử: Bú mẹ, bú kém từ hôm qua, thở nhanh khi bú.
+Tiền sử: Mẹ khỏe, sinh thường, không ngạt.
+Khám: Lừ đừ, mạch 174 lần/phút, huyết áp 58/34 mmHg, nhiệt độ 36,3 độ C, nhịp thở 66 lần/phút, SpO2 95% (khí trời), SpO2 chân thấp hơn tay. Tim có âm thổi, mạch bẹn yếu, bụng chướng.
+Xét nghiệm cận lâm sàng:
+X quang bụng: hơi trong thành ruột.
+? Xét nghiệm phù hợp nhất để tìm nguyên nhân nền là gì?
 + Siêu âm tim :: Tim bẩm sinh làm giảm tưới máu ruột ở trẻ đủ tháng.
 - Sinh thiết trực tràng :: Tìm Hirschsprung, không giải thích mạch bẹn yếu.
 - Test mồ hôi :: Tìm xơ nang.
 - Đo TSH và FT4 :: Suy giáp không gây tình trạng này.
 ! Đủ tháng mà hoại tử ruột: nhìn tim.
-?P5
-Khoa sơ sinh muốn giảm viêm ruột hoại tử ở trẻ < 1.500 g. Mẹ nhiều trẻ chưa đủ sữa. Kế hoạch có lợi nhất?
+?P5 PB
+Một khoa Sơ sinh muốn giảm số ca viêm ruột hoại tử ở trẻ dưới 1.500 g.
+Bệnh sử: Nhiều bà mẹ chưa đủ sữa trong tuần đầu nên trẻ phải dùng sữa công thức.
+Bối cảnh: Trong năm có 9 trên 84 trẻ dưới 1.500 g bị viêm ruột hoại tử, 7 trẻ trong số đó ăn sữa công thức. Mỗi bác sĩ tăng lượng sữa theo một cách khác nhau. Bệnh viện vừa mở ngân hàng sữa mẹ.
+? Kế hoạch phù hợp nhất là gì?
 + Dùng sữa mẹ hiến tặng thanh trùng, tăng ăn từ từ :: Sữa mẹ là biện pháp bảo vệ mạnh nhất.
 - Nhịn ăn hoàn toàn trong ba tuần đầu sau sinh :: Teo niêm mạc ruột, tăng nhiễm trùng.
 - Ranitidine dự phòng cho tất cả trẻ rất nhẹ cân :: Giảm acid làm tăng viêm ruột hoại tử.
 - Kháng sinh phổ rộng 14 ngày cho mọi trẻ non :: Rối loạn hệ vi sinh, tăng nguy cơ.
 ! Sữa người cho ruột non.
-?E1.3T
-Hình ảnh X-quang đặc trưng xác định viêm ruột hoại tử?
+?E1.3 CL
+Trẻ gái, 12 ngày tuổi, sinh lúc 27 tuần, chướng bụng, dịch dạ dày xanh, bác sĩ xem phim X quang để xác định viêm ruột hoại tử.
+Bệnh sử: Phân lẫn máu từ sáng, ngưng thở 3 lần.
+Tiền sử: Đang ăn sữa công thức 60 mL/kg/ngày.
+Khám: Lừ đừ, mạch 172 lần/phút, huyết áp 46/26 mmHg, nhiệt độ 36 độ C, nhịp thở 56 lần/phút, SpO2 90% (đang thở CPAP). Bụng chướng, thành bụng chưa đỏ.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 118.000/mm3; CRP 38 mg/L.
+? Hình ảnh X quang xác định bệnh phù hợp nhất là gì?
 + Hơi trong thành ruột :: Tương ứng Bell II.
 - Dấu bóng đôi :: Tắc tá tràng.
 - Mức nước hơi rải rác :: Tắc ruột chung, không đặc hiệu.
 - Hình bã cà phê hố chậu phải :: Gợi ý tắc ruột phân su.
 ! Thành ruột có bọt khí.
-?E2.4
-Bé 30 tuần Bell IIB sau 24 giờ điều trị nội: tiểu cầu 140.000 → 32.000, pH 7,12, thành bụng đỏ, sờ khối cố định hố chậu phải, X-quang không hơi tự do. Quyết định?
+?E2.4 CT
+Trẻ nam, 15 ngày tuổi, sinh lúc 30 tuần, viêm ruột hoại tử Bell IIB sau 24 giờ điều trị nội.
+Bệnh sử: Xấu dần dù đã nhịn ăn, kháng sinh, hồi sức dịch.
+Tiền sử: Nuôi ăn bằng sữa công thức.
+Khám: Li bì, mạch 186 lần/phút, huyết áp 40/20 mmHg, nhiệt độ 35,7 độ C, nhịp thở 40 lần/phút, SpO2 90% (đang thở máy). Thành bụng đỏ, sờ khối cố định hố chậu phải.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 140.000 xuống 32.000/mm3; pH 7,12.
+X quang bụng: không hơi tự do.
+? Quyết định phù hợp nhất là gì?
 + Can thiệp ngoại khoa :: Xấu đi dù điều trị nội tối đa, dấu hoại tử toàn bộ thành.
 - Chờ đến khi có hơi tự do mới mổ :: Không phải lúc nào cũng có hơi tự do.
 - Truyền tiểu cầu rồi cho ăn lại :: Không giải quyết ruột chết.
 - Tăng liều dopamine và chờ 3 ngày :: Trì hoãn nguy hiểm.
 ! Bụng đỏ, khối cứng, toan: đừng đợi hơi.
-?E3.5
-Bé 24 tuần 620 g, 5 ngày tuổi, chưa ăn sữa, vừa dùng indomethacin và hydrocortisone. Bụng xanh, chướng, X-quang hơi tự do, không hơi thành ruột, HA ổn. Chẩn đoán phù hợp hơn viêm ruột hoại tử?
+?E3.5 CD
+Trẻ nam, 5 ngày tuổi, sinh lúc 24 tuần, bụng xanh và chướng đột ngột.
+Bệnh sử: Chưa ăn sữa. Vừa dùng indomethacin và hydrocortisone.
+Tiền sử: Còn ống động mạch.
+Khám: Mạch 162 lần/phút, huyết áp 36/20 mmHg, nhiệt độ 36,4 độ C, nhịp thở 42 lần/phút, SpO2 92% (đang thở máy). Cân nặng 620 g. Bụng chướng, da bụng màu xanh.
+Xét nghiệm cận lâm sàng:
+X quang bụng: hơi tự do, không hơi thành ruột.
+? Chẩn đoán phù hợp nhất là gì?
 + Thủng ruột tự phát khu trú :: Tuần đầu, chưa ăn, không hơi thành ruột, có thuốc nguy cơ.
 - Tắc ruột phân su do xơ nang :: Không gây hơi tự do sớm kiểu này.
 - Teo tá tràng bẩm sinh :: Bóng đôi, ói mật từ ngày đầu.

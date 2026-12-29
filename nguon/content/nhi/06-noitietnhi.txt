@@ -41,57 +41,103 @@
 - Lặn: con sau nguy cơ **25%**.
 !! Bẫy thi: hẹp môn vị cũng ói tuần 3–5 nhưng **kali thấp, kiềm**; bệnh này **kali cao, toan**.
 == Q
-?P3
-Bé trai 16 ngày tuổi ói nhiều, sụt cân, lừ đừ, HA 46/22, da bìu sạm. Na 116, K 7,8, đường huyết 38, HCO₃⁻ 12. Điều trị đầu tiên?
+?P3 TH
+Trẻ nam, 16 ngày tuổi, nhập khoa Cấp cứu vì ói nhiều, sụt cân.
+Bệnh sử: Bú kém, lừ đừ 2 ngày.
+Tiền sử: Sinh đủ tháng.
+Khám: Lừ đừ, mạch 186 lần/phút, huyết áp 46/22 mmHg, nhiệt độ 36,1 độ C, nhịp thở 52 lần/phút, SpO2 94% (khí trời). Da bìu sạm, đổ đầy mao mạch 5 giây.
+Xét nghiệm cận lâm sàng:
+Na 116 mmol/L; K 7,8 mmol/L; đường huyết 38 mg/dL; HCO₃⁻ 12 mmol/L.
+? Điều trị đầu tiên phù hợp nhất là gì?
 + NaCl 0,9%, dextrose và hydrocortisone tĩnh mạch :: Cơn suy thượng thận mất muối.
 - NaCl 0,45% pha kali 40 mEq/L truyền chậm :: Kali đang rất cao.
 - Mổ cơ môn vị khẩn sau khi siêu âm bụng :: Hẹp môn vị có kali thấp, kiềm.
 - Kháng sinh đơn thuần, chờ kết quả 17-OHP :: Chờ là chết.
 ! Natri thấp, kali cao, sốc: hydrocortisone.
-?P4
-Trẻ sơ sinh có âm vật to, môi lớn dính, không sờ thấy tinh hoàn. Hai xét nghiệm giúp nhất trong 48 giờ đầu?
+?P4 CL
+Trẻ sơ sinh đủ tháng 6 giờ tuổi, được khám vì cơ quan sinh dục ngoài không rõ là nam hay nữ.
+Bệnh sử: Bú tốt, đã tiểu.
+Tiền sử: Mẹ không dùng thuốc nội tiết. Cha mẹ là anh em họ xa.
+Khám: Hồng, mạch 142 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Âm vật to, môi lớn dính, không sờ thấy tinh hoàn.
+? Hai xét nghiệm phù hợp nhất trong 48 giờ đầu là gì?
 + 17-OH progesterone và nhiễm sắc thể đồ :: Nghi bé gái 46,XX bị thiếu 21-hydroxylase.
 - TSH máu gót chân và siêu âm tuyến giáp :: Không giải thích cơ quan sinh dục.
 - Test mồ hôi và định lượng elastase phân :: Tìm xơ nang.
 - Đo testosterone mẹ và siêu âm não của bé :: Không đủ để chẩn đoán.
 ! Chưa rõ giới tính: 17-OHP trước khi sốc.
-?P5
-Bé 5 tuổi thiếu 21-hydroxylase thể mất muối, đang uống hydrocortisone và fludrocortisone. Hôm nay sốt 39 °C, ói 4 lần, không giữ được thuốc. Mẹ gọi hỏi. Lời khuyên đúng?
+?P5 GT
+Trẻ gái, 5 tuổi, sốt và ói, mẹ gọi điện hỏi bác sĩ.
+Bệnh sử: Hôm nay sốt 39 độ C, ói 4 lần, không giữ được thuốc. Còn tỉnh, mệt, tay chân ấm. Nhà có sẵn ống hydrocortisone tiêm, cách bệnh viện 30 phút.
+Tiền sử: Thiếu 21-hydroxylase thể mất muối, uống hydrocortisone và fludrocortisone.
+? Lời khuyên phù hợp nhất là gì?
 + Tiêm hydrocortisone ngay rồi đến cấp cứu :: Không uống được khi đang stress: phải đi đường tiêm.
 - Uống lại liều thường ngày vào sáng hôm sau :: Nguy cơ cơn suy thượng thận.
 - Tạm ngưng hydrocortisone vì bé đang bị sốt :: Ngưng là nguy hiểm nhất.
 - Uống gấp đôi fludrocortisone, không cần đi khám :: Không thay được cortisol.
 ! Ói thuốc là cấp cứu.
-?P4
-Bé gái 14 tuổi chưa có ngực, chưa có kinh, HA 152/98, K 2,9, 17-OHP không tăng, progesterone cao, androgen rất thấp, nhiễm sắc thể 46,XX. Thiếu men nào?
+?P4 CD
+Trẻ gái, 14 tuổi, đến khám vì chưa có ngực, chưa có kinh.
+Bệnh sử: Hay mỏi cơ.
+Tiền sử: Cha mẹ cùng họ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 152/98 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Không lông mu, không lông nách, vú chưa phát triển.
+Xét nghiệm cận lâm sàng:
+K 2,9 mmol/L; 17-OHP không tăng; progesterone cao; androgen rất thấp.
+Nhiễm sắc thể 46,XX.
+? Men bị thiếu phù hợp nhất là gì?
 + 17α-hydroxylase :: Tăng huyết áp, kali thấp, không có hormone sinh dục.
 - 21-hydroxylase :: Huyết áp thấp, androgen cao.
 - 11β-hydroxylase :: Huyết áp cao nhưng có nam hóa.
 - 5α-reductase :: Không gây tăng huyết áp, gặp ở 46,XY.
 ! Cao áp mà không dậy thì: số 17.
-?P5
-Bé trai 6 tuổi có lông mu, dương vật to, cao vượt bạn, tuổi xương 11, hai tinh hoàn 2 mL, HA bình thường, 17-OHP 68 ng/mL. Vì sao đây không phải dậy thì sớm trung ương?
+?P5 CS
+Trẻ nam, 6 tuổi, đến khám vì có lông mu, cao vượt bạn.
+Bệnh sử: Lớn nhanh 1 năm nay.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Dương vật to, hai tinh hoàn 2 mL.
+Xét nghiệm cận lâm sàng:
+17-OHP 68 ng/mL.
+X quang bàn tay: tuổi xương 11.
+? Lý do phù hợp nhất để nói đây không phải dậy thì sớm trung ương là gì?
 + Tinh hoàn còn nhỏ: androgen đến từ thượng thận :: Trung ương thì tinh hoàn phải to ≥ 4 mL.
 - Tuổi xương tăng chỉ gặp trong dậy thì ngoại biên :: Gặp ở cả hai.
 - Bé trai không bao giờ bị dậy thì sớm trung ương :: Có, và hay do u.
 - Lông mu sớm luôn là sinh lý ở bé trai sáu tuổi :: Tuổi xương tăng 5 năm là bệnh lý.
 ! Bé trai dậy thì sớm: đo tinh hoàn trước.
-?E2.3T
-Xét nghiệm dùng để sàng lọc và chẩn đoán thiếu 21-hydroxylase?
+?E2.3 CL
+Trẻ gái, 8 ngày tuổi, mẹ xin tầm soát sớm vì con trai đầu mất lúc 3 tuần tuổi do ói và mất nước không rõ nguyên nhân.
+Bệnh sử: Bú tốt, chưa ói.
+Tiền sử: Sinh đủ tháng. Cha mẹ là anh em họ.
+Khám: Tỉnh, mạch 144 lần/phút, huyết áp 72/42 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Âm vật hơi to, da sậm ở nếp gấp.
+Xét nghiệm cận lâm sàng:
+Na 133 mmol/L; K 5,9 mmol/L.
+? Xét nghiệm phù hợp nhất để tìm thiếu 21-hydroxylase là gì?
 + 17-OH progesterone :: Chất nằm ngay trước chỗ nghẽn.
 - Cortisol nước tiểu 24 giờ :: Dùng trong hội chứng Cushing.
 - Aldosterone sau truyền muối :: Dùng tìm cường aldosterone.
 - Metanephrine huyết tương :: Dùng tìm u tủy thượng thận.
 ! 17-OHP.
-?E3.4
-Một cặp vợ chồng có con đầu bị thiếu 21-hydroxylase. Họ hỏi nguy cơ cho lần mang thai sau?
+?E3.4 GT
+Hai vợ chồng 29 và 31 tuổi đến phòng tư vấn di truyền trước khi có con thứ hai.
+Bệnh sử: Muốn biết khả năng con sau cũng bị bệnh.
+Tiền sử: Con đầu bị thiếu 21-hydroxylase thể mất muối, đang điều trị ổn. Hai vợ chồng khỏe mạnh.
+Khám: Cả hai có sinh hiệu và khám lâm sàng bình thường.
+Xét nghiệm cận lâm sàng:
+Xét nghiệm gen: cả hai đều mang một bản CYP21A2 đột biến.
+? Nguy cơ cho lần mang thai sau phù hợp nhất là bao nhiêu?
 + 25% :: Di truyền lặn trên nhiễm sắc thể thường.
 - 50% :: Là nguy cơ trở thành người mang gen.
 - Dưới 1% :: Chỉ đúng khi đột biến mới.
 - 25% ở bé trai, 0% ở bé gái :: Không liên kết giới tính.
 ! Lặn: một phần tư.
-?E4.5
-Bé 8 tuổi thiếu 21-hydroxylase: tăng 9 kg trong 1 năm, mặt tròn, chiều cao tăng 2 cm/năm, tuổi xương 7, 17-OHP rất thấp. Điều chỉnh hợp lý?
+?E4.5 TH
+Trẻ gái, 8 tuổi, tái khám vì tăng cân nhanh.
+Bệnh sử: Tăng 9 kg trong 1 năm, chiều cao tăng 2 cm/năm.
+Tiền sử: Thiếu 21-hydroxylase, uống hydrocortisone.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Mặt tròn, bụng to.
+Xét nghiệm cận lâm sàng:
+17-OHP rất thấp.
+X quang bàn tay: tuổi xương 7.
+? Cách điều chỉnh phù hợp nhất là gì?
 + Giảm liều hydrocortisone :: Quá liều corticoid: 17-OHP bị ức chế hẳn, chậm cao.
 - Tăng liều hydrocortisone :: Sẽ lùn và béo thêm.
 - Ngưng hẳn mọi thuốc hôm nay :: Gây cơn suy thượng thận.
@@ -139,64 +185,118 @@ Bé 8 tuổi thiếu 21-hydroxylase: tăng 9 kg trong 1 năm, mặt tròn, chi�
 - Xem lại chẩn đoán lúc **3 tuổi**.
 !! Bẫy thi: sàng lọc **âm tính** chưa loại trừ khi có triệu chứng – thử lại FT4, TSH.
 == Q
-?P3
-Bé 9 ngày tuổi khỏe, bú tốt. Máu gót chân TSH 88 mU/L; máu tĩnh mạch TSH 120, FT4 0,3 ng/dL. Việc đúng hôm nay?
+?P3 TH
+Trẻ nam, 9 ngày tuổi, được gọi tái khám vì xét nghiệm sàng lọc bất thường.
+Bệnh sử: Khỏe, bú tốt.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 140 lần/phút, huyết áp 72/42 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Khám bình thường.
+Xét nghiệm cận lâm sàng:
+Máu gót chân: TSH 88 mU/L.
+Máu tĩnh mạch: TSH 120 mU/L; FT4 0,3 ng/dL.
+? Việc làm phù hợp nhất hôm nay là gì?
 + Bắt đầu levothyroxine 10–15 µg/kg/ngày :: Mỗi ngày trễ là hại não.
 - Đặt lịch xạ hình, có kết quả rồi điều trị :: Hình ảnh không được làm trễ thuốc.
 - Thử lại sau 4 tuần vì bé chưa có triệu chứng :: Mới sinh thường chưa có dấu hiệu.
 - Cho mẹ uống iod và tiếp tục bú mẹ như thường :: Không sửa được suy giáp nguyên phát.
 ! Số xấu là uống thuốc, không đợi dấu.
-?P4
-Bé 5 tuần còn vàng da, ngủ nhiều, táo bón, khóc khàn, thoát vị rốn, lưỡi thè. Mẹ nói "lúc sinh thử máu gót chân bình thường rồi". Bước đúng?
+?P4 CL
+Trẻ gái, 5 tuần tuổi, đến khám vì còn vàng da, mẹ nói "lúc sinh thử máu gót chân bình thường rồi".
+Bệnh sử: Ngủ nhiều, táo bón, khóc khàn.
+Tiền sử: Sinh đủ tháng.
+Khám: Lờ đờ, mạch 106 lần/phút, huyết áp 76/44 mmHg, nhiệt độ 36,1 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Vàng da nhẹ, thoát vị rốn, lưỡi thè.
+? Bước xử trí phù hợp nhất là gì?
 + Thử lại TSH, FT4 ngay :: Sàng lọc có âm giả; lâm sàng quyết định.
 - Yên tâm vì đã sàng lọc âm tính :: Bỏ sót bệnh hại não.
 - Đổi sữa và cho men tiêu hóa :: Không giải thích các dấu khác.
 - Chỉ chiếu đèn vì đây là vàng da :: Bỏ sót nguyên nhân.
 ! Tin em bé hơn tin tờ giấy cũ.
-?P5
-Bé trai 3 tuần: hạ đường huyết tái diễn, dương vật 1,5 cm, vàng da, TSH 1,2, FT4 0,4 ng/dL, cortisol sáng rất thấp. Thứ tự điều trị?
+?P5 TH
+Trẻ nam, 3 tuần tuổi, nằm viện vì hạ đường huyết tái diễn.
+Bệnh sử: Bú kém, ngủ nhiều.
+Tiền sử: Sinh đủ tháng.
+Khám: Lừ đừ, mạch 128 lần/phút, huyết áp 66/36 mmHg, nhiệt độ 36,2 độ C, nhịp thở 40 lần/phút, SpO2 97% (khí trời). Vàng da, dương vật 1,5 cm.
+Xét nghiệm cận lâm sàng:
+TSH 1,2 mU/L; FT4 0,4 ng/dL; cortisol sáng rất thấp; đường huyết 42 mg/dL.
+? Thứ tự điều trị phù hợp nhất là gì?
 + Hydrocortisone trước, levothyroxine sau :: Suy tuyến yên: cho giáp trước gây suy thượng thận cấp.
 - Levothyroxine trước, hydrocortisone sau 1 tháng :: Nguy hiểm.
 - Chỉ levothyroxine vì đây là suy giáp nguyên phát :: TSH không cao nên là trung ương.
 - Chỉ cho ăn thường xuyên hơn, chưa cần hormone :: Bỏ sót suy tuyến yên.
 ! Mở cửa cortisol trước khi mời T4.
-?P4
-Bé 6 tháng suy giáp bẩm sinh đang uống levothyroxine đủ liều, TSH vẫn 34. Mẹ pha thuốc vào bình sữa đậu nành cùng lúc với siro sắt. Xử trí?
+?P4 TH
+Trẻ gái, 6 tháng tuổi, tái khám suy giáp bẩm sinh.
+Bệnh sử: Uống levothyroxine đủ liều. Mẹ pha thuốc vào bình sữa đậu nành cùng lúc với siro sắt.
+Tiền sử: Tuyến giáp lạc chỗ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,6 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Da hơi khô.
+Xét nghiệm cận lâm sàng:
+TSH 34 mU/L.
+? Xử trí phù hợp nhất là gì?
 + Uống riêng thuốc với ít nước, cách sắt vài giờ :: Đậu nành, sắt giảm hấp thu.
 - Tăng gấp ba liều levothyroxine ngay hôm nay :: Chưa sửa cách uống, dễ quá liều.
 - Đổi sang T3 vì bé không đáp ứng được với T4 :: Không cần.
 - Ngưng thuốc vì thuốc đã không còn hiệu quả nữa :: Hại não.
 ! Trước khi tăng liều, xem cách uống.
-?P5
-Bé 14 giờ tuổi, mẹ xin về sớm nên được lấy máu gót chân ngay. TSH 32 mU/L. Bé khỏe. Diễn giải và bước tiếp?
+?P5 CL
+Trẻ nam, 14 giờ tuổi, sinh đủ tháng, được lấy máu gót chân sớm vì mẹ xin về.
+Bệnh sử: Bú tốt, đã tiêu phân su.
+Tiền sử: Mẹ không bệnh tuyến giáp.
+Khám: Hồng, mạch 138 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Khám bình thường.
+Xét nghiệm cận lâm sàng:
+Máu gót chân lấy ngay lúc này: TSH 32 mU/L.
+? Cách diễn giải và bước tiếp theo phù hợp nhất là gì?
 + TSH tăng sinh lý sau sinh, lấy lại mẫu sau 48 giờ :: Lấy trước 24 giờ dễ dương giả.
 - Suy giáp chắc chắn, uống levothyroxine suốt đời :: Chưa đủ căn cứ.
 - Bình thường, không cần phải thử lại lần nào nữa :: Phải có mẫu đúng ngày.
 - Cường giáp sơ sinh do mẹ, cho uống methimazole :: Cường giáp có TSH thấp.
 ! Máu gót chân: đợi đủ ngày.
-?E5.3T
-Liều khởi đầu levothyroxine cho trẻ sơ sinh suy giáp bẩm sinh?
+?E5.3 TH
+Trẻ gái, 11 ngày tuổi, vừa được xác nhận suy giáp bẩm sinh, bác sĩ ghi toa ngay trong buổi khám.
+Bệnh sử: Bú được, ngủ nhiều.
+Tiền sử: Sinh lúc 39 tuần.
+Khám: Tỉnh, mạch 130 lần/phút, huyết áp 72/42 mmHg, nhiệt độ 36,6 độ C, nhịp thở 40 lần/phút, SpO2 98% (khí trời). Cân nặng 3,3 kg. Thóp sau rộng.
+Xét nghiệm cận lâm sàng:
+TSH 146 mU/L; FT4 0,2 ng/dL.
+? Liều khởi đầu levothyroxine phù hợp nhất là bao nhiêu?
 + 10–15 µg/kg/ngày :: Cao hơn hẳn người lớn.
 - 1–2 µg/kg/ngày :: Liều của người lớn.
 - 50–100 µg/kg/ngày :: Quá liều nguy hiểm.
 - 10–15 mg/kg/ngày :: Sai đơn vị nghìn lần.
 ! Càng nhỏ, liều theo cân càng cao.
-?E6.4
-Nguyên nhân thường gặp nhất của suy giáp bẩm sinh nguyên phát ở vùng đủ iod?
+?E6.4 CS
+Trẻ gái, 3 tuần tuổi, đã uống levothyroxine vì suy giáp bẩm sinh, cha mẹ hỏi vì sao con bị bệnh dù cả nhà dùng muối iod.
+Bệnh sử: Bú tốt hơn sau 1 tuần uống thuốc.
+Tiền sử: Mẹ không bệnh tuyến giáp, không uống thuốc kháng giáp.
+Khám: Tỉnh, mạch 138 lần/phút, huyết áp 74/44 mmHg, nhiệt độ 36,7 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Không sờ thấy bướu giáp.
+Xét nghiệm cận lâm sàng:
+TSH lúc chẩn đoán 210 mU/L; kháng thể kháng giáp của mẹ âm tính.
+? Nguyên nhân phù hợp nhất là gì?
 + Tuyến giáp lạc chỗ hoặc thiểu sản :: Chiếm khoảng 85%.
 - Rối loạn tổng hợp hormone giáp :: Khoảng 15%, có bướu.
 - Viêm giáp Hashimoto ở trẻ sơ sinh :: Gặp ở trẻ lớn.
 - Kháng thể ức chế từ mẹ truyền sang :: Hiếm, thoáng qua.
 ! Tuyến xây sai chỗ.
-?E1.4
-Bé 3 tuổi suy giáp bẩm sinh từ sơ sinh, liều hiện 1,5 µg/kg/ngày và chưa từng tăng, siêu âm tuyến giáp đúng chỗ, bình thường, TSH luôn bình thường. Việc nên làm?
+?E1.4 PH
+Trẻ nam, 3 tuổi, tái khám suy giáp bẩm sinh, mẹ hỏi có phải uống thuốc suốt đời không.
+Bệnh sử: Khỏe, phát triển tốt.
+Tiền sử: Uống levothyroxine từ sơ sinh, liều hiện 1,5 µg/kg/ngày, chưa từng phải tăng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Tăng trưởng bình thường.
+Xét nghiệm cận lâm sàng:
+TSH luôn bình thường.
+Siêu âm: tuyến giáp đúng chỗ, bình thường.
+? Việc nên làm phù hợp nhất là gì?
 + Thử ngưng thuốc 4 tuần rồi đo TSH, FT4 :: Có thể là suy giáp thoáng qua.
 - Ngưng thuốc vĩnh viễn, không cần đo lại :: Phải kiểm tra.
 - Tăng liều lên 10 µg/kg/ngày theo tuổi :: Quá liều.
 - Sinh thiết tuyến giáp để tìm nguyên nhân :: Không cần thiết.
 ! Ba tuổi: hỏi lại có cần thuốc không.
-?E2.5
-Bé 4 tháng suy giáp đang uống thuốc, mẹ thấy bé quấy, vã mồ hôi, tiêu lỏng, mạch 178, thóp trước nhỏ nhanh. FT4 3,8 ng/dL, TSH < 0,01. Ý nghĩa và xử trí?
+?E2.5 TH
+Trẻ gái, 4 tháng tuổi, đang điều trị suy giáp bẩm sinh, đến khám vì quấy.
+Bệnh sử: Vã mồ hôi, tiêu lỏng, ngủ ít 2 tuần nay.
+Tiền sử: Uống levothyroxine từ 10 ngày tuổi.
+Khám: Kích thích, mạch 178 lần/phút, huyết áp 92/50 mmHg, nhiệt độ 37,4 độ C, nhịp thở 44 lần/phút, SpO2 99% (khí trời). Thóp trước nhỏ nhanh.
+Xét nghiệm cận lâm sàng:
+FT4 3,8 ng/dL; TSH < 0,01 mU/L.
+? Ý nghĩa và xử trí phù hợp nhất là gì?
 + Quá liều levothyroxine, giảm liều :: Nguy cơ liền khớp sọ sớm, tim nhanh.
 - Chưa đủ liều, cần tăng thêm 25% :: FT4 đã quá cao.
 - Tiêu chảy do virus, giữ nguyên liều :: Bỏ sót cường giáp do thuốc.

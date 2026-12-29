@@ -44,64 +44,106 @@
 - Trẻ lớn tự tử: khám tâm lý.
 !! Bẫy thi: men gan **bình thường trong 24 giờ đầu** không loại trừ ngộ độc paracetamol.
 == Q
-?P3
-Bé 3 tuổi chơi ngoài ruộng về: ói, chảy nước bọt, đồng tử 1 mm, ran ẩm hai phổi, mạch 64, run giật cơ. Áo ướt mùi tỏi. Thuốc cho đầu tiên sau khi thông đường thở?
+?P3 TH
+Trẻ nam, 3 tuổi, nhập khoa Cấp cứu vì ói và chảy nước bọt sau khi chơi ngoài ruộng.
+Bệnh sử: Triệu chứng 1 giờ nay. Áo ướt mùi tỏi. Đã hút đàm, thở oxy.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 64 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,6 độ C, nhịp thở 44 lần/phút, SpO2 89% (đang thở oxy). Đồng tử 1 mm, ran ẩm hai phổi, run giật cơ.
+? Thuốc cho đầu tiên phù hợp nhất là gì?
 + Atropin tĩnh mạch :: Tăng tiết phế quản do phospho hữu cơ là thứ gây chết nhanh.
 - Naloxone tĩnh mạch :: Co đồng tử nhưng có tăng tiết và giật cơ.
 - Physostigmine :: Ức chế cholinesterase, làm nặng hơn.
 - Furosemide liều cao :: Ran phổi do tăng tiết, không phải phù phổi do tim.
 ! Ướt và co: atropin.
-?P4
-Bé 2 tuổi uống nhầm một ngụm dầu lửa 30 phút trước, ho nhẹ, tỉnh, SpO₂ 96%. Bà ngoại đòi "rửa ruột". Xử trí đúng?
+?P4 PH
+Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì uống nhầm dầu lửa, người nhà đòi "rửa ruột".
+Bệnh sử: Uống một ngụm 30 phút trước, ho nhẹ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 116 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 32 lần/phút, SpO2 96% (khí trời). Phổi trong, hơi thở mùi dầu.
+? Xử trí phù hợp nhất là gì?
 + Không rửa, không gây ói, theo dõi hô hấp :: Dầu lửa hít vào phổi nguy hiểm hơn ở dạ dày.
 - Rửa dạ dày ngay vì còn trong giờ đầu :: Tăng nguy cơ hít sặc hydrocarbon.
 - Uống than hoạt 1 g/kg rồi cho về nhà :: Than hoạt không gắn hydrocarbon, dễ ói.
 - Móc họng cho ói rồi cho uống sữa :: Gây viêm phổi hít.
 ! Dầu lửa: để yên dạ dày, canh lá phổi.
-?P5
-Nữ 14 tuổi 45 kg uống 24 viên paracetamol 500 mg cách đây 5 giờ sau khi cãi nhau. Hiện chỉ buồn nôn, AST, ALT bình thường. Việc đúng nhất?
+?P5 PH
+Trẻ gái, 14 tuổi, nhập khoa Cấp cứu vì uống nhiều thuốc sau khi cãi nhau.
+Bệnh sử: Uống 24 viên paracetamol 500 mg cách đây 5 giờ. Hiện chỉ buồn nôn.
+Tiền sử: Không bệnh gan.
+Khám: Tỉnh, buồn, ít nói, mạch 88 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Cân nặng 45 kg. Bụng mềm.
+Xét nghiệm cận lâm sàng:
+AST, ALT bình thường.
+? Việc làm phù hợp nhất là gì?
 + Đo nồng độ thuốc, cho NAC, khám tâm lý :: 267 mg/kg là liều độc; trong 8 giờ NAC rất hiệu quả.
 - Cho về vì men gan hoàn toàn bình thường :: Gan hư từ ngày 2–4.
 - Rửa dạ dày rồi chờ men gan tăng mới cho NAC :: Chờ thì mất thời điểm vàng.
 - Theo dõi ở nhà, thử men gan lại sau một tuần :: Bỏ lỡ điều trị và nguy cơ tự hại.
 ! Tính mg/kg, đừng tin men gan ngày đầu.
-?P4
-Bé 5 tháng ăn cháo củ dền nấu từ hôm trước, tím toàn thân, vẫn tỉnh, không khó thở. SpO₂ 85% không tăng khi thở oxy, PaO₂ 140 mmHg, máu nâu sẫm. Điều trị đặc hiệu?
+?P4 TH
+Trẻ nam, 5 tháng tuổi, nhập khoa Cấp cứu vì tím toàn thân.
+Bệnh sử: Ăn cháo củ dền nấu từ hôm trước, 1 giờ sau tím.
+Tiền sử: Sinh đủ tháng, không bệnh tim.
+Khám: Tỉnh, mạch 152 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 85% (khí trời), SpO2 không tăng khi thở oxy. Không khó thở, tim không âm thổi. Máu lấy ra nâu sẫm.
+Xét nghiệm cận lâm sàng:
+PaO₂ 140 mmHg khi thở oxy.
+? Điều trị đặc hiệu phù hợp nhất là gì?
 + Xanh methylen tĩnh mạch chậm :: Methemoglobin máu do nitrit.
 - Hydroxocobalamin truyền tĩnh mạch :: Dùng cho cyanide.
 - Prostaglandin E1 :: Tim bẩm sinh tím không có PaO₂ 140.
 - Phẫu thuật tim cấp cứu :: Không có bằng chứng bệnh tim.
 ! Tím, máu chocolate, PaO₂ đẹp: xanh methylen.
-?P5
-Bé 6 tuổi ngộ độc thuốc trừ sâu đã được atropin 6 liều. Hiện mạch 150, đồng tử 4 mm, nhưng phổi còn nhiều ran ẩm, hút đàm trong liên tục, SpO₂ 90%. Chỉnh atropin thế nào?
+?P5 TH
+Trẻ nam, 6 tuổi, đang điều trị ngộ độc thuốc trừ sâu.
+Bệnh sử: Đã được atropin 6 liều, hút đàm trong liên tục.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 150 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,4 độ C, nhịp thở 40 lần/phút, SpO2 90% (khí trời). Đồng tử 4 mm, phổi còn nhiều ran ẩm.
+? Cách chỉnh atropin phù hợp nhất là gì?
 + Tiếp tục cho đến khi phổi khô, hết tăng tiết :: Đích của atropin là đường thở khô.
 - Ngưng atropin vì mạch đã nhanh và đồng tử giãn :: Hai dấu này không phải đích điều trị.
 - Đổi hẳn sang pralidoxime, bỏ atropin :: Pralidoxime tái hoạt men, không làm khô đàm.
 - Giảm nửa liều vì sắp ngộ độc atropin :: Còn tăng tiết nghĩa là chưa đủ.
 ! Nghe phổi, đừng nhìn mắt.
-?E6.3T
-Than hoạt không có tác dụng với chất nào?
+?E6.3 TH
+Trẻ nam, 3 tuổi, được đưa vào khoa Cấp cứu vì uống nhầm nhiều loại thuốc trong tủ, bác sĩ cân nhắc than hoạt.
+Bệnh sử: Xảy ra 40 phút trước. Người nhà đem theo vỏ của bốn loại thuốc, mỗi loại đều thiếu vài viên.
+Tiền sử: Mẹ đang mang thai, anh trai bị động kinh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 114 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,8 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Bụng mềm, chưa ói, phản xạ nuốt tốt.
+? Loại thuốc nào than hoạt không có tác dụng là phù hợp nhất?
 + Viên sắt :: Kim loại không gắn vào than hoạt.
 - Paracetamol :: Gắn tốt, nhất là trong 1–2 giờ đầu.
 - Carbamazepine :: Gắn tốt.
 - Phenobarbital :: Gắn tốt, có thể cho nhiều liều.
 ! Sắt, lithi, rượu, ăn mòn: than bó tay.
-?E1.4
-Bé 7 tuổi ói được cho metoclopramide, 6 giờ sau cổ vẹo sang bên, mắt trợn lên, lưỡi thè, tỉnh hoàn toàn. Xử trí?
+?E1.4 CD
+Trẻ gái, 7 tuổi, nhập khoa Cấp cứu vì cổ vẹo sang bên, mắt trợn lên, lưỡi thè.
+Bệnh sử: Ói, được cho metoclopramide 6 giờ trước.
+Tiền sử: Tiêm chủng đủ, không động kinh.
+Khám: Tỉnh hoàn toàn, mạch 104 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,9 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Cổ vẹo, trương lực cơ cổ tăng, không cứng hàm.
+? Xử trí phù hợp nhất là gì?
 + Diphenhydramine tĩnh mạch chậm :: Phản ứng loạn trương lực do thuốc.
 - Diazepam và chọc dò tủy sống ngay :: Trẻ tỉnh, có thuốc gợi ý.
 - Huyết thanh kháng uốn ván tiêm bắp :: Uốn ván gây cứng hàm, co cứng toàn thân.
 - Calci gluconate tĩnh mạch chậm :: Hạ calci gây co cứng bàn tay, không vẹo cổ.
 ! Vẹo cổ sau thuốc ói: diphenhydramine.
-?E2.4
-Bé 4 tuổi ăn khoai mì cao sản còn đắng, 1 giờ sau ói, thở nhanh, co giật. pH 7,05, lactate 14, SpO₂ 99%, máu tĩnh mạch đỏ tươi. Thuốc giải?
+?E2.4 TH
+Trẻ nam, 4 tuổi, nhập khoa Cấp cứu vì ói, thở nhanh và co giật.
+Bệnh sử: Ăn khoai mì cao sản còn đắng 1 giờ trước.
+Tiền sử: Khỏe mạnh.
+Khám: Hôn mê, mạch 148 lần/phút, huyết áp 76/40 mmHg, nhiệt độ 36,8 độ C, nhịp thở 48 lần/phút, SpO2 99% (khí trời). Da hồng, phổi trong.
+Xét nghiệm cận lâm sàng:
+pH 7,05; lactate 14 mmol/L; máu tĩnh mạch đỏ tươi.
+? Thuốc giải phù hợp nhất là gì?
 + Hydroxocobalamin :: Cyanide chặn tế bào dùng oxy nên máu tĩnh mạch vẫn đỏ.
 - Naloxone :: Không có dấu opioid.
 - N-acetylcysteine :: Dành cho paracetamol.
 - Deferoxamine :: Dành cho ngộ độc sắt.
 ! Khoai mì đắng, lactate cao: cyanide.
-?E3.5
-Nữ 15 tuổi uống paraquat một ngụm cách 1 giờ, loét miệng, SpO₂ 95%, tỉnh. Sinh viên định cho thở oxy 10 L/phút "cho chắc". Kế hoạch đúng?
+?E3.5 PH
+Trẻ gái, 15 tuổi, nhập khoa Cấp cứu vì uống paraquat, học viên định cho thở oxy 10 L/phút "cho chắc".
+Bệnh sử: Uống một ngụm cách 1 giờ, đau miệng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 95% (khí trời). Loét miệng, phổi trong.
+? Kế hoạch phù hợp nhất là gì?
 + Than hoạt hoặc đất sét ngay, chưa cho oxy :: Oxy làm paraquat phá phổi nhanh hơn; chỉ cho khi thật sự thiếu.
 - Oxy liều cao dự phòng xơ phổi về sau :: Làm tăng gốc tự do.
 - Cho về vì SpO₂ bình thường và tỉnh :: Suy hô hấp đến sau vài ngày.
@@ -154,57 +196,99 @@ Nữ 15 tuổi uống paraquat một ngụm cách 1 giờ, loét miệng, SpO₂
 - Phòng: rào hồ 4 mặt, đổ nước xô chậu.
 !! Bẫy thi: nước ngọt hay nước mặn **không đổi** cách xử trí ban đầu.
 == Q
-?P3
-Bé 3 tuổi vừa được vớt khỏi ao, tím, không thở, còn mạch cánh tay 50 lần/phút. Chú hàng xóm định vác ngược chạy cho ra nước. Hành động đúng?
+?P3 CT
+Trẻ nam, 3 tuổi, vừa được vớt khỏi ao, tím, không thở.
+Bệnh sử: Chìm khoảng 3 phút. Người hàng xóm định vác ngược trẻ chạy cho ra nước.
+Tiền sử: Khỏe mạnh.
+Khám: Hôn mê, không thở, da tím lạnh, mạch cánh tay 50 lần/phút.
+? Hành động phù hợp nhất lúc này là gì?
 + Ngăn lại, thổi ngạt ngay :: Thiếu oxy là vấn đề chính; xốc nước làm mất thời gian.
 - Đồng ý, vì phải tống nước ra trước :: Nước trong phổi ít và không cần tống ra.
 - Ấn mạnh vào bụng để nước trào ra :: Gây ói và sặc vào phổi.
 - Ủ ấm bằng lửa rồi đợi xe cấp cứu :: Bỏ mặc trẻ không thở.
 ! Nước để đó, hơi thở trước.
-?P4
-Bé 6 tuổi ngã hồ bơi, chìm khoảng 30 giây, tự ho sặc rồi tỉnh. Tại viện 1 giờ sau: SpO₂ 98% khí trời, phổi trong, không ho. Kế hoạch?
+?P4 PH
+Trẻ gái, 6 tuổi, nhập khoa Cấp cứu sau khi ngã hồ bơi 1 giờ.
+Bệnh sử: Chìm khoảng 30 giây, tự ho sặc rồi tỉnh. Hiện không ho.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Phổi trong.
+? Kế hoạch phù hợp nhất là gì?
 + Theo dõi 6–8 giờ, vẫn khỏe thì cho về :: Suy hô hấp muộn thường lộ ra trong khoảng này.
 - Cho về ngay vì khám hoàn toàn bình thường :: Mới 1 giờ, còn sớm.
 - Kháng sinh dự phòng bảy ngày và corticoid :: Không có lợi ích.
 - CT ngực và CT sọ não thường quy cho chắc :: Không có chỉ định.
 ! Khỏe cũng phải canh một buổi.
-?P5
-Bé 8 tuổi ngạt nước biển, đã thở máy FiO₂ 0,8, SpO₂ 86%, phổi mờ hai bên, PaO₂/FiO₂ 90, HA 95/60. Bước cải thiện oxy đúng nhất?
+?P5 CT
+Trẻ nam, 8 tuổi, đang thở máy ở khoa Hồi sức vì ngạt nước biển.
+Bệnh sử: Vớt lên sau 5 phút, tím tái, đã đặt nội khí quản.
+Tiền sử: Khỏe mạnh.
+Khám: An thần, mạch 124 lần/phút, huyết áp 95/60 mmHg, nhiệt độ 37,4 độ C, nhịp thở 24 lần/phút, SpO2 86% (đang thở máy), FiO₂ 0,8. Ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+PaO₂/FiO₂ 90.
+X quang ngực: mờ hai bên.
+? Bước cải thiện oxy phù hợp nhất là gì?
 + Tăng PEEP, thể tích khí lưu thông thấp :: ARDS: mở phế nang, tránh tổn thương thêm.
 - Truyền thêm 40 mL/kg dịch tinh thể nhanh :: Làm phù phổi nặng hơn.
 - Tăng thể tích khí lưu thông lên 12 mL/kg :: Gây chấn thương phổi.
 - Furosemide liều cao để rút nước biển ra :: Phù phổi do tổn thương màng, không do dư dịch.
 ! Phổi mất surfactant: giữ phế nang mở bằng PEEP.
-?P4
-Bé 14 tuổi nhảy cắm đầu xuống sông cạn, nổi lên bất động, được vớt trong 1 phút. Tỉnh, thở được, than tê hai tay, đau cổ. Điều cần làm thêm so với các ca ngạt nước khác?
+?P4 CT 98
+Trẻ nam, 14 tuổi, được vớt khỏi sông cạn, than tê hai tay và đau cổ.
+Bệnh sử: Nhảy cắm đầu xuống nước, nổi lên bất động, được vớt trong 1 phút.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Ấn đau giữa cổ, tê hai tay.
+? Việc cần làm thêm phù hợp nhất so với các ca ngạt nước khác là gì?
 + Bất động cột sống cổ :: Nhảy cắm đầu, tê tay, đau cổ: nghi chấn thương cổ.
 - Cho ngồi dậy vỗ lưng cho ra nước :: Có thể làm đứt tủy.
 - Xoay cổ kiểm tra tầm vận động :: Nguy hiểm khi nghi gãy cổ.
 - Rửa dạ dày vì uống nhiều nước sông :: Không có chỉ định.
 ! Cắm đầu mà tê tay: giữ cổ.
-?P5
-Bé 5 tuổi rơi xuống hồ nước rất lạnh 12 phút, đang hồi sức tim phổi được 25 phút, thân nhiệt 27 °C, vẫn vô tâm thu. Người nhà hỏi có nên dừng?
+?P5 TL
+Trẻ gái, 5 tuổi, đang được hồi sức tim phổi 25 phút, người nhà hỏi có nên dừng.
+Bệnh sử: Rơi xuống hồ nước rất lạnh 12 phút.
+Tiền sử: Khỏe mạnh.
+Khám: Hôn mê, không có mạch bẹn, thân nhiệt 27 độ C.
+Xét nghiệm cận lâm sàng:
+Monitor: vô tâm thu.
+? Trả lời phù hợp nhất là gì?
 + Chưa dừng, tiếp tục hồi sức và làm ấm tới 32–34 °C :: Lạnh bảo vệ não; phải ấm mới kết luận được.
 - Dừng ngay vì đã hồi sức quá 20 phút theo quy định :: Mốc này không áp dụng khi hạ thân nhiệt nặng.
 - Dừng vì vô tâm thu thì không thể hồi phục được nữa :: Vô tâm thu do lạnh có thể đảo ngược.
 - Tiếp tục nhưng giữ lạnh thêm để bảo vệ não tốt hơn :: Tim không đập lại khi quá lạnh.
 ! Chưa ấm thì chưa kết luận.
-?E4.3T
-Cơ chế gây tử vong chính trong ngạt nước là gì?
+?E4.3 CS
+Trẻ nam, 6 tuổi, tử vong sau ngạt nước hồ bơi, khoa Cấp cứu họp rút kinh nghiệm về cơ chế.
+Bệnh sử: Chìm khoảng 8 phút, vớt lên không thở. Có tim lại sau 15 phút hồi sức, mất sau 2 ngày vì phù não.
+Tiền sử: Khỏe mạnh.
+Xét nghiệm cận lâm sàng:
+pH 6,92; PaO₂ 34 mmHg lúc vào; Na 141 mmol/L; Hb 12,4 g/dL.
+X quang ngực: mờ nhẹ hai bên.
+? Cơ chế gây tử vong chính phù hợp nhất là gì?
 + Thiếu oxy máu và não :: Từ đó dẫn tới ngừng tim.
 - Tăng natri máu nặng :: Rất hiếm khi hít đủ nước để xảy ra.
 - Tán huyết do nước ngọt :: Rất hiếm.
 - Nhiễm trùng phổi sớm :: Đến muộn, không phải nguyên nhân chính.
 ! Đuối nước là bệnh thiếu oxy.
-?E5.4
-Bé 4 tuổi ngạt nước, đang thở oxy mask 10 L/phút, SpO₂ 89%, thở co lõm 58 lần/phút, tỉnh, khóc được. X-quang mờ hai bên. Bước tiếp theo?
+?E5.4 CT
+Trẻ nam, 4 tuổi, nhập khoa Cấp cứu vì ngạt nước.
+Bệnh sử: Chìm khoảng 1 phút, tự thở lại sau thổi ngạt. Đang thở oxy mask 10 L/phút.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, khóc được, mạch 142 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 37,2 độ C, nhịp thở 58 lần/phút, SpO2 89% (đang thở oxy). Co lõm ngực, ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ hai bên.
+? Bước tiếp theo phù hợp nhất là gì?
 + Thở CPAP :: Tỉnh, tự thở tốt nhưng thất bại oxy.
 - Đặt nội khí quản ngay :: Để dành khi CPAP thất bại, mê hoặc ngưng thở.
 - Bơm surfactant thường quy :: Chưa được khuyến cáo.
 - Kháng sinh rồi đợi 24 giờ :: Không giải quyết thiếu oxy.
 ! Còn tỉnh, còn thở: thử áp lực dương trước.
-?E6.5
-Gia đình có bé 15 tháng, nhà có hồ cá nhỏ, thùng sơn chứa nước trong nhà tắm và ao sau vườn. Lời khuyên giảm nguy cơ nhiều nhất?
+?E6.5 PB
+Trẻ nam, 15 tháng tuổi, được mẹ đưa đến tiêm chủng, mẹ hỏi cách phòng ngạt nước cho con.
+Bệnh sử: Trẻ vừa biết đi, hay tự vào nhà tắm.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Đi vững vài bước.
+Bối cảnh: Nhà có hồ cá nhỏ, thùng sơn chứa nước trong nhà tắm và ao sau vườn.
+? Lời khuyên phù hợp nhất, giảm nguy cơ nhiều nhất là gì?
 + Đổ hết nước thùng, rào kín hồ và ao, luôn trong tầm tay :: Trẻ biết đi chìm được trong vài cm nước, ngay tại nhà.
 - Cho bé học bơi rồi thì không cần phải trông chừng nữa :: Học bơi không thay được giám sát.
 - Mua áo phao cho bé mặc suốt ngày khi ở trong nhà :: Không thực tế, không bỏ được nguồn nguy hiểm.
@@ -261,57 +345,99 @@ Gia đình có bé 15 tháng, nhà có hồ cá nhỏ, thùng sơn chứa nướ
 - Theo dõi ≥ 24 giờ dù chưa có triệu chứng.
 !! Bẫy thi: "giảm nửa liều kháng nọc cho trẻ nhỏ" là **sai**.
 == Q
-?P3
-Bé 7 tuổi ở vườn cao su bị rắn cắn cổ chân 3 giờ trước, sưng tới gối, bầm lan, chảy máu chân răng. Máu lấy trong ống thủy tinh sau 20 phút vẫn lỏng. Loài rắn nghĩ nhiều nhất?
+?P3 CD
+Trẻ nam, 7 tuổi, nhập khoa Cấp cứu vì rắn cắn cổ chân.
+Bệnh sử: Bị cắn ở vườn cao su 3 giờ trước, chân sưng nhanh, chảy máu chân răng.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 116 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,2 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Sưng tới gối, bầm lan, có bóng nước.
+Xét nghiệm cận lâm sàng:
+Máu trong ống thủy tinh sau 20 phút vẫn lỏng.
+? Loài rắn phù hợp nhất là gì?
 + Chàm quạp :: Vườn cao su, sưng bầm, máu không đông.
 - Cạp nia :: Gây liệt, vết cắn ít sưng.
 - Rắn biển :: Gây đau cơ và tiểu đỏ.
 - Hổ chúa :: Gây liệt là chính, không làm máu không đông.
 ! Máu không đông: họ rắn lục.
-?P4
-Bé 5 tuổi ngủ dưới đất, 4 giờ sáng kêu đau bụng, đau họng. 7 giờ: sụp mi hai bên, nói khó, nuốt khó. Khuỷu tay có hai chấm nhỏ không sưng. Xử trí quan trọng nhất?
+?P4 PH
+Trẻ gái, 5 tuổi, nhập khoa Cấp cứu lúc 7 giờ vì sụp mi, nói khó.
+Bệnh sử: Ngủ dưới đất, 4 giờ sáng kêu đau bụng, đau họng.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,9 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Sụp mi hai bên, nuốt khó. Khuỷu tay có hai chấm nhỏ không sưng.
+? Xử trí quan trọng, phù hợp nhất là gì?
 + Theo dõi sát hô hấp, sẵn sàng đặt nội khí quản :: Cạp nia: liệt lan xuống cơ hô hấp.
 - Rạch rộng vết cắn và nặn cho ra hết máu độc :: Không lấy được nọc, gây nhiễm trùng.
 - Truyền huyết tương tươi vì rối loạn đông máu :: Rắn hổ không gây rối loạn này.
 - Kháng sinh viêm họng, hẹn khám lại ngày mai :: Bỏ sót liệt đang tiến triển.
 ! Sụp mi buổi sáng ở trẻ ngủ đất: rắn cạp nia.
-?P5
-Bé 4 tuổi 15 kg, lục tre cắn, INR 4, fibrinogen 0,6 g/L, chảy máu chỗ tiêm. Bác sĩ trực định cho 2 lọ kháng nọc "vì trẻ nhỏ bằng một phần tư người lớn". Ý kiến đúng?
+?P5 TH
+Trẻ nam, 4 tuổi, nhập khoa Cấp cứu vì rắn lục tre cắn, bác sĩ trực định cho 2 lọ kháng nọc "vì trẻ nhỏ bằng một phần tư người lớn".
+Bệnh sử: Bị cắn 5 giờ trước, chảy máu chỗ tiêm.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, quấy, mạch 124 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 37,3 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Cân nặng 15 kg. Bàn chân sưng, bầm.
+Xét nghiệm cận lâm sàng:
+INR 4; fibrinogen 0,6 g/L.
+? Ý kiến phù hợp nhất là gì?
 + Dùng đủ liều như người lớn, xem lại sau 6 giờ :: Lượng nọc vào người không giảm theo cân nặng.
 - Đồng ý, liều kháng nọc phải tính theo cân nặng :: Nọc như nhau thì liều như nhau.
 - Chỉ truyền huyết tương tươi, không cần kháng nọc :: Nọc còn thì yếu tố đông máu bị phá tiếp.
 - Rạch cân mạc trước vì chân đang sưng to :: Chảy máu không cầm được.
 ! Nọc không cân trẻ.
-?P4
-Bé 9 tuổi bị rắn lục cắn bàn tay, người nhà garô chặt ở cánh tay 2 giờ. Tới viện: tay tím, tỉnh, HA bình thường. Cách xử trí garô?
+?P4 CT
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì rắn lục cắn bàn tay, còn garô ở cánh tay.
+Bệnh sử: Người nhà garô chặt 2 giờ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bàn tay sưng, tím, mạch quay khó bắt.
+? Cách xử trí garô phù hợp nhất là gì?
 + Lấy đường truyền, chuẩn bị sẵn thuốc rồi nới từ từ :: Tháo đột ngột có thể làm nọc dồn vào máu.
 - Tháo ra ngay khi vừa bước vào cửa cấp cứu :: Có thể sốc, loạn nhịp khi chưa có đường truyền.
 - Giữ garô thêm tới khi truyền hết kháng nọc :: Kéo dài thiếu máu chi, hoại tử.
 - Siết chặt thêm để nọc không lan lên tim :: Mất chi.
 ! Garô: tháo chậm, có chuẩn bị.
-?P5
-Bé 10 tuổi rắn chàm quạp cắn cẳng chân 20 giờ. Chân căng cứng, đau dữ khi duỗi ngón, áp lực khoang 45 mmHg. INR > 6, tiểu cầu 30.000. Đã nhận 5 lọ kháng nọc. Trình tự hợp lý?
+?P5 PH
+Trẻ nam, 10 tuổi, nằm viện vì rắn chàm quạp cắn cẳng chân 20 giờ.
+Bệnh sử: Đã nhận 5 lọ kháng nọc. Đau dữ khi duỗi ngón.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 37,6 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Cẳng chân căng cứng, tê mu chân.
+Xét nghiệm cận lâm sàng:
+Áp lực khoang 45 mmHg; INR > 6; tiểu cầu 30.000/mm3.
+? Trình tự xử trí phù hợp nhất là gì?
 + Thêm kháng nọc, bù yếu tố đông máu, rồi rạch cân mạc :: Sửa đông máu trước để không chảy máu không cầm được.
 - Rạch cân mạc ngay tại giường dù INR trên 6 :: Nguy cơ mất máu tử vong.
 - Kê chân cao, chườm đá và đợi thêm 24 giờ :: Hoại tử cơ, chườm đá làm hại thêm.
 - Đoạn chi ngay để ngăn nọc lan rộng thêm :: Không có chỉ định.
 ! Đông máu trước, dao sau.
-?E1.3T
-Nọc rắn cạp nia chủ yếu gây tổn thương gì?
+?E1.3 CS
+Trẻ nam, 8 tuổi, nhập khoa Cấp cứu lúc 5 giờ sáng vì sụp mi và khó thở.
+Bệnh sử: Ngủ chòi rẫy, thấy con rắn khoang đen trắng bò ra khỏi mùng. Chỗ cắn không đau.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 30 lần/phút, SpO2 93% (khí trời). Sụp mi hai bên, nói yếu, sức cơ tứ chi 3/5. Vết cắn ở ngón tay không sưng.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 260.000/mm3; INR 1,0.
+? Tổn thương chính do nọc rắn này phù hợp nhất là gì?
 + Liệt cơ do ức chế dẫn truyền thần kinh – cơ :: Sụp mi rồi liệt hô hấp.
 - Tiêu thụ yếu tố đông máu gây chảy máu :: Kiểu rắn lục.
 - Hoại tử lan rộng tại vết cắn :: Kiểu hổ đất, rắn lục.
 - Tán huyết miễn dịch cấp tính :: Không phải cơ chế của cạp nia.
 ! Cạp nia: vết nhỏ, liệt lớn.
-?E2.4
-Bé 8 tuổi hổ đất cắn, sụp mi, thở nông. Truyền kháng nọc được 5 phút thì nổi mề đay, khò khè, HA 65/30. Xử trí?
+?E2.4 TH
+Trẻ nam, 8 tuổi, đang truyền kháng nọc rắn vì hổ đất cắn.
+Bệnh sử: Truyền được 5 phút thì nổi mề đay, khò khè.
+Tiền sử: Chưa từng dị ứng.
+Khám: Lừ đừ, mạch 148 lần/phút, huyết áp 65/30 mmHg, nhiệt độ 36,9 độ C, nhịp thở 34 lần/phút, SpO2 91% (khí trời). Sụp mi, thở nông, phổi ran rít.
+? Xử trí phù hợp nhất là gì?
 + Ngưng truyền, adrenalin bắp, ổn rồi truyền lại chậm :: Phản vệ; nhưng vẫn cần kháng nọc.
 - Ngưng hẳn kháng nọc và không dùng lại nữa :: Trẻ đang liệt, bỏ thuốc sẽ chết.
 - Truyền nhanh hơn cho xong rồi trị phản vệ sau :: Làm phản vệ nặng hơn.
 - Tăng gấp đôi liều kháng nọc vì đang nặng thêm :: Dấu nặng thêm là do phản vệ.
 ! Trị phản vệ xong, quay lại với kháng nọc.
-?E3.5
-Bé 6 tuổi bị rắn lạ cắn 1 giờ trước, hiện chỉ có hai dấu răng, sưng nhẹ, xét nghiệm bình thường. Người nhà muốn "tiêm kháng nọc phòng ngừa" rồi về. Cách làm đúng?
+?E3.5 PH
+Trẻ nam, 6 tuổi, nhập khoa Cấp cứu vì rắn lạ cắn 1 giờ trước, người nhà muốn "tiêm kháng nọc phòng ngừa" rồi về.
+Bệnh sử: Đau ít tại chỗ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Hai dấu răng ở mu chân, sưng nhẹ, sức cơ bình thường.
+Xét nghiệm cận lâm sàng:
+Đông máu, tiểu cầu, creatinine bình thường.
+? Cách làm phù hợp nhất là gì?
 + Theo dõi ít nhất 24 giờ, chưa cho kháng nọc :: Chưa có nhiễm độc; thuốc có thể gây phản vệ.
 - Cho 4 lọ dự phòng rồi cho về trong ngày :: Chỉ dùng khi có dấu nhiễm độc.
 - Cho về ngay vì chắc chắn là rắn không độc :: Mới 1 giờ, chưa biết loài.
@@ -363,57 +489,95 @@ Bé 6 tuổi bị rắn lạ cắn 1 giờ trước, hiện chỉ có hai dấu 
 - Suy thận thường ở ngày 3–5.
 !! Bẫy thi: sưng to 48 giờ sau đốt mà không sốt thường là **phản ứng tại chỗ**, không cần kháng sinh.
 == Q
-?P3
-Bé 5 tuổi 16 kg bị ong vò vẽ đốt 28 vết ở đầu và lưng 2 giờ trước. Hiện đau, tỉnh, HA bình thường, nước tiểu vàng. Nguy cơ đáng lo nhất trong 3–5 ngày tới?
+?P3 TL
+Trẻ nam, 5 tuổi, nhập khoa Cấp cứu vì ong vò vẽ đốt 28 vết ở đầu và lưng.
+Bệnh sử: Bị đốt 2 giờ trước, đau nhiều.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37,1 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Cân nặng 16 kg. Nhiều vết sưng đỏ, phổi trong.
+Xét nghiệm cận lâm sàng:
+Nước tiểu vàng trong.
+? Nguy cơ đáng lo, phù hợp nhất trong 3–5 ngày tới là gì?
 + Suy thận cấp :: 28 ÷ 16 = 1,75; nọc gây tán huyết và tiêu cơ vân.
 - Viêm màng não :: Không phải biến chứng của nọc ong.
 - Suy tim do thấp :: Không liên quan.
 - Động kinh mạn tính :: Không phải biến chứng thường gặp.
 ! Nhiều vết: canh thận.
-?P4
-Bé 9 tuổi bị một con ong đốt vào tay, 5 phút sau khàn tiếng, khò khè, mề đay, HA 70/40. Người nhà nói "có một vết chắc không sao". Xử trí?
+?P4 TH 106
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì ong đốt vào tay, người nhà nói "có một vết chắc không sao".
+Bệnh sử: Sau 5 phút khàn tiếng, khò khè, nổi mề đay.
+Tiền sử: Không bệnh nền.
+Khám: Lừ đừ, mạch 144 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 36,7 độ C, nhịp thở 34 lần/phút, SpO2 91% (khí trời). Mề đay toàn thân, phổi ran rít.
+? Xử trí phù hợp nhất là gì?
 + Adrenalin tiêm bắp đùi ngay :: Phản vệ không phụ thuộc số vết đốt.
 - Rút ngòi, bôi vôi rồi theo dõi tại nhà :: Trẻ đang sốc.
 - Lọc máu cấp cứu để thải nọc :: Đây là dị ứng, không phải quá tải nọc.
 - Kháng histamin uống, chờ 30 phút :: Không cứu được phù thanh quản, tụt huyết áp.
 ! Một vết đủ giết nếu dị ứng.
-?P5
-Bé 7 tuổi, ngày 2 sau 40 vết ong vò vẽ: nước tiểu đỏ nâu 0,4 mL/kg/giờ, CPK 28.000, creatinine 1,1 mg/dL, K 5,2, phổi trong, huyết áp bình thường. Kế hoạch đúng?
+?P5 TH
+Trẻ nam, 7 tuổi, nằm viện ngày 2 vì 40 vết ong vò vẽ đốt.
+Bệnh sử: Nước tiểu đỏ nâu, 0,4 mL/kg/giờ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mệt, mạch 108 lần/phút, huyết áp 102/64 mmHg, nhiệt độ 37,4 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Phổi trong, đau cơ.
+Xét nghiệm cận lâm sàng:
+CPK 28.000 U/L; creatinine 1,1 mg/dL; K 5,2 mmol/L.
+? Kế hoạch phù hợp nhất là gì?
 + Truyền dịch 1,5 lần nhu cầu, kiềm hóa nước tiểu :: Chưa quá tải: tống myoglobin khỏi ống thận.
 - Hạn chế dịch tối đa vì tiểu đã ít :: Làm myoglobin kết tủa thêm trong ống thận.
 - Truyền kali vì trẻ ăn uống kém :: Kali đang tăng, tiêu cơ vân sẽ tăng thêm.
 - Gentamicin phòng nhiễm trùng vết đốt :: Độc thận.
 ! Tiểu nâu, phổi trong: cho nước chảy.
-?P4
-Bé 6 tuổi bị ong mật đốt ở cẳng tay, 36 giờ sau sưng đỏ 12 cm, ngứa, không sốt, không hạch, chơi bình thường. Chẩn đoán và xử trí?
+?P4 CD
+Trẻ gái, 6 tuổi, đến khám vì cẳng tay sưng đỏ sau ong mật đốt 36 giờ.
+Bệnh sử: Ngứa nhiều, chơi bình thường.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Cẳng tay sưng đỏ 12 cm, ấm nhẹ, không hạch nách.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 + Phản ứng tại chỗ lan rộng; chườm lạnh, kháng histamin :: Đỉnh ở 48 giờ, tự hết sau 5–10 ngày.
 - Viêm mô tế bào; nhập viện dùng vancomycin :: Không sốt, ngứa hơn đau, diễn tiến sớm.
 - Phản vệ độ II; tiêm adrenalin bắp ngay :: Chỉ ở một chỗ.
 - Viêm cân mạc hoại tử; mổ cắt lọc gấp :: Toàn trạng tốt, không đau dữ.
 ! Ngứa, sưng, không sốt: dị ứng tại chỗ.
-?P5
-Bé 8 tuổi, ngày 4 sau 60 vết ong vò vẽ: vô niệu 14 giờ, khó thở, ran ẩm hai phổi, K 7,0 sau hai lần calci và insulin – glucose, đã furosemide không đáp ứng. Bước tiếp?
+?P5 CT
+Trẻ nam, 8 tuổi, nằm viện ngày 4 vì 60 vết ong vò vẽ đốt.
+Bệnh sử: Vô niệu 14 giờ, khó thở. Đã calci và insulin – glucose hai lần, furosemide không đáp ứng.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 124 lần/phút, huyết áp 128/84 mmHg, nhiệt độ 37 độ C, nhịp thở 40 lần/phút, SpO2 90% (khí trời). Phù, ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+K 7,0 mmol/L; creatinine 5,6 mg/dL.
+? Bước tiếp theo phù hợp nhất là gì?
 + Lọc máu cấp cứu :: Quá tải và tăng kali không đáp ứng thuốc.
 - Tăng tốc độ dịch truyền gấp đôi :: Phù phổi nặng hơn.
 - Mannitol 20% nhắc lại liều cao :: Chống chỉ định khi vô niệu, quá tải.
 - Adrenalin tiêm bắp mỗi 5 phút :: Không phải phản vệ.
 ! Phổi ướt, kali cứng đầu: lọc.
-?E4.3T
-Dấu hiệu tại chỗ gợi ý ong vò vẽ hơn ong mật?
+?E4.3 BS
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì bị ong đốt trong vườn, không ai thấy rõ con ong.
+Bệnh sử: Bị đốt 6 giờ trước, đau rát nhiều. Bác sĩ nhìn vết đốt để đoán loại ong và nguy cơ.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 37 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Có 14 vết đốt ở lưng và gáy.
+? Dấu hiệu tại chỗ phù hợp nhất gợi ý ong vò vẽ hơn ong mật là gì?
 + Vết đốt hoại tử ở trung tâm :: Do nọc độc mạnh của họ Vespidae.
 - Còn ngòi cắm trong da :: Đặc điểm ong mật.
 - Chỉ có một vết duy nhất :: Ong mật đốt một lần rồi chết.
 - Vết đốt không hề đau :: Cả hai đều đau.
 ! Lõm hoại tử ở giữa: vò vẽ.
-?E5.4
-Bé 10 tuổi 30 kg bị ong vò vẽ đốt 6 vết ở chân, khỏe, không triệu chứng toàn thân. Mẹ muốn về. Dặn dò quan trọng nhất?
+?E5.4 PB
+Trẻ nam, 10 tuổi, khám ở khoa Cấp cứu vì ong vò vẽ đốt 6 vết ở chân, mẹ muốn cho về.
+Bệnh sử: Đau tại chỗ, không khó thở, không ói.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Cân nặng 30 kg. Các vết đốt sưng nhẹ.
+? Dặn dò quan trọng, phù hợp nhất là gì?
 + Tái khám ngay khi tiểu ít hoặc nước tiểu sậm màu :: Dấu sớm của tổn thương thận.
 - Uống kháng sinh đủ 14 ngày dù không có gì :: Không cần khi ít vết, không nhiễm trùng.
 - Kiêng uống nước để vết đốt đỡ sưng :: Uống đủ nước mới bảo vệ thận.
 - Không cần theo dõi gì vì dưới 10 vết :: Vẫn cần theo dõi tại nhà.
 ! Về nhà thì nhìn nước tiểu.
-?E6.5
-Bé 11 tuổi từng phản vệ nặng do ong, nay cả nhà chuyển về vườn trái cây. Biện pháp phòng tử vong hiệu quả nhất?
+?E6.5 PB 106
+Trẻ nam, 11 tuổi, đến tái khám vì từng phản vệ nặng do ong, nay cả nhà chuyển về vườn trái cây.
+Bệnh sử: Hiện khỏe. Mẹ lo bị đốt lại khi xa bệnh viện.
+Tiền sử: Phản vệ do ong 3 tháng trước, phải nằm hồi sức.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Phổi trong.
+? Biện pháp phù hợp nhất để phòng tử vong là gì?
 + Luôn mang bút tiêm adrenalin và khám giải mẫn cảm :: Xử trí được ngay, giảm nguy cơ lần sau.
 - Uống kháng histamin mỗi ngày quanh năm :: Không ngăn được phản vệ.
 - Dùng prednisone kéo dài liều thấp :: Tác dụng phụ, không ngăn được.
@@ -469,57 +633,90 @@ Bé 11 tuổi từng phản vệ nặng do ong, nay cả nhà chuyển về vư�
 - Không kháng sinh toàn thân dự phòng.
 !! Bẫy thi: SpO₂ 99% **không loại trừ** ngộ độc CO.
 == Q
-?P3
-Bé 2 tuổi 12 kg phỏng canh nóng 15% độ II, vào viện 2 giờ sau tai nạn, không sốc. Theo Parkland 3 mL, lượng dịch cho phần phỏng trong 24 giờ và cần cho xong nửa đầu trước mốc nào?
+?P3 TH
+Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì phỏng canh nóng 2 giờ trước.
+Bệnh sử: Phỏng ngực và đùi. Đã dội nước mát tại nhà.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, khóc, mạch 132 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 37,1 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Cân nặng 12 kg. Phỏng 15% độ II, chi ấm.
+? Theo Parkland 3 mL, lượng dịch cho phần phỏng trong 24 giờ và mốc truyền xong nửa đầu phù hợp nhất là gì?
 + 540 mL, nửa đầu trước giờ thứ 8 sau phỏng :: 3 × 12 × 15; còn 6 giờ để truyền 270 mL.
 - 540 mL, nửa đầu trong 8 giờ từ lúc nhập viện :: Mốc tính từ lúc phỏng.
 - 1.080 mL, chia đều trong suốt 24 giờ :: Gấp đôi và không chia theo giai đoạn.
 - 180 mL, nửa đầu trong 1 giờ đầu tiên :: Thiếu nhiều.
 ! 3 × kg × %, đồng hồ chạy từ lúc phỏng.
-?P4
-Bé 18 tháng vừa bị đổ nước sôi vào tay 10 phút trước. Mẹ gọi điện hỏi, đang định bôi kem đánh răng và chườm đá. Lời khuyên đúng?
+?P4 PB
+Trẻ nam, 18 tháng tuổi, vừa bị đổ nước sôi vào tay 10 phút trước, mẹ gọi điện hỏi bác sĩ.
+Bệnh sử: Mẹ đang định bôi kem đánh răng và chườm đá. Trẻ khóc to, tỉnh, bàn tay đỏ có một bóng nước nhỏ chưa vỡ. Nhà có vòi nước máy, cách bệnh viện 15 phút.
+Tiền sử: Khỏe mạnh.
+? Lời khuyên phù hợp nhất là gì?
 + Dội nước mát dưới vòi 20 phút, băng sạch, đi khám :: Giảm độ sâu và giảm đau.
 - Chườm đá trực tiếp 20 phút rồi bôi kem đánh răng :: Đá làm tổn thương thêm, kem gây nhiễm trùng.
 - Chọc vỡ bóng nước rồi bôi mỡ trăn lên cho mát :: Mất lớp bảo vệ da.
 - Quấn kín bằng khăn len để giữ nhiệt cho bé :: Giữ nhiệt làm phỏng sâu thêm.
 ! Nước mát, hai mươi phút, hết.
-?P5
-Bé 6 tuổi được cứu khỏi phòng cháy kín: mặt đỏ, lông mũi cháy, khàn tiếng tăng dần, đàm đen, đau đầu, lơ mơ. SpO₂ 99%. Xử trí đúng?
+?P5 CT
+Trẻ nam, 6 tuổi, nhập khoa Cấp cứu sau khi được cứu khỏi phòng cháy kín.
+Bệnh sử: Khàn tiếng tăng dần, đàm đen, đau đầu.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 136 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 37 độ C, nhịp thở 34 lần/phút, SpO2 99% (khí trời). Mặt đỏ, lông mũi cháy.
+? Xử trí phù hợp nhất là gì?
 + Oxy 100% và đặt nội khí quản sớm :: Phỏng hô hấp đang phù, kèm nghi ngộ độc CO.
 - Chỉ theo dõi thêm vì SpO₂ đang rất tốt :: Máy đo nhầm HbCO là HbO₂.
 - Khí dung corticoid rồi đợi 6 giờ xem sao :: Phù tăng nhanh, lúc đó khó đặt ống.
 - Thở oxy cannula 1 L/phút, cho uống nước :: Không đủ với ngộ độc CO.
 ! Khàn tiếng sau cháy: đặt ống khi còn đặt được.
-?P4
-Bé 4 tuổi phỏng lửa vòng quanh cẳng chân, da nâu cứng, không đau. Sau 6 giờ bàn chân lạnh, đổ đầy mao mạch 6 giây, mất mạch mu chân. HA bình thường. Cần làm gì?
+?P4 CT
+Trẻ nam, 4 tuổi, nằm viện giờ thứ 6 vì phỏng lửa vòng quanh cẳng chân.
+Bệnh sử: Bàn chân lạnh dần, không đau.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37,2 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Da cẳng chân nâu cứng. Bàn chân lạnh, đổ đầy mao mạch 6 giây, mất mạch mu chân.
+? Việc cần làm phù hợp nhất là gì?
 + Rạch hoại tử giải áp :: Vỏ phỏng độ III siết chi khi mô phù lên.
 - Truyền heparin liều điều trị :: Không phải do cục máu đông.
 - Băng ép chặt để chống phù :: Siết thêm.
 - Kê cao chân và đợi 24 giờ :: Mất chi.
 ! Vòng da cứng: phải mở ra.
-?P5
-Bé 5 tuổi 18 kg phỏng 30%, giờ thứ 10. Dịch đang chạy đúng công thức Parkland. Mạch 150, chi mát, nước tiểu 0,4 mL/kg/giờ trong 2 giờ. Điều chỉnh?
+?P5 TH
+Trẻ gái, 5 tuổi, nằm viện giờ thứ 10 vì phỏng 30%.
+Bệnh sử: Dịch đang chạy đúng công thức Parkland. Nước tiểu 0,4 mL/kg/giờ trong 2 giờ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mệt, mạch 150 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 37,4 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Cân nặng 18 kg. Chi mát.
+? Cách điều chỉnh phù hợp nhất là gì?
 + Tăng dịch, đích nước tiểu 1 mL/kg/giờ :: Công thức chỉ là điểm bắt đầu.
 - Giữ nguyên vì đã đúng công thức :: Trẻ đang thiếu dịch.
 - Furosemide để tăng nước tiểu :: Giảm thêm thể tích.
 - Hạn chế dịch vì sợ phù mô :: Làm sốc và suy thận.
 ! Nhìn nước tiểu, không nhìn máy tính.
-?E1.3T
-Đặc điểm của phỏng độ III?
+?E1.3 BS
+Trẻ nam, 8 tuổi, nhập khoa Cấp cứu vì phỏng lửa cồn, bác sĩ đánh giá độ sâu của từng vùng để tính dịch và hội chẩn ngoại.
+Bệnh sử: Phỏng 1 giờ trước. Vùng mặt đau rát, vùng cẳng tay có bóng nước, vùng ngực trẻ nói "không thấy gì".
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 126 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,9 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Diện tích phỏng ước 14%.
+? Đặc điểm phù hợp nhất của vùng phỏng độ III là gì?
 + Da trắng cứng, không đau :: Đầu dây thần kinh đã bị phá hủy.
 - Da đỏ khô và đau rát :: Độ I.
 - Bóng nước, nền hồng ướt, đau :: Độ II nông.
 - Da đỏ, ấn vào mất màu :: Độ I hoặc II nông.
 ! Không đau mới là đáng sợ.
-?E2.4
-Bé 3 tuổi phỏng 18% ngày thứ 3, sốt 38,3 °C, vết phỏng hồng sạch, ăn được, tỉnh, bạch cầu 13.000. Bác sĩ trẻ muốn cho carbapenem "phòng ngừa". Ý kiến đúng?
+?E2.4 TH
+Trẻ nam, 3 tuổi, nằm viện ngày 3 vì phỏng 18%, bác sĩ trẻ muốn cho carbapenem "phòng ngừa".
+Bệnh sử: Ăn được, sốt nhẹ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 116 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 38,3 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Vết phỏng hồng sạch, không mủ, không lan đỏ.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 13.000/mm3.
+? Ý kiến phù hợp nhất là gì?
 + Chưa cần kháng sinh, chăm vết phỏng và theo dõi :: Sốt nhẹ do tăng chuyển hóa; dự phòng tạo vi trùng kháng thuốc.
 - Đồng ý, phỏng nào cũng cần kháng sinh tĩnh mạch :: Không ngừa được nhiễm trùng, chọn lọc kháng thuốc.
 - Cho kháng sinh uống bốn tuần đến khi lành da :: Không có chỉ định.
 - Cho corticoid để hạ sốt và giảm viêm vết phỏng :: Tăng nhiễm trùng.
 ! Phỏng cần sạch, không cần kháng sinh "cho chắc".
-?E3.5
-Bé 20 tháng phỏng hai bàn chân tới cổ chân, bờ thẳng đều như mang vớ, kèm vết bầm cũ nhiều màu ở lưng. Người giữ trẻ nói "bé tự bước vào thau nước". Bước quan trọng nhất ngoài điều trị phỏng?
+?E3.5 GT
+Trẻ nam, 20 tháng tuổi, nhập khoa Cấp cứu vì phỏng hai bàn chân, người giữ trẻ nói "tự bước vào thau nước".
+Bệnh sử: Xảy ra 5 giờ trước, giờ mới đưa đến.
+Tiền sử: Từng gãy xương cánh tay lúc 14 tháng.
+Khám: Tỉnh, sợ hãi, mạch 128 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 37 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Phỏng tới cổ chân, bờ thẳng đều như mang vớ. Lưng có vết bầm cũ nhiều màu.
+? Bước quan trọng, phù hợp nhất ngoài điều trị phỏng là gì?
 + Nhập viện bảo vệ trẻ và báo cơ quan chức năng :: Phỏng kiểu nhúng, bầm nhiều tuổi, lời kể không khớp.
 - Dặn người giữ trẻ cẩn thận hơn rồi cho về nhà :: Trẻ trở lại nơi nguy hiểm.
 - Xét nghiệm đông máu rồi hẹn tái khám 1 tháng :: Có thể làm thêm, nhưng không được cho về.

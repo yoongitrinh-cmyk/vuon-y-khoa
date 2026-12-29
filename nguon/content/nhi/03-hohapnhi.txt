@@ -41,64 +41,111 @@
 - Vắc-xin Hib làm viêm nắp thanh quản hiếm đi.
 !! Bẫy thi: nước mũi **vàng xanh** ngày thứ 4 không phải chỉ định kháng sinh.
 == Q
-?P3
-Bé 18 tháng, sổ mũi 2 ngày, đêm nay ho ông ổng, khàn tiếng. Khám: 38 °C, thở rít cả khi nằm yên, co lõm vừa, SpO₂ 95%. Điều trị đúng?
+?P3 TH
+Trẻ nam, 18 tháng tuổi, nhập khoa Cấp cứu trong đêm vì ho ông ổng, khàn tiếng.
+Bệnh sử: Sổ mũi 2 ngày.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, mạch 138 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 38 độ C, nhịp thở 40 lần/phút, SpO2 95% (khí trời). Thở rít cả khi nằm yên, co lõm vừa.
+? Điều trị phù hợp nhất là gì?
 + Dexamethasone và khí dung adrenaline :: Croup vừa: có rít lúc nghỉ.
 - Amoxicillin uống trong mười ngày :: Croup do virus.
 - Khí dung salbutamol lặp lại 3 lần :: Tắc ở thanh quản, không phải phế quản.
 - Thuốc ho có codein trước khi ngủ :: Nguy hiểm, ức chế hô hấp ở trẻ nhỏ.
 ! Rít khi nằm yên: thêm adrenaline.
-?P4
-Bé 4 tuổi chưa tiêm chủng, sốt 39,8 °C 6 giờ, ngồi chồm ra trước, há miệng, chảy nước dãi, giọng nghẹt, không ho. Việc làm đầu tiên?
+?P4 CT
+Trẻ gái, 4 tuổi, nhập khoa Cấp cứu vì sốt cao 6 giờ và chảy nước dãi.
+Bệnh sử: Giọng nghẹt, không ho, không chịu nằm.
+Tiền sử: Chưa tiêm chủng.
+Khám: Tỉnh, lo lắng, mạch 146 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39,8 độ C, nhịp thở 34 lần/phút, SpO2 94% (khí trời). Ngồi chồm ra trước, há miệng.
+? Việc làm đầu tiên phù hợp nhất là gì?
 + Để bé ngồi yên với mẹ, gọi gây mê và tai mũi họng :: Nghi viêm nắp thanh quản: kiểm soát đường thở trước.
 - Dùng que đè lưỡi xem họng cho thật rõ :: Có thể gây tắc thở hoàn toàn.
 - Cho nằm ngửa để chụp X-quang cổ nghiêng :: Nằm ngửa làm tắc đường thở.
 - Tiêm mông ceftriaxone rồi cho về theo dõi :: Trẻ sắp tắc đường thở.
 ! Chảy dãi – ngồi chồm: đừng chạm vào họng.
-?P5
-Bé 7 tuổi đau họng 2 ngày, sốt 39 °C, amiđan có mủ, hạch cổ trước đau, không ho. Test nhanh liên cầu A âm tính. Bước tiếp theo hợp lý?
+?P5 CL
+Trẻ nam, 7 tuổi, đến khám vì đau họng 2 ngày.
+Bệnh sử: Sốt, đau khi nuốt, không ho, không sổ mũi.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 39 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Amiđan có mủ, hạch cổ trước đau.
+Xét nghiệm cận lâm sàng:
+Test nhanh liên cầu A âm tính.
+? Bước tiếp theo phù hợp nhất là gì?
 + Cấy họng, dương tính thì điều trị :: Test nhanh có âm giả, trẻ em có nguy cơ thấp tim.
 - Loại hẳn liên cầu và ngưng tìm hiểu :: Độ nhạy test nhanh khoảng 85%.
 - Đo ASO để chẩn đoán đợt viêm họng này :: ASO tăng muộn, cho biết nhiễm đã qua.
 - Tiêm benzathine penicillin mỗi tháng :: Dự phòng dành cho trẻ đã bị thấp tim.
 ! Trẻ em: nhanh âm thì cấy.
-?P4
-Bé 5 tuổi cảm lạnh, đến ngày thứ 6 khá hẳn, ngày thứ 8 sốt lại 39 °C, đau vùng má, nước mũi mủ nhiều hơn. Trong 3 tháng qua có dùng amoxicillin, đang đi nhà trẻ. Kháng sinh phù hợp?
+?P4 TH
+Trẻ gái, 5 tuổi, đến khám vì sốt lại sau cảm lạnh.
+Bệnh sử: Cảm lạnh, đến ngày thứ 6 khá hẳn, ngày thứ 8 sốt lại, đau vùng má, nước mũi mủ nhiều hơn.
+Tiền sử: Trong 3 tháng qua có dùng amoxicillin, đang đi nhà trẻ. Không dị ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 39 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Ấn đau vùng má hai bên, mủ khe giữa mũi.
+? Kháng sinh phù hợp nhất là gì?
 + Amoxicillin-clavulanate liều cao :: Viêm xoang vi khuẩn kiểu "nặng lại", có nguy cơ kháng thuốc.
 - Không cần kháng sinh, tiếp tục rửa mũi :: Diễn tiến hai pha là dấu nhiễm khuẩn.
 - Azithromycin uống trong ba ngày :: Phế cầu kháng macrolide nhiều.
 - Gentamicin tiêm bắp mỗi ngày :: Không phủ tác nhân viêm xoang.
 ! Bớt rồi nặng lại: vi khuẩn vào cuộc.
-?P5
-Bé 3 tuổi sốt 4 ngày, đau họng, khóc khi ngửa cổ, cổ nghiêng, chảy dãi ít, thành sau họng phồng một bên. CT: ổ tụ dịch 3 cm có viền bắt thuốc sau họng. Xử trí?
+?P5 CT
+Trẻ nam, 3 tuổi, nhập khoa Cấp cứu vì sốt 4 ngày và nghiêng cổ.
+Bệnh sử: Đau họng, khóc khi ngửa cổ, chảy dãi ít.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, mạch 134 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,2 độ C, nhịp thở 30 lần/phút, SpO2 97% (khí trời). Cổ nghiêng, thành sau họng phồng một bên.
+Xét nghiệm cận lâm sàng:
+CT cổ: ổ tụ dịch 3 cm có viền bắt thuốc sau họng.
+? Xử trí phù hợp nhất là gì?
 + Kháng sinh tĩnh mạch và dẫn lưu ổ mủ :: Áp-xe thành sau họng đã thành hình, kích thước lớn.
 - Chọc dò tủy sống vì có cứng cổ :: Đau khi ngửa cổ do áp-xe, không phải màng não.
 - Dexamethasone một liều rồi cho về :: Đó là điều trị croup.
 - Penicillin V uống, hẹn khám sau 10 ngày :: Có thể vỡ mủ, chèn đường thở.
 ! Sợ ngửa cổ: nhìn sau họng.
-?E1.3T
-Mục đích chính của điều trị kháng sinh đủ 10 ngày trong viêm họng liên cầu A là phòng bệnh nào?
+?E1.3 TH
+Trẻ nam, 9 tuổi, đang uống thuốc vì viêm họng liên cầu A, mẹ muốn ngưng ở ngày 4 vì đã khỏe.
+Bệnh sử: Hết sốt, hết đau họng từ ngày 2.
+Tiền sử: Không dị ứng thuốc. Bà ngoại bị hẹp van hai lá do bệnh lúc nhỏ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Amiđan hết mủ, tim không âm thổi.
+Xét nghiệm cận lâm sàng:
+Cấy họng: liên cầu nhóm A.
+? Bệnh cần phòng phù hợp nhất để giải thích vì sao phải uống đủ 10 ngày là gì?
 + Thấp tim :: Điều trị trong 9 ngày đầu vẫn có hiệu quả.
 - Viêm cầu thận cấp :: Kháng sinh không ngừa được rõ.
 - Hội chứng thận hư :: Không liên quan liên cầu A.
 - Viêm xoang mạn :: Không phải mục đích.
 ! Mười ngày cho trái tim.
-?E2.4
-Bé 2 tuổi croup, đã dùng dexamethasone và một lần khí dung adrenaline, sau 30 phút hết rít lúc nghỉ. Mẹ xin về ngay. Trả lời?
+?E2.4 PH
+Trẻ gái, 2 tuổi, đang ở khoa Cấp cứu vì croup, mẹ xin về ngay.
+Bệnh sử: Đã dùng dexamethasone và một lần khí dung adrenaline, sau 30 phút hết rít lúc nghỉ.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, chơi được, mạch 126 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 37,8 độ C, nhịp thở 32 lần/phút, SpO2 97% (khí trời). Còn ho ông ổng, không co lõm.
+? Trả lời phù hợp nhất là gì?
 + Ở lại theo dõi thêm ít nhất 2–4 giờ :: Adrenaline hết tác dụng, triệu chứng có thể trở lại.
 - Về ngay vì bé đã khỏi hoàn toàn :: Có thể rít lại sau 1–2 giờ.
 - Nhập hồi sức đặt nội khí quản dự phòng :: Bé đang cải thiện tốt.
 - Phải khí dung adrenaline mỗi giờ suốt đêm :: Chỉ lặp khi còn triệu chứng.
 ! Adrenaline đi nhanh, hãy đợi.
-?E3.4
-Bé 20 tháng đang ăn đậu phộng thì ho sặc, tím vài giây. Hai giờ sau: không sốt, khò khè chỉ bên phải, âm phế bào phải giảm. X-quang bình thường. Bước đúng?
+?E3.4 CD
+Trẻ nam, 20 tháng tuổi, nhập khoa Cấp cứu vì khò khè sau ho sặc 2 giờ.
+Bệnh sử: Đang ăn đậu phộng thì ho sặc, tím vài giây. Không sốt.
+Tiền sử: Chưa từng khò khè.
+Khám: Tỉnh, mạch 124 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 95% (khí trời). Khò khè chỉ bên phải, âm phế bào phải giảm.
+Xét nghiệm cận lâm sàng:
+X quang ngực bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Nội soi phế quản ống cứng :: Hội chứng xâm nhập, dấu một bên: X-quang bình thường không loại trừ.
 - Khí dung salbutamol, cho về :: Khò khè một bên không phải hen.
 - Dexamethasone uống một liều :: Không phải croup.
 - Kháng sinh 7 ngày rồi chụp lại :: Trễ, nguy cơ viêm, xẹp phổi.
 ! Sặc rồi khò khè một bên: soi.
-?E4.5
-Bé 16 tuổi đau họng 8 ngày, tưởng đã đỡ, nay sốt lạnh run 40 °C, đau sưng dọc cơ ức đòn chũm trái, ho, đau ngực. X-quang có nhiều nốt hai phổi, vài nốt tạo hang. Cấy máu có trực khuẩn Gram âm kỵ khí. Chẩn đoán?
+?E4.5 CD
+Trẻ nam, 16 tuổi, nhập viện vì sốt lạnh run và đau ngực.
+Bệnh sử: Đau họng 8 ngày, tưởng đã đỡ, nay sốt lại, ho, đau ngực.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mệt, mạch 122 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 40 độ C, nhịp thở 28 lần/phút, SpO2 93% (khí trời). Đau sưng dọc cơ ức đòn chũm trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: nhiều nốt hai phổi, vài nốt tạo hang.
+Cấy máu: trực khuẩn Gram âm kỵ khí.
+? Chẩn đoán phù hợp nhất là gì?
 + Hội chứng Lemierre :: Viêm tĩnh mạch cảnh trong có huyết khối nhiễm trùng, thuyên tắc phổi.
 - Bạch cầu đơn nhân nhiễm khuẩn :: Không gây hang phổi, cấy kỵ khí.
 - Viêm nắp thanh quản cấp :: Không có dấu tắc đường thở.
@@ -166,64 +213,105 @@ Bé 16 tuổi đau họng 8 ngày, tưởng đã đỡ, nay sốt lạnh run 40 
 - Chưa bớt: siêu âm tìm **tràn dịch**.
 !! Bẫy thi: Mycoplasma không có vách tế bào nên **amoxicillin không tác dụng**.
 == Q
-?P3
-Bé 14 tháng, ho sốt 2 ngày, thở 48 lần/phút khi nằm yên, không rút lõm, SpO₂ 97%, bú và chơi được, phổi có ran nổ ít bên phải. Xử trí?
+?P3 TH
+Trẻ nam, 14 tháng tuổi, đến khám vì ho và sốt 2 ngày.
+Bệnh sử: Bú và chơi được, không ói.
+Tiền sử: Tiêm chủng đủ, không dị ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 128 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 38,4 độ C, nhịp thở 48 lần/phút, SpO2 97% (khí trời). Nhịp thở đếm khi nằm yên, không rút lõm ngực. Ran nổ ít bên phải.
+? Xử trí phù hợp nhất là gì?
 + Amoxicillin 80–90 mg/kg/ngày, khám lại sau 48 giờ :: Viêm phổi không nặng, điều trị ngoại trú.
 - Nhập viện, ceftriaxone tĩnh mạch và chụp X-quang :: Không có dấu nặng.
 - Chỉ thuốc ho và hạ sốt, vì chưa rút lõm ngực :: Thở ≥ 40 ở tuổi này là viêm phổi.
 - Azithromycin đơn thuần trong ba ngày liền :: Phế cầu kháng nhiều; Mycoplasma ít gặp ở tuổi này.
 ! Thở nhanh không rút lõm: amox tại nhà.
-?P4
-Bé 6 tuần tuổi, ho 1 ngày, thở 66 lần/phút, bú giảm nhẹ, 37,2 °C, SpO₂ 95%. Phân loại và nơi điều trị?
+?P4 CD
+Trẻ gái, 6 tuần tuổi, đến khám vì ho 1 ngày.
+Bệnh sử: Bú giảm nhẹ. Mẹ đang cảm.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 152 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 37,2 độ C, nhịp thở 66 lần/phút, SpO2 95% (khí trời). Phổi không ran, không rút lõm.
+? Phân loại và nơi điều trị phù hợp nhất là gì?
 + Viêm phổi nặng, nhập viện :: Dưới 2 tháng luôn xếp nặng, dễ ngưng thở.
 - Viêm phổi nhẹ, amoxicillin ở nhà :: Không áp dụng cho trẻ dưới 2 tháng.
 - Cảm lạnh, rửa mũi và theo dõi :: Thở ≥ 60 đã là thở nhanh.
 - Bình thường vì trẻ không sốt :: Trẻ nhỏ thường không sốt.
 ! Dưới 2 tháng: không có viêm phổi "nhẹ".
-?P5
-Bé 3 tuổi viêm phổi thùy dưới phải, đang dùng ampicillin 72 giờ vẫn sốt 39,5 °C, thở 58, đau ngực phải, gõ đục, âm phế bào giảm hẳn bên phải. Bước tiếp theo đúng nhất?
+?P5 CL
+Trẻ nam, 3 tuổi, đang điều trị viêm phổi thùy dưới phải, vẫn sốt.
+Bệnh sử: Dùng ampicillin 72 giờ. Đau ngực phải.
+Tiền sử: Tiêm chủng đủ.
+Khám: Mệt, mạch 142 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,5 độ C, nhịp thở 58 lần/phút, SpO2 93% (khí trời). Gõ đục, âm phế bào giảm hẳn bên phải.
+? Bước tiếp theo phù hợp nhất là gì?
 + Siêu âm ngực tìm dịch, chuẩn bị chọc dò :: Biến chứng tràn mủ là lý do hay gặp nhất khi không đáp ứng.
 - Đổi ngay sang thuốc chống lao bốn món :: Chưa có bằng chứng lao.
 - Giữ nguyên thuốc, chờ đủ bảy ngày :: Quá 72 giờ, có dấu biến chứng.
 - Thêm corticoid để hạ sốt cho nhanh :: Không giải quyết ổ mủ.
 ! 72 giờ còn sốt, gõ đục: tìm mủ.
-?P4
-Bé 9 tuổi ho khan 10 ngày, sốt nhẹ, vẫn đi học, nhức đầu, em trai cũng ho. Phổi ran ít, X-quang thâm nhiễm mô kẽ hai bên. Dùng amoxicillin 4 ngày không bớt. Thuốc đúng?
+?P4 TH
+Trẻ nam, 9 tuổi, đến khám vì ho khan 10 ngày.
+Bệnh sử: Sốt nhẹ, nhức đầu, vẫn đi học. Em trai cũng ho. Dùng amoxicillin 4 ngày không bớt.
+Tiền sử: Không hen, không dị ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 37,9 độ C, nhịp thở 26 lần/phút, SpO2 97% (khí trời). Phổi ran ít hai bên.
+Xét nghiệm cận lâm sàng:
+X quang ngực: thâm nhiễm mô kẽ hai bên.
+? Thuốc phù hợp nhất là gì?
 + Azithromycin :: Mycoplasma không có vách nên kháng beta-lactam.
 - Tăng amoxicillin gấp đôi :: Vẫn vô hiệu với vi khuẩn không vách.
 - Amoxicillin-clavulanate :: Cùng cơ chế tác động vách.
 - Gentamicin tiêm bắp :: Không vào tế bào, không hiệu quả.
 ! Lớn tuổi, ho dai, amox không ăn thua: Mycoplasma.
-?P5
-Bé 11 tháng, sởi khỏi 5 ngày, đột ngột sốt 40 °C, lừ đừ, thở 74, SpO₂ 86%, HA 65/35. X-quang: đông đặc, nhiều bóng khí, tràn dịch trái, thay đổi rõ sau 6 giờ. Kháng sinh nên gồm?
+?P5 TH
+Trẻ nam, 11 tháng tuổi, nhập khoa Cấp cứu vì sốt cao đột ngột và lừ đừ.
+Bệnh sử: Khó thở tăng nhanh trong nửa ngày.
+Tiền sử: Sởi khỏi 5 ngày. Chưa tiêm đủ vắc xin.
+Khám: Lừ đừ, mạch 184 lần/phút, huyết áp 65/35 mmHg, nhiệt độ 40 độ C, nhịp thở 74 lần/phút, SpO2 86% (khí trời). Chi lạnh, giảm âm phổi trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: đông đặc, nhiều bóng khí, tràn dịch trái, thay đổi rõ sau 6 giờ.
+? Kháng sinh phù hợp nhất nên gồm gì?
 + Ceftriaxone và vancomycin :: Nghi tụ cầu kèm sốc: phủ cả kháng methicillin.
 - Amoxicillin uống liều cao :: Bệnh rất nặng, không phủ tụ cầu.
 - Azithromycin đơn thuần :: Không phủ đủ tụ cầu nặng.
 - Oseltamivir đơn thuần :: Không điều trị vi khuẩn.
 ! Bóng khí đổi theo giờ: tụ cầu.
-?E5.3T
-Ngưỡng thở nhanh ở trẻ 2 đến dưới 12 tháng theo Tổ chức Y tế Thế giới?
+?E5.3 BS
+Trẻ nam, 8 tháng tuổi, được đưa đến trạm y tế vì ho 2 ngày, nhân viên trạm đếm nhịp thở trong 1 phút khi trẻ nằm yên rồi hỏi bác sĩ con số nào là thở nhanh.
+Bệnh sử: Sốt nhẹ, bú được.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 134 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 37,9 độ C, SpO2 97% (khí trời). Không rút lõm ngực, không thở rít.
+? Ngưỡng thở nhanh phù hợp nhất ở tuổi này theo Tổ chức Y tế Thế giới là bao nhiêu?
 + Từ 50 lần/phút :: Đếm trọn một phút khi trẻ nằm yên.
 - Từ 30 lần/phút :: Bình thường ở tuổi này.
 - Từ 40 lần/phút :: Dành cho 1–5 tuổi.
 - Từ 60 lần/phút :: Dành cho dưới 2 tháng.
 ! 60 – 50 – 40.
-?E6.4
-Bé 4 tuổi, tiêm chủng đủ, nhập viện vì viêm phổi thùy, SpO₂ 90%, không sốc, không tràn dịch. Kháng sinh tĩnh mạch đầu tay hợp lý?
+?E6.4 TH
+Trẻ gái, 4 tuổi, nhập viện vì viêm phổi thùy.
+Bệnh sử: Sốt, ho 3 ngày, ăn kém. Chưa dùng kháng sinh.
+Tiền sử: Tiêm chủng đủ, không dị ứng.
+Khám: Mệt, mạch 132 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 39 độ C, nhịp thở 44 lần/phút, SpO2 90% (khí trời). Chi ấm, ran nổ đáy phổi trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: đông đặc thùy dưới trái, không tràn dịch.
+? Kháng sinh tĩnh mạch đầu tay phù hợp nhất là gì?
 + Ampicillin :: Tiêm đủ phế cầu, Hib: phổ hẹp là đủ.
 - Meropenem :: Quá rộng, tạo kháng thuốc.
 - Amikacin :: Không phủ phế cầu.
 - Vancomycin đơn thuần :: Chỉ khi nghi tụ cầu kháng thuốc.
 ! Tiêm đủ thì ampi đủ.
-?E1.4
-Bé 2 tuổi viêm phổi, 3 giờ trước thở 64 lần/phút, vật vã. Nay thở 24 lần/phút, lơ mơ, môi tím, SpO₂ 80% với oxy mask. Nhận định đúng?
+?E1.4 CD
+Trẻ nam, 2 tuổi, đang nằm viện vì viêm phổi, nhịp thở giảm nhanh.
+Bệnh sử: Ba giờ trước thở 64 lần/phút, vật vã.
+Tiền sử: Khỏe mạnh.
+Khám: Lơ mơ, mạch 92 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 38,2 độ C, nhịp thở 24 lần/phút, SpO2 80% (đang thở oxy). Môi tím, âm phế bào yếu hai bên.
+? Nhận định phù hợp nhất là gì?
 + Kiệt sức, sắp ngưng thở, cần hỗ trợ thông khí :: Thở chậm lại kèm lơ mơ, tím là dấu rất nặng.
 - Đang khá lên vì nhịp thở đã về bình thường :: SpO₂ giảm, tri giác xấu đi.
 - Do thuốc hạ sốt nên chỉ cần theo dõi thêm :: Bỏ lỡ suy hô hấp.
 - Bé buồn ngủ, để yên cho ngủ rồi khám lại :: Trẻ có thể ngưng thở bất kỳ lúc nào.
 ! Thở chậm mà tím: bóp bóng.
-?E2.5
-Phòng khám muốn giảm kháng sinh dư thừa nhưng không bỏ sót ca nặng ở trẻ ho sốt 3 tháng – 5 tuổi. Quy tắc nào hợp lý nhất?
+?E2.5 AT
+Một phòng khám nhi muốn giảm kháng sinh dư thừa nhưng không bỏ sót ca nặng ở trẻ ho sốt từ 3 tháng đến 5 tuổi.
+Bệnh sử: Mỗi ngày khám khoảng 70 trẻ ho sốt.
+Bảng số liệu: 78% trẻ được kê kháng sinh; trong hồ sơ chỉ 12% có ghi nhịp thở; tháng qua có 3 trẻ phải nhập viện vì viêm phổi nặng sau khi được cho về.
+? Quy tắc phù hợp nhất nên áp dụng là gì?
 + Đếm nhịp thở, tìm rút lõm và dấu nguy hiểm trước khi kê :: Phân loại bằng lâm sàng, đủ nhạy và đơn giản.
 - Kê kháng sinh cho mọi trẻ có nước mũi vàng xanh :: Phần lớn là virus.
 - Chụp X-quang cho mọi trẻ ho để quyết định cho chắc :: Không đổi kết cục ở trẻ ngoại trú.
@@ -282,64 +370,102 @@ Phòng khám muốn giảm kháng sinh dư thừa nhưng không bỏ sót ca n�
 - Khò khè tái đi tái lại: nghĩ hen.
 !! Bẫy thi: thấy khò khè là kê khí dung salbutamol – đề hỏi "**bước có lợi nhất**" thì chọn hỗ trợ.
 == Q
-?P3
-Bé 5 tháng, sổ mũi 3 ngày, nay ho, khò khè lần đầu, thở 58, co lõm nhẹ, SpO₂ 94%, 37,9 °C, bú còn 70%, ran ẩm nhỏ hạt hai bên. Bước có lợi nhất?
+?P3 CT
+Trẻ nam, 5 tháng tuổi, đến khám vì ho và khò khè lần đầu.
+Bệnh sử: Sổ mũi 3 ngày, bú còn 70%.
+Tiền sử: Sinh đủ tháng, tiêm chủng đủ.
+Khám: Tỉnh, mạch 146 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 37,9 độ C, nhịp thở 58 lần/phút, SpO2 94% (khí trời). Co lõm nhẹ, ran ẩm nhỏ hạt hai bên, mũi nhiều nhầy.
+? Bước xử trí phù hợp nhất là gì?
 + Hút mũi, chia nhỏ cữ bú, theo dõi SpO₂ :: Điều trị hỗ trợ là nền tảng.
 - Prednisolone uống trong năm ngày :: Không rút ngắn bệnh.
 - Amoxicillin liều cao trong bảy ngày :: Bệnh do virus.
 - Chụp X-quang, thử máu rồi mới quyết định :: Chẩn đoán lâm sàng.
 ! Khò khè lần đầu dưới 2 tuổi: hỗ trợ.
-?P4
-Bé 7 tuần, sinh 33 tuần, sổ mũi 1 ngày. Mẹ thấy bé ngưng thở 20 giây, tím môi rồi thở lại. Lúc khám hồng, phổi ít ran, SpO₂ 97%. Quyết định?
+?P4 PH
+Trẻ gái, 7 tuần tuổi, đến khám vì ngưng thở 20 giây ở nhà.
+Bệnh sử: Sổ mũi 1 ngày. Mẹ thấy ngưng thở, tím môi rồi thở lại.
+Tiền sử: Sinh lúc 33 tuần.
+Khám: Hồng, mạch 148 lần/phút, huyết áp 78/44 mmHg, nhiệt độ 37,4 độ C, nhịp thở 50 lần/phút, SpO2 97% (khí trời). Phổi ít ran, không co lõm.
+? Quyết định phù hợp nhất là gì?
 + Nhập viện theo dõi nhịp thở và SpO₂ liên tục :: Ngưng thở có thể là dấu đầu tiên của RSV ở trẻ non.
 - Cho về vì khám bình thường và SpO₂ 97% :: Cơn sau có thể chết.
 - Cho về kèm salbutamol khí dung khi cần :: Không ngừa ngưng thở.
 - Caffeine uống tại nhà, tái khám sau 1 tuần :: Không điều trị ngoại trú như vậy.
 ! Trẻ non, sổ mũi, ngưng thở: nhập viện.
-?P5
-Bé 4 tháng khò khè 6 ngày, thở 72, gan 4 cm, vã mồ hôi khi bú, tăng cân kém từ lúc sinh, âm thổi 3/6 bờ trái ức, X-quang tim to, phổi đậm. Hướng xử trí đúng?
+?P5 CD
+Trẻ nam, 4 tháng tuổi, nhập khoa Cấp cứu vì khò khè 6 ngày.
+Bệnh sử: Vã mồ hôi khi bú, bú kém.
+Tiền sử: Tăng cân kém từ lúc sinh.
+Khám: Mệt, mạch 168 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 37,3 độ C, nhịp thở 72 lần/phút, SpO2 92% (khí trời). Gan 4 cm dưới sườn, âm thổi 3/6 bờ trái ức, khò khè hai bên.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tim to, phổi đậm.
+? Hướng xử trí phù hợp nhất là gì?
 + Siêu âm tim, furosemide, hạn chế dịch :: Suy tim do shunt trái – phải, virus làm nặng thêm.
 - Truyền dịch 150 mL/kg/ngày vì bú kém :: Làm phù phổi nặng hơn.
 - Salbutamol liên tục và corticoid tĩnh mạch :: Không phải hen, làm nhịp tim nhanh hơn.
 - Hút mũi, trấn an vì sẽ tự khỏi trong 1 tuần :: Bỏ sót tim bẩm sinh.
 ! Khò khè mà gan to: nghe tim.
-?P4
-Bé 6 tháng viêm tiểu phế quản đang nằm viện, thở 76 lần/phút, co lõm, mỗi lần bú là sặc và tím. SpO₂ 93% với oxy cannula. Nuôi dưỡng thế nào?
+?P4 CT
+Trẻ nam, 6 tháng tuổi, nằm viện vì viêm tiểu phế quản, mỗi lần bú là sặc và tím.
+Bệnh sử: Bệnh ngày thứ 4. Tiểu ít dần.
+Tiền sử: Sinh đủ tháng.
+Khám: Mệt, mạch 162 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 37,8 độ C, nhịp thở 76 lần/phút, SpO2 93% (đang thở oxy). Co lõm ngực, ran ẩm hai bên.
+? Cách nuôi dưỡng phù hợp nhất là gì?
 + Cho ăn qua ống mũi dạ dày hoặc truyền dịch :: Thở > 70 dễ hít sặc.
 - Tiếp tục bú bình để đủ năng lượng :: Nguy cơ hít sặc.
 - Nhịn hoàn toàn, không dịch, chờ khỏe :: Mất nước, hạ đường huyết.
 - Đút cháo đặc cho đỡ sặc hơn sữa :: Không phù hợp tuổi và nguy hiểm.
 ! Trên 70: đi đường ống.
-?P5
-Bé 3 tuổi, đây là lần khò khè thứ 5 trong năm, hay về đêm, khi chạy; bị chàm, mẹ hen. Bác sĩ trước ghi "viêm tiểu phế quản tái phát". Đánh giá đúng?
+?P5 CD
+Trẻ nam, 3 tuổi, đến khám vì khò khè lần thứ 5 trong năm, giấy cũ ghi "viêm tiểu phế quản tái phát".
+Bệnh sử: Khò khè hay về đêm và khi chạy.
+Tiền sử: Chàm da, mẹ hen.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Khò khè nhẹ hai bên cuối thì thở ra.
+? Đánh giá phù hợp nhất là gì?
 + Nhiều khả năng là hen, thử điều trị corticoid hít :: Tái phát, có cơ địa dị ứng, trên 2 tuổi.
 - Đúng là viêm tiểu phế quản, chỉ cần hút mũi :: Bệnh này là đợt đầu ở trẻ dưới 2 tuổi.
 - Dị vật bỏ quên, soi phế quản ngay lần này :: Không có hội chứng xâm nhập, dấu hai bên.
 - Viêm phổi tái phát, dùng kháng sinh dự phòng :: Không có bằng chứng nhiễm khuẩn.
 ! Khò khè lần thứ năm: gọi tên là hen.
-?E3.3T
-Tác nhân hàng đầu gây viêm tiểu phế quản cấp?
+?E3.3 CD
+Trong một tuần, khoa Nhi nhận 14 trẻ dưới 12 tháng cùng ho, sổ mũi 2–3 ngày rồi khò khè lần đầu.
+Bệnh sử: Phần lớn sốt nhẹ, bú kém, ran ẩm nhỏ hạt hai bên. Nhiều trẻ có anh chị đang cảm.
+Tiền sử: Đa số khỏe mạnh, tiêm chủng đủ.
+Xét nghiệm cận lâm sàng:
+X quang ngực 3 trẻ nặng nhất: ứ khí hai phổi, không đông đặc; bạch cầu bình thường.
+? Tác nhân phù hợp nhất gây đợt bệnh này là gì?
 + Virus hợp bào hô hấp :: Chiếm khoảng 43–75%.
 - Phế cầu :: Gây viêm phổi thùy.
 - Mycoplasma pneumoniae :: Hay gặp trên 5 tuổi.
 - Virus á cúm :: Hay gây croup.
 ! RSV.
-?E4.4
-Mẹ bé 7 tháng viêm tiểu phế quản ngày thứ 9, bé hết sốt, bú tốt, thở êm, vẫn còn ho. Mẹ xin kháng sinh "cho dứt ho". Tư vấn?
+?E4.4 GT
+Trẻ gái, 7 tháng tuổi, tái khám ngày thứ 9 của viêm tiểu phế quản, mẹ xin kháng sinh "cho dứt ho".
+Bệnh sử: Hết sốt, bú tốt, vẫn còn ho.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 126 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,7 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Thở êm, phổi còn ít ran ẩm.
+? Tư vấn phù hợp nhất là gì?
 + Ho có thể kéo dài khoảng 2 tuần, không cần kháng sinh :: Trung bình 12–15 ngày.
 - Kê azithromycin 5 ngày để dứt ho nhanh hơn :: Không có lợi rõ rệt.
 - Kê thuốc ho có codein để bé ngủ được :: Chống chỉ định ở trẻ nhỏ.
 - Nhập viện chụp CT ngực vì ho quá 7 ngày :: Không cần thiết.
 ! Ho đuôi hai tuần: chờ được.
-?E5.4
-Bé 9 tháng nằm viện vì viêm tiểu phế quản. Tiêu chuẩn nào cho phép xuất viện?
+?E5.4 PH
+Trẻ nam, 9 tháng tuổi, nằm viện ngày thứ 4 vì viêm tiểu phế quản, mẹ hỏi khi nào được về.
+Bệnh sử: Đỡ khò khè, vẫn còn ho. Tối qua còn cần oxy cannula 0,5 L/phút.
+Tiền sử: Sinh đủ tháng, nhà cách bệnh viện 10 phút.
+Khám: Tỉnh, mạch 130 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 36,9 độ C, nhịp thở 42 lần/phút, SpO2 95% (đang thở oxy). Co lõm rất nhẹ.
+? Tiêu chuẩn xuất viện phù hợp nhất là gì?
 + SpO₂ ổn khí trời, bú trên 80%, hết co lõm :: An toàn về thở và ăn.
 - Hết hẳn ho và hết hẳn ran ở phổi :: Có thể mất hai tuần, không cần chờ.
 - X-quang phổi trở về hoàn toàn bình thường :: Không cần chụp lại.
 - Test nhanh RSV đã chuyển sang âm tính :: Trẻ thải virus lâu, không dùng để xuất viện.
 ! Thở được, bú được, không oxy: về.
-?E6.5
-Khoa nhi vào mùa RSV đông trẻ. Biện pháp nào giảm nhập viện nhiều nhất cho trẻ sơ sinh trong khu vực?
+?E6.5 PB
+Khoa Nhi một tỉnh chuẩn bị cho mùa RSV sắp tới.
+Bệnh sử: Mùa trước có 210 trẻ dưới 6 tháng nhập viện vì viêm tiểu phế quản, 80% vốn khỏe mạnh, sinh đủ tháng.
+Bối cảnh: Sở y tế có kinh phí cho một biện pháp phòng bệnh áp dụng cho trẻ sơ sinh trong khu vực.
+? Biện pháp phù hợp nhất để giảm nhập viện là gì?
 + Nirsevimab cho trẻ hoặc vắc-xin RSV cho mẹ :: Bảo vệ khoảng 5–6 tháng, giảm mạnh nhập viện.
 - Khí dung ribavirin cho mọi trẻ có sổ mũi :: Hiệu quả thấp, độc tính.
 - Kháng sinh dự phòng cho trẻ dưới 6 tháng :: Không tác dụng với virus.
@@ -406,64 +532,106 @@ Khoa nhi vào mùa RSV đông trẻ. Biện pháp nào giảm nhập viện nhi�
 - Buồng đệm + mặt nạ cho trẻ nhỏ.
 !! Bẫy thi: **kháng sinh** không có chỗ trong cơn hen thông thường.
 == Q
-?P3
-Bé 7 tuổi hen, lên cơn: nói từng cụm từ, thở 34, khò khè hai bên, SpO₂ 92%. Đã xịt salbutamol 3 lần cách 20 phút, còn khò khè. Việc quan trọng cần có ngay trong giờ đầu?
+?P3 TH
+Trẻ nam, 7 tuổi, nhập khoa Cấp cứu vì cơn hen.
+Bệnh sử: Nói từng cụm từ. Đã xịt salbutamol 3 lần cách 20 phút, còn khò khè.
+Tiền sử: Hen 3 năm.
+Khám: Tỉnh, mạch 124 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 37 độ C, nhịp thở 34 lần/phút, SpO2 92% (khí trời). Khò khè hai bên, co lõm nhẹ.
+? Thuốc quan trọng cần có ngay trong giờ đầu phù hợp nhất là gì?
 + Prednisolone uống 1–2 mg/kg :: Corticoid sớm giảm nhập viện, giảm tái phát.
 - Amoxicillin uống liều cao :: Cơn hen không cần kháng sinh.
 - Kháng histamine uống :: Không có vai trò trong cơn cấp.
 - Vật lý trị liệu ngực :: Làm trẻ mệt thêm.
 ! SABA rồi phải có corticoid.
-?P4
-Bé 10 tuổi cơn hen nặng, thở 44, vật vã, khí máu sau 1 giờ điều trị: pH 7,35, PaCO₂ 42, PaO₂ 58. Người học nói "PaCO₂ bình thường nên yên tâm". Nhận định?
+?P4 CL
+Trẻ nam, 10 tuổi, nhập khoa Cấp cứu vì cơn hen nặng, học viên nói "PaCO₂ bình thường nên yên tâm".
+Bệnh sử: Đã điều trị 1 giờ, còn vật vã.
+Tiền sử: Hen, từng nằm hồi sức.
+Khám: Vật vã, mạch 146 lần/phút, huyết áp 108/64 mmHg, nhiệt độ 37 độ C, nhịp thở 44 lần/phút, SpO2 88% (khí trời). Co kéo mạnh, âm phế bào giảm hai bên.
+Xét nghiệm cận lâm sàng:
+pH 7,35; PaCO₂ 42 mmHg; PaO₂ 58 mmHg.
+? Nhận định phù hợp nhất là gì?
 + Đang kiệt sức, cần tăng điều trị, báo hồi sức :: Thở nhanh thì PaCO₂ phải thấp; 42 là dấu xấu.
 - Đúng, có thể cho xuất viện với thuốc xịt :: Rất nguy hiểm.
 - Cần bicarbonate để giữ pH ở mức này :: Không có toan chuyển hóa.
 - Do thở oxy nên phải ngưng oxy ngay :: Thiếu oxy nặng, phải tiếp tục oxy.
 ! Thở nhanh mà CO₂ bình thường: báo động.
-?P5
-Bé 8 tuổi hen dùng ICS liều thấp mỗi ngày, vẫn khò khè 4 lần/tuần, thức đêm 2 lần/tuần. Mẹ nói "thuốc không ăn thua". Bước đầu tiên hợp lý nhất?
+?P5 PH
+Trẻ nam, 8 tuổi, đến tái khám vì hen chưa kiểm soát, mẹ nói "thuốc không ăn thua".
+Bệnh sử: Khò khè 4 lần/tuần, thức đêm 2 lần/tuần.
+Tiền sử: Hen, dùng ICS liều thấp mỗi ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Khò khè nhẹ khi thở ra mạnh.
+? Bước đầu tiên phù hợp nhất là gì?
 + Xem bé xịt thuốc, hỏi tuân thủ và khói thuốc trong nhà :: Lỗi kỹ thuật và tuân thủ là nguyên nhân hay gặp nhất.
 - Tăng ngay lên ICS liều cao kèm prednisone mỗi ngày :: Chưa loại trừ lỗi hít.
 - Ngưng ICS, chỉ dùng salbutamol mỗi khi lên cơn :: Tăng nguy cơ cơn nặng.
 - Chụp CT ngực và nội soi phế quản cho mọi trường hợp :: Chưa có dấu gợi ý bệnh khác.
 ! Trước khi thêm thuốc, xem tay xịt.
-?P4
-Bé 2 tuổi khò khè 6 đợt/năm, có 2 lần nhập viện, chàm da, cha bị hen, giữa các đợt vẫn ho đêm. Khám bình thường, X-quang bình thường. Hướng đi?
+?P4 TH
+Trẻ nam, 2 tuổi, đến khám vì khò khè 6 đợt/năm.
+Bệnh sử: Hai lần nhập viện, giữa các đợt vẫn ho đêm.
+Tiền sử: Chàm da, cha bị hen.
+Khám: Tỉnh, tiếp xúc tốt, mạch 106 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Phổi trong, tăng trưởng bình thường.
+Xét nghiệm cận lâm sàng:
+X quang ngực bình thường.
+? Hướng điều trị phù hợp nhất là gì?
 + Thử ICS liều thấp hằng ngày qua buồng đệm 2–3 tháng :: Đáp ứng thuốc giúp xác định hen ở trẻ ≤ 5 tuổi.
 - Đo hô hấp ký trước, chưa đo thì không điều trị :: Trẻ 2 tuổi không thổi được.
 - Salbutamol siro uống hằng ngày kéo dài một năm :: Không kiểm soát viêm.
 - Prednisolone uống mỗi ngày trong 3 tháng liền :: Tác dụng phụ nặng.
 ! Chưa thổi được thì thử thuốc.
-?P5
-Bé 5 tuổi cơn hen nặng, sau SABA, ipratropium, corticoid tĩnh mạch 1 giờ vẫn SpO₂ 88%, nói từng từ, còn tỉnh. Bước thuốc tiếp theo?
+?P5 TH
+Trẻ gái, 5 tuổi, đang ở khoa Cấp cứu vì cơn hen nặng.
+Bệnh sử: Đã dùng SABA, ipratropium, corticoid tĩnh mạch được 1 giờ.
+Tiền sử: Hen, dị ứng mạt nhà.
+Khám: Còn tỉnh, nói từng từ, mạch 152 lần/phút, huyết áp 102/60 mmHg, nhiệt độ 37,1 độ C, nhịp thở 46 lần/phút, SpO2 88% (khí trời). Co kéo mạnh, khò khè hai thì.
+? Bước thuốc tiếp theo phù hợp nhất là gì?
 + Magnesium sulfate truyền tĩnh mạch 20 phút :: Giãn cơ trơn khi kém đáp ứng ban đầu.
 - Theophylline uống liều duy trì :: Cửa sổ hẹp, chậm, ít lợi.
 - Montelukast nhai một viên :: Không có vai trò cấp cứu.
 - Midazolam cho bé bớt vật vã :: Ức chế hô hấp khi chưa có đường thở.
 ! Chưa đủ thì truyền magiê.
-?E1.3T
-Dụng cụ hít phù hợp nhất cho trẻ 2 tuổi bị hen?
+?E1.3 TH
+Trẻ nam, 2 tuổi, vừa được chẩn đoán hen, bác sĩ chọn dụng cụ để hít corticoid mỗi ngày.
+Bệnh sử: Trẻ hay khóc khi xịt thuốc, chưa biết ngậm chặt ống hay hít sâu theo lời dặn.
+Tiền sử: Chàm da. Mẹ là người cho thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Phổi trong.
+? Dụng cụ hít phù hợp nhất là gì?
 + Bình xịt định liều với buồng đệm và mặt nạ :: Không cần phối hợp hít.
 - Bình hít bột khô hít nhanh mạnh :: Cần lực hít, từ khoảng 6 tuổi.
 - Bình xịt định liều xịt thẳng vào miệng :: Thuốc bám ở họng.
 - Buồng đệm ngậm miệng, không mặt nạ :: Phù hợp khoảng 4 tuổi trở lên.
 ! Nhỏ thì đeo mặt nạ.
-?E2.4
-Bé 14 tuổi hen nhẹ, chỉ khò khè 1 lần/tháng, đang dùng salbutamol đơn thuần khi cần. Khuyến cáo hiện nay?
+?E2.4 TH
+Trẻ nam, 14 tuổi, đến tái khám vì hen nhẹ.
+Bệnh sử: Khò khè 1 lần/tháng, chỉ dùng salbutamol đơn thuần khi cần.
+Tiền sử: Hen từ nhỏ, viêm mũi dị ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phổi trong.
+Xét nghiệm cận lâm sàng:
+Hô hấp ký bình thường.
+? Khuyến cáo hiện nay phù hợp nhất là gì?
 + ICS-formoterol liều thấp khi cần :: Vừa cắt cơn vừa kháng viêm, giảm cơn nặng.
 - Tiếp tục salbutamol đơn thuần vì hen nhẹ :: SABA đơn độc tăng nguy cơ cơn nặng.
 - Prednisolone uống mỗi tháng 5 ngày :: Không phải điều trị bậc 1.
 - Salmeterol đơn thuần mỗi tối :: LABA đơn độc không an toàn.
 ! Từ 12 tuổi: cắt cơn phải có corticoid hít.
-?E3.4
-Bé 6 tuổi khò khè từ sơ sinh, chậm tăng cân, tiêu phân mỡ, viêm phổi 4 lần, ngón tay dùi trống. Điều trị hen không đáp ứng. Xét nghiệm nên làm?
+?E3.4 CL
+Trẻ nam, 6 tuổi, đến khám vì "hen" điều trị không đáp ứng.
+Bệnh sử: Khò khè từ sơ sinh, tiêu phân mỡ.
+Tiền sử: Viêm phổi 4 lần, chậm tăng cân.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 94% (khí trời). Gầy, ngón tay dùi trống, ran ẩm hai đáy phổi.
+? Xét nghiệm nên làm phù hợp nhất là gì?
 + Test mồ hôi :: Dấu báo động gợi ý xơ nang.
 - FeNO lặp lại mỗi tháng :: Không giải thích phân mỡ.
 - Test lẩy da dị nguyên :: Không phù hợp bệnh cảnh.
 - Tăng bậc điều trị hen :: Đang sai chẩn đoán.
 ! Khò khè từ sinh và chậm lớn: đừng gọi là hen.
-?E4.5
-Bé 9 tuổi cơn hen kéo dài 5 giờ. Lúc vào khò khè to, nay nghe phổi gần như im lặng, SpO₂ 84%, lơ mơ, mạch 60. Xử trí quan trọng nhất?
+?E4.5 CT
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì cơn hen kéo dài 5 giờ.
+Bệnh sử: Lúc vào khò khè to, nay lơ mơ dần.
+Tiền sử: Hen, từng đặt nội khí quản.
+Khám: Lơ mơ, mạch 60 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 37 độ C, nhịp thở 14 lần/phút, SpO2 84% (đang thở oxy). Phổi gần như im lặng.
+? Xử trí quan trọng, phù hợp nhất là gì?
 + Chuẩn bị đặt nội khí quản, tiếp tục giãn phế quản :: Phổi im lặng, nhịp chậm: sắp ngưng tim.
 - Giảm thuốc vì hết khò khè nghĩa là đã khá hơn :: Hết khí vào phổi chứ không phải hết co thắt.
 - Chụp X-quang rồi chờ kết quả mới xử trí tiếp :: Mất thời gian quý giá.
@@ -514,57 +682,106 @@ Bé 9 tuổi cơn hen kéo dài 5 giờ. Lúc vào khò khè to, nay nghe phổi
 - Thận hư phù, tràn dịch hai bên: dịch thấm.
 !! Bẫy thi: dưỡng trấp ở trẻ **chưa ăn** có thể trong vàng, không trắng sữa.
 == Q
-?P3
-Bé 3 tuổi viêm phổi 5 ngày còn sốt. Chọc dịch màng phổi phải: đục, pH 7,08, glucose 28 mg/dL, LDH 3.400 U/L, Gram có cầu khuẩn dương. Bước tiếp theo?
+?P3 CT
+Trẻ nam, 3 tuổi, nằm viện ngày 5 vì viêm phổi còn sốt.
+Bệnh sử: Đang dùng ampicillin. Đau ngực phải.
+Tiền sử: Tiêm chủng chưa đủ.
+Khám: Mệt, mạch 138 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,2 độ C, nhịp thở 48 lần/phút, SpO2 93% (khí trời). Gõ đục đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+Dịch màng phổi: đục, pH 7,08, glucose 28 mg/dL, LDH 3.400 U/L, Gram có cầu khuẩn dương.
+? Bước tiếp theo phù hợp nhất là gì?
 + Đặt dẫn lưu màng phổi kèm kháng sinh :: Mủ màng phổi: kháng sinh đơn thuần không đủ.
 - Chỉ đổi sang kháng sinh uống :: Ổ mủ cần dẫn lưu.
 - Furosemide và hạn chế muối nước :: Dùng cho dịch thấm.
 - Chọc lại mỗi ngày bằng kim nhỏ :: Kém hiệu quả, đau, dễ vách hóa.
 ! 7,2 – 60 – 1.000: đặt ống.
-?P4
-Bé 4 tuổi phù toàn thân, tiểu đạm, albumin 1,5 g/dL, tràn dịch màng phổi hai bên lượng vừa, thở êm. Dịch: protein dịch/máu 0,2; LDH dịch/máu 0,3. Hướng xử trí?
+?P4 CD 110
+Trẻ nam, 4 tuổi, nhập viện vì phù toàn thân.
+Bệnh sử: Tiểu ít, tiểu bọt 1 tuần. Thở êm.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 97% (khí trời). Phù mặt và hai chân, giảm âm hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 4+; albumin 1,5 g/dL.
+X quang ngực: tràn dịch hai bên lượng vừa.
+Dịch màng phổi: protein dịch/máu 0,2; LDH dịch/máu 0,3.
+? Hướng xử trí phù hợp nhất là gì?
 + Điều trị hội chứng thận hư, chưa cần dẫn lưu :: Dịch thấm do giảm albumin, hết khi hết tiểu đạm.
 - Đặt dẫn lưu hai bên và kháng sinh :: Không phải mủ.
 - Thuốc kháng lao bốn món hai tháng :: Không phải dịch tiết lympho.
 - Nội soi lồng ngực cắt vách màng phổi :: Không có vách.
 ! Hai bên, phù, dịch thấm: chữa gốc.
-?P5
-Bé 5 tuổi mủ màng phổi, đã đặt dẫn lưu 48 giờ, chỉ ra 30 mL, vẫn sốt, siêu âm thấy dịch nhiều vách như tổ ong, ống đúng vị trí, không tắc. Bước hợp lý?
+?P5 CT
+Trẻ gái, 5 tuổi, nằm viện vì mủ màng phổi, vẫn sốt sau 48 giờ dẫn lưu.
+Bệnh sử: Ống chỉ ra 30 mL. Đang dùng ceftriaxone và vancomycin.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 132 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39 độ C, nhịp thở 42 lần/phút, SpO2 93% (khí trời). Giảm âm phổi trái.
+Xét nghiệm cận lâm sàng:
+Siêu âm: dịch nhiều vách như tổ ong, ống đúng vị trí, không tắc.
+? Bước tiếp theo phù hợp nhất là gì?
 + Bơm thuốc tiêu sợi huyết hoặc nội soi lồng ngực :: Dịch vách hóa không ra được qua ống.
 - Rút ống và cho về uống kháng sinh tại nhà :: Còn ổ mủ và sốt.
 - Đổi ống lớn hơn rồi chờ thêm hai tuần nữa :: Vách vẫn còn, kéo dài vô ích.
 - Mở ngực bóc màng phổi ngay từ đầu :: Chỉ khi các cách ít xâm lấn thất bại.
 ! Có vách: phá vách.
-?P4
-Bé 5 tháng sau mổ tim bẩm sinh 6 ngày, bắt đầu bú lại thì khó thở, tràn dịch trái. Dịch trắng đục, triglyceride 420 mg/dL, 88% lympho, đường bình thường. Chế độ ăn phù hợp?
+?P4 TH
+Trẻ nam, 5 tháng tuổi, khó thở khi bắt đầu bú lại sau mổ tim bẩm sinh 6 ngày.
+Bệnh sử: Mấy ngày đầu sau mổ thở êm.
+Tiền sử: Tim bẩm sinh đã mổ.
+Khám: Tỉnh, mạch 150 lần/phút, huyết áp 82/48 mmHg, nhiệt độ 37 độ C, nhịp thở 56 lần/phút, SpO2 93% (khí trời). Giảm âm phổi trái.
+Xét nghiệm cận lâm sàng:
+Dịch màng phổi: trắng đục, triglyceride 420 mg/dL, 88% lympho, đường bình thường.
+? Chế độ ăn phù hợp nhất là gì?
 + Sữa giàu triglyceride chuỗi trung bình, ít mỡ thường :: MCT hấp thu thẳng vào tĩnh mạch cửa, giảm dưỡng trấp.
 - Sữa công thức thường tăng thêm dầu ăn mỗi cữ :: Tăng lưu lượng dưỡng trấp.
 - Sữa mẹ nguyên kem, tăng gấp đôi số cữ bú :: Mỡ chuỗi dài làm rò nhiều hơn.
 - Chỉ uống nước đường trong bốn tuần liền :: Suy dinh dưỡng nặng.
 ! Rò dưỡng trấp: đổi sang MCT.
-?P5
-Bé 13 tuổi sốt chiều 4 tuần, sụt 4 kg, ho khan, tràn dịch phải lượng vừa, vàng chanh, 92% lympho, protein 5,2 g/dL, ADA 78 U/L, nhuộm acid âm. Bố đang điều trị lao phổi. Quyết định?
+?P5 TH
+Trẻ nam, 13 tuổi, nhập viện vì sốt chiều 4 tuần.
+Bệnh sử: Ho khan, sụt 4 kg.
+Tiền sử: Cha đang điều trị lao phổi.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 38,2 độ C, nhịp thở 26 lần/phút, SpO2 95% (khí trời). Gõ đục đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tràn dịch phải lượng vừa.
+Dịch màng phổi: vàng chanh, 92% lympho, protein 5,2 g/dL, ADA 78 U/L, nhuộm acid âm tính.
+? Quyết định phù hợp nhất là gì?
 + Bắt đầu điều trị lao, gửi GeneXpert và cấy :: Lympho, ADA cao, nguồn lây rõ; nhuộm âm rất thường gặp.
 - Loại trừ lao vì nhuộm acid âm, theo dõi tiếp :: Độ nhạy nhuộm dịch màng phổi rất thấp.
 - Ceftriaxone và vancomycin trong bốn tuần :: Không phải mủ do vi khuẩn thường.
 - Corticoid đơn thuần vì nghĩ tới lupus :: Làm lao lan rộng.
 ! Lympho – ADA – nguồn lây: lao.
-?E5.3T
-Theo tiêu chuẩn Light, thông số nào cho biết dịch tiết?
+?E5.3 CL
+Trẻ gái, 6 tuổi, nhập viện vì sốt, đau ngực và khó thở 5 ngày, vừa được chọc dịch màng phổi.
+Bệnh sử: Ho, sốt cao, đau khi hít sâu.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 128 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,8 độ C, nhịp thở 36 lần/phút, SpO2 94% (khí trời). Gõ đục đáy phổi trái.
+Xét nghiệm cận lâm sàng:
+Dịch màng phổi: vàng, hơi đục; các tỉ số dịch/máu đang được bác sĩ đối chiếu với tiêu chuẩn Light.
+? Thông số phù hợp nhất cho biết đây là dịch tiết là gì?
 + Protein dịch/máu bằng 0,7 :: Trên 0,5 là dịch tiết.
 - LDH dịch/máu bằng 0,4 :: Phải trên 0,6.
 - Protein dịch/máu bằng 0,3 :: Dưới 0,5 là dịch thấm.
 - Glucose dịch bằng glucose máu :: Không thuộc tiêu chuẩn Light.
 ! Nửa – sáu phần mười – hai phần ba.
-?E6.4
-Bé 2 tuổi viêm phổi, thở êm, SpO₂ 97%, đã hết sốt sau 48 giờ ampicillin. Siêu âm thấy lớp dịch 6 mm, trong, không vách. Xử trí dịch?
+?E6.4 PH
+Trẻ nam, 2 tuổi, nằm viện vì viêm phổi, siêu âm có dịch màng phổi.
+Bệnh sử: Hết sốt sau 48 giờ ampicillin, ăn được.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 36,9 độ C, nhịp thở 30 lần/phút, SpO2 97% (khí trời). Thở êm, giảm âm nhẹ đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+Siêu âm: lớp dịch 6 mm, trong, không vách.
+? Cách xử trí dịch phù hợp nhất là gì?
 + Tiếp tục kháng sinh, siêu âm theo dõi :: Lượng ít, đang đáp ứng tốt.
 - Đặt dẫn lưu ngay cho chắc :: Không cần khi dịch ít và trẻ tốt.
 - Chọc hút hết dịch mỗi ngày :: Nguy cơ hơn lợi ích.
 - Mổ nội soi lồng ngực sớm :: Dành cho mủ, vách hóa.
 ! Ít – trong – đang khỏe: để yên.
-?E1.5
-Bé 7 tuổi tràn dịch phải rất nhiều, được dẫn lưu 1.600 mL trong 15 phút. Ngay sau đó ho dữ dội, thở 50, SpO₂ 84%, ran ẩm khắp phổi phải. Nguyên nhân và cách phòng?
+?E1.5 AT
+Trẻ nam, 7 tuổi, ho dữ dội và khó thở ngay sau khi dẫn lưu màng phổi phải.
+Bệnh sử: Được dẫn lưu 1.600 mL trong 15 phút.
+Tiền sử: Tràn dịch phải rất nhiều 3 tuần nay.
+Khám: Hốt hoảng, mạch 144 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 37 độ C, nhịp thở 50 lần/phút, SpO2 84% (khí trời). Ran ẩm khắp phổi phải.
+? Nguyên nhân và cách phòng phù hợp nhất là gì?
 + Phù phổi do tái nở; rút chậm và kẹp ống từng lúc :: Phổi xẹp lâu nở quá nhanh.
 - Tràn khí áp lực; hút áp lực âm mạnh hơn nữa :: Nghe ran ẩm, không mất âm phế bào.
 - Sốc phản vệ do thuốc tê; tránh dùng lidocaine :: Không mề đay, tụt huyết áp.
@@ -615,57 +832,93 @@ Bé 7 tuổi tràn dịch phải rất nhiều, được dẫn lưu 1.600 mL tro
 - Không lặn, không bay.
 !! Bẫy thi: đáp án "chụp X-quang ngực" **sai** khi đề cho tụt huyết áp và lệch khí quản.
 == Q
-?P3
-Bé trai 16 tuổi cao 1,82 m nặng 54 kg, đang ngồi học đau ngực phải đột ngột, khó thở nhẹ. SpO₂ 97%, HA ổn, gõ vang phải. X-quang: tràn khí 1,2 cm ở đỉnh. Xử trí?
+?P3 PH
+Trẻ nam, 16 tuổi, nhập khoa Cấp cứu vì đau ngực phải đột ngột.
+Bệnh sử: Đang ngồi học thì đau, khó thở nhẹ.
+Tiền sử: Khỏe mạnh, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Cao 1,82 m, nặng 54 kg. Gõ vang phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tràn khí 1,2 cm ở đỉnh phổi phải.
+? Xử trí phù hợp nhất là gì?
 + Theo dõi, giảm đau, chụp lại phim :: Nhỏ, ổn định, nguyên phát.
 - Chọc kim liên sườn 2 cấp cứu :: Không có dấu áp lực.
 - Mổ nội soi ngay trong lần đầu :: Dành cho tái phát, rò khí kéo dài.
 - Đặt ống dẫn lưu 28F tức thì :: Quá mức cần thiết.
 ! Nhỏ và khỏe: nhìn và chờ.
-?P4
-Bé 6 tuổi té xe, vật vã, tím, thở 48, mạch 160, HA 62/40, tĩnh mạch cổ nổi, khí quản lệch trái, phải gõ vang không có âm phế bào. Việc đầu tiên?
+?P4 CT 98
+Trẻ nam, 6 tuổi, nhập khoa Cấp cứu sau té xe.
+Bệnh sử: Khó thở tăng rất nhanh trên đường đến.
+Tiền sử: Khỏe mạnh.
+Khám: Vật vã, tím, mạch 160 lần/phút, huyết áp 62/40 mmHg, nhiệt độ 36,6 độ C, nhịp thở 48 lần/phút, SpO2 78% (khí trời). Tĩnh mạch cổ nổi, khí quản lệch trái, phải gõ vang, không có âm phế bào.
+? Việc đầu tiên phù hợp nhất là gì?
 + Chọc kim giải áp bên phải :: Tràn khí áp lực: chẩn đoán lâm sàng.
 - Chụp X-quang ngực tại giường :: Mất phút quý giá.
 - Truyền máu O âm khẩn :: Tắc nghẽn chứ không phải mất máu.
 - Đặt nội khí quản thở máy ngay :: Áp lực dương làm nặng hơn nếu chưa giải áp.
 ! Lệch khí quản, tụt huyết áp: kim trước phim.
-?P5
-Bé trai 15 tuổi tràn khí phải lần thứ 3 trong một năm, đã dẫn lưu hai lần. CT thấy cụm bóng khí ở đỉnh phổi phải. Hướng điều trị lâu dài?
+?P5 CT
+Trẻ nam, 15 tuổi, nhập viện vì tràn khí màng phổi phải lần thứ 3 trong một năm.
+Bệnh sử: Đau ngực, khó thở nhẹ.
+Tiền sử: Hai lần trước đã dẫn lưu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 110/66 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 95% (khí trời). Phải gõ vang, giảm âm.
+Xét nghiệm cận lâm sàng:
+CT ngực: cụm bóng khí ở đỉnh phổi phải.
+? Hướng điều trị lâu dài phù hợp nhất là gì?
 + Nội soi lồng ngực cắt bóng khí và làm dính màng phổi :: Tái phát nhiều lần, có tổn thương rõ.
 - Đặt dẫn lưu lần ba rồi theo dõi như hai lần trước :: Nguy cơ tái phát tiếp rất cao.
 - Oxy 100% tại nhà mỗi đêm trong vòng một năm :: Không ngừa tái phát, độc oxy.
 - Cắt cả phổi phải để không bao giờ bị lại nữa :: Quá mức.
 ! Lần ba: cắt bóng, dán màng.
-?P4
-Bé sơ sinh 34 tuần đang thở máy vì bệnh màng trong, đột ngột SpO₂ 60%, mạch 70. Ống đúng vị trí, hút thông, máy hoạt động tốt. Ngực trái sáng rực khi soi đèn. Bước tiếp?
+?P4 CT
+Trẻ nam, 2 ngày tuổi, sinh lúc 34 tuần, đang thở máy vì bệnh màng trong, đột ngột tím.
+Bệnh sử: Ống nội khí quản đúng vị trí, hút thông, máy hoạt động tốt.
+Tiền sử: Đã bơm surfactant 1 liều.
+Khám: Tím, mạch 70 lần/phút, huyết áp 38/20 mmHg, nhiệt độ 36,5 độ C, nhịp thở 40 lần/phút, SpO2 60% (đang thở máy). Ngực trái sáng rực khi soi đèn, giảm âm bên trái.
+? Bước tiếp theo phù hợp nhất là gì?
 + Chọc hút khí màng phổi trái :: Chữ P trong DOPE: tràn khí.
 - Bơm thêm một liều surfactant :: Không giải quyết khí ngoài phổi.
 - Tăng áp lực thở vào thêm 10 :: Bơm thêm khí vào màng phổi.
 - Đổi sang ống nội khí quản lớn hơn :: Ống không tắc, không lệch.
 ! Ngực sáng như đèn lồng: chọc.
-?P5
-Bé gái 17 tuổi vừa hết tràn khí tự phát 5 ngày trước, chuẩn bị đi học lặn biển và bay sang nước ngoài tuần sau. Tư vấn đúng?
+?P5 PB
+Trẻ gái, 17 tuổi, tái khám 5 ngày sau tràn khí tự phát, chuẩn bị đi học lặn biển và bay sang nước ngoài tuần sau.
+Bệnh sử: Hết đau ngực, hết khó thở.
+Tiền sử: Tràn khí màng phổi trái lần đầu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Âm phế bào đều hai bên.
+? Tư vấn phù hợp nhất là gì?
 + Hoãn bay đến khi phim xác nhận hết khí, tránh lặn :: Khí nở khi áp suất giảm; lặn nguy hiểm về lâu dài.
 - Lặn được nếu lặn nông dưới 5 m, bay thì cấm hẳn :: Lặn nông vẫn có thể gây tràn khí.
 - Bay và lặn bình thường vì đã hết đau ngực rồi :: Hết đau không có nghĩa hết khí.
 - Chỉ cần mang theo oxy cầm tay là đi được cả hai :: Không ngừa được khí nở ra.
 ! Trời cao, biển sâu: đợi phổi lành.
-?E2.3T
-Dấu hiệu nào giúp phân biệt tràn khí với tràn dịch màng phổi khi khám?
+?E2.3 BS
+Trẻ nam, 11 tuổi, nhập khoa Cấp cứu vì khó thở và đau ngực trái, máy X quang đang hỏng, bác sĩ phải dựa vào khám để phân biệt tràn khí với tràn dịch màng phổi.
+Bệnh sử: Khó thở từ sáng, không sốt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 106/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 30 lần/phút, SpO2 94% (khí trời). Ngực trái di động kém, âm phế bào trái giảm.
+? Dấu hiệu phù hợp nhất gợi ý tràn khí là gì?
 + Gõ vang :: Tràn dịch gõ đục.
 - Giảm âm phế bào :: Có ở cả hai.
 - Giảm rung thanh :: Có ở cả hai.
 - Thở nhanh :: Không phân biệt được.
 ! Vang là khí.
-?E3.4
-Bé 12 tuổi hen nặng nhập viện, đang khá lên thì đột ngột đau ngực, SpO₂ 88%, sờ vùng cổ lép bép dưới da. Nghĩ đến gì và làm gì?
+?E3.4 CD
+Trẻ nam, 12 tuổi, đang nằm viện vì hen nặng, đột ngột đau ngực.
+Bệnh sử: Cơn hen đang khá lên từ sáng.
+Tiền sử: Hen.
+Khám: Tỉnh, mạch 122 lần/phút, huyết áp 108/64 mmHg, nhiệt độ 37 độ C, nhịp thở 32 lần/phút, SpO2 88% (khí trời). Sờ vùng cổ lép bép dưới da.
+? Chẩn đoán và việc cần làm phù hợp nhất là gì?
 + Tràn khí do vỡ phế nang, chụp X-quang ngực :: Bệnh nhân còn ổn huyết áp nên chụp để xác định.
 - Cơn hen tái phát, chỉ tăng salbutamol :: Không giải thích lép bép dưới da.
 - Phản vệ do thuốc, tiêm adrenaline bắp :: Không mề đay, không tụt huyết áp.
 - Viêm phổi bệnh viện, đổi kháng sinh :: Không sốt, khởi phát đột ngột.
 ! Hen mà cổ lép bép: khí đã thoát ra.
-?E4.5
-Bé 14 tuổi cao, tay chân dài, ngón tay nhện, lõm ngực, cận nặng, tràn khí tự phát lần đầu. Ngoài xử trí tràn khí, xét nghiệm nào quan trọng để phòng biến chứng chết người?
+?E4.5 CL
+Trẻ nam, 14 tuổi, nhập viện vì tràn khí tự phát lần đầu, đã được dẫn lưu.
+Bệnh sử: Hết khó thở.
+Tiền sử: Cận nặng. Cha mất đột ngột lúc 38 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Cao, tay chân dài, ngón tay nhện, lõm ngực.
+? Xét nghiệm phù hợp nhất để phòng biến chứng chết người là gì?
 + Siêu âm tim đo gốc động mạch chủ :: Nghĩ Marfan, nguy cơ bóc tách.
 - Điện não đồ khi ngủ :: Không liên quan.
 - Test mồ hôi :: Kiểu hình không hợp xơ nang.
@@ -717,57 +970,102 @@ Bé 14 tuổi cao, tay chân dài, ngón tay nhện, lõm ngực, cận nặng, 
 - Thiếu sắt mạn + thâm nhiễm: hemosiderosis.
 !! Bẫy thi: chảy máu cam nuốt vào rồi ói ra hay bị nhầm; **khám mũi trước**.
 == Q
-?P3
-Bé 12 tuổi giãn phế quản thùy dưới trái, ho ra 250 mL máu đỏ tươi trong 3 giờ, SpO₂ 86%, còn tỉnh. Tư thế đúng khi chờ can thiệp?
+?P3 CT
+Trẻ nam, 12 tuổi, nhập khoa Cấp cứu vì ho ra máu.
+Bệnh sử: Ho ra 250 mL máu đỏ tươi trong 3 giờ.
+Tiền sử: Giãn phế quản thùy dưới trái.
+Khám: Còn tỉnh, mạch 124 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 37 độ C, nhịp thở 32 lần/phút, SpO2 86% (khí trời). Ran ẩm đáy phổi trái, phổi phải còn trong.
+? Tư thế phù hợp nhất khi chờ can thiệp là gì?
 + Nằm nghiêng trái :: Giữ phổi phải lành không bị ngập máu.
 - Nằm nghiêng phải :: Máu chảy sang phổi lành.
 - Nằm ngửa đầu thấp :: Máu tràn hai bên.
 - Đứng thẳng dựa tường :: Không an toàn, dễ ngã khi tụt huyết áp.
 ! Đè lên bên chảy.
-?P4
-Bé 2 tuổi ho dai 3 tuần, hai lần khạc ra ít máu, sốt nhẹ, khò khè khu trú bên phải, X-quang xẹp thùy dưới phải. Mẹ nhớ bé từng sặc khi ăn hạt dưa. Thăm dò vừa chẩn đoán vừa điều trị?
+?P4 CL
+Trẻ nam, 2 tuổi, đến khám vì ho dai 3 tuần, hai lần khạc ra ít máu.
+Bệnh sử: Sốt nhẹ. Từng sặc khi ăn hạt dưa.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 116 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 37,8 độ C, nhịp thở 32 lần/phút, SpO2 96% (khí trời). Khò khè khu trú bên phải, giảm âm đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+X quang ngực: xẹp thùy dưới phải.
+? Thăm dò phù hợp nhất, vừa chẩn đoán vừa điều trị là gì?
 + Nội soi phế quản ống cứng gắp dị vật :: Dị vật bỏ quên gây viêm và chảy máu.
 - Chụp cộng hưởng từ ngực có thuốc :: Không lấy được dị vật.
 - Soi đàm tìm vi trùng lao 3 lần :: Không giải thích tiền sử sặc.
 - Thuyên tắc động mạch phế quản :: Dành cho chảy máu nhiều.
 ! Dưới 3 tuổi, một bên, có sặc: dị vật.
-?P5
-Bé 14 tuổi ho ra máu 3 ngày, khó thở, Hb 7,2, X-quang thâm nhiễm phế nang lan tỏa hai bên, tiểu máu có trụ hồng cầu, creatinine 3,1 mg/dL. Nhóm xét nghiệm giúp quyết định điều trị?
+?P5 CL
+Trẻ gái, 14 tuổi, nhập viện vì ho ra máu 3 ngày và khó thở.
+Bệnh sử: Mệt, tiểu sậm màu.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 116 lần/phút, huyết áp 138/88 mmHg, nhiệt độ 37,4 độ C, nhịp thở 34 lần/phút, SpO2 88% (khí trời). Niêm nhạt, ran nổ hai phổi.
+Xét nghiệm cận lâm sàng:
+Hb 7,2 g/dL; creatinine 3,1 mg/dL.
+Nước tiểu: hồng cầu, trụ hồng cầu.
+X quang ngực: thâm nhiễm phế nang lan tỏa hai bên.
+? Nhóm xét nghiệm phù hợp nhất giúp quyết định điều trị là gì?
 + ANCA, kháng màng đáy, ANA, bổ thể :: Hội chứng phổi – thận: cần ức chế miễn dịch khẩn.
 - Test mồ hôi và elastase trong phân :: Tìm xơ nang, không giải thích thận.
 - Nội soi dạ dày và test H. pylori :: Máu từ phổi, không từ dạ dày.
 - Cấy đàm vi khuẩn thường quy đơn thuần :: Không đủ, sẽ bỏ lỡ viêm mạch.
 ! Phổi chảy, thận hỏng: tìm tự miễn.
-?P4
-Bé 6 tuổi được đưa đến vì "ho ra máu" lúc sáng: ói ra cục máu sẫm, không ho, phổi trong, SpO₂ 99%. Hay ngoáy mũi, vách mũi trái có vảy máu. Nguồn máu nhiều khả năng?
+?P4 CD
+Trẻ nam, 6 tuổi, được đưa đến khám vì "ho ra máu" lúc sáng.
+Bệnh sử: Ói ra cục máu sẫm, không ho.
+Tiền sử: Hay ngoáy mũi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Phổi trong, bụng mềm, vách mũi trái có vảy máu.
+? Nguồn máu phù hợp nhất là gì?
 + Chảy máu cam nuốt vào rồi ói ra :: Phổi trong, có điểm chảy ở vách mũi.
 - Lao phổi có hang :: Không ho, không triệu chứng.
 - Xuất huyết phế nang lan tỏa :: Phải có khó thở, thiếu máu.
 - Vỡ giãn tĩnh mạch thực quản :: Không có bệnh gan, lượng ít.
 ! Khám mũi trước khi chụp ngực.
-?P5
-Bé 5 tuổi thiếu máu thiếu sắt nặng tái đi tái lại dù uống sắt đủ, phân không máu. Trong năm có 3 đợt "viêm phổi", X-quang thâm nhiễm tự hết sau vài ngày. Nghĩ đến bệnh nào?
+?P5 CD
+Trẻ nam, 5 tuổi, đến khám vì thiếu máu thiếu sắt nặng tái đi tái lại.
+Bệnh sử: Uống sắt đủ liều. Phân không máu.
+Tiền sử: Trong năm có 3 đợt "viêm phổi".
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,8 độ C, nhịp thở 30 lần/phút, SpO2 95% (khí trời). Niêm nhạt, gan lách không to.
+Xét nghiệm cận lâm sàng:
+Hb 6,4 g/dL; ferritin thấp.
+X quang ngực các đợt trước: thâm nhiễm tự hết sau vài ngày.
+? Bệnh phù hợp nhất là gì?
 + Hemosiderosis phổi vô căn :: Chảy máu phế nang tái phát, sắt kẹt trong phổi, trẻ nuốt máu.
 - Thalassemia thể nhẹ :: Sắt bình thường, không có đợt phổi.
 - Bệnh celiac đơn thuần :: Không giải thích thâm nhiễm phổi.
 - Viêm phổi do phế cầu tái phát :: Không gây thiếu sắt nặng.
 ! Thiếu sắt cộng phổi mờ tái phát: máu ở trong phổi.
-?E5.3T
-Ngưỡng ho ra máu đe dọa tính mạng ở trẻ em theo giáo trình?
+?E5.3 TL
+Trẻ nam, 10 tuổi, nhập viện vì ho ra máu nhiều lần từ hôm qua, bác sĩ cộng lượng máu trong 24 giờ để quyết định chuyển hồi sức.
+Bệnh sử: Người nhà đem theo ca nhựa hứng máu có vạch chia.
+Tiền sử: Giãn phế quản sau lao.
+Khám: Tỉnh, mạch 108 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 37 độ C, nhịp thở 26 lần/phút, SpO2 95% (khí trời). Cân nặng 30 kg. Ran ẩm phổi phải.
+Xét nghiệm cận lâm sàng:
+Hb 10,8 g/dL.
+? Ngưỡng ho ra máu đe dọa tính mạng phù hợp nhất theo giáo trình là gì?
 + Trên 200 mL hoặc trên 8 mL/kg trong 24 giờ :: Hoặc bất kỳ lượng nào gây suy hô hấp.
 - Trên 5 mL trong 24 giờ :: Ranh giới giữa ít và vừa.
 - Trên 1.000 mL trong 24 giờ :: Ngưỡng người lớn trước đây, quá trễ.
 - Chỉ tính khi Hb dưới 7 g/dL :: Hb không dùng để phân độ.
 ! 200 mL hoặc 8 mL/kg.
-?E6.4
-Bé 13 tuổi ho ra máu ồ ạt, lơ mơ, SpO₂ 70%, máu trào ra miệng. Ưu tiên số một?
+?E6.4 CT
+Trẻ gái, 13 tuổi, nhập khoa Cấp cứu vì ho ra máu ồ ạt.
+Bệnh sử: Máu trào ra miệng từ 10 phút trước.
+Tiền sử: Giãn phế quản.
+Khám: Lơ mơ, mạch 144 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,6 độ C, nhịp thở 38 lần/phút, SpO2 70% (khí trời). Miệng đầy máu, ran ẩm hai phổi.
+? Việc ưu tiên số một phù hợp nhất là gì?
 + Đặt ống nội khí quản cỡ lớn, hút máu :: Trẻ chết vì ngạt.
 - Chụp CT mạch máu ngay :: Chưa có đường thở an toàn.
 - Thở máy không xâm lấn qua mặt nạ :: Đẩy máu vào sâu, chống chỉ định.
 - Truyền sắt tĩnh mạch :: Không cấp cứu.
 ! Đường thở trước tiên.
-?E1.5
-Bé 11 tuổi giãn phế quản, ho ra máu nhiều tái đi tái lại dù đã nội soi cầm máu, CT mạch thấy động mạch phế quản phải giãn ngoằn ngoèo. Huyết động ổn. Can thiệp phù hợp nhất?
+?E1.5 CT
+Trẻ nam, 11 tuổi, nằm viện vì ho ra máu nhiều tái đi tái lại.
+Bệnh sử: Đã nội soi cầm máu hai lần, vẫn tái phát.
+Tiền sử: Giãn phế quản.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,9 độ C, nhịp thở 24 lần/phút, SpO2 96% (khí trời). Ran ẩm phổi phải.
+Xét nghiệm cận lâm sàng:
+CT mạch máu ngực: động mạch phế quản phải giãn ngoằn ngoèo.
+? Can thiệp phù hợp nhất là gì?
 + Thuyên tắc động mạch phế quản :: Hiệu quả cao, tránh mổ.
 - Cắt toàn bộ phổi phải khẩn cấp :: Mổ là lựa chọn cuối cùng.
 - Corticoid liều cao kéo dài sáu tháng :: Dành cho viêm mạch.

@@ -42,64 +42,112 @@
 - Down: kênh nhĩ thất.
 !! Bẫy thi: thông liên thất lớn thường **chưa nghe âm thổi lúc mới sinh** vì kháng lực phổi còn cao.
 == Q
-?P3
-Bé 7 tuần, bú mệt, vã mồ hôi, tăng cân kém, thở 66, gan 3 cm, thổi toàn tâm thu 4/6 liên sườn 4 bờ trái ức, X-quang tim to, phổi đậm mạch. Lúc sinh khám không nghe âm thổi. Tật nghĩ nhiều nhất?
+?P3 CD
+Trẻ nam, 7 tuần tuổi, đến khám vì bú mệt, tăng cân kém.
+Bệnh sử: Vã mồ hôi khi bú.
+Tiền sử: Sinh đủ tháng, lúc sinh khám không nghe âm thổi.
+Khám: Tỉnh, mạch 162 lần/phút, huyết áp 80/44 mmHg, nhiệt độ 36,8 độ C, nhịp thở 66 lần/phút, SpO2 95% (khí trời). Gan 3 cm dưới sườn, thổi toàn tâm thu 4/6 liên sườn 4 bờ trái ức.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tim to, phổi đậm mạch.
+? Tật tim phù hợp nhất là gì?
 + Thông liên thất lỗ lớn :: Kháng lực phổi giảm sau vài tuần nên shunt và âm thổi mới rõ.
 - Tứ chứng Fallot thể nặng :: Phổi sáng, có tím.
 - Thông liên nhĩ lỗ thứ phát :: Hiếm khi gây suy tim ở nhũ nhi.
 - Hẹp van động mạch phổi nhẹ :: Không gây sung huyết phổi.
 ! 4–8 tuần mới suy tim: thông liên thất.
-?P4
-Bé 8 tháng tứ chứng Fallot, sáng nay khóc rồi tím sâu, thở nhanh sâu, âm thổi trước đây rõ nay gần như không nghe. Hành động đầu tiên?
+?P4 CT
+Trẻ gái, 8 tháng tuổi, nhập khoa Cấp cứu vì khóc rồi tím sâu từ sáng.
+Bệnh sử: Thở nhanh sâu, tím không bớt khi dỗ.
+Tiền sử: Tứ chứng Fallot, chưa mổ.
+Khám: Bứt rứt, mạch 168 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 62 lần/phút, SpO2 58% (khí trời). Âm thổi trước đây rõ nay gần như không nghe.
+? Hành động đầu tiên phù hợp nhất là gì?
 + Đặt tư thế gối – ngực và cho thở oxy :: Tăng kháng lực hệ thống, đẩy máu lên phổi.
 - Tiêm furosemide để giảm ứ huyết phổi :: Phổi đang thiếu máu, giảm thể tích làm nặng hơn.
 - Cho digoxin để tim co bóp mạnh lên :: Làm tắc đường ra thất phải nặng thêm.
 - Truyền nitroglycerin để giãn mạch :: Hạ kháng lực hệ thống, tím nặng hơn.
 ! Âm thổi mất là máu không lên phổi: gập gối.
-?P5
-Bé 11 ngày tuổi, bú kém 1 ngày, xám, thở 70, mạch tay bắt được, mạch bẹn không bắt được, HA tay 70/40, chân 38. Lactate 9. Đã cấy máu và cho kháng sinh. Thuốc cứu mạng cần thêm ngay?
+?P5 TH
+Trẻ nam, 11 ngày tuổi, nhập khoa Cấp cứu vì bú kém 1 ngày và da xám.
+Bệnh sử: Đã cấy máu và cho kháng sinh.
+Tiền sử: Sinh đủ tháng, xuất viện ngày 3.
+Khám: Lừ đừ, mạch 184 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 36,2 độ C, nhịp thở 70 lần/phút, SpO2 91% (khí trời), huyết áp đo ở tay, ở chân tâm thu 38 mmHg. Mạch tay bắt được, mạch bẹn không bắt được, gan to.
+Xét nghiệm cận lâm sàng:
+Lactate 9 mmol/L.
+? Thuốc cứu mạng cần thêm ngay phù hợp nhất là gì?
 + Prostaglandin E1 :: Hẹp eo nặng: ống đóng làm thân dưới mất máu nuôi.
 - Indomethacin :: Đóng ống, làm chết trẻ.
 - Oxit nitric hít :: Giãn mạch phổi, giảm máu xuống dưới.
 - Propranolol :: Ức chế cơ tim đang suy.
 ! Sốc tuần 1–2, không mạch bẹn: mở ống.
-?P4
-Bé 5 tuổi khỏe mạnh, âm thổi tâm thu 2/6 êm như rung dây ở bờ trái ức, nhỏ đi khi đứng, mất khi nín thở. T2 bình thường, mạch đều. Việc cần làm?
+?P4 BS
+Trẻ nam, 5 tuổi, đến khám sức khỏe vào lớp một, được nghe thấy âm thổi ở tim.
+Bệnh sử: Khỏe, chạy nhảy bình thường.
+Tiền sử: Tăng trưởng tốt, gia đình không ai bệnh tim.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Âm thổi tâm thu 2/6 êm như rung dây ở bờ trái ức, nhỏ đi khi đứng, mất khi nín thở. T2 bình thường, mạch đều.
+? Việc cần làm phù hợp nhất là gì?
 + Giải thích là âm thổi vô hại :: Nhỏ, tâm thu, đổi theo tư thế, trẻ khỏe.
 - Kháng sinh dự phòng trước khi nhổ răng :: Không có bệnh tim.
 - Cấm chạy nhảy, thể thao đến khi trưởng thành :: Gây lo và hại không cần thiết.
 - Thông tim để đo áp lực trong buồng tim :: Xâm lấn, không có chỉ định.
 ! Êm – nhỏ – đổi tư thế: cho bé chơi.
-?P5
-Bé gái 13 tuổi thông liên thất không theo dõi, nay tím môi, ngón dùi trống, T2 mạnh, âm thổi nhỏ đi, Hct 62%. Mẹ xin mổ đóng lỗ. Đánh giá đúng?
+?P5 TL
+Trẻ gái, 13 tuổi, đến khám vì tím môi, mẹ xin mổ đóng lỗ thông.
+Bệnh sử: Mệt khi leo cầu thang 1 năm nay.
+Tiền sử: Thông liên thất không theo dõi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 82% (khí trời). Ngón dùi trống, T2 mạnh, âm thổi nhỏ đi so với trước.
+Xét nghiệm cận lâm sàng:
+Hct 62%.
+? Đánh giá phù hợp nhất là gì?
 + Đã đảo shunt, đóng lỗ lúc này có hại :: Hội chứng Eisenmenger: thất phải mất đường thoát.
 - Đóng lỗ ngay sẽ hết tím và hết dùi trống :: Có thể gây suy thất phải cấp, tử vong.
 - Âm thổi nhỏ đi nghĩa là lỗ đã tự đóng dần :: Tím và T2 mạnh chứng tỏ ngược lại.
 - Trích máu mỗi tuần cho Hct về bình thường :: Gây thiếu sắt, tăng nguy cơ đột quỵ.
 ! Tím muộn ở shunt trái – phải: đã trễ để vá.
-?E2.3T
-Dấu hiệu nghe tim đặc trưng của thông liên nhĩ?
+?E2.3 BS
+Trẻ gái, 6 tuổi, đến khám vì hay viêm phổi, bác sĩ nghi thông liên nhĩ và nghe kỹ tim trước khi siêu âm.
+Bệnh sử: Chạy mau mệt hơn bạn.
+Tiền sử: Nhẹ cân từ nhỏ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Lồng ngực trái hơi nhô, thổi tâm thu 2/6 liên sườn 2 trái.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tim phải to, phổi đậm mạch.
+? Dấu hiệu nghe tim đặc trưng phù hợp nhất với tật này là gì?
 + T2 tách đôi rộng, cố định :: Thất phải tống máu lâu hơn ở mọi thì thở.
 - Thổi liên tục dưới đòn trái :: Còn ống động mạch.
 - Thổi toàn tâm thu ở mỏm :: Hở van hai lá.
 - Tiếng click đầu tâm thu ở đáy :: Hẹp van.
 ! Tách rộng mà không đổi theo nhịp thở.
-?E3.4
-Bé 8 giờ tuổi, đủ tháng, 3,6 kg, tím đậm, thở hơi nhanh, không âm thổi, SpO₂ 68% không đổi với oxy. X-quang: tim hình trứng, trung thất hẹp. Đã truyền prostaglandin E1 mà vẫn 60%. Bước kế?
+?E3.4 CT
+Trẻ nam, 8 giờ tuổi, sinh đủ tháng, tím đậm.
+Bệnh sử: Đã truyền prostaglandin E1, SpO₂ vẫn 60%.
+Tiền sử: Mẹ khỏe. Cân nặng lúc sinh 3,6 kg.
+Khám: Tím, mạch 156 lần/phút, huyết áp 62/38 mmHg, nhiệt độ 36,7 độ C, nhịp thở 56 lần/phút, SpO2 60% (đang thở oxy). Không âm thổi. SpO2 lúc vào 68%, không đổi với oxy.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tim hình trứng, trung thất hẹp.
+? Bước kế tiếp phù hợp nhất là gì?
 + Phá vách liên nhĩ bằng bóng :: Hoán vị đại động mạch: cần trộn máu ở tầng nhĩ.
 - Ngưng prostaglandin, cho oxy 100% :: Làm đóng ống, mất chỗ trộn máu.
 - Bơm surfactant vào khí quản hai lần :: Phổi không có bệnh.
 - Mổ sửa toàn bộ Fallot ngay lập tức :: Hình tim không phải chiếc giày.
 ! Trứng treo dây: mở vách.
-?E4.4
-Bé sơ sinh có hội chứng Down. Tật tim nào cần tìm bằng siêu âm vì gặp nhiều nhất trong nhóm này?
+?E4.4 CL
+Trẻ gái, 2 ngày tuổi, có kiểu mặt nghi hội chứng Down, được khám trước khi xuất viện.
+Bệnh sử: Bú chậm, ngủ nhiều.
+Tiền sử: Mẹ 41 tuổi, không tầm soát trước sinh.
+Khám: Tỉnh, mạch 148 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 52 lần/phút, SpO2 96% (khí trời). Trương lực cơ giảm, nếp ngang lòng bàn tay, chưa nghe rõ âm thổi.
+? Tật tim cần tìm bằng siêu âm phù hợp nhất là gì?
 + Kênh nhĩ thất :: Liên quan mạnh với trisomy 21.
 - Hẹp eo động mạch chủ :: Gặp ở Turner.
 - Thân chung động mạch :: Gặp ở mất đoạn 22q11.
 - Còn ống do rubella :: Do nhiễm trùng bào thai.
 ! Down: siêu âm tìm kênh nhĩ thất.
-?E5.5
-Bé 2 tuổi Fallot chưa mổ, Hb 10,5 g/dL, MCV 66, cơn tím tăng nhiều gần đây. Người nhà nghĩ "Hb thế là đủ". Giải thích và xử trí đúng?
+?E5.5 TH
+Trẻ nam, 2 tuổi, tái khám vì cơn tím tăng nhiều gần đây, người nhà nghĩ "Hb thế là đủ".
+Bệnh sử: Kén ăn, uống nhiều sữa.
+Tiền sử: Tứ chứng Fallot chưa mổ.
+Khám: Tím nhẹ, mạch 118 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 80% (khí trời). Niêm hơi nhạt, thổi tâm thu 3/6 bờ trái ức.
+Xét nghiệm cận lâm sàng:
+Hb 10,5 g/dL; MCV 66 fL.
+? Giải thích và xử trí phù hợp nhất là gì?
 + Thiếu sắt tương đối; bổ sung sắt, xét mổ sớm :: Trẻ tím cần Hb cao hơn; hồng cầu nhỏ làm cơn tím nặng.
 - Hb như vậy là đủ; chỉ dặn mẹ tránh cho bé khóc :: Ở trẻ tím, Hb 10,5 là thiếu máu.
 - Trích máu để giảm độ nhớt; hẹn khám sau 6 tháng :: Đang thiếu máu, trích là sai.
@@ -154,64 +202,122 @@ Bé 2 tuổi Fallot chưa mổ, Hb 10,5 g/dL, MCV 66, cơn tím tăng nhiều g�
 - Múa vờn đủ gợi ý một mình.
 !! Bẫy thi: **ASO cao một mình** không phải thấp tim; 20% trẻ khỏe có ASO tăng.
 == Q
-?P3
-Bé 9 tuổi 25 kg, đau họng 3 tuần trước. Nay sốt 38,8 °C, gối phải sưng 2 ngày rồi hết, sang cổ chân trái. ASO 800, VS 78. Siêu âm tim: hở hai lá nhẹ mới. Kết luận?
+?P3 CD
+Trẻ nam, 9 tuổi, nhập viện vì sốt và đau khớp.
+Bệnh sử: Gối phải sưng 2 ngày rồi hết, sang cổ chân trái.
+Tiền sử: Đau họng 3 tuần trước.
+Khám: Mệt, mạch 118 lần/phút, huyết áp 102/60 mmHg, nhiệt độ 38,8 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Cân nặng 25 kg. Cổ chân trái sưng, nóng, thổi tâm thu 2/6 ở mỏm.
+Xét nghiệm cận lâm sàng:
+ASO 800 IU/mL; VS 78 mm/giờ.
+Siêu âm tim: hở hai lá nhẹ mới.
+? Kết luận phù hợp nhất là gì?
 + Thấp tim cấp: hai tiêu chuẩn chính :: Viêm khớp di chuyển và viêm tim, có bằng chứng liên cầu.
 - Chưa đủ tiêu chuẩn vì không có hồng ban vòng :: Không cần đủ năm dấu chính.
 - Viêm khớp nhiễm trùng, cần rạch rửa khớp gối :: Khớp không di chuyển, không tự hết.
 - Viêm khớp tự phát thiếu niên thể ít khớp :: Phải kéo dài trên 6 tuần.
 ! Khớp chạy và van hở: thấp tim.
-?P4
-Bé 12 tuổi 40 kg vừa hết đợt thấp tim, siêu âm còn hở van hai lá mức vừa. Kế hoạch phòng tái phát?
+?P4 PB
+Trẻ nam, 12 tuổi, tái khám sau đợt thấp tim.
+Bệnh sử: Hết sốt, hết đau khớp.
+Tiền sử: Không dị ứng penicillin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Cân nặng 40 kg. Thổi tâm thu 3/6 ở mỏm.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: còn hở van hai lá mức vừa.
+? Kế hoạch phòng tái phát phù hợp nhất là gì?
 + Benzathine 1,2 triệu đơn vị mỗi 3–4 tuần, đến 40 tuổi :: Còn di chứng van: dự phòng dài nhất.
 - Benzathine 1,2 triệu đơn vị mỗi 4 tuần trong một năm :: Quá ngắn.
 - Penicillin uống mười ngày mỗi khi trẻ bị đau họng :: Bỏ sót nhiễm trùng không triệu chứng.
 - Aspirin liều thấp mỗi ngày, không cần kháng sinh :: Không ngừa liên cầu.
 ! Van còn hở: tiêm đến 40.
-?P5
-Bé gái 11 tuổi 2 tháng nay hay làm rơi đồ, viết xấu, mặt nhăn nhó, tay chân múa máy không tự ý, mất khi ngủ, dễ khóc. ASO bình thường, CRP bình thường. Hướng đúng?
+?P5 CD
+Trẻ gái, 11 tuổi, đến khám vì 2 tháng nay hay làm rơi đồ, viết xấu.
+Bệnh sử: Mặt nhăn nhó, tay chân múa máy không tự ý, mất khi ngủ, dễ khóc.
+Tiền sử: Đau họng vài lần trong năm.
+Khám: Tỉnh, mạch 90 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Trương lực cơ giảm nhẹ, tim chưa nghe âm thổi.
+Xét nghiệm cận lâm sàng:
+ASO, CRP bình thường.
+? Hướng xử trí phù hợp nhất là gì?
 + Múa vờn do thấp: siêu âm tim, dự phòng penicillin :: Xuất hiện muộn nên ASO, CRP có thể đã bình thường.
 - Rối loạn tic: trấn an, không cần làm thêm gì :: Tic ngắn, lặp lại giống nhau, kiềm được một lúc.
 - Loại trừ thấp tim vì ASO và CRP đều bình thường :: Múa vờn là ngoại lệ của tiêu chuẩn Jones.
 - Động kinh cục bộ: cho carbamazepine ngay lúc này :: Cử động liên tục, tỉnh, không phải cơn.
 ! Bé gái viết xấu, hay rơi đồ: nghe tim.
-?P4
-Bé 10 tuổi thấp tim, thở 40, gan to, tim to, thổi hở hai lá 4/6, EF 45%. Ngoài diệt liên cầu và lợi tiểu, thuốc kháng viêm phù hợp?
+?P4 TH
+Trẻ nam, 10 tuổi, nhập viện vì khó thở trong đợt thấp tim.
+Bệnh sử: Khó thở khi nằm 3 ngày. Đã cho penicillin và furosemide.
+Tiền sử: Đau họng 3 tuần trước.
+Khám: Mệt, mạch 132 lần/phút, huyết áp 98/56 mmHg, nhiệt độ 38,2 độ C, nhịp thở 40 lần/phút, SpO2 93% (khí trời). Gan to, thổi hở hai lá 4/6.
+Xét nghiệm cận lâm sàng:
+X quang ngực: tim to.
+Siêu âm tim: EF 45%.
+? Thuốc kháng viêm phù hợp nhất là gì?
 + Prednisone 2 mg/kg/ngày :: Viêm tim nặng có suy tim.
 - Paracetamol khi đau :: Không kháng viêm.
 - Methotrexate hằng tuần :: Dùng cho viêm khớp mạn.
 - Colchicine liều thấp :: Dùng cho viêm màng ngoài tim tái phát.
 ! Tim suy: corticoid.
-?P5
-Phòng khám gửi bé 8 tuổi vì "thấp tim": ASO 500, đau hai cẳng chân ban đêm vài tháng nay, sáng dậy chạy bình thường. Khám khớp, tim, VS, siêu âm đều bình thường. Mẹ đã được dặn tiêm penicillin đến 21 tuổi. Xử trí?
+?P5 CD
+Trẻ nam, 8 tuổi, đến khám vì được chuyển với chẩn đoán "thấp tim".
+Bệnh sử: Đau hai cẳng chân ban đêm vài tháng nay, sáng dậy chạy bình thường. Mẹ đã được dặn tiêm penicillin đến 21 tuổi.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Khớp và tim bình thường.
+Xét nghiệm cận lâm sàng:
+ASO 500 IU/mL; VS bình thường.
+Siêu âm tim bình thường.
+? Xử trí phù hợp nhất là gì?
 + Giải thích đau tăng trưởng, bỏ chẩn đoán thấp tim :: Không có tiêu chuẩn chính, ASO chỉ cho biết từng nhiễm.
 - Tiếp tục tiêm vì ASO cao là đủ chẩn đoán thấp tim :: 20% trẻ khỏe có ASO tăng.
 - Tiêm thêm và cho prednisone để phòng tổn thương van :: Điều trị thừa có hại.
 - Cắt amiđan để ASO trở về bình thường trong một tháng :: Không có chỉ định.
 ! Chữa bệnh nhân, đừng chữa con số ASO.
-?E6.3T
-Van tim bị tổn thương thường gặp nhất trong thấp tim?
+?E6.3 CL
+Trẻ gái, 13 tuổi, nhập viện vì đợt thấp tim đầu tiên, bác sĩ siêu âm khảo sát kỹ van tim hay bị nhất trước.
+Bệnh sử: Sưng đau khớp di chuyển 2 tuần, mệt khi đi bộ.
+Tiền sử: Hay viêm họng, không điều trị.
+Khám: Mệt, mạch 112 lần/phút, huyết áp 104/56 mmHg, nhiệt độ 38,2 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Mỏm tim lệch trái, có âm thổi nhưng khó xác định vị trí.
+Xét nghiệm cận lâm sàng:
+ASO 1.000 IU/mL; CRP 64 mg/L; PR kéo dài.
+? Van tim thường bị tổn thương nhất, phù hợp nhất là van nào?
 + Van hai lá :: Khoảng 65–70%.
 - Van động mạch chủ :: Đứng thứ hai, khoảng 25%.
 - Van ba lá :: Ít gặp, thường kèm van khác.
 - Van động mạch phổi :: Rất hiếm.
 ! Hai lá trước, động mạch chủ sau.
-?E1.4
-Bé 6 tuổi 20 kg viêm họng liên cầu A, gia đình khó cho uống thuốc đủ 10 ngày. Lựa chọn tốt?
+?E1.4 TH
+Trẻ nam, 6 tuổi, đến khám vì viêm họng, gia đình khó cho uống thuốc đủ 10 ngày.
+Bệnh sử: Sốt, đau họng 2 ngày.
+Tiền sử: Không dị ứng thuốc. Mẹ làm ca đêm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 38,6 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Cân nặng 20 kg. Amiđan có mủ, hạch cổ đau.
+Xét nghiệm cận lâm sàng:
+Test nhanh liên cầu A dương tính.
+? Lựa chọn phù hợp nhất là gì?
 + Benzathine penicillin 600.000 đơn vị tiêm bắp một lần :: Dưới 27 kg, bảo đảm tuân thủ.
 - Benzathine penicillin 1,2 triệu đơn vị tiêm mỗi ngày :: Sai liều và sai khoảng cách.
 - Cotrimoxazole uống ba ngày :: Không diệt được liên cầu A ở họng.
 - Súc họng nước muối đơn thuần :: Không phòng được thấp tim.
 ! 27 kg là ranh giới liều.
-?E2.4
-Bé 7 tuổi nghi thấp tim, mới đau một khớp gối ngày đầu, chưa rõ chẩn đoán, sốt nhẹ. Bác sĩ định cho aspirin liều cao ngay. Góp ý?
+?E2.4 TH
+Trẻ nam, 7 tuổi, nhập viện vì đau một khớp gối ngày đầu, bác sĩ định cho aspirin liều cao ngay.
+Bệnh sử: Sốt nhẹ, chưa rõ chẩn đoán.
+Tiền sử: Đau họng 2 tuần trước.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,9 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Gối phải sưng nhẹ, tim không âm thổi.
+Xét nghiệm cận lâm sàng:
+ASO và siêu âm tim đang chờ.
+? Góp ý phù hợp nhất là gì?
 + Tạm dùng paracetamol, theo dõi thêm khớp :: Aspirin sớm che mất kiểu di chuyển.
 - Đồng ý, aspirin càng sớm càng ngừa được hở van :: Aspirin không ngừa tổn thương van.
 - Dùng prednisone liều cao thay aspirin từ hôm nay :: Càng che dấu, chưa có viêm tim nặng.
 - Tiêm corticoid vào khớp để xem có đáp ứng không :: Nguy hiểm nếu khớp nhiễm trùng.
 ! Chưa rõ thì đừng xóa dấu vết.
-?E3.5
-Bé 13 tuổi có hở hai lá hậu thấp, bỏ tiêm phòng 8 tháng. Nay sốt 38,3 °C, đau một khớp, CRP 8 mg/dL, ASO tăng gấp ba, không dấu chính mới. Theo Jones 2015 cho vùng nguy cơ cao?
+?E3.5 CD
+Trẻ nam, 13 tuổi, nhập viện vì sốt và đau một khớp, sống ở vùng nguy cơ cao thấp tim.
+Bệnh sử: Đau gối trái 3 ngày. Bỏ tiêm phòng 8 tháng.
+Tiền sử: Hở hai lá hậu thấp.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 106/60 mmHg, nhiệt độ 38,3 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Gối trái đau khi cử động, thổi ở mỏm như cũ.
+Xét nghiệm cận lâm sàng:
+CRP 8 mg/dL; ASO tăng gấp ba.
+Siêu âm tim không thay đổi so với trước.
+? Theo Jones 2015, kết luận phù hợp nhất là gì?
 + Thấp tim tái phát: ba tiêu chuẩn phụ và bằng chứng liên cầu :: Quy tắc riêng cho người đã từng bị thấp.
 - Không phải tái phát vì chưa có đủ hai tiêu chuẩn chính :: Đó là yêu cầu của đợt đầu.
 - Phải đợi có múa vờn mới được chẩn đoán đợt tái phát :: Không cần.
@@ -261,57 +367,104 @@ Bé 13 tuổi có hở hai lá hậu thấp, bỏ tiêm phòng 8 tháng. Nay s�
 - Chữa nguyên nhân.
 !! Bẫy thi: trẻ sốc mà **gan to, ran ẩm, ngựa phi**: không bơm 20 mL/kg.
 == Q
-?P3
-Bé 3 tháng bú 40 phút/cữ, vã mồ hôi trán, tăng 300 g/tháng, thở 64, mạch 165, gan 3 cm, thổi toàn tâm thu. Điều trị nội khoa ban đầu?
+?P3 TH
+Trẻ gái, 3 tháng tuổi, đến khám vì bú mệt.
+Bệnh sử: Bú 40 phút/cữ, vã mồ hôi trán, tăng 300 g/tháng.
+Tiền sử: Thông liên thất.
+Khám: Tỉnh, mạch 165 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 64 lần/phút, SpO2 95% (khí trời). Gan 3 cm dưới sườn, thổi toàn tâm thu.
+? Điều trị nội khoa ban đầu phù hợp nhất là gì?
 + Furosemide và captopril :: Giảm ứ huyết, giảm hậu tải do shunt trái – phải.
 - Salbutamol khí dung và prednisolone :: Không phải hen.
 - Truyền dịch 20 mL/kg trong 15 phút :: Quá tải thêm.
 - Propranolol liều cao tấn công :: Ức chế co bóp khi đang mất bù.
 ! Bú – mồ hôi – gan: lợi tiểu.
-?P4
-Bé 6 tuổi sốt nhẹ, ói, đau bụng 2 ngày, được chẩn đoán "viêm dạ dày ruột", truyền 40 mL/kg. Nay thở 50, mạch 170, HA 74/50, gan 4 cm, ngựa phi, troponin rất cao. Chẩn đoán và sai lầm?
+?P4 CD
+Trẻ nam, 6 tuổi, nhập khoa Cấp cứu vì ói và đau bụng 2 ngày.
+Bệnh sử: Sốt nhẹ. Được chẩn đoán "viêm dạ dày ruột", truyền 40 mL/kg rồi khó thở tăng.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 170 lần/phút, huyết áp 74/50 mmHg, nhiệt độ 37,9 độ C, nhịp thở 50 lần/phút, SpO2 91% (khí trời). Gan 4 cm dưới sườn, ngựa phi.
+Xét nghiệm cận lâm sàng:
+Troponin rất cao.
+? Chẩn đoán và sai lầm phù hợp nhất là gì?
 + Viêm cơ tim; bơm dịch nhiều làm nặng thêm :: Gan to, ngựa phi, troponin cao.
 - Sốc mất nước; vẫn còn truyền chưa đủ dịch :: Gan to, ran và ngựa phi chống lại.
 - Viêm ruột thừa; trễ mổ là sai lầm chính ở đây :: Không giải thích troponin.
 - Nhiễm toan ceton; quên chưa cho insulin sớm :: Không có tăng đường huyết.
 ! Đau bụng, ói mà tim nhanh lạ: sờ gan, nghe tim.
-?P5
-Bé 5 tuổi bệnh cơ tim giãn dùng digoxin, furosemide. Tiêu chảy 3 ngày, nay ói, lừ đừ, mạch 52, ECG block nhĩ thất độ II, kali 2,6. Xử trí?
+?P5 TH
+Trẻ nam, 5 tuổi, nhập viện vì ói và lừ đừ.
+Bệnh sử: Tiêu chảy 3 ngày, nay ói.
+Tiền sử: Bệnh cơ tim giãn, dùng digoxin, furosemide.
+Khám: Lừ đừ, mạch 52 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 95% (khí trời). Mắt trũng nhẹ, gan 2 cm.
+Xét nghiệm cận lâm sàng:
+K 2,6 mmol/L.
+ECG: block nhĩ thất độ II.
+? Xử trí phù hợp nhất là gì?
 + Ngưng digoxin, bù kali cẩn thận, đo nồng độ :: Ngộ độc digoxin dễ xảy ra khi hạ kali.
 - Tăng digoxin vì suy tim đang nặng thêm lên :: Làm loạn nhịp chết người.
 - Calci gluconate tiêm mạch nhanh cho tim khỏe :: Nguy hiểm trong bối cảnh ngộ độc digoxin.
 - Furosemide thêm một liều rồi cho về nhà :: Hạ kali nặng hơn.
 ! Ói – mạch chậm – kali thấp: digoxin.
-?P4
-Bé 6 tuần tuổi quấy, bú kém 1 ngày, tái, thở 60, gan 3 cm, mạch 260 đều không đổi khi khóc. ECG: QRS hẹp, không thấy P. Còn tưới máu tạm ổn. Bước đầu tiên?
+?P4 CT
+Trẻ nam, 6 tuần tuổi, nhập khoa Cấp cứu vì quấy, bú kém 1 ngày.
+Bệnh sử: Tái dần từ sáng.
+Tiền sử: Sinh đủ tháng.
+Khám: Tái, còn tỉnh, mạch 260 lần/phút, huyết áp 78/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 60 lần/phút, SpO2 95% (khí trời). Mạch đều, không đổi khi khóc, gan 3 cm, chi còn ấm.
+Xét nghiệm cận lâm sàng:
+ECG: QRS hẹp, không thấy P.
+? Bước đầu tiên phù hợp nhất là gì?
 + Túi nước đá lên mặt, sau đó adenosine :: Nhịp nhanh trên thất gây suy tim.
 - Truyền dịch nhanh 60 mL/kg trong một giờ :: Không phải sốc mất nước.
 - Verapamil tiêm tĩnh mạch chậm ngay :: Chống chỉ định dưới 1 tuổi.
 - Hạ sốt rồi theo dõi nhịp thêm một ngày :: Trẻ đang suy tim do nhịp.
 ! Trên 220, không đổi: chườm lạnh, adenosine.
-?P5
-Bé 13 tuổi hóa trị xương 2 năm trước (doxorubicin), nay khó thở khi leo cầu thang, EF 38%. Mẹ hỏi có cần thuốc không vì "ung thư đã khỏi". Trả lời?
+?P5 PH
+Trẻ nam, 13 tuổi, đến khám vì khó thở khi leo cầu thang, mẹ hỏi có cần thuốc không vì "ung thư đã khỏi".
+Bệnh sử: Mệt tăng dần 3 tháng.
+Tiền sử: Ung thư xương, hóa trị có doxorubicin 2 năm trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Mỏm tim lệch trái, phổi trong.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 38%.
+X quang ngực: tim to, không nốt phổi.
+? Trả lời phù hợp nhất là gì?
 + Suy tim do anthracycline; ức chế men chuyển, theo dõi tim suốt đời :: Tổn thương muộn, cần điều trị.
 - Do thiếu tập luyện; tăng cường độ thể thao thi đấu lên từ tuần tới :: Nguy hiểm khi EF 38%.
 - Do lo âu sau điều trị; chỉ cần tư vấn tâm lý, không cần siêu âm lại :: EF giảm là khách quan.
 - Do ung thư tái phát ở phổi; bắt đầu ngay hóa trị với doxorubicin lần nữa :: Làm tim hỏng thêm.
 ! Đỏ như doxorubicin, đau ở trái tim.
-?E4.3T
-Dấu hiệu suy tim nào hay gặp nhất ở nhũ nhi?
+?E4.3 BS
+Trẻ gái, 2 tháng tuổi, đến khám định kỳ, bác sĩ dặn mẹ những dấu hiệu suy tim phải đưa đi khám ngay.
+Bệnh sử: Hiện bú 15 phút/cữ, tăng cân được.
+Tiền sử: Thông liên thất lỗ vừa, mới chẩn đoán.
+Khám: Tỉnh, tiếp xúc tốt, mạch 144 lần/phút, huyết áp 80/44 mmHg, nhiệt độ 36,7 độ C, nhịp thở 46 lần/phút, SpO2 97% (khí trời). Gan 1 cm, thổi toàn tâm thu 3/6.
+? Dấu hiệu suy tim hay gặp, phù hợp nhất ở tuổi này là gì?
 + Bú mệt, vã mồ hôi :: Bú là "gắng sức" của trẻ nhỏ.
 - Phù hai chân nặng :: Thường ở trẻ lớn.
 - Tĩnh mạch cổ nổi rõ :: Khó thấy vì cổ ngắn.
 - Khó thở khi leo cầu thang :: Trẻ lớn.
 ! Hỏi mẹ: "Bé bú có đổ mồ hôi không?"
-?E5.4
-Bé 8 tuổi viêm cơ tim, HA 68/40, tay chân lạnh, EF 20%, ran ẩm hai đáy. Thuốc vận mạch hợp lý?
+?E5.4 TH
+Trẻ nam, 8 tuổi, nằm khoa Hồi sức vì viêm cơ tim.
+Bệnh sử: Mệt nhiều, tiểu ít từ sáng.
+Tiền sử: Sốt nhẹ tuần trước.
+Khám: Lừ đừ, mạch 148 lần/phút, huyết áp 68/40 mmHg, nhiệt độ 37,4 độ C, nhịp thở 38 lần/phút, SpO2 91% (khí trời). Tay chân lạnh, ran ẩm hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 20%.
+? Thuốc vận mạch và cách dùng dịch phù hợp nhất là gì?
 + Adrenaline liều thấp hoặc dobutamine, dịch rất ít :: Cần tăng co bóp, tránh quá tải.
 - Phenylephrine liều cao, truyền dịch 60 mL/kg :: Tăng hậu tải, phù phổi.
 - Propranolol tĩnh mạch để làm chậm nhịp tim lại :: Nhịp nhanh đang bù trừ.
 - Digoxin uống liều tấn công rồi chờ tác dụng :: Chậm, dễ độc khi viêm cơ tim.
 ! Bơm yếu: giúp bơm, đừng đổ thêm nước.
-?E6.5
-Bé 7 tuổi, Hb 4,2 g/dL do giun móc, gan to, mạch 150, ran đáy phổi. Bác sĩ định truyền hồng cầu lắng 20 mL/kg trong 1 giờ. Điều chỉnh đúng?
+?E6.5 TH 24
+Trẻ nam, 7 tuổi, nhập viện vì xanh xao và khó thở, bác sĩ định truyền hồng cầu lắng 20 mL/kg trong 1 giờ.
+Bệnh sử: Mệt tăng dần 2 tháng, đi chân đất.
+Tiền sử: Chưa tẩy giun bao giờ.
+Khám: Mệt, mạch 150 lần/phút, huyết áp 92/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 36 lần/phút, SpO2 95% (khí trời). Niêm rất nhạt, gan to, ran đáy phổi.
+Xét nghiệm cận lâm sàng:
+Hb 4,2 g/dL.
+Phân: trứng giun móc.
+? Cách điều chỉnh phù hợp nhất là gì?
 + Truyền chậm từng 5 mL/kg, thêm furosemide :: Suy tim do thiếu máu mạn dễ quá tải.
 - Giữ nguyên vì Hb quá thấp, càng nhanh càng tốt :: Gây phù phổi cấp.
 - Không truyền máu, chỉ cho sắt uống ba tháng :: Đang suy tim, cần truyền.
@@ -361,64 +514,118 @@ Bé 7 tuổi, Hb 4,2 g/dL do giun móc, gan to, mạch 150, ran đáy phổi. B�
 - Ban chấm chân + đau khớp + đau bụng: viêm mạch IgA.
 !! Bẫy thi: trước khi cho **corticoid** một trẻ đau khớp, phải chắc **không phải bạch cầu cấp**.
 == Q
-?P3
-Bé 3 tuổi sốt 39,4 °C 1 ngày, không chịu đứng, háng phải gấp dạng xoay ngoài, khóc khi cử động nhẹ. VS 72, bạch cầu 19.000. Siêu âm: tràn dịch khớp háng. Bước tiếp?
+?P3 CT
+Trẻ nam, 3 tuổi, nhập khoa Cấp cứu vì sốt 1 ngày và không chịu đứng.
+Bệnh sử: Khóc khi cử động nhẹ chân trái.
+Tiền sử: Trầy da gối tuần trước.
+Khám: Quấy, mạch 142 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,4 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Háng trái gấp, dạng, xoay ngoài.
+Xét nghiệm cận lâm sàng:
+VS 72 mm/giờ; bạch cầu 19.000/mm3.
+Siêu âm: tràn dịch khớp háng trái.
+? Bước tiếp theo phù hợp nhất là gì?
 + Chọc hút khớp cấp cứu, dẫn lưu và kháng sinh :: Kocher 4 điểm: viêm khớp nhiễm trùng.
 - Ibuprofen và nghỉ ngơi, khám lại sau 1 tuần :: Đó là xử trí viêm thoáng qua.
 - Bó bột đùi – bàn chân trong sáu tuần liền :: Không điều trị mủ.
 - Prednisone 2 mg/kg/ngày trong hai tuần đầu :: Làm nhiễm trùng lan nhanh.
 ! Bốn điểm Kocher: kim vào khớp.
-?P4
-Bé 6 tuổi đau hai cẳng chân và lưng tăng dần 1 tháng, thức giấc ban đêm vì đau, xanh, có vết bầm. Hb 7,8; bạch cầu 3.100; tiểu cầu 48.000. Một phòng khám định cho prednisone vì "viêm khớp". Việc đúng?
+?P4 AT 21
+Trẻ nam, 6 tuổi, đến khám vì đau hai cẳng chân và lưng tăng dần 1 tháng, một phòng khám định cho prednisone vì "viêm khớp".
+Bệnh sử: Thức giấc ban đêm vì đau, sốt nhẹ.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 116 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37,9 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Niêm nhạt, vết bầm ở chân, khớp không sưng.
+Xét nghiệm cận lâm sàng:
+Hb 7,8 g/dL; bạch cầu 3.100/mm3; tiểu cầu 48.000/mm3.
+? Việc làm phù hợp nhất là gì?
 + Làm tủy đồ trước, chưa cho corticoid :: Corticoid che lấp và làm khó chẩn đoán bạch cầu cấp.
 - Đồng ý prednisone vì VS có thể đang cao :: Có thể hại trẻ bị bạch cầu cấp.
 - Truyền tiểu cầu rồi cho ibuprofen kéo dài :: Chưa có chẩn đoán, ibuprofen gây chảy máu.
 - Trấn an vì đau tăng trưởng hay gặp ở tuổi này :: Có đủ dấu báo động.
 ! Đau xương ban đêm, ba dòng giảm: tủy đồ.
-?P5
-Bé gái 3 tuổi sưng gối phải 9 tuần, sáng đi khập khiễng rồi khá dần, không sốt, ít đau. ANA 1/320, RF âm. Mắt không đỏ, không đau. Việc bắt buộc dễ bị quên?
+?P5 PB
+Trẻ gái, 3 tuổi, đến khám vì sưng gối phải 9 tuần.
+Bệnh sử: Sáng đi khập khiễng rồi khá dần, không sốt, ít đau. Mắt không đỏ, không đau.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Gối phải sưng, ấm nhẹ, hạn chế duỗi.
+Xét nghiệm cận lâm sàng:
+ANA 1/320; RF âm tính.
+? Việc bắt buộc nhưng dễ bị quên, phù hợp nhất là gì?
 + Khám mắt bằng đèn khe định kỳ :: Viêm màng bồ đào âm thầm có thể gây mù.
 - Chụp CT ngực mỗi ba tháng một lần :: Không liên quan.
 - Cấy họng tìm liên cầu mỗi tháng :: Không phải thấp tim.
 - Nội soi đại tràng trong năm đầu :: Chỉ khi có triệu chứng ruột.
 ! Khớp sưng, mắt im lặng: vẫn phải soi mắt.
-?P4
-Bé trai 13 tuổi 82 kg đau gối trái 3 tuần, đi khập khiễng. Khám gối bình thường, gấp háng thì đùi tự xoay ra ngoài. Xử trí đúng?
+?P4 CL
+Trẻ nam, 13 tuổi, đến khám vì đau gối trái 3 tuần.
+Bệnh sử: Đi khập khiễng, không sốt, không té.
+Tiền sử: Béo phì.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Cân nặng 82 kg. Khám gối bình thường, gấp háng thì đùi tự xoay ra ngoài.
+? Xử trí phù hợp nhất là gì?
 + X-quang khớp háng hai bên, không cho đi lại :: Trượt chỏm xương đùi, cần cố định sớm.
 - X-quang gối, bình thường thì tập giảm cân :: Đau quy chiếu từ háng.
 - Tiêm corticoid vào gối trái một mũi duy nhất :: Khớp gối không bệnh.
 - Uống calci và vitamin D, khám lại sau 3 tháng :: Trượt nặng thêm, hoại tử chỏm.
 ! Gối đau, gối đẹp: khám háng.
-?P5
-Bé 5 tuổi sốt 39–40 °C mỗi chiều 3 tuần, khi sốt nổi ban hồng rồi lặn, đau hai cổ tay, gan lách hạch to, bạch cầu 28.000, ferritin 4.000. Đột ngột sốt liên tục, bạch cầu 2.500, tiểu cầu 60.000, fibrinogen 90 mg/dL. Biến chứng?
+?P5 CD
+Trẻ nam, 5 tuổi, nằm viện vì sốt cao mỗi chiều 3 tuần, nay sốt liên tục.
+Bệnh sử: Khi sốt nổi ban hồng rồi lặn, đau hai cổ tay.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 146 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 40 độ C, nhịp thở 32 lần/phút, SpO2 96% (khí trời). Gan, lách, hạch to.
+Xét nghiệm cận lâm sàng:
+Lúc vào: bạch cầu 28.000/mm3; ferritin 4.000 ng/mL.
+Hôm nay: bạch cầu 2.500/mm3; tiểu cầu 60.000/mm3; fibrinogen 90 mg/dL.
+? Biến chứng phù hợp nhất là gì?
 + Hội chứng kích hoạt đại thực bào :: Các dòng tế bào và fibrinogen tụt, ferritin rất cao.
 - Thấp tim tái phát có viêm tim toàn bộ :: Không làm giảm ba dòng.
 - Đợt cấp của viêm khớp thể ít khớp :: Thể này không có sốt, gan lách to.
 - Sốt xuất huyết Dengue giai đoạn hồi phục :: Kéo dài 3 tuần không hợp.
 ! Viêm mà tế bào máu tụt: đại thực bào nổi loạn.
-?E1.3T
-Dịch khớp nào phù hợp nhất với viêm khớp nhiễm trùng?
+?E1.3 CL
+Trẻ gái, 4 tuổi, nhập khoa Cấp cứu vì sốt và sưng gối phải, bác sĩ vừa chọc dịch khớp gửi xét nghiệm.
+Bệnh sử: Sốt 2 ngày, không cho ai chạm vào gối.
+Tiền sử: Chốc ở cẳng chân tuần trước.
+Khám: Quấy, mạch 138 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,2 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Gối phải sưng, nóng, đỏ, không gấp được.
+Xét nghiệm cận lâm sàng:
+CRP 142 mg/L.
+? Kết quả dịch khớp phù hợp nhất với viêm khớp nhiễm trùng là gì?
 + Đục, 85.000 bạch cầu, 92% neutrophil :: Trên 50.000 là nghi nhiễm trùng.
 - Vàng nhẹ, 12.000 bạch cầu, 60% neutrophil :: Kiểu viêm như JIA, lupus.
 - Trong, 150 bạch cầu, 20% neutrophil :: Bình thường hoặc cơ học.
 - Đỏ, không đông, bạch cầu 300 :: Tràn máu khớp, nghĩ hemophilia.
 ! Mủ: trên 50.000.
-?E2.4
-Bé 5 tuổi sổ mũi tuần trước, nay đau háng trái, đi khập khiễng nhưng vẫn đi được, 37,6 °C, VS 14, bạch cầu 8.600, siêu âm ít dịch. Xử trí?
+?E2.4 PH
+Trẻ nam, 5 tuổi, đến khám vì đau háng trái từ hôm qua.
+Bệnh sử: Đi khập khiễng nhưng vẫn đi được.
+Tiền sử: Sổ mũi tuần trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 102 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 37,6 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Háng trái xoay trong hơi đau, không đỏ.
+Xét nghiệm cận lâm sàng:
+VS 14 mm/giờ; bạch cầu 8.600/mm3.
+Siêu âm: ít dịch khớp háng trái.
+? Xử trí phù hợp nhất là gì?
 + Nghỉ ngơi, ibuprofen, tái khám sớm :: Viêm màng hoạt dịch thoáng qua, Kocher 0 điểm.
 - Mở khớp háng dẫn lưu ngay trong đêm :: Không có dấu nhiễm trùng.
 - Kháng sinh tĩnh mạch trong sáu tuần :: Không cần.
 - Methotrexate mỗi tuần trong ba tháng :: Dành cho viêm khớp mạn.
 ! Đi được, không sốt: thoáng qua.
-?E3.4
-Bé 7 tuổi đau hai bắp chân buổi tối vài lần mỗi tuần, ngủ được sau khi xoa bóp, sáng chạy nhảy bình thường. Khám và tăng trưởng bình thường. Việc đúng?
+?E3.4 PH
+Trẻ gái, 7 tuổi, đến khám vì đau hai bắp chân buổi tối vài lần mỗi tuần.
+Bệnh sử: Ngủ được sau khi xoa bóp, sáng chạy nhảy bình thường. Không sốt, không sụt cân.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Khớp, cơ, da bình thường. Tăng trưởng bình thường.
+? Việc làm phù hợp nhất là gì?
 + Trấn an, xoa bóp, dặn dấu báo động :: Đau tăng trưởng điển hình.
 - MRI toàn thân và tủy đồ để loại u :: Không có dấu gợi ý.
 - Aspirin liều cao trong hai tháng :: Không cần, nguy cơ Reye.
 - Bó bột luân phiên hai chân mỗi tuần :: Có hại.
 ! Hai bên, chiều tối, sáng khỏe.
-?E4.5
-Bé trai 6 tuổi nổi ban xuất huyết sờ được ở mông và chân, sưng hai cổ chân, đau bụng quặn, tiểu cầu 320.000. Nước tiểu hôm nay bình thường. Kế hoạch theo dõi quan trọng nhất?
+?E4.5 PB
+Trẻ nam, 6 tuổi, nhập viện vì nổi ban ở mông và chân, sưng hai cổ chân.
+Bệnh sử: Đau bụng quặn 1 ngày.
+Tiền sử: Viêm họng 10 ngày trước.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,3 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Ban xuất huyết sờ được, hai cổ chân sưng, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 320.000/mm3.
+Nước tiểu hôm nay bình thường.
+? Kế hoạch theo dõi quan trọng, phù hợp nhất là gì?
 + Thử nước tiểu và đo huyết áp định kỳ nhiều tháng :: Viêm thận IgA có thể xuất hiện muộn.
 - Chụp X-quang cổ chân mỗi tuần tìm hủy khớp :: Khớp không để lại di chứng.
 - Truyền tiểu cầu dự phòng khi có ban mới xuất hiện :: Tiểu cầu bình thường.

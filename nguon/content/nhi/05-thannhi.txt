@@ -44,64 +44,120 @@
 - Tiêm phế cầu; hoãn vắc-xin sống.
 !! Bẫy thi: phù **trắng mềm, không tăng huyết áp** là thận hư; **tiểu đỏ, tăng huyết áp, C3 thấp** là viêm cầu thận.
 == Q
-?P3
-Bé trai 4 tuổi phù mi buổi sáng rồi phù toàn thân 1 tuần sau cảm lạnh. HA 92/58, đạm niệu 4+, không hồng cầu, albumin 1,6 g/dL, cholesterol 420, C3 bình thường, creatinine bình thường. Bước tiếp?
+?P3 TH
+Trẻ nam, 4 tuổi, nhập viện vì phù.
+Bệnh sử: Phù mi buổi sáng rồi phù toàn thân, 1 tuần sau cảm lạnh.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 92/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Phù mặt, bìu và hai chân.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 4+, không hồng cầu.
+Albumin 1,6 g/dL; cholesterol 420 mg/dL; C3 bình thường; creatinine bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 + Prednisone 60 mg/m²/ngày trong 4 tuần :: Thận hư vô căn điển hình, không cần sinh thiết.
 - Sinh thiết thận trước khi cho bất cứ thuốc gì :: Chỉ khi có dấu không điển hình.
 - Penicillin 10 ngày và chờ phù tự hết dần :: Đó là viêm cầu thận hậu nhiễm.
 - Cyclosporine ngay từ đầu để tránh corticoid :: Chỉ khi kháng hoặc lệ thuộc.
 ! 1–5 tuổi, thuần túy: prednisone luôn.
-?P4
-Bé 5 tuổi thận hư tái phát, phù nhiều, đột ngột sốt 39,6 °C, đau khắp bụng, bụng căng, phản ứng dội. Xử trí ưu tiên?
+?P4 CT
+Trẻ nam, 5 tuổi, nhập khoa Cấp cứu vì sốt và đau khắp bụng.
+Bệnh sử: Đột ngột sốt từ sáng, ói 2 lần.
+Tiền sử: Hội chứng thận hư tái phát, phù nhiều.
+Khám: Mệt, mạch 148 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 39,6 độ C, nhịp thở 32 lần/phút, SpO2 97% (khí trời). Bụng căng, phản ứng dội, gõ đục vùng thấp.
+Xét nghiệm cận lâm sàng:
+Albumin 1,3 g/dL; bạch cầu 22.000/mm3.
+? Xử trí ưu tiên phù hợp nhất là gì?
 + Chọc dịch báng xét nghiệm, ceftriaxone ngay :: Viêm phúc mạc nguyên phát, phế cầu và Gram âm.
 - Mổ cắt ruột thừa ngay không cần xét nghiệm :: Cần phân biệt trước.
 - Tăng prednisone gấp đôi để kiểm soát tái phát :: Nhiễm trùng nặng hơn.
 - Furosemide liều cao để bụng xẹp bớt xuống :: Giảm thể tích, không trị nhiễm trùng.
 ! Thận hư – sốt – đau bụng: chọc báng.
-?P5
-Bé 6 tuổi thận hư, đang furosemide liều cao tại nhà, nay đau hông trái, tiểu đỏ, sờ thận trái to, tiểu cầu 90.000, creatinine tăng. Siêu âm Doppler nên tìm?
+?P5 CL
+Trẻ nam, 6 tuổi, nhập viện vì đau hông trái và tiểu đỏ.
+Bệnh sử: Đang dùng furosemide liều cao tại nhà.
+Tiền sử: Hội chứng thận hư.
+Khám: Mệt, mạch 122 lần/phút, huyết áp 108/70 mmHg, nhiệt độ 37,4 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Phù, sờ thận trái to, đau.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 90.000/mm3; creatinine tăng.
+? Siêu âm Doppler phù hợp nhất nên tìm bệnh gì?
 + Huyết khối tĩnh mạch thận trái :: Tăng đông, cô đặc máu do lợi tiểu.
 - Sỏi san hô ở bể thận bên trái :: Không làm giảm tiểu cầu, thận to nhanh.
 - U nguyên bào thận bên trái :: Diễn tiến không đột ngột sau lợi tiểu.
 - Áp-xe quanh thận bên trái :: Thường có sốt cao.
 ! Thận hư đau hông, tiểu đỏ: cục máu đông.
-?P4
-Bé 13 tuổi phù, đạm niệu 4+, tiểu máu vi thể, HA 146/96, C3 giảm, đau khớp, ban ở má. Bước chẩn đoán cần thiết trước khi chọn thuốc?
+?P4 CL 113
+Trẻ gái, 13 tuổi, nhập viện vì phù.
+Bệnh sử: Đau khớp, ban ở má 1 tháng nay.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 96 lần/phút, huyết áp 146/96 mmHg, nhiệt độ 37,6 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Phù hai chân, ban hai gò má.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 4+, tiểu máu vi thể.
+C3 giảm; creatinine 0,9 mg/dL.
+? Bước chẩn đoán cần thiết, phù hợp nhất trước khi chọn thuốc là gì?
 + Sinh thiết thận và xét nghiệm lupus :: Trên 10 tuổi, tăng huyết áp, C3 giảm, dấu toàn thân.
 - Prednisone 4 tuần rồi mới tính tiếp sau :: Bỏ lỡ viêm thận lupus.
 - Đo lại đạm niệu 24 giờ ba lần liên tiếp :: Đã rõ có tiểu đạm nặng.
 - Chụp bàng quang ngược dòng lúc đi tiểu :: Tìm trào ngược, không liên quan.
 ! Không thuần túy: sinh thiết.
-?P5
-Bé 4 tuổi thận hư, đã uống prednisone đủ liều 4 tuần và 3 liều methylprednisolone, đạm/creatinine niệu vẫn 6 mg/mg. HA bình thường. Hướng đi đúng?
+?P5 PH
+Trẻ nam, 4 tuổi, nằm viện vì hội chứng thận hư không đáp ứng điều trị.
+Bệnh sử: Đã uống prednisone đủ liều 4 tuần và 3 liều methylprednisolone.
+Tiền sử: Không ai trong nhà bệnh thận.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Còn phù mặt và chân.
+Xét nghiệm cận lâm sàng:
+Đạm/creatinine niệu 6 mg/mg; creatinine bình thường.
+? Hướng xử trí phù hợp nhất là gì?
 + Kết luận kháng corticoid, sinh thiết, chuyển chuyên khoa :: Có thể là xơ hóa khu trú, cần cyclosporine/tacrolimus.
 - Giữ prednisone mỗi ngày thêm sáu tháng cho đến khi hết đạm :: Độc tính cao, không hiệu quả.
 - Ngưng hết thuốc vì đây là bệnh tự khỏi theo thời gian :: Kháng thuốc có nguy cơ suy thận.
 - Truyền albumin mỗi ngày cho đến khi albumin trở về bình thường :: Mất hết qua nước tiểu.
 ! Bốn tuần không đáp ứng: đổi hướng.
-?E5.3T
-Tiêu chuẩn đạm niệu của hội chứng thận hư ở trẻ em?
+?E5.3 CL
+Trẻ nam, 5 tuổi, nhập viện vì phù 5 ngày, đang được lấy nước tiểu 24 giờ để xác định hội chứng thận hư.
+Bệnh sử: Tiểu bọt nhiều, tiểu ít.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 106 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Phù mặt, hai chân.
+Xét nghiệm cận lâm sàng:
+Đạm niệu que 4+; albumin 1,8 g/dL.
+? Mức đạm niệu phù hợp nhất với tiêu chuẩn chẩn đoán ở trẻ em là gì?
 + Trên 50 mg/kg/24 giờ :: Kèm albumin máu dưới 30 g/L.
 - Trên 5 mg/kg/24 giờ :: Mới là tiểu đạm nhẹ.
 - Trên 150 mg/24 giờ :: Ngưỡng bất thường ở người lớn.
 - Trên 10 g/24 giờ ở mọi tuổi :: Không có tiêu chuẩn này.
 ! 50 và 30.
-?E6.4
-Bé 3 tuổi thận hư đang uống prednisone 2 mg/kg/ngày tuần thứ 3. Mẹ đưa đi tiêm nhắc sởi – quai bị – rubella. Quyết định?
+?E6.4 PB
+Trẻ gái, 3 tuổi, đang điều trị hội chứng thận hư, mẹ đưa đi tiêm nhắc sởi – quai bị – rubella.
+Bệnh sử: Uống prednisone 2 mg/kg/ngày, đang tuần thứ 3. Hết phù.
+Tiền sử: Đã tiêm 1 mũi sởi – quai bị – rubella.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Mặt hơi tròn, không phù.
+? Quyết định phù hợp nhất là gì?
 + Hoãn vắc-xin này, có thể tiêm phế cầu, cúm :: Vắc-xin sống chống chỉ định khi corticoid liều cao ≥ 14 ngày.
 - Tiêm bình thường vì đã đến lịch hẹn rồi :: Nguy cơ nhiễm virus vắc-xin.
 - Tiêm nửa liều và tăng prednisone hôm đó :: Không có cách làm này.
 - Ngưng hẳn mọi vắc-xin cho đến 18 tuổi :: Bất hoạt vẫn cần.
 ! Sống thì đợi, chết thì tiêm.
-?E1.4
-Bé 5 tuổi thận hư, phù nhiều, lạnh tay chân, đau bụng, mạch 148, Hct 52%, natri niệu 5 mEq/L, creatinine tăng nhẹ. Điều trị phù hợp?
+?E1.4 TH
+Trẻ nam, 5 tuổi, nhập viện vì phù nhiều, đau bụng.
+Bệnh sử: Tiểu rất ít từ hôm qua, chóng mặt.
+Tiền sử: Hội chứng thận hư lần đầu.
+Khám: Mệt, mạch 148 lần/phút, huyết áp 92/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Phù toàn thân, tay chân lạnh, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hct 52%; creatinine tăng nhẹ; albumin 1,2 g/dL.
+Natri niệu 5 mEq/L.
+? Điều trị phù hợp nhất là gì?
 + Albumin truyền tĩnh mạch, rồi furosemide :: Giảm thể tích trong lòng mạch dù phù to.
 - Furosemide liều cao đơn thuần ngay lúc này :: Làm sốc và huyết khối.
 - Hạn chế nước tuyệt đối trong 24 giờ tới :: Thể tích giảm thêm.
 - Lọc máu cấp vì creatinine đã tăng lên :: Suy trước thận, hồi phục khi bù.
 ! Phù mà khát máu: cho albumin.
-?E2.5
-Bé 6 tuổi thận hư nhạy corticoid, năm nay tái phát 5 lần, mỗi lần đều trong khi giảm liều; nay mặt tròn, chiều cao đứng lại, đục thủy tinh thể sớm. Chiến lược hợp lý?
+?E2.5 TH
+Trẻ nam, 6 tuổi, tái khám vì hội chứng thận hư tái phát lần thứ 5 trong năm.
+Bệnh sử: Lần nào cũng tái phát trong khi giảm liều.
+Tiền sử: Hội chứng thận hư nhạy corticoid.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Mặt tròn, phù nhẹ, chiều cao đứng lại.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 3+.
+Khám mắt: đục thủy tinh thể sớm.
+? Chiến lược điều trị phù hợp nhất là gì?
 + Thêm MMF hoặc rituximab để giảm corticoid :: Lệ thuộc corticoid có độc tính.
 - Tiếp tục prednisone liều cao cho đến 18 tuổi :: Hại tăng trưởng, mắt, xương.
 - Ngưng mọi thuốc, chấp nhận phù nhẹ quanh năm :: Nguy cơ nhiễm trùng, huyết khối.
@@ -159,64 +215,122 @@ Bé 6 tuổi thận hư nhạy corticoid, năm nay tái phát 5 lần, mỗi l�
 - > 95% khỏi.
 !! Bẫy thi: C3 bình thường + tiểu đỏ sau viêm họng 2 ngày là **bệnh thận IgA**.
 == Q
-?P3
-Bé 7 tuổi chốc lở ở chân 4 tuần trước, nay tiểu màu nước rửa thịt, phù mặt, HA 138/92, tiểu ít. Hồng cầu niệu dày đặc, đạm 2+, C3 28 mg/dL (thấp), C4 bình thường. Điều trị chính?
+?P3 TH
+Trẻ nam, 7 tuổi, nhập viện vì tiểu màu nước rửa thịt.
+Bệnh sử: Phù mặt, tiểu ít 2 ngày.
+Tiền sử: Chốc lở ở chân 4 tuần trước.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 138/92 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Phù mặt, tim phổi bình thường.
+Xét nghiệm cận lâm sàng:
+Nước tiểu: hồng cầu dày đặc, đạm 2+.
+C3 28 mg/dL (thấp); C4 bình thường.
+? Điều trị chính phù hợp nhất là gì?
 + Hạn chế muối nước, furosemide :: Quá tải dịch là gốc của phù và huyết áp cao.
 - Prednisone 2 mg/kg/ngày 4 tuần :: Không có lợi thường quy.
 - Enalapril liều cao ngay lúc này :: Nguy cơ tăng kali, giảm lọc cầu thận.
 - Truyền albumin 20% mỗi ngày :: Làm quá tải nặng hơn.
 ! Phù, huyết áp cao: rút nước, bớt muối.
-?P4
-Bé 9 tuổi nhức đầu, nhìn mờ rồi co giật toàn thân, HA 182/118. Mẹ kể tiểu đỏ 3 ngày, đau họng 10 ngày trước. Đã cắt cơn giật. Bước tiếp theo?
+?P4 TH
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì nhức đầu, nhìn mờ rồi co giật toàn thân.
+Bệnh sử: Tiểu đỏ 3 ngày. Đã cắt cơn giật.
+Tiền sử: Đau họng 10 ngày trước.
+Khám: Lơ mơ, mạch 98 lần/phút, huyết áp 182/118 mmHg, nhiệt độ 36,9 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Phù mặt, không dấu thần kinh khu trú.
+? Bước tiếp theo phù hợp nhất là gì?
 + Nicardipine tĩnh mạch, hạ tối đa 25% trong 8 giờ đầu :: Bệnh não do tăng huyết áp.
 - Hạ về 110/70 ngay trong 15 phút bằng nifedipine nhỏ lưỡi :: Tụt quá nhanh gây thiếu máu não.
 - Chọc dò tủy sống ngay, chưa cần quan tâm đến huyết áp :: Nguy hiểm khi huyết áp rất cao.
 - Phenobarbital uống mỗi ngày và cho về tái khám sau 1 tuần :: Không chữa nguyên nhân.
 ! Co giật và tiểu đỏ: hạ áp từ từ.
-?P5
-Bé 8 tuổi được chẩn đoán viêm cầu thận hậu nhiễm. Sau 12 tuần: C3 vẫn 35 mg/dL, đạm niệu 2+, creatinine 1,1 mg/dL. Bước đúng?
+?P5 CL
+Trẻ gái, 8 tuổi, tái khám 12 tuần sau chẩn đoán viêm cầu thận hậu nhiễm.
+Bệnh sử: Hết phù, còn mệt.
+Tiền sử: Viêm họng trước đợt bệnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 112/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Không phù.
+Xét nghiệm cận lâm sàng:
+C3 35 mg/dL; creatinine 1,1 mg/dL.
+Đạm niệu 2+, còn hồng cầu.
+? Bước tiếp theo phù hợp nhất là gì?
 + Sinh thiết thận, tìm lupus và bệnh cầu thận C3 :: C3 phải về bình thường trong 6–8 tuần.
 - Trấn an vì tiểu máu vi thể có thể kéo dài một năm :: Vấn đề là C3 thấp kéo dài.
 - Tiêm benzathine penicillin mỗi tháng trong 5 năm :: Dự phòng dành cho thấp tim.
 - Đo lại C3 sau sáu tháng rồi mới quyết định tiếp :: Trì hoãn chẩn đoán bệnh tiến triển.
 ! C3 quá hẹn 8 tuần: sinh thiết.
-?P4
-Bé 10 tuổi viêm họng từ hôm qua, sáng nay tiểu đỏ như nước trà, không phù, HA bình thường, C3 bình thường. Năm ngoái cũng có một lần tương tự. Chẩn đoán nhiều khả năng?
+?P4 CD
+Trẻ nam, 10 tuổi, đến khám vì sáng nay tiểu đỏ như nước trà.
+Bệnh sử: Viêm họng từ hôm qua.
+Tiền sử: Năm ngoái cũng có một lần tương tự.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 37,6 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Không phù, họng đỏ.
+Xét nghiệm cận lâm sàng:
+Nước tiểu: nhiều hồng cầu, đạm vết.
+C3 bình thường; creatinine bình thường.
+? Chẩn đoán phù hợp nhất là gì?
 + Bệnh thận IgA :: Xảy ra cùng lúc viêm họng, tái phát, C3 bình thường.
 - Viêm cầu thận hậu liên cầu :: Cần 1–2 tuần, C3 giảm.
 - Hội chứng thận hư vô căn :: Phù nhiều, không tiểu đỏ.
 - Nhiễm trùng tiểu dưới :: Tiểu gắt, bạch cầu niệu.
 ! 1–3 ngày là IgA, 1–2 tuần là liên cầu.
-?P5
-Bé 6 tuổi viêm cầu thận cấp, tiểu 0,2 mL/kg/giờ, HA 150/100, thở 48, ran ẩm hai phổi, gan to, SpO₂ 88%, kali 6,9 có T cao nhọn. Furosemide 2 lần không đáp ứng. Bước quyết định?
+?P5 CT
+Trẻ nam, 6 tuổi, nằm viện vì viêm cầu thận cấp, khó thở tăng.
+Bệnh sử: Tiểu 0,2 mL/kg/giờ. Furosemide 2 lần không đáp ứng.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 128 lần/phút, huyết áp 150/100 mmHg, nhiệt độ 36,9 độ C, nhịp thở 48 lần/phút, SpO2 88% (khí trời). Ran ẩm hai phổi, gan to.
+Xét nghiệm cận lâm sàng:
+K 6,9 mmol/L.
+ECG: T cao nhọn.
+? Bước quyết định phù hợp nhất là gì?
 + Calci gluconate, hạ kali tạm và lọc máu cấp :: Quá tải và tăng kali kháng trị.
 - Digoxin tấn công vì đang có phù phổi cấp :: Tim co bóp tốt, vấn đề là ứ dịch.
 - Truyền NaCl 0,9% 20 mL/kg để tăng nước tiểu :: Phù phổi nặng hơn.
 - Prednisone uống và theo dõi thêm hai ngày :: Trẻ có thể ngưng tim vì kali.
 ! Kali cao, phổi ngập, không tiểu: lọc.
-?E3.3T
-Sau nhiễm trùng da do liên cầu, kháng thể nào có giá trị hơn ASO?
+?E3.3 CL
+Trẻ nam, 8 tuổi, nhập viện vì phù và tiểu đỏ, bác sĩ cần bằng chứng nhiễm liên cầu.
+Bệnh sử: Phù mặt 3 ngày, tiểu ít.
+Tiền sử: Chốc ở hai cẳng chân 4 tuần trước, còn sẹo thâm. Không đau họng.
+Khám: Tỉnh, mạch 90 lần/phút, huyết áp 132/86 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Phù mặt.
+Xét nghiệm cận lâm sàng:
+C3 thấp; ASO bình thường.
+? Kháng thể phù hợp nhất cần thử thêm là gì?
 + Anti-DNase B :: ASO thường không tăng sau nhiễm trùng da.
 - Anti-CCP :: Dùng cho viêm khớp dạng thấp.
 - Anti-dsDNA :: Dùng cho lupus.
 - p-ANCA :: Dùng cho viêm mạch.
 ! Da thì hỏi DNase B.
-?E4.4
-Bé 7 tuổi khỏi viêm cầu thận hậu nhiễm 10 tháng, HA và C3 bình thường, không tiểu đạm, còn 15 hồng cầu/quang trường. Tư vấn?
+?E4.4 PH
+Trẻ gái, 7 tuổi, tái khám 10 tháng sau viêm cầu thận hậu nhiễm, mẹ lo vì nước tiểu còn máu.
+Bệnh sử: Khỏe, đi học bình thường.
+Tiền sử: Không ai trong nhà bệnh thận hay điếc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Không phù.
+Xét nghiệm cận lâm sàng:
+Nước tiểu: 15 hồng cầu/quang trường, không đạm.
+C3 bình thường.
+? Tư vấn phù hợp nhất là gì?
 + Theo dõi định kỳ, thường tự hết trong 1–2 năm :: Tiểu máu vi thể kéo dài là thường gặp.
 - Sinh thiết thận ngay vì chưa hết tiểu máu vi thể :: Không cần khi các chỉ số khác tốt.
 - Prednisone thêm ba tháng cho sạch nước tiểu hẳn :: Không có lợi.
 - Kiêng muối tuyệt đối và nghỉ học đến khi hết máu :: Quá mức.
 ! Hồng cầu vi thể đi sau cùng.
-?E5.4
-Vì sao cho penicillin ở trẻ viêm cầu thận hậu liên cầu còn cấy họng dương tính?
+?E5.4 PB
+Trẻ nam, 9 tuổi, nhập viện vì viêm cầu thận hậu liên cầu, mẹ hỏi sao hết đau họng rồi mà còn dùng penicillin.
+Bệnh sử: Đau họng đã hết 10 ngày. Trong nhà có hai em nhỏ.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, mạch 88 lần/phút, huyết áp 128/82 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Phù mặt nhẹ, họng không đỏ.
+Xét nghiệm cận lâm sàng:
+Cấy họng còn liên cầu nhóm A.
+? Lý do dùng penicillin phù hợp nhất là gì?
 + Diệt mầm, tránh lây cho người khác :: Không rút ngắn viêm thận đang có.
 - Làm C3 về bình thường nhanh hơn :: C3 về theo diễn tiến tự nhiên.
 - Hạ huyết áp và giảm phù trong 24 giờ :: Phải dùng lợi tiểu, hạ áp.
 - Phòng tái phát nên phải dùng 5 năm :: Bệnh này hiếm tái phát.
 ! Penicillin cho cộng đồng, furosemide cho bệnh nhân.
-?E6.5
-Bé gái 12 tuổi tiểu đỏ, phù, HA 140/90, C3 thấp và C4 cũng rất thấp, Hb 8,1, tiểu cầu 88.000, rụng tóc. ASO tăng nhẹ. Kết luận hợp lý nhất?
+?E6.5 CD 113
+Trẻ gái, 12 tuổi, nhập viện vì tiểu đỏ và phù.
+Bệnh sử: Rụng tóc, mệt 2 tháng nay.
+Tiền sử: Đau họng tháng trước.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 140/90 mmHg, nhiệt độ 37,7 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Phù hai chân, niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Hb 8,1 g/dL; tiểu cầu 88.000/mm3.
+C3 thấp, C4 rất thấp; ASO tăng nhẹ.
+? Kết luận phù hợp nhất là gì?
 + Nghĩ viêm thận lupus, làm ANA, anti-dsDNA, sinh thiết :: C4 thấp và giảm tế bào máu không hợp hậu nhiễm.
 - Viêm cầu thận hậu nhiễm vì ASO tăng, chờ tám tuần :: ASO tăng ở nhiều trẻ khỏe.
 - Bệnh thận IgA vì có tiểu đỏ và đang tuổi thiếu niên :: IgA có bổ thể bình thường.
@@ -271,64 +385,118 @@ Bé gái 12 tuổi tiểu đỏ, phù, HA 140/90, C3 thấp và C4 cũng rất t
 - Chữa **táo bón** để bớt tái phát.
 !! Bẫy thi: vi trùng niệu **không triệu chứng** ở bé gái đi học thì **không điều trị**.
 == Q
-?P3
-Bé gái 9 tháng sốt 39,2 °C 2 ngày, không ho, không tiêu chảy, khám bình thường. Nước tiểu túi dán: bạch cầu 3+, nitrit dương. Bước tiếp?
+?P3 CL
+Trẻ gái, 9 tháng tuổi, đến khám vì sốt 2 ngày.
+Bệnh sử: Không ho, không tiêu chảy, bú kém hơn.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 39,2 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Khám không thấy ổ nhiễm trùng.
+Xét nghiệm cận lâm sàng:
+Nước tiểu lấy bằng túi dán: bạch cầu 3+, nitrit dương tính.
+? Bước tiếp theo phù hợp nhất là gì?
 + Lấy nước tiểu bằng ống thông để cấy, rồi kháng sinh :: Túi dán dương phải xác nhận bằng mẫu đáng tin.
 - Cấy luôn nước tiểu trong túi, chờ kết quả mới xử trí :: Ngoại nhiễm hơn 60%.
 - Hạ sốt và chờ thêm 3 ngày vì bé vẫn còn chơi được :: Trễ kháng sinh tăng sẹo thận.
 - Chụp bàng quang ngược dòng trước, chưa cần cấy nước tiểu :: Sai thứ tự.
 ! Túi dương: thông tiểu rồi mới tin.
-?P4
-Bé trai 5 tuần tuổi sốt 38,6 °C, bú kém, vàng da. Nước tiểu qua ống thông: bạch cầu dày đặc. Nơi và cách điều trị?
+?P4 PH
+Trẻ nam, 5 tuần tuổi, nhập khoa Cấp cứu vì sốt và bú kém.
+Bệnh sử: Vàng da trở lại 2 ngày nay.
+Tiền sử: Sinh đủ tháng.
+Khám: Lừ đừ, mạch 172 lần/phút, huyết áp 76/42 mmHg, nhiệt độ 38,6 độ C, nhịp thở 50 lần/phút, SpO2 97% (khí trời). Vàng da tới ngực, thóp phẳng.
+Xét nghiệm cận lâm sàng:
+Nước tiểu qua ống thông: bạch cầu dày đặc.
+? Nơi và cách điều trị phù hợp nhất là gì?
 + Nhập viện, cấy máu và dịch não tủy, kháng sinh tĩnh mạch :: Dưới 3 tháng dễ nhiễm khuẩn huyết.
 - Cefixime uống tại nhà 10 ngày và tái khám sau 1 tuần :: Quá nhỏ để điều trị ngoại trú.
 - Uống nhiều nước, chờ cấy nước tiểu về rồi mới dùng thuốc :: Nguy hiểm.
 - Nitrofurantoin uống liều dự phòng mỗi tối trong một tháng :: Chống chỉ định ở trẻ nhỏ, không đủ mô.
 ! Dưới 3 tháng: nằm viện.
-?P5
-Bé trai 3 tháng nhiễm trùng tiểu do Pseudomonas, dòng tiểu yếu nhỏ giọt, sờ được bàng quang. Siêu âm: thận ứ nước hai bên, thành bàng quang dày. Bước cần nhất?
+?P5 CT
+Trẻ nam, 3 tháng tuổi, nhập viện vì nhiễm trùng tiểu do Pseudomonas.
+Bệnh sử: Sốt, dòng tiểu yếu, nhỏ giọt.
+Tiền sử: Mẹ được báo thận con giãn khi siêu âm thai.
+Khám: Tỉnh, mạch 150 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 38,7 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Sờ được bàng quang.
+Xét nghiệm cận lâm sàng:
+Creatinine 0,9 mg/dL.
+Siêu âm: thận ứ nước hai bên, thành bàng quang dày.
+? Bước cần nhất, phù hợp nhất là gì?
 + Đặt thông tiểu, chụp bàng quang tìm van niệu đạo sau :: Tắc dưới bàng quang ở bé trai.
 - Kháng sinh uống 5 ngày, siêu âm lại sau 1 năm :: Tắc nghẽn làm hỏng thận từng ngày.
 - Cắt thận ứ nước nhiều hơn để tránh nhiễm trùng :: Chưa giải quyết chỗ tắc.
 - Tập đi tiểu theo giờ và cho uống nhiều nước hơn :: Trẻ 3 tháng, đang tắc.
 ! Bé trai tiểu nhỏ giọt: van niệu đạo sau.
-?P4
-Bé 15 tháng nhiễm trùng tiểu có sốt lần đầu do E. coli, đáp ứng tốt với cefixime sau 48 giờ. Hình ảnh nên làm?
+?P4 CL
+Trẻ gái, 15 tháng tuổi, tái khám sau nhiễm trùng tiểu có sốt lần đầu.
+Bệnh sử: Do E. coli, đáp ứng tốt với cefixime sau 48 giờ.
+Tiền sử: Siêu âm thai bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 116 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Bụng mềm, không sờ thận.
+? Hình ảnh nên làm phù hợp nhất là gì?
 + Siêu âm hệ niệu :: Đủ cho lần đầu, đáp ứng tốt.
 - CT bụng có cản quang :: Nhiễm tia không cần thiết.
 - Chụp bàng quang lúc tiểu ngay :: Chỉ khi siêu âm bất thường hoặc tái phát.
 - Xạ hình DMSA trong tuần này :: Làm sau khoảng 6 tháng nếu cần tìm sẹo.
 ! Lần đầu: siêu âm trước.
-?P5
-Bé gái 6 tuổi viêm bàng quang lần thứ 4 trong năm, siêu âm và chụp bàng quang bình thường. Bé nhịn tiểu ở trường, đi cầu phân cứng 5 ngày/lần, hay són phân. Biện pháp hiệu quả nhất?
+?P5 PB
+Trẻ gái, 6 tuổi, đến khám vì viêm bàng quang lần thứ 4 trong năm.
+Bệnh sử: Nhịn tiểu ở trường, đi cầu phân cứng 5 ngày/lần, hay són phân.
+Tiền sử: Không sốt trong các đợt.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Sờ khối phân hố chậu trái, cột sống bình thường.
+Xét nghiệm cận lâm sàng:
+Siêu âm và chụp bàng quang bình thường.
+? Biện pháp phù hợp nhất, hiệu quả nhất là gì?
 + Điều trị táo bón và tập đi tiểu đúng giờ :: Rối loạn ruột – bàng quang là gốc của tái phát.
 - Ceftriaxone tiêm mỗi tháng trong một năm :: Kháng thuốc, không chữa gốc.
 - Mổ cắm lại niệu quản cả hai bên thận :: Không có trào ngược.
 - Cắt amiđan để bớt ổ nhiễm trùng trong người :: Không liên quan.
 ! Ruột thông thì bàng quang yên.
-?E1.3T
-Vi trùng gây nhiễm trùng tiểu thường gặp nhất ở trẻ em?
+?E1.3 CD
+Trẻ gái, 18 tháng tuổi, nhập viện vì sốt 3 ngày, bác sĩ chọn kháng sinh trong khi chờ kết quả cấy nước tiểu.
+Bệnh sử: Ói 2 lần, tiểu khóc.
+Tiền sử: Hệ niệu bình thường trên siêu âm thai, chưa từng nằm viện.
+Khám: Mệt, mạch 138 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 39,4 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Không ổ nhiễm trùng nào khác.
+Xét nghiệm cận lâm sàng:
+Nước tiểu qua ống thông: bạch cầu 3+, nitrit dương tính.
+? Vi trùng phù hợp nhất là gì?
 + Escherichia coli :: Chiếm 80–90% lần đầu.
 - Pseudomonas aeruginosa :: Gặp khi có dị tật, thủ thuật.
 - Staphylococcus aureus :: Hiếm, nghĩ từ đường máu.
 - Candida albicans :: Trẻ đặt ống lâu, suy giảm miễn dịch.
 ! E. coli.
-?E2.4
-Bé 2 tuổi lấy nước tiểu bằng ống thông: 80.000 khúm E. coli/mL, bạch cầu 40/quang trường, sốt 39 °C. Diễn giải?
+?E2.4 CL
+Trẻ gái, 2 tuổi, nhập viện vì sốt 2 ngày.
+Bệnh sử: Tiểu lắt nhắt, đau bụng.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 134 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 39 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Ấn tức hạ vị.
+Xét nghiệm cận lâm sàng:
+Nước tiểu qua ống thông: bạch cầu 40/quang trường; cấy 80.000 khúm E. coli/mL.
+? Cách diễn giải phù hợp nhất là gì?
 + Đủ tiêu chuẩn nhiễm trùng tiểu, điều trị :: ≥ 50.000 kèm mủ niệu.
 - Ngoại nhiễm vì chưa tới 100.000 khúm/mL :: Ngưỡng 100.000 là cho mẫu giữa dòng.
 - Cần chọc trên xương mu để xác nhận lại :: Không cần thêm.
 - Vi trùng niệu không triệu chứng, để yên :: Có sốt và mủ niệu.
 ! Ống thông: 50.000.
-?E3.4
-Bé gái 9 tuổi khám sức khỏe, nước tiểu giữa dòng mọc 10⁵ E. coli, không triệu chứng, không bạch cầu niệu, siêu âm bình thường. Xử trí?
+?E3.4 PH
+Trẻ gái, 9 tuổi, khám sức khỏe đầu năm học, có kết quả cấy nước tiểu bất thường.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Khỏe mạnh, chưa từng nhiễm trùng tiểu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Khám bình thường.
+Xét nghiệm cận lâm sàng:
+Nước tiểu giữa dòng: 10⁵ E. coli/mL, không bạch cầu.
+Siêu âm bình thường.
+? Xử trí phù hợp nhất là gì?
 + Không dùng kháng sinh :: Vi trùng niệu không triệu chứng, điều trị chỉ tạo kháng thuốc.
 - Cefixime uống trong 10 ngày :: Không có lợi.
 - Nitrofurantoin dự phòng 6 tháng :: Không có chỉ định.
 - Nhập viện dùng gentamicin tĩnh mạch :: Quá mức.
 ! Không triệu chứng: để yên.
-?E4.5
-Bé 4 tuổi trào ngược độ IV bên trái, 3 đợt viêm đài bể thận dù uống dự phòng đều, DMSA có thêm sẹo mới. Bước hợp lý?
+?E4.5 PH
+Trẻ gái, 4 tuổi, nhập viện vì viêm đài bể thận lần thứ 3 dù uống dự phòng đều.
+Bệnh sử: Sốt, đau hông trái.
+Tiền sử: Trào ngược bàng quang – niệu quản độ IV bên trái.
+Khám: Mệt, mạch 126 lần/phút, huyết áp 96/60 mmHg, nhiệt độ 38,9 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Ấn đau hông trái.
+Xét nghiệm cận lâm sàng:
+DMSA: thêm sẹo mới ở thận trái, thận trái đóng góp 40%.
+? Bước tiếp theo phù hợp nhất là gì?
 + Hội chẩn ngoại niệu để can thiệp chống trào ngược :: Thất bại dự phòng, có sẹo mới.
 - Tiếp tục dự phòng liều cũ cho đến 18 tuổi rồi tính :: Thận tiếp tục hư.
 - Ngưng dự phòng vì trào ngược nào rồi cũng tự hết :: Độ cao ít tự hết, đang hại thận.
@@ -381,57 +549,110 @@ Bé 4 tuổi trào ngược độ IV bên trái, 3 đợt viêm đài bể thậ
 - Tránh aminoglycoside, NSAID, cản quang.
 !! Bẫy thi: calci gluconate **không hạ kali**, chỉ bảo vệ tim.
 == Q
-?P3
-Bé 2 tuổi tiêu chảy 3 ngày, mắt trũng, tiểu 0,3 mL/kg/giờ, creatinine 1,2 mg/dL (nền 0,3). Natri niệu 8 mEq/L, FENa 0,4%. Xử trí ban đầu?
+?P3 TH
+Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì tiêu chảy 3 ngày và tiểu ít.
+Bệnh sử: Tiểu 0,3 mL/kg/giờ, uống kém.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 148 lần/phút, huyết áp 84/50 mmHg, nhiệt độ 37,4 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Mắt trũng, da nhăn chậm mất.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,2 mg/dL (nền 0,3).
+Natri niệu 8 mEq/L; FENa 0,4%.
+? Xử trí ban đầu phù hợp nhất là gì?
 + Bù dịch tĩnh mạch :: Tổn thương thận cấp trước thận.
 - Furosemide tĩnh mạch :: Mất nước nặng thêm.
 - Lọc máu khẩn cấp :: Chưa có chỉ định, sẽ hồi phục khi bù.
 - Dopamine liều thấp "cho thận" :: Không có lợi.
 ! FENa dưới 1: cho nước.
-?P4
-Bé 3 tuổi tiêu máu 6 ngày trước đã bớt, nay xanh, tiểu ít, phù nhẹ. Hb 6,9, tiểu cầu 41.000, phết máu nhiều mảnh vỡ hồng cầu, creatinine 3,4, Coombs âm. Hướng xử trí đúng?
+?P4 PH
+Trẻ nam, 3 tuổi, nhập viện vì xanh xao, tiểu ít.
+Bệnh sử: Tiêu máu 6 ngày trước, nay đã bớt.
+Tiền sử: Ăn thịt bò tái tuần trước.
+Khám: Mệt, mạch 134 lần/phút, huyết áp 108/70 mmHg, nhiệt độ 37,2 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Niêm nhạt, phù nhẹ.
+Xét nghiệm cận lâm sàng:
+Hb 6,9 g/dL; tiểu cầu 41.000/mm3; creatinine 3,4 mg/dL; Coombs âm tính.
+Phết máu: nhiều mảnh vỡ hồng cầu.
+? Hướng xử trí phù hợp nhất là gì?
 + Hỗ trợ: dịch cẩn thận, truyền hồng cầu, lọc khi cần :: HUS sau Shiga, tránh kháng sinh.
 - Kháng sinh phổ rộng và loperamide để cầm tiêu chảy :: Có thể làm nặng HUS.
 - Truyền tiểu cầu dự phòng cho đến khi trên 150.000 :: Có thể tăng huyết khối vi mạch.
 - Prednisone liều cao vì nghĩ tán huyết tự miễn dịch :: Coombs âm, có mảnh vỡ.
 ! Tiêu máu rồi xanh, ít tiểu: HUS.
-?P5
-Bé 8 tuổi vô niệu 20 giờ, kali 7,4, ECG QRS rộng. Chuỗi xử trí đúng nhất?
+?P5 CT
+Trẻ nam, 8 tuổi, nằm viện vì vô niệu 20 giờ.
+Bệnh sử: Yếu hai chân từ sáng.
+Tiền sử: Viêm cầu thận tiến triển nhanh.
+Khám: Mệt, mạch 62 lần/phút, huyết áp 134/86 mmHg, nhiệt độ 36,8 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Phù mặt, sức cơ chân 3/5.
+Xét nghiệm cận lâm sàng:
+K 7,4 mmol/L.
+ECG: QRS rộng.
+? Chuỗi xử trí phù hợp nhất là gì?
 + Calci gluconate, rồi insulin – glucose, chuẩn bị lọc :: Ổn định màng tim trước, đẩy kali vào tế bào, rồi thải.
 - Nhựa trao đổi ion đường uống và đợi 6 giờ xem sao :: Quá chậm khi QRS đã rộng.
 - Furosemide 5 mg/kg rồi đo lại kali vào sáng mai :: Vô niệu nên không đáp ứng.
 - Bicarbonate truyền chung một đường với calci gluconate :: Kết tủa.
 ! QRS rộng: calci ngay.
-?P4
-Bé trai 10 ngày tuổi, creatinine tăng lên 2,6 mg/dL, bụng chướng, tã khô. Xét nghiệm hình ảnh đầu tiên?
+?P4 CL
+Trẻ nam, 10 ngày tuổi, nhập viện vì tã khô và bụng chướng.
+Bệnh sử: Bú kém 2 ngày.
+Tiền sử: Mẹ thiểu ối 3 tháng cuối.
+Khám: Lừ đừ, mạch 156 lần/phút, huyết áp 78/48 mmHg, nhiệt độ 36,6 độ C, nhịp thở 48 lần/phút, SpO2 97% (khí trời). Bụng chướng, sờ khối vùng hạ vị.
+Xét nghiệm cận lâm sàng:
+Creatinine 2,6 mg/dL.
+? Xét nghiệm hình ảnh đầu tiên phù hợp nhất là gì?
 + Siêu âm thận và bàng quang :: Loại tắc nghẽn như van niệu đạo sau.
 - CT bụng có thuốc cản quang :: Thuốc hại thận, nhiễm tia.
 - Sinh thiết thận cấp cứu :: Chưa cần, chưa loại tắc.
 - Chụp mạch máu thận xuyên da :: Xâm lấn, không phải bước đầu.
 ! Không tiểu: siêu âm tìm chỗ tắc.
-?P5
-Bé 11 tuổi nhiễm khuẩn huyết, sau bù dịch đủ vẫn tiểu ít. FENa 4%, trụ hạt nâu, đã dương dịch 14%, phù phổi, SpO₂ 86% với FiO₂ 0,6. Chỉ định điều trị nào rõ nhất?
+?P5 CT
+Trẻ nam, 11 tuổi, nằm khoa Hồi sức vì nhiễm khuẩn huyết, tiểu ít sau khi bù dịch đủ.
+Bệnh sử: Khó thở tăng, đã dương dịch 14%. Furosemide không đáp ứng.
+Tiền sử: Khỏe mạnh.
+Khám: An thần, mạch 128 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 37,8 độ C, nhịp thở 30 lần/phút, SpO2 86% (đang thở máy), FiO₂ 0,6. Phù, ran ẩm hai phổi.
+Xét nghiệm cận lâm sàng:
+FENa 4%.
+Nước tiểu: trụ hạt nâu.
+? Chỉ định điều trị phù hợp nhất là gì?
 + Lọc máu vì quá tải dịch kháng trị :: Chữ O trong AEIOU.
 - Bù thêm 40 mL/kg dịch tinh thể :: Đã đủ dịch, phù phổi.
 - Mannitol để kích thích nước tiểu :: Hoại tử ống thận, tăng thể tích.
 - Truyền albumin và chờ thận hồi phục :: Trẻ đang thiếu oxy.
 ! Phổi ngập, thận im: lọc.
-?E5.3T
-Chỉ số nào gợi ý tổn thương thận cấp trước thận ở trẻ lớn chưa dùng lợi tiểu?
+?E5.3 CL
+Trẻ nam, 9 tuổi, nhập viện vì creatinine tăng sau 3 ngày ói và tiêu chảy, chưa dùng thuốc lợi tiểu, bác sĩ gửi điện giải nước tiểu.
+Bệnh sử: Tiểu ít, sậm màu.
+Tiền sử: Khỏe mạnh, creatinine tháng trước 0,5 mg/dL.
+Khám: Mệt, mạch 124 lần/phút, huyết áp 90/56 mmHg, nhiệt độ 37 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Môi khô, mắt trũng.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,3 mg/dL.
+Siêu âm: hai thận bình thường, không ứ nước.
+? Chỉ số phù hợp nhất gợi ý tổn thương thận cấp trước thận là gì?
 + FENa dưới 1% :: Ống thận còn giữ natri tốt.
 - FENa trên 2% :: Hoại tử ống thận.
 - Trụ hạt nâu bùn :: Hoại tử ống thận.
 - Natri niệu 60 mEq/L :: Ống thận mất khả năng giữ natri.
 ! Còn giữ muối là còn tốt.
-?E6.4
-Bé 6 tuổi suy tim đang dùng furosemide, creatinine tăng. Muốn phân biệt trước thận hay tại thận, chỉ số nào ít bị lợi tiểu làm sai?
+?E6.4 CL
+Trẻ nam, 6 tuổi, nằm viện vì suy tim, creatinine tăng, bác sĩ muốn phân biệt trước thận hay tại thận.
+Bệnh sử: Tiểu nhiều nhờ thuốc, mệt.
+Tiền sử: Bệnh cơ tim giãn, đang dùng furosemide mỗi ngày.
+Khám: Mệt, mạch 122 lần/phút, huyết áp 86/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 95% (khí trời). Gan 3 cm, chi mát.
+Xét nghiệm cận lâm sàng:
+Creatinine từ 0,5 lên 1,2 mg/dL.
+? Chỉ số ít bị lợi tiểu làm sai, phù hợp nhất là gì?
 + Phân suất thải urê :: Dưới 35% gợi ý trước thận.
 - Phân suất thải natri :: Lợi tiểu làm tăng natri niệu.
 - Nồng độ natri niệu :: Cũng bị ảnh hưởng.
 - Thể tích nước tiểu 24 giờ :: Tăng do lợi tiểu.
 ! Có lợi tiểu thì hỏi urê.
-?E1.5
-Bé 5 tuổi vô niệu do hoại tử ống thận, không phù, không mất thêm qua tiêu hóa, 20 kg, 0,8 m². Lượng dịch mỗi ngày hợp lý?
+?E1.5 TH
+Trẻ nam, 5 tuổi, nằm viện vì vô niệu do hoại tử ống thận.
+Bệnh sử: Không ói, không tiêu chảy, không sốt.
+Tiền sử: Sốc mất nước tuần trước, đã qua.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Cân nặng 20 kg, diện tích da 0,8 m². Không phù.
+Xét nghiệm cận lâm sàng:
+Creatinine 4,1 mg/dL; K 5,1 mmol/L.
+? Lượng dịch mỗi ngày phù hợp nhất là bao nhiêu?
 + Khoảng 300 mL cộng lượng nước tiểu :: Chỉ bù mất không nhận biết 300–400 mL/m².
 - Khoảng 1.500 mL như trẻ khỏe mạnh :: Sẽ quá tải.
 - Khoảng 3.000 mL để rửa ống thận :: Phù phổi.
@@ -484,57 +705,107 @@ Bé 5 tuổi vô niệu do hoại tử ống thận, không phù, không mất t
 - **Ghép thận** là điều trị tốt nhất.
 !! Bẫy thi: tiểu **nhiều** không loại trừ suy thận mạn; bệnh ống thận, dị tật thường tiểu nhiều.
 == Q
-?P3
-Bé 8 tuổi cao 110 cm, creatinine 1,8 mg/dL ổn định 5 tháng. Dùng công thức Schwartz, bé ở độ mấy?
+?P3 CD
+Trẻ nam, 8 tuổi, tái khám vì creatinine cao ổn định 5 tháng.
+Bệnh sử: Mệt nhẹ, tiểu đêm 2 lần.
+Tiền sử: Thận nhỏ bẩm sinh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Cao 110 cm, niêm hơi nhạt.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,8 mg/dL.
+? Dùng công thức Schwartz, mức độ bệnh thận mạn phù hợp nhất là gì?
 + Độ 4 :: 0,413 × 110 ÷ 1,8 ≈ 25.
 - Độ 2 :: Phải từ 60 đến 89.
 - Độ 3a :: Phải từ 45 đến 59.
 - Độ 5 :: Phải dưới 15.
 ! Nhân 0,413 với chiều cao rồi chia creatinine.
-?P4
-Bé trai 7 tuổi lùn, xanh, uống nhiều, tiểu dầm lại 1 năm nay, chân cong. HA bình thường, creatinine 2,9, siêu âm hai thận nhỏ. Vì sao bé vẫn tiểu nhiều?
+?P4 CS
+Trẻ nam, 7 tuổi, đến khám vì lùn, xanh, tiểu dầm lại 1 năm nay.
+Bệnh sử: Uống nhiều, tiểu nhiều. Mẹ thắc mắc suy thận mà sao vẫn tiểu nhiều.
+Tiền sử: Không theo dõi sức khỏe.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Lùn, niêm nhạt, chân cong.
+Xét nghiệm cận lâm sàng:
+Creatinine 2,9 mg/dL; đường huyết 92 mg/dL.
+Siêu âm: hai thận nhỏ.
+? Lời giải thích phù hợp nhất là gì?
 + Thận mất khả năng cô đặc nước tiểu :: Bệnh ống thận, dị tật bẩm sinh hay mất muối, nước.
 - Do bé uống nhiều vì thói quen xấu :: Uống nhiều là hậu quả.
 - Do tiểu đường type 1 mới khởi phát :: Không có tăng đường huyết, hai thận nhỏ.
 - Vì chức năng cầu thận còn bình thường :: Creatinine 2,9 đã rất cao.
 ! Tiểu nhiều vẫn có thể suy thận.
-?P5
-Bé 10 tuổi bệnh thận mạn độ 4: calci 7,9, phospho 7,6, PTH 620, 25-OH vitamin D 14, đau xương. Kế hoạch hợp lý nhất?
+?P5 TH
+Trẻ gái, 10 tuổi, tái khám vì đau xương.
+Bệnh sử: Đau hai chân khi đi, uống nhiều sữa.
+Tiền sử: Bệnh thận mạn độ 4.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Lùn, ấn đau xương chày.
+Xét nghiệm cận lâm sàng:
+Calci 7,9 mg/dL; phospho 7,6 mg/dL; PTH 620 pg/mL; 25-OH vitamin D 14 ng/mL.
+? Kế hoạch phù hợp nhất là gì?
 + Giảm phospho ăn vào, thuốc gắn phospho, bù vitamin D :: Sửa phospho và vitamin D để hạ PTH.
 - Calcitriol liều cao ngay khi phospho còn 7,6 mg/dL :: Tăng calci – phospho, vôi hóa mạch.
 - Cắt tuyến cận giáp trong tuần này trước mọi biện pháp :: Chưa điều trị nội khoa.
 - Uống nhiều sữa để có thêm calci nuôi xương cho bé :: Sữa giàu phospho.
 ! Hạ phospho trước.
-?P4
-Bé 12 tuổi bệnh thận mạn độ 4, Hb 8,4, ferritin 18, TSAT 9%. Bác sĩ muốn tiêm erythropoietin. Bước đúng trước tiên?
+?P4 TH
+Trẻ nam, 12 tuổi, tái khám vì mệt, bác sĩ muốn tiêm erythropoietin.
+Bệnh sử: Mau mệt khi chơi thể thao.
+Tiền sử: Bệnh thận mạn độ 4.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Hb 8,4 g/dL; ferritin 18 ng/mL; TSAT 9%.
+? Bước trước tiên phù hợp nhất là gì?
 + Bù sắt đủ :: Thiếu sắt làm erythropoietin không hiệu quả.
 - Truyền máu mỗi tháng :: Gây mẫn cảm, khó ghép thận.
 - Tăng gấp ba liều erythropoietin :: Tăng huyết áp, huyết khối.
 - Vitamin B12 tiêm hằng ngày :: Không phải nguyên nhân.
 ! Có sắt thì "phân bón" EPO mới ăn.
-?P5
-Bé 5 tuổi eGFR 18, sẽ ghép thận từ mẹ trong khoảng 6 tháng, chưa tiêm nhắc sởi – quai bị – rubella và thủy đậu. Kế hoạch tiêm đúng?
+?P5 PB
+Trẻ nam, 5 tuổi, được khám chuẩn bị ghép thận từ mẹ trong khoảng 6 tháng.
+Bệnh sử: Ổn định, chưa lọc máu.
+Tiền sử: Bệnh thận mạn, chưa tiêm nhắc sởi – quai bị – rubella và thủy đậu. Không dùng thuốc ức chế miễn dịch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 102/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Nhẹ cân.
+Xét nghiệm cận lâm sàng:
+eGFR 18 mL/phút/1,73 m².
+? Kế hoạch tiêm chủng phù hợp nhất là gì?
 + Tiêm vắc-xin sống ngay lúc này, trước khi ghép :: Sau ghép dùng ức chế miễn dịch thì chống chỉ định.
 - Chờ sau ghép một tháng rồi tiêm cùng lúc cho tiện :: Nguy cơ nhiễm virus vắc-xin.
 - Không tiêm vì suy thận là chống chỉ định vắc-xin :: Không đúng.
 - Chỉ tiêm viêm gan B, bỏ hẳn vắc-xin sống suốt đời :: Bỏ lỡ cơ hội bảo vệ.
 ! Vắc-xin sống: đi trước quả thận mới.
-?E2.3T
-Nhóm nguyên nhân gây bệnh thận mạn hàng đầu ở trẻ em?
+?E2.3 CD
+Trẻ nam, 4 tuổi, vừa được phát hiện bệnh thận mạn độ 3 khi khám vì chậm lớn, cha mẹ khỏe, không ai đái tháo đường hay tăng huyết áp.
+Bệnh sử: Tiểu nhiều từ nhỏ, từng sốt không rõ nguyên nhân nhiều lần.
+Tiền sử: Sinh đủ tháng, mẹ thiểu ối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Lùn, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,1 mg/dL.
+Nước tiểu: không hồng cầu, đạm vết.
+? Nhóm nguyên nhân phù hợp nhất cần tìm trước là gì?
 + Dị tật bẩm sinh thận và đường tiểu :: Khác người lớn.
 - Bệnh thận do đái tháo đường type 2 :: Nguyên nhân của người lớn.
 - Tăng huyết áp nguyên phát lâu năm :: Nguyên nhân của người lớn.
 - Dùng thuốc giảm đau nhiều năm liền :: Hiếm ở trẻ.
 ! Trẻ em: do "xây nhà" sai từ đầu.
-?E3.4
-Bé 9 tuổi bệnh thận mạn độ 3, đạm/creatinine niệu 2,4, HA bách phân vị 97. Thuốc làm chậm tiến triển tốt nhất?
+?E3.4 TH
+Trẻ nam, 9 tuổi, tái khám vì bệnh thận mạn độ 3.
+Bệnh sử: Khỏe, không phù.
+Tiền sử: Thận trào ngược hai bên.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 124/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời), huyết áp ở bách phân vị 97.
+Xét nghiệm cận lâm sàng:
+Đạm/creatinine niệu 2,4 mg/mg; K 4,3 mmol/L.
+? Thuốc làm chậm tiến triển phù hợp nhất là gì?
 + Enalapril :: Giảm tiểu đạm và huyết áp; theo dõi kali, creatinine.
 - Hydralazine :: Không giảm tiểu đạm.
 - Clonidine :: Không bảo vệ thận.
 - Nifedipine tác dụng ngắn :: Hạ áp thất thường, không giảm đạm niệu.
 ! Đạm rò: khóa bằng ức chế men chuyển.
-?E4.5
-Bé 4 tuổi suy thận giai đoạn cuối, nhà ở xa bệnh viện 120 km, mẹ khỏe và cùng nhóm máu. Kế hoạch dài hạn tốt nhất cho phát triển của bé?
+?E4.5 PH
+Trẻ gái, 4 tuổi, tái khám vì suy thận giai đoạn cuối, cha mẹ hỏi kế hoạch lâu dài.
+Bệnh sử: Ăn kém, chậm lớn. Nhà ở xa bệnh viện 120 km.
+Tiền sử: Loạn sản thận hai bên. Mẹ khỏe và cùng nhóm máu.
+Khám: Tỉnh, mạch 104 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Nhẹ cân, phù nhẹ.
+Xét nghiệm cận lâm sàng:
+eGFR 9 mL/phút/1,73 m².
+? Kế hoạch dài hạn phù hợp nhất là gì?
 + Ghép thận từ mẹ, thẩm phân phúc mạc tại nhà khi chờ :: Lớn tốt hơn, ít đi lại.
 - Chạy thận ở bệnh viện 3 lần mỗi tuần cho đến 18 tuổi :: Cản trở học tập, tăng trưởng.
 - Ăn kiêng đạm tuyệt đối để trì hoãn mọi điều trị thay thế :: Suy dinh dưỡng nặng.
@@ -593,57 +864,108 @@ Bé 4 tuổi suy thận giai đoạn cuối, nhà ở xa bệnh viện 120 km, m
 - Trẻ em nặng hơn người lớn.
 !! Bẫy thi: **ANA dương một mình** không phải lupus; nhiều trẻ khỏe cũng dương.
 == Q
-?P3
-Bé gái 13 tuổi ban hai má, đau khớp, phù chân, HA 142/94. Đạm niệu 3,2 g/ngày, trụ hồng cầu, C3 và C4 thấp, ANA 1/1.280, anti-dsDNA dương. Bước quyết định phác đồ?
+?P3 CL
+Trẻ gái, 13 tuổi, nhập viện vì ban hai má, đau khớp, phù chân.
+Bệnh sử: Mệt, rụng tóc 2 tháng.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 142/94 mmHg, nhiệt độ 37,6 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Phù hai chân, loét miệng không đau.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 3,2 g/ngày, trụ hồng cầu.
+C3 và C4 thấp; ANA 1/1.280; anti-dsDNA dương tính.
+? Bước quyết định phác đồ phù hợp nhất là gì?
 + Sinh thiết thận :: Phân nhóm mô học quyết định ức chế miễn dịch.
 - Đo lại ANA sau một tháng :: ANA không theo dõi hoạt tính.
 - Chụp CT thận có cản quang :: Không cho biết nhóm mô học, hại thận.
 - Đo ASO và cấy họng :: Không phải hậu liên cầu.
 ! Lupus rò đạm: xem mô thận.
-?P4
-Bé gái 14 tuổi sinh thiết: viêm thận lupus nhóm IV, hoạt tính cao, creatinine 1,4. Phác đồ tấn công chuẩn?
+?P4 TH
+Trẻ gái, 14 tuổi, nằm viện vì viêm thận lupus, vừa có kết quả sinh thiết.
+Bệnh sử: Phù, tiểu bọt 3 tuần.
+Tiền sử: Mới chẩn đoán lupus. Tầm soát lao, viêm gan B âm tính.
+Khám: Tỉnh, mạch 90 lần/phút, huyết áp 138/90 mmHg, nhiệt độ 37,2 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Phù hai chân.
+Xét nghiệm cận lâm sàng:
+Creatinine 1,4 mg/dL.
+Sinh thiết: viêm thận lupus nhóm IV, hoạt tính cao.
+? Phác đồ tấn công phù hợp nhất là gì?
 + Methylprednisolone rồi MMF, kèm hydroxychloroquine :: Chuẩn cho nhóm III/IV.
 - Hydroxychloroquine đơn thuần, xem lại sau sáu tháng :: Không đủ cho nhóm IV.
 - Prednisone liều thấp đơn thuần trong suốt một năm :: Thận sẽ hỏng.
 - Penicillin benzathine và hạn chế muối trong hai tháng :: Điều trị hậu nhiễm.
 ! Nhóm IV: đánh mạnh ngay.
-?P5
-Bé gái 15 tuổi viêm thận lupus đang uống MMF, muốn ngừa thai vì có bạn trai. Kháng phospholipid dương tính cao. Tư vấn đúng?
+?P5 PB
+Trẻ gái, 15 tuổi, tái khám viêm thận lupus, muốn ngừa thai vì có bạn trai.
+Bệnh sử: Đang ổn, kinh đều.
+Tiền sử: Viêm thận lupus, uống MMF và hydroxychloroquine.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Không phù.
+Xét nghiệm cận lâm sàng:
+Kháng phospholipid dương tính cao; β-hCG âm tính.
+? Tư vấn phù hợp nhất là gì?
 + Dụng cụ tử cung hoặc que cấy progestin, MMF gây dị tật :: Tránh estrogen vì nguy cơ huyết khối.
 - Viên phối hợp có estrogen vì hiệu quả ngừa thai cao :: Tăng huyết khối khi kháng phospholipid dương.
 - Không cần ngừa thai vì đang uống MMF thì khó có thai :: Sai và nguy hiểm.
 - Ngưng ngay MMF và không dùng thuốc nào thay thế cả :: Bệnh bùng phát.
 ! MMF: ngừa thai chắc, tránh estrogen khi dễ đông máu.
-?P4
-Bé gái 12 tuổi khỏe, ANA 1/160 phát hiện tình cờ khi khám nổi mề đay. Không triệu chứng nào khác, nước tiểu, công thức máu, C3, C4 bình thường. Xử trí?
+?P4 CD
+Trẻ gái, 12 tuổi, đến khám vì mang theo kết quả ANA dương tính, mẹ sợ con bị lupus.
+Bệnh sử: ANA được thử khi khám nổi mề đay. Không triệu chứng nào khác.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Da, khớp, miệng bình thường.
+Xét nghiệm cận lâm sàng:
+ANA 1/160.
+Công thức máu, nước tiểu, C3, C4 bình thường.
+? Xử trí phù hợp nhất là gì?
 + Giải thích, không chẩn đoán lupus, dặn dấu báo động :: ANA dương thấp gặp ở nhiều trẻ khỏe.
 - Bắt đầu hydroxychloroquine để ngừa lupus về sau :: Không có chỉ định.
 - Sinh thiết thận tìm lupus âm thầm chưa biểu hiện :: Không có tiểu đạm.
 - Prednisone hai tuần rồi thử lại ANA xem có giảm :: Có hại, vô ích.
 ! ANA là vé vào cửa, chưa phải chẩn đoán.
-?P5
-Bé gái 14 tuổi viêm thận lupus, đang prednisone và cyclophosphamide, sốt 39,5 °C, lạnh run, CRP 186 mg/L, C3 và anti-dsDNA không đổi so với tháng trước, bạch cầu 900. Hướng xử trí?
+?P5 TH
+Trẻ gái, 14 tuổi, nhập khoa Cấp cứu vì sốt, lạnh run.
+Bệnh sử: Sốt từ tối qua, đau họng.
+Tiền sử: Viêm thận lupus, đang dùng prednisone và cyclophosphamide.
+Khám: Mệt, mạch 128 lần/phút, huyết áp 98/58 mmHg, nhiệt độ 39,5 độ C, nhịp thở 26 lần/phút, SpO2 97% (khí trời). Họng đỏ, không ban mới.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 900/mm3; CRP 186 mg/L; C3 và anti-dsDNA không đổi so với tháng trước.
+? Hướng xử trí phù hợp nhất là gì?
 + Cấy máu, kháng sinh phổ rộng, hoãn cyclophosphamide :: Sốt giảm bạch cầu hạt; CRP cao nghiêng nhiễm trùng.
 - Tăng methylprednisolone vì lupus đang bùng phát nặng :: Bổ thể, dsDNA không đổi.
 - Thêm liều cyclophosphamide để dập đợt viêm sớm hơn :: Làm bạch cầu tụt thêm.
 - Hạ sốt tại nhà, hẹn tái khám đúng lịch sau hai tuần :: Có thể chết vì nhiễm khuẩn huyết.
 ! Sốt mà CRP vọt, dsDNA im: nhiễm trùng.
-?E5.3T
-Kháng thể nào tăng giảm theo hoạt tính viêm thận lupus?
+?E5.3 CL
+Trẻ gái, 13 tuổi, tái khám vì viêm thận lupus, bác sĩ chọn xét nghiệm máu để theo dõi thận có đang hoạt động lại không.
+Bệnh sử: Hơi phù chân buổi chiều 1 tuần nay.
+Tiền sử: Viêm thận lupus nhóm III, đang uống MMF.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Phù nhẹ mắt cá.
+Xét nghiệm cận lâm sàng:
+Đạm/creatinine niệu từ 0,2 lên 0,7 mg/mg.
+? Kháng thể tăng giảm theo hoạt tính viêm thận phù hợp nhất là gì?
 + Anti-dsDNA :: Tăng khi bùng phát, cùng lúc bổ thể giảm.
 - ANA :: Nhạy nhưng không theo hoạt tính.
 - Yếu tố dạng thấp :: Không đặc hiệu.
 - Anti-SSA :: Liên quan lupus sơ sinh.
 ! dsDNA lên, C3 xuống.
-?E6.4
-Trẻ lupus dùng hydroxychloroquine lâu dài cần theo dõi định kỳ cơ quan nào?
+?E6.4 AT
+Trẻ gái, 11 tuổi, tái khám lupus, đã uống hydroxychloroquine mỗi ngày 14 tháng.
+Bệnh sử: Khỏe, hết ban, không đau khớp. Mẹ hỏi thuốc này có hại gì không.
+Tiền sử: Lupus da và khớp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Cân nặng 34 kg.
+Xét nghiệm cận lâm sàng:
+Công thức máu, nước tiểu, creatinine bình thường.
+? Cơ quan cần theo dõi định kỳ phù hợp nhất là gì?
 + Mắt (võng mạc) :: Độc võng mạc tích lũy.
 - Tai (thính lực) :: Độc tính của aminoglycoside.
 - Phổi (chức năng phổi) :: Độc tính của bleomycin.
 - Tuyến giáp (TSH) :: Độc tính của amiodarone.
 ! Hydroxychloroquine: soi đáy mắt.
-?E1.5
-Bé gái 13 tuổi viêm thận lupus nhóm IV đã ổn 14 tháng với MMF, đạm niệu âm, C3 bình thường. Gia đình muốn ngưng hết thuốc vì "đã khỏi". Kế hoạch?
+?E1.5 TH
+Trẻ gái, 13 tuổi, tái khám viêm thận lupus, gia đình muốn ngưng hết thuốc vì "đã khỏi".
+Bệnh sử: Ổn định 14 tháng nay.
+Tiền sử: Viêm thận lupus nhóm IV, đang dùng MMF, hydroxychloroquine, prednisone liều thấp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Không phù.
+Xét nghiệm cận lâm sàng:
+Đạm niệu âm tính; C3 bình thường.
+? Kế hoạch phù hợp nhất là gì?
 + Duy trì MMF ít nhất 3 năm, giữ hydroxychloroquine :: Ngưng sớm dễ bùng phát, mất thận.
 - Ngưng tất cả thuốc cùng lúc và tái khám khi có phù :: Tái phát âm thầm, khó hồi phục.
 - Ngưng hydroxychloroquine, tăng prednisone lên gấp đôi :: Làm ngược khuyến cáo.
