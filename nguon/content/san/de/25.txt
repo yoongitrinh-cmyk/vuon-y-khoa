@@ -1,59 +1,94 @@
-#3t
-? Bao cao su có chỉ số Pearl 2 nhưng thống kê thực tế thất bại đến 15%. Vì sao?
+#3c HT 122
+Phụ nữ 26 tuổi, đến khám, hỏi vì sao hai tài liệu ghi hiệu quả bao cao su rất khác nhau.
+Bệnh sử: Đang dùng bao cao su, có tháng quên 1–2 lần. Muốn biết nên tin con số nào.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 21 kg/m2.
+Bảng số liệu: tài liệu thứ nhất ghi chỉ số Pearl là 2; tài liệu thứ hai ghi thống kê thực tế thất bại đến 15% trong năm đầu.
+? Cách giải thích phù hợp nhất là gì?
 - Chỉ số Pearl chỉ tính cho phụ nữ trên 35 tuổi
 - Bao cao su giảm hiệu quả sau 1 năm sử dụng
 - Pearl tính theo số lần giao hợp nên thấp hơn khi tính theo năm
 + Pearl phản ánh dùng đúng, thực tế hay dùng sai hoặc bỏ sót
 = Pearl đo hiệu quả khi dùng hoàn hảo. Ngoài đời có rách, tuột, mang muộn, có lần không dùng. Biện pháp càng phụ thuộc người dùng thì khoảng chênh càng lớn.
-#3t
-? 150 phụ nữ dùng một loại miếng dán, mỗi người 13 chu kỳ 28 ngày trong 1 năm. Có 3 người mang thai. Chỉ số Pearl là bao nhiêu?
+#3c HT 122
+Một nhóm bác sĩ tính chỉ số Pearl của một loại miếng dán tránh thai từ số liệu theo dõi tại phòng khám.
+Bệnh sử: 150 phụ nữ dùng miếng dán, mỗi người 13 chu kỳ 28 ngày trong 1 năm. Không ai bỏ theo dõi.
+Bảng số liệu: có 3 người mang thai khi đang dùng miếng dán; tuổi trung bình 26; không ai dùng thêm biện pháp khác.
+? Chỉ số Pearl phù hợp nhất là bao nhiêu?
 - 0,2
 - 1,5
 + 2
 - 3
 = Tổng số chu kỳ: 150 × 13 = 1.950. Tính theo chu kỳ 28 ngày nên nhân 1.300: 3 ÷ 1.950 × 1.300 = 2.
-#4t
-? Với một khách hàng, que cấy thuộc WHO loại 1, viên progestin loại 1, vòng đồng loại 2, viên kết hợp loại 3. Danh sách đưa cho chị nên xếp thế nào?
+#4c PB
+Phụ nữ 35 tuổi, đến khám để chọn biện pháp tránh thai, bác sĩ vừa tra xong phân loại của WHO.
+Bệnh sử: Muốn tránh thai 3 năm, chưa có ý thích riêng.
+Tiền sử: Đau nửa đầu không có triệu chứng báo trước. Kinh hơi nhiều.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Phân loại WHO tra được: que cấy loại 1, viên progestin loại 1, vòng đồng loại 2, viên kết hợp loại 3.
+? Danh sách đưa ra và thứ tự phù hợp nhất là gì?
 - Vòng đồng, que cấy, viên progestin, viên kết hợp
 + Que cấy, viên progestin, vòng đồng
 - Viên progestin, que cấy, viên kết hợp
 - Que cấy, vòng đồng, viên progestin, viên kết hợp
 = Xếp loại 1 trước, loại 2 sau; trong mỗi loại xếp hiệu quả giảm dần. Loại 3 và 4 không đưa vào danh sách. An toàn đi trước, hiệu quả đi sau.
-#3c
-Chị H., 26 tuổi, sinh thường 3 tháng, bú mẹ là chính. HA 108/68 mmHg, BMI 21, không hút thuốc, không bệnh nền. Chị muốn dùng viên kết hợp vì trước đây uống hợp, dự định sinh tiếp sau 3 năm.
-? Tư vấn nào đúng theo phân loại WHO?
+#3c PB
+Phụ nữ 26 tuổi, sinh thường 3 tháng trước, đến khám vì muốn dùng lại viên kết hợp.
+Bệnh sử: Bú mẹ là chính. Dự định sinh tiếp sau 3 năm. Trước đây uống viên kết hợp thấy hợp.
+Tiền sử: Không hút thuốc lá, không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 21 kg/m2.
+? Theo phân loại WHO, tư vấn phù hợp nhất là gì?
 - Viên kết hợp loại 1, dùng được ngay
 - Viên kết hợp loại 2, dùng và theo dõi huyết áp
 - Viên kết hợp loại 4 vì cho bú, chống chỉ định suốt đời
 + Viên kết hợp loại 3 lúc này, que cấy loại 1 hợp hơn
 = Cho bú từ 6 tuần đến 6 tháng, estrogen là loại 3 vì ảnh hưởng sữa. Từ 6 tuần trở đi, que cấy là loại 1, tác dụng 3 năm hợp dự định. Sau 6 tháng có thể xem lại viên kết hợp.
-#4c
-Chị B., 32 tuổi, sinh thường 9 ngày, cho bú, nhà xa 60 km nên muốn đặt vòng levonorgestrel ngay hôm nay. Tử cung còn trên vệ 3 khoát ngón tay, sản dịch bình thường, không sốt.
-? Kế hoạch nào phù hợp nhất?
-- Đặt vòng hôm nay vì chị ở xa
+#4c PB
+Phụ nữ 32 tuổi, 9 ngày sau sinh thường, muốn đặt vòng levonorgestrel ngay hôm nay vì nhà xa 60 km.
+Bệnh sử: Đang cho bú, sản dịch bình thường.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung còn trên vệ 3 khoát ngón tay, không đau.
+? Kế hoạch phù hợp nhất là gì?
+- Đặt vòng hôm nay vì nhà ở xa
 - Về cho bú, không cần tránh thai đến 6 tháng
 + Hẹn đặt vòng lúc 4–6 tuần, cho viên progestin trước
 - Tiêm DMPA hôm nay vì là loại 1
 = Từ 48 giờ đến 4 tuần sau sinh, đặt vòng LNG là loại 3 vì dễ rơi, thủng. Viên progestin hoặc que cấy lúc này là loại 2, dùng tạm được. DMPA trước 6 tuần khi cho bú là loại 3.
-#4c
-Chị T., 30 tuổi, HIV giai đoạn 3, CD4 130, uống TDF + 3TC + DTG được 1 tháng, vừa hết viêm phổi. Chị nghe bạn khen vòng levonorgestrel nên muốn đặt. Không dùng rifampicin, HA 112/72 mmHg.
-? Lựa chọn nào hợp lý nhất lúc này?
+#4c PB
+Phụ nữ 30 tuổi, nhiễm HIV, đến khám vì muốn đặt vòng levonorgestrel như bạn.
+Bệnh sử: Vừa hết viêm phổi, còn mệt.
+Tiền sử: HIV giai đoạn 3, uống TDF + 3TC + DTG được 1 tháng. Không dùng rifampicin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 112/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Gầy, tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+CD4 130 tế bào/mm3; thử thai âm tính.
+? Lựa chọn phù hợp nhất lúc này là gì?
 + Que cấy kèm bao cao su
 - Vòng levonorgestrel vì là loại 1
 - Chỉ dùng bao cao su, tránh mọi nội tiết
 - Triệt sản vì người nhiễm HIV không nên sinh con
 = HIV giai đoạn 3–4: đặt mới vòng LNG là loại 3, nội tiết khác là loại 1. Phác đồ có dolutegravir không làm giảm tác dụng que cấy. Bao cao su phòng lây. Người nhiễm HIV vẫn có quyền sinh con.
-#3c
-Bạn M., 24 tuổi, muốn uống viên kết hợp để vừa tránh thai vừa trị mụn. Mỗi tháng 2 cơn đau nửa đầu, trước cơn thấy đường zic zắc sáng 20 phút. Không hút thuốc, HA 110/70 mmHg.
-? Tư vấn nào đúng?
+#3c TH
+Bệnh nhân nữ, 24 tuổi, đến khám vì muốn uống viên kết hợp để vừa tránh thai vừa trị mụn.
+Bệnh sử: Mỗi tháng 2 cơn đau nửa đầu, trước cơn thấy đường zic zắc sáng 20 phút.
+Tiền sử: Không hút thuốc lá, chưa từng huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 21 kg/m2. Mụn vừa ở mặt.
+? Tư vấn phù hợp nhất là gì?
 - Dùng được vì dưới 35 tuổi, không hút thuốc
 - Dùng vòng âm đạo kết hợp để estrogen không chuyển hóa qua gan
 + Không dùng estrogen, chọn que cấy hoặc dụng cụ tử cung
 - Dùng viên kết hợp và ngưng khi có cơn đau
 = Đường zic zắc sáng là tiền triệu (aura). Đau nửa đầu có aura cộng estrogen làm tăng nguy cơ đột quỵ ở mọi tuổi: loại 4. Mụn điều trị riêng với da liễu.
-#4c
-Cô G., 47 tuổi, PARA 2002, đái tháo đường 16 năm, có bệnh võng mạc. Kinh ra nhiều 9 ngày, Hb 9,7 g/dL. Sinh thiết nội mạc bình thường, tử cung không dị dạng, không u xơ dưới niêm. HA 136/84 mmHg.
-? Biện pháp nào giải quyết được nhiều vấn đề nhất?
+#4c TH
+Phụ nữ 47 tuổi, PARA 2002, đến khám vì kinh ra nhiều 9 ngày, cũng cần tránh thai.
+Bệnh sử: Mệt, thay băng nhiều lần trong ngày.
+Tiền sử: Đái tháo đường 16 năm, có bệnh võng mạc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 136/84 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Hb 9,7 g/dL.
+Sinh thiết nội mạc bình thường.
+Siêu âm: tử cung không dị dạng, không u xơ dưới niêm.
+? Biện pháp phù hợp nhất, giải quyết được nhiều vấn đề nhất là gì?
 - Viên thuốc kết hợp
 - Dụng cụ tử cung đồng
 - Tính ngày an toàn kèm uống sắt mỗi ngày

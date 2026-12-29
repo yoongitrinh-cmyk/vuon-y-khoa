@@ -1,28 +1,49 @@
-#3t
-? Đặc điểm giải phẫu nào khiến vị thành niên dễ nhiễm Chlamydia hơn phụ nữ trưởng thành?
+#3c CS
+Bệnh nhân nữ, 16 tuổi, tái khám vì nhiễm Chlamydia lần thứ hai trong năm, hỏi vì sao bạn mình lớn tuổi hơn lại không bị.
+Bệnh sử: Khí hư nhiều hơn, không đau bụng. Bạn trai đã điều trị.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: vùng đỏ quanh lỗ cổ tử cung lan ra mặt ngoài, chạm dễ chảy máu.
+Xét nghiệm cận lâm sàng:
+NAAT: Chlamydia dương tính, lậu âm tính.
+? Đặc điểm giải phẫu phù hợp nhất làm lứa tuổi này dễ nhiễm hơn là gì?
 - Âm đạo có pH kiềm do dư estrogen
 - Niêm mạc âm đạo dày, nhiều glycogen
 + Biểu mô trụ của cổ tử cung lộ ra cổ ngoài
 - Nút nhầy cổ tử cung đặc quanh tháng giữ vi khuẩn lại
 = Lộ tuyến sinh lý phơi bày biểu mô trụ một lớp, là nơi Chlamydia và lậu cầu bám vào. Niêm mạc dày nhiều glycogen và nút nhầy đặc đều là yếu tố bảo vệ.
-#4t
-? Trường A dạy giáo dục giới tính toàn diện, trường B chỉ khuyên "không quan hệ trước hôn nhân". Theo bằng chứng của UNESCO, học sinh trường A sẽ khác thế nào?
+#4c HT 124
+Một bác sĩ được mời tư vấn cho hai trường cấp ba chọn chương trình giáo dục giới tính.
+Bệnh sử: Trường A dạy giáo dục giới tính toàn diện; trường B chỉ khuyên "không quan hệ trước hôn nhân". Phụ huynh trường A lo rằng dạy kỹ thì học sinh sẽ quan hệ sớm hơn.
+Bối cảnh: Trong năm qua mỗi trường có 2–3 học sinh mang thai ngoài ý muốn; phòng y tế trường ghi nhận vài trường hợp nhiễm Chlamydia.
+? Theo bằng chứng của UNESCO, học sinh trường A sẽ khác thế nào là phù hợp nhất?
 + Quan hệ lần đầu trễ hơn, dùng bao cao su nhiều hơn
 - Quan hệ lần đầu sớm hơn nhưng ít mang thai hơn
 - Số bạn tình tăng, tỷ lệ bệnh lây truyền không đổi
 - Không khác biệt vì hành vi do gia đình quyết định
 = Giáo dục giới tính toàn diện không làm trẻ quan hệ sớm hơn. Ngược lại giúp trì hoãn lần đầu, giảm số bạn tình và tăng dùng bao cao su.
-#3c
-Nữ 19 tuổi, thai 10 tuần, khám thai lần đầu, không triệu chứng. HA 108/66 mmHg. Xét nghiệm NAAT dịch cổ tử cung: Chlamydia dương tính, lậu âm tính. HIV và giang mai âm tính. Không dị ứng thuốc. Bạn trai chưa khám.
-? Điều trị nào đúng?
+#3c TH
+Thai phụ 19 tuổi, thai 10 tuần, đến khám thai lần đầu.
+Bệnh sử: Không triệu chứng. Bạn trai chưa khám.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm. Mỏ vịt: cổ tử cung không loét.
+Xét nghiệm cận lâm sàng:
+NAAT dịch cổ tử cung: Chlamydia dương tính, lậu âm tính.
+HIV và giang mai âm tính.
+? Điều trị phù hợp nhất là gì?
 - Doxycyclin 100 mg × 2/ngày trong 7 ngày, điều trị bạn trai
 - Ceftriaxon 500 mg tiêm bắp một liều, điều trị bạn trai
 + Azithromycin 1 g uống một liều, điều trị bạn trai
 - Chờ sau sinh mới điều trị để tránh ảnh hưởng thai
 = Có thai thì tránh doxycyclin và dùng azithromycin 1 g liều duy nhất. Ceftriaxon điều trị lậu, không diệt Chlamydia. Không điều trị sẽ lây cho bé khi sinh. Bạn tình trong 60 ngày phải được điều trị, xét nghiệm lại sau 3 tháng.
-#4c
-Nữ 15 tuổi, thai 16 tuần, đến khám một mình. Em nói người yêu 22 tuổi và chuyện quan hệ là "tự nguyện". HA 112/70 mmHg, Hb 10,2 g/dL, một thai sống trong tử cung. Em buồn, ngủ kém, không có ý định tự hại và xin bác sĩ "đừng nói với ai".
-? Cách xử trí về bảo mật nào đúng?
+#4c GT
+Thai phụ 15 tuổi, thai 16 tuần, đến khám một mình.
+Bệnh sử: Nói người yêu 22 tuổi và chuyện quan hệ là "tự nguyện". Buồn, ngủ kém, không có ý định tự hại. Xin bác sĩ "đừng nói với ai".
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Không vết bầm.
+Xét nghiệm cận lâm sàng:
+Hb 10,2 g/dL.
+Siêu âm: một thai sống trong tử cung.
+? Cách xử trí về bảo mật phù hợp nhất là gì?
 - Giữ kín hoàn toàn vì em tự nguyện và đã trên 13 tuổi
 - Chỉ báo cho người yêu vì đó là cha và sẽ chăm sóc thai
 - Từ chối khám cho đến khi có cha mẹ đi cùng

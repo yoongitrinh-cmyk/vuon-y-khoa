@@ -1,59 +1,110 @@
-#3t
-? Thai trứng có karyotype 46,XX nhưng mọi nhiễm sắc thể đều của cha, không có phôi. Cơ chế nào đúng?
+#3c CS
+Phụ nữ 24 tuổi, đến nhận kết quả sau hút thai trứng, hỏi vì sao "thai toàn gen của chồng".
+Bệnh sử: Hết ra máu.
+Tiền sử: Mang thai lần đầu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời).
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: gai nhau phù lan tỏa, không có phôi.
+Karyotype mô trứng: 46,XX, mọi nhiễm sắc thể đều của cha.
+? Cơ chế phù hợp nhất là gì?
 + Noãn rỗng thụ tinh với một tinh trùng rồi nhân đôi
 - Noãn bình thường thụ tinh với hai tinh trùng
 - Noãn lưỡng bội tự phát triển mà không cần tinh trùng
 - Hợp tử bình thường bị mất nhiễm sắc thể Y
 = Đây là thai trứng toàn phần: noãn không có vật liệu di truyền, bộ gen của cha 23,X nhân đôi. Noãn bình thường với hai tinh trùng cho bộ tam bội, tức thai trứng bán phần.
-#4t
-? Vì sao nhuộm p57 âm tính ở thai trứng toàn phần?
+#4c CL
+Phụ nữ 29 tuổi, vừa hút thai trứng, bác sĩ giải phẫu bệnh nhuộm p57 để phân biệt hai loại thai trứng.
+Bệnh sử: Hết ra máu.
+Tiền sử: Một lần sẩy thai sớm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời).
+Xét nghiệm cận lâm sàng:
+Mô học: gai nhau phù, tăng sinh nguyên bào nuôi, không mô thai.
+Nhuộm p57: âm tính.
+Kết luận: thai trứng toàn phần.
+? Lý do phù hợp nhất khiến p57 âm tính là gì?
 - Nguyên bào nuôi quá non chưa tạo được protein
 - β-hCG cao ức chế quá trình nhuộm mô
 + Gen p57 chỉ hoạt động từ bản sao của mẹ, mà ở đây không có
 - p57 nằm trên nhiễm sắc thể Y nên thai trứng 46,XX không thể có
 = p57 là gen in dấu, chỉ bản sao từ mẹ hoạt động. Thai trứng toàn phần chỉ có gen của cha nên âm tính. Bán phần còn bộ gen của mẹ nên dương tính.
-#4t
-? Khi hút thai trứng, vì sao chỉ truyền oxytocin sau khi đã nong cổ tử cung và bắt đầu hút?
+#4c AT
+Phụ nữ 32 tuổi, đang được chuẩn bị hút thai trứng 14 tuần, học viên định truyền oxytocin ngay khi vào phòng thủ thuật.
+Bệnh sử: Ra máu ít, không khó thở.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Tử cung bằng 17 tuần, cổ tử cung đóng.
+Xét nghiệm cận lâm sàng:
+Siêu âm: hình "bão tuyết", không phôi.
+? Lý do phù hợp nhất để chờ nong cổ tử cung và bắt đầu hút rồi mới truyền là gì?
 - Oxytocin làm tăng β-hCG nên phải dùng muộn
 - Oxytocin không có tác dụng lên cơ tử cung khi thai dưới 20 tuần
 - Dùng sớm sẽ làm vỡ nang hoàng tuyến
 + Co bóp khi cổ còn đóng có thể đẩy mô trứng vào tĩnh mạch
 = Tử cung co mà chưa có đường thoát làm tăng nguy cơ thuyên tắc nguyên bào nuôi lên phổi. Sau khi đã hút, oxytocin giúp tử cung co lại, giảm chảy máu và thủng.
-#3c
-Chị H., 20 tuổi, trễ kinh 11 tuần, ra máu đỏ sẫm. Siêu âm hình "bão tuyết", β-hCG 420.000 mIU/mL. Mạch 128 lần/phút, run tay, da ấm ẩm, HA 132/70 mmHg. TSH < 0,01, FT4 gấp 3 lần. Đã có lịch hút nạo.
-? Chuẩn bị nào quan trọng nhất trước khi hút?
+#3c TH 100
+Bệnh nhân nữ, 20 tuổi, nhập viện vì trễ kinh 11 tuần, ra máu đỏ sẫm, đã có lịch hút nạo.
+Bệnh sử: Hồi hộp, run tay, nôn nhiều.
+Tiền sử: Không hen.
+Khám: Tỉnh, tiếp xúc tốt, mạch 128 lần/phút, huyết áp 132/70 mmHg, nhiệt độ 37,4 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Run tay, da ấm ẩm. Tử cung bằng 15 tuần.
+Xét nghiệm cận lâm sàng:
+Siêu âm: hình "bão tuyết".
+β-hCG 420.000 mIU/mL; TSH < 0,01 mU/L; FT4 gấp 3 lần.
+? Chuẩn bị quan trọng, phù hợp nhất trước khi hút là gì?
 - Iod phóng xạ để hạ hormone giáp
 - Phẫu thuật cắt tuyến giáp
 + Chẹn beta kiểm soát triệu chứng cường giáp
 - Methotrexat dự phòng rồi chờ 2 tuần cho hCG giảm
 = Cường giáp do hCG: gây mê và hút nạo có thể khởi phát bão giáp. Chẹn beta làm chậm nhịp trước thủ thuật. Hút hết trứng thì hCG giảm và cường giáp tự khỏi.
-#3c
-Mười ngày sau hút thai trứng toàn phần, chị D., 23 tuổi, siêu âm thấy hai buồng trứng to 8 cm, nhiều thùy nước trong. Không đau bụng, không sốt, sinh hiệu ổn. β-hCG đang giảm đều.
-? Xử trí hai khối này thế nào?
+#3c PH
+Bệnh nhân nữ, 23 tuổi, tái khám mười ngày sau hút thai trứng toàn phần.
+Bệnh sử: Không đau bụng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Sờ được hai khối phần phụ mềm, không đau.
+Xét nghiệm cận lâm sàng:
+Siêu âm: hai buồng trứng to 8 cm, nhiều thùy nước trong.
+β-hCG đang giảm đều.
+? Cách xử trí hai khối này phù hợp nhất là gì?
 + Theo dõi, sẽ tự nhỏ lại khi hCG giảm
 - Mổ bóc nang hai bên vì trên 6 cm
 - Chọc hút nang qua siêu âm
 - Hóa trị vì thai trứng đã di căn buồng trứng
 = Đây là nang hoàng tuyến do hCG kích thích, tự hết sau khoảng 8 tuần. Chỉ mổ khi xoắn hoặc vỡ. Dặn chị khám ngay nếu đau bụng đột ngột. Nang > 6 cm là yếu tố nguy cơ cao, cần theo dõi hCG chặt hơn.
-#3c
-Sau hút thai trứng, β-hCG của chị L., 29 tuổi, đo mỗi tuần: 38.000 → 2.900 → 210 → 14 → âm tính ba tuần liên tiếp. Chị đang uống thuốc tránh thai, hết ra máu, muốn có con sớm.
-? Kế hoạch tiếp theo nào đúng?
+#3c PB
+Phụ nữ 29 tuổi, tái khám sau hút thai trứng, muốn có con sớm.
+Bệnh sử: Hết ra máu. Đang uống thuốc tránh thai.
+Tiền sử: Chưa có con.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+β-hCG đo mỗi tuần (mIU/mL): 38.000 → 2.900 → 210 → 14 → âm tính ba tuần liên tiếp.
+? Kế hoạch tiếp theo phù hợp nhất là gì?
 - Ngưng theo dõi, có thai ngay được
 - Tiếp tục đo mỗi tuần trong 1 năm
 - Bắt đầu methotrexat dự phòng
 + Đo mỗi tháng trong 6 tháng, tiếp tục tránh thai
 = Đủ 3 tuần âm tính thì chuyển sang đo hằng tháng. Vẫn tránh thai vì có thai sẽ làm mất chỉ điểm hCG. Hóa trị dự phòng chỉ dành cho nhóm nguy cơ cao khó theo dõi.
-#4c
-Chị N., 26 tuổi, hút thai trứng toàn phần 5 tháng trước, β-hCG âm tính 3 tháng nay, hay quên thuốc tránh thai. Trễ kinh 2 tuần, buồn nôn, β-hCG 6.200 mIU/mL. X-quang phổi bình thường.
-? Bước đầu tiên để phân biệt có thai và tân sinh nguyên bào nuôi?
+#4c CL
+Phụ nữ 26 tuổi, đến khám vì trễ kinh 2 tuần.
+Bệnh sử: Buồn nôn. Hay quên thuốc tránh thai.
+Tiền sử: Hút thai trứng toàn phần 5 tháng trước, β-hCG âm tính 3 tháng nay.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung hơi mềm.
+Xét nghiệm cận lâm sàng:
+β-hCG 6.200 mIU/mL.
+X quang phổi bình thường.
+? Bước đầu tiên phù hợp nhất để phân biệt có thai và tân sinh nguyên bào nuôi là gì?
 - Methotrexat ngay vì hCG tăng lại
 - Nạo buồng tử cung lấy mô
 + Siêu âm ngả âm đạo tìm túi thai
 - Chụp CT toàn thân tìm di căn
 = hCG 6.200 đủ để thấy túi thai trong tử cung nếu là thai mới. Nạo hoặc hóa trị khi chưa siêu âm có thể làm mất một thai bình thường. Không thấy thai mới tìm GTN.
-#4c
-Chị B., 38 tuổi, sau hút thai trứng toàn phần: β-hCG tuần 3 là 1.200, tuần 4 là 1.560, tuần 5 là 2.050 mIU/mL. Siêu âm: buồng tử cung sạch, trong cơ có vùng tăng sinh mạch 2 cm. X-quang phổi: 2 nốt mờ nhỏ. Có tránh thai chắc chắn.
-? Nhận định và xử trí nào đúng?
+#4c CD
+Phụ nữ 38 tuổi, tái khám 5 tuần sau hút thai trứng toàn phần.
+Bệnh sử: Rỉ máu ít. Có tránh thai chắc chắn.
+Tiền sử: Đủ con.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tử cung hơi to, phổi trong.
+Xét nghiệm cận lâm sàng:
+β-hCG (mIU/mL): tuần 3 là 1.200, tuần 4 là 1.560, tuần 5 là 2.050.
+Siêu âm: buồng tử cung sạch, trong cơ có vùng tăng sinh mạch 2 cm.
+X quang phổi: 2 nốt mờ nhỏ.
+? Nhận định và xử trí phù hợp nhất là gì?
 - Sót trứng, hút nạo lại buồng tử cung
 + Tân sinh nguyên bào nuôi, xếp giai đoạn rồi hóa trị
 - Diễn tiến bình thường sau hút trứng, đo lại sau 1 tháng

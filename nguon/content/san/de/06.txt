@@ -1,59 +1,110 @@
-#4t
-? Vì sao FGR khởi phát muộn thường có Doppler động mạch rốn bình thường nhưng CPR giảm?
+#4c CS
+Thai phụ 30 tuổi, thai 36 tuần, được theo dõi vì thai nhỏ, hỏi vì sao "mạch máu dây rốn bình thường" mà bác sĩ vẫn lo.
+Bệnh sử: Thai máy ít hơn tuần trước.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 118/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bề cao tử cung 31 cm.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân bách phân vị 4; lúc 28 tuần là bách phân vị 35.
+Doppler: động mạch rốn bình thường, CPR giảm.
+? Cơ chế phù hợp nhất giải thích kết quả này là gì?
 - Động mạch xoắn bị tắc hoàn toàn từ quý 1
 + Nhau tổn thương nhẹ, thai đã dồn máu lên não
 - Dây rốn thắt nút làm tăng trở kháng mạch não
 - Thai gần đủ tháng không còn đáp ứng thiếu oxy
 = Ở FGR muộn, nhau tổn thương chưa đủ để đổi trở kháng động mạch rốn. Thai thiếu oxy nhẹ nên giãn mạch não: PI động mạch não giữa giảm, CPR giảm theo. Vì vậy CPR nhạy hơn ở nhóm này.
-#3t
-? EFW ở bách phân vị 7. Chỉ số nào giúp phân biệt tốt nhất thai nhỏ thể tạng với FGR thật?
+#3c CL
+Thai phụ 27 tuổi, thai 34 tuần, đến khám vì siêu âm ở phòng khám tư ghi "thai nhỏ".
+Bệnh sử: Thai máy tốt. Tuổi thai chắc theo siêu âm 9 tuần.
+Tiền sử: Không bệnh nền. Cao 152 cm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bề cao tử cung 31 cm.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân ở bách phân vị 7, ối bình thường.
+? Chỉ số phù hợp nhất để phân biệt thai nhỏ thể tạng với thai chậm tăng trưởng thật là gì?
 - Bề cao tử cung thấp hơn tuổi thai 3 cm
 - Độ vôi hóa của bánh nhau
 + Doppler động mạch rốn và CPR
 - Số cử động thai trong ngày
 = EFW < bách phân vị 10 gồm cả thai nhỏ khỏe mạnh. Kèm Doppler bất thường (hoặc EFW < bách phân vị 3) mới đặc hiệu cho FGR thật.
-#3t
-? Trình tự xấu dần nào đúng trên Doppler của thai FGR khởi phát sớm?
+#3c TL
+Thai phụ 32 tuổi, thai 28 tuần, nhập viện theo dõi thai chậm tăng trưởng khởi phát sớm.
+Bệnh sử: Bác sĩ dặn ê-kíp trực đọc Doppler mỗi ngày để biết thai đang ở bước nào của tiến trình xấu dần.
+Tiền sử: Tăng huyết áp mạn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 142/88 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tim thai 140 lần/phút.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân 780 g, bách phân vị 1.
+Doppler hôm nay: PI động mạch rốn tăng, còn sóng cuối tâm trương; ống tĩnh mạch bình thường.
+? Trình tự xấu dần phù hợp nhất cần theo dõi là gì?
 - Đảo sóng a → tăng PI động mạch rốn → AEDV → REDV
 - AEDV → tăng PI động mạch rốn → đảo sóng a → REDV
 + Tăng PI động mạch rốn → AEDV → REDV → đảo sóng a
 - REDV → AEDV → đảo sóng a → tăng PI động mạch rốn
 = Trở kháng nhau tăng dần trước, sau đó mất rồi đảo sóng cuối tâm trương động mạch rốn. Ống tĩnh mạch đảo sóng a xuất hiện sau cùng, khi thai toan máu.
-#3c
-Chị B., 27 tuổi, PARA 0000, thai 38 tuần 2 ngày theo siêu âm 9 tuần. EFW 2.450 g (bách phân vị 6). PI động mạch rốn và CPR bình thường, AFI 11 cm, NST đáp ứng. Bishop 6. Mẹ khỏe, HA 112/70 mmHg.
-? Kế hoạch nào phù hợp?
+#3c CT
+Thai phụ 27 tuổi, PARA 0000, thai 38 tuần 2 ngày, đến khám thai định kỳ.
+Bệnh sử: Thai máy tốt. Tuổi thai theo siêu âm 9 tuần.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Chỉ số Bishop 6, ngôi đầu.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân 2.450 g (bách phân vị 6), AFI 11 cm.
+Doppler: PI động mạch rốn và CPR bình thường.
+NST đáp ứng.
+? Kế hoạch phù hợp nhất là gì?
 - Chờ đến 41 tuần, siêu âm lại mỗi 2 tuần
 - Mổ lấy thai chủ động vì thai không chịu được cơn gò
 + Khởi phát chuyển dạ, theo dõi CTG liên tục
 - Tiêm corticoid 2 liều rồi mới cho sinh
 = FGR đơn độc, Doppler bình thường: sinh lúc 38 – 39 tuần 6 ngày. Doppler rốn bình thường và cổ tử cung thuận lợi nên khởi phát được. Mổ dành cho AEDV/REDV. Đã trên 34 tuần, không cần corticoid.
-#4c
-Chị G., 30 tuổi, tiền sản giật, thai 33 tuần 4 ngày, HA 150/95 mmHg đang uống labetalol. EFW 1.420 g (< bách phân vị 3). Động mạch rốn đảo sóng cuối tâm trương, ống tĩnh mạch còn sóng a dương. CTG dao động nội tại 6 nhịp. Đã đủ 2 liều betamethason từ 30 giờ trước.
-? Quyết định nào phù hợp?
+#4c CT
+Thai phụ 30 tuổi, thai 33 tuần 4 ngày, đang nằm viện vì tiền sản giật và thai chậm tăng trưởng.
+Bệnh sử: Không đau đầu, thai máy ít. Đã đủ 2 liều betamethason từ 30 giờ trước.
+Tiền sử: Đang uống labetalol.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 150/95 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Phù hai chân.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân 1.420 g (< bách phân vị 3).
+Doppler: động mạch rốn đảo sóng cuối tâm trương, ống tĩnh mạch còn sóng a dương.
+CTG: dao động nội tại 6 nhịp.
+? Quyết định phù hợp nhất là gì?
 - Doppler mỗi ngày, chờ đến 37 tuần
 - Khởi phát chuyển dạ bằng oxytocin hôm nay
 - Lặp lại corticoid, cho sinh sau 7 ngày
 + Mổ lấy thai, có Nhi sơ sinh chờ sẵn
 = REDV là mốc chấm dứt thai kỳ khoảng 30–32 tuần. Thai đã qua mốc này và đủ corticoid, chờ thêm chỉ tăng nguy cơ thai lưu. AEDV/REDV thì mổ vì thai khó chịu được chuyển dạ.
-#3c
-Chị D., 29 tuổi, thai 29 tuần 5 ngày, FGR nặng, ống tĩnh mạch vừa mất sóng a. Hội chẩn quyết định mổ trong 24–48 giờ. HA 128/80 mmHg, xét nghiệm mẹ bình thường. Chưa dùng thuốc gì.
-? Thai cần được chuẩn bị bằng thuốc nào trước khi sinh?
+#3c TH
+Thai phụ 29 tuổi, thai 29 tuần 5 ngày, được hội chẩn mổ lấy thai trong 24–48 giờ.
+Bệnh sử: Thai chậm tăng trưởng nặng. Chưa dùng thuốc gì.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Không phù.
+Xét nghiệm cận lâm sàng:
+Doppler: ống tĩnh mạch vừa mất sóng a.
+Xét nghiệm máu mẹ bình thường, đạm niệu âm tính.
+? Thuốc chuẩn bị cho thai trước khi sinh phù hợp nhất là gì?
 - Corticoid; không cần MgSO4 vì mẹ không tiền sản giật
 + Corticoid và MgSO4
 - MgSO4; không dùng corticoid vì thai đang chậm lớn
 - Aspirin và heparin trọng lượng phân tử thấp
 = 24–34 tuần có nguy cơ sinh non: corticoid trưởng thành phổi. Dưới 32 tuần: thêm MgSO4 bảo vệ não thai, không phụ thuộc mẹ có tiền sản giật hay không.
-#4c
-Chị R., 22 tuổi, khám thai lần đầu, kinh không đều, nhớ kinh cuối "khoảng 32 tuần trước". Bề cao tử cung 27 cm. Siêu âm: đầu, bụng, xương đùi đều tương ứng 28 tuần, AFI 14 cm, Doppler động mạch rốn bình thường.
-? Cách hiểu nào đúng nhất?
+#4c CL
+Thai phụ 22 tuổi, khám thai lần đầu, nhớ kinh cuối "khoảng 32 tuần trước".
+Bệnh sử: Kinh không đều. Thai máy tốt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bề cao tử cung 27 cm.
+Xét nghiệm cận lâm sàng:
+Siêu âm: đầu, bụng, xương đùi đều tương ứng 28 tuần; AFI 14 cm.
+Doppler động mạch rốn bình thường.
+? Cách hiểu phù hợp nhất là gì?
 - FGR cân xứng nặng, cần chọc ối ngay
 - FGR khởi phát muộn, nên cho sinh trong vòng 2 tuần
 + Có thể sai tuổi thai, siêu âm lại sau 2–3 tuần
 - Thai bình thường, không cần theo dõi thêm
 = Tuổi thai chính xác là điều kiện tiên quyết để chẩn đoán FGR. Kinh không đều, không có siêu âm quý 1, mọi số đo đều cân xứng và Doppler bình thường: xem đường tăng trưởng sau 2–3 tuần mới kết luận.
-#4c
-Chị A., 35 tuổi, PARA 0101, lần trước mổ lúc 32 tuần vì FGR nặng và tiền sản giật. Nay thai 10 tuần, còn hút 5 điếu thuốc/ngày, HA 124/76 mmHg, kháng thể kháng phospholipid âm tính.
-? Biện pháp nào giúp giảm nguy cơ tái phát?
+#4c PB
+Thai phụ 35 tuổi, PARA 0101, thai 10 tuần, đến khám, hỏi cách tránh thai chậm tăng trưởng lần nữa.
+Bệnh sử: Không ra huyết.
+Tiền sử: Lần trước mổ lúc 32 tuần vì thai chậm tăng trưởng nặng và tiền sản giật. Hút thuốc lá 5 điếu/ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời).
+Xét nghiệm cận lâm sàng:
+Kháng thể kháng phospholipid âm tính; đạm niệu âm tính.
+? Biện pháp phù hợp nhất để giảm nguy cơ tái phát là gì?
 - Nằm nghỉ tuyệt đối từ 20 tuần
 - Truyền đạm hằng tháng, tăng khẩu phần
 - Siêu âm Doppler mỗi tuần, bắt đầu từ 12 tuần

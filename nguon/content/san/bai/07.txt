@@ -104,57 +104,95 @@ Ba dấu theo dõi khi truyền MgSO4? :: Phản xạ gân xương còn, thở �
 THA thai kỳ khác THA mạn ở đâu? :: Xuất hiện sau 20 tuần và về bình thường trong 12 tuần hậu sản.
 Vì sao không dùng ergometrin? :: Gây co mạch, tăng vọt huyết áp, dễ xuất huyết não.
 %% quiz
-#4
-Chị H., 24 tuổi, PARA 0000, thai 34 tuần 3 ngày, đến vì đau thượng vị và buồn nôn từ sáng. HA 138/88 mmHg, mạch 92, thở 18. Phù nhẹ hai chân. Hb 9,8 g/dL, tiểu cầu 78.000/mm³, AST 210 U/L, ALT 180 U/L, LDH 890 U/L, bilirubin toàn phần 2,1 mg/dL, que nhúng đạm 1+. Tim thai 145 lần/phút.
-? Chẩn đoán phù hợp nhất?
+#4 CD
+Thai phụ 24 tuổi, PARA 0000, thai 34 tuần 3 ngày, nhập viện vì đau thượng vị.
+Bệnh sử: Đau thượng vị và buồn nôn từ sáng. Thai máy bình thường.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 138/88 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Phù nhẹ hai chân, ấn tức thượng vị và hạ sườn phải. Tim thai 145 lần/phút.
+Xét nghiệm cận lâm sàng:
+Hb 9,8 g/dL; tiểu cầu 78.000/mm3.
+AST 210 U/L; ALT 180 U/L; LDH 890 U/L; bilirubin toàn phần 2,1 mg/dL.
+Que nhúng: đạm 1+.
+? Chẩn đoán phù hợp nhất là gì?
 - Viêm dạ dày cấp
 + Hội chứng HELLP
 - Tiền sản giật chưa có dấu hiệu nặng
 - Viêm gan siêu vi cấp
 = Đủ ba thành phần: tán huyết (LDH, bilirubin tăng, thiếu máu), men gan tăng, tiểu cầu dưới 100.000. HA không cao không loại trừ được vì khoảng 20% HELLP có HA bình thường hoặc tăng nhẹ. Viêm gan siêu vi thường có AST/ALT hàng nghìn, không tán huyết.
-#3
-Chị L., 19 tuổi, con so 37 tuần, được đưa vào cấp cứu khi đang co giật toàn thân. Người nhà kể nhức đầu, mờ mắt từ tối qua. Sau cơn: lơ mơ, HA 175/115 mmHg, SpO2 90%, đạm niệu 3+, tim thai 100 lần/phút.
-? Thuốc cần dùng đầu tiên để kiểm soát co giật?
+#3 TH
+Thai phụ 19 tuổi, con so, thai 37 tuần, được đưa vào khoa Cấp cứu khi đang co giật toàn thân.
+Bệnh sử: Nhức đầu, mờ mắt từ tối qua.
+Tiền sử: Không động kinh. Không khám thai 2 tháng nay.
+Khám: Sau cơn: lơ mơ, mạch 108 lần/phút, huyết áp 175/115 mmHg, nhiệt độ 37 độ C, nhịp thở 22 lần/phút, SpO2 90% (khí trời). Phù mặt và hai chân. Tim thai 100 lần/phút.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 3+; đường huyết mao mạch 98 mg/dL.
+? Thuốc cần dùng đầu tiên để kiểm soát co giật phù hợp nhất là gì?
 - Diazepam truyền tĩnh mạch liên tục 24 giờ
 - Phenytoin 15 mg/kg truyền tĩnh mạch
 - Furosemid 40 mg tĩnh mạch giảm phù não
 + MgSO4 tấn công tĩnh mạch rồi duy trì
 = Co giật ở thai phụ có HA cao và đạm niệu là sản giật, MgSO4 là thuốc đầu tay. Song song: đường thở, oxy, nghiêng trái và thuốc hạ áp vì HA trên 160/110. Nhịp tim thai chậm ngay sau cơn thường hồi phục khi mẹ ổn. Furosemid chỉ dùng khi phù phổi.
-#4
-Sản phụ sản giật đã sinh, đang truyền MgSO4 duy trì 2 g/giờ, giờ thứ 10. Điều dưỡng báo: lơ mơ, phản xạ gối mất, thở 9 lần/phút, SpO2 91%, nước tiểu 15 mL/giờ, HA 130/85.
-? Xử trí đúng nhất?
+#4 AT
+Sản phụ 27 tuổi, đã sinh, đang điều trị sản giật ở khoa Hồi sức, điều dưỡng báo lơ mơ.
+Bệnh sử: Đang truyền MgSO4 duy trì 2 g/giờ, giờ thứ 10. Không giật lại.
+Tiền sử: Không bệnh nền.
+Khám: Lơ mơ, mạch 76 lần/phút, huyết áp 130/85 mmHg, nhiệt độ 36,8 độ C, nhịp thở 9 lần/phút, SpO2 91% (khí trời). Phản xạ gối mất. Nước tiểu 15 mL/giờ.
+? Xử trí phù hợp nhất là gì?
 + Ngưng MgSO4, hỗ trợ hô hấp, calci gluconat 10% 10 mL TM chậm
 - Tăng MgSO4 lên 3 g/giờ vì tri giác giảm báo trước cơn giật
 - Giảm MgSO4 còn 1 g/giờ, truyền thêm 500 mL dịch, theo dõi
 - Giữ MgSO4, tiêm hydralazin 5 mg và furosemid 20 mg TM
 = Mất phản xạ gối, thở chậm và thiểu niệu là ngộ độc magnesi; thuốc thải qua thận nên tích lũy khi thiểu niệu. Phải ngưng hẳn, hỗ trợ hô hấp và dùng chất đối kháng. Giảm liều là chưa đủ khi đã ức chế hô hấp. HA 130/85 không cần hạ.
-#5
-Chị M., 30 tuổi, PARA 1001, thai 30 tuần 2 ngày. Nhức đầu, HA 170/112 mmHg (đo lại sau 15 phút 168/110), đạm niệu 3+. Tiểu cầu 160.000, AST 35, creatinin 0,8. EFW BPV 12, Doppler động mạch rốn bình thường, CTG tốt. Sau hydralazin và MgSO4: HA 148/96, hết nhức đầu.
-? Kế hoạch hợp lý nhất?
+#5 PH
+Thai phụ 30 tuổi, PARA 1001, thai 30 tuần 2 ngày, nhập viện vì nhức đầu.
+Bệnh sử: Nhức đầu từ sáng. Sau hydralazin và MgSO4 thì hết nhức đầu, huyết áp 148/96 mmHg.
+Tiền sử: Không tăng huyết áp trước đó.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 170/112 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời) lúc vào viện, đo lại sau 15 phút 168/110 mmHg. Phù hai chân.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 3+; tiểu cầu 160.000/mm3; AST 35 U/L; creatinin 0,8 mg/dL.
+Siêu âm: ước cân bách phân vị 12, Doppler động mạch rốn bình thường.
+CTG tốt.
+? Kế hoạch phù hợp nhất là gì?
 + Nằm viện tuyến có NICU, corticoid, theo dõi sát, chấm dứt khi có dấu xấu
 - Cho về với nifedipin uống vì huyết áp đã ổn, tái khám sau 1 tuần
 - Khởi phát chuyển dạ ngay bằng oxytocin vì huyết áp đã kiểm soát được
 - Mổ lấy thai ngay trong hôm nay vì đã đủ tiêu chuẩn tiền sản giật nặng
 = Thai 30 tuần, mẹ đáp ứng điều trị, không có tổn thương gan, máu, thận và thai tốt: kéo dài có kiểm soát để đủ corticoid và giảm biến chứng non tháng. Phải ở nơi hồi sức được cả hai. Cần chấm dứt nếu HA không kiểm soát, HELLP, phù phổi, sản giật, nhau bong non hoặc suy thai. TSG nặng không theo dõi ngoại trú.
-#3
-Chị K., 36 tuổi, thai 12 tuần, PARA 1101, lần trước mổ lấy thai 31 tuần vì TSG nặng. BMI 27. HA 118/72. Không dị ứng thuốc, không loét dạ dày.
-? Dự phòng nào nên bắt đầu?
+#3 PB
+Thai phụ 36 tuổi, PARA 1101, thai 12 tuần, đến khám thai, lo bị tiền sản giật lần nữa.
+Bệnh sử: Không ra huyết, không nhức đầu.
+Tiền sử: Lần trước mổ lấy thai lúc 31 tuần vì tiền sản giật nặng. Không dị ứng thuốc, không loét dạ dày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 27 kg/m2.
+Xét nghiệm cận lâm sàng:
+Đạm niệu âm tính; creatinin 0,6 mg/dL.
+? Cách dự phòng nên bắt đầu phù hợp nhất là gì?
 - Methyldopa 250 mg x 3 lần/ngày
 - MgSO4 uống
 + Aspirin 81–150 mg uống buổi tối đến 36 tuần
 - Chờ tới 24 tuần, làm sFlt-1/PlGF rồi mới quyết định
 = Tiền sử TSG là yếu tố nguy cơ cao, chỉ một yếu tố là đủ chỉ định aspirin. Thời điểm hiệu quả là 11–13 tuần 6 ngày. Hạ áp không dự phòng TSG khi HA bình thường. Đợi 24 tuần là quá muộn để dự phòng.
-#5
-Chị Q., 28 tuổi, tăng huyết áp từ 2 năm trước, đang mang thai 9 tuần. Đang uống enalapril 10 mg/ngày, HA 132/84 mmHg. Đạm niệu âm, creatinin 0,7.
-? Kế hoạch tổng thể nào tốt nhất?
+#5 PH
+Thai phụ 28 tuổi, thai 9 tuần, đến khám thai lần đầu.
+Bệnh sử: Không nhức đầu, không ra huyết.
+Tiền sử: Tăng huyết áp từ 2 năm trước, đang uống enalapril 10 mg/ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 132/84 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tim, phổi bình thường.
+Xét nghiệm cận lâm sàng:
+Đạm niệu âm tính; creatinin 0,7 mg/dL.
+Siêu âm: một thai sống 9 tuần.
+? Kế hoạch tổng thể phù hợp nhất là gì?
 - Đổi sang losartan và lợi tiểu thiazid, aspirin khi có đạm niệu dương tính
 - Ngưng mọi thuốc hạ áp, ăn nhạt tuyệt đối, dùng lại khi HA trên 160/110 mmHg
 + Đổi sang methyldopa/labetalol/nifedipin, xét nghiệm nền, aspirin từ 11–13 tuần
 - Tiếp tục enalapril vì HA đang ổn, thử đạm niệu mỗi tháng, aspirin từ 28 tuần
 = Ức chế men chuyển và ức chế thụ thể gây tổn thương thận thai, thiểu ối, FGR nên phải đổi. THA mạn là nguy cơ cao, cần aspirin đúng thời điểm. Đạm niệu và creatinin nền giúp nhận ra TSG ghép sau 20 tuần. Lợi tiểu làm giảm thể tích tuần hoàn, giảm tưới máu nhau.
-#4
-Chị T., 32 tuổi, sinh thường 3 ngày trước, thai kỳ bình thường. Nhức đầu dữ dội, nhìn mờ, HA 165/108 mmHg, phản xạ gối 3+, đạm niệu 2+. Không yếu liệt, không sốt.
-? Nhận định và xử trí ban đầu?
+#4 CD
+Sản phụ 32 tuổi, nhập khoa Cấp cứu vì nhức đầu dữ dội 3 ngày sau sinh thường.
+Bệnh sử: Nhức đầu, nhìn mờ từ sáng.
+Tiền sử: Thai kỳ bình thường, không tăng huyết áp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 165/108 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Phản xạ gối 3+, không yếu liệt, cổ mềm. Tử cung co hồi tốt.
+Xét nghiệm cận lâm sàng:
+Đạm niệu 2+.
+? Nhận định và xử trí ban đầu phù hợp nhất là gì?
 - Viêm màng não, chọc dò tủy sống trước
 + Tiền sản giật nặng hậu sản, nhập viện, MgSO4 và hạ áp
 - Nhức đầu do thiếu ngủ, cho paracetamol và về nhà

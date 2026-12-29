@@ -120,49 +120,85 @@ Thai phụ tiểu cầu < 150.000
 Vì sao desmopressin tiêm sau kẹp rốn? :: Có thể gây tụt huyết áp mẹ, giảm tưới máu nhau.
 Vì sao người mang gen hemophilia A dễ băng huyết muộn? :: Yếu tố VIII tăng khi mang thai rồi tụt nhanh sau sinh.
 %% quiz
-#3
-Chị G., 33 tuổi, nặng 96 kg, thai 14 tuần, từng thuyên tắc phổi không rõ yếu tố khởi phát 4 năm trước. Hiện không khó thở, creatinin 0,6 mg/dL, tiểu cầu 230.000/mm³, không dị ứng heparin. Bác sĩ chọn dự phòng liều cao vì nguy cơ rất cao.
-? Theo bảng liều của giáo trình, liều enoxaparin nào đúng?
+#3 TH 65
+Thai phụ 33 tuổi, thai 14 tuần, đến khám để dự phòng huyết khối.
+Bệnh sử: Hiện không khó thở, chân không sưng.
+Tiền sử: Từng thuyên tắc phổi không rõ yếu tố khởi phát 4 năm trước. Không dị ứng heparin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Nặng 96 kg.
+Xét nghiệm cận lâm sàng:
+Creatinin 0,6 mg/dL; tiểu cầu 230.000/mm3.
+Hội chẩn: chọn dự phòng liều cao vì nguy cơ rất cao.
+? Theo bảng liều của giáo trình, liều enoxaparin phù hợp nhất là gì?
 - 40 mg × 1 lần/ngày, liều chuẩn cho mọi thai phụ
 - 60 mg × 1 lần/ngày, liều chuẩn của nhóm 91–130 kg
 + 40 mg × 2 lần/ngày, liều cao của nhóm 50–130 kg
 - 60 mg × 2 lần/ngày, liều cao của nhóm trên 130 kg
 = Bác sĩ đã chọn liều cao nên tra cột liều cao: 50–130 kg là 80 mg/ngày, chia 40 mg mỗi 12 giờ. 60 mg × 1 là liều chuẩn của nhóm 91–130 kg. 60 mg × 2 dành cho trên 130 kg. 40 mg × 1 là liều chuẩn của nhóm 50–90 kg.
-#4
-Chị H., 27 tuổi, thai 36 tuần, khám thường quy. Tiểu cầu 104.000/mm³ (quý 1: 212.000). HA 112/70, đạm niệu âm, AST 22, LDH 190, PT, aPTT bình thường, fibrinogen 4,8 g/L. Không chảy máu.
-? Hướng xử trí đúng?
+#4 CL 7
+Thai phụ 27 tuổi, thai 36 tuần, khám thường quy, lo vì tiểu cầu giảm.
+Bệnh sử: Không chảy máu, không nhức đầu.
+Tiền sử: Tiểu cầu quý 1 là 212.000/mm3.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Không chấm xuất huyết, lách không to.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 104.000/mm3; AST 22 U/L; LDH 190 U/L; đạm niệu âm tính.
+PT, aPTỉnh, tiếp xúc tốt, bình thường; fibrinogen 4,8 g/L.
+? Hướng xử trí phù hợp nhất là gì?
 - Truyền 1 khối tiểu cầu trước chuyển dạ, tránh gây tê ngoài màng cứng
 - Mổ lấy thai chủ động lúc 37 tuần để tránh chảy máu trong chuyển dạ
 - Prednison 1 mg/kg/ngày đến khi sinh, mục tiêu tiểu cầu trên 150.000
 + Theo dõi tiểu cầu định kỳ, chờ sinh thường, kiểm tra lại sau sinh
 = Giảm nhẹ trong quý 3, trước đó bình thường, huyết áp, men gan và đông máu bình thường: giảm tiểu cầu do thai kỳ. Không tăng chảy máu mẹ hay con. Cần đo lại sau sinh. Tiểu cầu ≥ 70.000 và ổn định thì vẫn tê vùng được.
-#4
-Chị N., 23 tuổi, thai 9 tuần, chảy máu nướu, chấm xuất huyết chân. Tiểu cầu 18.000/mm³, Hb 11,8, bạch cầu bình thường, PT, aPTT bình thường, phết máu không mảnh hồng cầu, HIV, viêm gan C âm.
-? Chẩn đoán và điều trị?
+#4 CD 7
+Thai phụ 23 tuổi, thai 9 tuần, đến khám vì chảy máu nướu.
+Bệnh sử: Chảy máu nướu, nổi chấm xuất huyết 1 tuần nay. Không sốt.
+Tiền sử: Không dùng thuốc, không bệnh gan.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Chấm xuất huyết hai cẳng chân, lách không to.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 18.000/mm3; Hb 11,8 g/dL; bạch cầu bình thường; PT, aPTỉnh, tiếp xúc tốt, bình thường.
+Phết máu không mảnh hồng cầu; HIV, viêm gan C âm tính.
+? Chẩn đoán và điều trị phù hợp nhất là gì?
 - Giảm tiểu cầu do thai kỳ, theo dõi mỗi tháng
 - DIC, huyết tương tươi đông lạnh và tủa lạnh
 - HELLP khởi phát sớm, chấm dứt thai kỳ
 + Giảm tiểu cầu miễn dịch, corticoid ± IVIG
 = Khởi phát quý 1, giảm sâu, đông máu bình thường: ITP. Dưới 30.000 và đang chảy máu nên phải điều trị. GT không giảm sâu trong quý 1; HELLP không xảy ra trước 20 tuần.
-#5
-Chị P., 34 tuổi, vừa sinh thường, đang khâu tầng sinh môn thì khó thở, SpO2 78%, HA 60/30, co giật rồi chảy máu ồ ạt. Tiểu cầu 41.000, PT dài thêm 8 giây, fibrinogen 0,7 g/L, D-dimer > 5.000 ng/mL. Tử cung còn co được.
-? Đánh giá và ưu tiên xử trí?
+#5 CD
+Sản phụ 34 tuổi, đột ngột khó thở khi đang khâu tầng sinh môn sau sinh thường.
+Bệnh sử: Khó thở, co giật rồi chảy máu ồ ạt.
+Tiền sử: Không động kinh, không tăng huyết áp.
+Khám: Mất ý thức, mạch 138 lần/phút, huyết áp 60/30 mmHg, nhiệt độ 36,4 độ C, nhịp thở 34 lần/phút, SpO2 78% (khí trời). Tử cung còn co được, máu chảy không đông.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 41.000/mm3; PT dài thêm 8 giây; fibrinogen 0,7 g/L; D-dimer > 5.000 ng/mL.
+? Đánh giá và ưu tiên xử trí phù hợp nhất là gì?
 - Thuyên tắc phổi khối lớn: heparin liều điều trị ngay, chụp CT ngực, thở oxy lưu lượng cao
 - Đờ tử cung gây mất máu: oxytocin, misoprostol, xoa đáy, truyền dịch tinh thể 3 L
 + Thuyên tắc ối có DIC: hồi sức, truyền máu khối lượng lớn, fibrinogen, huyết tương, tiểu cầu
 - Sản giật sau sinh: MgSO4 tấn công, hạ áp, kiểm soát đường thở rồi theo dõi tiểu cầu
 = Suy hô hấp, trụy mạch và DIC tức thời quanh lúc sinh gợi ý thuyên tắc ối. Điểm: tiểu cầu 2, PT 2, fibrinogen 1, D-dimer 2 = 7. Không có điều trị đặc hiệu; hồi sức và bù yếu tố đông máu là chính. Heparin làm nặng chảy máu.
-#4
-Chị K., 36 tuổi, 74 kg, thai 10 tuần sau thụ tinh ống nghiệm. Tiền sử huyết khối tĩnh mạch sâu chân trái năm 2023 khi dùng thuốc tránh thai phối hợp. Creatinin bình thường. Siêu âm chân hiện bình thường.
-? Dự phòng nào đúng?
+#4 PB 65
+Thai phụ 36 tuổi, thai 10 tuần sau thụ tinh ống nghiệm, đến khám để hỏi về nguy cơ huyết khối.
+Bệnh sử: Chân không sưng, không khó thở.
+Tiền sử: Huyết khối tĩnh mạch sâu chân trái năm 2023 khi dùng thuốc tránh thai phối hợp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Nặng 74 kg.
+Xét nghiệm cận lâm sàng:
+Creatinin bình thường.
+Siêu âm chân hiện bình thường.
+? Cách dự phòng phù hợp nhất là gì?
 - Warfarin suốt thai kỳ, INR 2–3, đổi sang heparin lúc 36 tuần
 - Chỉ dự phòng từ sau sinh đến 6 tuần vì siêu âm chân bình thường
 - Aspirin 81 mg mỗi ngày kèm vớ áp lực đến khi sinh là đủ
 + Enoxaparin dự phòng từ bây giờ đến ít nhất 6 tuần sau sinh
 = Tiền sử VTE liên quan estrogen, tuổi trên 35 và hỗ trợ sinh sản: nguy cơ cao, nên dùng từ đầu thai kỳ. LMWH không qua nhau. Về liều cho 74 kg: giáo trình xếp tiền sử DVT vào liều cao (40 mg × 2 lần/ngày). ACOG và thử nghiệm Highlow 2022 cho thấy từng DVT một lần liên quan estrogen, không có bệnh tăng đông thì liều chuẩn 40 mg × 1 lần/ngày là đủ. Warfarin gây dị tật.
-#5
-Ngày thứ 6 sau mổ vì HELLP, tiểu cầu chị T. vẫn 24.000, LDH 1.900, creatinin 2,6 mg/dL, lú lẫn, sốt 38,1°C. AST đã về bình thường. PT, aPTT, fibrinogen bình thường. Phết máu nhiều mảnh hồng cầu.
-? Bước tiếp theo?
+#5 CD 7
+Sản phụ 31 tuổi, ngày thứ 6 sau mổ vì HELLP, lú lẫn và tiểu cầu không hồi phục.
+Bệnh sử: Sốt, lú lẫn từ sáng.
+Tiền sử: Trước mang thai khỏe mạnh.
+Khám: Lú lẫn, mạch 104 lần/phút, huyết áp 138/84 mmHg, nhiệt độ 38,1 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Chấm xuất huyết ở chân, vết mổ khô.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 24.000/mm3; LDH 1.900 U/L; creatinin 2,6 mg/dL; AST đã về bình thường.
+PT, aPTT, fibrinogen bình thường.
+Phết máu: nhiều mảnh hồng cầu.
+? Bước tiếp theo phù hợp nhất là gì?
 - Truyền tiểu cầu hằng ngày đến khi trên 50.000, theo dõi tri giác
 - Chờ thêm 1 tuần vì HELLP có thể kéo dài, corticoid liều cao
 - Heparin liều điều trị vì DIC, bù fibrinogen và huyết tương tươi

@@ -82,49 +82,76 @@ Thai phụ nghi bệnh tim
 Ba cửa sổ dễ mất bù? :: Cuối thai kỳ, chuyển dạ, 24–48 giờ sau sinh.
 Vì sao hẹp hai lá dễ phù phổi khi có thai? :: Nhịp nhanh rút ngắn tâm trương, cộng thể tích tăng, làm tăng áp nhĩ trái.
 %% quiz
-#4
-Chị S., 29 tuổi, thai 28 tuần, từng thấp tim lúc nhỏ. Hai tuần nay khó thở khi nằm. Mạch 112, HA 105/65, SpO2 94%, ran ẩm hai đáy phổi, rù tâm trương ở mỏm tim. Tim thai 150.
-? Đánh giá và bước tiếp theo đúng nhất?
+#4 CD
+Thai phụ 29 tuổi, thai 28 tuần, nhập khoa Cấp cứu vì khó thở.
+Bệnh sử: Hai tuần nay khó thở khi nằm. Không sốt, không ho đàm mủ.
+Tiền sử: Thấp tim lúc nhỏ.
+Khám: Tỉnh, mạch 112 lần/phút, huyết áp 105/65 mmHg, nhiệt độ 36,7 độ C, nhịp thở 26 lần/phút, SpO2 94% (khí trời). Ran ẩm hai đáy phổi, rù tâm trương ở mỏm tim. Tim thai 150 lần/phút.
+? Đánh giá và bước tiếp theo phù hợp nhất là gì?
 + Nghi hẹp hai lá mất bù: nhập viện, siêu âm tim, hội chẩn tim – sản, hạn chế dịch
 - Viêm phổi cộng đồng: kháng sinh uống, X-quang phổi sau sinh, theo dõi ngoại trú
 - Khó thở sinh lý thai kỳ: nằm đầu cao, bổ sung sắt, hẹn khám lại sau 2 tuần
 - Thiếu dịch: truyền 1 L Ringer lactat vì mạch nhanh và huyết áp thấp
 = Khó thở khi nằm, SpO2 giảm, ran và rù tâm trương là dấu báo động, không phải sinh lý. Tiền căn thấp tim hướng tới hẹp hai lá. Truyền dịch làm phù phổi nặng hơn. Cần siêu âm đánh giá mức hẹp và áp lực phổi.
-#3
-Chị G., 26 tuổi, thai 20 tuần, thông liên nhĩ đã đóng lúc 6 tuổi. Không khó thở, SpO2 99%. Siêu âm tim: EF 65%, không shunt tồn lưu, áp lực phổi bình thường.
-? Tư vấn đúng nhất?
+#3 TL
+Thai phụ 26 tuổi, thai 20 tuần, đến khám vì từng mổ tim lúc nhỏ.
+Bệnh sử: Không khó thở, làm việc nhà bình thường.
+Tiền sử: Thông liên nhĩ đã đóng lúc 6 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Không âm thổi, không phù.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 65%, không shunt tồn lưu, áp lực phổi bình thường.
+? Tư vấn phù hợp nhất là gì?
 - mWHO I, không cần siêu âm tim thai vì lỗ thông đã đóng hoàn toàn
 - mWHO IV, khuyên chấm dứt thai kỳ sớm và triệt sản sau đó
 - mWHO III, khám tim mỗi 2 tuần, mổ lấy thai chủ động lúc 37 tuần
 + mWHO I, siêu âm tim thai 18–22 tuần, dự kiến sinh ngả âm đạo đủ tháng
 = Tổn thương đơn giản đã sửa tốt là mWHO I. Mẹ có tim bẩm sinh nên cần siêu âm tim thai 18–22 tuần. Không có chỉ định tim mạch cho mổ. Vẫn khám tim 1–2 lần trong thai kỳ.
-#5
-Chị N., 27 tuổi, thai 9 tuần, thông liên thất lớn không mổ, tím nhẹ từ thiếu niên. SpO2 82%, ngón tay dùi trống, T2 mạnh. Siêu âm: shunt phải–trái, áp lực ĐMP tâm thu 95 mmHg. Chị rất muốn giữ con.
-? Tư vấn nào phù hợp nhất?
+#5 TL
+Thai phụ 27 tuổi, thai 9 tuần, đến khám thai lần đầu, rất muốn giữ con.
+Bệnh sử: Mệt, khó thở khi đi bộ trên đường bằng.
+Tiền sử: Thông liên thất lớn không mổ, tím nhẹ từ thiếu niên.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 82% (khí trời). Ngón tay dùi trống, T2 mạnh.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: shunt phải–trái, áp lực động mạch phổi tâm thu 95 mmHg.
+? Tư vấn phù hợp nhất là gì?
 - Eisenmenger là mWHO III; giữ thai, thở oxy tại nhà, khám tim mỗi 3 tháng tại địa phương
 - Shunt lớn còn đảo ngược được; mổ đóng lỗ thông ngay trong tam cá nguyệt 2 rồi giữ thai
 - Tăng áp phổi do thai; dùng thuốc giãn mạch ngoại biên để giảm shunt và theo dõi SpO2
 + Eisenmenger là mWHO IV, tử vong mẹ rất cao; tư vấn chấm dứt sớm tại trung tâm có Heart Team
 = Shunt đảo chiều với áp phổi rất cao là Eisenmenger. Đóng lỗ thông lúc này chống chỉ định. Giãn mạch hệ thống làm tăng shunt phải–trái, thiếu oxy nặng hơn. Tư vấn phải nói rõ nguy cơ và tôn trọng quyết định; nếu giữ thai phải theo dõi ở trung tâm chuyên sâu.
-#4
-Chị L., 30 tuổi, mWHO II–III (hẹp hai lá nhẹ), sinh thường được 1 giờ, mất máu 300 mL. Đột ngột khó thở, bọt hồng, mạch 130, HA 100/60, SpO2 86%, ran ẩm khắp phổi. Đã truyền 2 L dịch trong chuyển dạ.
-? Chẩn đoán và xử trí đầu tiên?
+#4 CD 22
+Sản phụ 30 tuổi, đột ngột khó thở 1 giờ sau sinh thường.
+Bệnh sử: Mất máu 300 mL. Đã truyền 2 L dịch trong chuyển dạ. Ho bọt hồng.
+Tiền sử: Hẹp hai lá nhẹ, mWHO II–III.
+Khám: Bứt rứt, mạch 130 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 86% (khí trời). Ran ẩm khắp phổi. Tử cung co hồi tốt.
+? Chẩn đoán và xử trí đầu tiên phù hợp nhất là gì?
 - Thuyên tắc ối: đặt nội khí quản, truyền huyết tương tươi, oxytocin
 + Phù phổi cấp do máu dồn về tim: ngồi, oxy, furosemid TM, kiểm soát nhịp
 - Cơn hen cấp: khí dung salbutamol, corticoid TM, theo dõi SpO2
 - Sốc mất máu sau sinh: nằm đầu thấp, oxy, truyền nhanh thêm 1 L dịch
 = Sau sổ nhau máu tự truyền từ tử cung và hết chèn tĩnh mạch chủ làm tăng tiền tải, cộng 2 L dịch, trên nền hẹp hai lá. Bọt hồng và ran ẩm khắp phổi gợi ý phù phổi. Salbutamol làm nhanh nhịp, rút ngắn đổ đầy thất trái. Mất 300 mL không gây sốc.
-#4
-Chị V., 32 tuổi, sinh mổ 5 tuần trước. Khó thở tăng dần, phù chân, ho về đêm. Mạch 118, HA 110/75, T3, ran đáy phổi. Siêu âm: thất trái giãn, EF 28%, không bệnh van, không bệnh mạch vành. Trước thai khỏe mạnh.
-? Chẩn đoán và lời khuyên quan trọng nhất cho lần mang thai sau?
+#4 CD
+Phụ nữ 32 tuổi, nhập viện vì khó thở tăng dần, sinh mổ 5 tuần trước.
+Bệnh sử: Khó thở, phù chân, ho về đêm.
+Tiền sử: Trước mang thai khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 110/75 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 94% (khí trời). T3, ran đáy phổi, phù hai chân.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: thất trái giãn, EF 28%, không bệnh van.
+Chụp mạch vành: bình thường.
+? Chẩn đoán và lời khuyên quan trọng, phù hợp nhất cho lần mang thai sau là gì?
 - Thuyên tắc phổi; tránh thai 3 tháng, kháng đông ở thai kỳ sau
 - Hẹp hai lá chưa phát hiện; nong van rồi mang thai lại
 - Thiếu máu hậu sản; có thể mang thai lại khi Hb trên 11 g/dL
 + Bệnh cơ tim chu sinh; không nên có thai lại nếu EF chưa hồi phục
 = Suy tim mới, EF < 45% trong các tháng sau sinh, không nguyên nhân khác: bệnh cơ tim chu sinh. EF chưa hồi phục thuộc mWHO IV. Cần tư vấn tránh thai hiệu quả cao ngay trước khi xuất viện.
-#5
-Chị T., 31 tuổi, van hai lá cơ học, uống warfarin 6 mg/ngày, thai 39 tuần, vào viện vì chuyển dạ: cổ tử cung mở 4 cm, tim thai 140. INR 3,1. Mẹ ổn định huyết động.
-? Hướng xử trí hợp lý nhất?
+#5 CT
+Sản phụ 31 tuổi, thai 39 tuần, vào viện vì chuyển dạ.
+Bệnh sử: Đau bụng từng cơn 5 giờ, chưa vỡ ối.
+Tiền sử: Van hai lá cơ học, uống warfarin 6 mg/ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Tiếng van cơ học rõ. Cổ tử cung mở 4 cm, tim thai 140 lần/phút.
+Xét nghiệm cận lâm sàng:
+INR 3,1; Hb 11,8 g/dL; tiểu cầu bình thường.
+? Hướng xử trí phù hợp nhất là gì?
 - Sinh thường vì cổ tử cung đang mở tốt, giác hút khi mở trọn để giảm gắng sức
 - Tiêm vitamin K 10 mg cho mẹ rồi sinh thường ngay trong 1–2 giờ tới
 - Ngưng warfarin, bắc cầu heparin, cắt gò và chờ 5 ngày cho INR về bình thường

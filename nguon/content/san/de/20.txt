@@ -1,59 +1,93 @@
-#4t
-? Vì sao HPV âm tính được hẹn lại sau 5 năm, còn Pap đơn thuần âm tính chỉ 3 năm?
+#4c CL
+Phụ nữ 35 tuổi, đến nhận kết quả HPV âm tính, thắc mắc vì sao được hẹn 5 năm trong khi chị gái làm Pap âm tính chỉ được hẹn 3 năm.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Chưa từng có kết quả bất thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: cổ tử cung trơn láng.
+Xét nghiệm cận lâm sàng:
+HPV nguy cơ cao: âm tính.
+Chị gái: Pap đơn thuần, không tổn thương trong biểu mô.
+? Lý do phù hợp nhất là gì?
 - HPV rẻ hơn nên làm thưa được
 - Pap làm tổn thương cổ tử cung nên phải kiểm tra lại
 - HPV âm tính nghĩa là đã miễn dịch suốt đời
 + HPV nhạy hơn, âm tính thì rất ít bỏ sót tổn thương
 = Độ nhạy của một lần Pap thường thấp (khoảng 58% theo slide) nên phải lặp lại dày hơn. HPV âm tính cho giá trị tiên đoán âm cao, và từ nhiễm mới đến ung thư mất nhiều năm.
-#3t
-? Kết quả Pap ghi "không thấy tế bào cổ trong". Điều này có ý nghĩa gì?
+#3c CL
+Phụ nữ 39 tuổi, đến nhận kết quả Pap.
+Bệnh sử: Không triệu chứng, kinh đều.
+Tiền sử: Từng đốt điện cổ tử cung 6 năm trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: lỗ cổ tử cung hẹp, không tổn thương.
+Xét nghiệm cận lâm sàng:
+Pap: không tổn thương trong biểu mô; ghi chú "không thấy tế bào cổ trong".
+? Ý nghĩa phù hợp nhất của ghi chú này là gì?
 + Có thể chưa lấy trúng vùng chuyển tiếp
 - Chắc chắn có tổn thương trong kênh cổ tử cung
 - Người bệnh đã mãn kinh, không cần làm lại
 - Mẫu bị nhiễm máu nên không đọc được
 = Tế bào cổ trong chứng tỏ que đã lấy qua vùng chuyển tiếp, nơi phát sinh hầu hết tổn thương. Khoảng 60% âm tính giả là do khâu lấy mẫu.
-#4t
-? Vì sao ACS 2020 không khuyến cáo thử HPV cho người dưới 25 tuổi?
+#4c PB
+Bệnh nhân nữ, 21 tuổi, đến khám, xin làm xét nghiệm HPV vì bạn cùng phòng vừa có kết quả dương tính.
+Bệnh sử: Không triệu chứng. Có một bạn tình 2 năm nay.
+Tiền sử: Đã tiêm đủ vắc xin HPV. Không suy giảm miễn dịch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: cổ tử cung lộ tuyến nhẹ, không khí hư bất thường.
+? Theo ACS 2020, lý do phù hợp nhất để chưa thử HPV cho người này là gì?
 - HPV không lây ở nhóm tuổi này
 - Mẫu bệnh phẩm khó lấy ở người trẻ
 + Nhiễm rất hay gặp nhưng đa số tự khỏi, dễ điều trị quá mức
 - Vắc xin làm xét nghiệm HPV dương tính giả ở phần lớn người trẻ
 = Ở tuổi này nhiễm HPV thoáng qua rất phổ biến, ung thư lại hiếm. Tầm soát sớm dẫn đến soi, sinh thiết, khoét chóp không cần thiết và tăng nguy cơ sinh non sau này.
-#3c
-Chị P., 29 tuổi, đã tiêm đủ 3 mũi vắc xin HPV năm 16 tuổi, có một bạn tình, chưa từng tầm soát, không triệu chứng. Chị hỏi có cần xét nghiệm nữa không.
-? Tư vấn nào đúng?
+#3c PB
+Bệnh nhân nữ, 29 tuổi, đến khám, hỏi có cần xét nghiệm tầm soát nữa không vì đã tiêm vắc xin.
+Bệnh sử: Không triệu chứng. Có một bạn tình.
+Tiền sử: Tiêm đủ 3 mũi vắc xin HPV năm 16 tuổi. Chưa từng tầm soát.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: cổ tử cung trơn láng.
+? Tư vấn phù hợp nhất là gì?
 - Không cần, vắc xin đã bảo vệ hoàn toàn
 - Chỉ cần tiêm nhắc một mũi mỗi 10 năm
 - Chỉ xét nghiệm khi có ra máu sau giao hợp
 + Vẫn xét nghiệm HPV mỗi 5 năm từ bây giờ
 = Vắc xin không bao phủ mọi type nguy cơ cao nên vẫn tầm soát như người chưa tiêm: 25–65 tuổi, HPV mỗi 5 năm là ưu tiên. Đợi ra máu mới khám thì thường đã muộn.
-#3c
-Bà N., 68 tuổi, PARA 5005, mãn kinh 17 năm, chưa từng làm Pap hay HPV. Khám vì sa sinh dục nhẹ. Cổ tử cung teo, trơn láng, không ra máu.
-? Về tầm soát ung thư cổ tử cung, nên làm gì?
+#3c PB
+Phụ nữ 68 tuổi, PARA 5005, đến khám vì sa sinh dục nhẹ.
+Bệnh sử: Tức nặng vùng âm đạo khi đứng lâu. Không ra máu.
+Tiền sử: Mãn kinh 17 năm. Chưa từng làm Pap hay HPV.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 132/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). Cổ tử cung teo, trơn láng.
+? Về tầm soát ung thư cổ tử cung, việc nên làm phù hợp nhất là gì?
 - Không cần vì đã trên 65 tuổi và không triệu chứng
 + Vẫn tầm soát vì chưa từng có kết quả âm tính
 - Chỉ siêu âm đo nội mạc tử cung
 - Cắt tử cung dự phòng
 = Chỉ ngưng sau 65 tuổi khi đã có 3 Pap âm hoặc 2 co-test âm trong 10 năm, lần gần nhất trong 5 năm. Bà chưa đủ điều kiện. Teo niêm mạc thì dùng estrogen tại chỗ trước khi lấy mẫu.
-#4c
-Chị B., 33 tuổi, PARA 1001, không triệu chứng. Pap: ASC-H. Mỏ vịt thấy cổ tử cung bình thường. Chị hỏi có thể thử HPV trước, âm tính thì khỏi soi được không.
-? Trả lời nào đúng?
+#4c CL
+Phụ nữ 33 tuổi, PARA 1001, đến nhận kết quả Pap, xin thử HPV trước, "âm tính thì khỏi soi".
+Bệnh sử: Không triệu chứng.
+Tiền sử: Không suy giảm miễn dịch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: cổ tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Pap: ASC-H.
+? Trả lời phù hợp nhất là gì?
 - Được, nếu HPV âm tính thì hẹn lại sau 5 năm
 - Lặp lại Pap sau 4–6 tháng
 - Khoét chóp ngay, không cần soi
 + Cần soi cổ tử cung, bất kể kết quả HPV
 = ASC-H nghĩa là chưa loại trừ được HSIL, nguy cơ CIN 2+ đủ cao để soi ngay. Dùng HPV để phân loại hoặc lặp Pap chỉ áp dụng cho ASC-US.
-#4c
-Bà L., 52 tuổi, cắt tử cung toàn phần 3 năm trước vì u xơ to. Giải phẫu bệnh tình cờ có CIN 3 ở cổ tử cung, bờ cắt âm tính. Nay không triệu chứng, mỏm âm đạo trơn láng.
-? Theo dõi nào đúng?
+#4c PB
+Phụ nữ 52 tuổi, đến khám kiểm tra 3 năm sau cắt tử cung toàn phần.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Cắt tử cung vì u xơ to. Giải phẫu bệnh tình cờ có CIN 3 ở cổ tử cung, bờ cắt âm tính.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mỏm âm đạo trơn láng.
+? Cách theo dõi phù hợp nhất là gì?
 - Không cần vì không còn cổ tử cung
 + Tiếp tục tầm soát ở mỏm âm đạo đủ 25 năm
 - Chỉ khám khi ra máu âm đạo
 - CT bụng chậu mỗi năm một lần
 = Người cắt tử cung toàn phần chỉ được ngưng nếu không có CIN 2+ trong 25 năm. Bà có CIN 3 nên còn nguy cơ tổn thương ở âm đạo, phải tiếp tục lấy mẫu mỏm cắt.
-#3c
-Tại trạm y tế xã, chị D., 36 tuổi, được bôi acid acetic 5%. Sau 1 phút, mép trước vùng chuyển tiếp hiện mảng trắng đục, bờ rõ, chiếm 1/4 chu vi. Không khối sùi, không loét.
-? Kết luận và bước tiếp theo?
+#3c CL
+Phụ nữ 36 tuổi, đến trạm y tế xã tầm soát ung thư cổ tử cung bằng acid acetic.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Chưa từng tầm soát.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Sau bôi acid acetic 5% 1 phút, mép trước vùng chuyển tiếp hiện mảng trắng đục, bờ rõ, chiếm 1/4 chu vi. Không khối sùi, không loét.
+? Kết luận và bước tiếp theo phù hợp nhất là gì?
 - VIA âm tính, hẹn lại sau 5 năm
 - Ung thư cổ tử cung, chuyển cắt tử cung toàn phần
 + VIA dương tính, chuyển soi và sinh thiết

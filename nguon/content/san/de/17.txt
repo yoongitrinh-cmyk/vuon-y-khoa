@@ -1,61 +1,101 @@
-#3t
-? Người phụ nữ có quan hệ nguy cơ 12 ngày trước, nay sốt, nổi hạch. Test kháng thể HIV âm tính. Kết luận nào đúng?
+#3c CL 3
+Bệnh nhân nữ, 27 tuổi, đến khám vì sốt và nổi hạch, lo nhiễm HIV.
+Bệnh sử: Sốt 3 ngày, đau họng, nổi hạch. Có quan hệ nguy cơ 12 ngày trước.
+Tiền sử: Xét nghiệm HIV 6 tháng trước âm tính.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 38,2 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Hạch cổ và nách hai bên 1 cm, họng đỏ.
+Xét nghiệm cận lâm sàng:
+Test kháng thể HIV âm tính; β-hCG âm tính.
+? Kết luận phù hợp nhất là gì?
 - Không nhiễm HIV, không cần thử lại
 - Test bị lỗi vì đang sốt, chờ hết sốt rồi mới kết luận
 + Có thể đang trong cửa sổ huyết thanh, cần thử lại
 - Đã chuyển sang giai đoạn AIDS nên mất kháng thể
 = Kháng thể cần vài tuần mới đủ để phát hiện, trong khi tải lượng virus lúc này rất cao. Cần thử lại và làm xét nghiệm kháng nguyên hoặc PCR nếu nghi nhiễm cấp.
-#4t
-? Bốn thai phụ nhiễm HIV ở tuần 36. Ai có nguy cơ lây cho con cao nhất?
+#4c TL 3
+Bốn thai phụ nhiễm HIV cùng tái khám ở tuần thai 36 để xếp mức nguy cơ lây cho con.
+Bệnh sử: Cả bốn không triệu chứng, chưa chuyển dạ, ối còn.
+Tiền sử: Cả bốn đã được cho ARV, mức tuân thủ khác nhau.
+Khám: Cả bốn có sinh hiệu bình thường, ngôi đầu, tim thai tốt.
+Xét nghiệm cận lâm sàng:
+CD4 và tải lượng HIV của từng người ghi trong các lựa chọn dưới đây.
+? Người nào có nguy cơ lây cho con cao nhất là phù hợp nhất?
 - CD4 170, tải lượng dưới 50 bản sao/mL
 - CD4 480, tải lượng dưới 50 bản sao/mL
 - CD4 330, tải lượng 300 bản sao/mL
 + CD4 640, tải lượng 86.000 bản sao/mL
 = Tải lượng virus là yếu tố quan trọng nhất, hơn cả CD4. CD4 cao cho biết miễn dịch của mẹ còn tốt, không bảo vệ con. Đây là lý do đo tải lượng ở tuần 34–36.
-#4t
-? Vì sao nuôi hỗn hợp (vừa bú mẹ vừa sữa ngoài) lây HIV nhiều hơn bú mẹ hoàn toàn?
+#4c CS 3
+Sản phụ 28 tuổi, nhiễm HIV, đang cho con 5 tuần tuổi bú mẹ hoàn toàn, định cho bú dặm thêm sữa bò.
+Bệnh sử: Mẹ uống ARV đều. Nghĩ rằng "bớt sữa mẹ thì bớt virus". Trẻ tăng cân tốt.
+Tiền sử: Tải lượng lúc sinh 420 bản sao/mL.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Hai vú mềm, đầu vú không nứt.
+Xét nghiệm cận lâm sàng:
+PCR HIV của trẻ lúc sinh âm tính.
+? Lý do phù hợp nhất khiến nuôi hỗn hợp lây nhiều hơn là gì?
 + Thức ăn ngoài làm viêm niêm mạc ruột, virus dễ xâm nhập
 - Sữa công thức làm tăng số virus trong sữa mẹ
-- Bé bú ít hơn nên thuốc ARV trong sữa mẹ không còn tác dụng
-- Sữa công thức làm mất kháng thể ở gan của bé
+- Trẻ bú ít hơn nên thuốc ARV trong sữa mẹ không còn tác dụng
+- Sữa công thức làm mất kháng thể ở gan của trẻ
 = Sữa ngoài hoặc nước, bột làm tổn thương lớp niêm mạc ruột non nớt, tăng tính thấm với virus trong sữa mẹ. Vì vậy chọn một trong hai cách, không trộn trong 6 tháng đầu.
-#3c
-Chị V., 26 tuổi, phát hiện HIV lúc 33 tuần, uống TDF + 3TC + DTG đều. Tải lượng lúc 36 tuần: 3.900 bản sao/mL. Sinh thường lúc 38 tuần, bé 2.900 g khỏe. Gia đình đủ điều kiện nuôi bằng sữa công thức hoàn toàn.
-? Dự phòng ARV nào cho bé?
+#3c TH 3
+Trẻ gái, 3 giờ tuổi, con của mẹ nhiễm HIV.
+Bệnh sử: Sinh thường lúc 38 tuần, nặng 2.900 g, khóc to. Gia đình đủ điều kiện nuôi bằng sữa công thức hoàn toàn.
+Tiền sử: Mẹ 26 tuổi, phát hiện HIV lúc 33 tuần, uống TDF + 3TC + DTG đều. Tải lượng lúc 36 tuần: 3.900 bản sao/mL.
+Khám: Hồng, mạch 140 lần/phút, huyết áp 66/40 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 97% (khí trời). Khám bình thường.
+? Cách dự phòng ARV phù hợp nhất cho trẻ là gì?
 - Nevirapin một liều duy nhất sau sinh
 - Zidovudin đơn thuần trong 6 tuần
 + Zidovudin và nevirapin trong 6 tuần
 - Không cần vì mẹ đã uống thuốc đều
 = Mẹ điều trị muộn, tải lượng gần sinh > 1.000 bản sao/mL: con nguy cơ cao, cần hai thuốc trong 6 tuần, bắt đầu ngay sau sinh. Một thuốc chỉ dành cho nhóm nguy cơ thấp không bú mẹ.
-#4c
-Bé 9 ngày tuổi, sinh thường tại nhà, đang bú mẹ hoàn toàn. Hôm nay mẹ mới được khẳng định nhiễm HIV, chưa điều trị, không có điều kiện mua sữa công thức. Bé khỏe, tăng cân tốt.
-? Hướng xử trí nào đúng?
-- Đã quá 72 giờ nên không cho bé uống thuốc nữa
-- Cho bé bú xen kẽ sữa bò để giảm phơi nhiễm
-- Test kháng thể cho bé, dương tính mới điều trị
-+ Mẹ uống ARV ngay, bé vẫn uống dự phòng, làm PCR
+#4c PB 3
+Trẻ nam, 9 ngày tuổi, được đưa đến khám vì mẹ mới được khẳng định nhiễm HIV hôm nay.
+Bệnh sử: Trẻ bú mẹ hoàn toàn, tăng cân tốt. Gia đình không có điều kiện mua sữa công thức.
+Tiền sử: Sinh thường tại nhà. Mẹ chưa điều trị.
+Khám: Hồng, mạch 138 lần/phút, huyết áp 68/42 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 98% (khí trời). Khám bình thường, rốn khô.
+? Hướng xử trí phù hợp nhất là gì?
+- Đã quá 72 giờ nên không cho trẻ uống thuốc nữa
+- Cho trẻ bú xen kẽ sữa bò để giảm phơi nhiễm
+- Test kháng thể cho trẻ, dương tính mới điều trị
++ Mẹ uống ARV ngay, trẻ vẫn uống dự phòng, làm PCR
 = Mốc 72 giờ áp dụng khi không bú mẹ. Còn bú là còn phơi nhiễm nên bé vẫn được dự phòng. Mẹ ARV ngay để giảm tải lượng. Kháng thể của bé dưới 18 tháng là của mẹ, phải dùng PCR.
-#4c
-Chị C., 31 tuổi, dùng TDF + 3TC + DTG 4 năm, tải lượng luôn dưới ngưỡng. Thai 24 tuần, nghén nhiều, hay bỏ thuốc 2–3 ngày/tuần. Tải lượng hôm nay 2.700 bản sao/mL, CD4 540.
-? Bước tiếp theo phù hợp nhất?
+#4c PH 3
+Thai phụ 31 tuổi, thai 24 tuần, nhiễm HIV, tái khám vì tải lượng tăng.
+Bệnh sử: Nghén nhiều, hay bỏ thuốc 2–3 ngày/tuần.
+Tiền sử: Dùng TDF + 3TC + DTG 4 năm, tải lượng luôn dưới ngưỡng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Môi hơi khô, tim thai 148 lần/phút.
+Xét nghiệm cận lâm sàng:
+Tải lượng hôm nay 2.700 bản sao/mL; CD4 540 tế bào/mm3.
+? Bước tiếp theo phù hợp nhất là gì?
 + Trị nôn, hỗ trợ tuân thủ, đo lại tải lượng sớm
 - Đổi ngay sang phác đồ bậc hai
 - Ngưng ARV đến khi hết nghén
 - Hẹn mổ lấy thai chủ động lúc 34 tuần để tránh lây
 = Tải lượng tăng do bỏ thuốc, chưa phải thất bại điều trị. Sửa nguyên nhân rồi đo lại. Ngưng thuốc làm tải lượng tăng thêm và gây kháng thuốc. Mốc 34–36 tuần mới xếp nguy cơ lây.
-#3c
-Chị S., 28 tuổi, HIV, tải lượng lúc 35 tuần dưới 20 bản sao/mL. Thai 39 tuần, chuyển dạ mở 4 cm, ối còn, 3 cơn gò/10 phút, CTG nhóm I, ngôi đầu.
-? Cách theo dõi chuyển dạ nào đúng?
+#3c CT 3
+Sản phụ 28 tuổi, thai 39 tuần, nhiễm HIV, vào viện vì chuyển dạ.
+Bệnh sử: Đau bụng từng cơn 3 giờ.
+Tiền sử: Uống ARV đều.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Cổ tử cung mở 4 cm, ối còn, 3 cơn gò/10 phút, ngôi đầu.
+Xét nghiệm cận lâm sàng:
+Tải lượng lúc 35 tuần dưới 20 bản sao/mL.
+CTG nhóm I.
+? Cách theo dõi chuyển dạ phù hợp nhất là gì?
 - Bấm ối sớm và gắn điện cực da đầu
 + Giữ màng ối, theo dõi CTG ngoài, tiếp tục ARV
 - Mổ lấy thai ngay để giảm lây cho con, tiếp tục ARV
 - Ngưng ARV khi chuyển dạ, dùng lại sau sinh
 = Ối vỡ càng lâu càng dễ lây, thủ thuật làm trầy da đầu bé cũng vậy. Tải lượng dưới ngưỡng thì mổ không có lợi thêm. ARV phải uống liên tục cả trong chuyển dạ.
-#4c
-Chị G., 23 tuổi, không khám thai, test nhanh HIV có phản ứng lúc chuyển dạ. Mẹ và bé đã được cho ARV, bé tạm bú sữa công thức. Hôm nay, 2 ngày sau sinh, xét nghiệm khẳng định bằng 3 phương pháp: âm tính. Không có hành vi nguy cơ gần đây.
-? Xử trí nào đúng?
+#4c CL 3
+Sản phụ 23 tuổi, ngày thứ 2 sau sinh, nhận kết quả khẳng định HIV.
+Bệnh sử: Test nhanh HIV có phản ứng lúc chuyển dạ. Mẹ và trẻ đã được cho ARV, trẻ tạm bú sữa công thức.
+Tiền sử: Không khám thai. Không có hành vi nguy cơ gần đây.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Vú căng sữa, tử cung co hồi tốt.
+Xét nghiệm cận lâm sàng:
+Xét nghiệm khẳng định bằng 3 phương pháp: âm tính.
+? Xử trí phù hợp nhất là gì?
 - Tiếp tục ARV cho mẹ suốt đời cho chắc
-- Ngưng thuốc cho mẹ, bé uống đủ 6 tuần
-- Bé uống đủ 6 tuần, không cho bú mẹ
-+ Ngưng ARV cho cả mẹ và bé, cho bú mẹ
+- Ngưng thuốc cho mẹ, trẻ uống đủ 6 tuần
+- Trẻ uống đủ 6 tuần, không cho bú mẹ
++ Ngưng ARV cho cả mẹ và trẻ, cho bú mẹ
 = Test nhanh dương giả là có thể, vì vậy phải khẳng định. Khi kết quả khẳng định âm và không có nguy cơ trong giai đoạn cửa sổ thì ngưng thuốc và khuyến khích bú mẹ như bình thường.

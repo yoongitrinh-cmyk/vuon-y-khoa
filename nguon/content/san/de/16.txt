@@ -1,89 +1,153 @@
-#4t
-? Bấm ối trong nhau bong non có lợi vì lý do nào?
+#4c CS
+Sản phụ 29 tuổi, thai 32 tuần, nhau bong non thể nặng, thai đã mất, được chỉ định bấm ối.
+Bệnh sử: Đau bụng liên tục. Người nhà hỏi vì sao đang chảy máu mà còn bấm ối.
+Tiền sử: Lần trước sinh thường.
+Khám: Tỉnh, mạch 102 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời) sau truyền máu. Tử cung cứng, cổ tử cung mở 4 cm, ối phồng căng.
+Xét nghiệm cận lâm sàng:
+Fibrinogen 1,9 g/L; tiểu cầu 96.000/mm3.
+? Lợi ích phù hợp nhất của bấm ối là gì?
 - Làm nhau bám lại vào thành tử cung khi tử cung xẹp xuống
 - Giúp siêu âm thấy khối máu tụ rõ hơn
 + Giảm áp lực buồng ối, bớt thromboplastin vào máu mẹ
 - Tăng lượng ối để che chở thai nhi
 = Áp lực trong buồng ối giảm thì thromboplastin mô ít bị đẩy vào tuần hoàn mẹ, bớt nguy cơ DIC, đồng thời thúc đẩy chuyển dạ. Nhau đã bong thì không bám lại được.
-#3t
-? Thai phụ 36 tuần nghi nhau bong non, fibrinogen 2,1 g/L. Cách hiểu nào đúng?
+#3c CL
+Thai phụ 30 tuổi, thai 36 tuần, nhập khoa Cấp cứu vì đau bụng, bác sĩ trực ghi "đông máu bình thường".
+Bệnh sử: Đau bụng liên tục 2 giờ, ra ít máu sẫm.
+Tiền sử: Tăng huyết áp thai kỳ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 100 lần/phút, huyết áp 134/86 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Tử cung cứng, ấn đau. Tim thai 118 lần/phút.
+Xét nghiệm cận lâm sàng:
+Fibrinogen 2,1 g/L (phiếu ghi bình thường 2–4); tiểu cầu 158.000/mm3; PT 12 giây.
+? Cách hiểu trị số fibrinogen này phù hợp nhất là gì?
 + Thấp đáng lo vì quý 3 bình thường khoảng 4–6 g/L
 - Bình thường vì nằm trong khoảng 2–4 g/L
 - Cao vì thai kỳ làm fibrinogen giảm dần
 - Không có giá trị nếu tiểu cầu và PT còn bình thường
 = Khoảng 2–4 g/L là của người không mang thai. Ở quý 3, 2,1 g/L nghĩa là đã tiêu thụ khoảng một nửa. Fibrinogen là dấu sớm và quý nhất, phải thử lặp lại.
-#4t
-? Vì sao không dùng lượng máu ra âm đạo để ước tính mất máu trong nhau bong non?
+#4c AT
+Thai phụ 34 tuổi, thai 35 tuần, nhập khoa Cấp cứu vì đau bụng, điều dưỡng ghi "ra máu ít, ổn".
+Bệnh sử: Đau bụng liên tục 3 giờ, băng vệ sinh chỉ thấm khoảng 60 mL máu sẫm.
+Tiền sử: Tiền sản giật.
+Khám: Bứt rứt, da lạnh, mạch 128 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,4 độ C, nhịp thở 26 lần/phút, SpO2 96% (khí trời). Tử cung cứng, bề cao tăng 3 cm so với hôm qua.
+Xét nghiệm cận lâm sàng:
+Hb 7,8 g/dL (tuần trước 11,6).
+? Lý do phù hợp nhất để không dùng lượng máu ra âm đạo ước tính mất máu là gì?
 - Máu ra ngoài luôn lẫn nhiều nước ối
 - Máu ra ngoài chủ yếu là máu của thai
 - Thể tích máu mẹ tăng gấp đôi nên không ước tính chính xác được
 + Phần lớn máu có thể bị giữ sau nhau và trong cơ tử cung
 = Máu tụ sau nhau và ngấm vào cơ tử cung không ra ngoài, nên choáng nặng hơn lượng máu thấy được. Bù dịch theo mạch, huyết áp, nước tiểu và xét nghiệm.
-#3t
-? Dấu hiệu nào giúp phân biệt nhau bong non với nhau tiền đạo tốt nhất tại giường?
+#3c BS
+Hai thai phụ ra máu cuối thai kỳ cùng vào phòng cấp cứu, máy siêu âm đang bận, bác sĩ phải phân biệt tại giường.
+Bệnh sử: Cả hai 36 tuổi, thai 33 tuần, đột ngột ra máu khoảng 100 mL.
+Tiền sử: Một người có sẹo mổ lấy thai, một người tăng huyết áp.
+Khám: Cả hai có mạch 94–98 lần/phút, huyết áp 110–120/70 mmHg. Bác sĩ đặt tay lên bụng để đánh giá tử cung.
+? Dấu hiệu phù hợp nhất giúp nghĩ nhau bong non hơn nhau tiền đạo là gì?
 - Có ra máu âm đạo đột ngột trong ba tháng cuối
 + Tử cung cứng, đau, không có khoảng nghỉ
 - Mạch mẹ trên 90 lần/phút
 - Tuổi mẹ trên 35
 = Nhau tiền đạo: tử cung mềm, không đau, máu đỏ tươi. Nhau bong non: tử cung co cứng liên tục do thrombin, đau, máu sẫm. Ba dữ kiện còn lại gặp ở cả hai.
-#4t
-? Vì sao vỡ ối đột ngột ở thai phụ đa ối dễ gây nhau bong non?
+#4c CS
+Thai phụ 28 tuổi, thai 34 tuần, đau bụng dữ dội vài phút sau khi vỡ ối đột ngột tại nhà.
+Bệnh sử: Nước ối trào ra rất nhiều trong một lúc, sau đó đau bụng liên tục và ra máu sẫm.
+Tiền sử: Đa ối, AFI 34 cm tuần trước. Huyết áp luôn bình thường.
+Khám: Tỉnh, vẻ đau, mạch 108 lần/phút, huyết áp 116/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Tử cung cứng, tim thai 104 lần/phút, không sờ thấy dây rốn trong âm đạo.
+? Cơ chế phù hợp nhất là gì?
 - Nước ối chứa men tiêu màng rụng
 - Dây rốn bị kéo dài làm giật bánh nhau
 + Tử cung thu nhỏ nhanh, diện nhau bám co lại và nhau tróc ra
 - Huyết áp mẹ tăng vọt ngay khi ối vỡ làm rách mạch máu sau nhau
 = Tử cung giảm thể tích đột ngột làm bề mặt nhau bám co nhỏ, trong khi bánh nhau không co theo. Tương tự sau khi sinh bé thứ nhất của song thai. Vì vậy đa ối phải cho ối chảy ra từ từ.
-#4c
-Chị Q., 33 tuổi, thai 34 tuần 5 ngày, đau thắt lưng và bụng liên tục 3 giờ, ra 50 mL máu sẫm. HA 146/94 mmHg, mạch 98 lần/phút. Tử cung gồng, 7 cơn nhỏ/10 phút. CTG: nhịp giảm muộn lặp lại, dao động nội tại giảm. Siêu âm: nhau mặt sau, không thấy máu tụ, không nhau tiền đạo. Cổ tử cung đóng.
-? Quyết định nào đúng?
+#4c CD
+Thai phụ 33 tuổi, thai 34 tuần 5 ngày, nhập viện vì đau thắt lưng và bụng liên tục 3 giờ.
+Bệnh sử: Ra 50 mL máu sẫm.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 146/94 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Tử cung gồng, 7 cơn nhỏ/10 phút, cổ tử cung đóng.
+Xét nghiệm cận lâm sàng:
+CTG: nhịp giảm muộn lặp lại, dao động nội tại giảm.
+Siêu âm: nhau mặt sau, không thấy máu tụ, không nhau tiền đạo.
+? Quyết định phù hợp nhất là gì?
 - Siêu âm không có máu tụ nên loại nhau bong non
 - Giảm gò, corticoid, siêu âm lại sau 24 giờ
 - Chụp MRI xác định khối máu tụ rồi mới quyết định sinh
 + Chẩn đoán lâm sàng nhau bong non, mổ lấy thai ngay
 = Siêu âm chỉ thấy 25–60% ca, bình thường không loại trừ. Đau liên tục, tử cung cường tính, máu sẫm, tăng huyết áp và CTG xấu là đủ chẩn đoán. Thai còn sống và đang suy nên mổ ngay.
-#3c
-Chị D., 28 tuổi, thai 36 tuần: đau bụng liên tục, ra 250 mL máu đen. Mạch 106 lần/phút, HA 104/66 mmHg, tử cung cứng, ấn đau. Tim thai 96 lần/phút. Fibrinogen 3,1 g/L.
-? Phân độ nhau bong non nào đúng?
+#3c CD
+Thai phụ 28 tuổi, thai 36 tuần, nhập khoa Cấp cứu vì đau bụng.
+Bệnh sử: Đau bụng liên tục, ra 250 mL máu đen.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, mạch 106 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Tử cung cứng, ấn đau. Tim thai 96 lần/phút.
+Xét nghiệm cận lâm sàng:
+Fibrinogen 3,1 g/L.
+? Phân độ nhau bong non phù hợp nhất là gì?
 - Độ 0
 - Độ I
 + Độ II
 - Độ III
 = Máu 100–500 mL, mạch nhanh, tử cung cứng và thai suy nhưng còn sống: độ II. Độ III là tử cung như gỗ, choáng và thai chết.
-#4c
-Chị M., 30 tuổi, thai 35 tuần, nhau bong non nặng, tim thai 90 lần/phút, phải mổ ngay. HA 88/50 mmHg, mạch 134. Tiểu cầu 46.000/mm³, fibrinogen 0,9 g/L, máu trong ống nghiệm sau 10 phút chưa đông.
-? Chuẩn bị nào đúng cho cuộc mổ?
+#4c PH
+Thai phụ 30 tuổi, thai 35 tuần, nhau bong non nặng, phải mổ ngay.
+Bệnh sử: Đau bụng 2 giờ, ra máu sẫm.
+Tiền sử: Tiền sản giật.
+Khám: Lơ mơ, mạch 134 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,2 độ C, nhịp thở 28 lần/phút, SpO2 95% (khí trời). Tử cung cứng, tim thai 90 lần/phút.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 46.000/mm3; fibrinogen 0,9 g/L; máu trong ống nghiệm sau 10 phút chưa đông.
+? Cách chuẩn bị phù hợp nhất cho cuộc mổ là gì?
 - Tê tủy sống, bù fibrinogen sau khi mổ xong
 + Gây mê toàn thân, truyền máu, tủa lạnh, tiểu cầu
 - Heparin chặn đông máu nội mạch, chờ ổn định rồi mới mổ
 - Chờ fibrinogen trên 4 g/L rồi mới mổ
 = Rối loạn đông máu và choáng là chống chỉ định tê vùng. Bù yếu tố đông máu song song với mổ, vì lấy thai và nhau mới chấm dứt được DIC. Heparin làm chảy máu nặng thêm.
-#3c
-Chị H., 26 tuổi, thai 30 tuần, ra 40 mL máu sẫm, đau bụng nhẹ. Mạch 84 lần/phút, HA 118/72 mmHg, tử cung mềm giữa các cơn. Siêu âm: máu tụ rìa nhau 2 cm. CTG đáp ứng, fibrinogen 4,6 g/L.
-? Hướng xử trí phù hợp?
+#3c PH
+Thai phụ 26 tuổi, thai 30 tuần, đến khám vì ra máu và đau bụng nhẹ.
+Bệnh sử: Ra 40 mL máu sẫm, hiện đã giảm.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 118/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tử cung mềm giữa các cơn.
+Xét nghiệm cận lâm sàng:
+Siêu âm: máu tụ rìa nhau 2 cm.
+CTG đáp ứng; fibrinogen 4,6 g/L.
+? Hướng xử trí phù hợp nhất là gì?
 - Mổ lấy thai ngay vì đã thấy máu tụ
 - Cho về nhà nghỉ ngơi, hẹn siêu âm lại sau 2 tuần
 - Bấm ối, truyền oxytocin tăng co
 + Nhập viện, corticoid, MgSO4, theo dõi sát
 = Nhau bong non nhẹ, dưới 34 tuần, mẹ và thai ổn: theo dõi trong viện, trưởng thành phổi, bảo vệ não vì dưới 32 tuần. Phải sẵn sàng mổ vì bệnh có thể nặng lên đột ngột.
-#4c
-Chị E., 35 tuổi, hút thuốc, ra máu sẫm lượng ít từng đợt từ tuần 22. Nay thai 31 tuần: EFW ở bách phân vị 5, AFI 4 cm, nhau cách xa lỗ trong, có dải máu tụ cũ ở rìa nhau. Không đau, HA 116/70 mmHg, ối chưa vỡ.
-? Chẩn đoán phù hợp nhất?
+#4c CD
+Thai phụ 35 tuổi, thai 31 tuần, đến khám vì ra máu sẫm lượng ít từng đợt từ tuần 22.
+Bệnh sử: Không đau, ối chưa vỡ.
+Tiền sử: Hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 116/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tử cung mềm, bề cao 27 cm.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân ở bách phân vị 5, AFI 4 cm, nhau cách xa lỗ trong, có dải máu tụ cũ ở rìa nhau.
+? Chẩn đoán phù hợp nhất là gì?
 - Nhau tiền đạo ra máu tái phát
 - Vỡ ối non kèm viêm màng ối
 + Nhau bong non mạn tính
 - Chuyển dạ sinh non
 = Chảy máu tĩnh mạch áp lực thấp ở rìa nhau: ra máu từng đợt, thiểu ối và thai chậm tăng trưởng. Nhau cách xa lỗ trong nên không phải nhau tiền đạo. Thuốc lá là yếu tố nguy cơ.
-#3c
-Chị T., 32 tuổi, tăng huyết áp mạn, hút 6 điếu thuốc/ngày. Lần mang thai trước nhau bong non lúc 34 tuần. Nay thai 8 tuần, HA 142/90 mmHg, chưa dùng thuốc gì.
-? Tư vấn nào đúng?
+#3c PB
+Thai phụ 32 tuổi, thai 8 tuần, đến khám, lo nhau bong non lần nữa.
+Bệnh sử: Không ra máu. Chưa dùng thuốc gì.
+Tiền sử: Tăng huyết áp mạn, hút 6 điếu thuốc/ngày. Lần mang thai trước nhau bong non lúc 34 tuần.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 142/90 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời).
+Xét nghiệm cận lâm sàng:
+Đạm niệu âm tính.
+Siêu âm: một thai sống 8 tuần.
+? Tư vấn phù hợp nhất là gì?
 + Tái phát khoảng 10%; bỏ thuốc lá, kiểm soát huyết áp
 - Không tái phát vì nhau lần này bám chỗ khác
 - Tái phát gần như chắc chắn, nên bỏ thai
 - Dự phòng được bằng cách nằm nghỉ tuyệt đối
 = Nguy cơ tái phát khoảng 10%, cao hơn hẳn người khác nhưng không phải chống chỉ định có thai. Bỏ thuốc lá, kiểm soát huyết áp, đủ acid folic và theo dõi sát ở quý 3.
-#4c
-Sau mổ vì nhau bong non 4 giờ, chị N., 27 tuổi, nước tiểu 12 mL/giờ trong 3 giờ qua. Mạch 122 lần/phút, HA 92/54 mmHg, niêm mạc nhợt, phổi trong. Hb 6,6 g/dL, creatinin 1,6 mg/dL. Tử cung co tốt, vết mổ khô.
-? Xử trí thiểu niệu nào đúng?
+#4c CT
+Sản phụ 27 tuổi, tiểu ít 4 giờ sau mổ vì nhau bong non.
+Bệnh sử: Nước tiểu 12 mL/giờ trong 3 giờ qua.
+Tiền sử: Không bệnh thận.
+Khám: Tỉnh, mệt, mạch 122 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,6 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Niêm mạc nhợt, phổi trong. Tử cung co tốt, vết mổ khô.
+Xét nghiệm cận lâm sàng:
+Hb 6,6 g/dL; creatinin 1,6 mg/dL.
+? Xử trí thiểu niệu phù hợp nhất là gì?
 - Furosemid tĩnh mạch để kích thích thận
 - Hạn chế dịch vì sợ phù phổi
 - Lọc máu cấp cứu ngay

@@ -1,90 +1,152 @@
-#3t
-? Vì sao tỷ lệ thất bại của que cấy khi dùng thực tế gần bằng khi dùng hoàn hảo, còn viên uống thì chênh nhiều?
+#3c HT
+Bệnh nhân nữ, 22 tuổi, đến khám để chọn cách tránh thai, đem theo bảng hiệu quả in từ mạng và hỏi vì sao hai cột số của viên uống lệch nhau nhiều.
+Bệnh sử: Làm ca đêm, hay quên. Muốn tránh thai 3 năm.
+Tiền sử: Không bệnh nền, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 21 kg/m2.
+Bảng số liệu: tỷ lệ có thai trong năm đầu, khi dùng hoàn hảo và khi dùng thực tế, của que cấy là 0,1% và 0,1%; của viên uống kết hợp là 0,3% và 7%.
+? Cách hiểu phù hợp nhất là gì?
 - Que cấy có thêm estrogen nên mạnh hơn
 - Viên uống chỉ ức chế rụng trứng một nửa chu kỳ
 + Que cấy không phụ thuộc vào việc nhớ mỗi ngày
 - Viên uống hết tác dụng sau 5 năm sử dụng
 = Phần lớn thất bại của viên uống là do quên. LARC đặt một lần, tác dụng liên tục. Que cấy chỉ có progestin.
-#4t
-? Một người từng thuyên tắc phổi hỏi dùng miếng dán "cho khỏi vào máu". Vì sao vẫn chống chỉ định?
+#4c TH
+Phụ nữ 31 tuổi, đến khám xin dùng miếng dán tránh thai "cho khỏi vào máu".
+Bệnh sử: Không khó thở, kinh đều.
+Tiền sử: Thuyên tắc phổi 2 năm trước khi uống viên kết hợp, đã ngưng thuốc chống đông.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 24 kg/m2. Hai chân không sưng.
+? Lý do phù hợp nhất để vẫn chống chỉ định là gì?
 + Estrogen qua da vẫn vào máu và làm tăng đông
 - Miếng dán gây viêm da, từ đó tạo cục máu
 - Progestin trong miếng dán gây tắc mạch phổi
 - Miếng dán làm tăng cholesterol nhanh hơn thuốc uống
 = Miếng dán và vòng âm đạo đều chứa ethinyl estradiol hấp thu toàn thân, nên chống chỉ định như viên kết hợp. Chọn progestin đơn thuần hoặc dụng cụ tử cung.
-#4t
-? Người đã triệt sản nữ mà trễ kinh, vì sao phải nghĩ ngay đến thai ngoài tử cung?
+#4c CD
+Phụ nữ 36 tuổi, đến khám vì trễ kinh 10 ngày sau khi đã triệt sản.
+Bệnh sử: Tức nhẹ hố chậu trái, ra ít máu nâu.
+Tiền sử: Triệt sản nữ 4 năm trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm, ấn tức nhẹ bên trái.
+Xét nghiệm cận lâm sàng:
+Thử thai dương tính.
+? Lý do phù hợp nhất phải nghĩ ngay đến thai ngoài tử cung là gì?
 - Noãn không thể rụng sau triệt sản
 - Nội mạc tử cung bị teo sau khi cắt vòi trứng nên phôi không làm tổ
 - Thuốc tê khi mổ làm tổn thương buồng trứng
 + Vòi thông lại hẹp, tinh trùng qua được nhưng phôi mắc lại
 = Triệt sản thất bại hiếm, nhưng khi có thai thì tỷ lệ ngoài tử cung lên tới 10–65%. Chỗ thông lại hoặc lỗ rò nhỏ cho tinh trùng qua mà phôi không về được tử cung.
-#3t
-? Vì sao ngưng DMPA thì chậm có thai lại hơn so với tháo que cấy?
+#3c CS
+Hai phụ nữ 28 tuổi cùng đến khám vì muốn có thai, một người vừa ngưng DMPA, một người vừa tháo que cấy cách đây 3 tháng.
+Bệnh sử: Người tháo que cấy đã có kinh đều. Người ngưng DMPA chưa có kinh, lo mình bị vô sinh.
+Tiền sử: Cả hai từng sinh một con, không bệnh nền.
+Khám: Cả hai có sinh hiệu bình thường, BMI 22 kg/m2.
+Xét nghiệm cận lâm sàng:
+Thử thai của cả hai âm tính.
+? Lý do phù hợp nhất khiến người dùng DMPA chậm có thai lại hơn là gì?
 - DMPA phá hủy vĩnh viễn một số nang noãn dự trữ
 + Thuốc trong cơ còn phóng thích chậm nhiều tháng
 - DMPA làm dính buồng tử cung
 - Que cấy kích thích rụng trứng sau khi tháo
 = Kho thuốc trong cơ không lấy ra được, rụng trứng có thể trễ nhiều tháng. Tháo que cấy thì nồng độ giảm trong vài ngày. Người muốn có con sớm nên tránh DMPA.
-#3c
-Bạn T., 23 tuổi, quan hệ không bảo vệ cách đây 50 giờ. Được uống levonorgestrel 1,5 mg tại nhà thuốc, một giờ sau nôn hết. Không bệnh nền, kinh đều, thử thai âm tính.
-? Hướng dẫn nào đúng?
+#3c TH
+Bệnh nhân nữ, 23 tuổi, quay lại phòng khám vì nôn sau khi uống thuốc tránh thai khẩn cấp.
+Bệnh sử: Quan hệ không bảo vệ cách đây 50 giờ. Uống levonorgestrel 1,5 mg tại nhà thuốc, một giờ sau nôn hết. Kinh đều.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Thử thai âm tính.
+? Hướng dẫn phù hợp nhất là gì?
 - Không cần uống lại vì đã hấp thu đủ
 - Chờ đến kỳ kinh, nếu trễ trên 1 tuần thì thử thai
 - Uống viên kết hợp mỗi ngày thay thế
 + Uống lại một liều levonorgestrel 1,5 mg ngay
 = Nôn trong vòng 2 giờ thì phải uống lại. Vẫn còn trong 72 giờ, càng sớm càng hiệu quả. Nếu nôn tiếp thì đặt vòng đồng trong 5 ngày. Trễ kinh quá 1 tuần thì thử thai.
-#4c
-Chị N., 32 tuổi, uống viên kết hợp 14 tháng, không hút thuốc. Từ sáng nay đau đầu dữ dội chưa từng có, nhìn mờ, yếu tay phải. HA 128/80 mmHg, 37°C, thử thai âm tính.
-? Xử trí nào đúng?
+#4c AT 39
+Phụ nữ 32 tuổi, đến khám vì đau đầu dữ dội.
+Bệnh sử: Từ sáng nay đau đầu dữ dội chưa từng có, nhìn mờ, yếu tay phải.
+Tiền sử: Uống viên kết hợp 14 tháng, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 37 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Sức cơ tay phải 4/5.
+Xét nghiệm cận lâm sàng:
+Thử thai âm tính; đường huyết mao mạch 96 mg/dL.
+? Xử trí phù hợp nhất là gì?
 - Đổi sang viên có liều estrogen thấp hơn
 - Paracetamol, nghỉ ngơi, tái khám sau 1 tuần
 + Ngưng thuốc ngay, chuyển cấp cứu tìm đột quỵ
 - Tiếp tục uống thuốc, khám mắt để đo khúc xạ
 = Đau đầu dữ dội, nhìn mờ, yếu nửa người khi dùng estrogen là dấu báo động đột quỵ hoặc huyết khối xoang tĩnh mạch não. Ngưng thuốc và chụp hình sọ não khẩn. Sau này không dùng lại estrogen.
-#3c
-Chị P., 27 tuổi, đặt que cấy 9 tháng, 4 tháng nay không có kinh. Khỏe, không đau bụng, cân nặng ổn, thử thai âm tính. Chị lo "máu ứ lại trong người" và muốn tháo que.
-? Tư vấn nào đúng?
+#3c GT
+Phụ nữ 27 tuổi, đến khám vì 4 tháng không có kinh, lo "máu ứ lại trong người" và muốn tháo que.
+Bệnh sử: Khỏe, không đau bụng, cân nặng ổn.
+Tiền sử: Đặt que cấy 9 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Sờ thấy que ở cánh tay trái, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Thử thai âm tính.
+? Tư vấn phù hợp nhất là gì?
 + Vô kinh hay gặp và vô hại, que vẫn hiệu quả
 - Tháo ngay vì vô kinh báo hiệu suy buồng trứng
 - Uống thêm estrogen để tống máu ứ ra ngoài
 - Siêu âm mỗi tháng đến khi có kinh lại
 = Khoảng 30% người dùng que cấy vô kinh do nội mạc mỏng, không có máu nào ứ lại. Tháo que thì kinh và khả năng có thai trở lại nhanh. Quyết định cuối vẫn là của chị sau khi hiểu rõ.
-#4c
-Chị V., 34 tuổi, đặt vòng đồng 3 năm, trễ kinh 2 tuần. Siêu âm: túi thai 6 tuần trong buồng tử cung, có tim thai, vòng nằm thấp dưới túi thai. Mỏ vịt thấy rõ dây vòng. Chị muốn giữ thai.
-? Xử trí nào đúng?
+#4c CT
+Phụ nữ 34 tuổi, đến khám vì trễ kinh 2 tuần khi đang đặt vòng, muốn giữ thai.
+Bệnh sử: Không đau bụng, không ra máu.
+Tiền sử: Đặt vòng đồng 3 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: thấy rõ dây vòng.
+Xét nghiệm cận lâm sàng:
+Siêu âm: túi thai 6 tuần trong buồng tử cung, có tim thai, vòng nằm thấp dưới túi thai.
+? Xử trí phù hợp nhất là gì?
 - Để nguyên vòng đến khi sinh
 + Rút vòng nhẹ nhàng ngay hôm nay
 - Phá thai vì chắc chắn thai bị dị tật
 - Chờ qua 20 tuần rồi mới rút vòng
 = Còn vòng thì khoảng một nửa sẩy thai và dễ nhiễm trùng, sinh non. Thấy dây thì rút sớm, dù muốn giữ thai. Vòng đồng không gây dị tật. Cần giải thích vẫn có nguy cơ sẩy sau rút.
-#4c
-Chị C., 28 tuổi, đặt vòng đồng 3 tuần trước. Đau bụng dưới 2 ngày, sốt 38,5°C, khí hư mủ, lắc cổ tử cung đau. Mạch 96 lần/phút, HA 114/70 mmHg. Siêu âm: vòng đúng chỗ, không áp-xe, thử thai âm tính.
-? Hướng xử trí ban đầu phù hợp?
+#4c TH
+Phụ nữ 28 tuổi, đến khám vì đau bụng dưới 2 ngày.
+Bệnh sử: Sốt, khí hư mủ.
+Tiền sử: Đặt vòng đồng 3 tuần trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 38,5 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bụng mềm, ấn đau hạ vị, lắc cổ tử cung đau.
+Xét nghiệm cận lâm sàng:
+Thử thai âm tính.
+Siêu âm: vòng đúng chỗ, không áp-xe.
+? Hướng xử trí ban đầu phù hợp nhất là gì?
 - Cắt hai vòi trứng cấp cứu
 - Tháo vòng, không cần kháng sinh
 - Chỉ giảm đau vì đây là tác dụng phụ thường gặp
 + Kháng sinh ngay, đánh giá lại sau 48–72 giờ
 = Viêm vùng chậu mức nhẹ, vừa: dùng kháng sinh, có thể giữ vòng. Tháo khi nặng hoặc không đáp ứng sau 48–72 giờ. Làm thêm xét nghiệm Chlamydia, lậu và điều trị bạn tình.
-#3c
-Chị K., 30 tuổi, PARA 2002, bệnh Wilson điều trị ổn, chức năng gan bình thường. Đau nửa đầu có nhìn thấy chớp sáng trước cơn. Muốn tránh thai ít nhất 4 năm. HA 112/70 mmHg, tử cung bình thường.
-? Biện pháp nào phù hợp nhất?
+#3c TH
+Phụ nữ 30 tuổi, PARA 2002, đến khám vì muốn tránh thai ít nhất 4 năm.
+Bệnh sử: Đau nửa đầu có nhìn thấy chớp sáng trước cơn.
+Tiền sử: Bệnh Wilson điều trị ổn.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Chức năng gan bình thường.
+? Biện pháp phù hợp nhất là gì?
 - Dụng cụ tử cung đồng
 - Viên thuốc kết hợp có liều estrogen thấp
 + Dụng cụ tử cung levonorgestrel
 - Vòng âm đạo kết hợp
 = Bệnh Wilson chống chỉ định vòng đồng. Đau nửa đầu có tiền triệu chống chỉ định mọi loại có estrogen (viên kết hợp, vòng âm đạo). LNG-IUS dùng được 5 năm, không có đồng và estrogen.
-#3c
-Chị D., 25 tuổi, sinh thường 4 tháng, cho bú mẹ hoàn toàn và chỉ dựa vào cho bú để tránh thai. Tuần trước có kinh lại 4 ngày. HA 110/70 mmHg, không bệnh nền. Chị muốn cho bú đến 18 tháng.
-? Tư vấn nào đúng?
+#3c PB
+Phụ nữ 25 tuổi, sinh thường 4 tháng trước, đến khám để hỏi về tránh thai.
+Bệnh sử: Cho bú mẹ hoàn toàn và chỉ dựa vào cho bú để tránh thai. Tuần trước có kinh lại 4 ngày. Muốn cho bú đến 18 tháng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Thử thai âm tính.
+? Tư vấn phù hợp nhất là gì?
 - Tiếp tục cho bú vô kinh đến đủ 6 tháng
 - Uống viên kết hợp từ hôm nay
 - Chỉ cần tránh thai sau khi cai sữa
 + Hết hiệu quả, dùng que cấy hoặc viên progestin
 = Cho bú vô kinh cần đủ ba điều kiện: dưới 6 tháng, chưa có kinh, bú hoàn toàn. Đã có kinh thì rụng trứng trở lại. Đang cho bú dưới 6 tháng nên chọn progestin đơn thuần, chưa dùng estrogen.
-#4c
-Chị L., 37 tuổi, PARA 4004, sinh thường 2 ngày trước, tiền sản giật nặng. HA 164/106 mmHg, đang truyền MgSO4, tiểu cầu 88.000/mm³, Hb 8,1 g/dL. Chị và chồng đã quyết định triệt sản từ trước khi sinh, xin làm luôn tuần này.
-? Quyết định nào phù hợp?
+#4c PH
+Sản phụ 37 tuổi, PARA 4004, ngày thứ 2 sau sinh thường, xin triệt sản luôn trong tuần này.
+Bệnh sử: Cùng chồng đã quyết định triệt sản từ trước khi sinh. Còn nhức đầu nhẹ.
+Tiền sử: Tiền sản giật nặng, đang truyền MgSO4.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 164/106 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Phù hai chân, tử cung co hồi tốt.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 88.000/mm3; Hb 8,1 g/dL.
+? Quyết định phù hợp nhất là gì?
 - Mổ triệt sản ngay vì còn trong 7 ngày đầu
 + Hoãn đến khi ổn định, tạm dùng biện pháp khác
 - Từ chối triệt sản vĩnh viễn vì đã có tiền sản giật

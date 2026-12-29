@@ -1,28 +1,48 @@
-#4t
-? Vì sao sản phụ mổ cấp cứu luôn được coi là "dạ dày đầy" dù đã nhịn ăn 8 giờ?
+#4c CS
+Sản phụ 25 tuổi, thai 39 tuần, được đưa vào phòng mổ cấp cứu vì suy thai, bác sĩ gây mê vẫn chuẩn bị như "dạ dày đầy".
+Bệnh sử: Bữa ăn cuối cách 8 giờ. Đang chuyển dạ 6 giờ.
+Tiền sử: Không bệnh dạ dày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Bụng mang thai đủ tháng, Mallampati II.
+Xét nghiệm cận lâm sàng:
+CTG: nhịp giảm muộn lặp lại.
+? Lý do phù hợp nhất là gì?
 - Sản phụ thường giấu việc đã ăn uống
 - Thai và nhau tiết dịch vào dạ dày mẹ khi chuyển dạ
 + Dạ dày trống chậm, cơ thắt thực quản dưới yếu
 - Thuốc tê tủy sống làm tăng tiết dịch vị
 = Progesteron và tử cung to làm dạ dày trống chậm, cơ thắt yếu, thêm đau và thuốc opioid. Vì vậy cần natri citrat, kháng H2 và khởi mê nhanh có ấn sụn nhẫn để tránh hội chứng Mendelson.
-#3t
-? Sản phụ tê ngoài màng cứng hết đau ở giai đoạn 1 nhưng đau rát tầng sinh môn khi rặn. Cần phong bế thêm đường dẫn truyền nào?
+#3c CS
+Sản phụ 27 tuổi, đang rặn sinh, đau rát tầng sinh môn dù đã tê ngoài màng cứng.
+Bệnh sử: Hết đau hoàn toàn ở giai đoạn 1, nay đau rát khi đầu thai xuống.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Cổ tử cung mở trọn, đầu +3. Mất cảm giác lạnh từ T10 đến L1, vùng tầng sinh môn còn cảm giác đau.
+? Đường dẫn truyền cần phong bế thêm phù hợp nhất là gì?
 - T4–T6, dây thần kinh liên sườn
 - T10–L1, sợi giao cảm tử cung
 - L1–L2, dây thần kinh sinh dục đùi
 + S2–S4, dây thần kinh thẹn
 = Giai đoạn 1 là đau tạng qua T10–L1. Giai đoạn 2 thêm đau thân thể ở âm đạo, tầng sinh môn qua thần kinh thẹn S2–S4. Có thể bơm thêm thuốc hoặc phong bế thần kinh thẹn.
-#3c
-Chị T., 24 tuổi, thai 38 tuần, BMI 24, vỡ ối, sa dây rốn, tim thai 65 lần/phút không hồi phục. Cổ tử cung 4 cm. HA 118/74 mmHg, Mallampati I, chưa có catheter ngoài màng cứng, ăn cách 3 giờ.
-? Phương pháp vô cảm nào phù hợp?
+#3c CT
+Sản phụ 24 tuổi, thai 38 tuần, cần mổ lấy thai tối khẩn vì sa dây rốn.
+Bệnh sử: Vừa vỡ ối, dây rốn sa. Ăn cách 3 giờ.
+Tiền sử: Không bệnh nền. Chưa có catheter ngoài màng cứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). BMI 24 kg/m2, Mallampati I. Cổ tử cung 4 cm.
+Xét nghiệm cận lâm sàng:
+CTG: tim thai 65 lần/phút không hồi phục.
+? Phương pháp vô cảm phù hợp nhất là gì?
 - Tê ngoài màng cứng, chờ đủ mức T4
 + Gây mê toàn thân, khởi mê nhanh, đặt nội khí quản
 - Tê tại chỗ đơn thuần từng lớp
 - Tê tủy sống sau khi nhịn đủ 6 giờ để tránh hít sặc
 = Mổ tối khẩn dưới 5 phút, đường thở thuận lợi: gây mê toàn thân có tác dụng dưới 1 phút. Coi như dạ dày đầy: natri citrat, ấn sụn nhẫn. Tê ngoài màng cứng cần 15–20 phút.
-#4c
-Chị L., 27 tuổi, sinh thường có tê ngoài màng cứng hôm qua, lúc đặt kim phải làm lại nhiều lần. Sáng nay nhức đầu vùng trán và gáy, nặng lên khi ngồi dậy, hết khi nằm. 36,9°C, HA 116/72 mmHg, cổ mềm, không yếu liệt, nhìn rõ, đạm niệu âm.
-? Chẩn đoán phù hợp nhất?
+#4c CD 21
+Sản phụ 27 tuổi, nhức đầu một ngày sau sinh thường.
+Bệnh sử: Nhức vùng trán và gáy, nặng lên khi ngồi dậy, hết khi nằm. Lúc đặt kim tê ngoài màng cứng hôm qua phải làm lại nhiều lần.
+Tiền sử: Không đau nửa đầu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,9 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cổ mềm, không yếu liệt, nhìn rõ.
+Xét nghiệm cận lâm sàng:
+Đạm niệu âm tính.
+? Chẩn đoán phù hợp nhất là gì?
 + Đau đầu do thủng màng cứng
 - Tiền sản giật sau sinh
 - Viêm màng não do vi khuẩn

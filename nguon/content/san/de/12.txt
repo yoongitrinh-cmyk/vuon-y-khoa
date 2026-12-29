@@ -1,29 +1,52 @@
-#4t
-? Cùng mức viêm phổi do COVID-19, vì sao thai phụ 32 tuần tụt SpO2 nhanh hơn người không mang thai?
+#4c CS 21
+Thai phụ 30 tuổi, thai 32 tuần, nằm cùng phòng với em gái không mang thai, cả hai viêm phổi do COVID-19.
+Bệnh sử: Hai người có mức tổn thương phổi tương đương trên X quang. Khi ngưng oxy vài phút để ăn, thai phụ tụt SpO2 nhanh hơn hẳn.
+Tiền sử: Cả hai không bệnh phổi, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 106 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 37,9 độ C, nhịp thở 26 lần/phút, SpO2 92% (khí trời). Ran nổ hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+Hb 11,4 g/dL.
+? Lý do phù hợp nhất là gì?
 - Hemoglobin của mẹ gắn oxy kém hơn trong suốt thai kỳ
 - Trung tâm hô hấp bị progesteron ức chế
 + Dự trữ oxy trong phổi giảm mà tiêu thụ oxy tăng
 - Thai lấy oxy trực tiếp từ phế nang của mẹ
 = Cơ hoành bị đẩy lên làm giảm dung tích cặn chức năng, còn nhu cầu oxy tăng khoảng 20%. Progesteron thực ra kích thích hô hấp. Vì vậy phải giữ SpO2 ≥ 95%.
-#3t
-? Vì sao thai phụ nhập viện vì COVID-19 cần heparin dự phòng?
+#3c TH
+Thai phụ 28 tuổi, thai 29 tuần, nhập viện vì COVID-19 mức trung bình, hỏi vì sao phải tiêm thuốc chống đông khi "không có cục máu nào".
+Bệnh sử: Sốt, ho, nằm nhiều 5 ngày.
+Tiền sử: Chưa từng huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 38 độ C, nhịp thở 24 lần/phút, SpO2 94% (khí trời). Bắp chân mềm, không sưng.
+Xét nghiệm cận lâm sàng:
+D-dimer 2,1 mg/L; tiểu cầu 210.000/mm3; fibrinogen tăng.
+? Lý do phù hợp nhất của heparin dự phòng là gì?
 + Tăng đông của thai kỳ cộng với giảm tiêu sợi huyết do virus
 - Heparin ngăn virus gắn vào thụ thể ACE2
 - Heparin làm giảm phản ứng viêm qua IL-6
 - Tiểu cầu giảm do virus nên cần thuốc để bảo vệ thành mạch máu
 = Thai kỳ vốn tăng đông. SARS-CoV-2 làm tăng PAI-1, ức chế tiêu sợi huyết và gây vi huyết khối. Thêm nằm bất động nên nguy cơ huyết khối rất cao. Heparin không qua nhau.
-#3c
-Chị H., 27 tuổi, thai 28 tuần, sốt 38,2°C, ho khan, mất mùi 2 ngày. RT-PCR dương tính. Mạch 92 lần/phút, thở 18 lần/phút, SpO2 98% khí trời, sau đi bộ 97%. Đã tiêm đủ vắc-xin, không bệnh nền. Thai cử động tốt.
-? Xử trí phù hợp?
+#3c PH
+Thai phụ 27 tuổi, thai 28 tuần, đến khám vì sốt, ho khan, mất mùi 2 ngày.
+Bệnh sử: Thai cử động tốt, ăn uống được.
+Tiền sử: Đã tiêm đủ vắc xin, không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 38,2 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời), sau đi bộ SpO2 97%. Phổi trong.
+Xét nghiệm cận lâm sàng:
+RT-PCR SARS-CoV-2 dương tính.
+? Xử trí phù hợp nhất là gì?
 - Nhập viện, thở oxy và dexamethason
 - Mổ lấy thai sau khi đủ corticoid
 - Nhập viện, kháng sinh phổ rộng và chụp CT ngực
 + Theo dõi tại nhà, đo SpO2, dặn dấu hiệu nặng
 = Bệnh nhẹ, SpO2 tốt cả khi gắng sức. Bệnh hay trở nặng khoảng 1 tuần sau khởi phát nên phải dặn: SpO2 < 95%, khó thở tăng, thai cử động ít thì vào viện. Corticoid chỉ dùng khi cần oxy.
-#4c
-Chị B., 30 tuổi, PARA 1001, thai 39 tuần, chuyển dạ, cổ tử cung mở 5 cm, ngôi đầu. RT-PCR SARS-CoV-2 dương tính, chỉ đau họng nhẹ. Thở 18 lần/phút, SpO2 97%, 37,4°C. CTG bình thường, ước cân 3.100 g.
-? Kế hoạch sinh và chăm sóc bé nào đúng?
-- Mổ lấy thai để tránh lây; cách ly bé 14 ngày
+#4c CT
+Sản phụ 30 tuổi, PARA 1001, thai 39 tuần, vào viện vì chuyển dạ.
+Bệnh sử: Đau bụng từng cơn, đau họng nhẹ.
+Tiền sử: Lần trước sinh thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 37,4 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Cổ tử cung mở 5 cm, ngôi đầu, phổi trong.
+Xét nghiệm cận lâm sàng:
+RT-PCR SARS-CoV-2 dương tính.
+CTG bình thường; ước cân 3.100 g.
+? Kế hoạch sinh và chăm sóc trẻ phù hợp nhất là gì?
+- Mổ lấy thai để tránh lây; cách ly trẻ 14 ngày
 + Sinh thường; da kề da và bú mẹ, mẹ mang khẩu trang
 - Sinh thường; không cho bú đến khi mẹ âm tính
 - Mổ lấy thai; bú mẹ ngay sau khi tỉnh mê

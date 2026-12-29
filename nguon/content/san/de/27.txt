@@ -1,28 +1,45 @@
-#3t
-? Câu hỏi nào giúp khám phá nhu cầu của khách hàng tốt nhất?
+#3c GT 93
+Phụ nữ 29 tuổi, đến phòng tư vấn lần đầu, chưa biết nên chọn cách tránh thai nào.
+Bệnh sử: Ngập ngừng, trả lời ngắn "sao cũng được". Người tư vấn đã chào hỏi và mời ngồi, chuẩn bị sang bước gợi hỏi.
+Tiền sử: Có 1 con 2 tuổi. Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 22 kg/m2.
+? Câu hỏi phù hợp nhất để khám phá nhu cầu là gì?
 - "Chị đã có mấy con rồi?"
 - "Chị thích đặt vòng hơn vì nó tiện và rẻ, đúng không chị?"
 + "Điều gì quan trọng nhất với chị khi chọn biện pháp?"
 - "Chị có bị tăng huyết áp không?"
 = Câu hỏi mở để khách hàng nói về mong muốn, lo lắng của mình. Câu thứ nhất và thứ tư là câu đóng, dùng sàng lọc. Câu thứ hai dẫn dắt theo ý người tư vấn.
-#4t
-? Vì sao người được tự chọn sau tư vấn đầy đủ thường dùng biện pháp lâu hơn người được bác sĩ chọn giúp?
+#4c GT 93
+Trạm y tế xem lại vì sao hai nhóm khách hàng dùng cùng biện pháp mà thời gian dùng khác nhau.
+Bệnh sử: Nhóm thứ nhất được tư vấn đầy đủ rồi tự chọn; nhóm thứ hai được bác sĩ chọn giúp vì đông khách.
+Bảng số liệu: sau 1 năm, 86% nhóm thứ nhất còn dùng, 61% nhóm thứ hai còn dùng. Hai nhóm có tuổi, số con và loại biện pháp tương đương.
+? Lý do phù hợp nhất là gì?
 - Biện pháp tự chọn luôn có chỉ số Pearl thấp hơn
 - Người tự chọn không gặp tác dụng phụ khi dùng lâu dài
 - Người tự chọn được cấp thuốc miễn phí
 + Biện pháp hợp nhu cầu, đã biết trước tác dụng phụ
 = Biết trước điều sẽ xảy ra (ra máu thấm giọt, vô kinh) thì không hoang mang bỏ dở. Vì vậy người tư vấn cung cấp thông tin và để khách hàng quyết định.
-#3c
-Chị L., 29 tuổi, đặt vòng đồng 1 năm, khỏe, kinh đều. Hàng xóm nói "vòng chạy lên tim" nên chị mất ngủ, xin tháo. Khám: thấy dây vòng ở lỗ ngoài cổ tử cung, siêu âm vòng đúng chỗ.
-? Cách trả lời nào phù hợp nhất?
+#3c GT 93
+Phụ nữ 29 tuổi, đến khám xin tháo vòng vì hàng xóm nói "vòng chạy lên tim".
+Bệnh sử: Mất ngủ vì lo. Khỏe, kinh đều.
+Tiền sử: Đặt vòng đồng 1 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: thấy dây vòng ở lỗ ngoài cổ tử cung.
+Xét nghiệm cận lâm sàng:
+Siêu âm: vòng đúng chỗ.
+? Cách trả lời phù hợp nhất là gì?
 - "Chị tin chuyện nhảm làm gì, về đi."
 - "Chị lo vậy thì để em tháo luôn cho xong, khỏi mất ngủ."
 - "Có thể đó, nhưng hiếm lắm chị."
 + "Em hiểu chị lo. Mình cùng xem mô hình tử cung nhé."
 = Công nhận cảm xúc, dùng mô hình giải thích tử cung là khoang kín, không thông lên tim, cho chị xem kết quả siêu âm và chỉ cách tự kiểm tra dây. Sau đó chị vẫn được quyết định giữ hay tháo.
-#4c
-Chị T., 31 tuổi, được nhân viên chào hỏi, hỏi tiền căn, giới thiệu bốn biện pháp và chị tự chọn thuốc tiêm. Tiêm xong, chị được cho về ngay. Ba tháng sau chị không quay lại vì mất kinh, tưởng có thai, rồi có thai ngoài ý muốn.
-? Buổi tư vấn đã thiếu bước nào?
+#4c GT 93
+Phụ nữ 31 tuổi, có thai ngoài ý muốn vì không quay lại tiêm thuốc tránh thai mũi 2, phòng khám xem lại buổi tư vấn trước.
+Bệnh sử: Lần đó được nhân viên chào hỏi, hỏi tiền sử, giới thiệu bốn biện pháp và tự chọn thuốc tiêm. Tiêm xong được cho về ngay. Ba tháng sau mất kinh, tưởng có thai nên không quay lại.
+Tiền sử: Có 2 con. Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời).
+Xét nghiệm cận lâm sàng:
+Siêu âm hôm nay: thai 8 tuần trong tử cung.
+? Buổi tư vấn đã thiếu bước nào là phù hợp nhất?
 - Gặp gỡ và Gợi hỏi
 - Gợi hỏi và Giới thiệu
 + Giải thích và Gặp lại

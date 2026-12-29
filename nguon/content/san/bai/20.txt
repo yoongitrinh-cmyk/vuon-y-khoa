@@ -86,41 +86,61 @@ Pap bất thường
 Vì sao cần tế bào cổ trong trong mẫu Pap? :: Chứng tỏ đã lấy vùng chuyển tiếp, nơi phát sinh hầu hết CIN.
 Kể điều kiện trước Pap? :: Không máu, không viêm cấp, 48 giờ không giao hợp/thụt rửa, 3 ngày không đặt thuốc.
 %% quiz
-#3
-Chị H., 34 tuổi, PARA 2002, chưa từng tầm soát. Không triệu chứng, cổ tử cung nhìn bình thường. Phòng khám có HPV định type và Pap nhúng dịch. Chị đã tiêm đủ 3 mũi HPV lúc 25 tuổi.
-? Tư vấn đúng theo ACS 2020?
+#3 PB
+Phụ nữ 34 tuổi, PARA 2002, đến khám, muốn tầm soát ung thư cổ tử cung.
+Bệnh sử: Không triệu chứng. Phòng khám có HPV định type và Pap nhúng dịch.
+Tiền sử: Chưa từng tầm soát. Đã tiêm đủ 3 mũi HPV lúc 25 tuổi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: cổ tử cung nhìn bình thường.
+? Theo ACS 2020, tư vấn phù hợp nhất là gì?
 - Không cần tầm soát vì đã tiêm đủ 3 mũi
 + HPV nguy cơ cao, nếu âm lặp lại sau 5 năm
 - VIA mỗi 6 tháng, Pap khi VIA dương tính
 - Pap mỗi năm đến 65 tuổi, không cần HPV
 = 25–65 tuổi: HPV đơn thuần mỗi 5 năm là ưu tiên. Vắc xin không che hết các type nguy cơ cao và chị tiêm sau tuổi thường đã phơi nhiễm, nên vẫn tầm soát như chưa tiêm.
-#4
-Chị L., 38 tuổi, Pap ASC-US. HPV 16 dương. Không triệu chứng, cổ tử cung nhìn trơn.
-? Bước tiếp theo?
+#4 CL
+Phụ nữ 38 tuổi, đến nhận kết quả tầm soát ung thư cổ tử cung.
+Bệnh sử: Không triệu chứng, không ra máu sau giao hợp.
+Tiền sử: Không hút thuốc lá, không suy giảm miễn dịch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: cổ tử cung nhìn trơn.
+Xét nghiệm cận lâm sàng:
+Pap: ASC-US.
+HPV 16 dương tính.
+? Bước tiếp theo phù hợp nhất là gì?
 + Soi cổ tử cung, sinh thiết vùng bất thường
 - Khoét chóp ngay vì HPV 16 nguy cơ ung thư cao
 - Lặp lại Pap sau 12 tháng, soi khi còn bất thường
 - Đốt điện cổ tử cung rồi thử lại HPV sau 6 tháng
 = ASC-US có HPV nguy cơ cao, nhất là type 16, nguy cơ CIN 2+ cao nên phải soi. Phải có mô học trước khi điều trị. ASC-US kèm HPV âm thì mới về tầm soát định kỳ.
-#4
-Cô P., 47 tuổi, BMI 32, rong kinh 5 tháng. Pap: AGC loại nội mạc. Cổ tử cung nhìn bình thường.
-? Đánh giá nào đầy đủ?
+#4 CL 87
+Phụ nữ 47 tuổi, đến khám vì rong kinh 5 tháng.
+Bệnh sử: Kinh kéo dài 10–12 ngày, không đau.
+Tiền sử: Không bệnh nền, chưa mãn kinh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 32 kg/m2. Mỏ vịt: cổ tử cung nhìn bình thường.
+Xét nghiệm cận lâm sàng:
+Pap: AGC loại nội mạc; β-hCG âm tính.
+? Cách đánh giá đầy đủ và phù hợp nhất là gì?
 + Soi cổ tử cung, nạo kênh và sinh thiết nội mạc
 - Cắt tử cung toàn phần ngay vì rong kinh và AGC
 - Chỉ làm HPV, nếu âm thì theo dõi mỗi năm
 - Lặp Pap sau 6 tháng, progestin 10 ngày cho cầm máu
 = Tế bào tuyến không điển hình có thể từ kênh cổ tử cung hoặc nội mạc. Trên 35 tuổi, béo phì, ra máu bất thường: phải sinh thiết nội mạc. HPV âm không loại trừ ung thư nội mạc.
-#5
-Cô T., 52 tuổi, ra máu sau giao hợp 4 tháng. Mỏ vịt: khối sùi 2 cm mép trước cổ tử cung, dễ chảy máu. Pap 3 tháng trước ở phòng khám: "viêm". Cô muốn làm lại Pap cho rẻ.
-? Quyết định đúng?
+#5 CL 88
+Phụ nữ 52 tuổi, đến khám vì ra máu sau giao hợp 4 tháng, muốn làm lại Pap cho rẻ.
+Bệnh sử: Ra máu đỏ ít sau mỗi lần giao hợp, khí hư hôi.
+Tiền sử: Pap 3 tháng trước ở phòng khám ghi "viêm".
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 124/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mỏ vịt: khối sùi 2 cm mép trước cổ tử cung, dễ chảy máu.
+? Quyết định phù hợp nhất là gì?
 + Bấm sinh thiết khối sùi ngay
 - Làm lại Pap nhúng dịch, có kết quả rồi tính
 - Làm HPV, âm thì yên tâm
 - Đặt thuốc 10 ngày rồi khám lại
 = Có sang thương nhìn thấy và ra máu sau giao hợp: phải có mô học ngay. Pap có thể âm giả, nhất là khi khối hoại tử, viêm. Tầm soát chỉ dành cho người không triệu chứng.
-#3
-Buổi sáng tại phòng khám phụ khoa có 4 người đến xin làm Pap. Không ai có thai, cổ tử cung đều nhìn bình thường, chưa từng khoét chóp.
-? Ai làm được ngay hôm nay?
+#3 CL
+Buổi sáng tại phòng khám phụ khoa có 4 phụ nữ đến xin làm Pap.
+Bệnh sử: Không ai có thai, không ai ra máu bất thường ngoài kỳ kinh.
+Tiền sử: Chưa ai từng khoét chóp.
+Khám: Cả bốn có sinh hiệu bình thường, cổ tử cung đều nhìn bình thường. Tình trạng hôm nay của từng người ghi trong các lựa chọn dưới đây.
+? Người nào làm được ngay hôm nay là phù hợp nhất?
 - 41 tuổi, viêm âm đạo Trichomonas, khí hư nhiều
 - 29 tuổi, đang hành kinh ngày 2, ra máu vừa
 + 36 tuổi, ngày 11 chu kỳ, giao hợp cách đây 4 ngày

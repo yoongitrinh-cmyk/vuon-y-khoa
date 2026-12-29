@@ -92,49 +92,82 @@ Nghi FGR
 Khác biệt chính giữa SGA và FGR? :: SGA nhỏ nhưng khỏe, Doppler và ối bình thường, tăng trưởng đều; FGR không đạt tiềm năng tăng trưởng.
 Dấu Doppler nào báo toan máu và nguy cơ chết lưu gần? :: Mất hoặc đảo sóng a ống tĩnh mạch.
 %% quiz
-#4
-Chị V., 26 tuổi, PARA 0000, thai 36 tuần (chắc theo siêu âm 8 tuần). Mẹ cao 150 cm, nặng 48 kg, HA 110/70 mmHg. EFW 2.250 g (BPV 8), các lần trước 9, 8, 8. AFI 12 cm. UA PI, MCA PI, CPR trong giới hạn bình thường. CTG có đáp ứng. Cử động thai tốt.
-? Nhận định và kế hoạch nào phù hợp nhất?
+#4 CD
+Thai phụ 26 tuổi, PARA 0000, thai 36 tuần, đến khám vì thai nhỏ.
+Bệnh sử: Cử động thai tốt. Tuổi thai chắc theo siêu âm 8 tuần.
+Tiền sử: Không bệnh nền, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cao 150 cm, nặng 48 kg.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân 2.250 g (bách phân vị 8), các lần trước 9, 8, 8; AFI 12 cm.
+Doppler: UA PI, MCA PI, CPR trong giới hạn bình thường.
+CTG có đáp ứng.
+? Nhận định và kế hoạch phù hợp nhất là gì?
 - Nhiều khả năng tính sai tuổi thai, sửa ngày dự sinh và hẹn lại sau 1 tháng
 - FGR nặng vì EFW dưới BPV 10, tiêm corticoid và mổ lấy thai trong hôm nay
 - FGR muộn, khởi phát chuyển dạ ngay vì đã đủ 36 tuần và CTG có đáp ứng
 + Nhiều khả năng nhỏ thể tạng, theo dõi 1–2 tuần/lần, dự kiến sinh 38–39 tuần
 = Thai đi song song theo bách phân vị, ối và mọi Doppler bình thường, mẹ nhỏ con: gợi ý SGA khỏe. Vẫn cần theo dõi vì < BPV 10. Tuổi thai đã chắc từ siêu âm 8 tuần. Sinh sớm lúc này tăng nguy cơ non tháng mà không có lợi.
-#4
-Chị P., 33 tuổi, thai 31 tuần, tăng huyết áp mạn đang dùng methyldopa, HA 145/92 mmHg. EFW 1.150 g (BPV 2), AFI 6 cm. Doppler: động mạch rốn đảo sóng cuối tâm trương, MCA PI < BPV 5, ống tĩnh mạch sóng a dương tính nhưng PI > BPV 95. CTG dao động nội tại 3 nhịp/phút, không nhịp tăng.
-? Xử trí hợp lý nhất?
+#4 PH
+Thai phụ 33 tuổi, thai 31 tuần, được chuyển đến vì thai chậm tăng trưởng.
+Bệnh sử: Thai máy ít hơn 2 ngày nay. Không đau bụng, không ra huyết.
+Tiền sử: Tăng huyết áp mạn, đang dùng methyldopa.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 145/92 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Phù nhẹ mắt cá.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân 1.150 g (bách phân vị 2), AFI 6 cm.
+Doppler: động mạch rốn đảo sóng cuối tâm trương, MCA PI < bách phân vị 5, ống tĩnh mạch sóng a dương tính nhưng PI > bách phân vị 95.
+CTG: dao động nội tại 3 nhịp/phút, không nhịp tăng.
+? Xử trí phù hợp nhất là gì?
 + Nhập viện, corticoid và MgSO4, theo dõi sát, chuẩn bị mổ lấy thai
 - Khởi phát chuyển dạ bằng oxytocin ngay, theo dõi CTG liên tục
 - Theo dõi ngoại trú, tăng methyldopa, siêu âm Doppler lại sau 2 tuần
 - Truyền dịch, nằm nghiêng trái, thở oxy và chờ đến đủ 34 tuần
 = REDV là bất thường giai đoạn cuối, kèm PI ống tĩnh mạch tăng và dao động nội tại kém. Sau 30 tuần nguy cơ chết lưu vượt nguy cơ non tháng. Corticoid giúp phổi, MgSO4 bảo vệ não (< 32 tuần). Thai không chịu được chuyển dạ nên mổ lấy thai.
-#3
-Khám thai 30 tuần (siêu âm 11 tuần xác nhận), bề cao tử cung 25 cm, lần trước 28 tuần đo 25 cm. Mẹ hút thuốc 10 điếu/ngày. HA 118/74.
-? Bước tiếp theo?
+#3 CL
+Thai phụ 25 tuổi, thai 30 tuần, đến khám thai định kỳ.
+Bệnh sử: Thai máy bình thường. Tuổi thai xác nhận bằng siêu âm 11 tuần.
+Tiền sử: Hút thuốc lá 10 điếu/ngày.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Bề cao tử cung 25 cm, lần khám lúc 28 tuần cũng 25 cm. Tim thai 142 lần/phút.
+? Bước tiếp theo phù hợp nhất là gì?
 - Tiêm corticoid, nhập viện và lên lịch mổ lấy thai chủ động
 - Hẹn khám lại lúc 34 tuần, đo bề cao tử cung cùng một người đo
 + Siêu âm sinh trắc, ối và Doppler động mạch rốn; tư vấn cai thuốc lá
 - Kê thêm sữa, sắt, dặn nghỉ ngơi và theo dõi cân mẹ mỗi 2 tuần
 = Bề cao tử cung thấp hơn 5 cm và không tăng qua 2 tuần: nghi FGR. Bề cao chỉ là sàng lọc nên phải siêu âm. Chưa có dữ liệu nào chỉ định sinh. Bổ sung dinh dưỡng không có bằng chứng dự phòng FGR.
-#5
-Chị T., 29 tuổi, thai 37 tuần 2 ngày. EFW 2.200 g (BPV 5), AC BPV 3. Động mạch rốn PI bình thường, MCA PI < BPV 5, CPR < BPV 5. AFI 7 cm. CTG đáp ứng tốt. Cổ tử cung mở 1 cm, xóa 50%, ngôi đầu.
-? Phương án nào đánh giá lợi ích – nguy cơ đúng nhất?
+#5 CT
+Thai phụ 29 tuổi, thai 37 tuần 2 ngày, đến khám vì thai chậm tăng trưởng.
+Bệnh sử: Thai máy còn tốt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 116/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cổ tử cung mở 1 cm, xóa 50%, ngôi đầu.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân 2.200 g (bách phân vị 5), chu vi bụng bách phân vị 3, AFI 7 cm.
+Doppler: động mạch rốn PI bình thường, MCA PI < bách phân vị 5, CPR < bách phân vị 5.
+CTG đáp ứng tốt.
+? Phương án phù hợp nhất khi cân nhắc lợi ích và nguy cơ là gì?
 - Chờ đến 40 tuần vì động mạch rốn bình thường, siêu âm mỗi 2 tuần
 - Tiêm corticoid, truyền dịch rồi đánh giá lại Doppler sau 1 tuần
 + Chấm dứt thai kỳ: khởi phát chuyển dạ với CTG liên tục, sẵn sàng mổ
 - Mổ lấy thai cấp cứu ngay vì CPR giảm nghĩa là thai đã toan hóa
 = Đủ 37 tuần, FGR muộn, CPR và MCA bất thường nên không còn lợi khi chờ. Động mạch rốn còn bình thường, CTG tốt, nên khởi phát chuyển dạ được dù nguy cơ mổ cấp cứu tăng khoảng 6 lần. Corticoid không còn chỉ định ở tuổi thai này.
-#5
-Chị N., 24 tuổi, thai 22 tuần, EFW < BPV 1, đầu và bụng nhỏ cân xứng. Siêu âm: nang đám rối mạch mạc, bàn tay nắm chặt, thông liên thất. AFI bình thường. HA 105/60. Động mạch rốn PI bình thường.
-? Ưu tiên nào đúng nhất?
+#5 CL
+Thai phụ 24 tuổi, thai 22 tuần, đến khám vì siêu âm thấy thai nhỏ và bất thường.
+Bệnh sử: Thai máy yếu. Không sốt phát ban.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 105/60 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bề cao tử cung 18 cm.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân < bách phân vị 1, đầu và bụng nhỏ cân xứng, nang đám rối mạch mạc, bàn tay nắm chặt, thông liên thất; AFI bình thường.
+Doppler: động mạch rốn PI bình thường.
+? Việc cần ưu tiên phù hợp nhất là gì?
 - Aspirin 100 mg/ngày và nghỉ ngơi để cải thiện tuần hoàn nhau thai
 - Corticoid lúc 24 tuần và mổ lấy thai lúc 26 tuần để nuôi ngoài
 + Tư vấn di truyền, chọc ối làm CMA/karyotype, xét nghiệm CMV, rubella
 - Theo dõi Doppler hằng tuần đến 34 tuần rồi khởi phát chuyển dạ
 = FGR rất sớm, cân xứng, đa dị tật, Doppler bình thường: nghĩ nguyên nhân từ thai (trisomy 18), không phải suy nhau. Cần chẩn đoán trước khi bàn hướng. Aspirin không giúp nhau khi nguyên nhân là nhiễm sắc thể. Can thiệp sinh sớm không cải thiện tiên lượng.
-#3
-Bé trai sinh 38 tuần, nặng 2.050 g do FGR, Apgar 7/8. 2 giờ sau sinh bé run chi, bú yếu. Nhiệt độ 36,2°C.
-? Việc cần làm ngay?
+#3 PH 94
+Trẻ nam, 2 giờ tuổi, run chi và bú yếu.
+Bệnh sử: Sinh ở tuổi thai 38 tuần, nặng 2.050 g, Apgar 7/8. Bắt đầu run chi 10 phút trước.
+Tiền sử: Thai chậm tăng trưởng trong tử cung. Mẹ không đái tháo đường, không sốt.
+Khám: Tỉnh, run chi khi kích thích, mạch 148 lần/phút, huyết áp 60/36 mmHg, nhiệt độ 36,2 độ C, nhịp thở 50 lần/phút, SpO2 96% (khí trời). Da nhăn, ít mỡ dưới da, thóp phẳng.
+? Việc cần làm ngay phù hợp nhất là gì?
 - Cấy máu, kháng sinh phổ rộng, theo dõi thân nhiệt
 - Đo Hct, truyền hồng cầu lắng cùng nhóm máu mẹ
 + Đo đường huyết mao mạch, xử trí hạ đường huyết, ủ ấm

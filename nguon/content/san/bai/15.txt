@@ -75,41 +75,62 @@ Nghi vỡ tử cung
 Tam chứng dọa vỡ? :: Cơn co dồn dập, vòng Bandl, dấu Frommel.
 Vì sao vỡ thường ở bờ trái? :: Tử cung thường xoay sang phải, bờ trái chịu lực nhiều.
 %% quiz
-#4
-Chị H., 33 tuổi, PARA 3003 (đều sinh thường, con to nhất 3.300 g), thai 40 tuần, chuyển dạ 16 giờ tại nhà bảo sinh, đang truyền oxytocin. Cổ tử cung mở 8 cm 4 giờ nay, đầu cao, chồng sọ 3+, bướu huyết thanh. Tử cung thắt eo ngang rốn, hai dây chằng tròn căng. 6 cơn/10 phút. Tim thai 108. Mạch 104, HA 125/80. EFW 4.100 g.
-? Xử trí đúng nhất?
+#4 CT
+Sản phụ 33 tuổi, PARA 3003, thai 40 tuần, được chuyển đến sau chuyển dạ 16 giờ tại nhà bảo sinh.
+Bệnh sử: Đang truyền oxytocin. Cổ tử cung mở 8 cm 4 giờ nay.
+Tiền sử: Đều sinh thường, con to nhất 3.300 g.
+Khám: Tỉnh, đau nhiều, mạch 104 lần/phút, huyết áp 125/80 mmHg, nhiệt độ 37,4 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Đầu cao, chồng sọ 3+, bướu huyết thanh. Tử cung thắt eo ngang rốn, hai dây chằng tròn căng, 6 cơn/10 phút, tim thai 108 lần/phút.
+Xét nghiệm cận lâm sàng:
+Siêu âm: ước cân 4.100 g.
+? Xử trí phù hợp nhất là gì?
 - Tăng oxytocin để cổ mở trọn rồi giác hút lấy thai
 - Meperidin giảm đau, giữ oxytocin, khám lại sau 2 giờ
 - Ấn đáy tử cung kèm rặn sớm để đầu xuống nhanh hơn
 + Ngưng oxytocin ngay, hồi sức, mổ lấy thai cấp cứu
 = Vòng Bandl, dấu Frommel, tim thai suy trên nền bất xứng đầu chậu: dọa vỡ tử cung. Oxytocin và ấn đáy sẽ làm vỡ. Cổ chưa mở trọn, đầu cao nên không làm thủ thuật. Mổ ngay là cách cứu mẹ và thai.
-#4
-Chị N., 30 tuổi, một lần mổ ngang đoạn dưới cách đây 3 năm, đang thử sinh ngả âm đạo, mở 6 cm. Đột ngột đau vùng trên vệ liên tục, sau đó cơn co yếu hẳn. Mạch 126, HA 88/50. CTG nhịp chậm 70. Khám: đầu từ +1 trở lại –2, máu đỏ ra ít.
-? Chẩn đoán?
+#4 CD
+Sản phụ 30 tuổi, thai 39 tuần, đang thử sinh ngả âm đạo sau một lần mổ, đột ngột đau.
+Bệnh sử: Đang mở 6 cm. Đột ngột đau vùng trên vệ liên tục, sau đó cơn co yếu hẳn.
+Tiền sử: Một lần mổ ngang đoạn dưới cách đây 3 năm.
+Khám: Tỉnh, da xanh, mạch 126 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Đầu từ +1 trở lại –2, máu đỏ ra ít.
+Xét nghiệm cận lâm sàng:
+CTG: nhịp chậm 70 lần/phút.
+? Chẩn đoán phù hợp nhất là gì?
 - Thuyên tắc ối
 - Nhau bong non
 + Vỡ tử cung trên vết mổ cũ
 - Chuyển dạ ngưng tiến triển do cơn co yếu
 = Ngôi lùi lên cao, cơn co biến mất, đau vùng sẹo, nhịp chậm kéo dài và sốc là vỡ tử cung. Máu âm đạo ít vì chảy vào ổ bụng. Nhau bong non có tử cung cứng. Thuyên tắc ối thường suy hô hấp đột ngột và rối loạn đông máu.
-#5
-Chị P., 27 tuổi, PARA 0000, bóc nhân xơ nội soi 18 tháng trước. Thai 36 tuần, vỡ tử cung ở sẹo bóc nhân xơ mặt đáy, vết vỡ gọn 5 cm, không nhiễm trùng. Đã mổ lấy bé khỏe. Sau 2 đơn vị máu: mạch 92, HA 112/68, không chảy máu tiếp.
-? Quyết định phẫu thuật?
+#5 CT
+Sản phụ 27 tuổi, PARA 0000, thai 36 tuần, đang được mổ vì vỡ tử cung.
+Bệnh sử: Đã mổ lấy trẻ khỏe, đã truyền 2 đơn vị máu.
+Tiền sử: Bóc nhân xơ nội soi 18 tháng trước.
+Khám: Mạch 92 lần/phút, huyết áp 112/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Vết vỡ ở sẹo bóc nhân xơ mặt đáy, gọn, 5 cm, không nhiễm trùng, không chảy máu tiếp.
+? Quyết định phẫu thuật phù hợp nhất là gì?
 - Khâu vết vỡ kèm thắt vòi trứng vì không được mang thai lại
 - Cắt tử cung toàn phần để tránh vỡ ở lần mang thai sau
 + Khâu phục hồi, tránh thai ít nhất 1 năm, lần sau mổ trước chuyển dạ
 - Cắt tử cung bán phần, chừa cổ tử cung và hai buồng trứng
 = Huyết động đã ổn, trẻ tuổi, chưa có con, tổn thương gọn, sạch: đủ điều kiện bảo tồn. Triệt sản mà không có yêu cầu là sai. Lần sau phải mổ trước khi vào chuyển dạ.
-#5
-Chị B., 41 tuổi, PARA 4004, vỡ tử cung sau chuyển dạ 30 giờ, ối vỡ 28 giờ. HA 70/40, mạch 140, nhiệt độ 39°C. Mổ: rách bờ trái nham nhở từ đoạn dưới lan xuống cổ tử cung, dịch ổ bụng hôi, bàng quang rách 3 cm.
-? Phẫu thuật phù hợp nhất?
+#5 CT
+Sản phụ 41 tuổi, PARA 4004, đang được mổ cấp cứu vì vỡ tử cung.
+Bệnh sử: Chuyển dạ 30 giờ, ối vỡ 28 giờ trước khi đến viện.
+Tiền sử: Bốn lần sinh thường.
+Khám: Mạch 140 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 39 độ C. Trong mổ: rách bờ trái nham nhở từ đoạn dưới lan xuống cổ tử cung, dịch ổ bụng hôi, bàng quang rách 3 cm.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 24.000/mm3; Hb 6,9 g/dL.
+? Phẫu thuật phù hợp nhất là gì?
 - Thắt động mạch tử cung hai bên, khâu cơ, giữ tử cung lại
 - Khâu bảo tồn vết rách vì mổ nhanh hơn khi mẹ đang sốc
 + Cắt tử cung, khâu và dẫn lưu bàng quang, kháng sinh phổ rộng
 - Chèn gạc ổ bụng, đóng tạm rồi chuyển viện tuyến trên
 = Sốc nặng, > 40 tuổi đủ con, rách phức tạp lan cổ tử cung và nhiễm trùng rõ: mọi yếu tố đều nghiêng về cắt tử cung. Để lại ổ nhiễm sẽ nhiễm trùng huyết. Bàng quang khâu xong phải dẫn lưu.
-#3
-Chị T. vừa sinh forceps khó, sổ nhau đủ. 15 phút sau: mạch 130, HA 80/50, máu âm đạo ít, tử cung co chắc. Bụng trướng, khối bên trái tử cung.
-? Việc cần làm ngay?
+#3 CD
+Sản phụ 29 tuổi, đột ngột xấu đi 15 phút sau sinh forceps khó.
+Bệnh sử: Sổ nhau đủ. Máu âm đạo ra ít.
+Tiền sử: Con so, chuyển dạ kéo dài.
+Khám: Tỉnh, da xanh, mạch 130 lần/phút, huyết áp 80/50 mmHg, nhiệt độ 36,5 độ C, nhịp thở 26 lần/phút, SpO2 97% (khí trời). Tử cung co chắc, bụng trướng, khối bên trái tử cung.
+? Việc cần làm ngay phù hợp nhất là gì?
 - Siêu âm tìm sót nhau, nạo buồng tử cung dưới kháng sinh
 + Soát lòng tử cung, hồi sức, nghi vỡ tử cung dưới phúc mạc, chuẩn bị mổ
 - Xoa đáy tử cung, thêm oxytocin và ergometrin vì nghi đờ tử cung

@@ -1,28 +1,52 @@
-#4t
-? Trong bão giáp, vì sao phải cho PTU trước, ít nhất 1 giờ sau mới cho iod?
+#4c CS
+Thai phụ 29 tuổi, thai 26 tuần, đang được cấp cứu cơn bão giáp, học viên định cho dung dịch Lugol cùng lúc với PTU.
+Bệnh sử: Sốt, nôn, lú lẫn 6 giờ. Đã uống PTU liều tấn công 10 phút trước.
+Tiền sử: Basedow tự bỏ thuốc 2 tháng.
+Khám: Lú lẫn, mạch 152 lần/phút, huyết áp 144/62 mmHg, nhiệt độ 39,5 độ C, nhịp thở 28 lần/phút, SpO2 96% (khí trời). Run, bướu giáp to.
+Xét nghiệm cận lâm sàng:
+TSH < 0,01 mU/L; FT4 gấp 4 lần ngưỡng trên.
+? Lý do phù hợp nhất phải đợi ít nhất 1 giờ mới cho iod là gì?
 - Iod làm giảm hấp thu PTU ở dạ dày
 + Iod là nguyên liệu tạo thêm hormone nếu chưa chặn tổng hợp
 - PTU cần 1 giờ để hạ sốt và ổn định nhịp tim trước khi dùng iod
 - Iod gây độc gan nếu dùng trước PTU
 = PTU chặn tổng hợp hormone. Cho iod khi tuyến chưa bị chặn là cung cấp nguyên liệu, làm bão nặng thêm. Sau khi đã chặn, iod liều cao ức chế phóng thích hormone.
-#3t
-? Mẹ Basedow uống methimazol liều cao, FT4 mẹ dưới ngưỡng bình thường. Thai 28 tuần có bướu giáp, tim thai 112 lần/phút. Giải thích nào đúng?
+#3c CD
+Thai phụ 27 tuổi, thai 28 tuần, đến khám vì siêu âm thấy bướu giáp ở thai.
+Bệnh sử: Mẹ hơi mệt, sợ lạnh, thai máy ít hơn.
+Tiền sử: Basedow, đang uống methimazol liều cao.
+Khám: Tỉnh, tiếp xúc tốt, mạch 64 lần/phút, huyết áp 108/70 mmHg, nhiệt độ 36,3 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Tim thai 112 lần/phút.
+Xét nghiệm cận lâm sàng:
+FT4 mẹ dưới ngưỡng bình thường.
+Siêu âm: khối trước cổ thai đối xứng.
+? Giải thích phù hợp nhất là gì?
 - TRAb qua nhau kích thích tuyến giáp thai
 - hCG của mẹ kích thích tuyến giáp thai
 - Mẹ thiếu iod nên tuyến giáp của thai to ra bù trừ
 + Thuốc kháng giáp qua nhau gây suy giáp thai
 = Bướu giáp thai kèm nhịp chậm và FT4 mẹ thấp là suy giáp thai do quá liều thuốc: phải giảm liều. Nếu do TRAb thì thai cường giáp, tim thai nhanh trên 160.
-#3c
-Chị D., 29 tuổi, Basedow, thai 15 tuần, uống PTU 300 mg/ngày từ lúc có thai. Mạch 82 lần/phút, HA 114/70 mmHg, không run. FT4 ở ngưỡng trên bình thường, TSH < 0,01. ALT 38 U/L lúc 8 tuần, nay 196 U/L; viêm gan B, C âm tính.
-? Điều chỉnh thuốc nào phù hợp?
+#3c TH
+Thai phụ 29 tuổi, thai 15 tuần, tái khám Basedow.
+Bệnh sử: Không hồi hộp, hơi chán ăn.
+Tiền sử: Uống PTU 300 mg/ngày từ lúc có thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Không run, không vàng mắt.
+Xét nghiệm cận lâm sàng:
+FT4 ở ngưỡng trên bình thường; TSH < 0,01 mU/L.
+ALT 38 U/L lúc 8 tuần, nay 196 U/L; viêm gan B, C âm tính.
+? Cách điều chỉnh thuốc phù hợp nhất là gì?
 - Tăng PTU vì TSH còn thấp
 - Ngưng hẳn thuốc kháng giáp
 + Đổi PTU sang methimazol
 - Thêm propranolol dài hạn
 = Đã qua 3 tháng đầu và men gan tăng do PTU: đổi sang methimazol. FT4 ở ngưỡng trên là đạt đích. TSH thường còn thấp lâu nên không dùng để tăng liều.
-#4c
-Chị L., 31 tuổi, Basedow, thai 20 tuần. Uống đều methimazol 45 mg/ngày đã 6 tuần, vẫn sụt cân, mạch 118 lần/phút, FT4 gấp 2,5 lần bình thường. Bướu giáp to, khó thở khi nằm, CT cổ trước thai đã thấy khí quản bị đẩy lệch.
-? Hướng điều trị phù hợp nhất?
+#4c CT
+Thai phụ 31 tuổi, thai 20 tuần, tái khám vì cường giáp không kiểm soát được.
+Bệnh sử: Vẫn sụt cân, hồi hộp, khó thở khi nằm. Uống đều methimazol 45 mg/ngày đã 6 tuần.
+Tiền sử: Basedow. CT cổ trước mang thai đã thấy khí quản bị đẩy lệch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 130/68 mmHg, nhiệt độ 37 độ C, nhịp thở 20 lần/phút, SpO2 97% (khí trời). Bướu giáp to, không tiếng rít.
+Xét nghiệm cận lâm sàng:
+FT4 gấp 2,5 lần bình thường.
+? Hướng điều trị phù hợp nhất là gì?
 - Iod phóng xạ sau khi hết 3 tháng đầu
 - Tăng methimazol lên 80 mg/ngày đến khi sinh
 - Chấm dứt thai kỳ rồi điều trị cường giáp

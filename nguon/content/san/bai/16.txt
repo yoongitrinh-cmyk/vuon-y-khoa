@@ -76,49 +76,81 @@ Nghi nhau bong non
 Vì sao tử cung co cứng trong nhau bong non? :: Thrombin tạo ra ở màng rụng gây co tử cung mạnh.
 Phân biệt nhanh với nhau tiền đạo? :: Bong non đau, máu đen, tử cung cứng, choáng không tương xứng; tiền đạo không đau, máu đỏ tươi, tử cung mềm.
 %% quiz
-#3
-Chị O., 32 tuổi, thai 34 tuần, vừa mổ lấy thai vì nhau bong non. Tử cung co tốt nhưng máu rỉ ở vết mổ và chỗ tiêm, không đông. Mạch 118, HA 96/58, Hb 7,1 g/dL, tiểu cầu 41.000/mm³, fibrinogen 0,9 g/L, TQ và TCK kéo dài. Đã có hai đường truyền.
-? Chế phẩm nào cần bù lúc này?
+#3 TH
+Sản phụ 32 tuổi, thai 34 tuần, vừa mổ lấy thai vì nhau bong non, máu rỉ không đông.
+Bệnh sử: Máu rỉ ở vết mổ và chỗ tiêm. Đã có hai đường truyền.
+Tiền sử: Không bệnh máu.
+Khám: Lừ đừ, mạch 118 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,2 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Tử cung co tốt.
+Xét nghiệm cận lâm sàng:
+Hb 7,1 g/dL; tiểu cầu 41.000/mm3; fibrinogen 0,9 g/L; TQ và TCK kéo dài.
+? Chế phẩm cần bù lúc này phù hợp nhất là gì?
 - Hồng cầu lắng và dung dịch tinh thể 3 L, thử lại đông máu sau 6 giờ
 + Tủa lạnh hoặc fibrinogen, tiểu cầu, huyết tương, kèm hồng cầu lắng
 - Heparin liều thấp để chặn vi huyết khối, sau đó huyết tương
 - Vitamin K 10 mg TM và acid folic, giữ hồng cầu lắng khi Hb dưới 6
 = Đang chảy máu với fibrinogen 0,9 g/L và tiểu cầu dưới 50.000: phải bù fibrinogen (tủa lạnh), tiểu cầu, huyết tương cùng hồng cầu. Truyền nhiều dịch tinh thể làm loãng thêm yếu tố đông máu. Heparin không dùng khi đang chảy máu. Thai và nhau đã lấy ra nên DIC sẽ hồi phục khi bù đủ.
-#4
-Chị H., 28 tuổi, thai 35 tuần, TSG nặng đang điều trị. Đột ngột đau bụng dữ dội liên tục, ra ít máu sẫm (30 mL). Mạch 124, HA 95/60 (trước đó 160/100). Tử cung cứng, không giãn. Tim thai 90. Siêu âm: nhau bám đáy, không thấy máu tụ. Fibrinogen 1,8 g/L.
-? Chẩn đoán và xử trí phù hợp nhất?
+#4 CD
+Thai phụ 28 tuổi, thai 35 tuần, đang điều trị tiền sản giật nặng, đột ngột đau bụng.
+Bệnh sử: Đau bụng dữ dội liên tục, ra ít máu sẫm (30 mL).
+Tiền sử: Huyết áp trước đó 160/100 mmHg.
+Khám: Tỉnh, da xanh, mạch 124 lần/phút, huyết áp 95/60 mmHg, nhiệt độ 36,6 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Tử cung cứng, không giãn. Tim thai 90 lần/phút.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nhau bám đáy, không thấy máu tụ.
+Fibrinogen 1,8 g/L.
+? Chẩn đoán và xử trí phù hợp nhất là gì?
 - Dọa sinh non, giảm gò bằng nifedipin
 + Nhau bong non nặng, hồi sức và mổ lấy thai cấp cứu dưới gây mê
 - Loại trừ nhau bong non vì siêu âm bình thường, theo dõi
 - Nhau tiền đạo, corticoid
 = Đau liên tục, tử cung cứng, choáng không tương xứng, fibrinogen thấp (thai kỳ bình thường > 4 g/L) trên nền TSG. Siêu âm chỉ nhạy 25–60%. Tim thai còn 90 nên phải lấy thai ngay; đông máu rối loạn nên không tê vùng.
-#5
-Chị N., 31 tuổi, PARA 1001 (sinh thường), thai 33 tuần, nhau bong non: tim thai mất, ra máu 400 mL đen. Sau 2 L dịch và 2 đơn vị máu: mạch 98, HA 110/70, nước tiểu 50 mL/giờ, fibrinogen 1,5 g/L đang truyền tủa lạnh. Cổ tử cung mở 5 cm, ối phồng, đầu xuống.
-? Hướng kết thúc thai kỳ?
+#5 PH
+Thai phụ 31 tuổi, PARA 1001, thai 33 tuần, đang được hồi sức vì nhau bong non.
+Bệnh sử: Ra máu đen 400 mL. Đã truyền 2 L dịch và 2 đơn vị máu, đang truyền tủa lạnh.
+Tiền sử: Lần trước sinh thường.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời) sau hồi sức. Nước tiểu 50 mL/giờ. Tim thai mất. Cổ tử cung mở 5 cm, ối phồng, đầu xuống.
+Xét nghiệm cận lâm sàng:
+Fibrinogen 1,5 g/L.
+? Hướng kết thúc thai kỳ phù hợp nhất là gì?
 - Chờ đông máu về hoàn toàn bình thường rồi mới bấm ối, trong lúc đó truyền tủa lạnh mỗi 6 giờ
 - Mổ lấy thai cấp cứu ngay vì nhau bong non thể nặng luôn phải mổ, bất kể thai còn hay mất
 - Giảm gò bằng nifedipin để hoãn sinh, giữ thai trong tử cung đến khi cổ tử cung tự mở trọn
 + Bấm ối, tăng co, sinh ngả âm đạo, bù yếu tố đông máu; mổ khi mẹ xấu đi hoặc không tiến triển
 = Thai đã mất, mẹ đã ổn, cổ tử cung thuận lợi: sinh ngả âm đạo ít chảy máu hơn mổ khi đang rối loạn đông máu. Không chờ đông máu về bình thường vì nguồn thromboplastin còn trong tử cung. Mổ chỉ khi mẹ xấu hoặc kéo dài.
-#4
-Tai nạn xe máy, chị T. thai 30 tuần, bụng đập vào tay lái. Mạch 88, HA 118/76, không ra máu, đau nhẹ, tử cung mềm, tim thai 148. Rh âm.
-? Theo dõi nào phù hợp?
+#4 CL
+Thai phụ 27 tuổi, thai 30 tuần, nhập khoa Cấp cứu sau tai nạn xe máy.
+Bệnh sử: Bụng đập vào tay lái 1 giờ trước. Đau nhẹ, không ra máu.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 118/76 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Tử cung mềm, tim thai 148 lần/phút.
+Xét nghiệm cận lâm sàng:
+Nhóm máu Rh âm.
+Siêu âm: không thấy máu tụ sau nhau.
+? Cách theo dõi phù hợp nhất là gì?
 + CTG và cơn gò ít nhất 4–24 giờ, fibrinogen, test Kleihauer, anti-D
 - Siêu âm một lần, nếu không thấy tụ máu sau nhau thì cho về
 - Corticoid và mổ lấy thai dự phòng trước khi nhau bong lan rộng
 - Cho về ngay vì mẹ và thai đều ổn, hẹn siêu âm nhau sau 1 tuần
 = Nhau bong non do chấn thương có thể xuất hiện muộn vài giờ; cần theo dõi cơn gò, CTG, và đông máu. Mẹ Rh âm nên anti-D sau chấn thương. Chấn thương dễ gây chảy máu thai–mẹ. Siêu âm bình thường không đủ để về.
-#4
-Song thai 37 tuần, sinh thường bé thứ nhất. 5 phút sau: đau bụng liên tục, tử cung cứng, máu đen 200 mL, tim thai bé thứ hai từ 145 còn 80, ngôi đầu –1, cổ tử cung mở trọn, ối còn.
-? Cơ chế và việc cần làm?
-- Vỡ tử cung sau khi sinh bé thứ nhất; siêu âm bụng xác định rồi mổ thám sát
+#4 CD
+Sản phụ 30 tuổi, song thai 37 tuần, đau bụng liên tục 5 phút sau khi sinh thường trẻ thứ nhất.
+Bệnh sử: Ra máu đen 200 mL.
+Tiền sử: Không bệnh nền, chưa từng mổ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Tử cung cứng, trẻ thứ hai ngôi đầu –1, cổ tử cung mở trọn, ối còn.
+Xét nghiệm cận lâm sàng:
+CTG: tim thai trẻ thứ hai từ 145 còn 80 lần/phút.
+? Cơ chế và việc cần làm phù hợp nhất là gì?
+- Vỡ tử cung sau khi sinh trẻ thứ nhất; siêu âm bụng xác định rồi mổ thám sát
 - Thuyên tắc ối; đặt nội khí quản, hồi sức mẹ ổn định rồi mới tính đến lấy thai
 + Nhau bong non do giảm áp đột ngột; phá ối, lấy thai thứ hai ngay, không được thì mổ
-- Sinh lý sau bé thứ nhất; truyền oxytocin, chờ thêm 30 phút cho ngôi xuống thấp
+- Sinh lý sau trẻ thứ nhất; truyền oxytocin, chờ thêm 30 phút cho ngôi xuống thấp
 = Sau sổ thai thứ nhất tử cung nhỏ lại đột ngột, nhau dễ bong. Đã mở trọn, ngôi đầu: có thể sinh thủ thuật trong vài phút; không được thì mổ. Chờ là mất thai.
-#5
-Trong mổ lấy thai vì nhau bong non, tử cung tím bầm lan tới dây chằng rộng. Đã lấy thai, nhau. Sau oxytocin và xoa bóp, tử cung co chắc, máu mất 700 mL, mạch 92, HA 108/70.
-? Quyết định đúng?
+#5 CT
+Sản phụ 33 tuổi, đang được mổ lấy thai vì nhau bong non.
+Bệnh sử: Đã lấy thai, nhau. Máu mất 700 mL.
+Tiền sử: Không bệnh nền.
+Khám: Mạch 92 lần/phút, huyết áp 108/70 mmHg, nhiệt độ 36,5 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung tím bầm lan tới dây chằng rộng, sau oxytocin và xoa bóp thì co chắc.
+Xét nghiệm cận lâm sàng:
+Fibrinogen 3,2 g/L; tiểu cầu 160.000/mm3.
+? Quyết định phù hợp nhất là gì?
 - Cắt tử cung toàn phần vì Couvelaire chắc chắn sẽ đờ thứ phát
 - Cắt hai phần phụ do máu lan dây chằng rộng, giữ tử cung
 - Chèn gạc vào buồng tử cung 48 giờ và truyền tiểu cầu

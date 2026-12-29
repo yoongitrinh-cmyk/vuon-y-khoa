@@ -105,49 +105,67 @@ Tư vấn chọn biện pháp
 WHO loại 2 khác loại 3 ở đâu? :: Loại 2 lợi ích vượt nguy cơ; loại 3 nguy cơ vượt lợi ích.
 Vì sao không chỉ nhìn chỉ số Pearl? :: Vì Pearl nói về dùng hoàn hảo; thực tế phụ thuộc tuân thủ và đặc điểm người dùng.
 %% quiz
-#3
-Nghiên cứu theo dõi 500 phụ nữ dùng một loại thuốc uống trong 12 tháng (mỗi người 12 chu kỳ). Ghi nhận 15 thai kỳ.
-? Chỉ số Pearl và cách hiểu đúng?
+#3 HT 122
+Một phòng khám xem lại nghiên cứu theo dõi một loại thuốc uống tránh thai trước khi đưa vào danh mục tư vấn.
+Bệnh sử: 500 phụ nữ dùng thuốc trong 12 tháng, mỗi người 12 chu kỳ. Không ai bỏ theo dõi.
+Bảng số liệu: ghi nhận 15 thai kỳ, đều xảy ra khi còn đang dùng thuốc; tuổi trung bình 27; 82% dùng thuốc đều đặn.
+? Chỉ số Pearl và cách hiểu phù hợp nhất là gì?
 + 3; cứ 100 phụ nữ dùng 1 năm có 3 thai
 - 15; cứ 100 người dùng thì 15 người có thai mỗi năm
 - 36; kém hơn tính ngày
 - 0,25; rất hiệu quả
 = Tổng chu kỳ 500 × 12 = 6.000. Pearl = 15 ÷ 6.000 × 1.200 = 3. Pearl càng thấp càng hiệu quả, nên kém hơn DCTC (0,8) nhưng tốt hơn tính ngày (25).
-#3
-Chị V., 30 tuổi, sinh thường 10 ngày, không cho bú vì điều trị thuốc. BMI 33, tiền căn băng huyết sau sinh phải truyền máu, nằm bất động 4 ngày. Muốn uống viên kết hợp ngay.
-? Xếp loại WHO cho viên kết hợp lúc này?
+#3 PB
+Phụ nữ 30 tuổi, 10 ngày sau sinh thường, muốn uống viên tránh thai kết hợp ngay.
+Bệnh sử: Không cho bú vì điều trị thuốc. Nằm bất động 4 ngày sau sinh.
+Tiền sử: Băng huyết sau sinh phải truyền máu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 33 kg/m2. Hai chân không sưng đau.
+? Xếp loại WHO phù hợp nhất cho viên kết hợp lúc này là loại nào?
 - Loại 2
 + Loại 4
 - Loại 1
 - Loại 3
 = Dưới 21 ngày sau sinh và có yếu tố nguy cơ huyết khối (béo phì, băng huyết/truyền máu, bất động): loại 4. Nếu không có nguy cơ thì loại 3. Có thể dùng progestin đơn thuần.
-#4
-Chị Q., 36 tuổi, PARA 2002, không hút thuốc, HA 118/70, BMI 22. Động kinh đang uống carbamazepin. Kinh đều, 3 ngày. Muốn tránh thai ít nhất 5 năm, hiệu quả cao, "không phụ thuộc trí nhớ".
-? Danh sách ưu tiên hợp lý nhất?
+#4 TH
+Phụ nữ 36 tuổi, PARA 2002, đến khám vì muốn tránh thai ít nhất 5 năm, hiệu quả cao, "không phụ thuộc trí nhớ".
+Bệnh sử: Kinh đều, 3 ngày.
+Tiền sử: Động kinh đang uống carbamazepin. Không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 22 kg/m2. Tử cung bình thường.
+? Danh sách ưu tiên phù hợp nhất là gì?
 - Viên kết hợp EE 50 µg, rồi que cấy levonorgestrel
 - Miếng dán tránh thai, rồi vòng âm đạo nội tiết
 + DCTC đồng hoặc levonorgestrel, rồi thuốc tiêm DMPA
 - Que cấy etonogestrel, rồi viên progestin đơn thuần
 = Carbamazepin cảm ứng men gan làm giảm nồng độ hormon của viên uống, que cấy. DCTC tác dụng tại chỗ, DMPA ít bị ảnh hưởng. DCTC đứng đầu vì hiệu quả cao nhất và dùng dài hạn.
-#4
-Bạn Y., 17 tuổi, có bạn trai, quan hệ thỉnh thoảng, từng điều trị Chlamydia 3 tháng trước (đã xét nghiệm lại âm tính). Kinh đau nhiều. HA 108/66, không migraine, không hút thuốc.
-? Tư vấn phù hợp nhất?
+#4 GT
+Bệnh nhân nữ, 17 tuổi, đến khám một mình để hỏi cách tránh thai.
+Bệnh sử: Có bạn trai, quan hệ thỉnh thoảng. Kinh đau nhiều.
+Tiền sử: Điều trị Chlamydia 3 tháng trước, đã xét nghiệm lại âm tính. Không đau nửa đầu, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 20 kg/m2.
+? Tư vấn phù hợp nhất là gì?
 - Tính ngày kèm đo thân nhiệt vì em chỉ quan hệ thỉnh thoảng
 - Màng ngăn kèm thuốc diệt tinh trùng vì không có hormon
 - COC đơn thuần vì giảm đau bụng kinh và em đã khỏi Chlamydia
 + Bao cao su mọi lần kết hợp COC hoặc que cấy, tư vấn riêng tư
 = Vị thành niên cần bảo vệ kép: bao cao su phòng STI, nội tiết tránh thai hiệu quả và giảm đau bụng kinh. Tính ngày thất bại cao, nhất là khi chu kỳ chưa ổn định.
-#5
-Chị B., 41 tuổi, HA 150/96 đang điều trị, rong kinh do adenomyosis, Hb 9,6. Chị đã xem mạng và nhất quyết chọn "vòng đồng vì rẻ nhất và không có hormone".
-? Cách tư vấn đúng nguyên tắc nhất?
-- Từ chối vòng đồng và đặt vòng levonorgestrel luôn vì bác sĩ biết điều gì tốt cho chị hơn
+#5 GT
+Phụ nữ 41 tuổi, đến khám, nhất quyết chọn "vòng đồng vì rẻ nhất và không có hormone".
+Bệnh sử: Rong kinh nhiều tháng. Đã xem mạng trước khi đến.
+Tiền sử: Tăng huyết áp đang điều trị, adenomyosis.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 150/96 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Niêm nhạt. Tử cung to, chắc đều.
+Xét nghiệm cận lâm sàng:
+Hb 9,6 g/dL; β-hCG âm tính.
+? Cách tư vấn phù hợp nhất với nguyên tắc tư vấn là gì?
+- Từ chối vòng đồng và đặt vòng levonorgestrel luôn vì bác sĩ biết điều gì tốt hơn cho người bệnh
 - Đồng ý đặt vòng đồng ngay vì khách hàng có quyền tự quyết, kê thêm viên sắt uống kèm
-+ Nói rõ vòng đồng làm ra máu nhiều hơn, so tổng chi phí, gợi ý vòng levonorgestrel, để chị quyết
-- Kê COC 3 tháng để giảm kinh và nâng Hb trước, sau đó đặt vòng đồng theo ý chị
++ Nói rõ vòng đồng làm ra máu nhiều hơn, so tổng chi phí, gợi ý vòng levonorgestrel, để người bệnh tự quyết
+- Kê COC 3 tháng để giảm kinh và nâng Hb trước, sau đó đặt vòng đồng theo ý người bệnh
 = Người dùng chọn, nhưng phải chọn từ thông tin đầy đủ. Vòng đồng làm nặng rong kinh. Rẻ một đơn vị không phải kinh tế nếu phải điều trị thiếu máu. COC chống chỉ định vì tăng huyết áp.
-#5
-Hai trạm y tế có số người đặt vòng như nhau. Trạm A phát cho mọi người một tờ "vòng là tốt nhất", 40% bỏ dùng trong 1 năm. Trạm B hỏi bảng kiểm an toàn, đưa ra 3 lựa chọn, 12% bỏ dùng.
-? Đánh giá hợp lý nhất về khác biệt này?
+#5 AT
+Trung tâm y tế so sánh hai trạm y tế có số người đặt vòng như nhau.
+Bệnh sử: Trạm A phát cho mọi người một tờ "vòng là tốt nhất". Trạm B hỏi bảng kiểm an toàn và đưa ra 3 lựa chọn.
+Bảng số liệu: trong 1 năm, số người bỏ dùng ở trạm A là 40%, ở trạm B là 12%. Hai trạm dùng cùng loại vòng, người đặt vòng có tay nghề tương đương.
+? Đánh giá phù hợp nhất về khác biệt này là gì?
 - Trạm B chọn người dùng dễ tính hơn, nên không cần đổi cách tư vấn
 + Trạm A bỏ qua sàng lọc và quyền chọn của người dùng nên bỏ dùng nhiều
 - Trạm A dùng vòng kém chất lượng, cần đổi nhà cung cấp trước tiên

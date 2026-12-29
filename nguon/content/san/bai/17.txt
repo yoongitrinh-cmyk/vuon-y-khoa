@@ -84,41 +84,67 @@ Dự phòng lây mẹ – con
 %% ask
 Vì sao tránh điện cực da đầu? :: Làm trầy da thai, mở cửa cho virus trong máu và dịch mẹ.
 %% quiz
-#3
-Chị H., 25 tuổi, thai 11 tuần, HIV khẳng định dương tính. CD4 612, khỏe mạnh, chưa điều trị.
-? Bước điều trị đúng?
+#3 TH 3
+Thai phụ 25 tuổi, thai 11 tuần, đến nhận kết quả xét nghiệm HIV khẳng định dương tính.
+Bệnh sử: Khỏe mạnh, không sốt, không sụt cân.
+Tiền sử: Chưa điều trị gì.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Miệng không nấm, không hạch.
+Xét nghiệm cận lâm sàng:
+CD4 612 tế bào/mm3; men gan, creatinin bình thường.
+? Bước điều trị phù hợp nhất là gì?
 - Theo dõi CD4 mỗi 3 tháng, điều trị khi CD4 dưới 500 tế bào/mm³
 + Bắt đầu ARV 3 thuốc ngay, tư vấn tuân thủ, điều trị suốt đời
-- Nevirapin liều đơn khi chuyển dạ, bé uống nevirapin 6 tuần
+- Nevirapin liều đơn khi chuyển dạ, trẻ uống nevirapin 6 tuần
 - Chờ đến 14 tuần mới bắt đầu ARV để tránh giai đoạn tạo cơ quan
 = Hướng dẫn hiện nay: mọi thai phụ nhiễm HIV được điều trị ngay, không phụ thuộc CD4 hay tuổi thai. Giảm tải lượng sớm là cách phòng lây hiệu quả nhất. Nevirapin liều đơn còn khoảng 12% lây và dễ kháng thuốc.
-#4
-Chị K., 30 tuổi, HIV, điều trị ARV từ tuần 16, thai 38 tuần, tải lượng 36 tuần dưới 20 bản sao/mL. Ngôi đầu, EFW 3.000 g, vào chuyển dạ, mở 5 cm, ối còn.
-? Kế hoạch chuyển dạ?
+#4 PH 3
+Sản phụ 30 tuổi, thai 38 tuần, nhiễm HIV, vào viện vì chuyển dạ.
+Bệnh sử: Đau bụng từng cơn 4 giờ.
+Tiền sử: Điều trị ARV từ tuần 16, uống đều.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Ngôi đầu, cổ tử cung mở 5 cm, ối còn.
+Xét nghiệm cận lâm sàng:
+Tải lượng lúc 36 tuần dưới 20 bản sao/mL.
+Siêu âm: ước cân 3.000 g.
+CTG nhóm I.
+? Kế hoạch chuyển dạ phù hợp nhất là gì?
 - Bấm ối và tăng co để rút ngắn chuyển dạ, giác hút khi mở trọn
 - Ngưng ARV đến khi sinh xong để tránh tương tác thuốc tê, cắt tầng sinh môn sớm
 + Sinh ngả âm đạo, giữ ối, tiếp tục ARV, tránh điện cực da đầu và giác hút
 - Mổ lấy thai ngay trong giờ đầu để phòng lây, tiếp tục ARV sau mổ
 = Tải lượng ức chế nên nguy cơ lây rất thấp, mổ không có thêm lợi ích mà tăng biến chứng. Giữ ối và tránh trầy da bé. ARV không được gián đoạn.
-#4
-Chị M., 22 tuổi, chưa khám thai, vào viện mở 8 cm, ối vỡ 6 giờ. Test nhanh HIV dương tính. EFW 2.900 g, tim thai 146.
-? Xử trí tốt nhất cho mẹ và con?
+#4 PH 3
+Sản phụ 22 tuổi, thai đủ tháng, vào viện khi cổ tử cung đã mở 8 cm.
+Bệnh sử: Ối vỡ 6 giờ.
+Tiền sử: Chưa khám thai lần nào.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 116/74 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Ngôi đầu lọt, tim thai 146 lần/phút.
+Xét nghiệm cận lâm sàng:
+Test nhanh HIV dương tính.
+Siêu âm: ước cân 2.900 g.
+? Xử trí phù hợp nhất cho mẹ và con là gì?
 - Chờ kết quả khẳng định rồi mới dùng thuốc cho mẹ và con để tránh điều trị nhầm
 + ARV 3 thuốc cho mẹ ngay, theo dõi sinh thường, con dự phòng ARV sớm, gửi mẫu khẳng định
-- Giác hút cho sinh nhanh, cắt rốn muộn, cho bú ngay để bé nhận kháng thể mẹ
+- Giác hút cho sinh nhanh, cắt rốn muộn, cho bú ngay để trẻ nhận kháng thể mẹ
 - Mổ lấy thai cấp cứu để phòng lây, mẹ dùng ARV sau khi có kết quả khẳng định
 = Sắp sinh, đã vỡ ối 6 giờ: mổ hầu như không giảm lây thêm. Thuốc phải dùng dựa trên test nhanh, không chờ khẳng định. Dự phòng cho con sớm nhất có thể (tốt nhất trong 6–12 giờ), thời gian kéo dài theo nguy cơ.
-#4
-Bé 6 tháng, mẹ HIV điều trị đủ, tải lượng không phát hiện. Bé khỏe, dùng sữa công thức. Bà nội cho bé làm test nhanh kháng thể ngoài, kết quả dương tính. PCR lúc 6 tuần âm tính.
-? Giải thích đúng nhất?
+#4 CL 3
+Trẻ gái, 6 tháng tuổi, được đưa đến khám vì test nhanh kháng thể HIV làm ở ngoài dương tính.
+Bệnh sử: Trẻ khỏe, dùng sữa công thức.
+Tiền sử: Mẹ nhiễm HIV điều trị đủ, tải lượng không phát hiện. PCR lúc 6 tuần của trẻ âm tính.
+Khám: Tỉnh, chơi, mạch 122 lần/phút, huyết áp 88/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Cân nặng 7,3 kg. Không hạch, gan lách không to, miệng sạch.
+? Giải thích phù hợp nhất là gì?
 + Có thể là kháng thể mẹ truyền; PCR theo lịch, xét nghiệm kháng thể sau 18 tháng
-- Bé nhiễm sau sinh qua chăm sóc hằng ngày, xét nghiệm cho cả gia đình
-- Bé đã nhiễm HIV vì kháng thể dương tính, bắt đầu ARV 3 thuốc và điều trị suốt đời
-- Test nhanh dương giả do dính sữa, không cần xét nghiệm gì thêm cho bé nữa
+- Trẻ nhiễm sau sinh qua chăm sóc hằng ngày, xét nghiệm cho cả gia đình
+- Trẻ đã nhiễm HIV vì kháng thể dương tính, bắt đầu ARV 3 thuốc và điều trị suốt đời
+- Test nhanh dương giả do dính sữa, không cần xét nghiệm gì thêm cho trẻ nữa
 = Kháng thể IgG của mẹ qua nhau có thể tồn tại tới 18 tháng. PCR âm và mẹ ức chế tốt nên khả năng nhiễm rất thấp. Cần PCR lặp lại theo lịch để kết luận.
-#5
-Chị T., 33 tuổi, HIV, điều trị không đều, thai 37 tuần, tải lượng 58.000 bản sao/mL, chưa chuyển dạ, ối còn. Chị muốn cho con bú vì không đủ tiền mua sữa.
-? Tại bệnh viện đủ điều kiện phẫu thuật, kế hoạch nào giảm lây tốt nhất?
+#5 PB 3
+Thai phụ 33 tuổi, thai 37 tuần, nhiễm HIV, đến khám để bàn cách sinh.
+Bệnh sử: Muốn cho con bú vì không đủ tiền mua sữa. Chưa chuyển dạ, ối còn.
+Tiền sử: Điều trị ARV không đều.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ngôi đầu, cổ tử cung đóng.
+Xét nghiệm cận lâm sàng:
+Tải lượng 58.000 bản sao/mL; CD4 390 tế bào/mm3.
+? Tại bệnh viện đủ điều kiện phẫu thuật, kế hoạch giảm lây phù hợp nhất là gì?
 - Chờ chuyển dạ tự nhiên, giác hút cho nhanh, con dùng nevirapin 6 tuần và không cần đổi ARV mẹ
 - Mổ chủ động 38 tuần, sau đó bú xen kẽ sữa mẹ và sữa công thức để giảm lượng virus vào con
 + Mổ chủ động 38 tuần, đổi/củng cố ARV, dự phòng kéo dài cho con; nếu bú thì bú mẹ hoàn toàn

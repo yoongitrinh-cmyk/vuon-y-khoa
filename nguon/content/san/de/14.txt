@@ -1,89 +1,147 @@
-#4t
-? Vì sao nhau che lỗ trong lúc 20 tuần thường không còn che ở cuối thai kỳ?
+#4c CS
+Thai phụ 30 tuổi, thai 33 tuần, tái khám, mừng vì "nhau đã tự chạy lên".
+Bệnh sử: Không ra máu. Hỏi vì sao nhau di chuyển được.
+Tiền sử: Lúc 20 tuần siêu âm ghi nhau che lỗ trong cổ tử cung.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung mềm, ngôi đầu.
+Xét nghiệm cận lâm sàng:
+Siêu âm hôm nay: mép nhau cách lỗ trong 4 cm, nhau mặt sau.
+? Giải thích phù hợp nhất là gì?
 - Nhau tiết men tiêu màng rụng và dịch lên trên
 + Đoạn dưới giãn dài, đưa mép nhau xa lỗ trong
 - Thai xoay đầu xuống đẩy nhau lên đáy tử cung
 - Phần nhau sát cổ tử cung bong ra và tiêu đi
 = Bánh nhau không tự di chuyển. Đoạn dưới thành lập ở quý 3 kéo mép nhau đi xa. Vì vậy chỉ chẩn đoán xác định sau 28 tuần và phải siêu âm lại.
-#4t
-? Sau mổ nhau tiền đạo, đáy tử cung co chắc nhưng diện nhau bám vẫn chảy máu nhiều. Vì sao?
+#4c CS
+Sản phụ 35 tuổi, đang được mổ lấy thai vì nhau tiền đạo, còn chảy máu sau khi lấy nhau.
+Bệnh sử: Đã lấy hết nhau, truyền oxytocin. Mất khoảng 900 mL và còn chảy.
+Tiền sử: Hai lần sinh thường.
+Khám: Mạch 104 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,5 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Đáy tử cung co chắc, máu chảy từ diện nhau bám ở đoạn dưới. Máu ra vẫn đông.
+? Lý do phù hợp nhất là gì?
 - Nhau tiền đạo luôn kèm rối loạn đông máu ngay từ đầu
 - Oxytocin không có tác dụng khi mổ lấy thai
 - Động mạch tử cung bị tổn thương khi rạch da
 + Đoạn dưới ít sợi cơ nên không siết được mạch máu
 = Cầm máu sau sổ nhau nhờ các bó cơ đan chéo ở thân tử cung bóp mạch. Đoạn dưới có ít cơ nên co kém. Phải khâu cầm máu, chèn bóng hoặc chèn gạc tại chỗ.
-#3t
-? Thai phụ nào có nguy cơ nhau tiền đạo cao nhất?
+#3c PB
+Phòng khám tiền sản xếp bốn thai phụ 18–20 tuần theo nguy cơ nhau tiền đạo để ưu tiên lịch siêu âm.
+Bệnh sử: Cả bốn không ra máu, không đau bụng, chưa ai siêu âm vị trí nhau.
+Tiền sử: Tiền sử của từng người ghi trong các lựa chọn dưới đây.
+Khám: Cả bốn có sinh hiệu bình thường, tử cung mềm, tim thai rõ.
+? Người nào có nguy cơ nhau tiền đạo cao nhất là phù hợp nhất?
 - 22 tuổi, con so, thai tự nhiên, không bệnh
 - 27 tuổi, PARA 1001 sinh thường, bị hen
 + 37 tuổi, PARA 2022, hai lần mổ lấy thai, hai lần hút thai
 - 33 tuổi, PARA 0010, sẩy thai sớm một lần, thụ tinh ống nghiệm
 = Vết mổ cũ là yếu tố mạnh nhất, thêm nạo hút nhiều lần, trên 35 tuổi và sinh nhiều. Nội mạc sẹo xấu làm nhau bám xuống đoạn dưới.
-#3t
-? Phát biểu nào về siêu âm ngả âm đạo khi nghi nhau tiền đạo là SAI?
+#3c CL
+Thai phụ 29 tuổi, thai 32 tuần, nhập viện vì ra máu đỏ tươi không đau, bác sĩ đề nghị siêu âm ngả âm đạo.
+Bệnh sử: Người nhà sợ đầu dò "làm chảy máu thêm", một học viên nêu bốn ý để giải thích.
+Tiền sử: Một lần mổ lấy thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Tử cung mềm, đầu cao, máu đã ngưng.
+Xét nghiệm cận lâm sàng:
+Siêu âm ngả bụng: nghi nhau bám thấp mặt sau, không rõ mép nhau.
+? Ý nào của học viên không đúng là phù hợp nhất?
 - Cho thấy rõ mép nhau và lỗ trong cổ tử cung
 - Chính xác hơn ngả bụng khi nhau ở mặt sau
 + Chống chỉ định vì đầu dò chạm vào bánh nhau
 - Đo được khoảng cách từ mép nhau đến lỗ trong
 = Siêu âm ngả âm đạo an toàn: đầu dò dừng ở cùng đồ trước, không vào cổ tử cung. Việc phải tránh là khám âm đạo bằng tay khi chưa rõ vị trí nhau.
-#4t
-? Vì sao nhau tiền đạo hiếm gây đông máu nội mạch lan tỏa, còn nhau bong non thì hay gặp?
+#4c CS
+Sản phụ 31 tuổi, mổ vì nhau tiền đạo ra máu, đông máu vẫn bình thường; sản phụ nằm cạnh mất máu tương đương vì nhau bong non lại bị đông máu nội mạch.
+Bệnh sử: Cả hai mất khoảng 900 mL máu trước mổ.
+Tiền sử: Cả hai không có bệnh máu.
+Khám: Mạch 92 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Tử cung co tốt, chỗ chích không rỉ máu.
+Xét nghiệm cận lâm sàng:
+Người bị nhau tiền đạo: fibrinogen 4,2 g/L, tiểu cầu 190.000/mm3.
+Người bị nhau bong non: fibrinogen 1,1 g/L, tiểu cầu 68.000/mm3.
+? Lý do phù hợp nhất của sự khác nhau này là gì?
 + Máu và thromboplastin thoát ra ngoài qua cổ tử cung
 - Nhau tiền đạo không chứa thromboplastin mô
 - Tử cung mềm nên máu mẹ không tiếp xúc với nhau
 - Fibrinogen tăng cao hơn nhiều ở người có nhau tiền đạo
 = Trong nhau bong non, máu bị giam sau nhau dưới áp lực cao, đẩy thromboplastin vào máu mẹ. Trong nhau tiền đạo, máu thoát ra ngoài. DIC chỉ xuất hiện khi mất máu quá nhiều.
-#3c
-Chị H., 31 tuổi, PARA 2002 (hai lần sinh thường), thai 33 tuần, chưa siêu âm quý 3. Ra máu đỏ tươi khoảng 80 mL, không đau. Mạch 90 lần/phút, HA 112/70 mmHg. Tử cung mềm, đầu cao, tim thai 144. Vừa đến phòng cấp cứu.
-? Việc nào KHÔNG được làm lúc này?
+#3c AT
+Thai phụ 31 tuổi, PARA 2002, thai 33 tuần, nhập khoa Cấp cứu vì ra máu âm đạo.
+Bệnh sử: Ra máu đỏ tươi khoảng 80 mL, không đau. Chưa siêu âm quý 3.
+Tiền sử: Hai lần sinh thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Tử cung mềm, đầu cao, tim thai 144 lần/phút.
+? Việc nào không được làm lúc này là phù hợp nhất?
 - Đặt đường truyền, thử nhóm máu, công thức máu
 + Khám âm đạo bằng tay để xem độ mở cổ tử cung
 - Siêu âm xác định vị trí bánh nhau
 - Đặt mỏ vịt nhẹ nhàng xem nguồn chảy máu
 = Ngón tay có thể làm bong thêm nhau và gây chảy máu ồ ạt. Siêu âm xác định vị trí nhau trước. Đặt mỏ vịt nhẹ được phép để loại nguyên nhân tại chỗ.
-#4c
-Chị P., 34 tuổi, nhau tiền đạo trung tâm, nằm viện từ tuần 32, đã đủ corticoid. Nay 36 tuần 3 ngày, ra máu lần thứ ba khoảng 150 mL, hiện đã ngưng. Mạch 88 lần/phút, HA 114/72 mmHg, Hb 10,9 g/dL, CTG tốt.
-? Quyết định nào hợp lý nhất?
+#4c CT
+Thai phụ 34 tuổi, thai 36 tuần 3 ngày, đang nằm viện vì nhau tiền đạo trung tâm.
+Bệnh sử: Ra máu lần thứ ba khoảng 150 mL, hiện đã ngưng. Nằm viện từ tuần 32, đã đủ corticoid.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tử cung mềm.
+Xét nghiệm cận lâm sàng:
+Hb 10,9 g/dL.
+CTG tốt.
+? Quyết định phù hợp nhất là gì?
 - Tiếp tục giữ thai đến 39 tuần
 - Cho về nhà nghỉ ngơi, hẹn tái khám sau 1 tuần
 - Khởi phát chuyển dạ bằng oxytocin
 + Mổ lấy thai chủ động khi mẹ đang ổn định
 = Đã qua 36 tuần, ra máu tái phát ngày càng nhiều: chờ thêm chỉ tăng nguy cơ mổ cấp cứu lúc choáng. Nhau tiền đạo trung tâm bắt buộc sinh mổ.
-#3c
-Chị S., 28 tuổi, nhóm máu A Rh âm (Coombs gián tiếp âm), thai 30 tuần, nhau tiền đạo. Ra máu 60 mL, đã ngưng, có gò nhẹ 2 cơn/10 phút. Mạch 84 lần/phút, HA 110/70 mmHg, tim thai 146. Hb 11 g/dL.
-? Bộ xử trí nào đầy đủ và đúng?
+#3c PH
+Thai phụ 28 tuổi, thai 30 tuần, nhập viện vì ra máu do nhau tiền đạo.
+Bệnh sử: Ra máu 60 mL, đã ngưng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Có gò nhẹ 2 cơn/10 phút, tim thai 146 lần/phút.
+Xét nghiệm cận lâm sàng:
+Hb 11 g/dL; nhóm máu A Rh âm, Coombs gián tiếp âm tính.
+? Bộ xử trí đầy đủ và phù hợp nhất là gì?
 - Terbutalin, corticoid, cho về theo dõi tại nhà
 - Mổ lấy thai ngay, anti-D sau sinh
 + Nhập viện, corticoid, MgSO4, anti-D
 - Nhập viện, terbutalin và oxytocin liều thấp
 = Mất máu nhẹ, dưới 36 tuần: giữ thai trong viện. Corticoid cho phổi, MgSO4 bảo vệ não vì dưới 32 tuần và còn nguy cơ sinh, anti-D vì mẹ Rh âm ra máu. Tránh đồng vận beta vì giãn mạch, làm chảy máu thêm.
-#4c
-Chị G., 27 tuổi, PARA 1001 (sinh thường 3.200 g), thai 39 tuần, chuyển dạ mở 5 cm, ngôi đầu đã lọt. Siêu âm: mép nhau mặt trước cách lỗ trong 1,6 cm. Ra ít máu hồng. Mạch 84 lần/phút, CTG nhóm I, ước cân 3.100 g. Bệnh viện có phòng mổ sẵn sàng.
-? Hướng xử trí nào phù hợp?
+#4c CT
+Sản phụ 27 tuổi, PARA 1001, thai 39 tuần, đang chuyển dạ, ra ít máu hồng.
+Bệnh sử: Đau bụng từng cơn 6 giờ. Bệnh viện có phòng mổ sẵn sàng.
+Tiền sử: Lần trước sinh thường 3.200 g.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Cổ tử cung mở 5 cm, ngôi đầu đã lọt.
+Xét nghiệm cận lâm sàng:
+Siêu âm: mép nhau mặt trước cách lỗ trong 1,6 cm, ước cân 3.100 g.
+CTG nhóm I.
+? Hướng xử trí phù hợp nhất là gì?
 - Mổ lấy thai ngay vì có nhau tiền đạo
 - Giảm gò để chờ nhau di chuyển lên thêm
 - Để chuyển dạ tự nhiên, không theo dõi gì đặc biệt
 + Bấm ối, theo dõi sát, thử sinh ngả âm đạo
 = Đây là nhau bám thấp, không che lỗ trong. Ngôi đầu lọt sẽ chèn lên mép nhau khi bấm ối. Máu ít, thai tốt thì được thử sinh thường với điều kiện mổ được ngay khi ra máu nhiều.
-#4c
-Chị V., 36 tuổi, PARA 3003, thai 37 tuần, khám lần đầu từ quý 2. Không ra máu, không đau. Bụng bè ngang, cực trên và dưới trống, tim thai 140. Bác sĩ dự định ngoại xoay thai.
-? Việc nào bắt buộc làm trước khi quyết định?
+#4c CL
+Thai phụ 36 tuổi, PARA 3003, thai 37 tuần, đến khám lần đầu từ quý 2, bác sĩ dự định ngoại xoay thai.
+Bệnh sử: Không ra máu, không đau.
+Tiền sử: Ba lần sinh thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng bè ngang, cực trên và dưới trống, tim thai 140 lần/phút.
+? Việc bắt buộc làm trước khi quyết định phù hợp nhất là gì?
 - Khám âm đạo bằng tay xem ngôi thai
 - Bấm ối để ngôi thai tự xoay
 + Siêu âm xác định vị trí nhau
 - Truyền oxytocin tạo cơn co đều
 = Ngôi ngang tồn tại đến cuối thai kỳ có thể do nhau choán đoạn dưới, dù chưa từng ra máu. Nhau tiền đạo là chống chỉ định ngoại xoay thai và khám tay. Bấm ối khi ngôi ngang dễ sa dây rốn.
-#3c
-Chị K., 30 tuổi, thai 29 tuần, ra vài giọt máu đỏ tươi sau giao hợp, không đau. Siêu âm 2 tuần trước: nhau ở đáy, mặt sau, mép dưới cách lỗ trong 9 cm. Mỏ vịt: khối đỏ mềm 1 cm có cuống ở lỗ ngoài, chạm vào rỉ máu. Tim thai 142.
-? Nguyên nhân ra máu phù hợp nhất?
+#3c CD
+Thai phụ 30 tuổi, thai 29 tuần, đến khám vì ra máu sau giao hợp.
+Bệnh sử: Ra vài giọt máu đỏ tươi, không đau.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung mềm, tim thai 142 lần/phút. Mỏ vịt: khối đỏ mềm 1 cm có cuống ở lỗ ngoài, chạm vào rỉ máu.
+Xét nghiệm cận lâm sàng:
+Siêu âm 2 tuần trước: nhau ở đáy, mặt sau, mép dưới cách lỗ trong 9 cm.
+? Nguyên nhân ra máu phù hợp nhất là gì?
 - Nhau tiền đạo bán trung tâm
 + Polyp cổ tử cung
 - Nhau bong non thể nhẹ
 - Mạch máu tiền đạo
 = Nhau cách xa lỗ trong 9 cm nên loại nhau tiền đạo. Mỏ vịt thấy rõ nguồn chảy máu. Đây là lý do cần đặt mỏ vịt nhẹ ở mọi trường hợp ra máu nửa sau thai kỳ.
-#4c
-Đang mổ lấy thai cho chị T., 39 tuổi, PARA 3003, ba lần mổ cũ, nhau tiền đạo mặt trước. Bé đã ra. Nhau không bong, đoạn dưới phồng, nhiều mạch máu chằng chịt, bánh nhau dính chặt vào cơ. Đã mất 1.300 mL, HA 92/56 mmHg.
-? Quyết định trong mổ nào đúng?
+#4c CT
+Sản phụ 39 tuổi, PARA 3003, đang được mổ lấy thai vì nhau tiền đạo mặt trước.
+Bệnh sử: Trẻ đã ra. Nhau không bong. Đã mất 1.300 mL máu.
+Tiền sử: Ba lần mổ lấy thai.
+Khám: Mạch 116 lần/phút, huyết áp 92/56 mmHg, nhiệt độ 36,4 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Đoạn dưới phồng, nhiều mạch máu chằng chịt, bánh nhau dính chặt vào cơ.
+? Quyết định trong mổ phù hợp nhất là gì?
 - Kéo mạnh dây rốn rồi bóc nhau bằng tay
 - Khâu tử cung, chờ nhau tự bong sau 24 giờ
 - Truyền ergometrin liều cao đến khi nhau bong

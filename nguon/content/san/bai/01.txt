@@ -94,49 +94,88 @@ Vì sao dậy thì sớm làm trẻ thấp khi trưởng thành? :: Estrogen (k�
 Bốn thể của dậy thì sớm? :: Trung ương, ngoại biên đồng giới, ngoại biên dị giới, biến thể bình thường.
 Hai xét nghiệm phân biệt MRKH và không nhạy cảm androgen? :: Karyotype và testosterone.
 %% quiz
-#3
-Bé gái 6 tuổi 10 tháng, mẹ thấy ngực to dần 8 tháng nay, có lông mu 2 tháng. Cao 128 cm (> bách phân vị 97), năm qua cao thêm 9 cm. Khám: B3, PH2, không mảng da cà phê sữa, thần kinh bình thường. Tuổi xương 9 tuổi. LH nền 1,4 IU/L, FSH 4,2 IU/L, estradiol 32 pg/mL. Siêu âm: tử cung 4 cm, hai buồng trứng to hơn tuổi, không u.
+#3 CD
+Trẻ gái, 6 tuổi 10 tháng, đến khám vì ngực to dần.
+Bệnh sử: 8 tháng nay ngực to dần, 2 tháng nay có lông mu. Năm qua cao thêm 9 cm. Không đau đầu, không nhìn mờ.
+Tiền sử: Khỏe mạnh, không dùng thuốc hay kem có nội tiết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Cao 128 cm (> bách phân vị 97). Vú B3, lông mu PH2, không mảng da cà phê sữa, thần kinh bình thường.
+Xét nghiệm cận lâm sàng:
+Tuổi xương 9 tuổi.
+LH nền 1,4 IU/L; FSH 4,2 IU/L; estradiol 32 pg/mL.
+Siêu âm: tử cung 4 cm, hai buồng trứng to hơn tuổi, không u.
 ? Chẩn đoán phù hợp nhất là gì?
 - Dậy thì sớm dị giới do tăng sản thượng thận bẩm sinh
 - Dậy thì sớm ngoại biên do u tế bào hạt
 + Dậy thì sớm trung ương
 - Nụ vú sớm đơn độc
 = LH nền 1,4 IU/L (> 0,3) chứng tỏ trục hạ đồi – tuyến yên đã hoạt động, kèm đúng trình tự, tăng chiều cao nhanh và tuổi xương tăng hơn 2 năm. U tế bào hạt sẽ làm LH, FSH bị ức chế và thấy khối buồng trứng. Nụ vú sớm đơn độc không tiến triển, tuổi xương bình thường. Tăng sản thượng thận gây nam hóa, không làm vú phát triển.
-#4
-Nữ 16 tuổi chưa từng có kinh. Cao 162 cm, BMI 20,5. Vú B5, lông mu và lông nách rất thưa (PH1–2). Âm đạo ngắn, tận cùng túi bịt. Siêu âm: không thấy tử cung, có hai khối nhỏ ở ống bẹn. FSH 9 IU/L, LH 18 IU/L, testosterone 620 ng/dL.
-? Phân tích nào đúng nhất về ca này?
+#4 CD
+Bệnh nhân nữ, 16 tuổi, đến khám vì chưa từng có kinh.
+Bệnh sử: Vú phát triển từ năm 12 tuổi, không đau bụng theo chu kỳ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cao 162 cm, BMI 20,5 kg/m2. Vú B5, lông mu và lông nách rất thưa (PH1–2). Âm đạo ngắn, tận cùng túi bịt.
+Xét nghiệm cận lâm sàng:
+Siêu âm: không thấy tử cung, có hai khối nhỏ ở ống bẹn.
+FSH 9 IU/L; LH 18 IU/L; testosterone 620 ng/dL.
+? Chẩn đoán và hướng xử trí phù hợp nhất là gì?
 - Hội chứng MRKH (46,XX), giữ hai buồng trứng và tư vấn mang thai hộ
 - Turner thể khảm (45,X/46,XX), dùng estrogen để vú phát triển thêm
 - Màng trinh không thủng gây ứ máu kinh, rạch dẫn lưu trong tuần này
 + Không nhạy cảm androgen hoàn toàn (46,XY), cắt tuyến sinh dục sau dậy thì
 = Vú phát triển tốt nhưng rất ít lông mu, không tử cung, testosterone ở mức nam: androgen có mà cơ quan đích không đáp ứng. MRKH có lông mu và testosterone bình thường của nữ. Turner thì lùn, vú không phát triển, FSH cao. Màng trinh không thủng thì vẫn có tử cung và đau bụng chu kỳ. Tuyến sinh dục mang Y có nguy cơ u tế bào mầm; ở thể hoàn toàn được phép chờ hết dậy thì.
-#3
-Nữ 14 tuổi, đau hạ vị từng đợt mỗi tháng 5 tháng nay, mỗi đợt 3–4 ngày, lần này bí tiểu. Chưa có kinh. Vú B4, PH4. Mạch 88 l/ph, HA 110/70 mmHg, không sốt. Khám: khối hạ vị cách khớp vệ 6 cm; nhìn âm hộ thấy màng căng phồng, tím, bít kín lỗ âm đạo. β-hCG âm tính.
-? Xử trí phù hợp nhất?
+#3 CT
+Bệnh nhân nữ, 14 tuổi, nhập khoa Cấp cứu vì đau hạ vị và bí tiểu.
+Bệnh sử: Đau hạ vị từng đợt mỗi tháng 5 tháng nay, mỗi đợt 3–4 ngày, lần này bí tiểu. Chưa có kinh.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Vú B4, lông mu PH4. Khối hạ vị cách khớp vệ 6 cm. Nhìn âm hộ thấy màng căng phồng, tím, bít kín lỗ âm đạo.
+Xét nghiệm cận lâm sàng:
+β-hCG âm tính.
+? Xử trí phù hợp nhất là gì?
 - Xét nghiệm FSH, LH, karyotype trước khi can thiệp
 - Kháng sinh và theo dõi vì nghĩ viêm vùng chậu
 - Đồng vận GnRH để ngừng kinh
 + Rạch màng trinh dẫn lưu máu kinh ứ
 = Dậy thì đủ, đau bụng theo chu kỳ, màng tím căng phồng là màng trinh không thủng gây ứ máu âm đạo, bí tiểu do chèn ép. Điều trị là rạch màng trinh. Nội tiết và karyotype chỉ cần khi không có vú hoặc không có tử cung. Không có sốt hay quan hệ tình dục gợi ý viêm vùng chậu.
-#4
-Bé gái 7 tuổi, vú to nhanh 3 tháng, ra huyết âm đạo 2 lần. Không có lông mu. Da có mảng cà phê sữa bờ nham nhở ở lưng. Tuổi xương 9 tuổi. LH < 0,1 IU/L, FSH < 0,3 IU/L, estradiol 96 pg/mL. X-quang xương đùi: loạn sản xơ. Siêu âm: nang buồng trứng phải 3,5 cm.
-? Lựa chọn điều trị hợp lý nhất?
+#4 TH
+Trẻ gái, 7 tuổi, đến khám vì ra huyết âm đạo.
+Bệnh sử: Vú to nhanh 3 tháng, ra huyết âm đạo 2 lần.
+Tiền sử: Khỏe mạnh, không dùng thuốc có nội tiết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Không có lông mu. Mảng cà phê sữa bờ nham nhở ở lưng.
+Xét nghiệm cận lâm sàng:
+Tuổi xương 9 tuổi.
+LH < 0,1 IU/L; FSH < 0,3 IU/L; estradiol 96 pg/mL.
+X quang xương đùi: loạn sản xơ.
+Siêu âm: nang buồng trứng phải 3,5 cm.
+? Lựa chọn điều trị phù hợp nhất là gì?
 - Hydrocortison liều thay thế, theo dõi 17-OHP
 - Nội soi cắt buồng trứng phải trong tuần này
 + Letrozole hoặc tamoxifen, theo dõi nang buồng trứng
 - Đồng vận GnRH (leuprolide depot) mỗi 4 tuần
 = Tam chứng dậy thì sớm, mảng cà phê sữa, loạn sản xơ xương là McCune–Albright: dậy thì sớm ngoại biên, LH bị ức chế nên đồng vận GnRH không hiệu quả. Nang chức năng thường tự thoái triển, không cắt buồng trứng. Glucocorticoid dành cho tăng sản thượng thận bẩm sinh.
-#5
-Nữ 15 tuổi, vận động viên điền kinh, tập 5 giờ/ngày, chưa có kinh. Vú B3 từ lúc 12 tuổi. Cao 160 cm, nặng 41 kg (BMI 16). Mạch 52 l/ph, HA 95/60 mmHg. Tử cung bình thường trên siêu âm. β-hCG âm tính, FSH 2,1, LH 0,8 IU/L, E2 18 pg/mL, TSH và prolactin bình thường, khứu giác bình thường. Có 4 kế hoạch được đề nghị.
-? Kế hoạch nào nên ưu tiên?
+#5 PH
+Bệnh nhân nữ, 15 tuổi, đến khám vì chưa có kinh.
+Bệnh sử: Là vận động viên điền kinh, tập 5 giờ/ngày. Vú B3 từ lúc 12 tuổi rồi không phát triển thêm. Khứu giác bình thường.
+Tiền sử: Không bệnh nền. Có 4 kế hoạch điều trị được đề nghị.
+Khám: Tỉnh, tiếp xúc tốt, mạch 52 lần/phút, huyết áp 95/60 mmHg, nhiệt độ 36,2 độ C, nhịp thở 14 lần/phút, SpO2 99% (khí trời). Cao 160 cm, nặng 41 kg (BMI 16 kg/m2). Vú B3.
+Xét nghiệm cận lâm sàng:
+β-hCG âm tính; FSH 2,1 IU/L; LH 0,8 IU/L; E2 18 pg/mL; TSH và prolactin bình thường.
+Siêu âm: tử cung bình thường.
+? Kế hoạch nào nên ưu tiên là phù hợp nhất?
 - Trấn an là chậm dậy thì thể tạng, không can thiệp, hẹn khám lại lúc 18 tuổi
 + Tăng năng lượng ăn vào, giảm tập, phối hợp dinh dưỡng – tâm lý, theo dõi mật độ xương
 - Viên tránh thai kết hợp để có kinh đều, giữ nguyên lịch tập, tái khám sau 1 năm
 - Làm karyotype tìm nhiễm sắc thể Y và lên kế hoạch cắt tuyến sinh dục
 = Đã 3 năm sau nụ vú mà chưa có kinh, FSH/LH thấp, BMI 16, tập nặng: vô kinh hạ đồi chức năng. Phải sửa nguyên nhân là thiếu năng lượng. Viên kết hợp chỉ tạo ra huyết, che lấp bệnh và không bù được xương. Ở gái không nên trấn an khi chưa xử lý nguyên nhân. Karyotype chỉ định khi FSH cao hoặc không có tử cung.
-#5
-Nữ 17 tuổi, cao 138 cm, cổ có màng, cẳng tay cong ra ngoài, vú B1, PH2. FSH 78 IU/L, LH 32 IU/L, E2 < 10 pg/mL. Siêu âm: tử cung nhỏ, không thấy buồng trứng. Karyotype 45,X. Tuổi xương 13 tuổi. Mẹ hỏi: "Cho cháu uống thuốc ngừa thai ngay để có vú được không?"
-? Tư vấn nào đúng nhất?
+#5 PH
+Bệnh nhân nữ, 17 tuổi, được mẹ đưa đến khám vì chưa dậy thì, mẹ hỏi: "Cho cháu uống thuốc ngừa thai ngay để có vú được không?"
+Bệnh sử: Chưa có kinh, thấp hơn bạn cùng lớp từ nhỏ.
+Tiền sử: Không bệnh nền được biết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cao 138 cm, cổ có màng, cẳng tay cong ra ngoài, vú B1, lông mu PH2.
+Xét nghiệm cận lâm sàng:
+FSH 78 IU/L; LH 32 IU/L; E2 < 10 pg/mL.
+Siêu âm: tử cung nhỏ, không thấy buồng trứng.
+Karyotype 45,X; tuổi xương 13 tuổi.
+? Tư vấn phù hợp nhất là gì?
 - Chỉ dùng GH đến khi đủ chiều cao, không cần estrogen vì buồng trứng đã suy hẳn
 - Đồng vận GnRH để kéo dài thời gian lớn, sau 18 tuổi mới bắt đầu estrogen
 + Estrogen liều thấp tăng dần, thêm progestin sau khoảng 2 năm; tầm soát tim, thận, giáp, thính lực

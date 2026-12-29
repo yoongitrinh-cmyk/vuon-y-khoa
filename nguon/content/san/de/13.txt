@@ -1,59 +1,106 @@
-#4t
-? Thai phụ nghi thiếu sắt nhưng đang viêm phổi, ferritin 62 ng/mL. Xét nghiệm nào giúp khẳng định thiếu sắt tốt nhất?
+#4c CL
+Thai phụ 28 tuổi, thai 26 tuần, đang nằm viện vì viêm phổi, bác sĩ nghi thiếu máu thiếu sắt.
+Bệnh sử: Sốt, ho 4 ngày. Trước đó mệt nhiều tuần, không uống viên sắt.
+Tiền sử: Ăn ít thịt cá. Không ai trong nhà bị thalassemia.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 38,3 độ C, nhịp thở 22 lần/phút, SpO2 96% (khí trời). Niêm nhạt, ran nổ đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+Hb 9,3 g/dL; MCV 76 fL; ferritin 62 ng/mL; CRP 88 mg/L.
+? Xét nghiệm phù hợp nhất giúp khẳng định thiếu sắt là gì?
 - Điện di hemoglobin
 - Định lượng folate huyết thanh
 + Độ bão hòa transferrin
 - Sắt huyết thanh lúc đói
 = Ferritin tăng khi viêm nên có thể cao giả. Độ bão hòa transferrin < 20% ủng hộ thiếu sắt. Sắt huyết thanh đơn độc dao động theo bữa ăn và cũng giảm khi viêm.
-#3t
+#3c CL
+Bốn thai phụ thiếu máu nhẹ được làm công thức máu, ferritin và điện di hemoglobin để tìm người mang gen beta-thalassemia.
+Bệnh sử: Cả bốn chỉ hơi mệt, không ra huyết.
+Tiền sử: Thai 12–16 tuần, chưa ai uống sắt, không ai phải truyền máu.
+Khám: Cả bốn có sinh hiệu bình thường, niêm hơi nhạt, lách không to.
+Xét nghiệm cận lâm sàng:
+Hb từ 10,0 đến 10,6 g/dL. MCV, ferritin và HbA2 của từng người ghi trong các lựa chọn dưới đây.
 ? Bộ kết quả nào phù hợp nhất với người mang gen beta-thalassemia?
 + MCV 65 fL, ferritin 90 ng/mL, HbA2 5,3%
 - MCV 70 fL, ferritin 8 ng/mL, HbA2 2,4%
 - MCV 112 fL, ferritin 70 ng/mL, HbA2 2,6%
 - MCV 90 fL, ferritin 45 ng/mL, HbA2 2,5%
 = Hồng cầu nhỏ, dự trữ sắt bình thường và HbA2 tăng là đặc trưng. Bộ thứ hai là thiếu sắt, bộ thứ ba gợi ý thiếu folate hoặc B12, bộ thứ tư là bình thường.
-#4t
-? Vợ và chồng đều mang gen alpha0-thalassemia (−−/αα). Hậu quả nặng nhất cho con là gì?
+#4c TL
+Thai phụ 25 tuổi, thai 11 tuần, cùng chồng 27 tuổi đến nhận kết quả xét nghiệm gen.
+Bệnh sử: Hai người khỏe mạnh, muốn biết con có thể bị gì.
+Tiền sử: Chị chồng từng có con phù thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Niêm hồng.
+Xét nghiệm cận lâm sàng:
+Vợ: MCV 68 fL, ferritin bình thường. Chồng: MCV 67 fL.
+Xét nghiệm gen: cả hai đều mang gen alpha0-thalassemia (−−/αα).
+Siêu âm: một thai sống 11 tuần.
+? Hậu quả nặng nhất cho con phù hợp nhất với kết quả này là gì?
 - Thiếu máu nặng dần từ 6 tháng tuổi, tỷ lệ 25%
 - Con trai mắc bệnh, con gái mang gen, tỷ lệ 50%
 - Chỉ mang gen không triệu chứng, tỷ lệ 100%
 + Phù thai Hb Bart's, tỷ lệ 25% mỗi thai kỳ
 = Thai nhận cả hai alen mất gen alpha thì không tạo được chuỗi alpha, suy tim và phù thai, mẹ dễ tiền sản giật. Biểu hiện sau 6 tháng tuổi là của beta-thalassemia thể nặng.
-#3c
-Chị Q., 24 tuổi, thai 15 tuần, mệt nhẹ. Hb 9,4 g/dL, MCV 73 fL, ferritin 7 ng/mL. Mạch 86 lần/phút. Ăn uống được, không nôn, không bệnh dạ dày ruột.
-? Điều trị khởi đầu nào phù hợp?
+#3c TH
+Thai phụ 24 tuổi, thai 15 tuần, đến khám vì mệt nhẹ.
+Bệnh sử: Ăn uống được, không nôn.
+Tiền sử: Không bệnh dạ dày ruột.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Hb 9,4 g/dL; MCV 73 fL; ferritin 7 ng/mL.
+? Điều trị khởi đầu phù hợp nhất là gì?
 - Sắt dự phòng 30 mg/ngày
 + Sắt uống 60–120 mg/ngày kèm acid folic
 - Sắt tĩnh mạch kèm acid folic
 - Truyền 1 đơn vị hồng cầu lắng rồi uống sắt
 = Hb 8–11 g/dL do thiếu sắt, dung nạp đường uống, còn nhiều thời gian: sắt uống liều điều trị. Liều 30 mg chỉ là dự phòng. Kiểm tra lại Hb sau 2–3 tuần.
-#3c
-Chị E., 28 tuổi, thai 23 tuần, thiếu máu thiếu sắt. Uống sắt đủ mỗi ngày đã 4 tuần nhưng Hb chỉ từ 9,3 lên 9,4 g/dL. Chị uống viên sắt cùng ly cà phê sữa và viên calci buổi sáng. Điện di Hb bình thường, không chảy máu.
-? Bước tiếp theo hợp lý nhất?
+#3c TH
+Thai phụ 28 tuổi, thai 23 tuần, tái khám thiếu máu thiếu sắt.
+Bệnh sử: Uống sắt đủ mỗi ngày đã 4 tuần, uống viên sắt cùng ly cà phê sữa và viên calci buổi sáng. Không chảy máu.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Niêm nhạt.
+Xét nghiệm cận lâm sàng:
+Hb từ 9,3 lên 9,4 g/dL.
+Điện di Hb bình thường.
+? Bước tiếp theo phù hợp nhất là gì?
 - Truyền máu vì không đáp ứng thuốc uống
 - Ngưng sắt, chuyển sang vitamin B12
 - Tăng gấp đôi liều sắt, giữ nguyên giờ và cách uống
 + Uống sắt xa bữa với vitamin C, tách calci, cà phê
 = Sữa, calci, cà phê cản hấp thu sắt. Sửa cách uống trước rồi thử lại Hb sau 2–3 tuần, mong đợi tăng ≥ 1 g/dL. Vẫn không đáp ứng mới chuyển sắt tĩnh mạch.
-#4c
-Chị U., 29 tuổi, sinh thường ngày thứ 2, mất khoảng 650 mL máu. Mạch 84 lần/phút, HA 112/70 mmHg, đi lại không chóng mặt, tử cung co tốt, sản dịch ít. Hb 9,1 g/dL (trước sinh 11,2), ferritin 14 ng/mL.
-? Xử trí nào phù hợp?
+#4c TH 83
+Sản phụ 29 tuổi, ngày thứ 2 sau sinh thường, chuẩn bị xuất viện.
+Bệnh sử: Mất khoảng 650 mL máu lúc sinh. Đi lại không chóng mặt, cho con bú tốt.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung co tốt, sản dịch ít.
+Xét nghiệm cận lâm sàng:
+Hb 9,1 g/dL (trước sinh 11,2); ferritin 14 ng/mL.
+? Xử trí phù hợp nhất là gì?
 + Sắt uống liều điều trị, thử lại Hb sau 2–3 tuần
 - Truyền 2 đơn vị hồng cầu lắng trước khi cho xuất viện
 - Không cần điều trị vì Hb trên 9 g/dL
 - Nạo buồng tử cung tìm nguyên nhân chảy máu
 = Hậu sản Hb < 10 g/dL là thiếu máu. Sinh hiệu ổn, không còn chảy máu thì bù sắt uống. Truyền máu dành cho Hb rất thấp hoặc có dấu mất bù. Uống tiếp ít nhất 6 tuần sau sinh.
-#4c
-Chị N., 26 tuổi, thai 11 tuần: Hb 10,4 g/dL, MCV 67 fL, MCH 21 pg, ferritin 88 ng/mL, HbA2 5,4%. Chồng: MCV 68 fL, MCH 21 pg, HbA2 5,1%. Hai người khỏe mạnh, chưa có con.
-? Bước tiếp theo quan trọng nhất?
+#4c CL
+Thai phụ 26 tuổi, thai 11 tuần, cùng chồng đến nhận kết quả xét nghiệm máu.
+Bệnh sử: Hai người khỏe mạnh.
+Tiền sử: Chưa có con. Hai bên gia đình không rõ bệnh máu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Niêm hơi nhạt, lách không to.
+Xét nghiệm cận lâm sàng:
+Vợ: Hb 10,4 g/dL; MCV 67 fL; MCH 21 pg; ferritin 88 ng/mL; HbA2 5,4%.
+Chồng: MCV 68 fL; MCH 21 pg; HbA2 5,1%.
+? Bước tiếp theo quan trọng và phù hợp nhất là gì?
 - Sắt tĩnh mạch cho vợ, thử lại sau 4 tuần
 - Yên tâm vì cả hai chỉ mang gen nhẹ
 + Xét nghiệm gen và chẩn đoán trước sinh cho thai
-- Chờ bé sinh ra rồi điện di hemoglobin cho bé lúc 6 tháng
+- Chờ trẻ sinh ra rồi điện di hemoglobin cho trẻ lúc 6 tháng
 = Cả hai mang gen beta-thalassemia: mỗi thai có 25% bị thể nặng. Cần xác định đột biến và sinh thiết gai nhau hoặc chọc ối. Ferritin bình thường nên không thiếu sắt.
-#3c
-Chị I., 33 tuổi, song thai 27 tuần, ăn kém, gần như không ăn rau, không uống viên bổ. Mệt, lưỡi đỏ nhẵn. Không tê tay chân, phản xạ và cảm giác rung âm thoa bình thường. Hb 8,9 g/dL, MCV 113 fL, B12 máu bình thường.
-? Chẩn đoán nào phù hợp nhất?
+#3c CD
+Thai phụ 33 tuổi, song thai 27 tuần, đến khám vì mệt.
+Bệnh sử: Ăn kém, gần như không ăn rau, không uống viên bổ. Không tê tay chân.
+Tiền sử: Không phẫu thuật dạ dày ruột.
+Khám: Tỉnh, tiếp xúc tốt, mạch 94 lần/phút, huyết áp 106/64 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Niêm nhạt, lưỡi đỏ nhẵn. Phản xạ và cảm giác rung âm thoa bình thường.
+Xét nghiệm cận lâm sàng:
+Hb 8,9 g/dL; MCV 113 fL; B12 máu bình thường.
+? Chẩn đoán phù hợp nhất là gì?
 - Thiếu máu thiếu sắt
 - Thiếu vitamin B12
 + Thiếu acid folic

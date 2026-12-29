@@ -60,33 +60,51 @@ Thai phụ nghi COVID-19
 %% ask
 Vì sao thai phụ tụt oxy nhanh? :: Dung tích cặn chức năng giảm trong khi tiêu thụ oxy tăng.
 %% quiz
-#4
-Chị P., 31 tuổi, thai 30 tuần, COVID-19 ngày thứ 7. Hôm nay khó thở khi đi lại trong phòng. Nhịp thở 28, mạch 114, SpO2 91% khí trời, HA 112/70, nhiệt độ 38,2°C. X-quang: mờ hai đáy ngoại vi. CTG có đáp ứng.
-? Kế hoạch phù hợp nhất?
+#4 PH
+Thai phụ 31 tuổi, thai 30 tuần, đến khám vì khó thở khi đi lại trong phòng.
+Bệnh sử: COVID-19 ngày thứ 7, hôm nay khó thở tăng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 114 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 38,2 độ C, nhịp thở 28 lần/phút, SpO2 91% (khí trời). Ran nổ hai đáy phổi.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ hai đáy ngoại vi.
+CTG có đáp ứng.
+? Kế hoạch phù hợp nhất là gì?
 - Theo dõi tại nhà vì khó thở do thai to, đo SpO2 hai lần mỗi ngày, uống nhiều nước
 + Nhập viện, oxy giữ SpO2 ≥ 95%, dexamethason, heparin dự phòng, theo dõi thai
 - Azithromycin uống, hạ sốt, vật lý trị liệu hô hấp, tái khám sau 3 ngày
 - Mổ lấy thai ngay hôm nay để cải thiện hô hấp, dexamethason sau mổ
 = Tuần thứ hai là lúc bệnh trở nặng. SpO2 91% là bất thường ở thai phụ. Corticoid giảm tử vong khi cần oxy; COVID cộng thai kỳ làm tăng đông nên cần heparin. Thai đang tốt, 30 tuần: chưa có lý do chấm dứt.
-#3
-Chị M., thai 16 tuần, điều dưỡng, chưa tiêm vắc-xin COVID-19 vì sợ sẩy thai.
-? Tư vấn dựa bằng chứng?
+#3 PB
+Thai phụ 29 tuổi, thai 16 tuần, đến khám thai, chưa tiêm vắc xin COVID-19 vì sợ sẩy thai.
+Bệnh sử: Không triệu chứng. Làm điều dưỡng, tiếp xúc người bệnh mỗi ngày.
+Tiền sử: Không dị ứng thuốc hay vắc xin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tim thai 150 lần/phút.
+? Tư vấn dựa trên bằng chứng phù hợp nhất là gì?
 + Nên tiêm vắc-xin mRNA; không tăng sẩy thai, còn COVID thai kỳ dễ nặng
-- Hoãn đến sau khi cai sữa vì chưa có dữ liệu an toàn cho mẹ và bé
+- Hoãn đến sau khi cai sữa vì chưa có dữ liệu an toàn cho mẹ và trẻ
 - Tiêm vắc-xin sống giảm độc lực để tạo miễn dịch bền hơn cho con
 - Chống chỉ định mọi vắc-xin trong thai kỳ, chỉ mang khẩu trang N95
 = Nhân viên y tế là nhóm phơi nhiễm cao. Theo dõi hàng nghìn thai phụ tiêm mRNA không ghi nhận tăng biến cố thai kỳ. Vắc-xin sống mới là loại tránh trong thai kỳ.
-#3
-Chị T. sinh thường tại bệnh viện, test COVID-19 dương tính, triệu chứng nhẹ, SpO2 98%. Bé 3.100 g khỏe.
-? Hướng dẫn chăm sóc bé?
-- Vắt sữa bỏ đi trong 1 tuần để duy trì sữa, bé uống sữa công thức
-+ Da kề da và bú mẹ, mẹ mang khẩu trang, rửa tay trước khi chạm bé
-- Chỉ cho bé bú trực tiếp sau khi mẹ có hai lần xét nghiệm âm tính
-- Cách ly bé 14 ngày ở phòng riêng, dùng sữa công thức
+#3 PH
+Sản phụ 26 tuổi, vừa sinh thường tại bệnh viện, hỏi cách chăm sóc con vì xét nghiệm COVID-19 dương tính.
+Bệnh sử: Đau họng, sổ mũi nhẹ. Trẻ 3.100 g, khỏe.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 37,4 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Phổi trong, tử cung co hồi tốt.
+? Hướng dẫn chăm sóc trẻ phù hợp nhất là gì?
+- Vắt sữa bỏ đi trong 1 tuần để duy trì sữa, trẻ uống sữa công thức
++ Da kề da và bú mẹ, mẹ mang khẩu trang, rửa tay trước khi chạm trẻ
+- Chỉ cho trẻ bú trực tiếp sau khi mẹ có hai lần xét nghiệm âm tính
+- Cách ly trẻ 14 ngày ở phòng riêng, dùng sữa công thức
 = WHO khuyến khích da kề da và bú mẹ dù mẹ nhiễm. Virus hầu như không lây qua sữa; nguy cơ chính là giọt bắn nên cần khẩu trang và rửa tay.
-#5
-Chị K., thai 32 tuần, COVID nguy kịch, thở máy FiO2 0,9, PaO2/FiO2 75, nằm sấp khó do bụng lớn, huyết động nâng đỡ noradrenalin liều thấp. Đã đủ corticoid phổi thai. CTG giảm dao động nội tại. Bác sĩ hồi sức xin ý kiến sản khoa.
-? Quyết định nào có cân nhắc tốt nhất?
+#5 CT
+Thai phụ 34 tuổi, thai 32 tuần, đang thở máy ở khoa Hồi sức vì COVID-19 nguy kịch, bác sĩ hồi sức xin ý kiến sản khoa.
+Bệnh sử: Thở máy FiO2 0,9, nằm sấp khó do bụng lớn. Đã đủ corticoid phổi thai.
+Tiền sử: Béo phì.
+Khám: An thần, mạch 108 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 37,8 độ C, SpO2 90% với FiO2 0,9, noradrenalin liều thấp.
+Xét nghiệm cận lâm sàng:
+PaO2/FiO2 75.
+CTG: giảm dao động nội tại.
+? Quyết định phù hợp nhất là gì?
 - Khởi phát bằng prostaglandin, chờ sinh thường để tránh gánh nặng mổ
 + Hội chẩn đa chuyên khoa, nghiêng về mổ lấy thai tại nơi có hồi sức
 - Chuyển ngay sang viện chuyên phổi bằng xe cứu thương, mổ tại đó

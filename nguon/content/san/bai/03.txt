@@ -86,49 +86,83 @@ Trước khi kê MHT
 Vì sao quanh mãn kinh hay rong kinh? :: Chu kỳ không rụng trứng, thiếu progesterone, nội mạc bị estrogen kích thích liên tục.
 Khi nào chọn estrogen qua da? :: Nguy cơ huyết khối, tăng triglyceride, ASCVD 5–10%.
 %% quiz
-#3
-Bà H., 53 tuổi, PARA 2002, vô kinh 13 tháng, bốc hỏa 10 cơn/ngày, vã mồ hôi đêm, mất ngủ, ảnh hưởng công việc. Không tiền căn huyết khối, không ung thư. HA 120/75 mmHg, BMI 23, LDL 2,9 mmol/L, triglyceride 1,2 mmol/L, ASCVD 10 năm 2,1%. Tử cung bình thường, nội mạc 3 mm. Nhũ ảnh BI-RADS 1. Bà không muốn có kinh trở lại.
-? Điều trị phù hợp nhất?
+#3 TH
+Phụ nữ 53 tuổi, PARA 2002, đến khám vì bốc hỏa.
+Bệnh sử: Vô kinh 13 tháng. Bốc hỏa 10 cơn/ngày, vã mồ hôi đêm, mất ngủ, ảnh hưởng công việc. Không muốn có kinh trở lại.
+Tiền sử: Chưa từng huyết khối, không ung thư.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 120/75 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 23 kg/m2. Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+LDL 2,9 mmol/L; triglyceride 1,2 mmol/L; nguy cơ ASCVD 10 năm 2,1%.
+Siêu âm: nội mạc tử cung 3 mm.
+Nhũ ảnh BI-RADS 1.
+? Điều trị phù hợp nhất là gì?
 - Estrogen đặt âm đạo liều thấp
 + Estrogen + progestogen phối hợp liên tục
 - Estrogen đơn thuần đường uống
 - Estrogen hằng ngày + progestogen 12 ngày/tháng
 = Bốc hỏa nặng, dưới 60 tuổi, mới mãn kinh, không chống chỉ định: đủ điều kiện MHT. Còn tử cung nên cần progestogen; mãn kinh > 1 năm và không muốn có kinh nên chọn liên tục. Phác đồ chu kỳ gây ra huyết. Estrogen âm đạo chỉ giải quyết triệu chứng tại chỗ.
-#4
-Bà L., 61 tuổi, mãn kinh 9 năm, ra máu âm đạo ít, 3 lần trong tháng. BMI 32, đái tháo đường type 2, tăng huyết áp. Không dùng nội tiết. Khám: âm đạo teo nhẹ, cổ tử cung trơn láng, tử cung bình thường. Siêu âm: nội mạc 11 mm, không đều.
-? Bước tiếp theo quan trọng nhất?
+#4 CL 87
+Phụ nữ 61 tuổi, đến khám vì ra máu âm đạo.
+Bệnh sử: Mãn kinh 9 năm. Ra máu ít, 3 lần trong tháng.
+Tiền sử: Đái tháo đường type 2, tăng huyết áp. Không dùng nội tiết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 138/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). BMI 32 kg/m2. Âm đạo teo nhẹ, cổ tử cung trơn láng, tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nội mạc tử cung 11 mm, không đều.
+? Bước tiếp theo quan trọng và phù hợp nhất là gì?
 - Đặt estrogen âm đạo 2 tuần rồi khám lại
 - Siêu âm lại sau 3 tháng, đo nội mạc
 + Sinh thiết nội mạc tử cung
 - Đo FSH, estradiol, testosterone
 = Ra máu sau mãn kinh với nội mạc 11 mm và béo phì, đái tháo đường, tăng huyết áp: nguy cơ ung thư nội mạc cao, phải có mô học. Teo âm đạo thường gặp nhưng chỉ kết luận sau khi loại trừ ác tính. FSH không giúp gì. Chờ 3 tháng làm chậm chẩn đoán.
-#5
-Bà T., 50 tuổi, vô kinh 14 tháng, bốc hỏa 8 cơn/ngày, còn tử cung. Triglyceride 3,8 mmol/L, HA 135/85 mmHg đang uống amlodipine, hút thuốc 5 điếu/ngày, ASCVD 10 năm 7%. Không tiền căn huyết khối, nhũ ảnh bình thường.
-? Phương án nào cân bằng lợi ích – nguy cơ tốt nhất?
+#5 PH
+Phụ nữ 50 tuổi, đến khám vì bốc hỏa.
+Bệnh sử: Vô kinh 14 tháng, bốc hỏa 8 cơn/ngày. Còn tử cung.
+Tiền sử: Tăng huyết áp đang uống amlodipine. Hút thuốc lá 5 điếu/ngày. Chưa từng huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 135/85 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). BMI 25 kg/m2.
+Xét nghiệm cận lâm sàng:
+Triglyceride 3,8 mmol/L; nguy cơ ASCVD 10 năm 7%.
+Nhũ ảnh bình thường.
+? Phương án phù hợp nhất, cân bằng lợi ích và nguy cơ là gì?
 - Không dùng nội tiết vì ASCVD > 5%, chỉ cai thuốc lá và kiểm soát lipid
 - Estrogen qua da đơn thuần, không cần progestogen vì hấp thu ít vào tử cung
 - Estrogen + progestogen uống liều chuẩn vì mới mãn kinh dưới 10 năm
 + Estrogen qua da liều thấp + progestogen, cai thuốc lá, kiểm soát HA và lipid
 = ASCVD 5–10% và triglyceride tăng: chọn đường qua da để tránh chuyển hóa qua gan bước đầu, không làm tăng triglyceride và ít nguy cơ huyết khối. > 10% mới chống chỉ định. Còn tử cung thì không được dùng estrogen đơn thuần. Đường uống làm tăng triglyceride.
-#4
-Chị N., 38 tuổi, vô kinh 9 tháng, bốc hỏa, khô âm đạo. PARA 1001, không phẫu thuật. BMI 22. β-hCG âm tính, TSH 2,1 mIU/L, prolactin 12 ng/mL. FSH 62 mIU/mL, E2 14 pg/mL; 5 tuần sau FSH 58 mIU/mL, E2 12 pg/mL. Siêu âm: buồng trứng nhỏ, ít nang.
-? Nhận định và hướng xử trí đúng?
+#4 CD 86
+Phụ nữ 38 tuổi, PARA 1001, đến khám vì vô kinh 9 tháng.
+Bệnh sử: Bốc hỏa, khô âm đạo.
+Tiền sử: Chưa từng phẫu thuật hay hóa trị.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 22 kg/m2. Âm đạo khô.
+Xét nghiệm cận lâm sàng:
+β-hCG âm tính; TSH 2,1 mIU/L; prolactin 12 ng/mL.
+FSH 62 mIU/mL, E2 14 pg/mL; 5 tuần sau FSH 58 mIU/mL, E2 12 pg/mL.
+Siêu âm: buồng trứng nhỏ, ít nang.
+? Nhận định và hướng xử trí phù hợp nhất là gì?
 + Suy buồng trứng sớm, thay thế nội tiết đến khoảng 50 tuổi
 - Vô kinh hạ đồi, tăng cân, giảm stress, theo dõi 6 tháng
 - Mãn kinh sinh lý đến sớm, không cần điều trị
 - Tiền mãn kinh, progestin 10 ngày mỗi tháng để tạo kinh
 = Dưới 40 tuổi, FSH > 40 hai lần cách 5 tuần, E2 thấp: suy buồng trứng sớm. Thiếu estrogen kéo dài gây loãng xương và bệnh tim mạch nên phải bù đến tuổi mãn kinh trung bình. Vô kinh hạ đồi có FSH thấp. Progestin đơn thuần không bù được estrogen.
-#4
-Bà M., 47 tuổi, đã cắt tử cung vì u xơ 3 năm trước, còn hai buồng trứng. Nay hỏi mình đã mãn kinh chưa vì 3 năm không có kinh. Không bốc hỏa, không khô âm đạo, ngủ tốt.
-? Đánh giá nào đúng?
+#4 CD 86
+Phụ nữ 47 tuổi, đến khám để hỏi mình đã mãn kinh chưa.
+Bệnh sử: 3 năm không có kinh. Không bốc hỏa, không khô âm đạo, ngủ tốt.
+Tiền sử: Đã cắt tử cung vì u xơ 3 năm trước, còn hai buồng trứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 23 kg/m2. Âm đạo hồng, đủ ẩm, mỏm cắt lành.
+? Đánh giá phù hợp nhất là gì?
 + Chưa kết luận được từ vô kinh; dựa vào triệu chứng, FSH nếu cần
 - Cần siêu âm và sinh thiết nội mạc để xác định mãn kinh
 - Đã mãn kinh vì vô kinh trên 12 tháng ở tuổi trên 45
 - Mãn kinh do phẫu thuật cách đây 3 năm, nên bắt đầu estrogen
 = Tiêu chuẩn 12 tháng vô kinh chỉ có giá trị khi còn tử cung. Còn buồng trứng thì nội tiết vẫn hoạt động. Không triệu chứng nên không có chỉ định estrogen. Đã cắt tử cung nên không còn nội mạc.
-#5
-Bà K., 56 tuổi, mãn kinh 6 năm, ung thư vú ER(+) đã mổ và đang uống thuốc ức chế aromatase. Khô rát âm đạo, giao hợp đau, không bốc hỏa. DEXA cổ xương đùi T-score −2,7. Bà xin "uống nội tiết cho khỏe xương và hết khô".
-? Kế hoạch nào hợp lý nhất?
+#5 PH
+Phụ nữ 56 tuổi, đến khám vì khô rát âm đạo, xin "uống nội tiết cho khỏe xương và hết khô".
+Bệnh sử: Mãn kinh 6 năm. Giao hợp đau, không bốc hỏa.
+Tiền sử: Ung thư vú ER(+) đã mổ, đang uống thuốc ức chế aromatase.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Niêm mạc âm đạo nhợt, mỏng.
+Xét nghiệm cận lâm sàng:
+DXA cổ xương đùi: T-score –2,7.
+Canxi, creatinine bình thường.
+? Kế hoạch phù hợp nhất là gì?
 - Không điều trị vì mọi thuốc đều chống chỉ định với ung thư vú, chỉ tập luyện
 + Dưỡng ẩm âm đạo không nội tiết, bisphosphonate, canxi, vitamin D, tập luyện
 - MHT phối hợp liên tục vì có cả chỉ định xương và niệu dục, theo dõi nhũ ảnh

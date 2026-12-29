@@ -89,49 +89,76 @@ Ba tình huống được phép phá vỡ bảo mật? :: Nguy cơ tự hại, h
 Vì sao vị thành niên dễ nhiễm Chlamydia hơn người lớn? :: Lộ tuyến sinh lý: biểu mô trụ ở cổ ngoài dễ nhiễm hơn biểu mô lát.
 Biện pháp nào vừa ngừa thai khẩn cấp vừa dùng tiếp được lâu dài? :: Dụng cụ tử cung chứa đồng.
 %% quiz
-#3
-Nữ 17 tuổi đến phòng khám lúc 8 giờ sáng thứ Hai, bao cao su rách lúc 22 giờ tối thứ Năm tuần trước (khoảng 82 giờ). Kinh cuối cách 12 ngày, chu kỳ 28 ngày. Không bệnh lý, HA 105/65 mmHg, BMI 21, β-hCG âm tính. Em không muốn đặt dụng cụ tử cung.
-? Lựa chọn tránh thai khẩn cấp phù hợp nhất?
+#3 TH 93
+Bệnh nhân nữ, 17 tuổi, đến khám lúc 8 giờ sáng thứ Hai vì bao cao su rách.
+Bệnh sử: Bao cao su rách lúc 22 giờ tối thứ Năm tuần trước (khoảng 82 giờ). Kinh cuối cách 12 ngày, chu kỳ 28 ngày. Không muốn đặt dụng cụ tử cung.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 105/65 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 21 kg/m2. Bụng mềm.
+Xét nghiệm cận lâm sàng:
+β-hCG âm tính.
+? Lựa chọn tránh thai khẩn cấp phù hợp nhất là gì?
 + Ulipristal acetate 30 mg liều duy nhất
 - Viên tránh thai kết hợp uống hằng ngày bắt đầu hôm nay
 - Không còn biện pháp nào vì đã quá 72 giờ
 - Levonorgestrel 1,5 mg liều duy nhất
 = Đã 82 giờ, quá mốc 72 giờ của levonorgestrel nhưng còn trong 120 giờ của ulipristal. DCTC đồng hiệu quả nhất (trong 5 ngày) nhưng em từ chối, phải tôn trọng quyền tự quyết. Viên hằng ngày không phải biện pháp khẩn cấp. Nhớ tư vấn biện pháp lâu dài và bao cao su.
-#4
-Nữ 16 tuổi ra khí hư vàng đục 5 ngày, tiểu buốt. Có bạn trai 17 tuổi, dùng bao cao su thỉnh thoảng. Nhiệt độ 36,8°C, HA 110/70. Khám: cổ tử cung lộ tuyến, mủ nhầy ở kênh, chạm dễ chảy máu; lắc cổ tử cung không đau. NAAT: lậu dương tính, Chlamydia dương tính. Test thai dương tính, siêu âm thai 7 tuần trong tử cung.
-? Phác đồ nào phù hợp?
+#4 TH
+Bệnh nhân nữ, 16 tuổi, đến khám vì ra khí hư vàng đục 5 ngày.
+Bệnh sử: Khí hư vàng đục, tiểu buốt. Có bạn trai 17 tuổi, dùng bao cao su thỉnh thoảng.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cổ tử cung lộ tuyến, mủ nhầy ở kênh, chạm dễ chảy máu; lắc cổ tử cung không đau.
+Xét nghiệm cận lâm sàng:
+NAAT: lậu dương tính, Chlamydia dương tính.
+Thử thai dương tính; siêu âm: thai 7 tuần trong tử cung.
+? Phác đồ điều trị phù hợp nhất là gì?
 - Chờ sinh xong mới điều trị vì kháng sinh ảnh hưởng thai
 + Ceftriaxone 500 mg tiêm bắp + azithromycin 1 g uống, liều duy nhất
 - Ceftriaxone + doxycycline + metronidazole, đủ 14 ngày
 - Ceftriaxone 500 mg tiêm bắp + doxycycline 100 mg × 2 lần/ngày, 7 ngày
 = Đang có thai nên tránh doxycycline; Chlamydia thai kỳ dùng azithromycin 1 g. Không sốt, lắc cổ tử cung không đau nên chưa phải viêm vùng chậu. Trì hoãn làm tăng nguy cơ ối vỡ non, lây cho con. Phải điều trị bạn tình và xét nghiệm lại sau 3 tháng.
-#5
-Bé gái 12 tuổi được dì đưa đến khoảng 20 giờ sau khi bị người quen 24 tuổi giao cấu. Bé nói "cháu có đồng ý". Bé chưa tắm. Sinh hiệu ổn, rách màng trinh còn mới, không chảy máu nhiều. β-hCG âm tính, đã có kinh 6 tháng. Dì xin "chỉ cho thuốc ngừa thai, đừng làm lớn chuyện".
-? Hướng xử trí nào đầy đủ và đúng nhất?
+#5 PH
+Trẻ gái, 12 tuổi, được người nhà đưa đến khoảng 20 giờ sau khi bị người quen 24 tuổi giao cấu.
+Bệnh sử: Trẻ nói "cháu có đồng ý". Chưa tắm. Người nhà xin "chỉ cho thuốc ngừa thai, đừng làm lớn chuyện".
+Tiền sử: Đã có kinh 6 tháng.
+Khám: Tỉnh, ít nói, mạch 88 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Rách màng trinh còn mới, không chảy máu nhiều.
+Xét nghiệm cận lâm sàng:
+β-hCG âm tính.
+? Hướng xử trí đầy đủ và phù hợp nhất là gì?
 - Tránh thai khẩn cấp, PEP HIV, kháng sinh dự phòng, hẹn 1 tháng; tôn trọng ý gia đình nên không báo
-- Tư vấn tránh thai và tình dục an toàn, tiêm HPV; không cần báo vì bé nói có đồng ý
+- Tư vấn tránh thai và tình dục an toàn, tiêm HPV; không cần báo vì trẻ nói có đồng ý
 + Lấy mẫu pháp y trước khi tắm, tránh thai khẩn cấp, PEP HIV, kháng sinh dự phòng, báo cơ quan chức năng (111)
-- Cho bé tắm rửa sạch, khâu màng trinh cầm máu, sau đó mới lấy mẫu và báo công an
+- Cho trẻ tắm rửa sạch, khâu màng trinh cầm máu, sau đó mới lấy mẫu và báo công an
 = Bé dưới 13 tuổi: giao cấu là tội hiếp dâm bất kể đồng ý, nhân viên y tế có trách nhiệm thông báo. Chưa tắm nên chứng cứ còn giá trị. Mới 20 giờ, còn trong cửa sổ PEP 72 giờ và tránh thai khẩn cấp. Cho tắm hoặc khâu trước sẽ làm mất chứng cứ.
-#4
-Nữ 18 tuổi, thấy vết loét âm hộ 2 tuần trước, không đau, tự lành. Nay nổi ban hồng lòng bàn tay, bàn chân, hạch toàn thân. RPR 1/64, TPHA dương tính, HIV âm tính. Không dị ứng thuốc. β-hCG âm tính.
-? Giai đoạn bệnh và điều trị đúng?
+#4 CD
+Bệnh nhân nữ, 18 tuổi, đến khám vì nổi ban.
+Bệnh sử: Thấy vết loét âm hộ 2 tuần trước, không đau, tự lành. Nay nổi ban hồng.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 37,2 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ban hồng lòng bàn tay, bàn chân, không ngứa; hạch toàn thân.
+Xét nghiệm cận lâm sàng:
+RPR 1/64; TPHA dương tính; HIV âm tính; β-hCG âm tính.
+? Giai đoạn bệnh và điều trị phù hợp nhất là gì?
 + Giang mai II, benzathine penicillin G 2,4 triệu đơn vị liều duy nhất
 - Giang mai tiềm ẩn muộn, penicillin mỗi tuần × 3
 - Herpes sinh dục, acyclovir 400 mg × 3 lần/ngày
 - Giang mai I, benzathine penicillin G 2,4 triệu đơn vị mỗi tuần × 3
 = Săng không đau đã lành rồi xuất hiện ban lòng bàn tay chân, hạch toàn thân là giang mai II. Giai đoạn I, II, tiềm ẩn sớm chỉ cần 1 liều. Ba liều mỗi tuần dành cho tiềm ẩn muộn. Herpes gây mụn nước đau rát.
-#5
-Nữ 16 tuổi, bạn trai 17 tuổi, dự định quan hệ lần đầu. Kinh không đều, thống kinh nhiều, mụn. HA 108/68 mmHg, không đau nửa đầu, không hút thuốc, không tiền căn huyết khối. Em hỏi cách tránh thai "chắc ăn và an toàn nhất", sợ thuốc gây vô sinh.
-? Tư vấn nào tốt nhất?
+#5 GT 93
+Bệnh nhân nữ, 16 tuổi, đến khám để hỏi cách tránh thai "chắc ăn và an toàn nhất".
+Bệnh sử: Bạn trai 17 tuổi, dự định quan hệ lần đầu. Kinh không đều, thống kinh nhiều, mụn. Sợ thuốc gây vô sinh.
+Tiền sử: Không đau nửa đầu, không hút thuốc lá, chưa từng huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 20 kg/m2. Mụn vùng mặt.
+? Tư vấn phù hợp nhất là gì?
 - Chưa tư vấn vì dưới 18 tuổi, yêu cầu có cha mẹ đi cùng ở lần khám sau
 + Nêu que cấy, DCTC, viên kết hợp (giảm thống kinh, mụn), kèm bao cao su, để em tự chọn
 - Khuyên tính ngày rụng trứng kèm đo thân nhiệt vì tự nhiên, không tác dụng phụ
 - Khuyên xuất tinh ngoài, khi có sự cố thì uống thuốc khẩn cấp trong 72 giờ
 = Bảo vệ kép là chuẩn: một biện pháp hiệu quả cao cộng bao cao su để ngừa STI. Kinh không đều nên tính ngày không đáng tin. Tránh thai khẩn cấp không thay thế biện pháp thường xuyên. Từ chối tư vấn làm mất cơ hội dự phòng; cần bảo mật và tôn trọng quyền tự quyết.
-#3
-Nữ 19 tuổi, quan hệ từ 17 tuổi, 3 bạn tình, chưa triệu chứng gì, chưa tiêm vaccine HPV. Em xin "khám tầm soát trọn gói", có làm Pap.
-? Chỉ định nào phù hợp nhất?
+#3 PB
+Bệnh nhân nữ, 19 tuổi, đến khám xin "tầm soát trọn gói", có làm Pap.
+Bệnh sử: Quan hệ từ 17 tuổi, 3 bạn tình, chưa triệu chứng gì.
+Tiền sử: Chưa tiêm vắc xin HPV. Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 110/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm. Mỏ vịt: cổ tử cung lộ tuyến nhẹ, không khí hư bất thường.
+? Chỉ định phù hợp nhất là gì?
 - Soi cổ tử cung, sinh thiết vùng lộ tuyến, NAAT khi có khí hư
 - Pap smear kèm HPV test hằng năm, chưa cần tiêm HPV vì đã quan hệ
 - Không xét nghiệm vì chưa triệu chứng; tiêm HPV, hẹn 21 tuổi

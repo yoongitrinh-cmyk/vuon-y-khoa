@@ -93,41 +93,67 @@ Nghi thai trứng
 Vì sao thai trứng gây cường giáp? :: Chuỗi α của hCG giống TSH, hCG rất cao kích thích tuyến giáp.
 Vì sao phải tránh thai? :: Thai mới làm hCG tăng, che mất dấu hiệu GTN.
 %% quiz
-#4
-Chị L., 41 tuổi, PARA 2002, trễ kinh 11 tuần, ra huyết đỏ sẫm 5 ngày, nôn 10 lần/ngày. HA 156/98, đạm niệu 2+. Tử cung bằng 16 tuần, không tim thai. β-hCG 286.000 mIU/mL. Siêu âm: buồng tử cung có nhiều nang nhỏ, không phôi, hai buồng trứng nang 7 cm nhiều thùy.
-? Chẩn đoán và bước sau khi ổn định?
+#4 CD
+Phụ nữ 41 tuổi, PARA 2002, nhập viện vì ra huyết âm đạo.
+Bệnh sử: Trễ kinh 11 tuần, ra huyết đỏ sẫm 5 ngày, nôn 10 lần/ngày.
+Tiền sử: Đã đủ con, không tăng huyết áp trước đó.
+Khám: Tỉnh, mệt, mạch 104 lần/phút, huyết áp 156/98 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Tử cung bằng 16 tuần, không nghe tim thai.
+Xét nghiệm cận lâm sàng:
+β-hCG 286.000 mIU/mL; đạm niệu 2+.
+Siêu âm: buồng tử cung có nhiều nang nhỏ, không phôi, hai buồng trứng nang 7 cm nhiều thùy.
+? Chẩn đoán và hướng xử trí sau khi ổn định phù hợp nhất là gì?
 - Đa thai kèm nghén nặng, bù dịch, siêu âm và thử lại β-hCG sau 2 tuần
 - Tiền sản giật nặng, MgSO4, khởi phát chuyển dạ bằng oxytocin liều cao
 - Ung thư buồng trứng hai bên, mổ cắt hai phần phụ và lấy hạch chậu
 + Thai trứng toàn phần, hút nạo với oxytocin, bàn cắt tử cung vì đã đủ con
 = Tiền sản giật trước 20 tuần, tử cung to, hCG rất cao và hình ảnh nang: thai trứng toàn phần. Nang hoàng tuyến tự hết nên không cắt buồng trứng. Trên 40 tuổi, đủ con: cắt tử cung có thể được chọn.
-#4
-Chị H., 25 tuổi, sau hút thai trứng toàn phần: hCG 98.000 → 11.200 → 1.900 → 1.950 → 1.880 → 1.930 (đo mỗi tuần, 4 lần cuối cách nhau 7 ngày). Uống thuốc tránh thai đều. Siêu âm không thai, không sót nhau, khối tăng âm 2 cm trong cơ tử cung.
-? Đánh giá đúng?
+#4 CD
+Phụ nữ 25 tuổi, tái khám theo dõi sau hút thai trứng toàn phần.
+Bệnh sử: Uống thuốc tránh thai đều. Còn rỉ ít máu.
+Tiền sử: Chưa có con.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung hơi to.
+Xét nghiệm cận lâm sàng:
+hCG đo mỗi tuần (mIU/mL): 98.000 → 11.200 → 1.900 → 1.950 → 1.880 → 1.930, 4 lần cuối cách nhau 7 ngày.
+Siêu âm: không thai, không sót nhau, khối tăng âm 2 cm trong cơ tử cung.
+? Đánh giá phù hợp nhất là gì?
 - Sót nhau, nạo buồng tử cung lặp lại mỗi tuần đến khi hCG âm tính
 - Có thai mới do quên thuốc, siêu âm lại sau 2 tuần rồi quyết định
 - Diễn tiến bình thường vì hCG đã giảm trên 95%, đo lại sau 1 tháng
 + Tân sinh nguyên bào nuôi: tìm di căn, tính điểm FIGO, hóa trị
 = Bốn giá trị chênh nhau dưới 10% trong 3 tuần là bình nguyên theo FIGO. Khối cơ tử cung gợi ý xâm lấn. Cần X-quang/CT ngực, bụng, tính điểm FIGO/WHO; nguy cơ thấp dùng methotrexat hoặc actinomycin D.
-#3
-Chị N., 28 tuổi, 5 tuần sau hút thai trứng bán phần, hCG 42 mIU/mL, còn rỉ huyết. Muốn tránh thai "ít phải nhớ nhất". HA 112/70, không hút thuốc.
-? Tư vấn tốt nhất lúc này?
+#3 PB 93
+Phụ nữ 28 tuổi, đến khám 5 tuần sau hút thai trứng bán phần, muốn cách tránh thai "ít phải nhớ nhất".
+Bệnh sử: Còn rỉ huyết.
+Tiền sử: Không hút thuốc lá, chưa từng huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+hCG 42 mIU/mL, đang giảm.
+? Tư vấn phù hợp nhất lúc này là gì?
 - Đặt dụng cụ tử cung đồng ngay hôm nay vì không có hormon ảnh hưởng hCG
 + Bao cao su hoặc thuốc uống; dụng cụ tử cung chỉ khi hCG đã âm và hết rong huyết
 - Chưa cần tránh thai vì đang ra huyết và hCG còn cao nên không rụng trứng
 - Triệt sản qua nội soi vì đã một lần thai trứng, nguy cơ tái phát cao
 = hCG còn dương và tử cung mềm: đặt vòng tăng nguy cơ thủng, ra huyết gây nhiễu. Thuốc tránh thai uống không làm tăng GTN theo hướng dẫn hiện nay.
-#4
-Trong lúc hút thai trứng 18 tuần, chị K. khó thở, SpO2 84%, mạch 140, ran hai bên. Mất máu 400 mL, đã truyền 1,2 L dịch, FT4 tăng nhẹ, HA 118/70.
-? Nguyên nhân cần nghĩ và xử trí?
+#4 CD
+Phụ nữ 30 tuổi, đang được hút thai trứng 18 tuần, đột ngột khó thở.
+Bệnh sử: Mất máu 400 mL, đã truyền 1,2 L dịch.
+Tiền sử: FT4 tăng nhẹ trước thủ thuật.
+Khám: Bứt rứt, mạch 140 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 37,2 độ C, nhịp thở 34 lần/phút, SpO2 84% (khí trời). Ran hai bên phổi. Da không nổi mề đay.
+? Nguyên nhân cần nghĩ tới và xử trí phù hợp nhất là gì?
 + Thuyên tắc nguyên bào nuôi/quá tải dịch: hỗ trợ hô hấp, hạn chế dịch, lấy mô nhanh
 - Phản vệ với thuốc tê: adrenalin tiêm bắp, corticoid, truyền 1 L dịch
 - Sốc mất máu do đờ tử cung: truyền nhanh thêm 2 L dịch và 2 đơn vị máu
 - Thuyên tắc ối: ngưng thủ thuật, đưa về phòng theo dõi, hẹn hút lại sau 1 tuần
 = Tử cung lớn hơn 16 tuần có nguy cơ suy hô hấp quanh thủ thuật do thuyên tắc nguyên bào nuôi, quá tải dịch, tăng tuần hoàn cường giáp. Huyết áp ổn nên không phải sốc mất máu. Lấy hết mô giảm nguồn thuyên tắc.
-#5
-Chị T., 34 tuổi, sẩy thai 9 tuần. Mô có gai nhau phù từng vùng và mô thai. Kết quả: thai trứng, p57 dương, tam bội. hCG 2 tuần sau: 180 mIU/mL. Chị nói "bác sĩ nói tôi bị ung thư, phải hóa trị phải không?".
-? Giải thích đúng?
+#5 GT
+Phụ nữ 34 tuổi, tái khám 2 tuần sau sẩy thai 9 tuần, khóc và nói "bác sĩ nói tôi bị ung thư, phải hóa trị phải không?".
+Bệnh sử: Hết ra máu.
+Tiền sử: Có 1 con khỏe.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: gai nhau phù từng vùng và mô thai; thai trứng, p57 dương tính, tam bội.
+hCG 180 mIU/mL, đang giảm.
+? Lời giải thích phù hợp nhất là gì?
 - Đã thành ung thư nguyên bào nuôi, cần methotrexat ngay trong tuần này
 - Thai trứng toàn phần, nguy cơ thành ung thư 15–20%, nên hóa dự phòng
 - Sẩy thai thường có phù gai nhau, không cần theo dõi, có thai lại lúc nào cũng được

@@ -1,59 +1,108 @@
-#4t
-? Vì sao đốt lạnh không phù hợp khi sang thương lan vào kênh cổ tử cung?
+#4c CT
+Phụ nữ 34 tuổi, đến khám vì CIN 3, xin đốt lạnh "cho nhanh, khỏi cắt".
+Bệnh sử: Không ra máu bất thường.
+Tiền sử: Sinh 2 con, đã đủ con.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Soi: vùng trắng dày ở cổ ngoài, lan vào kênh cổ tử cung, không thấy bờ trong.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: CIN 3.
+Nạo kênh: có mảnh biểu mô loạn sản nặng.
+? Lý do phù hợp nhất khiến đốt lạnh không hợp là gì?
 - Đốt lạnh làm lây lan tế bào bất thường theo máu
 - Kênh cổ tử cung có quá nhiều thần kinh cảm giác nên rất đau
 - Đốt lạnh chỉ dùng được sau mãn kinh
 + Không phá được phần trong kênh và không có mẫu mô
 = Đầu áp lạnh chỉ tác động trên bề mặt cổ ngoài. Phần sâu trong kênh bị bỏ sót, lại không có bệnh phẩm để biết có xâm lấn hay không. Trường hợp này cần khoét chóp.
-#3t
-? Vì sao hầu hết CIN xuất hiện ở vùng chuyển tiếp?
+#3c CS
+Phụ nữ 30 tuổi, đang được soi cổ tử cung, học viên hỏi vì sao bác sĩ luôn nhìn kỹ một vòng hẹp quanh lỗ cổ tử cung.
+Bệnh sử: Không triệu chứng.
+Tiền sử: HPV 18 dương tính 2 tháng trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Soi: thấy trọn ranh giới lát–trụ, vùng chuyển tiếp có mảng trắng 0,5 cm; phần cổ ngoài xa lỗ bình thường.
+Xét nghiệm cận lâm sàng:
+Pap: LSIL.
+? Lý do phù hợp nhất khiến hầu hết CIN xuất hiện ở vùng chuyển tiếp là gì?
 - Vùng này không được máu nuôi
 + Tế bào đang chuyển sản nên dễ bị HPV xâm nhập
 - Vùng này tiết nhiều acid nhất
 - HPV chỉ sống được trong tế bào tuyến trưởng thành
 = Biểu mô trụ lộ ra gặp môi trường acid nên chuyển sản thành gai. Tế bào non đang phân chia mạnh là đích của HPV. Vì vậy Pap và soi phải lấy được vùng này.
-#4t
-? HPV 16 làm tế bào hỏng ADN vẫn tiếp tục nhân lên bằng cách nào?
+#4c CS
+Phụ nữ 40 tuổi, vừa được LEEP, bác sĩ giải thích cho học viên vì sao tế bào hỏng ADN mà vẫn nhân lên.
+Bệnh sử: Không ra máu bất thường.
+Tiền sử: Nhiễm HPV 16 kéo dài ít nhất 4 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Vết cắt khô.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: CIN 3, bờ cắt sạch, p16 dương tính lan tỏa.
+? Cơ chế phù hợp nhất của HPV 16 là gì?
 + E6 phá hủy p53, E7 bất hoạt Rb
 - E6 kích hoạt p53, E7 kích hoạt Rb
 - E6 gắn thụ thể estrogen, E7 tăng tạo mạch
 - Virus làm thủng màng đáy ngay khi nhiễm
 = p53 dừng chu kỳ để sửa ADN hoặc cho tế bào chết, Rb giữ tế bào ở pha nghỉ. Mất cả hai chốt chặn, đột biến tích lũy dần. Quá trình này cần nhiễm dai dẳng nhiều năm.
-#3c
-Chị H., 28 tuổi, mới chẩn đoán HIV 1 tuần trước, CD4 340, bắt đầu ARV. Pap đầu tiên trong đời: không tổn thương trong biểu mô. Chưa tiêm vắc xin HPV.
-? Lịch tầm soát tiếp theo nào đúng?
+#3c PB
+Bệnh nhân nữ, 28 tuổi, đến nhận kết quả Pap đầu tiên trong đời.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Mới chẩn đoán HIV 1 tuần trước, bắt đầu ARV. Chưa tiêm vắc xin HPV.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Mỏ vịt: cổ tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Pap: không tổn thương trong biểu mô.
+CD4 340 tế bào/mm3.
+? Lịch tầm soát tiếp theo phù hợp nhất là gì?
 - Pap lại sau 3 năm
 - HPV lại sau 5 năm
 + Pap lại sau 6 tháng, rồi mỗi năm
 - Chỉ tầm soát lại khi CD4 xuống dưới 200
 = HIV làm HPV dễ tồn tại dai dẳng và CIN tiến triển nhanh hơn. Lịch riêng: Pap khi chẩn đoán HIV, lặp sau 6 tháng, rồi hằng năm. Nên tiêm vắc xin HPV.
-#4c
-Chị T., 25 tuổi, chưa sinh, muốn có con trong 2 năm tới. Pap HSIL. Soi thấy toàn bộ vùng chuyển tiếp, sang thương trắng 1 cm ở cổ ngoài. Sinh thiết: CIN 2. Nạo kênh âm tính. Chị đi khám đều.
-? Lựa chọn nào hợp lý cho chị?
+#4c PH
+Bệnh nhân nữ, 25 tuổi, chưa sinh con, đến nhận kết quả sinh thiết cổ tử cung, muốn có con trong 2 năm tới.
+Bệnh sử: Không triệu chứng. Đi khám đều theo hẹn.
+Tiền sử: Không suy giảm miễn dịch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Soi thấy toàn bộ vùng chuyển tiếp, sang thương trắng 1 cm ở cổ ngoài.
+Xét nghiệm cận lâm sàng:
+Pap: HSIL.
+Sinh thiết: CIN 2.
+Nạo kênh âm tính.
+? Lựa chọn phù hợp nhất là gì?
 - Cắt tử cung để trị triệt để
 - Khoét chóp sâu 2,5 cm ngay để chắc chắn lấy hết tổn thương
 - Không cần theo dõi vì sẽ tự khỏi
 + Có thể theo dõi bằng soi và tế bào học mỗi 6 tháng
 = CIN 2 ở người trẻ, còn muốn sinh, soi đầy đủ, kênh âm có thể theo dõi sát vì một phần sẽ thoái triển. Khoét chóp sâu làm tăng nguy cơ sinh non. Nếu kéo dài hoặc thành CIN 3 thì phải cắt.
-#4c
-Chị V., 39 tuổi, PARA 2002. Hai lần Pap cách nhau 4 tháng đều HSIL. Soi thấy đủ vùng chuyển tiếp, chỉ có mảng trắng mỏng, sinh thiết CIN 1, nạo kênh âm tính.
-? Bước tiếp theo phù hợp nhất?
+#4c CL
+Phụ nữ 39 tuổi, PARA 2002, đến khám vì kết quả tế bào học và sinh thiết không khớp nhau.
+Bệnh sử: Không ra máu bất thường.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Soi thấy đủ vùng chuyển tiếp, chỉ có mảng trắng mỏng.
+Xét nghiệm cận lâm sàng:
+Hai lần Pap cách nhau 4 tháng đều HSIL.
+Sinh thiết: CIN 1.
+Nạo kênh âm tính.
+? Bước tiếp theo phù hợp nhất là gì?
 - Theo dõi như CIN 1, hẹn sau 12 tháng
 + Khoét chóp hoặc LEEP để có chẩn đoán đầy đủ
 - Đốt lạnh vùng trắng mỏng
 - Đặt thuốc kháng viêm rồi làm lại Pap
 = Tế bào học nặng hơn mô học hai bậc: có thể sinh thiết đã bỏ sót CIN 2–3. Phải lấy trọn mẫu mô. Phương pháp phá hủy như đốt lạnh bị cấm khi kết quả không phù hợp nhau.
-#3c
-Chị M., 34 tuổi, vừa LEEP vì CIN 3. Giải phẫu bệnh: CIN 3, bờ cắt sạch, không xâm lấn. Vết cắt lành tốt. Chị hỏi khi nào khám lại và theo dõi bao lâu.
-? Trả lời nào đúng?
+#3c PB
+Phụ nữ 34 tuổi, tái khám sau LEEP, hỏi khi nào khám lại và theo dõi bao lâu.
+Bệnh sử: Hết ra dịch, không đau.
+Tiền sử: LEEP vì CIN 3.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Vết cắt lành tốt.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: CIN 3, bờ cắt sạch, không xâm lấn.
+? Trả lời phù hợp nhất là gì?
 - Không cần theo dõi vì bờ cắt sạch
 - Soi cổ tử cung mỗi tháng trong 1 năm, sau đó ngưng hẳn
 + HPV hoặc co-test sau 6 tháng, theo dõi ít nhất 25 năm
 - Pap sau 3 năm như người bình thường
 = Sau CIN 2+ vẫn có khoảng 4% tái phát và nguy cơ ung thư cao hơn trong nhiều năm. Kiểm tra ở 6 tháng, rồi hằng năm, kéo dài ít nhất 25 năm.
-#4c
-Cô A., 43 tuổi, LEEP vì HSIL. Kết quả mô học: CIN 3 lan rộng, có một ổ tế bào u phá qua màng đáy, sâu 2 mm vào mô đệm, bờ cắt sạch, không xâm nhập mạch bạch huyết.
-? Nhận định nào đúng?
+#4c CD 88
+Phụ nữ 43 tuổi, đến nhận kết quả mô học sau LEEP.
+Bệnh sử: Không ra máu bất thường.
+Tiền sử: LEEP vì HSIL.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vết cắt khô.
+Xét nghiệm cận lâm sàng:
+Giải phẫu bệnh: CIN 3 lan rộng, có một ổ tế bào u phá qua màng đáy, sâu 2 mm vào mô đệm, bờ cắt sạch, không xâm nhập mạch bạch huyết.
+? Nhận định phù hợp nhất là gì?
 - Vẫn là CIN 3 vì bờ cắt sạch, theo dõi HPV sau 6 tháng
 - CIN 3 tái phát, đốt lạnh bổ sung
 - Kết quả lành tính vì bờ cắt sạch

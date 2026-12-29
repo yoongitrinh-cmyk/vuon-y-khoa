@@ -95,49 +95,72 @@ Một lần khám thai đủ việc
 Kể 5 nguyên nhân trực tiếp gây tử vong mẹ. :: Băng huyết, sản giật/tăng huyết áp, nhiễm khuẩn, chuyển dạ tắc nghẽn/vỡ tử cung, biến chứng phá thai.
 Công cụ nào giúp phát hiện sớm chuyển dạ tắc nghẽn? :: Sản đồ.
 %% quiz
-#4
-Chị D., 23 tuổi, thai 26 tuần, công nhân ca đêm, ngại "con to khó sinh" nên bỏ sữa, cá, trứng và chỉ ăn 2 bữa. Tăng 2,5 kg từ đầu thai kỳ, BMI trước mang thai 18,6. Hay chuột rút, tê tay. Tự uống lá "mát thai". Hb 10,2 g/dL, HA 104/62, bề cao tử cung 22 cm.
-? Lời khuyên và xử trí nào giải quyết đúng các vấn đề của chị?
+#4 PB
+Thai phụ 23 tuổi, thai 26 tuần, đến khám vì hay chuột rút, tê tay.
+Bệnh sử: Làm công nhân ca đêm. Sợ "con to khó sinh" nên bỏ sữa, cá, trứng và chỉ ăn 2 bữa. Tự uống lá "mát thai". Tăng 2,5 kg từ đầu thai kỳ.
+Tiền sử: BMI trước mang thai 18,6 kg/m2.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bề cao tử cung 22 cm. Tim thai 146 lần/phút.
+Xét nghiệm cận lâm sàng:
+Hb 10,2 g/dL; đường huyết đói bình thường.
+? Lời khuyên và xử trí phù hợp nhất cho các vấn đề này là gì?
 - Mua thuốc bổ tổng hợp tự uống, ăn hai bữa lớn, siêu âm lại lúc 36 tuần để ước cân
 + Thêm bữa đủ đạm, bổ sung sắt – calci, ngưng thuốc lá cây, đổi ca ngày, siêu âm tăng trưởng
 - Truyền đạm và sắt mỗi tuần, vẫn làm ca đêm, kiêng hải sản để tránh dị ứng cho con
 - Giữ khẩu phần để con vừa sinh, thêm vitamin E, uống calci khi chuột rút, khám lại tuần 32
 = Tăng cân ít, bề cao tử cung nhỏ hơn tuổi thai, Hb < 10,5 ở quý 2 và chuột rút cho thấy thiếu năng lượng, sắt, calci. Kiêng khem vô lý làm tăng nguy cơ con nhẹ cân, sinh non. Bề cao thấp cần siêu âm để loại thai chậm tăng trưởng.
-#3
-Chị A., 24 tuổi, PARA 0000, thai 12 tuần theo siêu âm, khám lần đầu tại trạm y tế xã. Huyết áp 105/65 mmHg, BMI 19, Hb 11,8 g/dL. Chưa từng tiêm uốn ván. Không bệnh nền. Test HIV, giang mai, HBsAg âm tính.
-? Việc nào cần làm trong lần khám này theo chương trình làm mẹ an toàn?
+#3 PB
+Thai phụ 24 tuổi, PARA 0000, thai 12 tuần, đến khám lần đầu tại trạm y tế xã.
+Bệnh sử: Không ra huyết, nghén nhẹ.
+Tiền sử: Chưa từng tiêm uốn ván. Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 105/65 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 19 kg/m2.
+Xét nghiệm cận lâm sàng:
+Hb 11,8 g/dL; HIV, giang mai, HBsAg âm tính.
+Siêu âm: một thai sống, 12 tuần.
+? Theo chương trình làm mẹ an toàn, việc cần làm trong lần khám này phù hợp nhất là gì?
 - Truyền sắt tĩnh mạch vì Hb gần ngưỡng, tiêm uốn ván sau sinh cho an toàn
 - Siêu âm hình thái ngay hôm nay, chưa cần uốn ván, hẹn lại khi có dấu chuyển dạ
 - Chuyển tuyến tỉnh quản lý thai vì con so và BMI thấp là thai nguy cơ cao
 + Sắt – acid folic, lịch tiêm uốn ván, tư vấn dinh dưỡng, dấu nguy hiểm, lịch khám thai
 = Thai kỳ nguy cơ thấp, quản lý được ở tuyến xã: bổ sung sắt – acid folic dự phòng, tiêm uốn ván, giáo dục sức khỏe, hẹn khám. Siêu âm hình thái làm quanh 20–22 tuần. Hb 11,8 không thiếu máu (ngưỡng 11 ở quý 1). Con so khỏe mạnh không phải lý do chuyển tuyến.
-#4
-Trong 1 năm, một huyện ghi nhận 6 ca tử vong mẹ: 3 băng huyết sau sinh tại nhà, 1 sản giật chưa từng khám thai, 1 vỡ tử cung sau 20 giờ chuyển dạ ở nhà, 1 nhiễm trùng huyết sau phá thai chui. Tỷ lệ khám thai ≥ 3 lần là 48%.
-? Phân tích nào về mắt xích yếu nhất là đúng?
+#4 AT 124
+Trung tâm y tế huyện họp thẩm định tử vong mẹ cuối năm.
+Bệnh sử: Trong 1 năm, huyện ghi nhận 6 trường hợp tử vong mẹ: 3 băng huyết sau sinh tại nhà, 1 sản giật chưa từng khám thai, 1 vỡ tử cung sau 20 giờ chuyển dạ ở nhà, 1 nhiễm trùng huyết sau phá thai chui.
+Bối cảnh: Tỷ lệ khám thai từ 3 lần trở lên là 48%. Trạm y tế xã có nữ hộ sinh nhưng ít người đến sinh.
+? Phân tích về mắt xích yếu nhất nào là phù hợp nhất?
 + Thiếu quản lý thai và sinh có người được đào tạo; hầu hết phòng được
 - Tỷ lệ mổ lấy thai chủ động quá thấp nên chuyển dạ kéo dài
 - Thiếu máy siêu âm 4D và xét nghiệm di truyền tại tuyến huyện
 - Chủ yếu do cơ địa và bệnh nền, y tế cơ sở khó can thiệp được
 = Cả 6 ca rơi vào nhóm nguyên nhân trực tiếp phòng tránh được. Điểm chung là không khám thai, sinh tại nhà và phá thai không an toàn. Tăng mổ lấy thai chủ động không giải quyết gốc rễ mà còn tăng biến chứng. Siêu âm cao cấp không thay thế được sản đồ, oxytocin và chuyển tuyến đúng lúc.
-#3
-Sản phụ 27 tuổi vừa sinh thường bé trai 3.100 g tại trạm y tế, Apgar 8/9, bé khóc to, hồng hào. Nhau sổ đủ, tử cung gò tốt, mất máu khoảng 200 mL. Đã 10 phút sau sinh.
-? Chăm sóc phù hợp nhất cho mẹ con lúc này?
-- Tách bé sang phòng ấm 6 giờ để mẹ ngủ, đo huyết áp mẹ khi thức dậy
+#3 PH 82
+Sản phụ 27 tuổi vừa sinh thường tại trạm y tế 10 phút trước.
+Bệnh sử: Trẻ trai 3.100 g, Apgar 8/9, khóc to, hồng hào. Nhau sổ đủ, mất máu khoảng 200 mL.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Tử cung gò tốt, tầng sinh môn không rách.
+? Cách chăm sóc phù hợp nhất cho mẹ con lúc này là gì?
+- Tách trẻ sang phòng ấm 6 giờ để mẹ ngủ, đo huyết áp mẹ khi thức dậy
 + Da kề da, bú sớm trong 30 phút, theo dõi mạch, huyết áp, co hồi tử cung, máu mất
-- Tắm cho bé ngay, cho mẹ con về trong 1 giờ vì sinh thường không biến chứng
-- Cho bé uống nước đường chờ sữa về, xoa đáy tử cung khi mẹ thấy đau
+- Tắm cho trẻ ngay, cho mẹ con về trong 1 giờ vì sinh thường không biến chứng
+- Cho trẻ uống nước đường chờ sữa về, xoa đáy tử cung khi mẹ thấy đau
 = Bú sớm kích thích oxytocin, giúp tử cung co hồi và giữ ấm bé. Tách mẹ con, cho uống nước đường làm chậm có sữa. Những giờ đầu sau sinh dễ băng huyết nhất nên phải theo dõi sát, không cho về ngay.
-#4
-Sản phụ 30 tuổi, PARA 1001, thai 39 tuần, chuyển dạ ở trạm xã. 8 giờ: cổ tử cung mở 5 cm, đầu cao, ối còn. 12 giờ: mở 6 cm, đầu vẫn cao, có chồng sọ, cơn gò 4 cơn/10 phút, tim thai 146 l/ph. Đường biểu diễn trên sản đồ đã vượt đường báo động.
-? Diễn giải và hành động nào đúng?
+#4 CD 82
+Sản phụ 30 tuổi, PARA 1001, thai 39 tuần, chuyển dạ tại trạm y tế xã.
+Bệnh sử: 8 giờ: cổ tử cung mở 5 cm, đầu cao, ối còn. 12 giờ: mở 6 cm, đầu vẫn cao.
+Tiền sử: Lần trước sinh thường 2.800 g.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 116/72 mmHg, nhiệt độ 36,9 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Đầu thai có chồng sọ, cơn gò 4 cơn/10 phút, tim thai 146 lần/phút.
+Xét nghiệm cận lâm sàng:
+Sản đồ: đường biểu diễn đã vượt đường báo động.
+? Diễn giải và hành động phù hợp nhất là gì?
 - Đầu chưa lọt do ối còn, bấm ối rồi giác hút để rút ngắn
 - Tiềm thời kéo dài, bình thường, theo dõi thêm 6 giờ tại trạm
 - Cơn gò yếu, truyền oxytocin tại trạm rồi khám lại sau 4 giờ
 + Đình trệ, nghi bất tương xứng đầu chậu, chuyển ngay nơi có thể mổ
 = 4 giờ chỉ mở thêm 1 cm, đầu cao, chồng sọ dù gò đủ: nghi bất tương xứng. Vượt đường báo động ở tuyến xã là phải chuyển tuyến. Oxytocin khi có cản trở dễ gây vỡ tử cung. Giác hút chỉ làm khi cổ mở trọn và đầu đã lọt.
-#5
-Trạm y tế có ngân sách chọn 1 gói can thiệp để giảm tử vong mẹ trong năm tới. Số liệu: 60% sinh tại nhà, chỉ 45% khám thai ≥ 3 lần, băng huyết sau sinh là nguyên nhân tử vong hàng đầu.
-? Gói nào đáng ưu tiên nhất?
+#5 AT 124
+Trạm y tế xã có ngân sách chọn 1 gói can thiệp để giảm tử vong mẹ trong năm tới.
+Bệnh sử: Băng huyết sau sinh là nguyên nhân tử vong hàng đầu của địa phương.
+Bối cảnh: 60% sinh tại nhà, chỉ 45% khám thai từ 3 lần trở lên. Bệnh viện huyện cách 25 km, đường đi được quanh năm.
+? Gói đáng ưu tiên phù hợp nhất là gì?
 - Phát tờ rơi vệ sinh kinh nguyệt, tổ chức nói chuyện sức khỏe tại trường học
 + Vận động sinh tại cơ sở y tế, cô đỡ có sản đồ và oxytocin, đường dây chuyển tuyến
 - Khám hiếm muộn miễn phí mỗi quý, hỗ trợ chi phí thụ tinh ống nghiệm

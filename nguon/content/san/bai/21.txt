@@ -86,41 +86,73 @@ Từ Pap bất thường đến điều trị
 %% ask
 Tại sao CIN 3 không nên đốt lạnh? :: Không có mẫu để loại xâm lấn, thất bại cao (tới 23%).
 %% quiz
-#4
-Chị V., 23 tuổi, chưa sinh, Pap LSIL. Soi đầy đủ, thấy vùng trắng mỏng. Sinh thiết CIN 1. Nạo kênh âm.
-? Xử trí hợp lý?
+#4 PB
+Bệnh nhân nữ, 23 tuổi, chưa sinh con, đến nhận kết quả sinh thiết cổ tử cung.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Soi cổ tử cung đầy đủ, thấy vùng trắng mỏng.
+Xét nghiệm cận lâm sàng:
+Pap: LSIL.
+Sinh thiết: CIN 1.
+Nạo kênh âm tính.
+? Hướng xử trí phù hợp nhất là gì?
 - Đốt lạnh ngay hôm nay vì soi đầy đủ
 + Theo dõi, xét nghiệm lại sau 12 tháng
 - LEEP để ngừa ung thư, theo dõi 6 tháng
 - Khoét chóp bằng dao, giải phẫu bệnh bờ cắt
 = CIN 1 ở phụ nữ trẻ phần lớn tự khỏi khi thải được HPV. Điều trị không cần thiết và có thể làm tăng sinh non sau này. Chỉ điều trị khi kéo dài hoặc tiến triển.
-#4
-Chị H., 36 tuổi, PARA 2002. Pap HSIL, HPV 16 dương. Soi: vùng trắng dày, lát đá, thấy toàn bộ, không vào kênh. Sinh thiết CIN 3. Nạo kênh âm. Không ra máu bất thường.
-? Điều trị phù hợp?
+#4 CT
+Phụ nữ 36 tuổi, PARA 2002, đến nhận kết quả sinh thiết cổ tử cung.
+Bệnh sử: Không ra máu bất thường.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Soi: vùng trắng dày, lát đá, thấy toàn bộ, không vào kênh.
+Xét nghiệm cận lâm sàng:
+Pap: HSIL; HPV 16 dương tính.
+Sinh thiết: CIN 3.
+Nạo kênh âm tính.
+? Điều trị phù hợp nhất là gì?
 + LEEP, gửi mô xem bờ cắt
 - Theo dõi HPV mỗi 6 tháng
 - Cắt tử cung toàn phần ngay
 - Đốt lạnh
 = CIN 3 là tiền ung thư thật sự, cần cắt bỏ. LEEP cho mẫu để loại xâm lấn và xem bờ cắt. Đốt lạnh không có mô và thất bại cao. Cắt tử cung không phải lựa chọn đầu.
-#5
-Cô S., 49 tuổi, Pap HSIL. Soi: ranh giới lát–trụ không thấy được, cổ ngoài bình thường. Sinh thiết cổ ngoài: viêm mạn. Nạo kênh: CIN 3.
-? Bước tiếp đúng nhất?
+#5 CT
+Phụ nữ 49 tuổi, đến nhận kết quả sinh thiết cổ tử cung.
+Bệnh sử: Không ra máu sau giao hợp.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Soi: ranh giới lát–trụ không thấy được, cổ ngoài bình thường.
+Xét nghiệm cận lâm sàng:
+Pap: HSIL.
+Sinh thiết cổ ngoài: viêm mạn.
+Nạo kênh: CIN 3.
+? Bước tiếp theo phù hợp nhất là gì?
 - Lặp Pap 6 tháng vì sinh thiết lành
 - LEEP nông cổ ngoài
 + Khoét chóp để chẩn đoán và điều trị
 - Đốt lạnh cổ ngoài
 = Tổn thương nằm trong kênh, soi không đầy đủ, tế bào học và sinh thiết cổ ngoài không khớp: chỉ định khoét chóp. Đốt hoặc cắt nông sẽ bỏ sót tổn thương trong kênh hoặc vi xâm lấn.
-#5
-Chị D., 29 tuổi, thai 17 tuần, Pap HSIL. Soi đủ: vùng trắng dày, không mạch máu không điển hình. Sinh thiết CIN 3, không xâm lấn.
-? Kế hoạch?
+#5 PH
+Thai phụ 29 tuổi, thai 17 tuần, đến nhận kết quả sinh thiết cổ tử cung.
+Bệnh sử: Không ra máu.
+Tiền sử: Chưa từng tầm soát trước mang thai.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 110/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Soi đủ: vùng trắng dày, không mạch máu không điển hình. Tim thai 150 lần/phút.
+Xét nghiệm cận lâm sàng:
+Pap: HSIL.
+Sinh thiết: CIN 3, không xâm lấn.
+? Kế hoạch phù hợp nhất là gì?
 - Chấm dứt thai kỳ để khoét chóp, có thai lại sau 12 tháng
 - LEEP trước 20 tuần vì sau đó cổ tử cung mềm, dễ chảy máu hơn
 - Mổ lấy thai chủ động lúc 34 tuần và khoét chóp trong cùng cuộc mổ
 + Soi lặp lại mỗi 12 tuần, không nạo kênh, điều trị sau sinh nếu còn
 = CIN không trở thành ung thư trong vài tháng. Can thiệp khi có thai dễ chảy máu, sẩy, sinh non. Theo dõi loại trừ xâm lấn, sinh theo chỉ định sản, đánh giá lại khoảng 6 tuần sau sinh. Không nạo kênh khi mang thai.
-#3
-Soi cổ tử cung chị M., 31 tuổi. Bôi Lugol: phần lớn nâu sậm, mép 12 giờ có mảng 1 cm vàng nhạt, bờ rõ. Bôi acid acetic: chính mảng đó trắng đục.
-? Đọc và làm gì?
+#3 BS
+Phụ nữ 31 tuổi, đang được soi cổ tử cung vì Pap bất thường.
+Bệnh sử: Không triệu chứng.
+Tiền sử: Không viêm âm đạo gần đây.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bôi acid acetic: mép 12 giờ có mảng 1 cm trắng đục. Bôi Lugol: phần lớn nâu sậm, chính mảng đó vàng nhạt, bờ rõ.
+Xét nghiệm cận lâm sàng:
+Pap: LSIL.
+? Cách đọc và xử trí phù hợp nhất là gì?
 - Viêm do Trichomonas, đặt thuốc rồi soi lại
 + Schiller dương tại 12 giờ, sinh thiết chỗ đó
 - Lộ tuyến sinh lý, hẹn Pap sau 3 năm

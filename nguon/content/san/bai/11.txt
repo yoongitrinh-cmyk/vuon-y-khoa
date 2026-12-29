@@ -70,41 +70,72 @@ Thai phụ đau bụng phải cấp
 %% ask
 Vì sao vỡ ruột thừa trong thai kỳ dễ thành viêm phúc mạc toàn thể? :: Mạc nối bị tử cung đẩy nên không bọc được ổ viêm.
 %% quiz
-#4
-Chị A., 27 tuổi, thai 18 tuần, đau quanh rốn từ tối qua, nay chuyển xuống hố chậu phải 14 giờ, nôn 2 lần. Nhiệt độ 37,9°C, mạch 96. Ấn đau và phản ứng dội hố chậu phải, Rovsing dương. Bạch cầu 15.800, CRP 48 mg/L, nước tiểu 5–10 bạch cầu, nitrit âm. Siêu âm: ruột thừa 9 mm, đè không xẹp, mỡ quanh dày.
-? Xử trí đúng nhất?
+#4 CT
+Thai phụ 27 tuổi, thai 18 tuần, nhập khoa Cấp cứu vì đau bụng.
+Bệnh sử: Đau quanh rốn từ tối qua, nay chuyển xuống hố chậu phải 14 giờ, nôn 2 lần.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 37,9 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Ấn đau và phản ứng dội hố chậu phải, Rovsing dương tính. Tim thai 152 lần/phút.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 15.800/mm3; CRP 48 mg/L.
+Nước tiểu: 5–10 bạch cầu, nitrit âm tính.
+Siêu âm: ruột thừa 9 mm, đè không xẹp, mỡ quanh dày.
+? Xử trí phù hợp nhất là gì?
 + Phẫu thuật nội soi cắt ruột thừa sớm, kháng sinh dự phòng
 - Kháng sinh uống cho viêm đài bể thận, tái khám
 - Theo dõi thêm 48 giờ vì bạch cầu 15.800 là sinh lý
 - Mổ lấy thai kèm cắt ruột thừa
 = Đau di chuyển, dấu phúc mạc, ruột thừa 9 mm đè không xẹp: đủ chẩn đoán. Bạch cầu niệu nhẹ do ruột thừa gần niệu quản. Quý 2 nội soi an toàn; chờ thêm làm tăng nguy cơ vỡ. Thai 18 tuần không có chỉ định mổ lấy thai.
-#4
-Chị B., 32 tuổi, thai 33 tuần, đau hạ sườn phải tăng dần 20 giờ, chán ăn, nhiệt độ 38,1°C, mạch 108, HA 112/70. Ấn đau hạ sườn và hông phải, không đề kháng rõ. Bạch cầu 17.500, đa nhân 88%, men gan và tiểu cầu bình thường, nước tiểu không vi trùng. Siêu âm: túi mật bình thường, không thấy ruột thừa. CTG bình thường.
-? Bước chẩn đoán tiếp theo phù hợp nhất?
+#4 CL
+Thai phụ 32 tuổi, thai 33 tuần, nhập khoa Cấp cứu vì đau hạ sườn phải.
+Bệnh sử: Đau tăng dần 20 giờ, chán ăn.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 38,1 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Ấn đau hạ sườn và hông phải, không đề kháng rõ.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 17.500/mm3, đa nhân 88%; men gan và tiểu cầu bình thường; nước tiểu không vi trùng.
+Siêu âm: túi mật bình thường, không thấy ruột thừa.
+CTG bình thường.
+? Bước chẩn đoán tiếp theo phù hợp nhất là gì?
 - Cho về theo dõi, hẹn siêu âm bụng lại sau 24 giờ
 - Chụp dạ dày – ruột có baryt để tìm vị trí ruột thừa
 + MRI bụng không cản từ, hội chẩn ngoại khoa ngay
 - Kết luận HELLP, truyền MgSO4 và chấm dứt thai kỳ
 = Ruột thừa ở thai 33 tuần có thể nằm hạ sườn phải và siêu âm quý 3 thường không thấy. Men gan và tiểu cầu bình thường nên không phải HELLP. MRI có độ nhạy cao, không tia xạ. Siêu âm không thấy ruột thừa không loại trừ được bệnh.
-#4
-Chị C., 25 tuổi, thai 11 tuần, có thai sau kích trứng. Đột ngột đau hố chậu phải dữ dội từng đợt, nôn nhiều. Nhiệt độ 37°C, mạch 100. Bạch cầu 11.000. Siêu âm: buồng trứng phải 9 cm, phù nề, Doppler không thấy dòng chảy; thai sống trong tử cung.
-? Chẩn đoán ưu tiên và xử trí?
+#4 CD
+Thai phụ 25 tuổi, thai 11 tuần, nhập khoa Cấp cứu vì đau hố chậu phải.
+Bệnh sử: Đột ngột đau dữ dội từng đợt, nôn nhiều.
+Tiền sử: Có thai sau kích trứng.
+Khám: Tỉnh, vẻ đau, mạch 100 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 37 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Ấn đau hố chậu phải, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 11.000/mm3.
+Siêu âm: buồng trứng phải 9 cm, phù nề, Doppler không thấy dòng chảy; thai sống trong tử cung.
+? Chẩn đoán ưu tiên và xử trí phù hợp nhất là gì?
 - Quá kích buồng trứng, bù dịch, chờ nang nhỏ lại
 + Xoắn phần phụ, nội soi tháo xoắn sớm, giữ thai
 - Viêm ruột thừa cấp, kháng sinh bảo tồn 48 giờ
 - Thai ngoài tử cung vỡ, nội soi cắt vòi trứng phải
 = Đau đột ngột từng đợt, không sốt, buồng trứng to sau kích trứng, mất tín hiệu Doppler: xoắn phần phụ. Mổ sớm cứu được buồng trứng. Nếu cắt nang hoàng thể trước 10–12 tuần phải bổ sung progesteron. Thai đang ở trong tử cung.
-#5
-Chị D., 30 tuổi, thai 29 tuần, đau bụng 3 ngày, tự uống kháng sinh. Nhiệt độ 39,2°C, mạch 124, HA 98/60, bụng co cứng toàn thể. Bạch cầu 24.000, lactat 3,1. Siêu âm: dịch ổ bụng, ruột thừa không rõ. Gò 3 cơn/10 phút, cổ tử cung đóng, tim thai 172.
-? Kế hoạch nào đầy đủ nhất?
+#5 PH
+Thai phụ 30 tuổi, thai 29 tuần, nhập khoa Cấp cứu vì đau bụng 3 ngày.
+Bệnh sử: Đau lan khắp bụng, sốt, tự uống kháng sinh.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, mệt, mạch 124 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 39,2 độ C, nhịp thở 26 lần/phút, SpO2 96% (khí trời). Bụng co cứng toàn thể. Gò 3 cơn/10 phút, cổ tử cung đóng, tim thai 172 lần/phút.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 24.000/mm3; lactat 3,1 mmol/L.
+Siêu âm: dịch ổ bụng, ruột thừa không rõ.
+? Kế hoạch đầy đủ và phù hợp nhất là gì?
 - Mổ lấy thai trước để cứu con, kháng sinh, rồi mổ ruột thừa sau vài ngày khi mẹ ổn định
 - Kháng sinh tĩnh mạch, hạ sốt, chờ MRI sáng mai để xác định ruột thừa rồi mới quyết định mổ
 - Salbutamol TM liều cao để cắt cơn gò, corticoid, theo dõi bụng mỗi 6 giờ và cấy máu
 + Hồi sức, kháng sinh phổ rộng có kỵ khí, mổ cấp cứu, corticoid; mổ lấy thai khi có chỉ định sản
 = Viêm phúc mạc kèm nhiễm trùng huyết: không trì hoãn để thêm hình ảnh. Kiểm soát ổ nhiễm là điều trị tốt nhất cho mẹ và thai; tim thai nhanh có thể do sốt mẹ. Thuốc đồng vận beta trong nhiễm trùng nặng dễ gây phù phổi. Corticoid hợp với 29 tuần.
-#3
-Đang mổ nội soi vì nghi viêm ruột thừa ở thai 20 tuần, ruột thừa hồng, mềm, 4 mm.
-? Việc cần làm tiếp?
+#3 CT
+Thai phụ 26 tuổi, thai 20 tuần, đang được mổ nội soi vì nghi viêm ruột thừa.
+Bệnh sử: Trước mổ đau hố chậu phải 12 giờ, buồn nôn.
+Tiền sử: Không bệnh nền.
+Khám: Trước mổ mạch 94 lần/phút, huyết áp 110/68 mmHg, nhiệt độ 37,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Trong mổ: ruột thừa hồng, mềm, 4 mm, không giả mạc.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 14.200/mm3.
+? Việc cần làm tiếp phù hợp nhất là gì?
 - Cắt buồng trứng phải dự phòng xoắn trong thai kỳ
 + Khảo sát kỹ phần phụ, tử cung, đoạn cuối hồi tràng
 - Mổ lấy thai để tìm nguyên nhân trong buồng tử cung

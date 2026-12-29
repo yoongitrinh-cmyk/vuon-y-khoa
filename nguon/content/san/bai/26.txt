@@ -96,41 +96,67 @@ Yêu cầu chấm dứt thai
 Cơ chế mifepriston và misoprostol? :: Đối kháng progesterone làm bong màng rụng; prostaglandin làm mềm cổ tử cung và co tử cung.
 Khi nào nghi thủng tử cung? :: Dụng cụ sâu hơn số đo, đau đột ngột, thấy mỡ hoặc ruột.
 %% quiz
-#3
-Chị H., 28 tuổi, PARA 1001, kinh cuối cách 53 ngày. Siêu âm: túi thai trong buồng tử cung, CRL 12 mm, tim thai +. Hb 12,4, không bệnh nền, không dị ứng. Nhà cách bệnh viện 15 phút. Đã được tư vấn và chọn thuốc.
-? Phác đồ đúng theo giáo trình?
+#3 TH
+Phụ nữ 28 tuổi, PARA 1001, đến khám xin chấm dứt thai kỳ, đã được tư vấn và chọn dùng thuốc.
+Bệnh sử: Kinh cuối cách 53 ngày. Nhà cách bệnh viện 15 phút.
+Tiền sử: Không bệnh nền, không dị ứng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 12,4 g/dL.
+Siêu âm: túi thai trong buồng tử cung, CRL 12 mm, tim thai (+).
+? Theo giáo trình, phác đồ phù hợp nhất là gì?
 - Misoprostol 800 µg ngậm ngay hôm nay, không cần mifepriston; tái khám 2 tuần
 - Mifepriston 200 mg, rồi misoprostol 400 µg mỗi 3 giờ, tối đa 5 liều tại nhà
 - Mifepriston 600 mg uống một liều duy nhất tại nhà; tái khám khi còn ra máu
 + Mifepriston 200 mg uống; 24–48 giờ sau misoprostol 800 µg ngậm; tái khám 2 tuần
 = 53 ngày thuộc nhóm đến 63 ngày. Mifepriston trước giúp tăng thành công. Lặp misoprostol mỗi 3 giờ là phác đồ của 64–84 ngày.
-#4
-Chị T., 35 tuổi, thai 10 tuần 2 ngày, sẹo mổ lấy thai 2 lần, lupus đang uống prednisolon 15 mg/ngày 3 năm. Hb 8,6. Muốn chấm dứt thai.
-? Hướng xử trí an toàn nhất?
+#4 CT
+Phụ nữ 35 tuổi, thai 10 tuần 2 ngày, đến khám xin chấm dứt thai kỳ.
+Bệnh sử: Mệt, không ra huyết.
+Tiền sử: Mổ lấy thai 2 lần. Lupus đang uống prednisolon 15 mg/ngày 3 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Niêm nhạt, sẹo mổ ngang trên vệ.
+Xét nghiệm cận lâm sàng:
+Hb 8,6 g/dL.
+Siêu âm: một thai trong buồng tử cung.
+? Hướng xử trí an toàn và phù hợp nhất là gì?
 - Hút chân không tại trạm y tế xã vì gần nhà, tái khám sau 2 tuần
 - Phá thai bằng thuốc tại nhà vì không xâm lấn, tránh đụng sẹo mổ
 - Nong nạo tại phòng khám dưới tiền mê, uống sắt sau thủ thuật
 + Hút chân không tại bệnh viện có phẫu thuật, hồi sức, chuẩn bị máu
 = Corticoid kéo dài và thiếu máu vừa là chống chỉ định phá thai bằng thuốc. Sẹo mổ cần nơi có khả năng phẫu thuật. Phải tính đến corticoid để dùng liều stress nếu cần.
-#4
-Bạn P., 22 tuổi, hút thai "6 tuần" ở phòng khám. Mô hút ít, không thấy gai nhau. Sáu giờ sau đau hố chậu trái, mạch 104, HA 100/64. β-hCG 2.850 mIU/mL. Siêu âm: buồng trống, khối cạnh buồng trứng trái 22 mm, dịch túi cùng ít.
-? Chẩn đoán và bước tiếp?
+#4 CD
+Phụ nữ 22 tuổi, đến khám vì đau hố chậu trái 6 giờ sau hút thai "6 tuần" ở phòng khám.
+Bệnh sử: Mô hút ra ít, không thấy gai nhau.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 100/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Ấn đau hố chậu trái, bụng mềm.
+Xét nghiệm cận lâm sàng:
+β-hCG 2.850 mIU/mL.
+Siêu âm: buồng trống, khối cạnh buồng trứng trái 22 mm, dịch túi cùng ít.
+? Chẩn đoán và bước tiếp theo phù hợp nhất là gì?
 - Sót thai, hút lại buồng tử cung dưới siêu âm
 - Đau co tử cung sau hút, giảm đau và cho về
 - Viêm vùng chậu sau hút, kháng sinh ngoại trú
 + Thai ngoài tử cung, nhập viện, chuẩn bị nội soi
 = Không có gai nhau và β-hCG dương với buồng trống: thai ngoài tử cung. Đau, dịch túi cùng và mạch nhanh gợi ý đang rỉ máu. Hút lại không giải quyết và làm chậm chẩn đoán.
-#4
-Đang hút thai 11 tuần cho chị K., 31 tuổi, tử cung gập sau. Đo buồng ban đầu 10 cm. Ống hút đột ngột vào 14 cm, không cảm giác chạm đáy, chị đau chói. HA 112/70, mạch 92, ra máu ít.
-? Việc làm ngay?
+#4 AT
+Phụ nữ 31 tuổi, đang được hút thai 11 tuần, đột ngột đau chói.
+Bệnh sử: Đo buồng tử cung ban đầu 10 cm. Ống hút đột ngột vào 14 cm, không cảm giác chạm đáy. Ra máu ít.
+Tiền sử: Tử cung gập sau.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bụng mềm, đau hạ vị.
+? Việc làm ngay phù hợp nhất là gì?
 + Ngưng thủ thuật, nghi thủng tử cung, theo dõi sát, siêu âm, sẵn sàng mổ
 - Tiếp tục hút nhanh cho xong rồi siêu âm, vì sót mô nguy hiểm hơn
 - Truyền oxytocin, kháng sinh, cho về trong ngày vì ra máu ít
 - Rút ống, nong thêm và đổi ống hút lớn hơn để rút ngắn thời gian
 = Dụng cụ vào sâu hơn số đo và đau đột ngột là dấu thủng. Hút tiếp có thể hút phải ruột. Nếu ổn, có thể theo dõi; có tổn thương ruột, chảy máu trong thì mổ.
-#5
-Bạn L., 16 tuổi, thai 14 tuần, đi cùng bạn, xin phá thai và nài đừng gọi cha mẹ. Trên tay có vết bầm cũ, nói "ở nhà con sợ lắm". HA 104/64, thai trong tử cung.
-? Cách xử trí phù hợp nhất?
+#5 GT
+Thai phụ 16 tuổi, thai 14 tuần, đi cùng bạn, xin phá thai và nài đừng gọi cha mẹ.
+Bệnh sử: Nói "ở nhà con sợ lắm".
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, rụt rè, mạch 84 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Trên tay có vết bầm cũ.
+Xét nghiệm cận lâm sàng:
+Siêu âm: thai trong tử cung, 14 tuần.
+? Cách xử trí phù hợp nhất là gì?
 + Tư vấn riêng, đánh giá an toàn, tìm người giám hộ an toàn, kết nối bảo vệ trẻ em
 - Từ chối và cho về, hẹn quay lại khi có đủ cha mẹ ký đơn cam kết theo quy định
 - Gọi ngay cho cha đến ký giấy, vì dưới 18 tuổi thì người nhà phải được báo trước

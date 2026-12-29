@@ -82,41 +82,71 @@ Ra máu tử cung bất thường
 %% ask
 Tại sao béo phì gây tăng sinh nội mạc sau mãn kinh? :: Mô mỡ chuyển androstenedion thành estron; không có progesteron đối kháng.
 %% quiz
-#4
-Chị N., 33 tuổi, chưa sinh, BMI 33, PCOS, kinh 2–3 tháng một lần, lần này rong 18 ngày. Hb 10,4. β-hCG âm. Nội mạc 15 mm. Sinh thiết: tăng sinh, không có tế bào không điển hình. Chị chưa muốn có thai trong 2 năm tới.
-? Điều trị tốt nhất?
+#4 TH
+Phụ nữ 33 tuổi, chưa sinh con, đến khám vì rong kinh 18 ngày.
+Bệnh sử: Kinh 2–3 tháng một lần. Chưa muốn có thai trong 2 năm tới.
+Tiền sử: Hội chứng buồng trứng đa nang.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 33 kg/m2, niêm hơi nhạt. Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Hb 10,4 g/dL; β-hCG âm tính.
+Siêu âm: nội mạc 15 mm.
+Sinh thiết: tăng sinh, không có tế bào không điển hình.
+? Điều trị phù hợp nhất là gì?
 - Cắt tử cung toàn phần, giữ hai buồng trứng, bù sắt
 - Estrogen đơn độc 21 ngày mỗi tháng cho kinh đều, bù sắt
 + LNG-IUS, giảm cân, bù sắt, sinh thiết lại sau 3–6 tháng
 - Cắt đốt nội mạc qua soi buồng, siêu âm lại sau 1 năm
 = Tăng sinh không có tế bào không điển hình ở người trẻ: LNG-IUS hiệu quả nhất, ít hấp thu toàn thân, tránh thai được. Estrogen đơn độc làm nặng. Cắt đốt nội mạc không hợp người còn muốn sinh.
-#4
-Cô H., 58 tuổi, mãn kinh 7 năm, ra máu hồng 3 lần trong tháng. Đái tháo đường, BMI 34. Nội mạc 13 mm, không đều. Pipelle: không đủ mô.
-? Bước tiếp theo?
+#4 CL
+Phụ nữ 58 tuổi, đến khám vì ra máu âm đạo.
+Bệnh sử: Ra máu hồng 3 lần trong tháng.
+Tiền sử: Mãn kinh 7 năm. Đái tháo đường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 136/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). BMI 34 kg/m2. Cổ tử cung trơn láng.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nội mạc 13 mm, không đều.
+Pipelle: không đủ mô.
+? Bước tiếp theo phù hợp nhất là gì?
 + Soi buồng tử cung và sinh thiết
 - Siêu âm lại sau 6 tháng
 - Progestin 3 tháng rồi đánh giá
 - Kết luận teo nội mạc
 = Ra máu sau mãn kinh với nội mạc trên 4 mm và nguy cơ cao: phải có mô. Mẫu không đủ không loại trừ ung thư. Cho progestin trước sẽ che lấp hình ảnh mô học.
-#5
-Chị Q., 48 tuổi, PARA 3003, rong huyết, tăng huyết áp, BMI 31. Sinh thiết: tăng sinh có tế bào không điển hình. MRI chưa thấy xâm lấn cơ. Chị không muốn sinh thêm.
-? Tư vấn đúng?
+#5 CT
+Phụ nữ 48 tuổi, PARA 3003, đến nhận kết quả sinh thiết nội mạc.
+Bệnh sử: Rong huyết 3 tháng. Không muốn sinh thêm.
+Tiền sử: Tăng huyết áp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 138/86 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 31 kg/m2. Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: tăng sinh có tế bào không điển hình.
+MRI: chưa thấy xâm lấn cơ.
+? Tư vấn phù hợp nhất là gì?
 - Cắt đốt nội mạc qua soi buồng, tránh được cuộc mổ lớn
 - Progestin 10 ngày mỗi tháng, sinh thiết lại sau 6 tháng
 + Cắt tử cung toàn phần, báo trước khoảng 40% có ung thư đi kèm
 - LNG-IUS 5 năm vì đang tăng huyết áp, siêu âm nội mạc mỗi năm
 = Không điển hình là tân sinh, nguy cơ ung thư đồng thời cao. Đã đủ con nên cắt tử cung là điều trị chuẩn. Hai phần phụ cân nhắc theo tuổi, nguy cơ. Cắt đốt nội mạc bị chống chỉ định.
-#5
-Chị L., 30 tuổi, hiếm muộn 3 năm, tăng sinh có tế bào không điển hình. MRI: không xâm lấn cơ, buồng trứng bình thường. Chị nhất quyết muốn giữ tử cung.
-? Kế hoạch nào an toàn nhất?
+#5 PH
+Phụ nữ 30 tuổi, hiếm muộn 3 năm, đến nhận kết quả sinh thiết nội mạc, nhất quyết muốn giữ tử cung.
+Bệnh sử: Kinh thưa, rong kinh.
+Tiền sử: Chưa có con.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 116/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 29 kg/m2. Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: tăng sinh có tế bào không điển hình.
+MRI: không xâm lấn cơ, buồng trứng bình thường.
+? Kế hoạch an toàn và phù hợp nhất là gì?
 + Hội chẩn ung bướu, progestin liều cao/LNG-IUS, sinh thiết mỗi 3 tháng, đủ con thì cắt tử cung
 - Progestin 1 tháng rồi thụ tinh ống nghiệm, siêu âm nội mạc bình thường thì không sinh thiết
 - Kích thích rụng trứng ngay để có thai, vì progesterone thai kỳ sẽ làm nội mạc thoái lui
 - Giải thích chỉ có một cách là cắt tử cung, nếu từ chối thì ngưng điều trị và theo dõi ra máu
 = Bảo tồn chấp nhận được khi chưa có xâm lấn, hiểu rõ nguy cơ và tuân thủ theo dõi. Kích thích rụng trứng khi còn tổn thương làm tăng estrogen. Tổn thương còn sau 9 tháng thì nguy cơ thất bại cao.
-#3
-Chị V., 52 tuổi, chưa mãn kinh, tự uống estradiol 2 mg/ngày 14 tháng vì bốc hỏa, còn tử cung. Rong kinh. Nội mạc 14 mm.
-? Sai lầm chính của việc dùng thuốc?
+#3 AT
+Phụ nữ 52 tuổi, chưa mãn kinh, đến khám vì rong kinh.
+Bệnh sử: Tự uống estradiol 2 mg/ngày 14 tháng vì bốc hỏa.
+Tiền sử: Còn tử cung. Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 26 kg/m2. Cổ tử cung trơn láng.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nội mạc 14 mm.
+? Sai lầm chính của việc dùng thuốc phù hợp nhất là gì?
 + Dùng estrogen không kèm progestin khi còn tử cung
 - Dùng đường uống thay vì đường qua da ở tuổi trên 50
 - Dùng quá 12 tháng mà không nghỉ thuốc định kỳ

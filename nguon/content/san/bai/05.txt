@@ -90,51 +90,84 @@ Vì sao PPV của NIPT ở mẹ 20 tuổi thấp hơn mẹ 40 tuổi? :: Vì t�
 Khi nào ưu tiên CMA thay karyotype? :: Khi thai có bất thường cấu trúc trên siêu âm.
 Vì sao con Rh(+) đầu tiên thường không bệnh? :: Mẹ mới mẫn cảm lần đầu; IgG đủ mạnh ở lần mang thai sau.
 %% quiz
-#3
-Chị H., 29 tuổi, PARA 0000, siêu âm CRL 62 mm (12 tuần 4 ngày). Muốn tầm soát Down, không có tiền căn dị tật. NT 1,6 mm, có xương mũi.
-? Bước tầm soát phù hợp nhất hôm nay?
+#3 CL
+Thai phụ 29 tuổi, PARA 0000, thai 12 tuần 4 ngày, đến khám, muốn tầm soát hội chứng Down.
+Bệnh sử: Không ra huyết, không đau bụng.
+Tiền sử: Gia đình không có dị tật bẩm sinh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 21 kg/m2.
+Xét nghiệm cận lâm sàng:
+Siêu âm: CRL 62 mm, NT 1,6 mm, có xương mũi, một thai sống.
+? Bước tầm soát phù hợp nhất hôm nay là gì?
 - Sinh thiết gai nhau hôm nay vì đang đúng tuổi thai 11–13 tuần
 + Lấy máu PAPP-A và β-hCG tự do, tính nguy cơ kết hợp với NT
 - Chờ đến 16 tuần làm Triple test rồi mới kết luận nguy cơ
 - NT bình thường là đủ, hẹn siêu âm hình thái lúc 22 tuần
 = CRL 62 mm nằm trong 45–84 mm, đúng thời điểm combined test, phát hiện khoảng 85% Down. NT đơn độc chỉ phát hiện 70%. Triple test muộn hơn và kém hơn. Chưa có nguy cơ cao nên chưa chọc ối.
-#4
-Thai phụ 38 tuổi, 13 tuần. Combined test: NT 3,8 mm; PAPP-A 0,31 MoM; β-hCG tự do 2,4 MoM; nguy cơ T21 1/18. Chị lo sợ thủ thuật, xin "làm NIPT cho chắc".
-? Phân tích nào hợp lý nhất?
+#4 CL
+Thai phụ 38 tuổi, thai 13 tuần, đến nhận kết quả tầm soát, xin "làm NIPT cho chắc" vì sợ thủ thuật.
+Bệnh sử: Không ra huyết, không đau bụng.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời).
+Xét nghiệm cận lâm sàng:
+Combined test: NT 3,8 mm; PAPP-A 0,31 MoM; β-hCG tự do 2,4 MoM; nguy cơ trisomy 21 là 1/18.
+? Hướng tư vấn phù hợp nhất là gì?
 - Chưa làm gì thêm vì combined test hay dương giả, siêu âm hình thái lúc 22 tuần
-- Làm NIPT theo ý chị; nếu âm tính thì thay được chẩn đoán, không cần siêu âm tim thai
+- Làm NIPT theo ý thai phụ; nếu âm tính thì thay được chẩn đoán, không cần siêu âm tim thai
 - Báo thai chắc chắn bị Down, tư vấn chấm dứt thai kỳ trong tuần này để ít tai biến
-+ Tư vấn CVS/chọc ối có CMA và siêu âm tim thai; NIPT chỉ khi chị vẫn từ chối thủ thuật
++ Tư vấn CVS/chọc ối có CMA và siêu âm tim thai; NIPT chỉ khi thai phụ vẫn từ chối thủ thuật
 = hCG cao, PAPP-A thấp, NT dày là kiểu hình T21, nguy cơ 1/18. NT dày còn liên quan bất thường ngoài T13/18/21 và dị tật tim mà NIPT bỏ sót. NIPT vẫn là tầm soát. Kết luận bỏ thai khi chưa có xét nghiệm chẩn đoán là sai.
-#4
-Thai phụ 25 tuổi, 17 tuần, Triple test: AFP 3,4 MoM, hCG 1,0 MoM, uE3 0,9 MoM. Tuổi thai tính theo kinh cuối, chu kỳ không đều, chưa có siêu âm quý 1.
-? Bước hợp lý đầu tiên?
+#4 CL
+Thai phụ 25 tuổi, thai 17 tuần tính theo kinh cuối, đến nhận kết quả Triple test.
+Bệnh sử: Không ra huyết. Chu kỳ kinh không đều, chưa có siêu âm quý 1.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bề cao tử cung khoảng giữa vệ và rốn.
+Xét nghiệm cận lâm sàng:
+Triple test: AFP 3,4 MoM; hCG 1,0 MoM; uE3 0,9 MoM.
+? Bước đầu tiên phù hợp nhất là gì?
 + Siêu âm xác định tuổi thai, số thai, khảo sát ống thần kinh và thành bụng
 - Chọc ối làm karyotype ngay vì AFP cao gợi ý lệch bội
 - Lặp lại Triple test sau 4 tuần rồi so sánh hai kết quả AFP
 - Kết luận thai vô sọ dựa trên AFP trên 2,5 MoM, tư vấn chấm dứt
 = AFP cao có thể do sai tuổi thai, đa thai, thai lưu, dị tật ống thần kinh hoặc thành bụng. Siêu âm trả lời được hầu hết. hCG, uE3 bình thường nên không gợi ý Down. Chọc ối tính sau khi siêu âm.
-#3
-Sản phụ 26 tuổi, nhóm máu B Rh(−), PARA 0000, thai 28 tuần, Coombs gián tiếp âm tính, chồng Rh(+). Thai kỳ bình thường.
-? Xử trí nào đúng?
+#3 PB
+Thai phụ 26 tuổi, PARA 0000, thai 28 tuần, đến khám thai định kỳ.
+Bệnh sử: Thai máy tốt, không ra huyết.
+Tiền sử: Chồng Rh dương.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bề cao tử cung 27 cm, tim thai 144 lần/phút.
+Xét nghiệm cận lâm sàng:
+Nhóm máu B Rh(–); Coombs gián tiếp âm tính.
+? Xử trí phù hợp nhất là gì?
 + Anti-D 300 µg bây giờ, tiêm lại trong 72 giờ sau sinh nếu con Rh(+)
 - Không cần anti-D vì con đầu và Coombs âm, chỉ xét ở lần mang thai sau
 - Truyền dự phòng 1 đơn vị máu Rh(−), lặp Coombs mỗi 2 tuần
-- Mổ lấy thai lúc 34 tuần để tránh tán huyết, anti-D sau mổ cho bé
+- Mổ lấy thai lúc 34 tuần để tránh tán huyết, anti-D sau mổ cho trẻ
 = Coombs âm tính nghĩa là chưa mẫn cảm, đúng đối tượng dự phòng. Mẫn cảm "im lặng" ở quý 3 chiếm khoảng 45% nên phải tiêm từ 28–30 tuần dù là con đầu. Sinh non không có chỉ định.
-#5
-Cặp vợ chồng 27 và 29 tuổi, thai 12 tuần. Vợ: Hb 10,2 g/dL, MCV 65 fL, MCH 20 pg, ferritin 68 ng/mL, HbA2 5,6%. Chồng: Hb 13,0, MCV 66 fL, HbA2 5,4%. Siêu âm thai bình thường.
-? Hướng nào hợp lý nhất?
+#5 CL 7
+Thai phụ 27 tuổi, thai 12 tuần, cùng chồng 29 tuổi đến nhận kết quả xét nghiệm máu.
+Bệnh sử: Hơi mệt, không ra huyết.
+Tiền sử: Hai bên gia đình không ai phải truyền máu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Niêm hơi nhạt, lách không to.
+Xét nghiệm cận lâm sàng:
+Vợ: Hb 10,2 g/dL; MCV 65 fL; MCH 20 pg; ferritin 68 ng/mL; HbA2 5,6%.
+Chồng: Hb 13,0 g/dL; MCV 66 fL; HbA2 5,4%.
+Siêu âm thai bình thường.
+? Hướng xử trí phù hợp nhất là gì?
 - Trấn an vì siêu âm bình thường, làm điện di Hb cho con sau sinh
 - Bù sắt 200 mg/ngày cho vợ, thử lại sau 4 tuần rồi mới xét nghiệm gen
 - Làm NIPT để loại trừ thalassemia, chỉ chọc ối khi NIPT nguy cơ cao
 + Tìm đột biến β-globin cả hai, tư vấn nguy cơ 25%, đề nghị CVS/chọc ối
 = HbA2 > 3,5% ở cả hai, ferritin bình thường: cùng mang gen β-thalassemia, mỗi thai có 25% bị thể nặng. Bù sắt vô ích khi không thiếu sắt. β-thalassemia không gây bất thường siêu âm trong thai kỳ. NIPT thường quy chỉ tầm soát lệch bội.
-#5
-Chị M., 41 tuổi, IVF, NIPT ở 9 tuần 3 ngày trả "không đủ tỷ lệ DNA thai". BMI 33. Hôm nay 12 tuần 5 ngày, NT 1,9 mm, siêu âm chưa thấy bất thường. Chị không muốn bỏ sót lệch bội nhưng rất sợ mất thai.
-? Tư vấn nào tốt nhất?
+#5 GT
+Thai phụ 41 tuổi, thai 12 tuần 5 ngày do thụ tinh ống nghiệm, đến khám vì NIPT không ra kết quả.
+Bệnh sử: Không muốn bỏ sót lệch bội nhưng rất sợ mất thai.
+Tiền sử: Điều trị hiếm muộn 6 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 33 kg/m2.
+Xét nghiệm cận lâm sàng:
+NIPT lúc 9 tuần 3 ngày: "không đủ tỷ lệ DNA thai".
+Siêu âm hôm nay: NT 1,9 mm, chưa thấy bất thường.
+? Tư vấn phù hợp nhất là gì?
 - Không có kết quả thường là do kỹ thuật, xem như bình thường; chỉ cần siêu âm hình thái lúc 20–22 tuần
-+ Không có kết quả làm tăng nguy cơ lệch bội; nêu hai lựa chọn: lấy lại NIPT hoặc chẩn đoán, để chị quyết
++ Không có kết quả làm tăng nguy cơ lệch bội; nêu hai lựa chọn: lấy lại NIPT hoặc chẩn đoán, để người bệnh tự quyết
 - Bắt buộc chọc ối hôm nay vì trên 40 tuổi, thủ thuật an toàn nên không cần bàn thêm về nguy cơ
 - Chuyển sang Triple test lúc 16 tuần để thay NIPT vì ít bị ảnh hưởng bởi cân nặng của mẹ
 = Không có kết quả có thể do làm sớm, béo phì hoặc do chính lệch bội. Ở 41 tuổi nguy cơ nền đã cao. Đề nghị chọc ối là hợp lý nhưng 12 tuần 5 ngày chưa đến thời điểm chọc ối và không được ép buộc. Triple test kém nhạy hơn nhiều.

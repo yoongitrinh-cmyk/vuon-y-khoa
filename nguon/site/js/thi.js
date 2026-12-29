@@ -10,7 +10,7 @@ function examIds(m, w) {
   if (w <= soDe(m)) { const a = QS.filter(q => q.u === 'E' + w && M(q.l) === m).map(q => q.id); if (a.length) return shuffle(a); }
   /* đề ghép: lấy từ câu có sẵn, ưu tiên câu từng sai rồi tới câu chưa gặp */
   const r = rng(w * 7919 + 13 + (m === 'noi' ? 0 : m.length * 977 + m.charCodeAt(0))), by = {}, bad = new Set(Store.wrong()), used = new Set(), out = [];
-  QS.forEach(q => { if (m === 'mix' || M(q.l) === m) if (!(M(q.l) === 'san' && q.b === 5)) (by[q.l] ||= []).push(q); });
+  QS.forEach(q => { if (m === 'mix' || M(q.l) === m) (by[q.l] ||= []).push(q); });
   const take = (l, wantTh) => { const c = by[l]?.filter(q => !used.has(q.id) && (!wantTh || q.th)).map(q => [q, (bad.has(q.id) ? 3 : 0) + (Store.s.T[q.id] ? 0 : 1.2) + r() * 2 - (!wantTh && q.th ? 2 : 0)]).sort((a, b) => b[1] - a[1])[0]; if (c) { used.add(c[0].id); out.push(c[0].id); } };
   const part = (ms, n, th) => { const start = out.length, all = shuffle(ms, r), T = new Set(all.filter(l => by[l]?.some(q => q.th)).slice(0, th)); let i = 0; for (; out.length - start < n && i < all.length; i++) take(all[i], T.has(all[i])); for (const l of shuffle(all, r)) { if (out.length - start >= n) break; take(l, false); } };
   if (m === 'mix') OPEN.forEach((x, i) => part(lesOf(x.id).map(l => l.id), Math.floor(SOCAU / OPEN.length) + (i < SOCAU % OPEN.length ? 1 : 0), Math.round(x.th / OPEN.length)));

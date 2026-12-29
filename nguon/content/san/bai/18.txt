@@ -79,41 +79,62 @@ Tụt huyết áp sau tê vùng
 %% ask
 Vì sao phải thở oxy 100% trước khởi mê? :: Dung tích cặn chức năng giảm và tiêu thụ oxy cao nên tụt SpO2 rất nhanh khi ngưng thở.
 %% quiz
-#4
-Chị H., 32 tuổi, thai 35 tuần, HELLP: tiểu cầu 42.000/mm³, HA 165/110 đang truyền nicardipin, MgSO4. Có chỉ định mổ lấy thai trong hôm nay. Mallampati II, ăn cháo 7 giờ trước.
-? Phương pháp vô cảm phù hợp nhất?
+#4 CT
+Thai phụ 32 tuổi, thai 35 tuần, có chỉ định mổ lấy thai hôm nay vì hội chứng HELLP.
+Bệnh sử: Nhức đầu, đau thượng vị. Ăn cháo 7 giờ trước.
+Tiền sử: Không dị ứng thuốc.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 165/110 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời), đang truyền nicardipin và MgSO4. Mallampati II.
+Xét nghiệm cận lâm sàng:
+Tiểu cầu 42.000/mm3; AST 240 U/L.
+? Phương pháp vô cảm phù hợp nhất là gì?
 + Mê nội khí quản, kiểm soát HA lúc đặt ống, phòng hít sặc, chuẩn bị tiểu cầu
 - Tê tủy sống kim nhỏ để tránh đặt nội khí quản, truyền tiểu cầu sau mổ
 - Tê ngoài màng cứng bơm chậm từng liều nhỏ để huyết áp không tụt đột ngột
 - Tê thần kinh thẹn kèm ketamin liều thấp, tránh cả gây mê và tê trục thần kinh
 = Tiểu cầu 42.000 làm tăng nguy cơ tụ máu ngoài màng cứng nên chống chỉ định tê vùng. Khi đặt ống phải chống tăng HA phản xạ để tránh xuất huyết não. MgSO4 làm tăng tác dụng giãn cơ. Tê thẹn không đủ cho mổ.
-#3
-Chị K., mổ chương trình vì hai lần mổ cũ, tê tủy sống được 3 phút. Buồn nôn, choáng váng, HA 78/45 (trước 118/72), mạch 118, thở bình thường. Tim thai 100.
-? Xử trí đầu tiên?
+#3 CT
+Sản phụ 33 tuổi, đang chờ mổ lấy thai chương trình, choáng váng 3 phút sau tê tủy sống.
+Bệnh sử: Buồn nôn, choáng váng.
+Tiền sử: Hai lần mổ cũ. Huyết áp trước đó 118/72 mmHg.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 78/45 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Mức tê T5, cử động tay bình thường. Tim thai 100 lần/phút.
+? Xử trí đầu tiên phù hợp nhất là gì?
 - Naloxon TM, kích thích hô hấp, nằm đầu cao 45°
 + Nghiêng trái, oxy, truyền dịch, phenylephrin TM
 - Truyền 2 đơn vị máu, tìm nguồn chảy máu trong
 - Đặt nội khí quản ngay, thở máy, ngưng cuộc mổ
 = Tụt HA do phong bế giao cảm kết hợp chèn tĩnh mạch chủ; chưa mất máu. Tim thai chậm do giảm tưới máu sẽ hồi phục khi HA lên. Mạch nhanh nên chọn phenylephrin. Hô hấp bình thường nên chưa phải phong bế toàn bộ.
-#4
-Sau bơm 10 mL bupivacain qua catheter ngoài màng cứng, chị P. ù tai, vị kim loại, co giật, rồi nhịp rộng, HA 60/30.
-? Xử trí đặc hiệu?
+#4 TH
+Sản phụ 28 tuổi, đang chuyển dạ, co giật sau khi bơm thuốc tê.
+Bệnh sử: Sau bơm 10 mL bupivacain qua catheter ngoài màng cứng thì ù tai, vị kim loại, co giật.
+Tiền sử: Không động kinh, huyết áp suốt thai kỳ bình thường.
+Khám: Mất ý thức, mạch 44 lần/phút, huyết áp 60/30 mmHg, nhiệt độ 36,7 độ C, nhịp thở 8 lần/phút, SpO2 88% (khí trời). Monitor: nhịp rộng.
+? Xử trí đặc hiệu phù hợp nhất là gì?
 + Ngưng thuốc, hồi sức, nhũ tương lipid 20% TM
 - Adrenalin liều cao lặp lại và lidocain chống loạn nhịp
 - Glucose 30%
 - MgSO4 vì sản giật
 = Ù tai, vị kim loại rồi co giật và loạn nhịp ngay sau tiêm là ngộ độc thuốc tê do tiêm vào mạch. Nhũ tương lipid gắn thuốc tê là thuốc đặc hiệu. Lidocain làm nặng thêm. Adrenalin nếu cần thì dùng liều nhỏ.
-#5
-Chị T., thai 38 tuần, BMI 43, cổ ngắn, Mallampati IV, tiền sử đặt nội khí quản khó. Đang chuyển dạ, mở 4 cm, mẹ và thai ổn, chưa cần mổ.
-? Kế hoạch tốt nhất?
+#5 AT
+Sản phụ 30 tuổi, thai 38 tuần, vào viện vì chuyển dạ.
+Bệnh sử: Đau bụng từng cơn 4 giờ. Mẹ và thai ổn, chưa cần mổ.
+Tiền sử: Từng đặt nội khí quản khó khi mổ ruột thừa.
+Khám: Tỉnh, tiếp xúc tốt, mạch 90 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). BMI 43 kg/m2, cổ ngắn, Mallampati IV. Cổ tử cung mở 4 cm.
+Xét nghiệm cận lâm sàng:
+CTG nhóm I.
+? Kế hoạch phù hợp nhất là gì?
 - Không can thiệp vì mẹ và thai ổn, nếu cần mổ thì gây mê nội khí quản nhanh
 - Mổ lấy thai chủ động ngay dưới gây mê khi còn đủ nhân lực trong giờ hành chính
 - Meperidin tiêm bắp giảm đau, giữ nhịn ăn, đặt catheter khi có chỉ định mổ
 + Hội chẩn gây mê sớm, đặt catheter ngoài màng cứng ngay, chuẩn bị dụng cụ đường thở khó
 = Đường thở khó nên phải tránh gây mê tối khẩn. Catheter hoạt động tốt cho phép bơm thêm thuốc khi cần mổ. Mổ khi chưa có chỉ định tăng biến chứng ở người béo phì. Cần dụng cụ đường thở khó tại chỗ.
-#3
-Chị M., 26 tuổi, con so, thai 39 tuần, chuyển dạ hoạt động, mở 5 cm, 4 cơn/10 phút. Đau quặn bụng dưới và lưng theo cơn co, chưa mót rặn. Chị từ chối gây tê và chọn TENS.
-? Lúc này nên đặt điện cực ở mức nào?
+#3 CS
+Sản phụ 26 tuổi, con so, thai 39 tuần, đang chuyển dạ, muốn giảm đau không dùng thuốc.
+Bệnh sử: Đau quặn bụng dưới và lưng theo cơn co, chưa mót rặn. Từ chối gây tê và chọn TENS.
+Tiền sử: Không máy tạo nhịp, không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Cổ tử cung mở 5 cm, 4 cơn/10 phút.
+Xét nghiệm cận lâm sàng:
+CTG nhóm I.
+? Mức đặt điện cực phù hợp nhất lúc này là ở đâu?
 - L4–S1
 - C5–C7
 - S2–S4

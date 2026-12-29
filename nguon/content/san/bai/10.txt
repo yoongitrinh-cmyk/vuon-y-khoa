@@ -79,49 +79,82 @@ Thai phụ TSH thấp
 Vì sao iod phóng xạ nguy hiểm từ tuần 10? :: Tuyến giáp thai bắt đầu bắt iod nên bị phá hủy.
 Dấu hiệu nào trên siêu âm gợi ý cường giáp thai? :: Tim thai nhanh dai dẳng, bướu giáp thai, FGR, dính khớp sọ sớm.
 %% quiz
-#4
-Chị H., 23 tuổi, thai 9 tuần, nôn 8 lần/ngày, sụt 3 kg. Mạch 102, HA 110/70, không run, không bướu, mắt bình thường. Chưa từng bệnh giáp. TSH 0,05 mU/L, FT4 tăng 1,3 lần ngưỡng trên. TRAb âm. Siêu âm: song thai, hai tim thai. Ceton niệu 2+.
-? Xử trí phù hợp nhất?
+#4 PH
+Thai phụ 23 tuổi, thai 9 tuần, nhập viện vì nôn nhiều.
+Bệnh sử: Nôn 8 lần/ngày, sụt 3 kg.
+Tiền sử: Chưa từng bệnh giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 102 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Môi khô, không run, không bướu, mắt bình thường.
+Xét nghiệm cận lâm sàng:
+TSH 0,05 mU/L; FT4 tăng 1,3 lần ngưỡng trên; TRAb âm tính.
+Ceton niệu 2+.
+Siêu âm: song thai, hai tim thai.
+? Xử trí phù hợp nhất là gì?
 - Chấm dứt thai kỳ rồi điều trị iod phóng xạ vì TSH ức chế hoàn toàn
 - Hội chẩn ngoại khoa cắt gần trọn tuyến giáp trong tam cá nguyệt 2
 - PTU 300 mg/ngày kèm propranolol, thử lại TSH sau 4 tuần rồi giảm liều
 + Bù dịch, điện giải, vitamin B1, chống nôn; thử lại chức năng giáp sau vài tuần
 = hCG cao do song thai và nghén nặng, không bướu, không lồi mắt, TRAb âm: cường giáp thoáng qua. Bệnh tự hết khi hCG giảm, thường trước 20 tuần. Thuốc kháng giáp không có lợi mà gây hại thai. Vitamin B1 trước đường để ngừa Wernicke.
-#3
-Chị T., 28 tuổi, Basedow đang dùng methimazol 10 mg/ngày, bình giáp. Hôm nay trễ kinh 5 ngày, que thử dương tính.
-? Việc cần làm trước tiên?
+#3 TH
+Phụ nữ 28 tuổi, đến khám vì trễ kinh 5 ngày, que thử thai dương tính.
+Bệnh sử: Không hồi hộp, không sụt cân.
+Tiền sử: Basedow đang dùng methimazol 10 mg/ngày, bình giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Bướu giáp nhỏ, không run tay.
+Xét nghiệm cận lâm sàng:
+TSH và FT4 cách 3 tuần bình thường.
+? Việc cần làm trước tiên phù hợp nhất là gì?
 - Ngưng mọi thuốc kháng giáp, thử lại TSH sau 3 tháng
 - Giữ methimazol 10 mg vì đang bình giáp, đổi sang PTU từ quý 2
 - Đổi sang Lugol trong quý 1 vì không gây dị tật, sau đó methimazol
 + Khám nội tiết ngay, đổi sang PTU hoặc cân nhắc ngưng nếu bệnh nhẹ
 = Methimazol gây dị tật nặng trong 6–10 tuần đầu, nên đổi ngay sang PTU. Ngưng thuốc chỉ hợp khi bệnh nhẹ, và phải kiểm tra chức năng giáp mỗi tuần trong 3 tháng đầu. Lugol gây suy giáp thai.
-#4
-Chị K., 30 tuổi, thai 34 tuần, bướu giáp lớn, mắt lồi, không khám thai đều. Vào viện vì vỡ ối và sốt 39,8°C. Mạch 158 loạn nhịp, HA 150/60, run, la hét, nôn, tiêu chảy, da vàng nhẹ. Bạch cầu 19.000. TSH < 0,01. Tim thai 185.
-? Phối hợp thuốc đầu tiên đúng trình tự?
+#4 TH
+Thai phụ 30 tuổi, thai 34 tuần, nhập khoa Cấp cứu vì vỡ ối và sốt.
+Bệnh sử: Sốt, nôn, tiêu chảy 1 ngày, la hét từ chiều.
+Tiền sử: Bướu giáp lớn, không khám thai đều.
+Khám: Kích động, run, mạch 158 lần/phút, huyết áp 150/60 mmHg, nhiệt độ 39,8 độ C, nhịp thở 30 lần/phút, SpO2 95% (khí trời), mạch loạn nhịp. Mắt lồi, da vàng nhẹ. Tim thai 185 lần/phút.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 19.000/mm3; TSH < 0,01 mU/L.
+? Phối hợp thuốc đầu tiên, đúng trình tự phù hợp nhất là gì?
 + PTU 1 g, 1 giờ sau mới cho iod, kèm dexamethason, propranolol, kháng sinh
 - Mổ lấy thai cấp cứu vì tim thai 185, sau mổ mới dùng thuốc kháng giáp
 - Propranolol, aspirin hạ sốt, kháng sinh; PTU khi có kết quả FT4
 - Iod trước để chặn phóng thích hormon, 1 giờ sau PTU, kèm propranolol
 = Sốt cao, loạn nhịp, rối loạn tri giác, tiêu hóa và vàng da trên nền Basedow, yếu tố khởi phát là nhiễm trùng: bão giáp. PTU chặn tổng hợp và chuyển T4 thành T3; iod phải sau đó. Tim thai nhanh thường cải thiện khi mẹ ổn. Mổ khi mẹ chưa kiểm soát có tỷ lệ tử vong cao.
-#5
-Chị V., 33 tuổi, Basedow đã uống iod phóng xạ 2 năm trước, nay suy giáp, uống levothyroxin, TSH 1,8. Thai 21 tuần. TRAb cao gấp 5 lần ngưỡng. Tim thai cơ bản 178, siêu âm thấy khối trước cổ thai đối xứng, EFW BPV 7.
-? Diễn giải và hướng xử trí đúng nhất?
+#5 CD
+Thai phụ 33 tuổi, thai 21 tuần, đến khám vì siêu âm thấy bất thường ở cổ thai.
+Bệnh sử: Thai máy nhiều. Mẹ không hồi hộp.
+Tiền sử: Basedow đã uống iod phóng xạ 2 năm trước, nay suy giáp, uống levothyroxin.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tuyến giáp không sờ thấy. Tim thai cơ bản 178 lần/phút.
+Xét nghiệm cận lâm sàng:
+TSH 1,8 mU/L; TRAb cao gấp 5 lần ngưỡng.
+Siêu âm: khối trước cổ thai đối xứng, ước cân bách phân vị 7.
+? Diễn giải và hướng xử trí phù hợp nhất là gì?
 + Nghi cường giáp thai do TRAb qua nhau; hội chẩn, cân nhắc kháng giáp cho mẹ để trị thai
 - Mẹ đang bình giáp nên thai không thể cường giáp; siêu âm tăng trưởng thường quy
 - Suy thai cấp do nhịp nhanh; tiêm corticoid và mổ lấy thai trong ngày
 - Thai suy giáp gây bướu; tăng levothyroxin cho mẹ, thử lại TSH sau 4 tuần
 = Đã phá tuyến giáp mẹ nhưng TRAb vẫn tồn tại và qua nhau, kích thích tuyến giáp thai. Nhịp nhanh, bướu và FGR phù hợp. Thuốc kháng giáp qua nhau trị thai, mẹ được giữ levothyroxin. 21 tuần chưa sống được, mổ không hợp lý.
-#5
-Sau sinh 8 tuần, chị L. (Basedow, đã giảm hết thuốc từ quý 3) hồi hộp, run tay, sụt 4 kg, mạch 116. Bé khỏe, bú mẹ hoàn toàn. TSH < 0,01, FT4 tăng gấp đôi, TRAb dương cao, bướu có âm thổi.
-? Quyết định hợp lý nhất?
+#5 CD
+Phụ nữ 30 tuổi, đến khám vì hồi hộp, run tay, 8 tuần sau sinh.
+Bệnh sử: Sụt 4 kg. Trẻ khỏe, bú mẹ hoàn toàn.
+Tiền sử: Basedow, đã giảm hết thuốc từ quý 3 của thai kỳ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 116 lần/phút, huyết áp 126/66 mmHg, nhiệt độ 37 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Bướu giáp lan tỏa có âm thổi, run tay.
+Xét nghiệm cận lâm sàng:
+TSH < 0,01 mU/L; FT4 tăng gấp đôi; TRAb dương cao.
+? Quyết định phù hợp nhất là gì?
 - Viêm giáp sau sinh, chẹn beta và chờ tự hết trong vài tuần
 - Basedow tái phát, ngưng cho bú và điều trị iod phóng xạ
 + Basedow bùng phát sau sinh, dùng lại kháng giáp, vẫn cho bú
 - Lo âu hậu sản, chẹn beta và tái khám tuyến giáp sau 6 tháng
 = Miễn dịch phục hồi sau sinh làm Basedow bùng phát. TRAb dương và bướu có âm thổi loại trừ viêm giáp sau sinh (TRAb âm, bắt iod thấp). PTU hoặc MMI liều thường dùng tương thích với bú mẹ. Iod phóng xạ phải ngưng bú và cách ly bé.
-#3
-Chị N., 27 tuổi, thai 24 tuần, khỏe, mạch 84. Xét nghiệm sức khỏe tổng quát: T4 toàn phần 175 nmol/L (bình thường 65–150), TSH 1,9 mU/L, FT4 bình thường.
-? Diễn giải đúng?
+#3 CL
+Thai phụ 27 tuổi, thai 24 tuần, đến khám vì phiếu khám sức khỏe ghi "hormone giáp tăng".
+Bệnh sử: Khỏe, không hồi hộp, không sụt cân.
+Tiền sử: Không bệnh giáp.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tuyến giáp không to, không run tay.
+Xét nghiệm cận lâm sàng:
+T4 toàn phần 175 nmol/L (bình thường 65–150); TSH 1,9 mU/L; FT4 bình thường.
+? Diễn giải phù hợp nhất là gì?
 + Thay đổi sinh lý do TBG tăng, không cần điều trị
 - Basedow giai đoạn sớm, PTU liều thấp 100 mg/ngày
 - Cường giáp dưới lâm sàng, thử lại TRAb sau 4 tuần

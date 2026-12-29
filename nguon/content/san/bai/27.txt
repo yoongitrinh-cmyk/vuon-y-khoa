@@ -74,44 +74,60 @@ Một ca tư vấn tránh thai
 Đọc 6 chữ G. :: Gặp gỡ, Gợi hỏi, Giới thiệu, Giúp đỡ, Giải thích, Gặp lại.
 Vì sao không nên quyết định triệt sản ngay sau sinh hoặc sảy thai? :: Đang sang chấn tâm lý, dễ hối tiếc, biện pháp khó hồi phục.
 %% quiz
-#3
-Chị A., 23 tuổi, sinh con đầu 2 tháng, cho bú hoàn toàn. Vào phòng, chị ngồi im, nhìn xuống và nói nhỏ: "Mẹ chồng bảo em phải đặt vòng".
-? Câu nói mở đầu tốt nhất?
+#3 GT 93
+Phụ nữ 23 tuổi, sinh con đầu 2 tháng trước, đến phòng tư vấn tránh thai.
+Bệnh sử: Vào phòng, ngồi im, nhìn xuống và nói nhỏ: "Mẹ chồng bảo em phải đặt vòng".
+Tiền sử: Đang cho bú hoàn toàn. Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 21 kg/m2.
+? Câu nói mở đầu phù hợp nhất là gì?
 + "Cảm ơn em đã chia sẻ. Còn bản thân em mong muốn thế nào về tránh thai?"
 - "Em có hút thuốc không? Có bệnh gan không? Kinh cuối của em ngày nào?"
 - "Mẹ chồng lo cho em thôi, em nên nghe lời để gia đình vui vẻ"
 - "Vòng là tốt nhất cho người mới sinh đấy, em nằm lên bàn chị khám luôn nhé"
 = Câu hỏi mở giúp khách hàng nói nhu cầu của chính mình. Câu hỏi đóng sàng lọc để sau. Chuyện bị áp lực gợi ý cần không gian riêng và tôn trọng quyền tự quyết.
-#4
-Chị C., 27 tuổi, đặt que cấy cách 4 tháng, muốn tháo gấp. Ra máu rỉ rả 9 ngày/tháng, Hb 12,6, thử thai âm. Chị nói "không ai nói với em là sẽ bị thế này".
-? Bước nào ở lần tư vấn trước bị thiếu và giờ nên làm gì?
+#4 GT 93
+Phụ nữ 27 tuổi, đến khám vì muốn tháo que cấy gấp, nói "không ai nói với em là sẽ bị thế này".
+Bệnh sử: Ra máu rỉ rả 9 ngày/tháng.
+Tiền sử: Đặt que cấy cách 4 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Niêm hồng, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Hb 12,6 g/dL; thử thai âm tính.
+? Bước bị thiếu ở lần tư vấn trước và việc nên làm bây giờ phù hợp nhất là gì?
 - Thiếu bước Gợi hỏi; nay khai thác lại tiền căn và thuyết phục giữ que đủ 3 năm
 - Thiếu bước Gặp lại; nay tháo que ngay và đổi sang triệt sản cho dứt điểm
-- Thiếu bước Gặp gỡ; nay chào hỏi thân mật hơn, trấn an và cho chị về theo dõi
-+ Thiếu bước Giải thích; nay giải thích, đánh giá, điều trị ra máu, tháo nếu chị vẫn muốn
+- Thiếu bước Gặp gỡ; nay chào hỏi thân mật hơn, trấn an và cho về theo dõi
++ Thiếu bước Giải thích; nay giải thích, đánh giá, điều trị ra máu, tháo nếu người bệnh vẫn muốn
 = Không được báo trước rối loạn kinh là nguyên nhân bỏ dùng hàng đầu. Đã loại thai và thiếu máu. Quyền tháo là của khách hàng, không được ép giữ.
-#4
-Anh D., 40 tuổi, có 2 con, vợ bị suy tim độ III. Anh sợ triệt sản vì "nghe nói sẽ yếu sinh lý, không làm nặng được". Anh khỏe, sinh hoạt tình dục bình thường.
-? Cách trả lời thuyết phục nhất?
-- "Thời nay ai còn tin chuyện đó nữa anh", rồi đưa tờ rơi cho anh tự đọc ở nhà
+#4 GT 93
+Bệnh nhân nam, 40 tuổi, đến phòng tư vấn, sợ triệt sản vì "nghe nói sẽ yếu sinh lý, không làm nặng được".
+Bệnh sử: Sinh hoạt tình dục bình thường. Vợ bị suy tim độ III.
+Tiền sử: Có 2 con, khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Tinh hoàn hai bên bình thường.
+? Cách trả lời phù hợp nhất là gì?
+- "Thời nay ai còn tin chuyện đó nữa anh", rồi đưa tờ rơi cho đọc ở nhà
 - Giải thích testosterone có giảm chút ít nhưng không đáng kể, vài tháng sẽ quen
-- Đồng ý với lo lắng của anh, đề nghị để vợ triệt sản vì ai làm cũng như nhau
-+ Hỏi anh nghe từ đâu; dùng hình vẽ giải thích chỉ chặn tinh trùng, testosterone không đổi
+- Đồng ý với lo lắng đó, đề nghị để vợ triệt sản vì ai làm cũng như nhau
++ Hỏi nghe từ đâu; dùng hình vẽ giải thích chỉ chặn tinh trùng, testosterone không đổi
 = Tìm nguồn gốc tin đồn, dùng ngôn ngữ và tranh dễ hiểu, người thật việc thật. Triệt sản nam nhẹ hơn phẫu thuật cho người vợ suy tim nặng.
-#5
-Một phòng khám: lượt khám 6 phút, tờ rơi 14 trang toàn thuật ngữ, nhân viên có chỉ tiêu "80% chọn vòng", cửa mở. Kết quả: 60% chọn vòng nhưng 35% tháo trong 6 tháng.
-? Thay đổi nào tác động nhiều nhất vào gốc vấn đề?
+#5 AT
+Một phòng khám kế hoạch hóa gia đình họp tìm cách giảm số người tháo vòng sớm.
+Bệnh sử: Mỗi lượt khám 6 phút, cửa mở. Tờ rơi 14 trang toàn thuật ngữ. Nhân viên có chỉ tiêu "80% chọn vòng".
+Bảng số liệu: 60% khách chọn vòng nhưng 35% tháo trong 6 tháng, đa số nói "không biết sẽ ra máu như vậy".
+? Thay đổi phù hợp nhất, tác động nhiều nhất vào gốc vấn đề là gì?
 - In tờ rơi màu đẹp hơn, thêm hình ảnh và danh sách tác dụng phụ đầy đủ hơn
 - Tăng chỉ tiêu lên 90% kèm thưởng, gọi điện nhắc khách không tháo vòng sớm
 + Bỏ chỉ tiêu, có phòng kín, đi đủ 6 bước, đưa 2–3 lựa chọn, cho khách nhắc lại
 - Giảm còn 4 phút mỗi lượt để khám được nhiều người, hẹn tái khám thường xuyên
 = Chỉ tiêu biến tư vấn thành ép buộc; thiếu riêng tư và thông tin quá tải làm khách hàng chọn không phù hợp nên bỏ sớm. Đo lường nên dùng tỷ lệ tiếp tục và mức hài lòng.
-#5
-Chị E., 25 tuổi, vừa mất con lúc sinh hôm qua, vừa khóc vừa nói "triệt sản luôn cho em, em không muốn đau nữa". Đã có 1 con khỏe 4 tuổi. Mẹ chị ký giấy đồng ý sẵn.
-? Quyết định đúng nhất?
-- Từ chối vì chị mới có 1 con, giải thích phải sinh thêm mới đủ điều kiện
+#5 GT
+Sản phụ 25 tuổi, vừa mất con lúc sinh hôm qua, vừa khóc vừa nói "triệt sản luôn cho em, em không muốn đau nữa".
+Bệnh sử: Ngủ kém, ăn ít. Mẹ ruột ký giấy đồng ý sẵn.
+Tiền sử: Đã có 1 con khỏe 4 tuổi.
+Khám: Tỉnh, khóc nhiều, mạch 88 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Tử cung co hồi tốt, sản dịch vừa.
+? Quyết định phù hợp nhất là gì?
+- Từ chối vì mới có 1 con, giải thích phải sinh thêm mới đủ điều kiện
 - Triệt sản hôm nay vì trong 7 ngày đầu sau sinh là lúc thuận lợi nhất về kỹ thuật
-- Triệt sản hôm nay vì chị đã yêu cầu rõ ràng và mẹ chị đã ký giấy đồng ý
+- Triệt sản hôm nay vì sản phụ đã yêu cầu rõ ràng và mẹ ruột đã ký giấy đồng ý
 + Chia sẻ, chưa triệt sản, đưa biện pháp hiệu quả cao hồi phục được, hẹn tư vấn lại
 = Không đồng tình ngay với quyết định thiếu cân nhắc, nhất là triệt sản trong sang chấn tâm lý. 7 ngày là thời điểm kỹ thuật, không phải lý do. Người khác không được quyết thay. Que cấy hoặc vòng cho chị thời gian.
 %% note

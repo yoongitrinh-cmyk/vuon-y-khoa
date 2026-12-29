@@ -1,59 +1,109 @@
-#3t
-? Phụ nữ mãn kinh 8 năm, BMI 36, buồng trứng đã ngừng hoạt động nhưng vẫn bị tăng sinh nội mạc. Estrogen đến từ đâu?
+#3c CS
+Phụ nữ 60 tuổi, đến nhận kết quả sinh thiết, thắc mắc vì sao buồng trứng đã ngừng hoạt động mà nội mạc vẫn dày.
+Bệnh sử: Ra máu hồng 1 tuần.
+Tiền sử: Mãn kinh 8 năm, không dùng nội tiết.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 134/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 97% (khí trời). BMI 36 kg/m2. Không khối phần phụ.
+Xét nghiệm cận lâm sàng:
+Siêu âm: nội mạc 12 mm, hai buồng trứng teo.
+Sinh thiết: tăng sinh nội mạc, không có tế bào không điển hình.
+? Nguồn estrogen phù hợp nhất là ở đâu?
 - Nang noãn còn sót ở buồng trứng
 + Mô mỡ chuyển androstenedion thành estron
 - Tuyến yên tiết FSH tác động trực tiếp lên nội mạc
 - Vỏ thượng thận tiết trực tiếp estradiol
 = Men aromatase trong mô mỡ đổi androgen thượng thận thành estron. Không có progesteron đối kháng nên nội mạc tăng sinh. Giảm cân là một phần của điều trị.
-#4t
-? Vì sao không cắt đốt nội mạc khi có tế bào không điển hình?
+#4c CT
+Phụ nữ 47 tuổi, đến khám, xin cắt đốt nội mạc qua soi buồng "để khỏi mổ lớn".
+Bệnh sử: Rong huyết 4 tháng.
+Tiền sử: Đủ con. Không bệnh nền nặng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). BMI 30 kg/m2.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: tăng sinh nội mạc có tế bào không điển hình.
+Siêu âm: nội mạc 16 mm.
+? Lý do phù hợp nhất để không cắt đốt nội mạc là gì?
 - Thủ thuật làm tế bào u lan vào ổ bụng
 - Nhiệt làm tăng estrogen tại chỗ
 + Sẹo che lấp ung thư còn sót và cản việc lấy mô theo dõi
 - Thủ thuật luôn gây thủng tử cung ở nhóm có tế bào bất thường
 = Khoảng 40% đã có ung thư kèm theo. Cắt đốt làm dính buồng tử cung, tuyến còn sót nằm dưới sẹo không ra máu báo động và không sinh thiết được.
-#4t
-? Với tăng sinh nội mạc không có tế bào không điển hình, vì sao dụng cụ tử cung levonorgestrel được chọn trước progestin uống?
+#4c TH
+Phụ nữ 41 tuổi, đến khám để chọn thuốc điều trị tăng sinh nội mạc, hay quên uống thuốc.
+Bệnh sử: Rong kinh 5 tháng. Chưa muốn có thai.
+Tiền sử: Không bệnh gan, chưa từng huyết khối.
+Khám: Tỉnh, tiếp xúc tốt, mạch 78 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 31 kg/m2. Tử cung bình thường, không dị dạng.
+Xét nghiệm cận lâm sàng:
+Sinh thiết: tăng sinh nội mạc, không có tế bào không điển hình.
+? Lý do phù hợp nhất để chọn dụng cụ tử cung levonorgestrel trước progestin uống là gì?
 - Levonorgestrel ức chế rụng trứng mạnh hơn mọi thuốc
 - Dụng cụ tử cung nạo sạch nội mạc khi đặt vào
 - Progestin uống bị chống chỉ định ở người béo phì
 + Nồng độ thuốc tại nội mạc cao, không phụ thuộc trí nhớ
 = Thuốc phóng thích trực tiếp vào nội mạc nên tỷ lệ mô trở về bình thường cao hơn, ít tác dụng toàn thân và không lo quên. Kèm lợi ích tránh thai, giảm máu kinh.
-#3c
-Chị M., 39 tuổi, PARA 2002, BMI 34, kinh 40–60 ngày/lần, mỗi lần 12 ngày. Hb 10,6 g/dL. Nội mạc 15 mm. Sinh thiết: tăng sinh nội mạc, không có tế bào không điển hình. Chị cần tránh thai vài năm, không bệnh tim mạch.
-? Điều trị nào phù hợp nhất?
+#3c TH
+Phụ nữ 39 tuổi, PARA 2002, đến khám vì kinh thưa và kéo dài.
+Bệnh sử: Kinh 40–60 ngày/lần, mỗi lần 12 ngày. Cần tránh thai vài năm.
+Tiền sử: Không bệnh tim mạch.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 122/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 34 kg/m2, niêm hơi nhạt.
+Xét nghiệm cận lâm sàng:
+Hb 10,6 g/dL.
+Siêu âm: nội mạc 15 mm.
+Sinh thiết: tăng sinh nội mạc, không có tế bào không điển hình.
+? Điều trị phù hợp nhất là gì?
 + Đặt dụng cụ tử cung levonorgestrel, sinh thiết lại sau 3–6 tháng
 - Cắt tử cung toàn phần và hai phần phụ vì nguy cơ ung thư quá cao
 - Đặt dụng cụ tử cung đồng, bổ sung sắt
 - Theo dõi, siêu âm lại sau 1 năm
 = Nguy cơ ung thư dưới 5% nên điều trị nội tiết. LNG-IUS vừa trị bệnh, vừa tránh thai và giảm máu kinh. Vòng đồng làm kinh nhiều hơn. Phải có sinh thiết kiểm tra lại.
-#4c
-Cô P., 46 tuổi, rong huyết 4 tháng. Sinh thiết bằng ống hút: "ít mô nội mạc lành tính". Uống progestin 3 tháng vẫn ra máu. Siêu âm bơm nước: khối 1,6 cm ở đáy buồng tử cung, có cuống mạch.
-? Bước tiếp theo hợp lý nhất?
+#4c CL
+Phụ nữ 46 tuổi, tái khám vì rong huyết 4 tháng.
+Bệnh sử: Uống progestin 3 tháng vẫn ra máu.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cổ tử cung trơn láng.
+Xét nghiệm cận lâm sàng:
+Sinh thiết bằng ống hút: "ít mô nội mạc lành tính".
+Siêu âm bơm nước: khối 1,6 cm ở đáy buồng tử cung, có cuống mạch.
+? Bước tiếp theo phù hợp nhất là gì?
 - Đổi loại progestin, uống thêm 3 tháng
 - Kết luận lành tính, bổ sung sắt
 + Soi buồng tử cung, cắt khối và làm mô học
 - Lặp lại sinh thiết mù bằng ống hút sau 3 tháng
 = Mẫu mù ít mô có thể bỏ sót tổn thương khu trú. Vẫn ra máu dù kết quả lành thì phải soi buồng nhìn trực tiếp, lấy trọn khối gửi giải phẫu bệnh.
-#3c
-Bà T., 57 tuổi, mãn kinh 6 năm, ung thư vú đã mổ, uống tamoxifen 3 năm. Ra máu hồng âm đạo 5 ngày. Âm đạo, cổ tử cung bình thường, Pap âm tính. Nội mạc 11 mm.
-? Việc cần làm?
+#3c CL
+Phụ nữ 57 tuổi, đến khám vì ra máu hồng âm đạo 5 ngày.
+Bệnh sử: Ra ít máu, không đau.
+Tiền sử: Mãn kinh 6 năm. Ung thư vú đã mổ, uống tamoxifen 3 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 126/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Âm đạo, cổ tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Pap âm tính.
+Siêu âm: nội mạc 11 mm.
+? Việc cần làm phù hợp nhất là gì?
 - Yên tâm vì Pap âm tính
 - Đặt estrogen âm đạo vì nghĩ teo niêm mạc
 - Uống progestin 6 tháng rồi siêu âm lại
 + Lấy mô nội mạc làm giải phẫu bệnh ngay
 = Tamoxifen kích thích nội mạc như estrogen. Ra máu sau mãn kinh với nội mạc > 4 mm phải có mô học để loại ung thư. Pap không đánh giá được nội mạc.
-#4c
-Chị V., 33 tuổi, chưa sinh, tăng sinh có tế bào không điển hình, muốn giữ tử cung. Đã dùng progestin liều cao và LNG-IUS, sinh thiết ở tháng 3, 6, 9 đều còn tế bào không điển hình. MRI không thấy xâm lấn cơ.
-? Tư vấn nào đúng ở thời điểm này?
+#4c PH
+Phụ nữ 33 tuổi, chưa sinh con, tái khám sau 9 tháng điều trị giữ tử cung.
+Bệnh sử: Hết rong kinh.
+Tiền sử: Tăng sinh nội mạc có tế bào không điển hình, đã dùng progestin liều cao và LNG-IUS.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 114/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 28 kg/m2.
+Xét nghiệm cận lâm sàng:
+Sinh thiết ở tháng 3, 6, 9: đều còn tế bào không điển hình.
+MRI: không thấy xâm lấn cơ.
+? Tư vấn phù hợp nhất ở thời điểm này là gì?
 - Cắt đốt nội mạc rồi làm thụ tinh ống nghiệm
 + Điều trị bảo tồn thất bại, nên bàn cắt tử cung
 - Ngưng thuốc, có thai tự nhiên càng sớm càng tốt
 - Tiếp tục progestin, sinh thiết lại sau 2 năm
 = Còn tổn thương sau 9 tháng thì khả năng khỏi rất thấp và nguy cơ ung thư tăng. Cần hội chẩn, bàn lại mong muốn sinh con, có thể giữ buồng trứng nếu phù hợp. Có thai khi mô chưa sạch là không an toàn.
-#4c
-Sáng nay phòng khám có bốn người ra máu tử cung bất thường, thử thai đều âm tính, không ai có rối loạn đông máu.
-? Ai CHƯA cần lấy mô nội mạc ngay?
+#4c CL
+Sáng nay phòng khám có bốn phụ nữ ra máu tử cung bất thường, bác sĩ xếp ai cần lấy mô nội mạc ngay.
+Bệnh sử: Cả bốn không đau bụng, không choáng. Tuổi và diễn tiến của từng người ghi trong các lựa chọn dưới đây.
+Tiền sử: Không ai có rối loạn đông máu.
+Khám: Cả bốn có sinh hiệu ổn định, cổ tử cung nhìn bình thường.
+Xét nghiệm cận lâm sàng:
+Thử thai đều âm tính.
+? Người nào chưa cần lấy mô nội mạc ngay là phù hợp nhất?
 - 48 tuổi, rong huyết 2 tháng, BMI 23
 - 35 tuổi, BMI 38, đa nang, đã uống thuốc 6 tháng không đỡ
 - 61 tuổi, mãn kinh 10 năm, ra máu hồng một lần

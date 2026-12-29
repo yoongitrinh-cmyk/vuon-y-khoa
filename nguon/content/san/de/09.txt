@@ -1,59 +1,99 @@
-#4t
-? Vì sao 24–48 giờ đầu sau sinh là lúc người hẹp van hai lá dễ phù phổi?
+#4c CS
+Sản phụ 28 tuổi, hẹp van hai lá, vừa sinh thường 2 giờ, người nhà xin chuyển về phòng thường.
+Bệnh sử: Không khó thở, sổ thai thuận lợi. Bác sĩ muốn theo dõi ở phòng hồi sức thêm 48 giờ.
+Tiền sử: Hẹp hai lá vừa hậu thấp, đang uống chẹn beta.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Phổi trong, tử cung co hồi tốt, mất máu 250 mL.
+? Lý do phù hợp nhất để theo dõi sát trong 24–48 giờ đầu là gì?
 - Kháng lực mạch phổi giảm đột ngột ngay sau khi sổ nhau
 + Máu từ tử cung dồn về tim, tiền tải tăng nhanh
 - Mất máu khi sinh làm nhịp tim chậm lại
 - Áp lực keo tăng nhanh ngay sau sinh
 = Tử cung co hồi và hết chèn tĩnh mạch chủ dưới nên máu dồn về tim. Van hai lá hẹp không cho máu xuống thất trái kịp, áp lực nhĩ trái và mao mạch phổi tăng, gây phù phổi.
-#3t
-? Dấu hiệu nào ở thai phụ 30 tuần KHÔNG thể coi là thay đổi sinh lý?
+#3c BS
+Thai phụ 24 tuổi, thai 30 tuần, đến khám vì hồi hộp, sinh viên đi buồng ghi lại nhiều dấu hiệu tim mạch.
+Bệnh sử: Hơi mệt khi leo hai tầng lầu, không ngất.
+Tiền sử: Sống ở vùng nông thôn, chưa từng siêu âm tim.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 98% (khí trời). Thổi tâm thu 2/6 bờ trái xương ức, tiếng rung tâm trương ở mỏm tim, phù nhẹ mắt cá cuối ngày.
+? Dấu hiệu nào không thể coi là thay đổi sinh lý là phù hợp nhất?
 - Nhịp tim lúc nghỉ 92 lần/phút
 - Thổi tâm thu 2/6 ở bờ trái xương ức
 + Tiếng rung tâm trương ở mỏm tim
 - Phù nhẹ mắt cá chân cuối ngày
 = Thổi tâm trương luôn là bệnh lý, ở đây gợi ý hẹp hai lá: cần ECG và siêu âm tim. Ba dấu còn lại hay gặp do tăng cung lượng tim và chèn tĩnh mạch chủ.
-#3t
-? Nhóm thuốc tim mạch nào có thể tiếp tục trong thai kỳ khi có chỉ định?
+#3c TH
+Thai phụ 34 tuổi, thai 7 tuần, đến khám để rà lại thuốc tim đang uống.
+Bệnh sử: Không khó thở, tim đều. Đang uống bốn nhóm thuốc: chẹn beta, ức chế men chuyển, ức chế SGLT2, kháng aldosteron.
+Tiền sử: Bệnh cơ tim giãn được phát hiện 3 năm trước, còn chỉ định điều trị lâu dài.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phổi trong, không phù.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 48%.
+Siêu âm: một thai sống 7 tuần.
+? Nhóm thuốc nào có thể tiếp tục là phù hợp nhất?
 - Ức chế men chuyển
 - Ức chế SGLT2
 - Kháng aldosteron
 + Chẹn beta
 = Ức chế men chuyển gây suy thận và thiểu ối cho thai; SGLT2 và kháng aldosteron cũng không dùng. Chẹn beta dùng được khi cần kiểm soát nhịp, có theo dõi tăng trưởng thai.
-#3c
-Chị E., 25 tuổi, thai 12 tuần, thông liên nhĩ lỗ nhỏ chưa sửa, phát hiện tình cờ. Áp lực động mạch phổi bình thường, EF 66%, NYHA I, SpO2 99%.
-? Phân nhóm mWHO và theo dõi nào đúng?
+#3c TL
+Thai phụ 25 tuổi, thai 12 tuần, đến khám vì tình cờ phát hiện bệnh tim.
+Bệnh sử: Không khó thở khi gắng sức (NYHA I).
+Tiền sử: Không bệnh nền khác.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Thổi tâm thu 2/6 ở liên sườn 2 trái.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: thông liên nhĩ lỗ nhỏ chưa sửa, áp lực động mạch phổi bình thường, EF 66%.
+? Phân nhóm mWHO và cách theo dõi phù hợp nhất là gì?
 - Nhóm I, khám tim 1–2 lần trong cả thai kỳ
 + Nhóm II, khám tim khoảng mỗi 3 tháng
 - Nhóm III, khám ở trung tâm mỗi tháng
 - Nhóm IV, tư vấn chấm dứt thai kỳ
 = Thông liên nhĩ chưa sửa thuộc nhóm II (nguy cơ 5,7–10,5%), khám khoảng mỗi 3 tháng. Đã sửa tốt mới thuộc nhóm I. Tăng áp phổi mới đẩy lên nhóm IV.
-#4c
-Chị Q., 24 tuổi, thai 7 tuần, khó thở NYHA III. Siêu âm: còn ống động mạch lớn, áp lực động mạch phổi tâm thu 98 mmHg, dòng thông phải – trái. SpO2 ở tay 93%, ở chân 84%.
-? Tư vấn nào phù hợp nhất?
+#4c TL
+Thai phụ 24 tuổi, thai 7 tuần, đến khám vì khó thở.
+Bệnh sử: Khó thở khi làm việc nhẹ (NYHA III).
+Tiền sử: Được dặn có bệnh tim bẩm sinh nhưng bỏ khám.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,6 độ C, nhịp thở 22 lần/phút, SpO2 93% (khí trời) đo ở tay, SpO2 ở chân 84%. T2 mạnh.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: còn ống động mạch lớn, áp lực động mạch phổi tâm thu 98 mmHg, dòng thông phải – trái.
+? Tư vấn phù hợp nhất là gì?
 - Theo dõi mỗi 3 tháng, sinh thường đủ tháng
 - Đóng ống động mạch ngay bằng dụng cụ rồi giữ thai tiếp
 - Dùng ức chế men chuyển để giảm hậu tải
 + Nguy cơ tử vong rất cao, nên chấm dứt thai kỳ sớm
 = SpO2 chân thấp hơn tay và shunt đảo chiều là hội chứng Eisenmenger, mWHO IV (40–100% biến cố). Khi shunt đã đảo thì không đóng ống được nữa. Chấm dứt sớm ở trung tâm có tim mạch, gây mê.
-#3c
-Chị H., 28 tuổi, hẹp hai lá nhẹ, thai 39 tuần, chuyển dạ cổ tử cung mở 8 cm, đau nhiều. Mạch 112 lần/phút, thở 26 lần/phút, HA 118/70 mmHg, phổi trong, SpO2 97%. Dịch truyền đang chảy 150 mL/giờ. CTG bình thường.
-? Biện pháp nào phù hợp nhất lúc này?
+#3c PH
+Sản phụ 28 tuổi, thai 39 tuần, đang chuyển dạ, đau nhiều.
+Bệnh sử: Cổ tử cung mở 8 cm. Dịch truyền đang chảy 150 mL/giờ.
+Tiền sử: Hẹp hai lá nhẹ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 118/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 26 lần/phút, SpO2 97% (khí trời). Phổi trong.
+Xét nghiệm cận lâm sàng:
+CTG bình thường.
+? Biện pháp phù hợp nhất lúc này là gì?
 - Nằm ngửa thẳng, tăng tốc độ dịch truyền
 - Mổ lấy thai cấp cứu vì mẹ bệnh tim
 + Đầu cao, hạn chế dịch, giảm đau ngoài màng cứng
 - Tiêm ergometrin dự phòng trước khi sổ thai
 = Mạch > 100 báo động suy tim. Đau và nhịp nhanh làm giảm thời gian đổ đầy qua van hẹp, nên giảm đau, giảm dịch, nằm đầu cao. Bệnh tim tự nó không phải chỉ định mổ. Ergometrin phải tránh.
-#4c
-Chị Y., 34 tuổi, bị bệnh cơ tim chu sinh 2 năm trước, EF thấp nhất 28%. Hiện không khó thở, uống thuốc đều, EF 44%. Chị muốn sinh thêm con.
-? Tư vấn nào đúng?
+#4c TL
+Phụ nữ 34 tuổi, đến khám vì muốn sinh thêm con.
+Bệnh sử: Hiện không khó thở, uống thuốc đều.
+Tiền sử: Bệnh cơ tim chu sinh 2 năm trước, EF thấp nhất 28%.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Phổi trong, không phù.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: EF 44%.
+? Tư vấn phù hợp nhất là gì?
 - Có thai được vì đã hết triệu chứng
 - Có thai được nếu ngưng hết thuốc tim
 - Có thai được, mổ lấy thai chủ động lúc 37 tuần
 + Không nên có thai vì EF chưa hồi phục
 = Bệnh cơ tim chu sinh chưa hồi phục EF thuộc mWHO IV: thai lần sau dễ tái phát và tử vong, dù hiện hết triệu chứng. Tư vấn tránh thai hiệu quả cao, không chứa estrogen.
-#4c
-Chị M., 30 tuổi, hội chứng Marfan, thai 20 tuần. Gốc động mạch chủ 47 mm, không đau ngực, HA 126/78 mmHg, đang uống chẹn beta.
-? Đánh giá nào đúng?
+#4c TL
+Thai phụ 30 tuổi, thai 20 tuần, đến khám vì hội chứng Marfan.
+Bệnh sử: Không đau ngực, không khó thở.
+Tiền sử: Hội chứng Marfan, đang uống chẹn beta.
+Khám: Tỉnh, tiếp xúc tốt, mạch 68 lần/phút, huyết áp 126/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Cao 178 cm, ngón tay dài.
+Xét nghiệm cận lâm sàng:
+Siêu âm tim: gốc động mạch chủ 47 mm.
+? Đánh giá phù hợp nhất là gì?
 - Nguy cơ thấp vì chưa có triệu chứng
 - mWHO II, theo dõi và sinh thường ở tuyến huyện
 + mWHO IV, theo dõi ở trung tâm, thiên về mổ

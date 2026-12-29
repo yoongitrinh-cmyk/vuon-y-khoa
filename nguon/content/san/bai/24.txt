@@ -122,49 +122,75 @@ Không thấy dây dụng cụ tử cung
 Vì sao progestin đơn thuần dùng được cho người cho bú? :: Không giảm lượng sữa và không tăng huyết khối như estrogen.
 Cách ghi nhớ PAINS? :: Trễ kinh, đau bụng, nhiễm trùng, sốt, mất dây.
 %% quiz
-#4
-Chị H., 37 tuổi, PARA 2002, hút 10 điếu/ngày, HA 146/94, kinh nhiều 8 ngày, Hb 10,1. Muốn tránh thai 5 năm. Tử cung bình thường, không STI.
-? Lựa chọn phù hợp nhất?
+#4 TH
+Phụ nữ 37 tuổi, PARA 2002, đến khám vì muốn tránh thai 5 năm.
+Bệnh sử: Kinh nhiều, kéo dài 8 ngày.
+Tiền sử: Hút thuốc lá 10 điếu/ngày. Không bệnh lây truyền qua đường tình dục.
+Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 146/94 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Tử cung bình thường.
+Xét nghiệm cận lâm sàng:
+Hb 10,1 g/dL; β-hCG âm tính.
+? Lựa chọn phù hợp nhất là gì?
 + DCTC levonorgestrel
 - Miếng dán
 - DCTC đồng
 - Viên kết hợp EE 20 µg
 = Trên 35 tuổi hút thuốc và tăng huyết áp: chống chỉ định mọi biện pháp có estrogen. DCTC đồng làm ra máu nhiều hơn, thiếu máu nặng thêm. DCTC levonorgestrel giảm máu kinh và dùng 5 năm.
-#3
-Bạn L., 20 tuổi, dùng COC vỉ 21, uống lúc 21 giờ. Trưa thứ Năm phát hiện quên viên tối thứ Tư. Đang tuần thứ 2, đã uống đều 10 viên trước đó.
-? Hướng dẫn đúng?
+#3 GT
+Bệnh nhân nữ, 20 tuổi, đến khám trưa thứ Năm vì quên thuốc tránh thai.
+Bệnh sử: Dùng viên kết hợp vỉ 21 viên, uống lúc 21 giờ, phát hiện quên viên tối thứ Tư. Đang tuần thứ 2, đã uống đều 10 viên trước đó.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 72 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 20 kg/m2.
+? Hướng dẫn phù hợp nhất là gì?
 - Bỏ vỉ đang uống, chờ có kinh rồi bắt đầu vỉ mới
 - Uống LNG 1,5 mg hôm nay rồi nghỉ COC 7 ngày
 + Uống ngay viên quên, tối nay uống viên thường lệ
 - Uống 2 viên mỗi ngày đến hết vỉ, kèm bao cao su
 = Quên 1 viên, dưới 24 giờ: uống ngay khi nhớ, viên kế đúng giờ. Không cần khẩn cấp. Quên từ 3 viên thì phải thêm bao cao su.
-#4
-Chị M., 29 tuổi, đặt vòng đồng 2 năm. Tự kiểm không sờ thấy dây. Kinh cuối 7 tuần trước, đau bụng dưới phải. Test thử thai dương.
-? Việc cần làm đầu tiên?
+#4 CL
+Phụ nữ 29 tuổi, đến khám vì trễ kinh và không sờ thấy dây vòng.
+Bệnh sử: Kinh cuối 7 tuần trước, đau bụng dưới phải.
+Tiền sử: Đặt vòng đồng 2 năm.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Ấn đau nhẹ hố chậu phải. Mỏ vịt: không thấy dây vòng.
+Xét nghiệm cận lâm sàng:
+Thử thai dương tính.
+? Việc cần làm đầu tiên phù hợp nhất là gì?
 - Mifepriston và misoprostol, vì thai 7 tuần khi mang vòng khó giữ
 - X-quang bụng đứng tìm vòng, vì không thấy dây là vòng đã xuyên cơ
 + Siêu âm ngả âm đạo tìm vị trí thai và vòng, loại thai ngoài tử cung
 - Nong cổ tử cung lấy vòng ngay để giảm nguy cơ sẩy nhiễm trùng
 = Có thai khi mang vòng phải loại thai ngoài tử cung trước. X-quang tránh khi có thai. Nếu thai trong tử cung và thấy dây, rút vòng sớm để giảm sẩy và nhiễm trùng.
-#4
-Chị T., 26 tuổi, sinh thường 5 tuần, đang cho bú hoàn toàn. Muốn dùng "loại thuốc uống phổ biến nhất". Chồng đi công tác nhiều. HA 118/74, chưa có kinh.
-? Tư vấn đúng?
+#4 GT
+Phụ nữ 26 tuổi, sinh thường 5 tuần trước, đến khám muốn dùng "loại thuốc uống phổ biến nhất".
+Bệnh sử: Đang cho bú hoàn toàn, chưa có kinh. Chồng đi công tác nhiều.
+Tiền sử: Chưa từng huyết khối, không hút thuốc lá.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 118/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 22 kg/m2. Tử cung co hồi tốt.
+? Tư vấn phù hợp nhất là gì?
 - Vòng âm đạo từ hôm nay vì hormon chỉ tác dụng tại chỗ, không vào sữa
 + Viên progestin đơn thuần từ 6 tuần hoặc que cấy; LAM chỉ đến 6 tháng khi chưa có kinh
 - Viên kết hợp liều thấp từ hôm nay vì đã qua 4 tuần và huyết áp bình thường
 - Chưa cần biện pháp nào đến khi cai sữa vì cho bú hoàn toàn đã ức chế rụng trứng
 = Cho bú dưới 6 tuần: không dùng estrogen (giảm sữa, huyết khối). Progestin đơn thuần theo slide bắt đầu từ tuần 6. LAM chỉ được 6 tháng và mất hiệu quả ngay khi có kinh hoặc cho ăn dặm.
-#5
-Chị N., 24 tuổi, bao cao su bị rách cách đây 4 ngày. Chu kỳ 28 ngày, hôm nay ngày 15. BMI 31. Không viêm nhiễm, HIV của bạn tình âm. Chị cũng muốn một biện pháp dài hạn, kinh hiện ít.
-? Phương án tốt nhất?
+#5 CT
+Bệnh nhân nữ, 24 tuổi, đến khám vì bao cao su bị rách cách đây 4 ngày, cũng muốn một biện pháp dài hạn.
+Bệnh sử: Chu kỳ 28 ngày, hôm nay ngày 15. Kinh ít.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 76 lần/phút, huyết áp 116/74 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). BMI 31 kg/m2. Không viêm nhiễm.
+Xét nghiệm cận lâm sàng:
+Thử thai âm tính; HIV của bạn tình âm tính.
+? Phương án phù hợp nhất là gì?
 - Levonorgestrel 1,5 mg
 - Yuzpe
 + DCTC đồng hôm nay
 - Chờ kinh rồi tính
 = Đã quá 72 giờ nên LNG hiệu quả thấp, càng thấp ở người béo phì. DCTC đồng trong 5 ngày hiệu quả nhất và để lại làm biện pháp dài hạn. Kinh ít nên chấp nhận được việc ra máu nhiều hơn.
-#5
-Anh K., 38 tuổi, triệt sản nam cách đây 5 tuần, vợ trễ kinh 9 ngày, test dương. Vết mổ lành tốt. Hai người đã quan hệ không bảo vệ từ tuần thứ 2.
-? Giải thích hợp lý nhất?
+#5 GT
+Bệnh nhân nam, 38 tuổi, cùng vợ đến khám vì vợ trễ kinh 9 ngày dù đã triệt sản nam 5 tuần trước.
+Bệnh sử: Hai người đã quan hệ không bảo vệ từ tuần thứ 2 sau mổ. Chưa làm tinh dịch đồ.
+Tiền sử: Không bệnh nền.
+Khám: Tỉnh, tiếp xúc tốt, mạch 74 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 98% (khí trời). Vết mổ lành tốt.
+Xét nghiệm cận lâm sàng:
+Thử thai của vợ dương tính.
+? Lời giải thích phù hợp nhất là gì?
 - Có thai từ người khác là lời giải thích duy nhất vì triệt sản có tác dụng ngay
 - Test thai dương giả do stress, chờ thêm 2 tuần rồi thử lại, chưa cần làm gì
 - Ống dẫn tinh chắc chắn thắt sai chỗ, cần mổ lại ngay để tránh có thai lần nữa
