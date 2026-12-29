@@ -41,64 +41,118 @@
 - Khóc rồi tím rồi ngất: cơn khóc nín thở.
 !! Bẫy thi: cho benzodiazepine **quá 2 liều** gây ngưng thở mà không cắt được cơn.
 == Q
-?P3
-Bé 3 tuổi 14 kg co giật toàn thân 7 phút, chưa lấy được đường truyền. Đường huyết 96. Thuốc nên dùng ngay?
+?P3 TH
+Trẻ nam, 3 tuổi, được đưa vào khoa Cấp cứu khi đang co giật toàn thân 7 phút.
+Bệnh sử: Khởi phát tại nhà, chưa dùng thuốc. Chưa lấy được đường truyền.
+Tiền sử: Khỏe mạnh.
+Khám: Đang giật, mạch 152 lần/phút, huyết áp 100/60 mmHg, nhiệt độ 37,4 độ C, nhịp thở 28 lần/phút, SpO2 93% (đang thở oxy). Cân nặng 14 kg. Đường thở thông.
+Xét nghiệm cận lâm sàng:
+Đường huyết mao mạch 96 mg/dL.
+? Thuốc nên dùng ngay phù hợp nhất là gì?
 + Midazolam nhỏ mũi hoặc diazepam hậu môn :: Không chờ đường truyền.
 - Phenytoin truyền tĩnh mạch 20 mg/kg :: Là bước 2, cần đường truyền.
 - Propofol bơm chậm tĩnh mạch, nằm đầu cao :: Bước 3, cần nội khí quản.
 - Paracetamol đặt hậu môn rồi chờ cơn tự hết :: Không cắt cơn.
 ! Không có ven thì có mũi.
-?P4
-Bé 5 tuổi trạng thái động kinh, đã diazepam tĩnh mạch 2 lần đúng liều, vẫn co giật phút thứ 22. Không bệnh gan. Bước tiếp?
+?P4 TH
+Trẻ gái, 5 tuổi, vẫn co giật phút thứ 22 tại khoa Cấp cứu.
+Bệnh sử: Đã diazepam tĩnh mạch 2 lần đúng liều.
+Tiền sử: Động kinh, bỏ thuốc 4 ngày. Không bệnh gan.
+Khám: Đang giật, mạch 148 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 37,6 độ C, nhịp thở 24 lần/phút, SpO2 95% (đang thở oxy). Đường thở thông, đồng tử đều.
+Xét nghiệm cận lâm sàng:
+Đường huyết 104 mg/dL; Na 138 mmol/L.
+? Bước tiếp theo phù hợp nhất là gì?
 + Levetiracetam hoặc phenytoin tĩnh mạch :: Chuyển bước 2.
 - Diazepam thêm hai liều nữa cho mạnh :: Ngưng thở, không hiệu quả.
 - Magie sulfate tiêm bắp hai bên mông :: Dành cho sản giật.
 - Chụp MRI não ngay khi còn đang giật :: Cắt cơn trước.
 ! Hai liều ben không được: đổi nhóm.
-?P5
-Bé 5 tháng co giật, mẹ pha sữa rất loãng vì hết tiền. Na 114 mmol/L, đường huyết 90, thân nhiệt 36,1 °C. Đã midazolam 1 lần, còn giật. Thuốc cắt cơn đúng nguyên nhân?
+?P5 TH
+Trẻ nam, 5 tháng tuổi, nhập khoa Cấp cứu vì co giật.
+Bệnh sử: Đã midazolam 1 lần, còn giật. Mẹ pha sữa rất loãng vì hết tiền.
+Tiền sử: Sinh đủ tháng.
+Khám: Đang giật, mạch 142 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,1 độ C, nhịp thở 32 lần/phút, SpO2 95% (đang thở oxy). Phù nhẹ, không dấu mất nước.
+Xét nghiệm cận lâm sàng:
+Na 114 mmol/L; đường huyết 90 mg/dL.
+? Thuốc cắt cơn đúng nguyên nhân, phù hợp nhất là gì?
 + NaCl 3% 3–5 mL/kg :: Hạ natri do ngộ độc nước. Nhiều nơi bắt đầu 2–3 mL/kg rồi lặp lại.
 - Phenobarbital 20 mg/kg :: Không sửa nguyên nhân.
 - Glucose 5% 20 mL/kg :: Hạ natri nặng thêm.
 - Calci gluconate 2 mL/kg :: Calci không được nêu thấp.
 ! Sữa loãng, natri 114: muối ưu trương.
-?P4
-Bé 14 tháng bị lấy đồ chơi, khóc thét rồi nín, tím môi, mềm người 20 giây, tỉnh lại bình thường. Đã 4 lần, lần nào cũng sau khi khóc. Hb 9,4. Xử trí?
+?P4 PH
+Trẻ gái, 14 tháng tuổi, đến khám vì tím môi và mềm người sau khi khóc.
+Bệnh sử: Bị lấy đồ chơi, khóc thét rồi nín, mềm người 20 giây, tỉnh lại bình thường. Đã 4 lần, lần nào cũng sau khi khóc.
+Tiền sử: Phát triển bình thường. Không ai trong nhà đột tử.
+Khám: Tỉnh, tiếp xúc tốt, mạch 122 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,8 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Niêm hơi nhạt, tim đều.
+Xét nghiệm cận lâm sàng:
+Hb 9,4 g/dL.
+ECG bình thường.
+? Xử trí phù hợp nhất là gì?
 + Trấn an, dặn an toàn, bù sắt :: Cơn khóc nín thở, thiếu sắt làm nặng.
 - Phenobarbital hằng ngày trong 2 năm :: Không phải động kinh.
 - Đặt máy tạo nhịp tim ngay lập tức :: Quá mức.
 - Truyền máu vì Hb thấp gây co giật :: Chỉ cần sắt.
 ! Khóc – tím – mềm: cơn giận, không phải động kinh.
-?P5
-Bé 4 tháng co giật nhiều lần mỗi ngày từ tuần thứ 2 sau sinh, kháng phenobarbital, phenytoin, levetiracetam. Không sốt, MRI và chuyển hóa cơ bản bình thường. Nên thử?
+?P5 TH
+Trẻ nam, 4 tháng tuổi, nằm viện vì co giật nhiều lần mỗi ngày.
+Bệnh sử: Co giật từ tuần thứ 2 sau sinh, kháng phenobarbital, phenytoin, levetiracetam.
+Tiền sử: Sinh đủ tháng, không ngạt.
+Khám: Lờ đờ, mạch 138 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Trương lực cơ giảm nhẹ, không sốt.
+Xét nghiệm cận lâm sàng:
+MRI não và chuyển hóa cơ bản bình thường.
+? Điều nên thử phù hợp nhất là gì?
 + Pyridoxine tĩnh mạch dưới theo dõi điện não :: Động kinh lệ thuộc B6 kháng thuốc.
 - Valproate liều cao đường uống mỗi 8 giờ :: Tránh ở nhũ nhi, nguy cơ suy gan.
 - Ngưng hết thuốc và quan sát thêm một tháng :: Não đang bị hại.
 - Phẫu thuật cắt bán cầu não trong tuần này :: Chưa thử điều trị đơn giản.
 ! Dưới 18 tháng, lì thuốc: cho B6.
-?E5.3T
-Mốc thời gian để xử trí một cơn co giật như trạng thái động kinh?
+?E5.3 AT
+Khoa Cấp cứu soạn bảng nhắc giờ treo tường để xử trí trẻ co giật, sau một ca cho thuốc trễ.
+Bệnh sử: Trẻ 3 tuổi giật toàn thân, điều dưỡng chờ "xem cơn có tự hết không", đến phút 19 mới cho thuốc.
+Tiền sử: Trẻ khỏe mạnh trước đó.
+Bối cảnh: Bảng cần ghi rõ từ phút thứ mấy phải coi là trạng thái động kinh và cho thuốc cắt cơn.
+? Mốc thời gian phù hợp nhất để ghi trên bảng là gì?
 + 5 phút :: Cơn khó tự hết sau mốc này.
 - 1 phút :: Đa số cơn vẫn tự hết.
 - 15 phút :: Mốc phân loại sốt co giật phức tạp.
 - 30 phút :: Mốc cũ, đã hại não.
 ! Năm phút.
-?E6.4
-Trẻ sơ sinh 2 ngày tuổi co giật do ngạt. Đường huyết, calci bình thường. Thuốc đầu tay?
+?E6.4 TH
+Trẻ nam, 2 ngày tuổi, sinh đủ tháng, nằm hồi sức sơ sinh vì co giật.
+Bệnh sử: Đạp chân kiểu đạp xe, chép miệng, từng cơn 2–3 phút.
+Tiền sử: Ngạt lúc sinh, Apgar 3 điểm phút thứ 1, 5 điểm phút thứ 5.
+Khám: Li bì, mạch 148 lần/phút, huyết áp 62/36 mmHg, nhiệt độ 36,6 độ C, nhịp thở 48 lần/phút, SpO2 95% (đang thở oxy). Thóp phẳng, trương lực cơ giảm.
+Xét nghiệm cận lâm sàng:
+Đường huyết 78 mg/dL; calci bình thường.
+Điện não: có sóng co giật.
+? Thuốc đầu tay phù hợp nhất là gì?
 + Phenobarbital 20 mg/kg :: Lựa chọn đầu ở sơ sinh.
 - Valproate 40 mg/kg :: Chống chỉ định.
 - Carbamazepine uống :: Quá chậm.
 - Ethosuximide uống :: Dành cho cơn vắng.
 ! Sơ sinh: "pheno" trước.
-?E1.4
-Bé 9 tháng ăn chay cùng mẹ, ít ra nắng, co giật không sốt, giữa các cơn tỉnh. Calci 5,9 mg/dL, phospho thấp, phosphatase kiềm rất cao. Điều trị cấp?
+?E1.4 TH
+Trẻ nam, 9 tháng tuổi, nhập khoa Cấp cứu vì co giật không sốt.
+Bệnh sử: Giật 3 cơn ngắn từ sáng, giữa các cơn tỉnh.
+Tiền sử: Ăn chay cùng mẹ, ít ra nắng.
+Khám: Tỉnh, mạch 136 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Cổ tay bè, chuỗi hạt sườn.
+Xét nghiệm cận lâm sàng:
+Calci 5,9 mg/dL; phospho thấp; phosphatase kiềm rất cao; đường huyết 92 mg/dL.
+? Điều trị cấp phù hợp nhất là gì?
 + Calci gluconate tĩnh mạch chậm, sau đó vitamin D :: Hạ calci do còi xương.
 - Vitamin D liều cao đơn thuần, khỏi cần dùng calci :: Quá chậm trong cơn.
 - NaCl 3% bơm nhanh rồi thêm acetazolamide uống :: Natri không thấp.
 - Phenytoin duy trì suốt đời, khỏi đo lại calci máu :: Bỏ nguyên nhân.
 ! Calci thấp: bù chậm, nhìn tim.
-?E2.5
-Bé 8 tuổi được cho là "co giật kháng trị": cơn 15 phút, mắt nhắm chặt, lắc đầu qua lại, chống lại khi vạch mắt, SpO₂ 99%, không tím, không cắn lưỡi, điện não trong cơn bình thường. Đã chuẩn bị đặt nội khí quản. Nên?
+?E2.5 AT
+Trẻ gái, 8 tuổi, nằm khoa Cấp cứu vì được cho là "co giật kháng trị", ê-kíp đã chuẩn bị đặt nội khí quản.
+Bệnh sử: Cơn 15 phút, không cắn lưỡi. Đã dùng midazolam 2 lần.
+Tiền sử: Mới đổi trường, hay than bị bạn trêu.
+Khám: Mắt nhắm chặt, chống lại khi vạch mắt, lắc đầu qua lại, mạch 104 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Không tím.
+Xét nghiệm cận lâm sàng:
+Điện não ghi trong cơn bình thường.
+? Việc nên làm phù hợp nhất là gì?
 + Dừng thêm thuốc, trấn an, hội chẩn tâm lý :: Cơn không do động kinh.
 - Đặt nội khí quản và truyền midazolam ngay :: Gây hại không cần thiết.
 - Thêm phenytoin và phenobarbital cùng lúc :: Độc tính.
@@ -147,64 +201,111 @@ Bé 8 tuổi được cho là "co giật kháng trị": cơn 15 phút, mắt nh�
 - Nặng, trước 1 tuổi, tái diễn: Dravet.
 !! Bẫy thi: tái phát sốt co giật ≠ **động kinh**.
 == Q
-?P3
-Bé 18 tháng sốt 39,6 °C do viêm họng, co giật toàn thân 3 phút, tỉnh sau 10 phút, chơi lại. Tiêm chủng đủ, cổ mềm. Xét nghiệm cần làm thêm?
+?P3 CL
+Trẻ nam, 18 tháng tuổi, nhập khoa Cấp cứu vì co giật toàn thân 3 phút khi sốt.
+Bệnh sử: Tỉnh sau 10 phút, chơi lại. Sốt từ sáng, đau họng.
+Tiền sử: Tiêm chủng đủ, phát triển bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 134 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 39,6 độ C, nhịp thở 30 lần/phút, SpO2 98% (khí trời). Họng đỏ, cổ mềm, không dấu thần kinh khu trú.
+Xét nghiệm cận lâm sàng:
+Đường huyết 98 mg/dL.
+? Hướng xét nghiệm thêm phù hợp nhất là gì?
 + Không cần điện não, CT hay chọc dò :: Sốt co giật đơn giản.
 - Điện não đồ trong vòng 24 giờ đầu :: Không dự đoán được gì.
 - CT sọ không cản quang ngay lúc này :: Nhiễm tia vô ích.
 - Chọc dò tủy sống cho mọi trường hợp :: Không có chỉ định.
 ! Một – ngắn – toàn thân: tìm ổ sốt thôi.
-?P4
-Bé 9 tháng chưa tiêm Hib, phế cầu, uống amoxicillin 3 ngày vì viêm tai. Nay sốt 39 °C, co giật toàn thân 4 phút, còn quấy, cổ mềm. Việc cần làm?
+?P4 CL
+Trẻ gái, 9 tháng tuổi, nhập khoa Cấp cứu vì co giật toàn thân 4 phút khi sốt.
+Bệnh sử: Sau cơn còn quấy.
+Tiền sử: Chưa tiêm Hib, phế cầu. Uống amoxicillin 3 ngày vì viêm tai.
+Khám: Quấy, mạch 152 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 39 độ C, nhịp thở 36 lần/phút, SpO2 98% (khí trời). Cổ mềm, thóp phẳng, màng nhĩ phải đỏ.
+Xét nghiệm cận lâm sàng:
+Đường huyết 102 mg/dL; bạch cầu 15.800/mm3.
+? Việc cần làm phù hợp nhất là gì?
 + Chọc dò tủy sống :: Dưới 12 tháng, chưa tiêm, đã dùng kháng sinh che dấu.
 - Cho về với thuốc hạ sốt :: Có thể bỏ sót viêm màng não.
 - Điện não đồ rồi quyết định :: Không loại được viêm màng não.
 - Valproate phòng ngừa 1 năm :: Không có chỉ định.
 ! Kháng sinh che mắt: hãy nhìn dịch.
-?P5
-Mẹ bé 14 tháng vừa sốt co giật đơn giản hỏi: "Cháu có bị động kinh, có bị đần không?" Bé phát triển bình thường, bố từng sốt co giật. Trả lời đúng nhất?
+?P5 GT
+Trẻ gái, 14 tháng tuổi, vừa bị sốt co giật đơn giản, mẹ hỏi: "Cháu có bị động kinh, có bị đần không?"
+Bệnh sử: Giật toàn thân 2 phút, tỉnh nhanh.
+Tiền sử: Phát triển bình thường. Cha từng sốt co giật lúc nhỏ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 130 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 38,6 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Họng đỏ, cổ mềm, khám thần kinh bình thường.
+? Trả lời phù hợp nhất là gì?
 + Động kinh khoảng 1%, trí tuệ không ảnh hưởng, có thể tái phát :: Tái phát 1/3 hoặc hơn vì có gia đình.
 - Chắc chắn sẽ động kinh nên phải uống thuốc phòng trong nhiều năm :: Sai, gây hại.
 - Trí tuệ sẽ giảm dần sau mỗi cơn nên phải ngăn sốt bằng mọi giá :: Không đúng.
 - Sẽ không bao giờ tái phát nếu cho hạ sốt mỗi 4 giờ lúc bé bệnh :: Hạ sốt không ngừa được.
 ! Tái phát thì có, động kinh thì hiếm.
-?P4
-Bé 2 tuổi sốt, co giật tay chân trái 25 phút, sau cơn yếu nửa người trái 1 giờ, vẫn ngủ gà. Phân loại và bước tiếp?
+?P4 CD
+Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì sốt và co giật tay chân trái 25 phút.
+Bệnh sử: Sau cơn yếu nửa người trái 1 giờ.
+Tiền sử: Khỏe mạnh, tiêm chủng đủ.
+Khám: Ngủ gà, mạch 138 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 39,1 độ C, nhịp thở 30 lần/phút, SpO2 97% (khí trời). Cổ mềm, sức cơ tay chân trái 3/5.
+Xét nghiệm cận lâm sàng:
+Đường huyết 110 mg/dL; Na 137 mmol/L.
+? Phân loại và bước tiếp theo phù hợp nhất là gì?
 + Phức tạp; nhập viện, MRI, xét chọc dò :: Cục bộ, > 15 phút, hồi phục chậm.
 - Đơn giản; cho về và hẹn tuần sau khám lại :: Có đủ dấu phức tạp.
 - Động kinh; carbamazepine suốt đời từ hôm nay :: Chưa đủ căn cứ.
 - Cơn khóc nín thở; trấn an gia đình là đủ :: Không có khóc trước, có liệt.
 ! Một bên, lâu, chưa tỉnh: nhìn não.
-?P5
-Bé 11 tháng: lúc 5 tháng trạng thái động kinh do sốt nhẹ 38 °C sau tiêm ngừa, sau đó 4 lần co giật nửa người khi tắm nước ấm. Dùng carbamazepine thì nhiều cơn hơn. Chẩn đoán cần xác định?
+?P5 CD
+Trẻ gái, 11 tháng tuổi, đến khám vì co giật tái phát.
+Bệnh sử: 4 lần co giật nửa người khi tắm nước ấm. Dùng carbamazepine thì nhiều cơn hơn.
+Tiền sử: Lúc 5 tháng bị trạng thái động kinh do sốt nhẹ 38 độ C sau tiêm ngừa.
+Khám: Tỉnh, mạch 128 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Khám thần kinh bình thường.
+Xét nghiệm cận lâm sàng:
+MRI não bình thường.
+? Chẩn đoán cần xác định phù hợp nhất là gì?
 + Hội chứng Dravet, xét nghiệm gen SCN1A :: Thuốc chẹn kênh natri làm nặng.
 - Sốt co giật đơn giản, ngưng mọi thuốc :: Cơn kéo dài, nửa người, tái diễn.
 - Dị ứng vắc-xin, không tiêm chủng nữa :: Vắc-xin chỉ là yếu tố khởi phát.
 - Viêm màng não tái phát, kháng sinh dài :: Không có bằng chứng.
 ! Nước ấm, nửa người, càng thuốc càng giật: Dravet.
-?E3.3T
-Tiêu chuẩn nào làm sốt co giật trở thành "phức tạp"?
+?E3.3 CD
+Bác sĩ trực xem lại một trẻ gái 13 tháng bị sốt co giật để quyết định gọi là đơn giản hay phức tạp.
+Bệnh sử: Mẹ kể cơn giật cả hai bên, có quay phim lại. Trẻ tỉnh sau vài phút.
+Tiền sử: Phát triển bình thường, tiêm chủng đủ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 136 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 40,2 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Cổ mềm, không yếu liệt.
+Xét nghiệm cận lâm sàng:
+Đường huyết 95 mg/dL.
+? Chi tiết phù hợp nhất để xếp vào loại phức tạp là gì?
 + Tái phát hai cơn trong 24 giờ :: Hoặc ≥ 15 phút, hoặc cục bộ.
 - Nhiệt độ trên 40 °C :: Không phải tiêu chuẩn.
 - Trẻ 13 tháng tuổi :: Tuổi điển hình.
 - Cơn toàn thể 4 phút :: Đơn giản.
 ! Lâu, lặp lại, lệch bên.
-?E4.4
-Yếu tố nào làm tăng nguy cơ tái phát sốt co giật?
+?E4.4 TL
+Hội trường tư vấn có bốn gia đình cùng có con vừa bị sốt co giật lần đầu, ai cũng hỏi con mình có dễ bị lại không.
+Bệnh sử: Cả bốn trẻ co giật toàn thân ngắn, tỉnh nhanh.
+Tiền sử: Phát triển bình thường, chưa từng co giật không sốt.
+Khám: Cả bốn khám thần kinh bình thường.
+Bối cảnh: Bác sĩ cần chọn ra trẻ có nguy cơ tái phát cao nhất để dặn kỹ hơn.
+? Đặc điểm phù hợp nhất với nguy cơ tái phát cao là gì?
 + Cơn đầu lúc 10 tháng, sốt chỉ 38,2 °C :: < 18 tháng và sốt thấp lúc giật.
 - Cơn đầu lúc 4 tuổi, sốt 40,5 °C :: Nguy cơ thấp hơn.
 - Bé gái, không có ai trong nhà từng bị :: Không tăng nguy cơ.
 - Đã sốt cao hơn hai ngày trước khi co giật :: Sốt lâu mới giật: ít tái phát hơn.
 ! Nhỏ tuổi, sốt nhẹ đã giật: dễ bị lại.
-?E5.4
-Ba của bé 2 tuổi từng sốt co giật hỏi cách ngừa cơn sau. Lời khuyên dựa trên bằng chứng?
+?E5.4 PB
+Trẻ nam, 2 tuổi, tái khám sau sốt co giật đơn giản lần 2, cha hỏi cách ngừa cơn sau.
+Bệnh sử: Hai cơn cách nhau 5 tháng, mỗi cơn dưới 3 phút.
+Tiền sử: Phát triển bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Khám thần kinh bình thường.
+? Lời khuyên dựa trên bằng chứng phù hợp nhất là gì?
 + Biết xử trí khi có cơn, gọi cấp cứu nếu quá 5 phút :: Không có thuốc dự phòng thường quy.
 - Uống paracetamol và ibuprofen luân phiên mỗi 3 giờ :: Không giảm tái phát.
 - Uống phenobarbital mỗi ngày cho đến khi đủ 6 tuổi :: Ảnh hưởng nhận thức.
 - Không cho tiêm vắc-xin nữa vì vắc-xin gây sốt :: Bệnh thật nguy hiểm hơn.
 ! Dạy tay ba mẹ, không ép miệng con.
-?E6.5
-Bé 7 tuổi khỏe, sốt 38,5 °C, co giật toàn thân 4 phút. Đồng nghiệp ghi "sốt co giật đơn giản". Điểm không ổn?
+?E6.5 AT
+Trẻ gái, 7 tuổi, nằm khoa Cấp cứu vì sốt và co giật, đồng nghiệp ghi "sốt co giật đơn giản" và định cho về.
+Bệnh sử: Giật toàn thân 4 phút, tỉnh lại sau 15 phút.
+Tiền sử: Khỏe mạnh, chưa từng co giật.
+Khám: Tỉnh, mạch 116 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,5 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Cổ mềm, không yếu liệt.
+? Điểm không ổn phù hợp nhất cần góp ý là gì?
 + Tuổi ngoài khoảng 6 tháng – 5 tuổi, phải tìm nguyên nhân khác :: Nghĩ viêm não, động kinh, chuyển hóa.
 - Không có gì sai vì cơn toàn thể, ngắn dưới 15 phút :: Bỏ qua tiêu chuẩn tuổi.
 - Sai vì nhiệt độ phải trên 40 °C mới gọi là sốt co giật :: Chỉ cần ≥ 38 °C.
@@ -259,57 +360,105 @@ Bé 7 tuổi khỏe, sốt 38,5 °C, co giật toàn thân 4 phút. Đồng nghi
 - Ngưng sau ≥ 2 năm hết cơn.
 !! Bẫy thi: "**học kém, hay mơ màng**" nhiều lần/ngày, thở nhanh thì xuất hiện: **cơn vắng**.
 == Q
-?P3
-Bé gái 7 tuổi cô giáo báo hay "đứng hình" 5–10 giây, chớp mắt, rồi làm tiếp như không có gì, hàng chục lần/ngày. Cho thở nhanh 3 phút thì xuất hiện cơn. Thuốc đầu tay?
+?P3 TH
+Trẻ gái, 7 tuổi, đến khám vì cô giáo báo hay "đứng hình".
+Bệnh sử: Mỗi lần 5–10 giây, chớp mắt, rồi làm tiếp như không có gì, hàng chục lần mỗi ngày.
+Tiền sử: Phát triển bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 92 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Cho thở nhanh 3 phút thì xuất hiện cơn.
+Xét nghiệm cận lâm sàng:
+Điện não: gai sóng 3 Hz toàn thể.
+? Thuốc đầu tay phù hợp nhất là gì?
 + Ethosuximide :: Cơn vắng, điện não 3 Hz.
 - Carbamazepine :: Làm nặng cơn vắng.
 - Phenytoin :: Làm nặng cơn vắng.
 - Vigabatrin :: Dành cho co thắt nhũ nhi.
 ! Đứng hình: "etho".
-?P4
-Bé 6 tháng 2 tuần nay hay gập đầu, dang tay từng chùm 10–20 cái lúc mới dậy, không còn cười, không lật nữa. Da có mảng giảm sắc tố hình lá. Điện não: hypsarrhythmia. Thuốc ưu tiên trong bệnh nền này?
+?P4 TH
+Trẻ nam, 6 tháng tuổi, đến khám vì gập đầu, dang tay từng chùm.
+Bệnh sử: 2 tuần nay, mỗi chùm 10–20 cái lúc mới dậy. Không còn cười, không lật nữa.
+Tiền sử: Sinh đủ tháng.
+Khám: Lờ đờ, mạch 134 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 99% (khí trời). Nhiều mảng giảm sắc tố hình lá trên da.
+Xét nghiệm cận lâm sàng:
+Điện não: hypsarrhythmia.
+Siêu âm tim: vài khối u cơ vân nhỏ.
+? Thuốc ưu tiên phù hợp nhất trong bệnh nền này là gì?
 + Vigabatrin :: Co thắt nhũ nhi do xơ cứng củ.
 - Simethicone và theo dõi :: Nhầm với đau bụng, não thoái lui.
 - Phenytoin liều duy trì :: Không hiệu quả.
 - Ethosuximide mỗi ngày :: Dành cho cơn vắng.
 ! Gập từng chùm và lá trắng: vigabatrin gấp.
-?P5
-Bé gái 15 tuổi co giật toàn thân lần đầu sáng sớm sau đêm thức khuya. Hỏi kỹ: cả năm nay sáng hay giật tay, rơi bàn chải. Điện não đa gai sóng 4–6 Hz. Chọn thuốc và lưu ý?
+?P5 TH
+Trẻ gái, 15 tuổi, nhập khoa Cấp cứu vì co giật toàn thân lần đầu.
+Bệnh sử: Xảy ra sáng sớm sau đêm thức khuya. Cả năm nay sáng hay giật tay, rơi bàn chải.
+Tiền sử: Học giỏi, phát triển bình thường.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 108/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Khám thần kinh bình thường.
+Xét nghiệm cận lâm sàng:
+Điện não: đa gai sóng 4–6 Hz.
+? Lựa chọn thuốc và lưu ý phù hợp nhất là gì?
 + Levetiracetam, ngủ đủ, điều trị lâu dài :: Giật cơ thiếu niên; tránh valproate vì quái thai.
 - Carbamazepine, ngưng sau sáu tháng hết cơn :: Làm nặng giật cơ, hay tái phát.
 - Valproate liều cao, không cần tư vấn thêm gì :: Bé gái sắp tuổi sinh đẻ.
 - Không điều trị vì mới chỉ có một cơn co giật :: Đã xác định hội chứng, đã có nhiều cơn giật cơ.
 ! Sáng rơi bàn chải: JME.
-?P4
-Bé trai 8 tuổi khỏe, học tốt, 3 cơn trong 1 năm: đang ngủ, méo một bên miệng, chảy nước miếng, ú ớ 1 phút, vẫn hiểu lời. Điện não gai vùng trung tâm – thái dương. Tư vấn?
+?P4 TL
+Trẻ nam, 8 tuổi, đến khám vì 3 cơn trong 1 năm lúc đang ngủ.
+Bệnh sử: Méo một bên miệng, chảy nước miếng, ú ớ 1 phút, vẫn hiểu lời.
+Tiền sử: Khỏe mạnh, học tốt.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Khám thần kinh bình thường.
+Xét nghiệm cận lâm sàng:
+Điện não: gai vùng trung tâm – thái dương.
+? Tư vấn phù hợp nhất là gì?
 + Động kinh tự giới hạn, thường hết lúc dậy thì :: Có thể chưa cần thuốc.
 - Cần phẫu thuật cắt thùy thái dương trong năm :: Không có chỉ định.
 - Sẽ chậm trí tuệ và phải uống thuốc suốt đời :: Tiên lượng rất tốt.
 - Do bé gặp ác mộng, không liên quan đến não :: Điện não điển hình.
 ! Méo miệng lúc ngủ, học vẫn giỏi: Rolando.
-?P5
-Bé 9 tuổi người Việt mới được kê carbamazepine 12 ngày: sốt, loét miệng, mắt đỏ, da đỏ đau và trợt. Điều đáng lẽ nên làm trước khi kê?
+?P5 PB
+Trẻ gái, 9 tuổi, người Việt, nhập viện vì sốt, loét miệng và da đỏ đau.
+Bệnh sử: Mắt đỏ, da trợt 2 ngày nay.
+Tiền sử: Động kinh, mới được kê carbamazepine 12 ngày.
+Khám: Mệt, mạch 124 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 39 độ C, nhịp thở 24 lần/phút, SpO2 97% (khí trời). Trợt da 8% cơ thể, loét môi, kết mạc đỏ.
+? Điều phù hợp nhất đáng lẽ nên làm trước khi kê thuốc là gì?
 + Xét nghiệm HLA-B*15:02 :: Allele hay gặp ở người Đông Nam Á, nguy cơ SJS/TEN.
 - Đo nồng độ vitamin B6 :: Không dự đoán được SJS.
 - Test da với thuốc ở cẳng tay :: Không có giá trị phòng ngừa.
 - Cho kèm kháng histamine :: Không ngừa SJS.
 ! Người Việt + carbamazepine: hỏi B*15:02.
-?E1.3T
-Hình ảnh điện não đặc trưng của hội chứng West?
+?E1.3 CL
+Trẻ gái, 7 tháng tuổi, nhập viện vì cơn gập người từng chùm và không còn nhìn theo đồ chơi, bác sĩ nghĩ hội chứng West.
+Bệnh sử: Mỗi ngày 5–6 chùm, sau mỗi chùm khóc.
+Tiền sử: Sinh ngạt, nằm hồi sức 10 ngày.
+Khám: Lờ đờ, mạch 130 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 99% (khí trời). Đầu nhỏ, trương lực cơ giảm.
+Xét nghiệm cận lâm sàng:
+MRI não: tổn thương chất trắng cũ.
+Điện não đang được đọc.
+? Hình ảnh điện não phù hợp nhất với chẩn đoán này là gì?
 + Hypsarrhythmia :: Hỗn loạn, biên độ cao.
 - Gai sóng 3 Hz :: Cơn vắng.
 - Gai trung tâm – thái dương :: Rolando.
 - Đa gai sóng 4–6 Hz :: Giật cơ thiếu niên.
 ! West – hyps.
-?E2.4
-Bé 6 tuổi động kinh cục bộ, đã thất bại lần lượt oxcarbazepine rồi levetiracetam đủ liều, đúng loại. MRI: loạn sản vỏ não khu trú thùy trán phải. Bước hợp lý nhất?
+?E2.4 PH
+Trẻ nam, 6 tuổi, tái khám vì động kinh cục bộ chưa kiểm soát.
+Bệnh sử: Còn 3–4 cơn mỗi tuần, cứng tay trái lúc ngủ.
+Tiền sử: Đã thất bại lần lượt oxcarbazepine rồi levetiracetam đủ liều, đúng loại.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Không yếu liệt.
+Xét nghiệm cận lâm sàng:
+MRI não: loạn sản vỏ não khu trú thùy trán phải.
+? Bước tiếp theo phù hợp nhất là gì?
 + Đánh giá phẫu thuật động kinh sớm :: Kháng trị, có sang thương khu trú cắt được.
 - Thử tiếp lần lượt năm loại thuốc khác nữa :: Khả năng hết cơn < 5% mỗi thuốc.
 - Ngưng hết thuốc vì không có hiệu quả nào :: Nguy cơ trạng thái động kinh.
 - Chờ đến tuổi trưởng thành rồi mới tính tiếp :: Hại phát triển não.
 ! Hai thuốc thua, có đích để cắt: hỏi phẫu thuật.
-?E3.5
-Bé 10 tháng nghi bệnh ty thể, men gan tăng, động kinh. Thuốc nào phải tránh và vì sao?
+?E3.5 AT
+Trẻ gái, 10 tháng tuổi, nằm viện vì động kinh, bác sĩ rà lại danh sách thuốc có thể dùng.
+Bệnh sử: Co giật nhiều dạng, thoái lui vận động 2 tháng.
+Tiền sử: Đang nghi bệnh ty thể. Anh trai mất lúc 2 tuổi vì suy gan.
+Khám: Lờ đờ, mạch 134 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Trương lực cơ giảm, gan 2 cm.
+Xét nghiệm cận lâm sàng:
+AST 142 U/L; ALT 118 U/L; lactate 5,2 mmol/L.
+? Thuốc cần tránh và lý do phù hợp nhất là gì?
 + Valproate, vì có thể gây suy gan cấp chết người :: Nhất là đột biến POLG, dưới 2 tuổi.
 - Levetiracetam, vì có thể gây sỏi thận hai bên :: Đó là topiramate.
 - Clobazam, vì gây hẹp thị trường không hồi phục :: Đó là vigabatrin.
@@ -357,57 +506,104 @@ Bé 10 tháng nghi bệnh ty thể, men gan tăng, động kinh. Thuốc nào ph
 - > 8 tuần: CIDP.
 !! Bẫy thi: dịch não tủy **bình thường ngày thứ 3** không loại trừ.
 == Q
-?P3
-Bé 8 tuổi tiêu chảy 2 tuần trước, nay yếu hai chân 3 ngày lan lên tay, đau lưng, mất phản xạ gối gót, không sốt, tiểu bình thường. Dịch não tủy ngày 3 bình thường. Chẩn đoán?
+?P3 CD
+Trẻ nam, 8 tuổi, nhập viện vì yếu hai chân 3 ngày lan lên tay.
+Bệnh sử: Đau lưng, tiểu bình thường, không sốt.
+Tiền sử: Tiêu chảy 2 tuần trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Sức cơ hai chân 2/5, tay 4/5, mất phản xạ gối gót, cảm giác nông còn.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy ngày 3: bình thường.
+? Chẩn đoán phù hợp nhất là gì?
 + Hội chứng Guillain-Barré :: Dịch có thể bình thường trong tuần đầu.
 - Viêm tủy cắt ngang :: Có mức cảm giác, bí tiểu.
 - Bại liệt cấp :: Sốt, không đối xứng.
 - Nhược cơ toàn thân :: Còn phản xạ, thay đổi trong ngày.
 ! Đi lên, mất phản xạ: GBS dù dịch còn đẹp.
-?P4
-Bé 10 tuổi 30 kg GBS, nay nói nhỏ, đếm một hơi chỉ tới 7, nuốt sặc, dung tích sống 330 mL, SpO₂ 97%. Quyết định?
+?P4 CT
+Trẻ gái, 10 tuổi, nằm viện vì hội chứng Guillain-Barré, nay nói nhỏ.
+Bệnh sử: Đếm một hơi chỉ tới 7, nuốt sặc.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 124 lần/phút, huyết áp 122/78 mmHg, nhiệt độ 36,9 độ C, nhịp thở 32 lần/phút, SpO2 97% (khí trời). Cân nặng 30 kg. Sức cơ tay chân 1/5, ho yếu.
+Xét nghiệm cận lâm sàng:
+Dung tích sống 330 mL.
+? Quyết định phù hợp nhất là gì?
 + Đặt nội khí quản chủ động :: Dung tích sống 11 mL/kg, liệt hầu họng.
 - Oxy qua mũi, đo lại vào sáng mai :: SpO₂ tụt là quá trễ.
 - Prednisone liều cao tĩnh mạch :: Không có lợi trong GBS.
 - Cho ăn đặc để dễ nuốt hơn :: Nguy cơ sặc.
 ! Dưới 12–15 mL/kg: đừng đợi SpO₂.
-?P5
-Bé 7 tuổi GBS không tự đi được, ngày 5 của bệnh. Gia đình hỏi vì sao không dùng corticoid như bệnh tự miễn khác. Trả lời và điều trị đúng?
+?P5 TH
+Trẻ nam, 7 tuổi, nằm viện vì hội chứng Guillain-Barré, gia đình hỏi vì sao không dùng corticoid như bệnh tự miễn khác.
+Bệnh sử: Ngày 5 của bệnh, không tự đi được.
+Tiền sử: Viêm họng 2 tuần trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Sức cơ hai chân 2/5, mất phản xạ gân cơ, không khó thở.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: đạm 0,9 g/L, 2 bạch cầu.
+? Trả lời và điều trị phù hợp nhất là gì?
 + Corticoid không giúp hồi phục; dùng IVIG hoặc thay huyết tương :: Bằng chứng thử nghiệm lâm sàng.
 - Corticoid là thuốc chính nhưng phải chờ hết nhiễm trùng mới dùng :: Sai.
 - Dùng cả IVIG rồi thay huyết tương ngay sau đó để tăng hiệu quả :: Thay huyết tương sẽ lấy mất IVIG.
 - Không cần điều trị gì vì tất cả trẻ em đều tự khỏi trong 1 tuần :: Có thể suy hô hấp.
 ! Một trong hai: IVIG hoặc lọc, không steroid.
-?P4
-Bé 6 tuổi nhìn đôi, đi loạng choạng, mất phản xạ gân cơ, sức cơ tay chân gần bình thường, 10 ngày sau viêm họng. Kháng thể phù hợp?
+?P4 CL
+Trẻ gái, 6 tuổi, nhập viện vì nhìn đôi và đi loạng choạng.
+Bệnh sử: Bắt đầu 2 ngày nay, không sốt, không ói.
+Tiền sử: Viêm họng 10 ngày trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Hạn chế liếc hai mắt, mất phản xạ gân cơ, sức cơ tay chân gần bình thường.
+Xét nghiệm cận lâm sàng:
+MRI não bình thường.
+? Kháng thể phù hợp nhất cần tìm là gì?
 + Anti-GQ1b :: Hội chứng Miller Fisher.
 - Anti-AChR :: Nhược cơ, còn phản xạ.
 - Anti-NMDA :: Viêm não tự miễn.
 - Anti-aquaporin 4 :: Viêm tủy thị thần kinh.
 ! Mắt – loạng choạng – mất phản xạ.
-?P5
-Bé 5 tháng táo bón 4 ngày, bú yếu, khóc nhỏ, sụp mi, đồng tử giãn phản xạ kém, cổ mềm oặt rồi yếu lan xuống tay chân. Bà nội rơ lưỡi bằng mật ong. Điểm nào chống lại GBS nhất?
+?P5 CD 90
+Trẻ nam, 5 tháng tuổi, nhập viện vì bú yếu và táo bón 4 ngày.
+Bệnh sử: Khóc nhỏ, cổ mềm oặt rồi yếu lan xuống tay chân.
+Tiền sử: Khỏe mạnh. Bà nội rơ lưỡi bằng mật ong.
+Khám: Tỉnh, mạch 146 lần/phút, huyết áp 84/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 96% (khí trời). Sụp mi, đồng tử giãn phản xạ kém, không giữ được đầu.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy bình thường.
+? Điểm phù hợp nhất chống lại hội chứng Guillain-Barré là gì?
 + Yếu từ đầu xuống, có táo bón và đồng tử giãn :: Ngộ độc botulinum ở nhũ nhi.
 - Yếu cả hai bên cơ thể, bé không sốt lúc yếu :: Gặp ở cả hai.
 - Trẻ còn nhỏ hơn một tuổi nên không thể yếu cơ :: Không đúng.
 - Khóc nhỏ và bú yếu dần trong vài ngày liền :: Gặp ở cả hai.
 ! Mật ong, mắt sụp, đi xuống: botulinum.
-?E4.3T
-Dịch não tủy điển hình của Guillain-Barré ở tuần thứ 2?
+?E4.3 CL
+Trẻ gái, 9 tuổi, nằm viện tuần thứ 2 vì yếu hai chân tăng dần, được chọc dò tủy sống lại vì lần đầu bình thường.
+Bệnh sử: Yếu từ bàn chân lan lên, tê đầu ngón.
+Tiền sử: Tiêu chảy 3 tuần trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Sức cơ hai chân 2/5, mất phản xạ gân cơ, không mất cảm giác theo khoanh tủy.
+Xét nghiệm cận lâm sàng:
+Đường huyết 96 mg/dL.
+Đang chờ kết quả dịch não tủy lần 2.
+? Kết quả dịch não tủy phù hợp nhất với hội chứng Guillain-Barré là gì?
 + Đạm 1,8 g/L, 3 bạch cầu, đường bình thường :: Phân ly đạm – tế bào.
 - Đạm 0,3 g/L, 2 bạch cầu, đường bình thường :: Bình thường.
 - Đạm 2,5 g/L, 1.800 neutrophil, đường thấp :: Viêm màng não mủ.
 - Đạm 0,8 g/L, 160 lympho, đường bình thường :: Viêm não, viêm màng não virus.
 ! Đạm nhiều, tế bào vắng.
-?E5.4
-Bé 9 tuổi yếu hai chân 2 ngày, bí tiểu, mất cảm giác từ rốn trở xuống, phản xạ ban đầu giảm. Bước cấp cứu?
+?E5.4 CL
+Trẻ nam, 9 tuổi, nhập khoa Cấp cứu vì yếu hai chân 2 ngày và bí tiểu.
+Bệnh sử: Đau lưng giữa, không chấn thương.
+Tiền sử: Cảm cúm tuần trước.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 104/66 mmHg, nhiệt độ 37,3 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Sức cơ hai chân 1/5, phản xạ giảm, mất cảm giác từ rốn trở xuống, cầu bàng quang.
+? Bước cấp cứu phù hợp nhất là gì?
 + MRI tủy sống ngay :: Mức cảm giác, bí tiểu: bệnh tủy, loại chèn ép.
 - IVIG 5 ngày, khỏi cần chụp phim :: Bỏ sót chèn ép tủy.
 - Điện cơ sau hai tuần theo dõi :: Trễ.
 - Kali uống và cho về nhà nghỉ :: Không có hạ kali.
 ! Có đường ranh cảm giác: chụp tủy.
-?E6.5
-Bé 11 tuổi được chẩn đoán GBS, đỡ sau IVIG, nhưng yếu tái phát lần thứ 4 vào tuần 12, vẫn mất phản xạ, đạm dịch não tủy cao. Hướng đổi chẩn đoán và thuốc?
+?E6.5 CD
+Trẻ gái, 11 tuổi, nhập viện vì yếu tái phát lần thứ 4 vào tuần 12.
+Bệnh sử: Mỗi lần đỡ sau IVIG rồi yếu lại sau 2–3 tuần.
+Tiền sử: Được chẩn đoán hội chứng Guillain-Barré 3 tháng trước.
+Khám: Tỉnh, tiếp xúc tốt, mạch 88 lần/phút, huyết áp 104/64 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Sức cơ gốc và ngọn chi 3/5, mất phản xạ gân cơ.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: đạm 1,6 g/L, 3 bạch cầu.
+? Hướng đổi chẩn đoán và thuốc phù hợp nhất là gì?
 + CIDP; corticoid hoặc IVIG duy trì :: Tiến triển > 8 tuần, tái phát nhiều lần.
 - GBS nặng; chờ thêm vì sẽ tự hồi phục :: Vượt diễn tiến GBS.
 - Bại liệt sau tiêm chủng; chỉ vật lý trị liệu :: Không đối xứng, một lần.
@@ -462,57 +658,105 @@ Bé 11 tuổi được chẩn đoán GBS, đỡ sau IVIG, nhưng yếu tái phá
 - CK không cao như Duchenne.
 !! Bẫy thi: SMA **còn cảm giác**, **cơ mắt không liệt**.
 == Q
-?P3
-Bé 3 tháng mềm nhũn, nằm như ếch, không giữ được đầu, mất phản xạ gân cơ, lưỡi rung lăn tăn, thở bụng, nhưng mắt nhìn theo linh hoạt và cười. Xét nghiệm đúng?
+?P3 CL
+Trẻ nam, 3 tháng tuổi, đến khám vì mềm nhũn.
+Bệnh sử: Không giữ được đầu, bú chậm.
+Tiền sử: Sinh đủ tháng, thai máy yếu tháng cuối.
+Khám: Mắt nhìn theo linh hoạt, biết cười, mạch 144 lần/phút, huyết áp 80/44 mmHg, nhiệt độ 36,8 độ C, nhịp thở 46 lần/phút, SpO2 96% (khí trời). Nằm như ếch, mất phản xạ gân cơ, lưỡi rung lăn tăn, thở bụng.
+Xét nghiệm cận lâm sàng:
+CK 180 U/L.
+? Xét nghiệm phù hợp nhất là gì?
 + Tìm mất exon 7 gen SMN1 :: Teo cơ tủy sống type 1.
 - Sinh thiết cơ đùi và nhuộm men :: Xâm lấn, không cần.
 - MRI cột sống thắt lưng có thuốc :: Không phải bệnh chèn ép.
 - Kháng thể kháng thụ thể acetylcholine :: Nhược cơ, không rung lưỡi.
 ! Lưỡi rung, mắt sáng: SMN1.
-?P4
-Bé 2 tuổi ngồi vững từ 8 tháng nhưng chưa từng đứng hay đi, run tay, mất phản xạ gối, trí tuệ tốt, SMN1 mất exon 7. Phân type?
+?P4 CD
+Trẻ gái, 2 tuổi, đến khám vì chưa biết đứng.
+Bệnh sử: Ngồi vững từ 8 tháng nhưng chưa từng đứng hay đi. Trí tuệ tốt.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 36,7 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Run tay, mất phản xạ gối, yếu gốc chi hai chân.
+Xét nghiệm cận lâm sàng:
+Xét nghiệm gen: SMN1 mất exon 7.
+? Phân type phù hợp nhất là gì?
 + Type 2 :: Ngồi được, không đi được.
 - Type 1 :: Không bao giờ ngồi được.
 - Type 3 :: Đi được một thời gian.
 - Type 0 :: Yếu ngay từ trước sinh.
 ! Mốc cao nhất đặt tên type: ngồi là 2.
-?P5
-Sàng lọc sơ sinh: bé 10 ngày tuổi mất đồng hợp SMN1, 2 bản SMN2, khám hoàn toàn bình thường. Gia đình muốn "chờ có triệu chứng hãy chữa". Tư vấn?
+?P5 GT
+Trẻ nam, 10 ngày tuổi, được gọi lại sau sàng lọc sơ sinh, gia đình muốn "chờ có triệu chứng hãy chữa".
+Bệnh sử: Bú tốt, khóc to.
+Tiền sử: Sinh đủ tháng.
+Khám: Hồng, mạch 140 lần/phút, huyết áp 70/40 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Trương lực cơ và phản xạ hoàn toàn bình thường.
+Xét nghiệm cận lâm sàng:
+Mất đồng hợp SMN1, 2 bản SMN2.
+? Tư vấn phù hợp nhất là gì?
 + Điều trị ngay, vì tế bào vận động mất không lấy lại được :: 2 bản SMN2 thường thành type 1.
 - Đồng ý chờ, vì hai bản SMN2 nghĩa là sẽ không phát bệnh :: Khoảng 80% là type 1.
 - Theo dõi mỗi năm một lần, chỉ chữa khi bé không ngồi được :: Quá trễ.
 - Không có thuốc nào hiệu quả, chỉ cần chăm sóc nâng đỡ thôi :: Đã có 3 thuốc.
 ! Chữa lúc bé còn đạp khỏe.
-?P4
-Bé 9 tháng SMA type 1, vừa truyền onasemnogene 10 ngày trước, nay mệt, ALT 620, INR bình thường, tiểu cầu 90.000. Hướng xử trí?
+?P4 TH
+Trẻ gái, 9 tháng tuổi, tái khám 10 ngày sau truyền onasemnogene.
+Bệnh sử: Mệt, bú kém 2 ngày.
+Tiền sử: Teo cơ tủy type 1. Đang uống corticoid theo phác đồ.
+Khám: Tỉnh, mạch 138 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 36,9 độ C, nhịp thở 42 lần/phút, SpO2 96% (khí trời). Không vàng da, gan 2 cm.
+Xét nghiệm cận lâm sàng:
+ALT 620 U/L; INR bình thường; tiểu cầu 90.000/mm3.
+? Hướng xử trí phù hợp nhất là gì?
 + Tăng và kéo dài corticoid, theo dõi sát :: Phản ứng miễn dịch với vector ở gan.
 - Truyền thêm một liều gen trị liệu nữa :: Chỉ dùng một lần.
 - Ngưng corticoid vì sợ nhiễm trùng gan :: Làm viêm gan nặng hơn.
 - Ghép gan khẩn cấp ngay trong ngày hôm nay :: INR bình thường, chưa có chỉ định.
 ! Gen vào, gan kêu: steroid.
-?P5
-Bé trai 5 tuổi đi lạch bạch, đứng dậy phải vịn tay lên đùi, bắp chân to chắc, phản xạ gót còn, CK 14.000. Vì sao không phải SMA type 3?
+?P5 CD
+Trẻ nam, 5 tuổi, đến khám vì đi lạch bạch, học viên nghĩ teo cơ tủy type 3.
+Bệnh sử: Hay té, khó leo cầu thang.
+Tiền sử: Cậu ruột mất lúc 20 tuổi vì "yếu cơ".
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Đứng dậy phải vịn tay lên đùi, bắp chân to chắc, phản xạ gót còn.
+Xét nghiệm cận lâm sàng:
+CK 14.000 U/L.
+? Lý do phù hợp nhất để không nghĩ teo cơ tủy type 3 là gì?
 + CK rất cao và bắp chân to gợi ý loạn dưỡng cơ Duchenne :: SMA có CK gần bình thường.
 - SMA type 3 luôn khởi phát trước sáu tháng tuổi, không trễ hơn :: Đó là type 1.
 - SMA không bao giờ có dấu vịn tay lên đùi khi đứng dậy :: Có thể gặp vì yếu gốc chi.
 - SMA chỉ có ở bé gái nên bé trai 5 tuổi không thể mắc bệnh :: Lặn nhiễm sắc thể thường.
 ! CK mười nghìn: bệnh ở cơ, không ở tủy.
-?E1.3T
-Kiểu di truyền của teo cơ tủy sống 5q?
+?E1.3 CS
+Hai vợ chồng khỏe mạnh đến phòng tư vấn di truyền sau khi con trai đầu được xác định teo cơ tủy sống 5q, nhà chồng cho rằng "bệnh do bên mẹ".
+Bệnh sử: Vợ 29 tuổi, chồng 31 tuổi, dự định sinh thêm con.
+Tiền sử: Không ai trong hai gia đình yếu cơ.
+Khám: Cả hai có sức cơ bình thường.
+Xét nghiệm cận lâm sàng:
+Cả hai đều mang một bản SMN1 bị mất.
+? Kiểu di truyền phù hợp nhất để giải thích là gì?
 + Lặn, nhiễm sắc thể thường :: Cha mẹ mang gen, con 25% bệnh.
 - Trội, nhiễm sắc thể thường :: Không đúng.
 - Lặn liên kết giới tính X :: Đó là Duchenne.
 - Di truyền ty thể theo mẹ :: Không đúng.
 ! Hai người khỏe mang gen: một phần tư.
-?E2.4
-Yếu tố di truyền nào giúp tiên lượng độ nặng của SMA?
+?E2.4 TL
+Trẻ gái, 4 tháng tuổi, vừa được chẩn đoán teo cơ tủy sống, cha mẹ hỏi bệnh của con sẽ nặng tới mức nào.
+Bệnh sử: Chưa lật, đạp chân yếu dần.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 96% (khí trời). Mất phản xạ gân cơ, thở bụng nhẹ.
+Xét nghiệm cận lâm sàng:
+Mất đồng hợp exon 7 gen SMN1.
+? Yếu tố di truyền phù hợp nhất giúp tiên lượng độ nặng là gì?
 + Số bản sao gen SMN2 :: Càng nhiều càng nhẹ.
 - Nhóm máu ABO của mẹ :: Không liên quan.
 - Kích thước mất đoạn dystrophin :: Của Duchenne.
 - Số lần lặp CGG gen FMR1 :: Của hội chứng X dễ gãy.
 ! SMN2 là bánh dự phòng.
-?E3.5
-Chị của một thai phụ có con mất vì SMA type 1. Thai phụ 9 tuần, chồng khỏe, không ai trong nhà chồng bị. Kế hoạch tư vấn hợp lý?
+?E3.5 PB
+Thai phụ 26 tuổi, thai 9 tuần, đến tư vấn vì có em gái mất một con do teo cơ tủy type 1.
+Bệnh sử: Khỏe, nghén nhẹ.
+Tiền sử: Con so. Chồng khỏe, không ai trong nhà chồng bị.
+Khám: Tỉnh, tiếp xúc tốt, mạch 80 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời).
+Xét nghiệm cận lâm sàng:
+Siêu âm: một thai sống trong tử cung, tương ứng 9 tuần.
+? Kế hoạch tư vấn phù hợp nhất là gì?
 + Xét nghiệm mang gen cho cả hai, cùng mang thì sinh thiết gai nhau :: Tần suất mang gen dân số khoảng 1/50.
 - Trấn an vì bệnh chỉ truyền qua người mẹ có con đã bị bệnh trước đó :: Thai phụ có 50% khả năng mang gen.
 - Đợi sinh xong rồi xét nghiệm bé khi bé có dấu hiệu yếu cơ rõ :: Trễ.
@@ -557,57 +801,106 @@ Chị của một thai phụ có con mất vì SMA type 1. Thai phụ 9 tuần, 
 - Loại HSV trước, cho acyclovir trong lúc chờ.
 !! Bẫy thi: viêm tủy **≥ 3 đốt sống** gợi NMOSD hoặc MOG, không phải đa xơ cứng.
 == Q
-?P3
-Bé 5 tuổi 2 tuần sau cúm: lơ mơ, đi không vững, yếu nửa người trái. MRI: nhiều ổ lớn 2–3 cm bờ mờ ở chất trắng hai bán cầu và đồi thị. PCR HSV âm. Chẩn đoán?
+?P3 CD
+Trẻ nam, 5 tuổi, nhập viện vì lơ mơ và đi không vững.
+Bệnh sử: Yếu nửa người trái từ hôm qua.
+Tiền sử: Cúm 2 tuần trước.
+Khám: Lơ mơ, mạch 112 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,8 độ C, nhịp thở 24 lần/phút, SpO2 98% (khí trời). Sức cơ tay chân trái 3/5, phản xạ tăng.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy: PCR HSV âm tính.
+MRI não: nhiều ổ lớn 2–3 cm bờ mờ ở chất trắng hai bán cầu và đồi thị.
+? Chẩn đoán phù hợp nhất là gì?
 + Viêm não tủy lan tỏa cấp (ADEM) :: Có bệnh não, đa ổ lớn sau nhiễm trùng.
 - Đa xơ cứng :: Không có bệnh não, ổ nhỏ, từng đợt.
 - Hội chứng Guillain-Barré :: Bệnh thần kinh ngoại biên.
 - Viêm màng não lao :: Bán cấp, đường thấp.
 ! Lơ mơ và nhiều ổ to: ADEM.
-?P4
-Bé gái 13 tuổi mờ mắt trái, đau khi liếc 1 tháng trước. Nay nấc và ói 10 ngày, yếu hai chân, bí tiểu. MRI tủy sáng từ C4 đến T2. Kháng thể cần tìm?
+?P4 CL
+Trẻ gái, 13 tuổi, nhập viện vì yếu hai chân và bí tiểu.
+Bệnh sử: Nấc và ói 10 ngày nay.
+Tiền sử: Mờ mắt trái, đau khi liếc 1 tháng trước.
+Khám: Tỉnh, mạch 92 lần/phút, huyết áp 108/68 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98% (khí trời). Sức cơ hai chân 2/5, cầu bàng quang.
+Xét nghiệm cận lâm sàng:
+MRI tủy: sáng từ C4 đến T2.
+? Kháng thể cần tìm phù hợp nhất là gì?
 + Anti-aquaporin 4 :: NMOSD: thị thần kinh, vùng cuối hành não, tủy dài.
 - Anti-GQ1b :: Miller Fisher.
 - Anti-GAD65 :: Đái tháo đường, người cứng.
 - Anti-Jo-1 :: Viêm cơ.
 ! Mắt – nấc – tủy dài: AQP4.
-?P5
-Bé gái 12 tuổi viêm thị thần kinh hai mắt và viêm tủy dài, kháng thể anti-AQP4 dương. Bác sĩ định dùng interferon beta "như đa xơ cứng". Góp ý đúng?
+?P5 AT
+Trẻ gái, 12 tuổi, nằm viện vì viêm thị thần kinh hai mắt và viêm tủy dài, bác sĩ định dùng interferon beta "như đa xơ cứng".
+Bệnh sử: Đã đỡ sau methylprednisolone.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Thị lực mắt phải 3/10, sức cơ hai chân 4/5.
+Xét nghiệm cận lâm sàng:
+Kháng thể anti-AQP4 dương tính.
+? Góp ý phù hợp nhất là gì?
 + Không dùng, vì làm NMOSD nặng hơn; chọn rituximab :: Cơ chế do tế bào B và bổ thể.
 - Đồng ý, vì hai bệnh giống nhau và dùng thuốc như nhau :: Điều trị khác hẳn.
 - Không cần thuốc phòng vì NMOSD chỉ xảy ra một lần :: Tái phát nhiều, gây mù, liệt.
 - Dùng prednisone liều cao suốt đời là lựa chọn tốt nhất :: Độc tính lớn, đã có thuốc nhắm đích.
 ! AQP4 không ưa interferon.
-?P4
-Bé 7 tuổi yếu hai chân từ sáng, bí tiểu, mất cảm giác đau từ ngang núm vú trở xuống, sốt nhẹ tuần trước. Bước đầu tiên?
+?P4 CL
+Trẻ nam, 7 tuổi, nhập khoa Cấp cứu vì yếu hai chân từ sáng.
+Bệnh sử: Bí tiểu, đau lưng.
+Tiền sử: Sốt nhẹ tuần trước.
+Khám: Tỉnh, mạch 98 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,2 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Sức cơ hai chân 1/5, mất cảm giác đau từ ngang núm vú trở xuống.
+? Bước đầu tiên phù hợp nhất là gì?
 + MRI tủy cấp cứu :: Phải loại áp-xe, máu tụ, u chèn tủy.
 - Methylprednisolone rồi chụp tuần sau :: Có thể bỏ sót áp-xe ngoài màng cứng.
 - Điện cơ và tốc độ dẫn truyền thần kinh :: Không loại chèn ép.
 - Tập vật lý trị liệu và theo dõi ở nhà :: Mất cơ hội cứu tủy.
 ! Có đường ranh cảm giác: chụp trong đêm.
-?P5
-Bé 4 tuổi cúm A ngày 2, sốt 40 °C, 6 giờ sau hôn mê, co giật. AST 900, tiểu cầu 88.000, NH₃ bình thường. MRI: tổn thương đồi thị đối xứng hai bên có xuất huyết. Điều trị cần khởi đầu sớm nhất?
+?P5 TH
+Trẻ gái, 4 tuổi, nhập khoa Hồi sức vì hôn mê và co giật.
+Bệnh sử: Cúm A ngày 2, hôn mê 6 giờ sau khi sốt cao.
+Tiền sử: Khỏe mạnh.
+Khám: Glasgow 6, mạch 158 lần/phút, huyết áp 92/50 mmHg, nhiệt độ 40 độ C, nhịp thở 30 lần/phút, SpO2 95% (đang thở oxy). Cổ mềm, phản xạ tăng.
+Xét nghiệm cận lâm sàng:
+AST 900 U/L; tiểu cầu 88.000/mm3; NH₃ bình thường.
+MRI não: tổn thương đồi thị đối xứng hai bên có xuất huyết.
+? Điều trị cần khởi đầu sớm nhất, phù hợp nhất là gì?
 + Methylprednisolone xung, xét tocilizumab, hồi sức :: Bệnh não hoại tử cấp do bão cytokine.
 - Rituximab mỗi tuần trong bốn tuần, chờ kháng thể :: Miễn dịch bẩm sinh, không do kháng thể.
 - Chỉ oseltamivir và hạ sốt, theo dõi thêm ba ngày :: Tiến triển rất nhanh, tử vong cao.
 - Lactulose và hạn chế đạm vì bệnh não do suy gan cấp :: NH₃ bình thường.
 ! Cúm, hôn mê vài giờ, đồi thị hai bên: ANE.
-?E4.3T
-Dấu hiệu bắt buộc để chẩn đoán ADEM ở trẻ em?
+?E4.3 CD
+Trẻ gái, 6 tuổi, nhập viện vì yếu hai chân sau viêm họng 10 ngày, học viên định ghi chẩn đoán viêm não tủy lan tỏa cấp.
+Bệnh sử: Nhức đầu, đi loạng choạng 3 ngày.
+Tiền sử: Khỏe mạnh.
+Khám: Mạch 102 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 37,6 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Sức cơ hai chân 4/5, phản xạ tăng.
+Bối cảnh: Bác sĩ hướng dẫn nhắc học viên hỏi thêm mẹ và khám lại một dấu hiệu bắt buộc phải có.
+Xét nghiệm cận lâm sàng:
+MRI não: vài ổ lớn bờ mờ ở chất trắng.
+? Dấu hiệu phù hợp nhất cần tìm thêm là gì?
 + Bệnh não: thay đổi hành vi hoặc tri giác :: Không giải thích bằng sốt.
 - Đau khi liếc mắt :: Gợi viêm thị thần kinh.
 - Dải oligoclonal dịch não tủy :: Gợi đa xơ cứng.
 - Mất phản xạ gân cơ tứ chi :: Gợi Guillain-Barré.
 ! E trong ADEM là não.
-?E5.4
-Bé 6 tuổi ADEM đã khỏi, 5 tháng sau viêm thị thần kinh hai bên. Kháng thể nào nhiều khả năng dương?
+?E5.4 CL
+Trẻ nam, 6 tuổi, nhập viện vì mờ hai mắt.
+Bệnh sử: Đau khi liếc 3 ngày.
+Tiền sử: Viêm não tủy lan tỏa cấp 5 tháng trước, đã khỏi.
+Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Thị lực hai mắt 1/10, phù gai thị hai bên.
+Xét nghiệm cận lâm sàng:
+MRI: viêm hai dây thần kinh thị, đoạn dài phía trước.
+? Kháng thể phù hợp nhất nhiều khả năng dương tính là gì?
 + Anti-MOG :: Trẻ nhỏ, ADEM rồi viêm thị thần kinh, hay tái phát.
 - Anti-AQP4 :: Thiếu niên, tủy dài, nấc.
 - Anti-LGI1 :: Người lớn, cơn loạn trương lực mặt – tay.
 - Anti-MuSK :: Nhược cơ.
 ! Trẻ nhỏ tái phát: MOG.
-?E6.5
-Bé gái 14 tuổi viêm não anti-NMDAR đã dùng methylprednisolone và IVIG 2 tuần chưa đỡ. Siêu âm có u quái buồng trứng phải 4 cm. Bước ưu tiên?
+?E6.5 PH
+Trẻ gái, 14 tuổi, nằm viện vì viêm não anti-NMDAR chưa đỡ sau 2 tuần.
+Bệnh sử: Đã dùng methylprednisolone và IVIG. Còn múa miệng, không nói.
+Tiền sử: Khỏe mạnh.
+Khám: Không giao tiếp, mạch 118 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 37,6 độ C, nhịp thở 22 lần/phút, SpO2 97% (khí trời). Tay chân múa vờn, bụng mềm.
+Xét nghiệm cận lâm sàng:
+Siêu âm: u quái buồng trứng phải 4 cm.
+? Bước ưu tiên phù hợp nhất là gì?
 + Cắt u, đồng thời bắt đầu rituximab :: Lấy nguồn kháng nguyên và chuyển bậc 2.
 - Lặp lại IVIG mỗi tháng, để u theo dõi đến 18 tuổi :: U còn kích thích kháng thể.
 - Ngưng mọi điều trị miễn dịch vì không có đáp ứng :: Cần leo thang.

@@ -670,64 +670,109 @@ AST 4.200 U/L; ALT 2.900 U/L; INR 2,1; đường huyết 52 mg/dL.
 - Nghỉ học 10–14 ngày.
 !! Bẫy thi: trẻ độ 3 có **huyết áp cao**, không phải thấp; tụt huyết áp là độ 4.
 == Q
-?P3
-Bé 2 tuổi loét miệng, bóng nước lòng bàn tay chân, sốt 38,2 °C 1 ngày, chơi được, ăn ít, không giật mình. Mạch 110. Phân độ và nơi điều trị?
+?P3 PH
+Trẻ nam, 2 tuổi, đến khám vì loét miệng và nổi bóng nước lòng bàn tay chân.
+Bệnh sử: Sốt 1 ngày, chơi được, ăn ít, không giật mình.
+Tiền sử: Khỏe mạnh, đi nhà trẻ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 110 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 38,2 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Vài vết loét ở khẩu cái, bóng nước 2–3 mm ở lòng bàn tay, bàn chân. Tim phổi bình thường.
+? Phân độ và nơi điều trị phù hợp nhất là gì?
 + Độ 1, ngoại trú, dặn dấu nặng, tái khám sớm :: Chỉ có sang thương da, miệng.
 - Độ 2a, nhập viện dùng phenobarbital uống :: Chưa có dấu thần kinh.
 - Độ 2b, truyền IVIG liên tục trong hai ngày :: Chưa đủ tiêu chuẩn.
 - Độ 3, đặt nội khí quản và cho milrinone :: Sai mức độ.
 ! Chỉ da và miệng: độ 1.
-?P4
-Bé 20 tháng tay chân miệng ngày 3, sốt 39,4 °C, trong lúc khám giật mình chới với 3 lần, đi loạng choạng, mạch 156 khi ngủ. Điều trị đặc hiệu?
+?P4 TH
+Trẻ gái, 20 tháng tuổi, nhập viện ngày 3 của bệnh tay chân miệng vì giật mình.
+Bệnh sử: Sốt cao từ hôm qua, đi loạng choạng.
+Tiền sử: Khỏe mạnh.
+Khám: Quấy, mạch 156 lần/phút, huyết áp 98/56 mmHg, nhiệt độ 39,4 độ C, nhịp thở 36 lần/phút, SpO2 98% (khí trời), mạch đo khi ngủ. Giật mình chới với 3 lần trong lúc khám, bóng nước ở lòng bàn chân.
+Xét nghiệm cận lâm sàng:
+Đường huyết 118 mg/dL; bạch cầu 14.200/mm3.
+? Điều trị đặc hiệu phù hợp nhất là gì?
 + IVIG 1 g/kg truyền tĩnh mạch :: Độ 2b nhóm 2: thất điều, mạch > 150. Sách ghi 2 ngày; Bộ Y tế 2024 chỉ 1 liều, thêm liều 2 khi nặng hơn.
 - Acyclovir tĩnh mạch 10 mg/kg :: Không tác dụng trên enterovirus.
 - Methylprednisolone 30 mg/kg :: Không dùng thường quy.
 - Ceftriaxone 100 mg/kg/ngày :: Không bội nhiễm.
 ! Loạng choạng, mạch nhanh: globulin.
-?P5
-Bé 18 tháng tay chân miệng ngày 4, vã mồ hôi, da nổi bông, mạch 188, HA 128/80, thở 58 rút lõm, SpO₂ 92%, phổi chưa ran. Thuốc tim mạch phù hợp lúc này?
+?P5 TH
+Trẻ nam, 18 tháng tuổi, nằm khoa Hồi sức ngày 4 của bệnh tay chân miệng.
+Bệnh sử: Giật mình nhiều từ hôm qua, vã mồ hôi 2 giờ nay.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 188 lần/phút, huyết áp 128/80 mmHg, nhiệt độ 39,2 độ C, nhịp thở 58 lần/phút, SpO2 92% (khí trời). Da nổi bông, rút lõm ngực, phổi chưa có ran.
+Xét nghiệm cận lâm sàng:
+Đường huyết 188 mg/dL.
+? Thuốc tim mạch phù hợp nhất lúc này là gì?
 + Milrinone :: Độ 3: huyết áp cao do bão giao cảm.
 - Dopamine :: Tăng co mạch, tăng nhịp, hại thêm.
 - Noradrenaline :: Huyết áp đang cao.
 - Truyền nhanh NaCl 40 mL/kg :: Gây phù phổi.
 ! Huyết áp cao, mồ hôi, mạch 188: milrinone và thở máy.
-?P4
-Bé 3 tuổi tay chân miệng đột ngột tím, sùi bọt hồng, SpO₂ 74%, HA 60/30. X-quang: mờ hình cánh bướm hai bên, bóng tim bình thường. Cơ chế phù phổi?
+?P4 CS
+Trẻ gái, 3 tuổi, nằm viện vì tay chân miệng, đột ngột tím.
+Bệnh sử: Sùi bọt hồng 10 phút nay. Giật mình nhiều từ hôm qua.
+Tiền sử: Khỏe mạnh, không bệnh tim.
+Khám: Lơ mơ, mạch 196 lần/phút, huyết áp 60/30 mmHg, nhiệt độ 39,6 độ C, nhịp thở 64 lần/phút, SpO2 74% (khí trời). Ran ẩm khắp hai phổi, chi lạnh.
+Xét nghiệm cận lâm sàng:
+X quang ngực: mờ hình cánh bướm hai bên, bóng tim bình thường.
+? Cơ chế phù phổi phù hợp nhất là gì?
 + Tổn thương thân não gây bão giao cảm :: Phù phổi thần kinh, tim không to.
 - Hở van hai lá cấp do thấp tim tiến triển :: Tim sẽ có âm thổi, to.
 - Quá tải dịch do suy thận cấp giai đoạn cuối :: Không có tiền sử, diễn tiến quá nhanh.
 - Viêm phổi do phế cầu lan tỏa cả hai bên phổi :: Không trào bọt hồng tức thì.
 ! Phổi ngập vì não.
-?P5
-Nhà trẻ có 4 ca tay chân miệng trong tuần. Biện pháp nào hiệu quả nhất?
+?P5 PB
+Một nhà trẻ báo trạm y tế có 4 trẻ mắc tay chân miệng trong một tuần.
+Bệnh sử: Cả 4 trẻ từ 18 đến 30 tháng, cùng một phòng, dùng chung đồ chơi nhựa.
+Bối cảnh: Phòng có 24 trẻ và 3 cô giáo. Có một bồn rửa tay, giờ ăn các cháu dùng khăn chung. Hai trẻ bệnh vẫn đang đi học.
+? Biện pháp phù hợp nhất là gì?
 + Rửa tay xà phòng, khử trùng đồ chơi, cho trẻ bệnh nghỉ :: Lây phân – miệng, virus sống lâu trên bề mặt.
 - Cho tất cả trẻ uống kháng sinh phòng ngừa trong 5 ngày :: Bệnh do virus.
 - Chỉ dùng gel cồn cho cô giáo, không cần rửa đồ chơi :: Cồn kém tác dụng với enterovirus.
 - Truyền IVIG cho mọi trẻ trong lớp để phòng biến chứng :: Không khả thi, không chỉ định.
 ! Xà phòng thắng cồn.
-?E1.3T
-Tác nhân nào thường gây tay chân miệng có biến chứng thần kinh nặng?
+?E1.3 CS
+Khoa Nhiễm có 3 trẻ tay chân miệng nặng trong một tuần, bác sĩ gửi phết họng và phân để tìm tác nhân.
+Bệnh sử: Cả 3 trẻ dưới 3 tuổi, sốt cao trên 39 độ C từ ngày 2, giật mình, run chi, một trẻ phải thở máy.
+Tiền sử: Khỏe mạnh trước đó, sống ở hai phường cạnh nhau.
+Khám: Cả ba có bóng nước lòng bàn tay chân, mạch nhanh, hai trẻ đi loạng choạng.
+Xét nghiệm cận lâm sàng:
+Dịch não tủy của cả ba: 40–110 bạch cầu, đa số lympho, đường bình thường.
+? Tác nhân phù hợp nhất là gì?
 + Enterovirus A71 :: Ái lực với thân não.
 - Coxsackie A16 :: Thường nhẹ.
 - Virus varicella zoster :: Gây thủy đậu.
 - Rotavirus :: Gây tiêu chảy.
 ! A71.
-?E2.4
-Bé 15 tháng tay chân miệng. Mẹ kể đêm qua giật mình 1 lần; lúc khám không thấy giật mình, sốt 38,5 °C, mạch 118, tỉnh. Phân độ?
+?E2.4 PH
+Trẻ nam, 15 tháng tuổi, đến khám ngày 2 của bệnh tay chân miệng.
+Bệnh sử: Mẹ kể đêm qua giật mình 1 lần. Ăn kém, không ói.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 38,5 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Không thấy giật mình trong lúc khám, đi vững, bóng nước ở lòng bàn chân.
+? Phân độ phù hợp nhất là gì?
 + Độ 2a :: Giật mình < 2 lần/30 phút theo bệnh sử, không thấy lúc khám.
 - Độ 1 :: Không có giật mình.
 - Độ 2b nhóm 1 :: Phải thấy lúc khám hoặc ≥ 2 lần/30 phút.
 - Độ 3 :: Phải có rối loạn thần kinh thực vật.
 ! Mẹ kể một lần, mắt mình không thấy: 2a.
-?E3.4
-Dấu hiệu nào phân biệt thủy đậu với tay chân miệng?
+?E3.4 CD
+Trẻ gái, 4 tuổi, đến khám vì nổi bóng nước, mẹ hỏi có phải tay chân miệng như bạn cùng lớp không.
+Bệnh sử: Sốt nhẹ 2 ngày. Lớp học vừa có ca tay chân miệng vừa có ca thủy đậu.
+Tiền sử: Chưa tiêm ngừa thủy đậu.
+Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 38 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Có bóng nước trên da, tim phổi bình thường, cổ mềm.
+? Đặc điểm phù hợp nhất hướng tới thủy đậu là gì?
 + Bóng nước nhiều lứa tuổi, chủ yếu ở thân mình, ngứa :: Thủy đậu.
 - Bóng nước nhỏ ở lòng bàn tay, lòng bàn chân và mông :: Tay chân miệng.
 - Loét miệng đau làm bé chảy nước miếng và bỏ bú :: Hay gặp ở tay chân miệng.
 - Có giật mình chới với lúc bé vừa thiu thiu ngủ :: Biến chứng tay chân miệng.
 ! Thủy đậu ở thân, tay chân miệng ở đầu chi.
-?E4.5
-Bé 2 tuổi tay chân miệng độ 2b đang theo dõi: 2 giờ qua mạch 148 → 172, HA 98 → 124, đường huyết 212 mg/dL, bắt đầu vã mồ hôi. Quyết định?
+?E4.5 PH
+Trẻ nam, 2 tuổi, nằm viện vì tay chân miệng độ 2b, đang được theo dõi mỗi giờ.
+Bệnh sử: 2 giờ qua mạch từ 148 lên 172 lần/phút, huyết áp tâm thu từ 98 lên 124 mmHg. Bắt đầu vã mồ hôi.
+Tiền sử: Khỏe mạnh.
+Khám: Lừ đừ, mạch 172 lần/phút, huyết áp 124/78 mmHg, nhiệt độ 39,3 độ C, nhịp thở 48 lần/phút, SpO2 94% (khí trời). Giật mình khi chạm, chi mát.
+Xét nghiệm cận lâm sàng:
+Đường huyết 212 mg/dL.
+? Quyết định phù hợp nhất là gì?
 + Chuyển hồi sức, đặt nội khí quản sớm, milrinone :: Đang vào độ 3, không chờ phù phổi.
 - Theo dõi thêm sáu giờ rồi đánh giá lại phân độ :: Có thể chết trong vài giờ.
 - Tiêm insulin vì đường huyết trên 200 mg/dL :: Tăng đường do stress.

@@ -38,57 +38,96 @@
 - Dạ dày nhỏ: bú cữ nhỏ, nhiều lần.
 !! Bẫy thi: đi cầu **thưa** ở trẻ bú mẹ hoàn toàn mà **phân mềm** là bình thường.
 == Q
-?P3
-Bé 2 tháng bú mẹ hoàn toàn, 6 ngày mới đi cầu một lần, phân vàng mềm, bụng xẹp, tăng 1 kg/tháng, bú vui. Mẹ xin thuốc xổ. Trả lời?
+?P3 GT
+Trẻ gái, 2 tháng tuổi, đến khám vì 6 ngày mới đi cầu một lần, mẹ xin thuốc xổ.
+Bệnh sử: Bú mẹ hoàn toàn, bú vui, phân vàng mềm.
+Tiền sử: Sinh đủ tháng, đi phân su trong ngày đầu.
+Khám: Tỉnh, mạch 142 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Bụng xẹp, tăng 1 kg/tháng.
+? Trả lời phù hợp nhất là gì?
 + Bình thường, tiếp tục bú mẹ, không thuốc :: Sữa mẹ hấp thu gần hết.
 - Glycerin đặt hậu môn mỗi ngày một ống :: Không cần, gây lệ thuộc.
 - Đổi sang sữa công thức cho dễ đi cầu :: Sẽ táo bón hơn.
 - Sinh thiết trực tràng tìm Hirschsprung :: Không có dấu gợi ý.
 ! Đếm độ cứng, đừng đếm số ngày.
-?P4
-Trẻ sơ sinh đủ tháng 50 giờ tuổi chưa đi phân su, bụng chướng dần, ói xanh, thăm trực tràng thấy phân và hơi phụt ra. Nghĩ đến?
+?P4 CD
+Trẻ nam, 50 giờ tuổi, sinh đủ tháng, chưa đi phân su.
+Bệnh sử: Bụng chướng dần, ói xanh.
+Tiền sử: Mẹ khỏe, không dùng thuốc.
+Khám: Quấy, mạch 152 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 50 lần/phút, SpO2 97% (khí trời). Bụng chướng, thăm trực tràng thấy phân và hơi phụt ra.
+Xét nghiệm cận lâm sàng:
+X quang bụng: các quai ruột giãn, không thấy hơi ở trực tràng.
+? Chẩn đoán phù hợp nhất là gì?
 + Bệnh Hirschsprung :: Chậm phân su, tháo tung khi thăm trực tràng.
 - Trào ngược sinh lý :: Không ói xanh, không chướng.
 - Hẹp phì đại môn vị :: Ói sữa lúc 3–5 tuần.
 - Không dung nạp lactose :: Tiêu lỏng, không chậm phân su.
 ! 48 giờ chưa có phân su: báo động.
-?P5
-Bà nội muốn cho cháu 3 tháng ăn bột "cho cứng cáp". Lý do sinh lý đúng nhất để từ chối?
+?P5 PB
+Trẻ nam, 3 tháng tuổi, đến khám sức khỏe, bà nội muốn cho cháu ăn bột "cho cứng cáp".
+Bệnh sử: Bú mẹ hoàn toàn, tăng cân tốt.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 140 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Cân nặng 6,2 kg, khám bình thường.
+? Lý do sinh lý phù hợp nhất để từ chối là gì?
 + Men amylase tụy còn thấp, thận và ruột chưa sẵn sàng :: Ăn dặm khi tròn 6 tháng.
 - Dạ dày trẻ 3 tháng không tiết ra được chút acid nào cả :: Có tiết, chỉ ít hơn.
 - Ruột non của trẻ 3 tháng ngắn hơn ruột của người lớn nhiều :: Không phải lý do chính.
 - Trẻ 3 tháng chưa có vi khuẩn trong đường ruột để tiêu bột :: Đã có từ ngày đầu.
 ! Tụy chưa có men thì bột thành gánh nặng.
-?P4
-Bé 10 tháng khỏe, khám sức khỏe: gan mềm, bờ sắc, dưới sườn phải 1,5 cm, lách không sờ thấy, tăng trưởng tốt. Đánh giá?
+?P4 BS
+Trẻ gái, 10 tháng tuổi, khám sức khỏe định kỳ, bác sĩ sờ thấy gan dưới bờ sườn.
+Bệnh sử: Khỏe, ăn dặm tốt.
+Tiền sử: Sinh đủ tháng, tiêm chủng đủ.
+Khám: Tỉnh, tiếp xúc tốt, mạch 124 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Gan mềm, bờ sắc, dưới sườn phải 1,5 cm, lách không sờ thấy, tăng trưởng tốt.
+? Đánh giá phù hợp nhất là gì?
 + Bình thường ở tuổi này :: Gan trẻ nhỏ to tương đối.
 - Gan to, cần sinh thiết gan :: Quá mức.
 - Suy tim ứ huyết, cho lợi tiểu :: Không có dấu suy tim.
 - Viêm gan B, làm HBV DNA ngay :: Không có gợi ý.
 ! Một đến hai cm: cho qua.
-?P5
-Bé sinh 30 tuần, bú sữa mẹ, bụng chướng nhẹ, tiêu lỏng có acid, chất khử trong phân dương. Ngày tuổi 10. Giải thích?
+?P5 CS
+Trẻ nam, 10 ngày tuổi, sinh lúc 30 tuần, bụng chướng nhẹ và tiêu lỏng.
+Bệnh sử: Bú sữa mẹ, không ói, không tiêu máu.
+Tiền sử: Đã ngưng thở CPAP 3 ngày.
+Khám: Hồng, mạch 154 lần/phút, huyết áp 60/34 mmHg, nhiệt độ 36,7 độ C, nhịp thở 48 lần/phút, SpO2 97% (khí trời). Bụng mềm, hăm đỏ quanh hậu môn.
+Xét nghiệm cận lâm sàng:
+Phân có acid, chất khử dương tính.
+? Giải thích phù hợp nhất là gì?
 + Lactase chưa đủ do sinh trước 36 tuần :: Thường cải thiện dần khi lớn.
 - Dị ứng đạm bò từ sữa mẹ, cần ngưng bú mẹ ngay :: Chưa có căn cứ.
 - Thiếu lactase bẩm sinh, phải kiêng sữa suốt đời :: Rất hiếm.
 - Xơ nang, phải uống men tụy trong mọi bữa bú :: Không phù hợp.
 ! Lactase chín muồi lúc 36 tuần.
-?E1.3T
-Bộ răng sữa đầy đủ gồm bao nhiêu răng?
+?E1.3 BS
+Trẻ nam, 3 tuổi, đi khám răng ở trường mầm non, cô giáo hỏi trẻ đã mọc đủ răng sữa chưa.
+Bệnh sử: Ăn nhai tốt, không đau răng.
+Tiền sử: Mọc răng đầu lúc 7 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 104 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Mỗi hàm bên phải và bên trái đều có 2 răng cửa, 1 răng nanh, 2 răng cối sữa.
+? Số răng phù hợp nhất với một bộ răng sữa đầy đủ là bao nhiêu?
 + 20 :: Thường đủ lúc 2,5–3 tuổi.
 - 16 :: Chưa đủ.
 - 24 :: Có răng vĩnh viễn.
 - 28 :: Răng vĩnh viễn chưa có răng khôn.
 ! 20.
-?E2.4
-Bé 5 tuần vàng da, phân trắng như phấn, nước tiểu sậm, gan chắc 3 cm. Đặc điểm nào của phân gợi ý bệnh phải mổ sớm?
+?E2.4 BS
+Trẻ gái, 5 tuần tuổi, đến khám vì vàng da kéo dài.
+Bệnh sử: Bú tốt, nước tiểu sậm. Mẹ mang theo tã và hình chụp phân trong tuần.
+Tiền sử: Sinh đủ tháng.
+Khám: Tỉnh, mạch 144 lần/phút, huyết áp 76/42 mmHg, nhiệt độ 36,8 độ C, nhịp thở 42 lần/phút, SpO2 99% (khí trời). Vàng da, gan chắc 3 cm.
+Xét nghiệm cận lâm sàng:
+Bilirubin toàn phần 9,2 mg/dL, trực tiếp 6,1 mg/dL.
+? Đặc điểm phân phù hợp nhất gợi ý bệnh phải mổ sớm là gì?
 + Phân bạc màu :: Mật không xuống ruột: teo đường mật.
 - Phân vàng sệt mùi chua :: Bú mẹ bình thường.
 - Phân xanh có hạt trắng :: Hay gặp, lành tính.
 - Phân đặc màu vàng nhạt :: Hay gặp ở trẻ bú sữa bò.
 ! Phân mất màu: mất mật.
-?E3.5
-Vì sao trẻ nhỏ dễ bị lồng ruột và xoắn ruột hơn người lớn?
+?E3.5 CS
+Trẻ trai, 8 tháng tuổi, đang được mổ vì xoắn ruột, sinh viên hỏi vì sao trẻ nhỏ dễ bị lồng ruột và xoắn ruột hơn người lớn.
+Bệnh sử: Ói dịch xanh, khóc thét 6 giờ trước mổ.
+Tiền sử: Sinh đủ tháng, khỏe mạnh.
+Khám: Trước mổ: mạch 162 lần/phút, huyết áp 78/42 mmHg, nhiệt độ 37,4 độ C, nhịp thở 42 lần/phút, SpO2 97% (khí trời), bụng chướng.
+Bối cảnh: Trong mổ, bác sĩ chỉ cho sinh viên xem mạc treo và manh tràng của trẻ.
+? Giải thích phù hợp nhất là gì?
 + Mạc treo dài, manh tràng và ruột di động nhiều :: Ruột dễ chui, dễ xoay.
 - Cơ thành ruột rất dày nên nhu động mạnh hơn hẳn :: Cơ ruột trẻ mỏng.
 - Ruột già của trẻ dài hơn ruột non gấp nhiều lần :: Không đúng.
@@ -131,64 +170,114 @@ Vì sao trẻ nhỏ dễ bị lồng ruột và xoắn ruột hơn người lớ
 - Chưa rõ: theo dõi, khám lại.
 !! Bẫy thi: viêm phổi **thùy dưới** có thể chỉ biểu hiện bằng **đau bụng, sốt**.
 == Q
-?P3
-Bé 9 tháng khóc thét từng cơn, co chân, mỗi 15 phút, giữa cơn lừ đừ, ói 3 lần. Bụng mềm, sờ khối ở hạ sườn phải, chưa tiêu máu. Huyết động ổn. Bước kế?
+?P3 PH
+Trẻ nam, 9 tháng tuổi, nhập khoa Cấp cứu vì khóc thét từng cơn, co chân.
+Bệnh sử: Mỗi cơn cách 15 phút, giữa cơn lừ đừ, ói 3 lần, chưa tiêu máu.
+Tiền sử: Viêm hô hấp trên tuần trước.
+Khám: Lừ đừ giữa các cơn, mạch 138 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 37,2 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Bụng mềm, sờ khối ở hạ sườn phải.
+? Bước tiếp theo phù hợp nhất là gì?
 + Siêu âm bụng, xác định thì bơm hơi tháo lồng :: Lồng ruột sớm, chưa viêm phúc mạc.
 - Chờ có tiêu máu rồi mới chụp hình ảnh :: Tiêu máu là dấu muộn.
 - Mổ mở ngay, không cần làm siêu âm trước :: Chưa có thủng, viêm phúc mạc.
 - Simethicone và cho về vì đau bụng colic :: Bỏ sót.
 ! Khóc theo giờ hẹn: tìm hình bia.
-?P4
-Bé trai 13 tuổi đau bụng dưới phải đột ngột 3 giờ, ói, không sốt. Bụng mềm. Bác sĩ định siêu âm ruột thừa. Điều quan trọng chưa làm?
+?P4 BS
+Trẻ nam, 13 tuổi, nhập khoa Cấp cứu vì đau bụng dưới phải đột ngột 3 giờ, bác sĩ định siêu âm ruột thừa.
+Bệnh sử: Ói 2 lần, không sốt.
+Tiền sử: Khỏe mạnh.
+Khám: Đau nhiều, mạch 104 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Bụng mềm, không đề kháng.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 9.800/mm3.
+? Điều quan trọng chưa làm, phù hợp nhất là gì?
 + Khám bìu :: Xoắn tinh hoàn, cần mổ trong 6 giờ.
 - Nội soi dạ dày tìm loét :: Không gấp.
 - Test hơi thở tìm H. pylori :: Không liên quan.
 - Đo điện tâm đồ 12 chuyển đạo :: Ít giá trị.
 ! Đau bụng ở bé trai: xem bìu.
-?P5
-Bé 6 tuổi đau bụng, ói 1 ngày, bụng ấn đau lan tỏa, thở 44 sâu, khát nhiều, sụt 3 kg, tiểu dầm tuần này. Phòng mổ đã được báo "viêm ruột thừa". Xét nghiệm làm trong 1 phút có thể thay đổi tất cả?
+?P5 AT 13
+Trẻ gái, 6 tuổi, nhập khoa Cấp cứu vì đau bụng và ói 1 ngày, phòng mổ đã được báo "viêm ruột thừa".
+Bệnh sử: Khát nhiều, sụt 3 kg, tiểu dầm tuần này.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 134 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 37 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời). Thở sâu, môi khô, bụng ấn đau lan tỏa.
+? Xét nghiệm làm trong 1 phút phù hợp nhất, có thể thay đổi tất cả, là gì?
 + Đường huyết mao mạch :: Nhiễm toan ceton gây đau bụng.
 - CRP định lượng nhanh :: Không phân biệt.
 - Siêu âm bụng lần thứ hai :: Không nhanh, không trúng hướng.
 - Nhóm máu và phản ứng chéo :: Chuẩn bị mổ, không chẩn đoán.
 ! Thở sâu và đau bụng: chích ngón tay.
-?P4
-Bé 4 tuổi sốt 39,8 °C, đau bụng vùng trên phải, ói 1 lần, thở 46, cánh mũi phập phồng, bụng mềm, giảm phế âm đáy phổi phải. Bước hợp lý?
+?P4 CL
+Trẻ nam, 4 tuổi, nhập khoa Cấp cứu vì sốt và đau bụng vùng trên phải.
+Bệnh sử: Ói 1 lần, ho ít.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 138 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 39,8 độ C, nhịp thở 46 lần/phút, SpO2 94% (khí trời). Cánh mũi phập phồng, bụng mềm, giảm phế âm đáy phổi phải.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 22.000/mm3.
+? Bước tiếp theo phù hợp nhất là gì?
 + X-quang ngực :: Viêm phổi thùy dưới gây đau bụng.
 - Mổ nội soi thăm dò ổ bụng :: Bụng mềm.
 - CT bụng có thuốc cản quang :: Sai chỗ.
 - Tháo lồng bằng bơm hơi ngay :: Không có hình lồng.
 ! Đau bụng mà thở nhanh: nhìn phổi.
-?P5
-Bé 14 tháng lồng ruột 30 giờ, mạch 176, HA 62/34, bụng cứng, tiêu máu, X-quang có hơi tự do. Xử trí đúng?
+?P5 CT
+Trẻ gái, 14 tháng tuổi, nhập khoa Cấp cứu vì lồng ruột 30 giờ.
+Bệnh sử: Tiêu máu, ói liên tục.
+Tiền sử: Khỏe mạnh.
+Khám: Li bì, mạch 176 lần/phút, huyết áp 62/34 mmHg, nhiệt độ 38,9 độ C, nhịp thở 48 lần/phút, SpO2 95% (khí trời). Bụng cứng, chi lạnh.
+Xét nghiệm cận lâm sàng:
+X quang bụng: có hơi tự do.
+? Xử trí phù hợp nhất là gì?
 + Hồi sức, kháng sinh và mổ khẩn :: Thủng, sốc: chống chỉ định bơm hơi.
 - Bơm hơi tháo lồng ngay tại phòng X-quang :: Làm tràn hơi, nặng hơn.
 - Siêu âm lặp lại mỗi hai giờ để theo dõi :: Mất thời gian.
 - Dexamethasone để giảm phù rồi bơm hơi :: Không có vai trò.
 ! Có hơi tự do: không bơm thêm hơi.
-?E4.3T
-Hình ảnh siêu âm đặc trưng của lồng ruột?
+?E4.3 CL
+Trẻ nam, 11 tháng tuổi, đang được siêu âm bụng vì khóc thét từng cơn, bác sĩ siêu âm tìm hình ảnh xác nhận lồng ruột.
+Bệnh sử: Ói 2 lần, bỏ bú 8 giờ.
+Tiền sử: Sinh đủ tháng.
+Khám: Lừ đừ giữa các cơn, mạch 140 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 37,1 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Bụng mềm.
+Xét nghiệm cận lâm sàng:
+X quang bụng: ít hơi ở hố chậu phải.
+? Hình ảnh siêu âm phù hợp nhất là gì?
 + Hình bia trên lát cắt ngang :: Đường kính thường > 3 cm.
 - Dấu hai bóng khí :: Teo tá tràng trên X-quang.
 - Ống tận cùng không đè xẹp :: Viêm ruột thừa.
 - Thành môn vị dày 5 mm :: Hẹp phì đại môn vị.
 ! Bia bắn.
-?E5.4
-Bé gái 14 tuổi đau hố chậu trái dữ dội từng cơn, ói, có kinh 3 tuần trước, thử thai âm. Siêu âm: buồng trứng trái to 7 cm, không thấy dòng máu. Xử trí?
+?E5.4 CT
+Trẻ gái, 14 tuổi, nhập khoa Cấp cứu vì đau hố chậu trái dữ dội từng cơn.
+Bệnh sử: Ói 3 lần. Có kinh 3 tuần trước.
+Tiền sử: Khỏe mạnh.
+Khám: Đau nhiều, mạch 108 lần/phút, huyết áp 114/70 mmHg, nhiệt độ 37,1 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Ấn đau hố chậu trái, không đề kháng.
+Xét nghiệm cận lâm sàng:
+hCG âm tính.
+Siêu âm: buồng trứng trái to 7 cm, không thấy dòng máu.
+? Xử trí phù hợp nhất là gì?
 + Nội soi tháo xoắn cấp cứu, giữ buồng trứng :: Xoắn buồng trứng; Doppler giúp nhưng không loại trừ.
 - Giảm đau và tái khám sau kỳ kinh kế tiếp :: Mất buồng trứng.
 - Kháng sinh viêm vùng chậu trong 14 ngày :: Không phù hợp hình ảnh.
 - Cắt cả hai buồng trứng để phòng tái phát :: Không bao giờ.
 ! Xoắn thì tháo, giữ lại.
-?E6.4
-Trẻ sơ sinh 6 ngày tuổi đang bú tốt đột nhiên ói dịch xanh, bụng chưa chướng nhiều, quấy. Xét nghiệm hình ảnh nên làm?
+?E6.4 CL 97
+Trẻ nam, 6 ngày tuổi, sinh đủ tháng, đột nhiên ói dịch xanh.
+Bệnh sử: Trước đó bú tốt, đi phân su ngày đầu. Quấy từ 2 giờ nay.
+Tiền sử: Mẹ khỏe.
+Khám: Quấy, mạch 158 lần/phút, huyết áp 66/38 mmHg, nhiệt độ 36,8 độ C, nhịp thở 50 lần/phút, SpO2 97% (khí trời). Bụng chưa chướng nhiều, mềm.
+Xét nghiệm cận lâm sàng:
+X quang bụng: ít hơi ở ruột non.
+? Xét nghiệm hình ảnh phù hợp nhất là gì?
 + Chụp dạ dày – tá tràng cản quang khẩn :: Tìm ruột xoay bất toàn có xoắn.
 - Chụp đại tràng cản quang sau 24 giờ :: Trễ, không phải lựa chọn chính.
 - Nội soi dạ dày dưới gây mê toàn thân :: Không chẩn đoán xoắn.
 - Không cần, đổi sang sữa thủy phân :: Có thể mất toàn bộ ruột.
 ! Ói xanh sơ sinh: đồng hồ của ruột.
-?E1.5
-Bé 10 tuổi đau quanh rốn 4 tháng, vài lần mỗi tuần, nghỉ học nhiều. Dấu nào buộc phải tìm bệnh thực thể?
+?E1.5 BS
+Trẻ gái, 10 tuổi, đến khám vì đau quanh rốn 4 tháng.
+Bệnh sử: Vài lần mỗi tuần, nghỉ học nhiều.
+Tiền sử: Mẹ hay nhức đầu migraine.
+Khám: Tỉnh, tiếp xúc tốt, mạch 86 lần/phút, huyết áp 100/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Bụng mềm, không khối.
+Bối cảnh: Bác sĩ hỏi thêm từng chi tiết của cơn đau để quyết định theo dõi hay phải tìm bệnh thực thể.
+? Chi tiết phù hợp nhất buộc phải tìm bệnh thực thể là gì?
 + Đau đánh thức lúc 2 giờ sáng, sụt 3 kg :: Dấu báo động: viêm ruột, loét.
 - Đau khi đến giờ đi học, hết vào cuối tuần :: Gợi ý cơ năng.
 - Đau quanh rốn, khám bụng và máu bình thường :: Điển hình cơ năng.
@@ -234,57 +323,99 @@ Bé 10 tuổi đau quanh rốn 4 tháng, vài lần mỗi tuần, nghỉ học n
 - Sơ sinh ói + natri thấp, kali cao: thượng thận.
 !! Bẫy thi: viêm dạ dày ruột mà **chỉ ói, không tiêu chảy** quá 24–48 giờ: phải tìm bệnh khác.
 == Q
-?P3
-Bé trai 5 tuần ói vọt sau mỗi cữ bú 1 tuần, không mật, đói bú lại ngay, sụt cân. Na 132, K 2,9, Cl 84, HCO₃⁻ 38. Siêu âm cơ môn vị dày 5 mm. Bước đầu tiên?
+?P3 TH
+Trẻ nam, 5 tuần tuổi, nhập viện vì ói vọt sau mỗi cữ bú 1 tuần.
+Bệnh sử: Ói không có mật, đói bú lại ngay, sụt cân.
+Tiền sử: Con đầu, sinh đủ tháng.
+Khám: Tỉnh, mạch 162 lần/phút, huyết áp 74/42 mmHg, nhiệt độ 36,7 độ C, nhịp thở 36 lần/phút, SpO2 98% (khí trời). Môi khô, thóp lõm, sờ khối nhỏ trên rốn.
+Xét nghiệm cận lâm sàng:
+Na 132, K 2,9, Cl 84, HCO₃⁻ 38 mmol/L.
+Siêu âm: cơ môn vị dày 5 mm.
+? Bước đầu tiên phù hợp nhất là gì?
 + Bù NaCl và kali cho hết kiềm, sau đó mới mổ :: Kiềm nặng gây ngưng thở sau gây mê.
 - Đưa vào phòng mổ ngay trong vòng một giờ tới :: Chưa ổn định điện giải.
 - Bicarbonate tĩnh mạch để cân bằng toan kiềm :: Đang kiềm.
 - Omeprazole và đổi sữa rồi hẹn tuần sau :: Không phải trào ngược.
 ! Sửa muối trước, xẻ cơ sau.
-?P4
-Bé 7 tuổi ói mỗi sáng 3 tuần, hết ói thì ăn sáng bình thường, nhức đầu, đi hay va cạnh bàn, chữ viết xấu đi. Đã uống men tiêu hóa không đỡ. Xét nghiệm?
+?P4 CL 21
+Trẻ gái, 7 tuổi, đến khám vì ói mỗi sáng 3 tuần.
+Bệnh sử: Hết ói thì ăn sáng bình thường. Nhức đầu, chữ viết xấu đi. Đã uống men tiêu hóa không đỡ.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 78 lần/phút, huyết áp 112/72 mmHg, nhiệt độ 36,7 độ C, nhịp thở 20 lần/phút, SpO2 99% (khí trời). Đi hay va cạnh bàn, bụng mềm.
+? Xét nghiệm phù hợp nhất là gì?
 + MRI não :: Nghi u hố sau, tăng áp lực nội sọ.
 - Nội soi dạ dày :: Không giải thích thất điều.
 - Siêu âm bụng tổng quát :: Không giải thích dấu thần kinh.
 - Test hơi thở H. pylori :: Sai hướng.
 ! Ói sáng, đi loạng choạng: nhìn hố sau.
-?P5
-Bé 4 tháng ói 2 ngày, không sốt, không tiêu chảy, lừ đừ, thóp phồng, có vết bầm ở vành tai, kể bệnh không khớp nhau. Cần làm?
+?P5 AT
+Trẻ nam, 4 tháng tuổi, nhập khoa Cấp cứu vì ói 2 ngày và lừ đừ.
+Bệnh sử: Không sốt, không tiêu chảy. Cha và mẹ kể bệnh không khớp nhau.
+Tiền sử: Sinh đủ tháng.
+Khám: Lừ đừ, mạch 112 lần/phút, huyết áp 96/60 mmHg, nhiệt độ 36,6 độ C, nhịp thở 28 lần/phút, SpO2 96% (khí trời). Thóp phồng, vết bầm ở vành tai.
+Xét nghiệm cận lâm sàng:
+Hb 8,9 g/dL.
+? Việc cần làm phù hợp nhất là gì?
 + CT sọ, soi đáy mắt, báo bảo vệ trẻ em :: Nghi chấn thương đầu do bạo hành.
 - Bù Oresol và cho về vì viêm dạ dày ruột :: Không tiêu chảy, có dấu não.
 - Ondansetron và theo dõi tại nhà hai ngày :: Che lấp, nguy hiểm.
 - Siêu âm môn vị rồi cho ăn sữa chống trớ :: Tuổi và dấu hiệu không hợp.
 ! Bầm vành tai: có người gây ra.
-?P4
-Bé 3 tuổi 14 kg viêm dạ dày ruột, ói 6 lần trong 4 giờ, uống Oresol vào là ói, có dấu mất nước nhẹ, tỉnh. Hỗ trợ hợp lý?
+?P4 TH
+Trẻ nam, 3 tuổi, nhập khoa Cấp cứu vì ói 6 lần trong 4 giờ.
+Bệnh sử: Tiêu lỏng 2 lần, uống Oresol vào là ói.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 118 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 37,4 độ C, nhịp thở 26 lần/phút, SpO2 99% (khí trời). Cân nặng 14 kg. Môi hơi khô, bụng mềm.
+? Biện pháp hỗ trợ phù hợp nhất là gì?
 + Ondansetron uống một liều rồi Oresol từng muỗng :: Giảm thất bại bù uống và truyền dịch.
 - Promethazine tiêm bắp mỗi sáu giờ :: An thần, ức chế hô hấp.
 - Metoclopramide tĩnh mạch liều cao :: Dễ gây ngoại tháp.
 - Nhịn ăn uống hoàn toàn trong 24 giờ :: Làm mất nước, hạ đường.
 ! Một liều, rồi từng muỗng.
-?P5
-Bé 2 tuổi ói tái diễn 5 đợt trong năm, mỗi đợt lơ mơ, thở nhanh sâu, sau khi nhịn ăn vì cảm. Lần này đường huyết 38, NH₃ 210, ceton niệu âm. Nhóm bệnh cần tìm?
+?P5 CD
+Trẻ gái, 2 tuổi, nhập khoa Cấp cứu vì ói và lơ mơ.
+Bệnh sử: Nhịn ăn từ hôm qua vì cảm. Đợt thứ 5 tương tự trong năm.
+Tiền sử: Giữa các đợt bình thường.
+Khám: Lơ mơ, mạch 142 lần/phút, huyết áp 90/52 mmHg, nhiệt độ 37,2 độ C, nhịp thở 40 lần/phút, SpO2 98% (khí trời). Thở nhanh sâu, gan 3 cm.
+Xét nghiệm cận lâm sàng:
+Đường huyết 38 mg/dL; NH₃ 210 µmol/L; ceton niệu âm tính.
+? Nhóm bệnh cần tìm phù hợp nhất là gì?
 + Rối loạn oxy hóa acid béo :: Hạ đường không ceton khi nhịn đói.
 - Say tàu xe đơn thuần tái phát :: Không hạ đường, không tăng NH₃.
 - Nôn chu kỳ kiểu migraine ở trẻ nhỏ :: Phải loại chuyển hóa trước.
 - Trào ngược dạ dày thực quản nặng :: Không giải thích xét nghiệm.
 ! Đói mà không có ceton: lỗi đốt mỡ.
-?E2.3T
-Rối loạn toan kiềm điển hình của hẹp phì đại môn vị?
+?E2.3 CL
+Trẻ nam, 4 tuần tuổi, nhập viện vì ói vọt sau bú, siêu âm vừa xác định hẹp phì đại môn vị, bác sĩ gây mê hỏi kết quả khí máu.
+Bệnh sử: Ói 5 ngày, không mật, tiểu ít.
+Tiền sử: Cha từng mổ môn vị lúc nhỏ.
+Khám: Tỉnh, mạch 160 lần/phút, huyết áp 72/40 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Mắt trũng nhẹ, thở nông.
+Xét nghiệm cận lâm sàng:
+Siêu âm: cơ môn vị dày 5 mm, ống môn vị dài 18 mm.
+Đang chờ khí máu và điện giải.
+? Rối loạn toan kiềm phù hợp nhất với bệnh này là gì?
 + Kiềm chuyển hóa giảm clo, giảm kali :: Mất HCl qua chất nôn.
 - Toan chuyển hóa tăng khoảng trống anion :: Toan ceton, sốc.
 - Toan chuyển hóa khoảng trống bình thường :: Tiêu chảy.
 - Kiềm hô hấp cấp do tăng thông khí :: Lo lắng, ngộ độc salicylate sớm.
 ! Ói mất acid: còn kiềm.
-?E3.4
-Màu chất nôn nào ở trẻ sơ sinh cần phẫu thuật viên xem ngay?
+?E3.4 BS 97
+Điều dưỡng khoa sơ sinh gọi bác sĩ vì bốn trẻ cùng bị ói trong ca đêm, hỏi trẻ nào phải mời phẫu thuật viên xem ngay.
+Bệnh sử: Cả bốn từ 2 đến 5 ngày tuổi, sinh đủ tháng, đã bú được từ ngày đầu.
+Tiền sử: Mẹ của cả bốn khỏe mạnh.
+Khám: Cả bốn có sinh hiệu bình thường, bụng chưa chướng rõ.
+? Màu chất nôn phù hợp nhất để xử trí khẩn là gì?
 + Xanh lá :: Tắc dưới bóng Vater, xoắn ruột.
 - Trắng sữa :: Trớ, hẹp môn vị.
 - Trắng vón cục :: Sữa đã qua dạ dày.
 - Trong như nước bọt :: Nghĩ teo thực quản, cũng cần xem nhưng không do xoắn.
 ! Xanh là khẩn.
-?E4.5
-Bé 9 tuổi được cho metoclopramide vì ói. Sau 3 giờ: cổ vẹo, mắt trợn lên, lưỡi thè, vẫn tỉnh, trả lời được. Xử trí?
+?E4.5 TH
+Trẻ nam, 9 tuổi, trở lại khoa Cấp cứu vì cổ vẹo, mắt trợn lên, lưỡi thè.
+Bệnh sử: Được cho metoclopramide 3 giờ trước vì ói.
+Tiền sử: Tiêm chủng đủ.
+Khám: Tỉnh, trả lời được, mạch 108 lần/phút, huyết áp 106/66 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Cổ vẹo sang trái, không giật tay chân.
+? Xử trí phù hợp nhất là gì?
 + Diphenhydramine tĩnh mạch :: Loạn trương lực cấp do thuốc kháng dopamine.
 - Diazepam như trạng thái động kinh :: Trẻ tỉnh, không phải co giật.
 - Kháng độc tố uốn ván và kháng sinh :: Liên quan thuốc, khởi phát vài giờ.
@@ -337,64 +468,106 @@ Bé 9 tuổi được cho metoclopramide vì ói. Sau 3 giờ: cổ vẹo, mắt
 - Rota: uống từ 6 tuần.
 !! Bẫy thi: trẻ khát, háo nước, mắt trũng, véo da chậm: **B**, uống, chưa truyền.
 == Q
-?P3
-Bé 13 tháng 9 kg tiêu lỏng 2 ngày, quấy, mắt trũng, uống háo hức, nếp véo da mất sau khoảng 1,5 giây. Kế hoạch?
+?P3 TH
+Trẻ nam, 13 tháng tuổi, đến khám vì tiêu lỏng 2 ngày.
+Bệnh sử: Quấy, uống háo hức, không ói.
+Tiền sử: Khỏe mạnh.
+Khám: Vật vã, mạch 138 lần/phút, huyết áp 86/50 mmHg, nhiệt độ 37,6 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Cân nặng 9 kg. Mắt trũng, nếp véo da mất sau khoảng 1,5 giây.
+? Kế hoạch bù nước phù hợp nhất là gì?
 + Oresol 675 mL trong 4 giờ tại cơ sở y tế :: Có mất nước: 75 × 9.
 - Ringer lactate 900 mL truyền trong 3 giờ :: Dành cho mất nước nặng.
 - Oresol 100 mL sau mỗi lần tiêu, cho về nhà :: Phác đồ A, chưa đủ.
 - Loperamide và nhịn ăn trong một ngày :: Có hại.
 ! 75 nhân cân, 4 giờ.
-?P4
-Bé 8 tháng 7 kg li bì, mắt rất trũng, không uống được, véo da mất rất chậm, mạch nhanh yếu. Truyền Ringer lactate thế nào?
+?P4 TH
+Trẻ gái, 8 tháng tuổi, nhập khoa Cấp cứu vì tiêu lỏng nhiều lần và li bì.
+Bệnh sử: Không uống được từ sáng, 12 giờ chưa tiểu.
+Tiền sử: Khỏe mạnh.
+Khám: Li bì, mạch 182 lần/phút, huyết áp 68/40 mmHg, nhiệt độ 36,9 độ C, nhịp thở 46 lần/phút, SpO2 96% (khí trời). Cân nặng 7 kg. Mắt rất trũng, véo da mất rất chậm, mạch nhanh yếu.
+? Cách truyền Ringer lactate phù hợp nhất là gì?
 + 210 mL trong 1 giờ, 490 mL trong 5 giờ :: Dưới 12 tháng: 30 rồi 70 mL/kg.
 - 210 mL trong 30 phút, 490 mL trong 2,5 giờ :: Dành cho trẻ ≥ 12 tháng.
 - 700 mL trong 24 giờ chia đều cả ngày :: Quá chậm cho mất nước nặng.
 - 525 mL Oresol uống trong 4 giờ :: Trẻ không uống được.
 ! Dưới 1 tuổi: 1 giờ + 5 giờ.
-?P5
-Bé 7 tháng tiêu chảy, mẹ pha một gói Oresol (loại pha 1 lít) với 200 mL nước cho uống cả ngày. Nay sốt, khát dữ, kích thích, giật. Na 171. Nguyên tắc bù?
+?P5 TH
+Trẻ nam, 7 tháng tuổi, nhập khoa Cấp cứu vì tiêu chảy, sốt và giật.
+Bệnh sử: Mẹ pha một gói Oresol (loại pha 1 lít) với 200 mL nước cho uống cả ngày.
+Tiền sử: Khỏe mạnh.
+Khám: Kích thích, mạch 164 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 38,8 độ C, nhịp thở 44 lần/phút, SpO2 97% (khí trời). Khát dữ, da như bột nhão, môi khô.
+Xét nghiệm cận lâm sàng:
+Na 171 mmol/L; đường huyết 104 mg/dL.
+? Nguyên tắc bù dịch phù hợp nhất là gì?
 + Bù chậm trong 48 giờ, hạ natri không quá 10–12 mmol/L/ngày :: Hạ nhanh gây phù não.
 - Truyền glucose 5% thật nhanh để natri về 140 trong 4 giờ :: Phù não, co giật.
 - Cho uống nước lọc thoải mái ngay để pha loãng thật nhanh :: Natri tụt nhanh.
 - Truyền NaCl 3% 5 mL/kg vì trẻ đang bị co giật do natri :: Natri đã 171.
 ! Mặn quá thì pha loãng từ từ.
-?P4
-Bé 2 tuổi tiêu lỏng nước 1 ngày, không máu, không sốt, mất nước nhẹ. Nhà thuốc bán cefixime, loperamide và men. Đúng ra cần gì?
+?P4 TH
+Trẻ gái, 2 tuổi, đến khám vì tiêu lỏng nước 1 ngày, nhà thuốc bán cefixime, loperamide và men.
+Bệnh sử: 5 lần, không máu, không sốt, còn uống tốt.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 118 lần/phút, huyết áp 90/54 mmHg, nhiệt độ 37 độ C, nhịp thở 28 lần/phút, SpO2 99% (khí trời). Môi hơi khô, mắt không trũng, véo da mất nhanh.
+? Điều trị phù hợp nhất là gì?
 + Oresol, kẽm 20 mg/ngày trong 10–14 ngày, ăn tiếp :: Đủ cho đa số trẻ.
 - Cefixime và loperamide để cầm tiêu trong một ngày :: Có hại, đa số do virus.
 - Kiêng sữa, ăn cháo muối loãng trong một tuần liền :: Suy dinh dưỡng.
 - Chỉ men tiêu hóa, không cần chú ý lượng nước uống :: Nước mới cứu mạng.
 ! Nước – kẽm – cơm.
-?P5
-Bé 4 tuổi tiêu chảy 6 ngày, đã bù nước. Nay bụng chướng, không trung tiện, yếu tay chân, phản xạ giảm, ECG có sóng U. Nguyên nhân và xử trí?
+?P5 CD
+Trẻ nam, 4 tuổi, nằm viện vì tiêu chảy 6 ngày, nay bụng chướng.
+Bệnh sử: Đã bù nước. Không trung tiện, yếu tay chân.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, mạch 116 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 26 lần/phút, SpO2 98% (khí trời). Bụng chướng, nhu động ruột giảm, phản xạ gân cơ giảm.
+Xét nghiệm cận lâm sàng:
+ECG: có sóng U.
+? Nguyên nhân và xử trí phù hợp nhất là gì?
 + Hạ kali; bù kali tĩnh mạch có theo dõi, rồi uống :: Liệt ruột, yếu cơ, sóng U.
 - Tắc ruột cơ học; mổ thăm dò ổ bụng trong đêm nay :: ECG và yếu cơ chỉ ra kali.
 - Lồng ruột; tháo lồng bằng hơi, theo dõi sau 24 giờ :: Tuổi và dấu không hợp.
 - Hội chứng Guillain-Barré; bắt đầu truyền IVIG ngay :: Có sóng U, liệt ruột.
 ! Bụng chướng lặng, sóng U: kali.
-?E5.3T
-Liều kẽm nguyên tố cho trẻ 10 tháng tiêu chảy cấp theo Bộ Y tế?
+?E5.3 TH
+Trẻ gái, 10 tháng tuổi, khám tại trạm y tế vì tiêu lỏng 2 ngày, bác sĩ ghi toa kẽm theo hướng dẫn của Bộ Y tế.
+Bệnh sử: 6 lần mỗi ngày, không máu, còn bú tốt.
+Tiền sử: Ăn dặm từ 6 tháng.
+Khám: Tỉnh, tiếp xúc tốt, mạch 128 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 37,2 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Cân nặng 8 kg. Không dấu mất nước.
+? Liều kẽm nguyên tố phù hợp nhất là bao nhiêu?
 + 20 mg/ngày trong 10–14 ngày :: Từ 6 tháng trở lên.
 - 10 mg/ngày trong 10–14 ngày :: Dưới 6 tháng.
 - 50 mg/ngày trong 3 ngày :: Quá liều, dễ ói.
 - 5 mg/ngày trong 3 tháng :: Quá dài, liều WHO 2024 chỉ dùng tối đa 14 ngày.
 ! 6 tháng là vạch: 10 rồi 20.
-?E6.4
-Dấu hiệu nào thuộc cột "mất nước nặng"?
+?E6.4 BS
+Phòng khám đông trẻ tiêu chảy, điều dưỡng phân loại để đưa trẻ mất nước nặng vào truyền dịch trước.
+Bệnh sử: Bốn trẻ từ 8 đến 20 tháng, tiêu lỏng 1–3 ngày, tất cả đều có mắt trũng.
+Tiền sử: Cả bốn khỏe mạnh trước đó.
+Khám: Mạch từ 130 đến 160 lần/phút, nếp véo da mất chậm. Điều dưỡng quan sát thêm tri giác và cách uống nước của từng trẻ.
+? Dấu hiệu phù hợp nhất với mất nước nặng là gì?
 + Li bì, không uống được :: Cần truyền ngay.
 - Vật vã, kích thích :: Có mất nước (B).
 - Uống háo hức :: Có mất nước (B).
 - Tỉnh, chơi được :: Không mất nước.
 ! Còn đòi uống là còn B.
-?E1.4
-Bé 5 tuổi 16 kg tiêu lỏng như nước vo gạo 20 lần trong 8 giờ, li bì, mạch khó bắt, vùng đang có dịch. Sau khi truyền, kháng sinh lựa chọn?
+?E1.4 TH
+Trẻ nam, 5 tuổi, nhập khoa Cấp cứu vì tiêu lỏng như nước vo gạo 20 lần trong 8 giờ.
+Bệnh sử: Ói nhiều, không sốt. Vùng đang có dịch.
+Tiền sử: Khỏe mạnh.
+Khám: Li bì, mạch 168 lần/phút, huyết áp 62/38 mmHg, nhiệt độ 36,2 độ C, nhịp thở 38 lần/phút, SpO2 95% (khí trời). Cân nặng 16 kg. Mạch khó bắt, da nhăn nheo.
+? Sau khi truyền dịch, kháng sinh phù hợp nhất là gì?
 + Azithromycin 20 mg/kg một liều :: Tả nặng, rút ngắn thời gian và lượng phân.
 - Gentamicin tiêm trong hai tuần :: Không phải lựa chọn.
 - Metronidazole trong mười ngày :: Dùng cho amip, Giardia.
 - Không bao giờ dùng kháng sinh :: Tả nặng có chỉ định.
 ! Nước vo gạo: nước trước, azithro sau.
-?E2.5
-Bé 18 tháng 6 kg, suy dinh dưỡng nặng thể teo đét, tiêu chảy, mắt trũng, véo da mất chậm, nhưng tỉnh, bú được, chi ấm. Bù nước đúng cách?
+?E2.5 TH 102
+Trẻ gái, 18 tháng tuổi, nhập viện vì tiêu chảy 2 ngày.
+Bệnh sử: Còn bú được, tiểu ít.
+Tiền sử: Suy dinh dưỡng nặng thể teo đét.
+Khám: Tỉnh, mạch 136 lần/phút, huyết áp 82/46 mmHg, nhiệt độ 36,4 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Cân nặng 6 kg. Mắt trũng, véo da mất chậm, chi ấm.
+Xét nghiệm cận lâm sàng:
+Đường huyết 74 mg/dL.
+? Cách bù nước phù hợp nhất là gì?
 + ReSoMal uống chậm 5–10 mL/kg/giờ, theo dõi quá tải :: Dấu mất nước khó tin, tim yếu.
 - Ringer lactate 100 mL/kg trong 3 giờ như trẻ thường :: Dễ suy tim, tử vong.
 - Không bù gì vì dấu mất nước đều do suy dinh dưỡng :: Vẫn có thể mất nước.
@@ -441,57 +614,101 @@ Bé 18 tháng 6 kg, suy dinh dưỡng nặng thể teo đét, tiêu chảy, mắ
 - Đánh giá sau 7 ngày bằng **cân nặng**.
 !! Bẫy thi: chỉ số quan trọng nhất để biết khỏi là **tăng cân**, không phải số lần tiêu.
 == Q
-?P3
-Bé 10 tháng tiêu lỏng 18 ngày, phân chua, tóe nước, hăm đỏ quanh hậu môn, pH phân 5, không máu, không mất nước, đang bú mẹ và sữa bột. Điều chỉnh?
+?P3 PH
+Trẻ nam, 10 tháng tuổi, đến khám vì tiêu lỏng 18 ngày.
+Bệnh sử: Phân chua, tóe nước, không máu. Đang bú mẹ và sữa bột.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 124 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,8 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Hăm đỏ quanh hậu môn, không dấu mất nước.
+Xét nghiệm cận lâm sàng:
+pH phân 5.
+? Cách điều chỉnh phù hợp nhất là gì?
 + Tiếp tục bú mẹ, giảm sữa bột, thêm sữa chua, kẽm :: Thiếu lactase thứ phát.
 - Ngưng bú mẹ, chỉ cho uống nước cháo muối loãng :: Suy dinh dưỡng thêm.
 - Ciprofloxacin mười ngày rồi đánh giá lại lần nữa :: Không có phân máu.
 - Loperamide cho đến khi phân thành khuôn trở lại :: Có hại.
 ! Phân chua, mông đỏ: bớt lactose.
-?P4
-Bé 8 tháng tiêu chảy kéo dài điều trị chế độ giảm lactose 7 ngày: số lần tiêu 9 → 6, cân đứng yên, ăn được 80 kcal/kg/ngày. Đánh giá?
+?P4 PH
+Trẻ gái, 8 tháng tuổi, nằm viện vì tiêu chảy kéo dài, đã dùng chế độ giảm lactose 7 ngày.
+Bệnh sử: Số lần tiêu từ 9 còn 6 lần/ngày, ăn được 80 kcal/kg/ngày.
+Tiền sử: Nhẹ cân so với tuổi.
+Khám: Tỉnh, mạch 128 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 34 lần/phút, SpO2 98% (khí trời). Cân nặng đứng yên cả tuần, không dấu mất nước.
+? Đánh giá phù hợp nhất là gì?
 + Chưa đạt, cần tăng năng lượng và xem lại chế độ B :: Phải ≥ 110 kcal/kg và tăng cân.
 - Đã đạt vì số lần đi tiêu đã giảm, có thể cho xuất viện :: Cân nặng mới là thước đo.
 - Chuyển ngay sang kháng sinh phổ rộng đường tĩnh mạch :: Chưa có dấu nhiễm trùng.
 - Nhịn ăn hoàn toàn ba ngày để cho ruột được nghỉ ngơi :: Làm nặng.
 ! Nhìn cái cân.
-?P5
-Bé 14 tháng tiêu chảy 20 ngày, chậm tăng cân, sốt nhẹ từng cơn. Soi phân âm. Nước tiểu qua ống thông: 80.000 E. coli/mL, bạch cầu 60. Bài học xử trí?
+?P5 CD 121
+Trẻ gái, 14 tháng tuổi, nhập viện vì tiêu chảy 20 ngày và chậm tăng cân.
+Bệnh sử: Sốt nhẹ từng cơn, không ói.
+Tiền sử: Khỏe mạnh.
+Khám: Mệt, mạch 132 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 38,1 độ C, nhịp thở 32 lần/phút, SpO2 98% (khí trời). Bụng mềm, không dấu mất nước.
+Xét nghiệm cận lâm sàng:
+Soi phân âm tính.
+Nước tiểu qua ống thông: 80.000 E. coli/mL, 60 bạch cầu/quang trường.
+? Hướng xử trí phù hợp nhất là gì?
 + Chữa nhiễm trùng tiểu, đồng thời duy trì dinh dưỡng :: Ổ ngoài ruột làm tiêu chảy dai dẳng.
 - Metronidazole kéo dài vì có thể là lỵ amip ẩn :: Soi phân âm, có nguyên nhân khác.
 - Bỏ qua kết quả nước tiểu vì bệnh chính ở ruột :: Bỏ sót.
 - Nội soi đại tràng khẩn để tìm bệnh viêm ruột :: Chưa cần.
 ! Ruột không yên vì chỗ khác đang viêm.
-?P4
-Bé 9 tháng suy dinh dưỡng nặng, tiêu chảy kéo dài mới nhập viện, sốt, Hb 9,2. Vi chất nào CHƯA nên cho ngay?
+?P4 AT 102
+Trẻ nam, 9 tháng tuổi, mới nhập viện vì suy dinh dưỡng nặng và tiêu chảy kéo dài.
+Bệnh sử: Tiêu lỏng 17 ngày, ăn rất kém.
+Tiền sử: Bú sữa pha loãng từ 3 tháng.
+Khám: Lừ đừ, mạch 142 lần/phút, huyết áp 80/44 mmHg, nhiệt độ 38,2 độ C, nhịp thở 38 lần/phút, SpO2 97% (khí trời). Teo cơ mông, tóc thưa.
+Xét nghiệm cận lâm sàng:
+Hb 9,2 g/dL; CRP 48 mg/L.
+? Vi chất phù hợp nhất cần hoãn, chưa cho ngay, là gì?
 + Sắt :: Đợi hết nhiễm trùng, bắt đầu tăng cân.
 - Kẽm :: Cho ngay 10–14 ngày.
 - Vitamin A :: Cho theo tuổi.
 - Acid folic :: Cho ngày đầu 5 mg.
 ! Sắt đợi bé khỏe hơn.
-?P5
-Bé 6 tuổi đi trại hè suối về, 5 tuần tiêu phân nhạt, mỡ, hôi, đầy hơi, sụt cân, không máu, không sốt. Soi: thể nang bốn nhân. Điều trị?
+?P5 TH
+Trẻ nam, 6 tuổi, đến khám vì tiêu phân nhạt, mỡ, hôi 5 tuần.
+Bệnh sử: Đầy hơi, sụt cân, không máu, không sốt.
+Tiền sử: Đi trại hè suối về trước khi bệnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 96 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 22 lần/phút, SpO2 99% (khí trời). Bụng chướng hơi nhẹ, mềm.
+Xét nghiệm cận lâm sàng:
+Soi phân: thể nang bốn nhân.
+? Điều trị phù hợp nhất là gì?
 + Metronidazole 5 ngày :: Giardia lamblia.
 - Ceftriaxone 14 ngày :: Không diệt ký sinh trùng.
 - Praziquantel một liều :: Trị sán lá.
 - Prednisone hai tuần :: Trị bệnh viêm ruột.
 ! Suối – mỡ – hơi: Giardia.
-?E3.3T
-Tiêu chảy kéo dài là tiêu chảy từ bao nhiêu ngày?
+?E3.3 CD
+Trẻ gái, 13 tháng tuổi, đến trạm y tế lần thứ 3 vì tiêu lỏng chưa dứt, nhân viên hỏi đã phải chuyển sang phác đồ tiêu chảy kéo dài chưa.
+Bệnh sử: Tiêu 5 lần mỗi ngày từ 11 ngày trước, chưa ngày nào phân bình thường. Không máu.
+Tiền sử: Khỏe mạnh.
+Khám: Tỉnh, tiếp xúc tốt, mạch 122 lần/phút, huyết áp 88/50 mmHg, nhiệt độ 36,9 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Không dấu mất nước, giảm 200 g.
+? Mốc thời gian phù hợp nhất để gọi là tiêu chảy kéo dài là gì?
 + 14 ngày :: Khởi đầu cấp tính.
 - 5 ngày :: Vẫn là cấp.
 - 7 ngày :: Vẫn là cấp.
 - 60 ngày :: Đã là mạn.
 ! Hai tuần.
-?E4.4
-Bé 7 tháng tiêu chảy 16 ngày, có dấu mất nước. Phân loại theo WHO và nơi điều trị?
+?E4.4 PH
+Trẻ nam, 7 tháng tuổi, đến trạm y tế vì tiêu lỏng 16 ngày.
+Bệnh sử: 7 lần mỗi ngày, không máu, uống háo hức.
+Tiền sử: Ăn dặm từ 5 tháng.
+Khám: Quấy, mạch 142 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 37,1 độ C, nhịp thở 36 lần/phút, SpO2 98% (khí trời). Mắt trũng, véo da mất chậm.
+? Phân loại theo WHO và nơi điều trị phù hợp nhất là gì?
 + Tiêu chảy kéo dài nặng, nhập viện :: Có mất nước là nặng.
 - Tiêu chảy kéo dài, điều trị tại nhà :: Chỉ khi không mất nước.
 - Tiêu chảy cấp, dùng phác đồ A :: Đã trên 14 ngày.
 - Lỵ, dùng kháng sinh uống tại nhà :: Không có phân máu.
 ! Dài + khô = nặng.
-?E5.5
-Bé 3 tuổi uống amoxicillin-clavulanate rồi clindamycin 3 tuần, nay tiêu nhầy máu 15 ngày, đau bụng, sốt, bạch cầu 24.000, nội soi có giả mạc. Hướng điều trị?
+?E5.5 TH
+Trẻ gái, 3 tuổi, nhập viện vì tiêu nhầy máu 15 ngày và đau bụng.
+Bệnh sử: Sốt, ăn kém.
+Tiền sử: Đã uống amoxicillin-clavulanate rồi clindamycin 3 tuần.
+Khám: Mệt, mạch 128 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 38,7 độ C, nhịp thở 28 lần/phút, SpO2 98% (khí trời). Bụng chướng nhẹ, ấn đau hố chậu trái.
+Xét nghiệm cận lâm sàng:
+Bạch cầu 24.000/mm3.
+Nội soi: có giả mạc ở đại tràng.
+? Hướng điều trị phù hợp nhất là gì?
 + Ngưng kháng sinh đang dùng, vancomycin uống :: Viêm đại tràng giả mạc do C. difficile.
 - Đổi sang ceftriaxone tĩnh mạch liều cao hơn :: Làm nặng thêm.
 - Vancomycin tĩnh mạch vì bệnh đang diễn tiến nặng :: Không vào lòng ruột.
