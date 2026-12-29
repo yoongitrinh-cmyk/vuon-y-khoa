@@ -245,6 +245,10 @@ Chữ quét mờ, nên mở sách giấy xem lại: liều aspirin trong viêm m
 
 Sách PNT không ghi, trang lấy từ nguồn khác: adenosine, atropine, mức J sốc điện, magnesium trong xoắn đỉnh, erythromycin trước nội soi, liều propranolol và carvedilol, desmopressin, ceftriaxone trong viêm khớp do lậu, naproxen trong gút.
 
+Ngày 29/12/2026 đã đọc bản gốc và sửa theo: WHO viêm màng não 2025, WHO trẻ 0–59 ngày 2024, WHO viêm phổi và tiêu chảy 2024, WHO ngưỡng thiếu máu 2024, WHO phòng RSV 2025, WHO MEC bản 6, WHO băng huyết sau sinh 2025 (thư viện iris.who.int), đồng thuận châu Âu về bệnh màng trong 2025 (PMC13038240, kho mở của PMC). Chỗ từng ghi sai: viêm màng não không tìm ra vi khuẩn mà chưa hồi phục thì kéo dài kháng sinh và chọc dò lại, không phải cố định 10 ngày.
+
+Quyết định 2818/QĐ-BYT (sàng lọc trước sinh, 9/2026) chưa đọc được bản gốc.
+
 Mới có nguồn thứ cấp, chưa đọc toàn văn: ESC 2026 suy tim, ESC 2025 màng ngoài tim, ACC/AHA 2025 hội chứng vành cấp (ticagrelor đơn độc), ATS 2025, ERS 2025, SSC 2026, AASLD/IDSA 2025, IDSA 2025, ACG 2024 H. pylori, EULAR 2025, ATA 2025, AABB 2023, TNM 9, ASCRS 2021.
 
 Kỳ kiểm tra năng lực trong `huong-dan.md` lấy từ văn bản gốc của Hội đồng Y khoa Quốc gia, tra ngày 28/12/2026. Lệ phí, địa chỉ điểm thi và mức điểm đạt lúc đó chưa công bố; nên tra lại từ tháng 1/2027.

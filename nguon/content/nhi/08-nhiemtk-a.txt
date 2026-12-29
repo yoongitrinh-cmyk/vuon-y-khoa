@@ -2,7 +2,7 @@
 #GROUP nhiemtk
 #TITLE Viêm màng não do vi khuẩn ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 59 (tr. 236–247)
-#HD WHO 4/2025, viêm màng não ở người > 1 tháng tuổi (tóm tắt từ nguồn thứ cấp)
+#HD WHO 4/2025, viêm màng não ở người > 1 tháng tuổi (đọc bản gốc)
 == OVERVIEW
 ## Vi trùng theo tuổi
 | Tuổi | Vi trùng | Kháng sinh ban đầu |
@@ -35,8 +35,9 @@
 - **Ceftriaxone hoặc cefotaxime ngay**, không chờ chọc dò hay CT. Corticoid cho **cùng liều kháng sinh đầu**.
 | Tác nhân | Sách PNT | WHO 2025 |
 | Phế cầu | 10–14 ngày | 10–14 ngày |
-| Não mô cầu | 5–7 ngày | **5 ngày** khi đang có dịch |
-| Không tìm ra vi khuẩn | Không ghi riêng | **7 ngày** nếu đã hồi phục, còn lại 10 ngày |
+| Não mô cầu | 5–7 ngày | 5–7 ngày; đang có dịch: ceftriaxone **5 ngày** |
+| Không tìm ra vi khuẩn | Không ghi riêng | Xét ngưng sau **7 ngày** nếu hết sốt, tỉnh táo, sinh hiệu ổn **ít nhất 48 giờ**; chưa được vậy thì kéo dài và chọc dò lại |
+- Dịch não tủy không giống viêm màng não vi khuẩn thì ngưng corticoid. Đang có **dịch não mô cầu**: không dùng corticoid thường quy.
 == CORE
 - Sơ sinh: **liên cầu B, E. coli, Listeria** → cefotaxime + ampicillin.
 - Sau 3 tháng: **phế cầu, não mô cầu** → ceftriaxone + vancomycin.

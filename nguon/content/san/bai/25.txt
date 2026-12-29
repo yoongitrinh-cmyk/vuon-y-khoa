@@ -2,7 +2,7 @@ id: 25
 title: Lựa chọn biện pháp tránh thai
 part: 4
 src: Giáo trình bài 25 · Slide Lựa chọn phương pháp ngừa thai · Slide Thuốc tránh thai nội tiết (nhóm đặc biệt)
-hd: WHO, tiêu chuẩn chọn biện pháp tránh thai (MEC) bản 6, 2025 (tóm tắt từ nguồn thứ cấp)
+hd: WHO, tiêu chuẩn chọn biện pháp tránh thai (MEC) bản 6, 2025 (đọc bản gốc)
 lead: Đi đúng 4 bước tư vấn và dùng phân loại WHO 1–4 để chọn biện pháp an toàn nhất cho từng người.
 %% learn
 ## Bốn tiêu chí của một biện pháp phù hợp

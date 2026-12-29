@@ -149,7 +149,7 @@ Bilirubin 27 mg/dL.
 #GROUP huyethoc
 #TITLE Hội chứng thiếu máu ở trẻ em
 #PNT Nhi khoa PNT tập 2, bài 48 (tr. 82–92)
-#HD WHO 3/2024, ngưỡng hemoglobin chẩn đoán thiếu máu
+#HD WHO 3/2024, ngưỡng hemoglobin chẩn đoán thiếu máu (đọc bản gốc)
 == OVERVIEW
 ## Khi nào gọi là thiếu máu?
 | Tuổi | Hb dưới (g/dL) |

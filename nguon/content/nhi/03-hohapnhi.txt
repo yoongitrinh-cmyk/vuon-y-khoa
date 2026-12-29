@@ -156,7 +156,7 @@ Cấy máu: trực khuẩn Gram âm kỵ khí.
 #GROUP hohapnhi
 #TITLE Viêm phổi cộng đồng ở trẻ em
 #PNT Nhi khoa PNT tập 1, bài 25 (tr. 499–514)
-#HD WHO 11/2024, viêm phổi và tiêu chảy ở trẻ dưới 10 tuổi (tóm tắt)
+#HD WHO 2024, viêm phổi và tiêu chảy ở trẻ dưới 10 tuổi (đọc bản gốc)
 == OVERVIEW
 ## Nghĩ đến khi nào?
 - Ho, sốt và **thở nhanh** hoặc **rút lõm ngực**. Thở nhanh là dấu hiệu giá trị nhất ở cộng đồng.
@@ -322,7 +322,7 @@ Bảng số liệu: 78% trẻ được kê kháng sinh; trong hồ sơ chỉ 12%
 #GROUP hohapnhi
 #TITLE Viêm tiểu phế quản cấp
 #PNT Nhi khoa PNT tập 1, bài 26 (tr. 515–527)
-#HD WHO 5/2025, khuyến cáo phòng RSV; ACIP 6/2025 (tóm tắt)
+#HD WHO 5/2025, khuyến cáo phòng RSV (đọc bản gốc); ACIP 6/2025 (tóm tắt)
 == OVERVIEW
 ## Là gì?
 - Nhiễm virus tiểu phế quản ở trẻ **< 2 tuổi**, nhiều nhất **3–6 tháng**. Tác nhân số một: **RSV** (43–75%), sau đó rhinovirus, metapneumovirus.
@@ -354,8 +354,9 @@ Bảng số liệu: 78% trẻ được kê kháng sinh; trong hồ sơ chỉ 12%
 !! Khò khè kèm **gan to, âm thổi, vã mồ hôi khi bú**: nghĩ **suy tim**, đừng truyền dịch nhiều.
 ## Phác đồ mới: phòng RSV cho trẻ nhỏ (WHO 2025, ACIP 2025)
 - Chọn **một trong hai**, thường không cần cả hai:
-- - Mẹ tiêm **vắc-xin RSVpreF 1 liều** ở 3 tháng cuối, trước sinh ít nhất 2 tuần.
-- - Bé tiêm **nirsevimab 1 liều** lúc sinh hoặc trước khi xuất viện.
+- - Mẹ tiêm **vắc-xin RSVpreF 1 liều** từ **tuần 28**, tốt nhất trước sinh hơn 2 tuần.
+- - Bé tiêm **nirsevimab 1 liều** ngay sau sinh, trước khi xuất viện: **50 mg** nếu < 5 kg, **100 mg** nếu ≥ 5 kg.
+- Mẹ tiêm chưa đủ 14 ngày đã sinh thì bé có thể tiêm thêm nirsevimab.
 - **Clesrovimab** là kháng thể mới, cũng một liều, cho trẻ < 8 tháng trong mùa RSV đầu tiên (ACIP).
 == CORE
 - **< 2 tuổi, khò khè lần đầu**, sau cảm lạnh.

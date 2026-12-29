@@ -160,7 +160,7 @@ Khám: Tím, mạch 72 lần/phút, huyết áp 38/20 mmHg, nhiệt độ 36,6 �
 #GROUP sosinh
 #TITLE Bệnh màng trong ở trẻ sinh non
 #PNT Nhi khoa PNT tập 1, bài 13 (tr. 182–202)
-#HD Đồng thuận châu Âu về bệnh màng trong, bản 2025 (Neonatology 2026; tóm tắt từ nguồn thứ cấp)
+#HD Đồng thuận châu Âu về bệnh màng trong, bản 2025 (Neonatology 2026; đọc bản gốc)
 == OVERVIEW
 ## Vì sao phổi "dính"?
 - **Surfactant** do **tế bào phế nang loại II** tiết: 90% mỡ, 10% đạm; đủ dùng từ khoảng **34–35 tuần**. Nó giảm sức căng bề mặt, giữ phế nang không xẹp.
@@ -191,9 +191,13 @@ Khám: Tím, mạch 72 lần/phút, huyết áp 38/20 mmHg, nhiệt độ 36,6 �
 >> Tuần thai và surfactant: "**34 tuần, phổi mới trơn**".
 !! Sau bơm surfactant, phổi mềm ra rất nhanh: phải **giảm áp lực và oxy ngay** để tránh tràn khí.
 ## Phác đồ mới: oxy ban đầu và surfactant (đồng thuận châu Âu 2025)
-- Trẻ **< 29 tuần** tại phòng sinh: bắt đầu FiO₂ khoảng **0,60** (bản trước 0,30), rồi chỉnh theo SpO₂. Lý do: bớt nhịp tim chậm kéo dài.
-- Ngưỡng bơm surfactant vẫn là **FiO₂ > 0,30**, giống sách. Siêu âm phổi được dùng nhiều hơn để quyết định sớm.
-- Trẻ cực non: có thể bơm surfactant **dự phòng** bằng ống nhỏ khi trẻ còn tự thở (LISA).
+| Tuổi thai | FiO₂ bắt đầu ở phòng sinh |
+| **< 29 tuần** | **0,60** (bản trước 0,30), để bớt nhịp tim chậm |
+| 29–31 tuần | ≥ 0,30 |
+| ≥ 32 tuần | 0,21 |
+- Rồi chỉnh theo SpO₂: đạt **≥ 80% trong 5 phút đầu**.
+- Ngưỡng bơm surfactant: đang thở áp lực **≥ 6 cmH2O** mà cần **FiO₂ ≥ 0,30**, hoặc siêu âm phổi gợi ý cần.
+- Trẻ **< 28 tuần** có dấu suy hô hấp sớm: xét bơm surfactant ngay **giờ đầu**, bằng ống nhỏ khi trẻ còn tự thở (LISA).
 == CORE
 - Thiếu **surfactant** của tế bào phế nang loại II.
 - Nguy cơ: **non tháng**, bé trai, **mẹ tiểu đường**, mổ chưa chuyển dạ.
@@ -616,7 +620,7 @@ Khám: Cân nặng 700 g, nhịp tim 120 lần/phút, co lõm ngực.
 #GROUP sosinh
 #TITLE Nhiễm trùng sơ sinh
 #PNT Nhi khoa PNT tập 1, bài 16 (tr. 237–276)
-#HD WHO 12/2024, nhiễm khuẩn nặng ở trẻ 0–59 ngày (tóm tắt từ nguồn thứ cấp)
+#HD WHO 12/2024, nhiễm khuẩn nặng ở trẻ 0–59 ngày (đọc bản gốc)
 == OVERVIEW
 ## Sớm và muộn
 | | **Sớm (EOS)**: ≤ 72 giờ | **Muộn (LOS)**: > 72 giờ |
@@ -651,7 +655,7 @@ Khám: Cân nặng 700 g, nhịp tim 120 lần/phút, co lõm ngực.
 | | Sách PNT | WHO 2024 |
 | Nhiễm khuẩn huyết | 7–14 ngày | Ampicillin + gentamicin **≥ 10 ngày** |
 | Viêm màng não | Liên cầu B 14, Gram âm 21 ngày | **≥ 3 tuần** |
-| Viêm phổi | Không ghi riêng | **≥ 7 ngày** |
+| Viêm phổi | Không ghi riêng | Ampicillin + gentamicin **≥ 7 ngày** |
 | Nghi tụ cầu | Không ghi riêng | Cloxacillin + gentamicin **≥ 10 ngày** |
 == CORE
 - Sớm ≤ 72 giờ: **liên cầu B, E. coli**. Muộn: tụ cầu, Gram âm.
