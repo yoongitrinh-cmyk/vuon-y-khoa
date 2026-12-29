@@ -236,7 +236,7 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 130 lần/phút, huyết áp 88/50 mmHg
 + Động kinh khoảng 1%, trí tuệ không ảnh hưởng, có thể tái phát :: Tái phát 1/3 hoặc hơn vì có gia đình.
 - Chắc chắn sẽ động kinh nên phải uống thuốc phòng trong nhiều năm :: Sai, gây hại.
 - Trí tuệ sẽ giảm dần sau mỗi cơn nên phải ngăn sốt bằng mọi giá :: Không đúng.
-- Sẽ không bao giờ tái phát nếu cho hạ sốt mỗi 4 giờ lúc bé bệnh :: Hạ sốt không ngừa được.
+- Sẽ không bao giờ tái phát nếu cho hạ sốt mỗi 4 giờ lúc trẻ bệnh :: Hạ sốt không ngừa được.
 ! Tái phát thì có, động kinh thì hiếm.
 ?P4 CD
 Trẻ nam, 2 tuổi, nhập khoa Cấp cứu vì sốt và co giật tay chân trái 25 phút.
@@ -286,7 +286,7 @@ Bối cảnh: Bác sĩ cần chọn ra trẻ có nguy cơ tái phát cao nhất 
 ? Đặc điểm phù hợp nhất với nguy cơ tái phát cao là gì?
 + Cơn đầu lúc 10 tháng, sốt chỉ 38,2 °C :: < 18 tháng và sốt thấp lúc giật.
 - Cơn đầu lúc 4 tuổi, sốt 40,5 °C :: Nguy cơ thấp hơn.
-- Bé gái, không có ai trong nhà từng bị :: Không tăng nguy cơ.
+- Trẻ gái, không có ai trong nhà từng bị :: Không tăng nguy cơ.
 - Đã sốt cao hơn hai ngày trước khi co giật :: Sốt lâu mới giật: ít tái phát hơn.
 ! Nhỏ tuổi, sốt nhẹ đã giật: dễ bị lại.
 ?E5.4 PB
@@ -309,7 +309,7 @@ Khám: Tỉnh, mạch 116 lần/phút, huyết áp 98/60 mmHg, nhiệt độ 38,
 + Tuổi ngoài khoảng 6 tháng – 5 tuổi, phải tìm nguyên nhân khác :: Nghĩ viêm não, động kinh, chuyển hóa.
 - Không có gì sai vì cơn toàn thể, ngắn dưới 15 phút :: Bỏ qua tiêu chuẩn tuổi.
 - Sai vì nhiệt độ phải trên 40 °C mới gọi là sốt co giật :: Chỉ cần ≥ 38 °C.
-- Sai vì sốt co giật chỉ xảy ra ở bé trai có tiền sử gia đình :: Không đúng.
+- Sai vì sốt co giật chỉ xảy ra ở trẻ trai có tiền sử gia đình :: Không đúng.
 ! Lớn quá tuổi thì tên gọi không còn đúng.
 
 #ID h66
@@ -411,7 +411,7 @@ Xét nghiệm cận lâm sàng:
 + Động kinh tự giới hạn, thường hết lúc dậy thì :: Có thể chưa cần thuốc.
 - Cần phẫu thuật cắt thùy thái dương trong năm :: Không có chỉ định.
 - Sẽ chậm trí tuệ và phải uống thuốc suốt đời :: Tiên lượng rất tốt.
-- Do bé gặp ác mộng, không liên quan đến não :: Điện não điển hình.
+- Do trẻ gặp ác mộng, không liên quan đến não :: Điện não điển hình.
 ! Méo miệng lúc ngủ, học vẫn giỏi: Rolando.
 ?P5 PB
 Trẻ gái, 9 tuổi, người Việt, nhập viện vì sốt, loét miệng và da đỏ đau.
@@ -567,7 +567,7 @@ Xét nghiệm cận lâm sàng:
 Dịch não tủy bình thường.
 ? Điểm phù hợp nhất chống lại hội chứng Guillain-Barré là gì?
 + Yếu từ đầu xuống, có táo bón và đồng tử giãn :: Ngộ độc botulinum ở nhũ nhi.
-- Yếu cả hai bên cơ thể, bé không sốt lúc yếu :: Gặp ở cả hai.
+- Yếu cả hai bên cơ thể, trẻ không sốt lúc yếu :: Gặp ở cả hai.
 - Trẻ còn nhỏ hơn một tuổi nên không thể yếu cơ :: Không đúng.
 - Khóc nhỏ và bú yếu dần trong vài ngày liền :: Gặp ở cả hai.
 ! Mật ong, mắt sụp, đi xuống: botulinum.
@@ -694,7 +694,7 @@ Mất đồng hợp SMN1, 2 bản SMN2.
 ? Tư vấn phù hợp nhất là gì?
 + Điều trị ngay, vì tế bào vận động mất không lấy lại được :: 2 bản SMN2 thường thành type 1.
 - Đồng ý chờ, vì hai bản SMN2 nghĩa là sẽ không phát bệnh :: Khoảng 80% là type 1.
-- Theo dõi mỗi năm một lần, chỉ chữa khi bé không ngồi được :: Quá trễ.
+- Theo dõi mỗi năm một lần, chỉ chữa khi trẻ không ngồi được :: Quá trễ.
 - Không có thuốc nào hiệu quả, chỉ cần chăm sóc nâng đỡ thôi :: Đã có 3 thuốc.
 ! Chữa lúc bé còn đạp khỏe.
 ?P4 TH
@@ -721,7 +721,7 @@ CK 14.000 U/L.
 + CK rất cao và bắp chân to gợi ý loạn dưỡng cơ Duchenne :: SMA có CK gần bình thường.
 - SMA type 3 luôn khởi phát trước sáu tháng tuổi, không trễ hơn :: Đó là type 1.
 - SMA không bao giờ có dấu vịn tay lên đùi khi đứng dậy :: Có thể gặp vì yếu gốc chi.
-- SMA chỉ có ở bé gái nên bé trai 5 tuổi không thể mắc bệnh :: Lặn nhiễm sắc thể thường.
+- SMA chỉ có ở trẻ gái nên trẻ trai 5 tuổi không thể mắc bệnh :: Lặn nhiễm sắc thể thường.
 ! CK mười nghìn: bệnh ở cơ, không ở tủy.
 ?E1.3 CS
 Hai vợ chồng khỏe mạnh đến phòng tư vấn di truyền sau khi con trai đầu được xác định teo cơ tủy sống 5q, nhà chồng cho rằng "bệnh do bên mẹ".
@@ -759,7 +759,7 @@ Siêu âm: một thai sống trong tử cung, tương ứng 9 tuần.
 ? Kế hoạch tư vấn phù hợp nhất là gì?
 + Xét nghiệm mang gen cho cả hai, cùng mang thì sinh thiết gai nhau :: Tần suất mang gen dân số khoảng 1/50.
 - Trấn an vì bệnh chỉ truyền qua người mẹ có con đã bị bệnh trước đó :: Thai phụ có 50% khả năng mang gen.
-- Đợi sinh xong rồi xét nghiệm bé khi bé có dấu hiệu yếu cơ rõ :: Trễ.
+- Đợi sinh xong rồi xét nghiệm trẻ khi trẻ có dấu hiệu yếu cơ rõ :: Trễ.
 - Siêu âm 4 chiều đếm cử động thai là đủ loại trừ bệnh teo cơ tủy :: Không nhạy.
 ! Tầm soát cả hai người trước tuần 10–12.
 

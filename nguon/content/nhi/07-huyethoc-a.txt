@@ -85,7 +85,7 @@ Bệnh sử: Bú mẹ hoàn toàn. Bầm nơi tiêm.
 Tiền sử: Sinh tại nhà, chưa tiêm mũi nào.
 Khám: Li bì, mạch 172 lần/phút, huyết áp 74/40 mmHg, nhiệt độ 36,6 độ C, nhịp thở 44 lần/phút, SpO2 92% (khí trời). Thóp phồng, da xanh.
 Xét nghiệm cận lâm sàng:
-PT và aPTỉnh, tiếp xúc tốt, kéo dài; tiểu cầu bình thường.
+PT và aPTT kéo dài; tiểu cầu bình thường.
 ? Biện pháp phù hợp nhất đáng lẽ đã phòng được bệnh này là gì?
 + Vitamin K tiêm bắp lúc sinh :: Xuất huyết muộn do thiếu vitamin K, chảy máu não.
 - Sắt uống từ tuần đầu tiên :: Không liên quan đông máu.
@@ -411,8 +411,8 @@ Hb 9,4 g/dL; MCV 65 fL; ferritin 42 µg/L; CRP 90 mg/L.
 ? Cách diễn giải ferritin phù hợp nhất là gì?
 + Không loại trừ thiếu sắt vì đang viêm :: Ferritin tăng theo phản ứng viêm.
 - Loại trừ thiếu sắt vì ferritin trên 12 :: Chỉ đúng khi không viêm.
-- Chứng tỏ bé đang bị quá tải sắt nặng :: Ferritin 42 không phải quá tải.
-- Chứng tỏ bé mang gen α-thalassemia :: Ferritin không chẩn đoán được.
+- Chứng tỏ trẻ đang bị quá tải sắt nặng :: Ferritin 42 không phải quá tải.
+- Chứng tỏ trẻ mang gen α-thalassemia :: Ferritin không chẩn đoán được.
 ! Sốt thì ferritin nói dối.
 ?P5 TH 83
 Trẻ nam, 7 tuổi, sống ở vùng trồng cà phê, đến khám vì xanh và đau thượng vị.
@@ -462,7 +462,7 @@ Khám: Tỉnh, mạch 144 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,
 ? Tư vấn phù hợp nhất là gì?
 + Uống sắt 2–4 mg/kg/ngày đến 1 tuổi :: Trẻ non sinh ra với kho cạn.
 - Chờ 6 tháng tuổi mới bắt đầu bổ sung :: Đó là lịch trẻ đủ tháng.
-- Không cần vì sữa mẹ có đủ sắt cho bé :: Không đủ cho trẻ non.
+- Không cần vì sữa mẹ có đủ sắt cho trẻ :: Không đủ cho trẻ non.
 - Đổi sang sữa bò tươi giàu dinh dưỡng :: Gây chảy máu ruột, thiếu sắt.
 ! Sinh non: vay sắt sớm.
 ?E3.5 TH 105
@@ -847,7 +847,7 @@ Bệnh sử: Không sốt.
 Tiền sử: Hay bầm khi té nhẹ.
 Khám: Quấy, mạch 126 lần/phút, huyết áp 88/52 mmHg, nhiệt độ 36,8 độ C, nhịp thở 30 lần/phút, SpO2 99% (khí trời). Gối phải sưng, ấm, bầm ở mông và cẳng chân.
 Xét nghiệm cận lâm sàng:
-aPTỉnh, tiếp xúc tốt, 92 giây, PT và tiểu cầu bình thường; trộn huyết tương thì aPTỉnh, tiếp xúc tốt, về 34 giây.
+aPTT 92 giây, PT và tiểu cầu bình thường; trộn huyết tương thì aPTT về 34 giây.
 ? Xét nghiệm tiếp theo phù hợp nhất là gì?
 + Định lượng yếu tố VIII và IX :: aPTT sửa được: thiếu yếu tố.
 - Chọc hút khớp gối tìm vi trùng ngay :: Chảy máu nặng thêm khi chưa bù.
@@ -862,7 +862,7 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 98/60 mmHg,
 ? Thứ tự xử trí phù hợp nhất là gì?
 + Tiêm 1.000 đơn vị yếu tố VIII rồi chụp CT :: 20 × 100 × 0,5; bù trước khi chụp.
 - Chụp CT, có máu mới tiêm yếu tố VIII :: Trễ, máu tiếp tục chảy.
-- Theo dõi tại nhà vì bé còn tỉnh táo :: Xuất huyết não có thể muộn.
+- Theo dõi tại nhà vì trẻ còn tỉnh táo :: Xuất huyết não có thể muộn.
 - Tiêm bắp vitamin K và cho uống thuốc :: Vô ích, tiêm bắp gây máu tụ.
 ! Đầu đập: thuốc trước, máy sau.
 ?P5 TH
@@ -895,10 +895,10 @@ Bệnh sử: Thai là gái, phát triển bình thường.
 Tiền sử: Con trai đầu bị hemophilia A nặng, mẹ đã xác định mang gen. Chồng không bị bệnh.
 Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 110/68 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Tim thai 146 lần/phút.
 ? Tư vấn phù hợp nhất là gì?
-+ Bé gái 50% mang gen, thường không bệnh nặng :: Liên kết X lặn, nhận X lành từ cha.
-- Bé gái chắc chắn bị bệnh nặng giống anh trai :: Sai về di truyền.
-- Bé gái 25% bị hemophilia nặng như con trai :: Cha không bệnh nên không thể.
-- Bé gái không thể nào mang gen bệnh của mẹ :: 50% nhận X bệnh.
++ Trẻ gái 50% mang gen, thường không bệnh nặng :: Liên kết X lặn, nhận X lành từ cha.
+- Trẻ gái chắc chắn bị bệnh nặng giống anh trai :: Sai về di truyền.
+- Trẻ gái 25% bị hemophilia nặng như con trai :: Cha không bệnh nên không thể.
+- Trẻ gái không thể nào mang gen bệnh của mẹ :: 50% nhận X bệnh.
 ! Con gái: người giữ gen, ít khi người bệnh.
 ?E5.3 CL
 Trẻ nam, 10 tháng tuổi, nhập viện vì khối máu tụ to ở đùi sau tiêm vắc xin, cậu ruột từng mất vì chảy máu sau nhổ răng.

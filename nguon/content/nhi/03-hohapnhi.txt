@@ -58,7 +58,7 @@ Bệnh sử: Giọng nghẹt, không ho, không chịu nằm.
 Tiền sử: Chưa tiêm chủng.
 Khám: Tỉnh, lo lắng, mạch 146 lần/phút, huyết áp 96/58 mmHg, nhiệt độ 39,8 độ C, nhịp thở 34 lần/phút, SpO2 94% (khí trời). Ngồi chồm ra trước, há miệng.
 ? Việc làm đầu tiên phù hợp nhất là gì?
-+ Để bé ngồi yên với mẹ, gọi gây mê và tai mũi họng :: Nghi viêm nắp thanh quản: kiểm soát đường thở trước.
++ Để trẻ ngồi yên với mẹ, gọi gây mê và tai mũi họng :: Nghi viêm nắp thanh quản: kiểm soát đường thở trước.
 - Dùng que đè lưỡi xem họng cho thật rõ :: Có thể gây tắc thở hoàn toàn.
 - Cho nằm ngửa để chụp X-quang cổ nghiêng :: Nằm ngửa làm tắc đường thở.
 - Tiêm mông ceftriaxone rồi cho về theo dõi :: Trẻ sắp tắc đường thở.
@@ -120,7 +120,7 @@ Tiền sử: Tiêm chủng đủ.
 Khám: Tỉnh, chơi được, mạch 126 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 37,8 độ C, nhịp thở 32 lần/phút, SpO2 97% (khí trời). Còn ho ông ổng, không co lõm.
 ? Trả lời phù hợp nhất là gì?
 + Ở lại theo dõi thêm ít nhất 2–4 giờ :: Adrenaline hết tác dụng, triệu chứng có thể trở lại.
-- Về ngay vì bé đã khỏi hoàn toàn :: Có thể rít lại sau 1–2 giờ.
+- Về ngay vì trẻ đã khỏi hoàn toàn :: Có thể rít lại sau 1–2 giờ.
 - Nhập hồi sức đặt nội khí quản dự phòng :: Bé đang cải thiện tốt.
 - Phải khí dung adrenaline mỗi giờ suốt đêm :: Chỉ lặp khi còn triệu chứng.
 ! Adrenaline đi nhanh, hãy đợi.
@@ -305,7 +305,7 @@ Khám: Lơ mơ, mạch 92 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 38,
 + Kiệt sức, sắp ngưng thở, cần hỗ trợ thông khí :: Thở chậm lại kèm lơ mơ, tím là dấu rất nặng.
 - Đang khá lên vì nhịp thở đã về bình thường :: SpO₂ giảm, tri giác xấu đi.
 - Do thuốc hạ sốt nên chỉ cần theo dõi thêm :: Bỏ lỡ suy hô hấp.
-- Bé buồn ngủ, để yên cho ngủ rồi khám lại :: Trẻ có thể ngưng thở bất kỳ lúc nào.
+- Trẻ buồn ngủ, để yên cho ngủ rồi khám lại :: Trẻ có thể ngưng thở bất kỳ lúc nào.
 ! Thở chậm mà tím: bóp bóng.
 ?E2.5 AT
 Một phòng khám nhi muốn giảm kháng sinh dư thừa nhưng không bỏ sót ca nặng ở trẻ ho sốt từ 3 tháng đến 5 tuổi.
@@ -447,7 +447,7 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 126 lần/phút, huyết áp 86/50 mmHg
 ? Tư vấn phù hợp nhất là gì?
 + Ho có thể kéo dài khoảng 2 tuần, không cần kháng sinh :: Trung bình 12–15 ngày.
 - Kê azithromycin 5 ngày để dứt ho nhanh hơn :: Không có lợi rõ rệt.
-- Kê thuốc ho có codein để bé ngủ được :: Chống chỉ định ở trẻ nhỏ.
+- Kê thuốc ho có codein để trẻ ngủ được :: Chống chỉ định ở trẻ nhỏ.
 - Nhập viện chụp CT ngực vì ho quá 7 ngày :: Không cần thiết.
 ! Ho đuôi hai tuần: chờ được.
 ?E5.4 PH
@@ -589,7 +589,7 @@ Khám: Còn tỉnh, nói từng từ, mạch 152 lần/phút, huyết áp 102/60
 + Magnesium sulfate truyền tĩnh mạch 20 phút :: Giãn cơ trơn khi kém đáp ứng ban đầu.
 - Theophylline uống liều duy trì :: Cửa sổ hẹp, chậm, ít lợi.
 - Montelukast nhai một viên :: Không có vai trò cấp cứu.
-- Midazolam cho bé bớt vật vã :: Ức chế hô hấp khi chưa có đường thở.
+- Midazolam cho trẻ bớt vật vã :: Ức chế hô hấp khi chưa có đường thở.
 ! Chưa đủ thì truyền magiê.
 ?E1.3 TH
 Trẻ nam, 2 tuổi, vừa được chẩn đoán hen, bác sĩ chọn dụng cụ để hít corticoid mỗi ngày.

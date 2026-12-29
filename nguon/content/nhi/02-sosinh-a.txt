@@ -215,9 +215,9 @@ Khám: Hồng với CPAP, mạch 154 lần/phút, huyết áp 46/26 mmHg, nhiệ
 Xét nghiệm cận lâm sàng:
 X quang ngực: mờ kính, có khí phế quản đồ.
 ? Bước tiếp theo phù hợp nhất là gì?
-+ Bơm surfactant bằng ống thông mảnh khi bé còn tự thở :: FiO₂ > 0,30 với bệnh màng trong là có chỉ định.
++ Bơm surfactant bằng ống thông mảnh khi trẻ còn tự thở :: FiO₂ > 0,30 với bệnh màng trong là có chỉ định.
 - Tăng FiO₂ lên 0,8 và theo dõi thêm trong 12 giờ :: Trì hoãn, dư oxy gây hại phổi và mắt.
-- Betamethasone tiêm bắp cho bé hai liều cách 24 giờ :: Corticoid trước sinh là tiêm cho mẹ.
+- Betamethasone tiêm bắp cho trẻ hai liều cách 24 giờ :: Corticoid trước sinh là tiêm cho mẹ.
 - Ngưng CPAP, chuyển sang oxy cannula 1 L/phút :: Giảm hỗ trợ khi đang xẹp phổi.
 ! CPAP rồi mà vẫn trên 0,30: bơm.
 ?P4 PB
@@ -265,8 +265,8 @@ X quang ngực: mờ lưới hạt.
 Đường huyết 28 mg/dL.
 ? Lý giải phù hợp nhất là gì?
 + Insulin thai cao ức chế surfactant và gây hạ đường :: Bệnh màng trong có thể gặp ở trẻ to của mẹ tiểu đường.
-- Bé 36 tuần thì không thể nào bị bệnh màng trong :: Mẹ tiểu đường làm phổi trưởng thành trễ.
-- Khó thở là do bé quá to chèn ép vào cơ hoành :: Không giải thích hình lưới hạt.
+- Trẻ 36 tuần thì không thể nào bị bệnh màng trong :: Mẹ tiểu đường làm phổi trưởng thành trễ.
+- Khó thở là do trẻ quá to chèn ép vào cơ hoành :: Không giải thích hình lưới hạt.
 - Phổi bị nhiễm trùng do đường huyết mẹ quá cao :: Có thể loại trừ sau, nhưng không giải thích hạ đường.
 ! Con mẹ tiểu đường: to xác mà phổi non.
 ?E6.3 CS

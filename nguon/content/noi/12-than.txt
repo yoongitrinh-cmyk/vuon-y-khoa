@@ -581,7 +581,7 @@ Tiền sử: Bệnh thận mạn giai đoạn G5. Không dùng aspirin hay khán
 Khám: Tỉnh, mạch 84 lần/phút, huyết áp 144/82 mmHg, nhiệt độ 36,6 độ C, nhịp thở 18 lần/phút, SpO2 97% (khí trời). Da nhiều mảng bầm, ổ răng còn rỉ máu.
 Xét nghiệm cận lâm sàng:
 BUN 128 mg/dL; creatinine 7,9 mg/dL; Na 138; K 5,0 mmol/L; Hb 9,6 g/dL.
-Tiểu cầu 210 G/L; INR 1,0; PTỉnh, tiếp xúc tốt, bình thường; thời gian chảy máu dài.
+Tiểu cầu 210 G/L; INR 1,0; PTT bình thường; thời gian chảy máu dài.
 ? Trước khi lọc máu, thuốc có hiệu quả nhanh phù hợp nhất là gì?
 + Desmopressin tĩnh mạch :: Ure máu cao làm rối loạn chức năng tiểu cầu; DDAVP giải phóng yếu tố von Willebrand.
 - Truyền 1 khối tiểu cầu gạn tách :: Tiểu cầu mới cũng bị ure làm rối loạn.

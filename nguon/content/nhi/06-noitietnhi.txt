@@ -63,7 +63,7 @@ Khám: Hồng, mạch 142 lần/phút, huyết áp 64/38 mmHg, nhiệt độ 36,
 + 17-OH progesterone và nhiễm sắc thể đồ :: Nghi bé gái 46,XX bị thiếu 21-hydroxylase.
 - TSH máu gót chân và siêu âm tuyến giáp :: Không giải thích cơ quan sinh dục.
 - Test mồ hôi và định lượng elastase phân :: Tìm xơ nang.
-- Đo testosterone mẹ và siêu âm não của bé :: Không đủ để chẩn đoán.
+- Đo testosterone mẹ và siêu âm não của trẻ :: Không đủ để chẩn đoán.
 ! Chưa rõ giới tính: 17-OHP trước khi sốc.
 ?P5 GT
 Trẻ gái, 5 tuổi, sốt và ói, mẹ gọi điện hỏi bác sĩ.
@@ -72,7 +72,7 @@ Tiền sử: Thiếu 21-hydroxylase thể mất muối, uống hydrocortisone v�
 ? Lời khuyên phù hợp nhất là gì?
 + Tiêm hydrocortisone ngay rồi đến cấp cứu :: Không uống được khi đang stress: phải đi đường tiêm.
 - Uống lại liều thường ngày vào sáng hôm sau :: Nguy cơ cơn suy thượng thận.
-- Tạm ngưng hydrocortisone vì bé đang bị sốt :: Ngưng là nguy hiểm nhất.
+- Tạm ngưng hydrocortisone vì trẻ đang bị sốt :: Ngưng là nguy hiểm nhất.
 - Uống gấp đôi fludrocortisone, không cần đi khám :: Không thay được cortisol.
 ! Ói thuốc là cấp cứu.
 ?P4 CD
@@ -100,8 +100,8 @@ X quang bàn tay: tuổi xương 11.
 ? Lý do phù hợp nhất để nói đây không phải dậy thì sớm trung ương là gì?
 + Tinh hoàn còn nhỏ: androgen đến từ thượng thận :: Trung ương thì tinh hoàn phải to ≥ 4 mL.
 - Tuổi xương tăng chỉ gặp trong dậy thì ngoại biên :: Gặp ở cả hai.
-- Bé trai không bao giờ bị dậy thì sớm trung ương :: Có, và hay do u.
-- Lông mu sớm luôn là sinh lý ở bé trai sáu tuổi :: Tuổi xương tăng 5 năm là bệnh lý.
+- Trẻ trai không bao giờ bị dậy thì sớm trung ương :: Có, và hay do u.
+- Lông mu sớm luôn là sinh lý ở trẻ trai sáu tuổi :: Tuổi xương tăng 5 năm là bệnh lý.
 ! Bé trai dậy thì sớm: đo tinh hoàn trước.
 ?E2.3 CL
 Trẻ gái, 8 ngày tuổi, mẹ xin tầm soát sớm vì con trai đầu mất lúc 3 tuần tuổi do ói và mất nước không rõ nguyên nhân.
@@ -127,7 +127,7 @@ Xét nghiệm gen: cả hai đều mang một bản CYP21A2 đột biến.
 + 25% :: Di truyền lặn trên nhiễm sắc thể thường.
 - 50% :: Là nguy cơ trở thành người mang gen.
 - Dưới 1% :: Chỉ đúng khi đột biến mới.
-- 25% ở bé trai, 0% ở bé gái :: Không liên kết giới tính.
+- 25% ở trẻ trai, 0% ở trẻ gái :: Không liên kết giới tính.
 ! Lặn: một phần tư.
 ?E4.5 TH
 Trẻ gái, 8 tuổi, tái khám vì tăng cân nhanh.
@@ -196,7 +196,7 @@ Máu tĩnh mạch: TSH 120 mU/L; FT4 0,3 ng/dL.
 ? Việc làm phù hợp nhất hôm nay là gì?
 + Bắt đầu levothyroxine 10–15 µg/kg/ngày :: Mỗi ngày trễ là hại não.
 - Đặt lịch xạ hình, có kết quả rồi điều trị :: Hình ảnh không được làm trễ thuốc.
-- Thử lại sau 4 tuần vì bé chưa có triệu chứng :: Mới sinh thường chưa có dấu hiệu.
+- Thử lại sau 4 tuần vì trẻ chưa có triệu chứng :: Mới sinh thường chưa có dấu hiệu.
 - Cho mẹ uống iod và tiếp tục bú mẹ như thường :: Không sửa được suy giáp nguyên phát.
 ! Số xấu là uống thuốc, không đợi dấu.
 ?P4 CL
@@ -233,7 +233,7 @@ TSH 34 mU/L.
 ? Xử trí phù hợp nhất là gì?
 + Uống riêng thuốc với ít nước, cách sắt vài giờ :: Đậu nành, sắt giảm hấp thu.
 - Tăng gấp ba liều levothyroxine ngay hôm nay :: Chưa sửa cách uống, dễ quá liều.
-- Đổi sang T3 vì bé không đáp ứng được với T4 :: Không cần.
+- Đổi sang T3 vì trẻ không đáp ứng được với T4 :: Không cần.
 - Ngưng thuốc vì thuốc đã không còn hiệu quả nữa :: Hại não.
 ! Trước khi tăng liều, xem cách uống.
 ?P5 CL
@@ -365,7 +365,7 @@ Sau DDAVP: áp lực niệu từ 110 lên 520 mOsm/kg.
 ? Bước bắt buộc phù hợp nhất là gì?
 + MRI não vùng yên có thuốc cản từ :: Nghi u sọ hầu hoặc u tế bào mầm.
 - Siêu âm thận tìm nang và ứ nước :: Đáp ứng DDAVP nghĩa là trung ương.
-- Xét nghiệm gen AVPR2 cho bé và mẹ :: Dành cho thể do thận.
+- Xét nghiệm gen AVPR2 cho trẻ và mẹ :: Dành cho thể do thận.
 - Theo dõi thêm một năm rồi tính :: Trễ chẩn đoán u.
 ! Đái nhạt cộng mất thị trường: u.
 ?P5 TH
@@ -532,7 +532,7 @@ Test GnRH: LH đỉnh 22 mUI/mL.
 + MRI não, nghi hamartoma vùng dưới đồi :: Trai dậy thì trung ương kèm cơn cười.
 - 17-OHP, nghi tăng sinh thượng thận bẩm sinh :: Tinh hoàn sẽ nhỏ, LH thấp.
 - Siêu âm tinh hoàn, nghi u tế bào Leydig :: U chỉ làm to một bên, LH thấp.
-- Không cần làm gì vì bé trai thường vô căn :: Bé trai hay có tổn thương não.
+- Không cần làm gì vì trẻ trai thường vô căn :: Bé trai hay có tổn thương não.
 ! Trai – tinh hoàn to – cười: nhìn dưới đồi.
 ?P4 CD
 Trẻ gái, 4 tuổi, đến khám vì ra huyết âm đạo.
@@ -582,7 +582,7 @@ Xét nghiệm cận lâm sàng:
 Test GnRH: LH đỉnh 16 mUI/mL.
 ? Trả lời phù hợp nhất là gì?
 + Vẫn cần, vì dưới 6 tuổi nguy cơ có tổn thương cao hơn :: Khuyến cáo MRI cho gái < 6 tuổi.
-- Không cần, chỉ bé trai mới phải chụp MRI trong mọi tuổi :: Bỏ sót ở bé gái nhỏ.
+- Không cần, chỉ trẻ trai mới phải chụp MRI trong mọi tuổi :: Bỏ sót ở bé gái nhỏ.
 - Không cần vì khám thần kinh bình thường là đủ loại trừ u :: Hamartoma có thể im lặng.
 - Chỉ cần X-quang sọ thẳng và nghiêng là đủ để loại trừ u :: Không thấy được vùng dưới đồi.
 ! Càng nhỏ càng phải nhìn não.
@@ -677,7 +677,7 @@ Xét nghiệm cận lâm sàng:
 Đường huyết mao mạch 34 mg/dL.
 ? Hướng dẫn phù hợp nhất là gì?
 + Tiêm bắp glucagon 0,5 mg, đặt nằm nghiêng :: Trẻ nhỏ mê: không cho uống.
-- Đổ nước đường vào miệng cho bé nuốt :: Dễ sặc khi đang co giật.
+- Đổ nước đường vào miệng cho trẻ nuốt :: Dễ sặc khi đang co giật.
 - Tiêm thêm insulin nhanh theo liều bữa ăn :: Giết trẻ.
 - Chờ xe cấp cứu tới, không can thiệp gì :: Não thiếu đường từng phút.
 ! Mê: kim glucagon, không nước đường.
@@ -927,6 +927,6 @@ HbA1c 12,8%.
 ? Can thiệp quan trọng, phù hợp nhất là gì?
 + Người lớn giám sát tiêm, đánh giá tâm lý và ăn uống :: Bỏ insulin là nguyên nhân tái phát hàng đầu.
 - Tăng gấp đôi liều insulin ghi trong toa khi về nhà :: Vẫn không tiêm thì vô ích.
-- Đổi sang metformin vì bé không thích bị tiêm chích :: Type 1 cần insulin.
-- Cấm bé ăn mọi loại tinh bột cho đến khi HbA1c đẹp :: Không giải quyết nguyên nhân.
+- Đổi sang metformin vì trẻ không thích bị tiêm chích :: Type 1 cần insulin.
+- Cấm trẻ ăn mọi loại tinh bột cho đến khi HbA1c đẹp :: Không giải quyết nguyên nhân.
 ! Toan ceton tái phát: tìm lý do bỏ thuốc.

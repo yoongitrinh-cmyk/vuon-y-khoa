@@ -465,7 +465,7 @@ Bệnh sử: 4 ngày trước tiêu máu sau khi ăn hamburger tái, không số
 Tiền sử: Trước đây khỏe mạnh.
 Khám: Tỉnh, mệt, mạch 124 lần/phút, huyết áp 118/78 mmHg, nhiệt độ 37 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Niêm nhạt, phù nhẹ mi mắt, chấm xuất huyết ở chân.
 Xét nghiệm cận lâm sàng:
-Hb 7,6 g/dL; tiểu cầu 48 G/L; phết máu có mảnh vỡ hồng cầu; Coombs âm tính; LDH 1.480 U/L; PT và aPTỉnh, tiếp xúc tốt, bình thường.
+Hb 7,6 g/dL; tiểu cầu 48 G/L; phết máu có mảnh vỡ hồng cầu; Coombs âm tính; LDH 1.480 U/L; PT và aPTT bình thường.
 Creatinine 3,1 mg/dL.
 ? Biện pháp nào có thể đã làm bệnh nặng thêm nếu được dùng ở tuyến trước?
 + Kháng sinh :: HUS do EHEC: kháng sinh có thể tăng giải phóng độc tố Shiga; điều trị là hỗ trợ và lọc máu khi cần.

@@ -94,7 +94,7 @@ Tiền sử: Sinh đủ tháng.
 Khám: Quấy, mạch 112 lần/phút, huyết áp 92/54 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Thóp căng, vòng đầu từ bách phân vị 50 lên 95.
 ? Điểm sai và việc cần làm phù hợp nhất là gì?
 + Khởi phát trễ, vòng đầu tăng: chụp hình não :: Tăng áp lực nội sọ.
-- Không sai; tăng cường làm đặc sữa cho bé :: Có dấu đỏ.
+- Không sai; tăng cường làm đặc sữa cho trẻ :: Có dấu đỏ.
 - Sai vì chưa đo pH thực quản trong 24 giờ :: Không phải hướng chính.
 - Sai vì chưa thử PPI liều cao bốn tuần liền :: Trì hoãn.
 ! Trào ngược không bắt đầu lúc 7 tháng.
@@ -270,7 +270,7 @@ Bối cảnh: Bác sĩ chỉ cho thuốc khi lợi ích rõ, để tránh làm v
 + Loét tá tràng trên nội soi, cấy H. pylori dương :: Chỉ định mạnh.
 - Đau bụng cơ năng, kháng nguyên phân dương :: Không có chỉ định.
 - Trẻ khỏe sống cùng ông bị ung thư dạ dày :: Cân nhắc, không thường quy.
-- Biếng ăn ở bé 2 tuổi, kháng thể máu dương :: Xét nghiệm không có giá trị.
+- Biếng ăn ở trẻ 2 tuổi, kháng thể máu dương :: Xét nghiệm không có giá trị.
 ! Có loét, có vi khuẩn: diệt.
 ?E2.4 CL
 Trẻ nam, 12 tuổi, hẹn nội soi tìm H. pylori tuần sau, đang uống omeprazole mỗi sáng.
@@ -405,7 +405,7 @@ Huyết thanh đục như sữa; triglyceride 2.900 mg/dL; Na 124 mmol/L; lipase
 + Insulin truyền tĩnh mạch kèm glucose :: Hoạt hóa lipoprotein lipase, hạ triglyceride.
 - Truyền nhũ tương lipid để đủ năng lượng :: Tăng triglyceride.
 - NaCl 3% để đưa natri lên 140 trong ngày :: Hạ natri giả do mỡ.
-- Cắt lách để hạ mỡ máu lâu dài cho bé :: Không có vai trò.
+- Cắt lách để hạ mỡ máu lâu dài cho trẻ :: Không có vai trò.
 ! Máu như sữa: insulin.
 ?E4.3 CL
 Trẻ gái, 11 tuổi, nhập khoa Cấp cứu vì đau thượng vị lan lưng, bác sĩ trực phân vân kết quả men tụy đã đủ để gọi là viêm tụy cấp chưa.
@@ -677,7 +677,7 @@ Xét nghiệm cận lâm sàng:
 Hb 7,8 g/dL.
 ? Góp ý phù hợp nhất là gì?
 + Không cần, giữ Hb 7–9; truyền quá gây vỡ lại :: Tăng áp lực tĩnh mạch cửa.
-- Đồng ý, Hb 12 mới bảo đảm oxy cho bé qua soi :: Nguy cơ tái xuất huyết.
+- Đồng ý, Hb 12 mới bảo đảm oxy cho trẻ qua soi :: Nguy cơ tái xuất huyết.
 - Truyền huyết tương thay thế đến khi INR đạt 1,0 :: Quá tải, tăng áp cửa.
 - Ngưng octreotide trước rồi truyền máu thật nhanh :: Dễ vỡ lại.
 ! Giãn tĩnh mạch: đừng bơm quá căng.

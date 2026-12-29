@@ -141,7 +141,7 @@ Tiền sử: Tiểu cầu quý 1 là 212.000/mm3.
 Khám: Tỉnh, tiếp xúc tốt, mạch 82 lần/phút, huyết áp 112/70 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Không chấm xuất huyết, lách không to.
 Xét nghiệm cận lâm sàng:
 Tiểu cầu 104.000/mm3; AST 22 U/L; LDH 190 U/L; đạm niệu âm tính.
-PT, aPTỉnh, tiếp xúc tốt, bình thường; fibrinogen 4,8 g/L.
+PT, aPTT bình thường; fibrinogen 4,8 g/L.
 ? Hướng xử trí phù hợp nhất là gì?
 - Truyền 1 khối tiểu cầu trước chuyển dạ, tránh gây tê ngoài màng cứng
 - Mổ lấy thai chủ động lúc 37 tuần để tránh chảy máu trong chuyển dạ
@@ -154,7 +154,7 @@ Bệnh sử: Chảy máu nướu, nổi chấm xuất huyết 1 tuần nay. Khô
 Tiền sử: Không dùng thuốc, không bệnh gan.
 Khám: Tỉnh, tiếp xúc tốt, mạch 84 lần/phút, huyết áp 110/70 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 lần/phút, SpO2 99% (khí trời). Chấm xuất huyết hai cẳng chân, lách không to.
 Xét nghiệm cận lâm sàng:
-Tiểu cầu 18.000/mm3; Hb 11,8 g/dL; bạch cầu bình thường; PT, aPTỉnh, tiếp xúc tốt, bình thường.
+Tiểu cầu 18.000/mm3; Hb 11,8 g/dL; bạch cầu bình thường; PT, aPTT bình thường.
 Phết máu không mảnh hồng cầu; HIV, viêm gan C âm tính.
 ? Chẩn đoán và điều trị phù hợp nhất là gì?
 - Giảm tiểu cầu do thai kỳ, theo dõi mỗi tháng

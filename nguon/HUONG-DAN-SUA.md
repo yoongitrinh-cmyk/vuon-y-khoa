@@ -34,7 +34,7 @@ Mọi lệnh chạy trong thư mục `nguon/`.
 Thêm bài vào môn có sẵn: viết vào `content/<môn>/`, sửa số bài ở dòng `MON` trong `tools/build.py`, rồi sửa các con số trong `site/index.html`, `chuc-nang.js`, `dong-bo.js`.
 
 Thêm một môn mới:
-1. `site/js/mon.js`: thêm một dòng với `open: 1`, `bloom`, `th` (số câu lý thuyết mỗi đề), `de` (số đề cố định nếu khác 4), `src`, `groups`. Mã phần chỉ gồm chữ thường không dấu và số, không trùng phần khác.
+1. `site/js/mon.js`: thêm một dòng với `open: 1`, `bloom`, `th` (số câu lý thuyết mỗi đề, nay là 0), `de` (số đề cố định nếu khác 4), `src`, `groups`. Mã phần chỉ gồm chữ thường không dấu và số, không trùng phần khác.
 2. `content/<môn>/*.txt` theo khuôn dưới.
 3. `tools/build.py`: thêm một dòng vào `MON`; nếu khác 4 đề thì thêm vào `SO_DE`.
 4. `site/js/art.js`: thêm mái nhà, hoa, thú phòng thi (`THI`, `AO`) và một khoảng `LECH` riêng để thú bài học không trùng.
@@ -64,17 +64,40 @@ Khuôn một bài (xem mẫu thật trong `content/noi/`):
 == CORE
 - ý cốt lõi 80/20
 == Q
-?P4                  (ca luyện tập, Bloom 4; thêm T là câu lý thuyết: ?P3T)
-Đề bài và câu hỏi
+?P4 CL               (ca luyện tập, Bloom 4, mã năng lực CL)
+Ca lâm sàng theo khuôn bên dưới
+? Câu hỏi … phù hợp nhất là gì?
 + đáp án đúng :: vì sao
 - đáp án sai :: vì sao
 - …
 - …
 ! điểm mấu chốt
-?E1.3T               (câu đề thi, Bloom 3, lý thuyết)
+?E1.3 TH             (câu đề thi, Bloom 3, mã năng lực TH)
 ```
 
 Mỗi bài cần đúng 5 câu `?P` và ít nhất 4 câu `?E`; cả môn đủ 200 câu `?E` thì máy tự chia thành 4 đề (Nhi 300 câu, 6 đề). Trong file, đáp án đúng luôn đứng đầu; trang tự xáo khi hiện. Câu hỏi phải kết thúc bằng `?` hoặc `:`, nếu không build báo lỗi. Đừng đổi thứ tự lựa chọn của câu đã có, vì bài thi đang dở lưu theo thứ tự gốc. Môn Sản dùng khuôn riêng trong `content/san/`.
+
+### Khuôn ca lâm sàng theo Hội đồng Y khoa Quốc gia
+
+Từ ngày 29/12/2026, cả 1.835 câu của bốn môn là ca lâm sàng viết theo 28 câu minh họa kèm Quyết định 91/QĐ-HĐYKQG ngày 22/12/2026. Mọi câu ở mức Bloom 3 (áp dụng), 4 (phân tích) hoặc 5 (đánh giá). Mục Quốc tế giữ khuôn đề quốc tế, không theo khuôn này.
+
+```
+?P3 TH
+Trẻ nam, 6 tuần tuổi, nhập khoa Cấp cứu vì lừ đừ và co giật.      (giới, tuổi, lý do đến khám; không tên riêng)
+Bệnh sử: …
+Tiền sử: …
+Khám: Tỉnh, tiếp xúc tốt, mạch … lần/phút, huyết áp … mmHg, nhiệt độ … độ C, nhịp thở … lần/phút, SpO2 …% (khí trời). …
+Diễn tiến: …                 (nếu có)
+Xét nghiệm cận lâm sàng:     (trang tự in đậm; mỗi nhóm xét nghiệm một dòng)
+…
+? … phù hợp nhất là gì?
+```
+
+- Sau `?P3` là mã năng lực, có thể thêm số vấn đề chuyên môn nếu khác vấn đề chính của bài: `?P4 CL 21`.
+- `content/nang-luc.txt`: 12 mã năng lực, 128 vấn đề chuyên môn và bảng bài → vấn đề, dùng cho bảng thông tin hiện sau khi trả lời.
+- `content/chia-de.json`: giữ thành phần các đề cố định, để sửa câu không làm câu nhảy sang đề khác.
+- Câu cộng đồng hoặc hệ thống dùng dòng `Bối cảnh:` hay `Bảng số liệu:` thay cho phần khám.
+- Build báo lỗi khi còn câu lý thuyết, ca quá ngắn, thiếu dòng mở hoặc mã lạ. Sinh hiệu, tiền sử thêm vào cho đủ khuôn là do Claude viết; đáp án và giải thích vẫn theo nội dung cũ.
 
 ### Cảnh báo liều ở đầu bài
 
@@ -137,7 +160,7 @@ Chạy bằng `node`, cần Playwright. Các bài độc lập, chạy cùng lú
 - `tools/kiem-thu/safari.js 1/3`, `2/3`, `3/3`: mở trang bằng WebKit, nhân của Safari, ở khung 320, 390, 430px. Cần `apt-get install webkit2gtk-driver xvfb`.
 - `tools/kiem-thu/chup-man-hinh.js`, `chup-dang-hoc.js`: chụp để xem bằng mắt.
 
-Lần chạy cuối ngày 28/12/2026: `moi-trang` (320, 360, 390, 768, 1366), `chuc-nang`, `dong-bo`, `dien-thoai`, `safari` đều đạt. `nhap-trang-cu.js` không chạy lại lần này vì cần hai trang cũ; phần nhập tiến độ không đổi. `chup-dang-hoc.js` viết từ lúc có hai môn, chưa chạy lại. Vẫn **chưa thử trên điện thoại thật** và **chưa thử hai máy thật**: các bài trên đều là giả lập.
+Lần chạy cuối ngày 29/12/2026: `moi-trang` (320, 360, 390, 768, 1366), `chuc-nang`, `dong-bo`, `dien-thoai`, `safari` đều đạt. `nhap-trang-cu.js` không chạy lại lần này vì cần hai trang cũ; phần nhập tiến độ không đổi. `chup-dang-hoc.js` viết từ lúc có hai môn, chưa chạy lại. Vẫn **chưa thử trên điện thoại thật** và **chưa thử hai máy thật**: các bài trên đều là giả lập.
 
 ## Các quyết định về kiến thức và giao diện
 

@@ -144,7 +144,7 @@ Dịch não tủy: 900 bạch cầu, 70% neutrophil, đường thấp; nhuộm G
 ? Xét nghiệm tìm mầm bệnh nên thêm phù hợp nhất là gì?
 + PCR vi khuẩn trong dịch não tủy :: Vẫn dương khi vi khuẩn đã chết vì kháng sinh.
 - Cấy lại dịch não tủy sau hai tuần nữa :: Quá trễ, ít giá trị.
-- Kháng thể ASO trong huyết thanh bé :: Không tìm được phế cầu.
+- Kháng thể ASO trong huyết thanh trẻ :: Không tìm được phế cầu.
 - Test da với tuberculin, chờ sau 72 giờ :: Không phải hướng chính.
 ! Cấy câm thì hỏi gen.
 ?E2.5 TH
@@ -374,7 +374,7 @@ Khám: Mạch 144 lần/phút, nhiệt độ 36,7 độ C, nhịp thở 46 lần
 + HBIG và vắc-xin viêm gan B, hai chỗ tiêm khác nhau :: Giảm lây 90–95%.
 - Vắc-xin viêm gan B đơn thuần lúc được hai tháng tuổi :: Quá trễ.
 - Cấm bú mẹ, không cần tiêm vắc-xin hay HBIG gì thêm :: Bú mẹ được, phải tiêm.
-- Entecavir uống cho bé trong sáu tháng đầu sau sinh :: Không có chỉ định.
+- Entecavir uống cho trẻ trong sáu tháng đầu sau sinh :: Không có chỉ định.
 ! 12 giờ, hai mũi, hai bên đùi.
 ?P4 TL
 Trẻ nam, 6 tuổi, nằm viện vì viêm gan A, vàng da 8 ngày.
@@ -454,7 +454,7 @@ HBsAg âm tính; anti-HBs 4 mIU/mL.
 + Tiêm lại loạt vắc-xin rồi thử lại anti-HBs :: Chưa đủ bảo vệ (< 10 mIU/mL).
 - Không cần làm gì vì HBsAg đã âm tính rồi :: Còn sống chung với nguồn lây.
 - Entecavir phòng ngừa trong một năm liền :: Không nhiễm, không điều trị.
-- HBIG mỗi tháng cho đến khi bé đi học :: Không thực tế, không cần.
+- HBIG mỗi tháng cho đến khi trẻ đi học :: Không thực tế, không cần.
 ! Dưới 10: tiêm lại.
 ?E2.5 PB
 Thai phụ 27 tuổi, thai 26 tuần, đến khám để hỏi cách giảm lây viêm gan B cho con.
@@ -762,8 +762,8 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 108 lần/phút, huyết áp 94/56 mmHg
 ? Đặc điểm phù hợp nhất hướng tới thủy đậu là gì?
 + Bóng nước nhiều lứa tuổi, chủ yếu ở thân mình, ngứa :: Thủy đậu.
 - Bóng nước nhỏ ở lòng bàn tay, lòng bàn chân và mông :: Tay chân miệng.
-- Loét miệng đau làm bé chảy nước miếng và bỏ bú :: Hay gặp ở tay chân miệng.
-- Có giật mình chới với lúc bé vừa thiu thiu ngủ :: Biến chứng tay chân miệng.
+- Loét miệng đau làm trẻ chảy nước miếng và bỏ bú :: Hay gặp ở tay chân miệng.
+- Có giật mình chới với lúc trẻ vừa thiu thiu ngủ :: Biến chứng tay chân miệng.
 ! Thủy đậu ở thân, tay chân miệng ở đầu chi.
 ?E4.5 PH
 Trẻ nam, 2 tuổi, nằm viện vì tay chân miệng độ 2b, đang được theo dõi mỗi giờ.

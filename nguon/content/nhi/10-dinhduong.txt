@@ -87,7 +87,7 @@ Tiền sử: Sinh đủ tháng, có nằm hồi sức 4 ngày.
 Khám: Tỉnh, mạch 126 lần/phút, huyết áp 86/48 mmHg, nhiệt độ 36,7 độ C, nhịp thở 32 lần/phút, SpO2 99% (khí trời). Tay trái nắm chặt, phản xạ gối trái tăng.
 ? Chẩn đoán cần nghĩ phù hợp nhất là gì?
 + Yếu nửa người trái do tổn thương não :: Thuận tay trước 12–18 tháng là bất thường.
-- Thuận tay phải sớm vì bé thông minh hơn :: Diễn giải sai nguy hiểm.
+- Thuận tay phải sớm vì trẻ thông minh hơn :: Diễn giải sai nguy hiểm.
 - Trật khớp vai trái bẩm sinh đơn thuần :: Không tăng phản xạ.
 - Chậm phát triển sinh lý, chờ 18 tháng :: Có dấu thần kinh khu trú.
 ! Thuận tay sớm: tay kia yếu.
@@ -200,7 +200,7 @@ Bệnh sử: Trẻ bú 10 cữ/ngày, 7 tã ướt, phân vàng.
 Tiền sử: Con so, sinh thường, đủ tháng.
 Khám: Mẹ: hai vú căng, núm vú không nứt. Trẻ: mạch 142 lần/phút, huyết áp 68/40 mmHg, nhiệt độ 36,8 độ C, nhịp thở 44 lần/phút, SpO2 98% (khí trời), cân nặng đã ngừng sụt và tăng 25 g/ngày.
 ? Tư vấn phù hợp nhất là gì?
-+ Bé đủ sữa, tiếp tục bú mẹ hoàn toàn :: Tã ướt và cân nặng là thước đo.
++ Trẻ đủ sữa, tiếp tục bú mẹ hoàn toàn :: Tã ướt và cân nặng là thước đo.
 - Thêm 2 bình sữa công thức mỗi tối :: Làm giảm tiết sữa mẹ.
 - Uống thuốc kích sữa domperidone :: Không cần.
 - Cho uống thêm nước đường giữa cữ :: Không được trước 6 tháng.
@@ -272,7 +272,7 @@ Bệnh sử: Cả bốn đều muốn cho con bú, trẻ đủ tháng, khỏe.
 Tiền sử: Mỗi người có một bệnh hoặc đang dùng một thuốc khác nhau.
 Khám: Sinh hiệu của cả bốn bình thường.
 ? Trường hợp phù hợp nhất để vẫn cho con bú là gì?
-+ Mẹ viêm gan B mạn, bé đã tiêm HBIG và vắc-xin :: Bú mẹ không tăng lây.
++ Mẹ viêm gan B mạn, trẻ đã tiêm HBIG và vắc-xin :: Bú mẹ không tăng lây.
 - Mẹ đang hóa trị ung thư vú bằng cyclophosphamide :: Chống chỉ định.
 - Mẹ vừa uống iod phóng xạ điều trị cường giáp :: Chống chỉ định.
 - Mẹ có mụn nước herpes ngay trên núm vú hai bên :: Tạm ngưng bên tổn thương.
@@ -294,10 +294,10 @@ Bệnh sử: Đầy hơi. Mẹ đổi vú mỗi 5 phút "cho đều hai bên".
 Tiền sử: Sinh đủ tháng, bú mẹ hoàn toàn.
 Khám: Tỉnh, mạch 144 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Bụng mềm, không chàm, không máu trong phân.
 ? Lý do và cách sửa phù hợp nhất là gì?
-+ Bé nhận toàn sữa đầu; cho bú cạn một bên rồi mới đổi :: Sữa cuối giàu béo giúp tăng cân.
-- Bé dị ứng lactose; ngưng sữa mẹ vĩnh viễn từ hôm nay :: Không đúng.
++ Trẻ nhận toàn sữa đầu; cho bú cạn một bên rồi mới đổi :: Sữa cuối giàu béo giúp tăng cân.
+- Trẻ dị ứng lactose; ngưng sữa mẹ vĩnh viễn từ hôm nay :: Không đúng.
 - Mẹ quá nhiều sữa; uống thuốc cai sữa để cho bớt sữa :: Không cần.
-- Bé thiếu men tụy; cho uống men tiêu hóa trước mỗi cữ :: Không có căn cứ.
+- Trẻ thiếu men tụy; cho uống men tiêu hóa trước mỗi cữ :: Không có căn cứ.
 ! Sữa béo nằm ở cuối.
 
 #ID h83
@@ -384,7 +384,7 @@ Tiền sử: Không có mẹ. Sinh đủ tháng.
 Khám: Tỉnh, mạch 142 lần/phút, huyết áp 80/46 mmHg, nhiệt độ 36,8 độ C, nhịp thở 40 lần/phút, SpO2 99% (khí trời). Cân nặng 5 kg.
 ? Hướng dẫn phù hợp nhất là gì?
 + Sữa công thức nhũ nhi khoảng 750 mL/ngày :: 150 mL/kg/ngày, đúng thành phần.
-- Sữa đặc pha loãng hơn cho bé dễ tiêu :: Thừa đường, thiếu đạm.
+- Sữa đặc pha loãng hơn cho trẻ dễ tiêu :: Thừa đường, thiếu đạm.
 - Sữa đậu nành nấu tại nhà thay thế hẳn :: Không đủ chất.
 - Nước cháo loãng thêm chút muối và đường :: Suy dinh dưỡng, phù.
 ! 150 nhân với cân nặng.
@@ -431,7 +431,7 @@ Xét nghiệm cận lâm sàng:
 Na từ 116 lên 137 mmol/L.
 ? Việc quan trọng và phù hợp nhất trước khi về là gì?
 + Dạy pha đúng, kết nối hỗ trợ sữa và xã hội :: Nguyên nhân là nghèo và pha loãng.
-- Kê muối viên cho bé uống mỗi ngày tại nhà :: Không giải quyết gốc.
+- Kê muối viên cho trẻ uống mỗi ngày tại nhà :: Không giải quyết gốc.
 - Phenobarbital phòng co giật trong hai năm :: Co giật do hạ natri.
 - Dặn uống thêm nước lọc giữa các cữ sữa :: Hạ natri tái phát.
 ! Chữa cái nghèo của bình sữa.
@@ -546,7 +546,7 @@ Khám: Tỉnh, mạch 152 lần/phút, huyết áp 84/46 mmHg, nhiệt độ 36,
 ? Suy nghĩ phù hợp nhất là gì?
 + Suy dinh dưỡng thứ phát do tim bẩm sinh, chữa tim song song :: Tiêu hao nhiều, bú mệt.
 - Suy dinh dưỡng do mẹ nuôi dở, chỉ cần dạy lại cách nấu bột :: Bỏ sót bệnh tim.
-- Bé có tạng gầy, không cần can thiệp vì ăn đã đủ theo tuổi :: < −3SD là nặng.
+- Trẻ có tạng gầy, không cần can thiệp vì ăn đã đủ theo tuổi :: < −3SD là nặng.
 - Suy dinh dưỡng do giun, tẩy giun rồi hẹn tái khám sau 3 tháng :: Không giải thích dấu tim.
 ! Ăn đủ mà gầy: tìm chỗ hao.
 ?E1.3 BS
@@ -729,7 +729,7 @@ Bệnh sử: Chỉ ăn bánh quy và sữa 1 năm nay.
 Tiền sử: Tự kỷ.
 Khám: Quấy, mạch 112 lần/phút, huyết áp 94/56 mmHg, nhiệt độ 36,9 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Nướu sưng tím chảy máu, chấm xuất huyết quanh nang lông, ấn đau cẳng chân.
 Xét nghiệm cận lâm sàng:
-Tiểu cầu, PT, aPTỉnh, tiếp xúc tốt, bình thường.
+Tiểu cầu, PT, aPTT bình thường.
 ? Chất bị thiếu phù hợp nhất là gì?
 + Vitamin C :: Bệnh scurvy.
 - Vitamin D :: Đau xương nhưng không chảy máu nướu.
@@ -819,7 +819,7 @@ Khám: Tỉnh, mạch 146 lần/phút, huyết áp 78/44 mmHg, nhiệt độ 37,
 + Tiêm và uống đúng lịch hôm nay :: Theo tuổi thật; cảm nhẹ không phải chống chỉ định.
 - Đợi đến 4 tháng theo tuổi hiệu chỉnh :: Trẻ non cần bảo vệ sớm.
 - Hoãn đến khi hết hẳn sổ mũi hai tuần :: Bỏ lỡ cơ hội.
-- Tiêm nửa liều vì bé sinh non nhẹ cân :: Không đủ miễn dịch.
+- Tiêm nửa liều vì trẻ sinh non nhẹ cân :: Không đủ miễn dịch.
 ! Tuổi thật, cảm nhẹ vẫn tiêm.
 ?P4 TH 106
 Trẻ gái, 9 tháng tuổi, nổi mề đay toàn thân và khò khè 5 phút sau tiêm vắc xin sởi.
@@ -864,7 +864,7 @@ Khám: Trẻ: tỉnh, mạch 120 lần/phút, huyết áp 86/48 mmHg, nhiệt đ
 ? Cách nói chuyện phù hợp nhất là gì?
 + Lắng nghe, giải thích nghiên cứu lớn không thấy liên quan :: Tôn trọng, nêu nguy cơ sởi thật.
 - Cảnh cáo sẽ báo công an nếu gia đình không chịu tiêm :: Mất lòng tin.
-- Đồng ý hoãn đến khi bé 6 tuổi cho qua tuổi tự kỷ rồi tiêm :: Bé có thể mắc sởi nặng.
+- Đồng ý hoãn đến khi trẻ 6 tuổi cho qua tuổi tự kỷ rồi tiêm :: Bé có thể mắc sởi nặng.
 - Nói nhanh là "không sao đâu" rồi chuyển sang bệnh nhân khác :: Không giải đáp lo lắng.
 ! Nghe trước, số liệu sau.
 ?E3.3 AT

@@ -49,7 +49,7 @@ Bệnh sử: Bú mẹ hoàn toàn, bỏ bú từ sáng.
 Tiền sử: Sinh tại nhà.
 Khám: Li bì, mạch 174 lần/phút, huyết áp 76/42 mmHg, nhiệt độ 36,7 độ C, nhịp thở 46 lần/phút, SpO2 94% (khí trời). Thóp phồng, da tái.
 Xét nghiệm cận lâm sàng:
-Tiểu cầu 310.000/mm3; PT 78 giây; aPTỉnh, tiếp xúc tốt, 96 giây; fibrinogen bình thường.
+Tiểu cầu 310.000/mm3; PT 78 giây; aPTT 96 giây; fibrinogen bình thường.
 ? Điều trị cần làm ngay phù hợp nhất là gì?
 + Vitamin K tĩnh mạch và huyết tương tươi :: Xuất huyết muộn do thiếu vitamin K.
 - Truyền tiểu cầu đậm đặc hai đơn vị :: Tiểu cầu bình thường.
@@ -62,7 +62,7 @@ Bệnh sử: Hay chảy máu cam 30 phút.
 Tiền sử: Mẹ từng băng huyết sau sinh.
 Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 104/62 mmHg, nhiệt độ 36,7 độ C, nhịp thở 18 lần/phút, SpO2 99% (khí trời). Niêm nhạt, vài vết bầm ở chân.
 Xét nghiệm cận lâm sàng:
-Hb 8,8 g/dL; tiểu cầu 280.000/mm3; PT bình thường; aPTỉnh, tiếp xúc tốt, 38 giây (gần bình thường).
+Hb 8,8 g/dL; tiểu cầu 280.000/mm3; PT bình thường; aPTT 38 giây (gần bình thường).
 ? Xét nghiệm tiếp theo phù hợp nhất là gì?
 + Kháng nguyên và hoạt tính vWF, yếu tố VIII :: Chảy máu niêm mạc, di truyền trội.
 - Tủy đồ tìm giảm sinh mẫu tiểu cầu :: Tiểu cầu bình thường.
@@ -75,7 +75,7 @@ Bệnh sử: Mảng tím sẫm lan nhanh từng phút.
 Tiền sử: Khỏe mạnh.
 Khám: Lừ đừ, mạch 182 lần/phút, huyết áp 72/38 mmHg, nhiệt độ 39,7 độ C, nhịp thở 44 lần/phút, SpO2 94% (khí trời). Mạch nhẹ, chi lạnh.
 Xét nghiệm cận lâm sàng:
-Tiểu cầu 48.000/mm3; PT và aPTỉnh, tiếp xúc tốt, dài; fibrinogen 80 mg/dL.
+Tiểu cầu 48.000/mm3; PT và aPTT dài; fibrinogen 80 mg/dL.
 ? Hành động có lợi nhất cho sống còn, phù hợp nhất là gì?
 + Ceftriaxone và hồi sức sốc ngay :: Nghi nhiễm não mô cầu tối cấp có DIC.
 - Truyền tiểu cầu rồi mới cấy máu :: Chưa chữa nguyên nhân.
@@ -106,7 +106,7 @@ Công thức máu, PT, aPTT, vWF bình thường.
 + Nhập viện, tìm chấn thương khác, báo bảo vệ trẻ em :: Bầm vị trí lạ ở trẻ chưa di chuyển.
 - Cho về vì xét nghiệm máu và đông máu đều bình thường :: Bé có thể bị hại tiếp.
 - Truyền huyết tương tươi để phòng ngừa chảy máu thêm :: Không có rối loạn đông máu.
-- Tiêm vitamin K, dặn mẹ trông chừng bé cẩn thận hơn :: Bỏ sót nguy hiểm.
+- Tiêm vitamin K, dặn mẹ trông chừng trẻ cẩn thận hơn :: Bỏ sót nguy hiểm.
 ! Trẻ chưa biết bò thì không tự bầm.
 ?E3.3 CD
 Cả nhà có ba người hay chảy máu cam đến khám chung: mẹ 36 tuổi, con gái 12 tuổi và con trai 9 tuổi.
@@ -127,7 +127,7 @@ Bệnh sử: Chảy 20 phút, đã nhét gạc cầm được.
 Tiền sử: Xơ gan do teo đường mật.
 Khám: Tỉnh, mạch 104 lần/phút, huyết áp 94/54 mmHg, nhiệt độ 36,8 độ C, nhịp thở 22 lần/phút, SpO2 98% (khí trời). Vàng mắt, lách to, bụng báng nhẹ.
 Xét nghiệm cận lâm sàng:
-PT và aPTỉnh, tiếp xúc tốt, dài; yếu tố V giảm; yếu tố VIII bình thường.
+PT và aPTT dài; yếu tố V giảm; yếu tố VIII bình thường.
 ? Kết quả này ủng hộ nguyên nhân nào phù hợp nhất hơn thiếu vitamin K?
 + Suy tổng hợp của gan :: Yếu tố V không phụ thuộc vitamin K, do gan làm.
 - Đông máu nội mạch lan tỏa :: Yếu tố VIII sẽ giảm.
@@ -140,7 +140,7 @@ Bệnh sử: Chưa từng chảy máu.
 Tiền sử: Viêm họng 2 tuần trước. Gia đình không ai chảy máu.
 Khám: Tỉnh, tiếp xúc tốt, mạch 98 lần/phút, huyết áp 94/58 mmHg, nhiệt độ 36,7 độ C, nhịp thở 24 lần/phút, SpO2 99% (khí trời). Không bầm, khớp bình thường.
 Xét nghiệm cận lâm sàng:
-aPTỉnh, tiếp xúc tốt, 58 giây, trộn huyết tương không sửa được; PT, tiểu cầu bình thường.
+aPTT 58 giây, trộn huyết tương không sửa được; PT, tiểu cầu bình thường.
 ? Nguyên nhân phù hợp nhất là gì?
 + Kháng đông lupus thoáng qua sau nhiễm trùng :: Không sửa được, không chảy máu.
 - Hemophilia A thể nặng chưa phát hiện :: Trộn sẽ sửa được, có chảy máu.
@@ -403,7 +403,7 @@ Xét nghiệm cận lâm sàng:
 Giảm ba dòng; ferritin 9.800 ng/mL; hoạt tính NK mất.
 ? Điều trị chữa khỏi phù hợp nhất là gì?
 + Ghép tế bào gốc sau khi dập viêm :: HLH nguyên phát do đột biến gen.
-- Cắt lách khi bé được 1 tuổi :: Không chữa gen lỗi.
+- Cắt lách khi trẻ được 1 tuổi :: Không chữa gen lỗi.
 - IVIG mỗi tháng suốt đời :: Không đủ.
 - Kháng sinh dự phòng kéo dài :: Không kiểm soát bệnh.
 ! Anh cũng mất vì sốt lách to: di truyền, ghép.
@@ -417,7 +417,7 @@ Tiểu cầu không hồi phục; Hb giảm; AST 1.900 U/L; triglyceride 4,8 mmo
 ? Lý do phù hợp nhất để đổi chẩn đoán là gì?
 + Dengue hiếm khi sốt quá 7 ngày kèm giảm dòng nặng hơn :: Nghĩ HLH thứ phát sau Dengue.
 - Dengue luôn sốt tới 14 ngày nên cứ tiếp tục theo dõi :: Sai diễn tiến tự nhiên.
-- Ferritin cao luôn có nghĩa là bé đang bị quá tải sắt :: Là dấu viêm, hoạt hóa đại thực bào.
+- Ferritin cao luôn có nghĩa là trẻ đang bị quá tải sắt :: Là dấu viêm, hoạt hóa đại thực bào.
 - AST cao chứng tỏ viêm gan A, chỉ cần nghỉ ngơi là khỏi :: Không giải thích giảm tế bào máu.
 ! Dengue mà không chịu hết sốt: thử ferritin.
 ?E4.3 CD
@@ -696,7 +696,7 @@ X quang ngực: trung thất rộng.
 ? Góp ý phù hợp nhất là gì?
 + Không gây mê, chẩn đoán bằng máu ngoại vi, nằm đầu cao :: Nghi ALL dòng T chèn đường thở.
 - Gây mê ngay, đặt nằm ngửa để dễ sinh thiết khối trung thất :: Có thể tắc đường thở không cứu được.
-- Cho an thần mạnh để bé nằm yên khi chụp CT có cản quang :: Mất trương lực cơ thở.
+- Cho an thần mạnh để trẻ nằm yên khi chụp CT có cản quang :: Mất trương lực cơ thở.
 - Truyền hồng cầu lắng nhanh cho Hb trên 12 rồi mới tính tiếp :: Tăng độ nhớt khi bạch cầu 210.000.
 ! Trung thất to: đừng cho ngủ, đừng cho nằm ngửa.
 ?P4 TH
@@ -912,7 +912,7 @@ Xét nghiệm cận lâm sàng:
 Lympho 1.100/mm3.
 ? Quyết định phù hợp nhất là gì?
 + Hoãn mọi vắc-xin sống, đếm dưới nhóm T, B, NK :: Phải loại trừ SCID trước.
-- Cho uống rota vì bé đang khỏe và tăng cân tốt :: Có thể gây bệnh nặng kéo dài.
+- Cho uống rota vì trẻ đang khỏe và tăng cân tốt :: Có thể gây bệnh nặng kéo dài.
 - Tiêm và uống đủ như lịch rồi theo dõi tại nhà :: Nguy hiểm.
 - Hoãn mọi việc đến 12 tháng rồi mới xét nghiệm :: Bỏ lỡ thời điểm ghép tốt nhất.
 ! Anh mất vì SCID: xét nghiệm trước, vắc-xin sau.

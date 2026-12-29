@@ -290,9 +290,9 @@ Khám: Tỉnh, tiếp xúc tốt, mạch 112 lần/phút, huyết áp 88/52 mmHg
 Bối cảnh: Nhà có hồ cá nhỏ, thùng sơn chứa nước trong nhà tắm và ao sau vườn.
 ? Lời khuyên phù hợp nhất, giảm nguy cơ nhiều nhất là gì?
 + Đổ hết nước thùng, rào kín hồ và ao, luôn trong tầm tay :: Trẻ biết đi chìm được trong vài cm nước, ngay tại nhà.
-- Cho bé học bơi rồi thì không cần phải trông chừng nữa :: Học bơi không thay được giám sát.
-- Mua áo phao cho bé mặc suốt ngày khi ở trong nhà :: Không thực tế, không bỏ được nguồn nguy hiểm.
-- Dặn bé không lại gần nước vì bé đã hiểu lời người lớn :: Trẻ 15 tháng chưa tự kiểm soát được.
+- Cho trẻ học bơi rồi thì không cần phải trông chừng nữa :: Học bơi không thay được giám sát.
+- Mua áo phao cho trẻ mặc suốt ngày khi ở trong nhà :: Không thực tế, không bỏ được nguồn nguy hiểm.
+- Dặn trẻ không lại gần nước vì trẻ đã hiểu lời người lớn :: Trẻ 15 tháng chưa tự kiểm soát được.
 ! Trẻ nhỏ đuối ngay trong nhà.
 
 #ID h9
@@ -652,7 +652,7 @@ Tiền sử: Khỏe mạnh.
 + Dội nước mát dưới vòi 20 phút, băng sạch, đi khám :: Giảm độ sâu và giảm đau.
 - Chườm đá trực tiếp 20 phút rồi bôi kem đánh răng :: Đá làm tổn thương thêm, kem gây nhiễm trùng.
 - Chọc vỡ bóng nước rồi bôi mỡ trăn lên cho mát :: Mất lớp bảo vệ da.
-- Quấn kín bằng khăn len để giữ nhiệt cho bé :: Giữ nhiệt làm phỏng sâu thêm.
+- Quấn kín bằng khăn len để giữ nhiệt cho trẻ :: Giữ nhiệt làm phỏng sâu thêm.
 ! Nước mát, hai mươi phút, hết.
 ?P5 CT
 Trẻ nam, 6 tuổi, nhập khoa Cấp cứu sau khi được cứu khỏi phòng cháy kín.

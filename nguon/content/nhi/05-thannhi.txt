@@ -395,7 +395,7 @@ Nước tiểu lấy bằng túi dán: bạch cầu 3+, nitrit dương tính.
 ? Bước tiếp theo phù hợp nhất là gì?
 + Lấy nước tiểu bằng ống thông để cấy, rồi kháng sinh :: Túi dán dương phải xác nhận bằng mẫu đáng tin.
 - Cấy luôn nước tiểu trong túi, chờ kết quả mới xử trí :: Ngoại nhiễm hơn 60%.
-- Hạ sốt và chờ thêm 3 ngày vì bé vẫn còn chơi được :: Trễ kháng sinh tăng sẹo thận.
+- Hạ sốt và chờ thêm 3 ngày vì trẻ vẫn còn chơi được :: Trễ kháng sinh tăng sẹo thận.
 - Chụp bàng quang ngược dòng trước, chưa cần cấy nước tiểu :: Sai thứ tự.
 ! Túi dương: thông tiểu rồi mới tin.
 ?P4 PH
@@ -728,7 +728,7 @@ Creatinine 2,9 mg/dL; đường huyết 92 mg/dL.
 Siêu âm: hai thận nhỏ.
 ? Lời giải thích phù hợp nhất là gì?
 + Thận mất khả năng cô đặc nước tiểu :: Bệnh ống thận, dị tật bẩm sinh hay mất muối, nước.
-- Do bé uống nhiều vì thói quen xấu :: Uống nhiều là hậu quả.
+- Do trẻ uống nhiều vì thói quen xấu :: Uống nhiều là hậu quả.
 - Do tiểu đường type 1 mới khởi phát :: Không có tăng đường huyết, hai thận nhỏ.
 - Vì chức năng cầu thận còn bình thường :: Creatinine 2,9 đã rất cao.
 ! Tiểu nhiều vẫn có thể suy thận.
@@ -743,7 +743,7 @@ Calci 7,9 mg/dL; phospho 7,6 mg/dL; PTH 620 pg/mL; 25-OH vitamin D 14 ng/mL.
 + Giảm phospho ăn vào, thuốc gắn phospho, bù vitamin D :: Sửa phospho và vitamin D để hạ PTH.
 - Calcitriol liều cao ngay khi phospho còn 7,6 mg/dL :: Tăng calci – phospho, vôi hóa mạch.
 - Cắt tuyến cận giáp trong tuần này trước mọi biện pháp :: Chưa điều trị nội khoa.
-- Uống nhiều sữa để có thêm calci nuôi xương cho bé :: Sữa giàu phospho.
+- Uống nhiều sữa để có thêm calci nuôi xương cho trẻ :: Sữa giàu phospho.
 ! Hạ phospho trước.
 ?P4 TH
 Trẻ nam, 12 tuổi, tái khám vì mệt, bác sĩ muốn tiêm erythropoietin.
@@ -809,7 +809,7 @@ eGFR 9 mL/phút/1,73 m².
 + Ghép thận từ mẹ, thẩm phân phúc mạc tại nhà khi chờ :: Lớn tốt hơn, ít đi lại.
 - Chạy thận ở bệnh viện 3 lần mỗi tuần cho đến 18 tuổi :: Cản trở học tập, tăng trưởng.
 - Ăn kiêng đạm tuyệt đối để trì hoãn mọi điều trị thay thế :: Suy dinh dưỡng nặng.
-- Chờ đến khi bé có biến chứng rồi mới bắt đầu bàn đến ghép :: Mất cơ hội.
+- Chờ đến khi trẻ có biến chứng rồi mới bắt đầu bàn đến ghép :: Mất cơ hội.
 ! Ghép sớm để bé còn kịp lớn.
 
 #ID h40
